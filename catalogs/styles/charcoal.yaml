@@ -1,0 +1,7 @@
+prompt: expressive charcoal drawing, bold gestural strokes, smudged shading, textured paper, dramatic
+  dark tones, hand-drawn illustration
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period
+levels:
+  III: heavily worked shadows emphasizing the finale

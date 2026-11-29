@@ -1,0 +1,6 @@
+# narrative-history — a chronological recounting spine for a documentary
+# channel: the story is told in the order the record carries it, opening on the
+# question and closing on the resolution. A template resolves in this family
+# beside the structural kind, because both ask the same question: which spine.
+segments: [prologue, timeline, resolution]
+scene_functions: [hook, context, escalation, reveal, turn, closure, cta]

@@ -1,0 +1,31 @@
+# The voices catalog — IDENTITY: who speaks.
+#
+# A voice is the channel's most recognizable asset, and its identity is separate
+# from the way it speaks (contract 6). This catalog names WHO speaks — a stable
+# descriptor of the voice itself — and a delivery (`deliveries/<slug>.yaml`)
+# names HOW the lines are said. The two families never share a field; the guard
+# (`tests/test_catalog_families.py`) fails if a voice carries a delivery field
+# or a delivery carries a voice field.
+#
+# Fields of one voice (`voices/<slug>.yaml`):
+#   language REQUIRED. ISO 639-1 the voice speaks (one channel, one language).
+#   pitch    REQUIRED. A token from the closed vocabulary below (low/mid/high).
+#   timbre   REQUIRED. The voice's own colour, a short list of tokens (its
+#            identity), never a manner of delivery.
+#
+# No numeric calibration (Hz, words-per-minute) is declared here. A number
+# without a measurement is a guess with a key (contract 6): these entries are
+# provisional descriptors until they are measured against the voice engine this
+# project actually uses, which is roadmap P4 (V9). That validation is a declared
+# future step, not a promise this catalog keeps today; `validated_against` stays
+# null until V9 measures a real entry (AGENTS.md rule 15).
+
+contract:
+  status: provisional
+  validated_against: null
+  fields:
+    required: [language, pitch, timbre]
+    optional: []
+  # The closed vocabulary of the `pitch` identity token.
+  vocabulary:
+    pitch: [low, mid, high]

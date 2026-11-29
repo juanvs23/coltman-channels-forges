@@ -1,0 +1,9 @@
+prompt: engraving illustration, chiaroscuro, muted sepia palette, fine crosshatching, dramatic shadows,
+  aged paper texture, cinematic composition
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period
+levels:
+  I: soft candlelit tones, introductory atmosphere
+  II: higher contrast, deeper shadows, investigative tension
+  III: dramatic reveal lighting, stark highlights

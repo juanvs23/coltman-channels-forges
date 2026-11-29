@@ -1,0 +1,624 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://network.local/schemas/profile.schema.json",
+  "title": "Channel profile",
+  "description": "The channel manifest, version 2. The single owner of the profile key structure. Every key carries x-contract (docs/contracts.md section) and x-status ([wired] | [planned] | [retired]).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile_version",
+    "id",
+    "name",
+    "language",
+    "domain",
+    "focus",
+    "structure",
+    "research",
+    "narrative",
+    "narrator",
+    "retention",
+    "image",
+    "audio",
+    "seo",
+    "publication",
+    "analytics"
+  ],
+  "properties": {
+    "profile_version": {
+      "const": 4,
+      "x-contract": 1,
+      "x-status": "wired",
+      "x-why": "A profile without a version cannot migrate."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "x-contract": 1,
+      "x-status": "wired",
+      "x-why": "Must equal the channel directory name."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "x-contract": 1,
+      "x-status": "wired",
+      "x-language": "channel"
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2}$",
+      "x-contract": 1,
+      "x-status": "wired",
+      "x-why": "One channel speaks one language: one voice, one craft, one SEO."
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 1,
+      "x-contract": 1,
+      "x-status": "planned"
+    },
+    "focus": {
+      "type": "string",
+      "minLength": 1,
+      "x-contract": 1,
+      "x-status": "planned"
+    },
+    "structure": {
+      "type": "object",
+      "additionalProperties": false,
+      "x-contract": 2,
+      "required": [
+        "kind",
+        "template",
+        "formats"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "actos",
+            "libre"
+          ],
+          "x-status": "planned",
+          "x-why": "The structural family the script obeys."
+        },
+        "template": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "x-status": "planned",
+          "x-why": "A name from the structures catalog, never a prose description."
+        },
+        "formats": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "16:9",
+              "9:16",
+              "1:1"
+            ]
+          },
+          "x-status": "planned"
+        }
+      },
+      "description": "The channel's shape: how it is built, never how long it lasts."
+    },
+    "research": {
+      "type": "object",
+      "additionalProperties": false,
+      "x-contract": 11,
+      "required": [
+        "profile"
+      ],
+      "properties": {
+        "profile": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "x-status": "planned",
+          "x-why": "A name from the research profiles catalog; the rigor the channel owes."
+        },
+        "question_template": {
+          "type": "string",
+          "minLength": 1,
+          "x-status": "planned",
+          "x-language": "channel"
+        }
+      }
+    },
+    "narrative": {
+      "type": "object",
+      "additionalProperties": false,
+      "x-contract": 2,
+      "required": [
+        "register",
+        "tone",
+        "arc",
+        "hooks_min",
+        "moods"
+      ],
+      "properties": {
+        "register": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "x-status": "wired",
+          "x-why": "A slug, never prose: the register names a structural spine."
+        },
+        "tone": {
+          "type": "string",
+          "minLength": 1,
+          "x-status": "wired",
+          "x-language": "channel"
+        },
+        "arc": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "prologue",
+            "act1",
+            "act2",
+            "act3",
+            "epilogue"
+          ],
+          "x-language": "channel",
+          "properties": {
+            "prologue": {
+              "type": "string",
+              "minLength": 1
+            },
+            "act1": {
+              "type": "string",
+              "minLength": 1
+            },
+            "act2": {
+              "type": "string",
+              "minLength": 1
+            },
+            "act3": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epilogue": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "hooks_min": {
+          "type": "integer",
+          "minimum": 1,
+          "x-status": "wired",
+          "x-why": "The channel's floor of strong hooks. What makes a hook is the rubric's."
+        },
+        "moods": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "x-status": "planned",
+          "x-why": "Moods steer transitions, music and SFX, never the narrator's timbre."
+        },
+        "cast": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "x-status": "retired",
+          "x-why": "Fixed act percentages are the metronome anti-pattern. Declared on purpose, never read."
+        }
+      }
+    },
+    "narrator": {
+      "type": "object",
+      "additionalProperties": false,
+      "x-contract": 6,
+      "required": [
+        "voice",
+        "delivery",
+        "instruct"
+      ],
+      "properties": {
+        "voice": {
+          "type": "string",
+          "minLength": 1,
+          "x-status": "planned",
+          "x-why": "A recipe name from the voices catalog. WHO speaks."
+        },
+        "delivery": {
+          "type": "string",
+          "minLength": 1,
+          "x-status": "planned",
+          "x-why": "One stop from the delivery catalog. HOW it speaks: intensity, not velocity."
+        },
+        "instruct": {
+          "type": "string",
+          "minLength": 1,
+          "x-status": "planned",
+          "x-language": "channel"
+        }
+      }
+    },
+    "retention": {
+      "type": "object",
+      "additionalProperties": false,
+      "x-contract": 3,
+      "required": [
+        "open_loops_min",
+        "max_revisions"
+      ],
+      "properties": {
+        "open_loops_min": {
+          "type": "integer",
+          "minimum": 1,
+          "x-status": "wired"
+        },
+        "max_revisions": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "x-status": "wired"
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "x-contract": 5,
+      "required": [
+        "direction",
+        "default_style",
+        "styles_available",
+        "style_palette",
+        "representation"
+      ],
+      "properties": {
+        "direction": {
+          "type": "string",
+          "minLength": 1,
+          "x-status": "planned",
+          "x-why": "HOW the shot is built. A direction never names a style."
+        },
+        "default_style": {
+          "type": "string",
+          "minLength": 1,
+          "x-status": "planned",
+          "x-why": "HOW the frame looks. Must exist in the styles catalog."
+        },
+        "styles_available": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "x-status": "planned"
+        },
+        "style_palette": {
+          "type": "string",
+          "minLength": 1,
+          "x-status": "planned",
+          "x-why": "A palette variant of the chosen style, or 'default'."
+        },
+        "representation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "directives"
+          ],
+          "properties": {
+            "directives": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "x-status": "planned",
+              "x-language": "channel",
+              "x-why": "The image's content law, separate in scope from seo.brand_limits."
+            }
+          }
+        }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "x-contract": 6,
+      "required": [
+        "sfx_volume",
+        "output_gain_db",
+        "ducking"
+      ],
+      "properties": {
+        "music_volume": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "x-status": "retired",
+          "x-why": "A fixed multiplier cannot place a bed over a measured library spread. Declared on purpose, never read."
+        },
+        "sfx_volume": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "x-status": "planned"
+        },
+        "output_gain_db": {
+          "type": "number",
+          "minimum": -24,
+          "maximum": 12,
+          "x-status": "planned"
+        },
+        "ducking": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "threshold",
+            "ratio",
+            "attack",
+            "release"
+          ],
+          "x-status": "planned",
+          "x-why": "The bed yields to the voice by these declared values, in ms for attack and release.",
+          "properties": {
+            "threshold": {
+              "type": "number",
+              "minimum": 0.001,
+              "maximum": 0.5
+            },
+            "ratio": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "attack": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000
+            },
+            "release": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5000
+            }
+          }
+        }
+      }
+    },
+    "seo": {
+      "type": "object",
+      "additionalProperties": false,
+      "x-contract": 4,
+      "required": [
+        "intents",
+        "keyword_lexicon",
+        "description_contrast",
+        "hashtags",
+        "max_hashtags",
+        "cta_style",
+        "brand_limits"
+      ],
+      "properties": {
+        "intents": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "educational",
+              "mystery",
+              "thriller",
+              "documentary",
+              "storytelling"
+            ]
+          },
+          "x-status": "wired",
+          "x-why": "A closed list: an intent invented by a channel has no reader."
+        },
+        "keyword_lexicon": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "x-status": "wired",
+          "x-language": "channel"
+        },
+        "description_contrast": {
+          "type": "string",
+          "minLength": 1,
+          "x-status": "wired",
+          "x-language": "channel"
+        },
+        "hashtags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^#[\\w-]+$"
+          },
+          "x-status": "wired",
+          "x-language": "channel"
+        },
+        "max_hashtags": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "x-status": "wired"
+        },
+        "cta_style": {
+          "type": "string",
+          "minLength": 1,
+          "x-status": "wired",
+          "x-language": "channel"
+        },
+        "brand_limits": {
+          "type": "string",
+          "minLength": 1,
+          "x-status": "wired",
+          "x-language": "channel",
+          "x-why": "The narration's content law. The image has its own under image.representation.directives."
+        }
+      }
+    },
+    "publication": {
+      "type": "object",
+      "additionalProperties": false,
+      "x-contract": 8,
+      "required": [
+        "schedule",
+        "default_destination",
+        "destinations"
+      ],
+      "properties": {
+        "schedule": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "slots",
+            "timezone",
+            "review_buffer_hours",
+            "days"
+          ],
+          "x-status": "planned",
+          "properties": {
+            "slots": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+              }
+            },
+            "timezone": {
+              "type": "string",
+              "minLength": 1
+            },
+            "review_buffer_hours": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 720
+            },
+            "days": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "mon",
+                  "tue",
+                  "wed",
+                  "thu",
+                  "fri",
+                  "sat",
+                  "sun"
+                ]
+              }
+            }
+          }
+        },
+        "default_destination": {
+          "type": "string",
+          "minLength": 1,
+          "x-contract": 8,
+          "x-status": "wired",
+          "x-why": "Must match one of the declared destinations."
+        },
+        "destinations": {
+          "type": "array",
+          "minItems": 1,
+          "x-contract": 8,
+          "x-status": "wired",
+          "x-why": "A channel may publish to several media; one run targets exactly one.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "medium",
+              "category",
+              "default_visibility",
+              "made_for_kids",
+              "paid_promotion",
+              "uses_ai"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "medium": {
+                "type": "string",
+                "minLength": 1
+              },
+              "category": {
+                "type": "string",
+                "minLength": 1
+              },
+              "video_language": {
+                "type": "string",
+                "pattern": "^[a-z]{2}$"
+              },
+              "made_for_kids": {
+                "type": "boolean"
+              },
+              "paid_promotion": {
+                "type": "boolean"
+              },
+              "uses_ai": {
+                "type": "boolean"
+              },
+              "default_visibility": {
+                "enum": [
+                  "private",
+                  "unlisted"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "analytics": {
+      "type": "object",
+      "additionalProperties": false,
+      "x-contract": 9,
+      "required": [
+        "targets"
+      ],
+      "properties": {
+        "targets": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ctr",
+            "average_view_duration_pct",
+            "retention_30s"
+          ],
+          "x-status": "planned",
+          "properties": {
+            "ctr": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "average_view_duration_pct": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "retention_30s": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          }
+        }
+      }
+    }
+  }
+}

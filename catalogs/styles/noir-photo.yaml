@@ -1,0 +1,9 @@
+prompt: vintage black and white photograph, film noir aesthetic, hard directional lighting, deep shadows,
+  high contrast, film grain
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period
+levels:
+  I: dim ambient gloom
+  II: harsh interrogation-lamp contrasts
+  III: pale dawn light breaking the darkness

@@ -1,0 +1,6 @@
+# tense — the pressure bed: its tension comes from a dark colour and sustained
+# medium activity, not from speed — a slow, dark bed is more suspenseful than a
+# fast bright one. The example channel seeds `calm` and escalates to this.
+energy: medium
+valence: dark
+tempo: slow

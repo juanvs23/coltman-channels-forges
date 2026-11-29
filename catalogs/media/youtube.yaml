@@ -1,0 +1,22 @@
+# YouTube content policy, as a working subset.
+#
+# This is NOT legal advice and NOT the full policy. It is the subset this network
+# checks before spending production on a topic. `status: provisional` until it is
+# revalidated against the platform's published rules; `validated_against` names
+# the source and date when that happens (AGENTS.md rule 15).
+#
+# Effects are closed: `forbidden` or `allowed`. A content flag with no rule fails
+# closed — the network never assumes a platform permits what it has not checked.
+medium: youtube
+status: provisional
+validated_against: null
+checked_on: "2026-11-25"
+rules:
+  nudity: forbidden
+  graphic_violence: forbidden
+  sexual_content: forbidden
+  hate_speech: forbidden
+  harassment: forbidden
+  self_harm: forbidden
+  dangerous_acts: forbidden
+  misinformation: forbidden

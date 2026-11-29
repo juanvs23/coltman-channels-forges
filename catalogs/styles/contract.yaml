@@ -1,0 +1,53 @@
+# The styles catalog — HOW the frame looks.
+#
+# A style is a self-contained recipe, not a bag of knobs. The channel NAMES a
+# style (`image.default_style`, `image.styles_available`); this catalog
+# RESOLVES it; the image adapter APPLIES it.
+#
+# What a style is NOT:
+#   - it is not a direction (how the shot is built: subject, action, lighting,
+#     camera, tension) — that is `directions.yml`;
+#   - it is not the channel's content law — that is
+#     `image.representation.directives`, appended by the composer;
+#   - it is not a checkpoint, a sampler or a model fact. Those belong to the
+#     image service, never to a channel.
+#
+# Fields of one style (`styles/<slug>.yaml`):
+#   prompt           REQUIRED. The technique block: pure rendering language.
+#                    Declared FIRST in the composition so it survives truncation
+#                    and sets the rendering language.
+#   anchor           REQUIRED. The era-fidelity tail: closes the composition by
+#                    pinning every element to the era described in the scene.
+#   negative_prompt  REQUIRED, may be "". The style's own vetoes, appended to
+#                    the contract base. A style that adds none declares "" —
+#                    it never omits the field, because a style must not inherit
+#                    in silence a value that lives somewhere else.
+#   levels           OPTIONAL. Per-act nuance (I, II, III), appended INSIDE the
+#                    frame block.
+#   design           OPTIONAL. Declarative levers of the prompt composer:
+#                    `composition` (slots between scene and anchor),
+#                    `negative_extra` (extra vetoes), `palette_variants`
+#                    (each a COMPLETE alternative frame that replaces `prompt`
+#                    when the channel names it in `image.style_palette`).
+#
+# Composition order:
+#   <prompt>. <scene>, <anchor>
+# A technique prompt carries no content: no era names, no "historical", no
+# "NO x" phrase. Content lives in the scene text and the anchor; a veto belongs
+# in `negative_prompt`.
+#
+# To add a style: write `styles/<slug>.yaml` with the four required fields.
+# To retire one: delete its file. One broken style touches only itself.
+# The profile may only name styles that exist here; `tests/test_style_catalog.py`
+# fails when a declared style, palette or the negative base is missing.
+
+contract:
+  # A recipe is not trusted because it exists. `provisional` means: carried as a
+  # candidate recipe, not yet validated against the image engine this project
+  # uses. When every recipe has been validated, set `status: validated` and name
+  # the exact system and version in `validated_against` — a catalog may not claim
+  # validation without naming what validated it.
+  status: provisional
+  validated_against: null
+  # Broadcast to every style. A style may add vetoes; it may never drop these.
+  negative_base: "photograph, 3d render, blurry, deformed hands, extra fingers, watermark, text, oversaturated, blue skin, low quality"

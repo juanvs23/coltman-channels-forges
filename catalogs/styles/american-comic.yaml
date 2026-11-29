@@ -1,0 +1,5 @@
+prompt: comic book illustration style, bold black ink outlines, halftone dot shading, dramatic comic inking,
+  characters in vivid full color, vivid full-color environment, dynamic composition, cinematic composition
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period

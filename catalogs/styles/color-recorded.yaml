@@ -1,0 +1,5 @@
+prompt: hand-colored engraving, fine line work, muted watercolor washes, aged paper, detailed crosshatching,
+  antique print aesthetic
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period

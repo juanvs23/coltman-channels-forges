@@ -1,0 +1,35 @@
+# The directions catalog — HOW a shot is built.
+#
+# A direction is a construction axis, never a look. It names the leaners the
+# image pass builds a shot from — subject, action, lighting, camera, tension —
+# as declarative tokens. It is NOT a style: a style (`styles/<slug>.yaml`) is
+# how the frame LOOKS (a prompt recipe with an anchor and vetoes); a direction
+# is how the shot is BUILT. The two are different axes and never collapse into
+# one key (contract 5, L1). This family therefore carries no prompt recipe: no
+# `prompt`, no `anchor`, no `negative_prompt`. Those belong to styles, and the
+# guard (`tests/test_catalog_families.py`) fails if one appears here.
+#
+# Fields of one direction (`directions/<slug>.yaml`):
+#   subject   REQUIRED. How the subject is framed, as a token (centered, close).
+#   action    REQUIRED. How the subject acts, as a token (natural, restrained).
+#   lighting  REQUIRED. How the shot is lit, as a token (motivated, soft-key).
+#   camera    REQUIRED. How the camera behaves, as a token (steady, drifting).
+#   tension   REQUIRED. The tension the shot carries, as a token (contained,
+#             warm).
+#
+# These are construction leaners, not a rendered recipe: the composer decides
+# the prompt, this catalog decides the bias of the shot. `default` is the
+# measured baseline; more directions arrive with the P4 image reader that names
+# them (the family is not grown on speculation — YAGNI, AGENTS.md rule 1).
+
+contract:
+  # A construction axis is not trusted because it exists. `provisional` until a
+  # real image pass has exercised it; validation is P4 image work, not a claim
+  # this file makes today (AGENTS.md rule 15).
+  status: provisional
+  validated_against: null
+  fields:
+    required: [subject, action, lighting, camera, tension]
+    optional: []
+  # The style-only recipe fields a direction must never carry (contract 5, L1).
+  forbidden_fields: [prompt, anchor, negative_prompt]

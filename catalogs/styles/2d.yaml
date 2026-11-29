@@ -1,0 +1,9 @@
+prompt: 2D flat illustration, clean vector linework, layered flat colors, minimal shading, graphic poster
+  aesthetic, strong silhouette design
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period
+levels:
+  I: soft muted palette, calm establishing tone
+  II: harder edges, cooler desaturated tones, investigative mood
+  III: high-contrast flat shapes, striking focal highlights

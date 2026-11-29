@@ -1,0 +1,10 @@
+# default — the measured baseline every channel starts from: the subject sits
+# centered, the action is the one the scene already carries, the light is
+# motivated by the scene, the camera holds steady and the tension is contained,
+# never performed. This is the only direction the example channel names; it
+# exists so a channel is never left without a resolvable construction axis.
+subject: centered
+action: natural
+lighting: motivated
+camera: steady
+tension: contained

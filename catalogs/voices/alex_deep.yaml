@@ -1,0 +1,6 @@
+# alex_deep — the example channel's narrator: a speaking voice that sits low
+# and close, warm and resonant behind the words. Identity only; how these lines
+# are delivered is `deliveries/documentary`, never a field of this entry.
+language: en
+pitch: low
+timbre: [deep, warm, resonant]

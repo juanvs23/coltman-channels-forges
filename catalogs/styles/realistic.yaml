@@ -1,0 +1,9 @@
+prompt: photorealistic photograph, natural lighting, realistic skin texture, shallow depth of field, 35mm
+  film grain, muted cinematic color grading, documentary realism
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period
+levels:
+  I: soft ambient daylight, calm establishing tones
+  II: cool desaturated palette, low-key lighting, investigative mood
+  III: dramatic single-source lighting, deep contrast for the reveal

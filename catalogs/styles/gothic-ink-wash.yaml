@@ -1,0 +1,23 @@
+prompt: dark fantasy graphic-novel illustration, inked linework over a sepia wash, near-monochrome stone
+  grays and umber tones with deep black voids and a single amber accent, dramatic chiaroscuro, gothic
+  Victorian engraving sensibility
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period
+levels:
+  I: cold dim ambient gloom, dust motes in faint light
+  II: the golden-amber god-ray becomes the only saturated accent, everything else sinks toward umber and
+    near-black
+  III: 'peak chiaroscuro: voids swallow the margins, the lit figure carries the full contrast'
+design:
+  composition: balanced medieval composition, clear subject silhouettes, faces and hands fully visible
+    and unobstructed
+  negative_extra: modern clothing, wristwatch, electric light, automobile, plastic objects, printed modern
+    signage
+  palette_variants:
+    colored:
+      frame: dark fantasy graphic-novel illustration, bold inked linework over rich opaque gouache, every
+        surface painted in saturated color, crimson and forest green and ochre gold and indigo across
+        sky, foliage, garments and stone, vivid pigments, dramatic chiaroscuro, gothic Victorian illustrated
+        sensibility
+      negative_extra: monochrome, greyscale, black and white illustration, blank paper, unpainted canvas

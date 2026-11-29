@@ -1,0 +1,32 @@
+# The deliveries catalog — MANNER: how the lines are said.
+#
+# A delivery is the manner the narrator's voice speaks in, separate from the
+# voice's identity (contract 6). It NEVER invents a character the voice does not
+# have: a delivery stop is INTENSITY, not velocity (contract 6, L1). `mystery`
+# is more intense than `documentary` while being slower — a slower pace can
+# carry a higher intensity, which is why pace and intensity are separate tokens
+# and not one knob. A delivery also never names a voice's own colour; that
+# identity lives in `voices/<slug>.yaml`, and the two families share no field.
+#
+# Fields of one delivery (`deliveries/<slug>.yaml`), each a token from the
+# closed vocabulary below:
+#   intensity REQUIRED. How much pressure the delivery carries, not how fast.
+#   pace      REQUIRED. How quickly the lines move.
+#   weight    REQUIRED. How heavily the words land.
+#
+# Tokens, never numbers: a rate or level without a measurement is a guess with a
+# key (contract 6). Calibration against the voice engine is roadmap P4 (V10);
+# `validated_against` stays null until then (AGENTS.md rule 15).
+
+contract:
+  status: provisional
+  validated_against: null
+  fields:
+    required: [intensity, pace, weight]
+    optional: []
+  # Implements contract 6, L1: `pace` and `intensity` are separate axes so a
+  # slower delivery can be the more intense one.
+  vocabulary:
+    intensity: [low, medium, high]
+    pace: [slow, measured, brisk]
+    weight: [light, sober, heavy]

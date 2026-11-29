@@ -1,0 +1,264 @@
+# =============================================================================
+# profile.guide.yaml — A GUIDE, NOT A CHANNEL
+#
+# THIS FILE IS NOT A CHANNEL AND NEVER RUNS. It is a worked example that shows
+# what a COMPLETE channel profile looks like: every key, every status tag, every
+# catalog family a profile may name. Its values (a history channel, the voice
+# alex_deep, the documentary delivery, the sepia-recorded look) are ILLUSTRATIVE
+# — they demonstrate the shape, they are not this network's house style, and no
+# run ever reads them.
+#
+# A channel is a DIRECTORY with a profile inside it (contract 1, L1: "a channel
+# exists when its directory and profile exist"). This file is a FILE at the root
+# of `channels/`, which is why it is called a guide and not a channel. The
+# repository's channels live in `channels/<id>/profile.yaml`.
+#
+# ── HOW TO USE THIS GUIDE ───────────────────────────────────────────────────
+#   1. `mkdir channels/<id>` — lowercase, kebab-case, equal to `profile.id`.
+#   2. Copy this file in as `channels/<id>/profile.yaml`; set `id` to the
+#      directory name.
+#   3. Replace every value with the new channel's own taste, written in the
+#      language declared by `language:` — including this header, which should
+#      describe the channel it now belongs to.
+#   4. Validate: `uv run python -m network.tools.validate_profile <path>`.
+#   5. Every catalog NAME must resolve; a name that does not is a stage failure,
+#      never a silent default.
+#
+# ── CHANGE THE VALUES. NEVER THE KEY STRUCTURE. ────────────────────────────
+#   An unknown key is rejected: it would claim a reader it does not have.
+#
+# ── STATUS LEGEND ──────────────────────────────────────────────────────────
+#   [wired]    a reader consumes it today. This is a CLAIM, and a test proves it
+#              (tests/test_profile_readers.py).
+#   [planned]  declared, read in a later roadmap phase (docs/roadmap.md).
+#   [retired]  declared on purpose, NEVER read; visible so intent is not lost.
+#   A key with no tag is treated as [planned]. Only [wired] is a claim.
+#   Never invent a status: a key that claims a reader it does not have is a
+#   violation, not a feature (contract 1, L2).
+#
+# ── LANGUAGE ───────────────────────────────────────────────────────────────
+#   `language:` declares the channel's language. Every value annotated
+#   `# language: channel` is written in that language. Values without the
+#   annotation are slugs, catalog names or numbers and stay language-neutral.
+#
+# ── THE CHAIN ──────────────────────────────────────────────────────────────
+#   The channel NAMES. The catalog RESOLVES. The adapter APPLIES.
+#   Each level ignores the one below it.
+#
+# ── THE SATURATION TEST ────────────────────────────────────────────────────
+#   To declare a channel, how many files must I read? If more than this one, a
+#   key is leaking a level below. A level-2 key is a violation.
+#
+# ── THE SCOPE RULE ─────────────────────────────────────────────────────────
+#   NARRATION keys govern what the voice says. IMAGE keys govern what the frame
+#   shows. AUDIO keys govern the mix. PUBLICATION keys govern the schedule.
+#   They are different laws for the SAME channel and must not contradict each
+#   other silently.
+# =============================================================================
+
+profile_version: 4                    # [wired]  contract 1
+
+# -----------------------------------------------------------------------------
+# IDENTITY — literal; no catalog. `id` equals the directory name (kebab-case).
+# -----------------------------------------------------------------------------
+id: example                           # [wired]
+name: "Example Channel"               # [wired]  language: channel
+domain: history                       # [planned]
+focus: documentary                    # [planned]
+
+# -----------------------------------------------------------------------------
+# LANGUAGE — a definition, not a knob. One channel speaks ONE language:
+# one voice, one craft, one SEO voice. Two languages = two channels.
+# -----------------------------------------------------------------------------
+language: en                          # [wired]  ISO 639-1
+
+# -----------------------------------------------------------------------------
+# CONTRACT 2 — STRUCTURE AND NARRATIVE CRAFT
+# Why:        the channel declares a SHAPE — how the story is built — never a
+#             number of minutes.
+# Philosophy: a video's duration is an OUTCOME, measured after production and
+#             recorded as an event (contract 12). Declaring minutes here would
+#             turn a measurement into an input and cap every story at a number
+#             nobody can know before the material exists.
+# -----------------------------------------------------------------------------
+structure:
+  kind: actos                         # [planned] a name from the structures catalog
+  template: narrative-history         # [planned] a name from the structures catalog
+  formats: ["16:9"]                   # [planned]
+
+# -----------------------------------------------------------------------------
+# CONTRACT 11 — RESEARCH
+# Why:        a historical channel and a fiction channel owe different rigor.
+# Philosophy: claims travel with their locator. Verification is a discipline,
+#             not a blocking gate: the agent omits, declares a gap, or fails.
+# -----------------------------------------------------------------------------
+research:
+  profile: historical-documentary     # [planned] a name from profiles/research/
+  # question_template: "..."          # [planned] language: channel
+
+# -----------------------------------------------------------------------------
+# CONTRACT 2 — NARRATIVE CRAFT
+# Why:        this is where a channel sounds like itself — as data, not a prompt.
+# Philosophy: the narration gives the listener instructions to build the scene;
+#             it never delivers the scene already assembled. A quiet stretch is
+#             retained only by a GAP: they want something, you promise to give it
+#             back, you do not give it yet.
+# -----------------------------------------------------------------------------
+narrative:
+  register: documentary               # [wired]  a slug, never prose
+  tone: "Measured, sober, close to the ear. Never hurried."   # [planned] language: channel
+  arc:                                # [wired] language: channel — per-act mandate
+    prologue: "Open on the question, in media res."
+    act1: "Set the world; the story moves forward in time."
+    act2: "Deepen the pressure without repeating act 1."
+    act3: "Pay the promise; never re-analyse the previous act."
+    epilogue: "Resolve, then hand off the invitation."
+  hooks_min: 3                        # [planned] the channel's floor of strong hooks
+  moods: [calm, tense]                # [wired]  first mood seeds the bed (catalog: P1)
+  # cast: [5, 24, 34, 24, 13]         # [retired] fixed act percentages are the
+                                      # metronome anti-pattern. Kept visible so
+                                      # the intent is not lost; never read.
+
+# -----------------------------------------------------------------------------
+# CONTRACT 6 — VOICE IDENTITY AND DELIVERY
+# Why:        the voice is the channel's most recognizable asset.
+# Philosophy: identity (WHO speaks) and delivery (HOW) are separate contracts.
+#             A stop is intensity, not velocity: `mystery` is more intense than
+#             `documentary` while being slower. A stop never invents a character
+#             the asset does not have.
+# -----------------------------------------------------------------------------
+narrator:
+  voice: alex_deep                    # [wired]  read into the manifest; catalog P1
+  delivery: documentary               # [wired]  read into the manifest; catalog P1
+  instruct: >-                        # language: channel
+    Calm weight. Lower and closer to the mic before each revelation. Contain the
+    tension; never inform, never hurry.
+
+# -----------------------------------------------------------------------------
+# CONTRACT 3 — RETENTION
+# Why:        the audience decides early; the channel declares its own tolerance
+#             instead of inheriting a generic one.
+# Philosophy: retention is judged on BEATS and measured on the retention curve,
+#             never on a stopwatch before the video exists.
+# -----------------------------------------------------------------------------
+retention:
+  open_loops_min: 2                   # [planned] loops tracked, not forgotten
+  max_revisions: 3                    # [wired]  POLICY: how many revision
+                                      # passes this channel tolerates. Never a
+                                      # forecast of how many the script needs.
+
+# -----------------------------------------------------------------------------
+# CONTRACT 5 — IMAGE
+# Why:        the look is part of the promise.
+# Philosophy: direction decides HOW the shot is built; style decides how the
+#             FRAME looks. They are different axes and never collapse into one
+#             key. Every name resolves in the styles catalog.
+# -----------------------------------------------------------------------------
+image:
+  direction: default                  # [wired]  read into the manifest; catalog P1
+  default_style: sepia-recorded       # [wired]  read into the manifest
+  styles_available: [sepia-recorded, noir-photo, charcoal]
+                                      # [planned] roster the visual pass may draw from
+  style_palette: default              # [wired]  read into the manifest
+  representation:
+    directives:                       # [planned] language: channel — image content law
+      - "Represent violence implicitly and stylized, never graphically."
+      - "No invented faces for documented people; use trace and silhouette."
+
+# -----------------------------------------------------------------------------
+# CONTRACT 6 — AUDIO MIX
+# Why:        the voice must be audible without the music disappearing; the mix
+#             is calibrated per channel, not guessed per video.
+# Philosophy: music and SFX sit UNDER the narration by construction (ducking),
+#             not by luck.
+# -----------------------------------------------------------------------------
+audio:
+  # music_volume: 0.24                # [retired] a fixed multiplier cannot place
+                                      # a bed over a measured library spread.
+  sfx_volume: 0.5                     # [planned]
+  output_gain_db: 0.0                 # [planned] 0.0 = identity
+  ducking:                            # [wired]  read into the manifest
+    threshold: 0.05                   # 0.001-0.5
+    ratio: 4.0                        # 1-10
+    attack: 20                        # 1-1000 ms
+    release: 400                      # 1-5000 ms
+
+# -----------------------------------------------------------------------------
+# CONTRACT 4 — SEO
+# Why:        discovery is a channel decision; the network must not spread one
+#             channel's keywords across another.
+# Philosophy: one owner per rule. The profile owns the vocabulary and the bounds.
+# -----------------------------------------------------------------------------
+seo:
+  intents: [documentary, educational] # [planned] closed list (schema enum)
+  keyword_lexicon: ["forgotten history", "unsolved past", "archive evidence"]
+                                      # language: channel
+  description_contrast: "The record says one thing; the silence says another."
+                                      # language: channel
+  hashtags: ["#history", "#documentary"]   # language: channel
+  max_hashtags: 3                     # [wired]
+  cta_style: "Invite the viewer to the next episode; never demand."  # [planned]
+                                      # language: channel
+  brand_limits: >-                    # [planned] language: channel — narration content law
+    Documented violence may be described faithfully. No gratuitous gore, no
+    sadistic detail without a documented basis. The image has its own law
+    under image.representation.
+
+# -----------------------------------------------------------------------------
+# CONTRACT 8 — PUBLICATION
+# Why:        publishing is a human decision; the schedule only proposes WHEN.
+# Philosophy: the network ALWAYS delivers private. The schedule is a proposal;
+#             a public push is a human decision.
+# -----------------------------------------------------------------------------
+publication:
+  default_destination: youtube-main   # [wired]  must be one of the ids below
+  destinations:                       # [wired]  a channel may publish to several
+    - id: youtube-main                #            media; one run targets ONE.
+      medium: youtube                 # resolves in assets/catalogs/media/<medium>.yaml
+      category: education
+      video_language: en              # language: channel (declared to the platform)
+      made_for_kids: false
+      paid_promotion: false
+      uses_ai: true
+      default_visibility: private
+  schedule:                           # [planned]
+    slots: ["18:00", "21:30"]         # candidate times, HH:MM
+    timezone: "America/Bogota"        # IANA zone
+    review_buffer_hours: 24           # never schedule before now + buffer
+    days: [mon, wed, fri]
+
+# -----------------------------------------------------------------------------
+# CONTRACT 9 — ANALYTICS FEEDBACK
+# Why:        the next episode is informed by the last one's measurement.
+# -----------------------------------------------------------------------------
+analytics:
+  targets:                            # [planned]
+    ctr: 0.05
+    average_view_duration_pct: 0.45
+    retention_30s: 0.60
+
+# =============================================================================
+# REFERENCE CATALOGS — where every NAME above resolves.
+# A name that does not resolve fails at validation, not at render time.
+# This table is the SINGLE statement of the layout. docs/contracts.md points
+# here instead of restating the paths (two lists of one rule is the defect the
+# first corollary names, and this repository shipped two that disagreed on shape
+# and on extension spelling until 2026-11-28).
+#
+# Every family is a DIRECTORY of one file per entry plus a `contract.yaml` that
+# owns its status, its required fields and its closed vocabularies. A family
+# that does not exist yet is *not deployed*: it contradicts nothing, so its
+# names resolve until the family ships and then denies them.
+# =============================================================================
+# src/network/assets/catalogs/media/<medium>.yaml  → publication.destinations[].medium
+# src/network/assets/catalogs/styles/<slug>.yaml   → image.default_style,
+#                                                    image.styles_available,
+#                                                    image.style_palette
+# src/network/assets/catalogs/voices/<slug>.yaml    → narrator.voice
+# src/network/assets/catalogs/deliveries/<slug>.yaml→ narrator.delivery
+# src/network/assets/catalogs/directions/<slug>.yaml→ image.direction
+# src/network/assets/catalogs/structures/<slug>.yaml→ structure.kind, structure.template
+# src/network/assets/catalogs/music/<slug>.yaml     → narrative.moods
+# src/network/assets/catalogs/transitions/<slug>.yaml → contract 7 (montage); no
+#                                                    profile key names it yet
+# src/network/assets/catalogs/research/<name>.yaml  → research.profile  [not deployed]

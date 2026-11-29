@@ -1,0 +1,111 @@
+# AGENTS — channel-studio
+
+Instructions for any agent working in this project. This file is loaded
+automatically when the working directory is here, and nowhere else. That scope
+is deliberate and is the first law.
+
+## 0. The one law
+
+**Nothing is loaded until it is asked for.**
+
+The catalogs and the crafts are this project's asset, and they are also the
+thing that must never sit in a driver's context unasked. So:
+
+- A catalog is not read at session start.
+- A catalog is not read to orient, to plan, or because a channel mentions it.
+- A craft is not read to "see how the others do it".
+- Reading a file nobody asked for is a defect here, not initiative.
+
+The only way in is the door:
+
+```
+python3 tools/load.py <kind> <name>
+```
+
+`oficio` · `style` · `voice` · `delivery` · `direction` · `structure` ·
+`music` · `transition` · `media` · `channel`
+
+One call, one file, or a refusal. There is no second door, no glob, no
+"let me look at the folder". If the door refuses, the name is wrong: fix the
+name, do not go around.
+
+## 1. Why the door and not a skill
+
+**The crafts are files. They are never installed.**
+
+A skill installed into `~/.claude/skills` or `~/.agents/skills` enters the
+list every session carries, in every project — a plugin, a website, a
+migration. That is the failure this project exists to avoid. A file behind the
+door is available here and invisible everywhere else.
+
+`tests/` may check that a craft is a *valid* Agent Skill —frontmatter,
+headings, guard— the way the project this data came from does. Validating the
+format is not publishing it. **Validate, never install.**
+
+## 2. The routing table
+
+Five rows. This table is the whole of what an agent holds before it is asked
+for something.
+
+| The operator asks for | Read, through the door |
+| --- | --- |
+| the script | `oficio storytelling` |
+| judging it | `oficio retention` |
+| producing it | `oficio production` |
+| discovering it | `oficio seo` |
+| the feedback | `oficio analyst` |
+| publishing it | `oficio upload` |
+
+Everything else resolves through `tools/brief.py`, which is code. It reads the
+catalogs so the agent does not have to.
+
+## 3. Rules travel, prompts stay
+
+A catalog field is either a RULE or a PROMPT, and the difference is kind, not
+length.
+
+- **RULE** — a short vocabulary another actor must honour: `pace: measured`,
+  `lighting: chiaroscuro`, `anchor: every garment belongs to the era`. It
+  travels into a brief.
+- **PROMPT** — prose written for a model: a style's `prompt`, its `levels`,
+  its `palette_variants`. It stays in the catalog, because the actor that
+  consumes it is code —the image adapter, not the driver.
+
+So a brief names the style and quotes its anchor, and never its prompt. A brief
+names the voice and carries the channel's `instruct` —that *is* a channel
+decision— and never the recipe that renders it.
+
+## 4. The tools are sockets, the data is the asset
+
+Image generation, music, narration and rendering are **replaceable**. Today
+they are `coltman-images-service`, `ACE-Step`, `voice-forge` and `HyperFrames`
+; tomorrow they may be something else. `workers/` documents how each is called
+and nothing more.
+
+Nothing under `catalogs/` or `agents/` may name a tool, a model, an endpoint
+or a version. A catalog that spells a mechanism has taken a level below its
+own, and the manifest loader refuses it.
+
+## 5. The channel is data
+
+One directory, one file: `channels/<id>/profile.yaml`. The template
+`channels/profile.guide.yaml` is the only surface a new channel ever sees. If
+creating a channel needs a developer, this project is wrong.
+
+```
+python3 tools/validate.py <id>     # every NAME resolves
+python3 tools/brief.py <id>        # the plan an agent can hold
+```
+
+## 6. Provenance is not optional
+
+`PROVENANCE.md` records where every catalog came from and when. Data copied
+from a system that is still moving is a snapshot with a date, not a link. If
+a catalog's origin is unknown, it is not trusted.
+
+## 7. What this project is not
+
+It is not a pipeline, not a renderer, not an orchestrator and not a model
+host. It never calls a model. It resolves channels into briefs and serves the
+crafts on request. The driver decides; the code materialises; the catalogs
+carry the taste.

@@ -1,0 +1,8 @@
+prompt: posterized two-tone shading, hard-edged cast shadows with razor-sharp borders, flat color planes
+  and abrupt light-to-dark transitions, cel-shaded graphic-novel technique, extreme value contrast, deep
+  solid black shadow masses, expressionist lighting, oppressive atmosphere
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period
+levels:
+  III: extreme contrast, near-abstract silhouettes

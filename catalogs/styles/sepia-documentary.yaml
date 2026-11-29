@@ -1,0 +1,4 @@
+prompt: archival sepia documentary photograph, slight vignette, faded edges, aged record aesthetic
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period

@@ -1,0 +1,9 @@
+prompt: cartoon illustration, bold clean outlines, flat cel shading, vivid saturated colors, exaggerated
+  expressive features, stylized graphic composition
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period
+levels:
+  I: bright warm palette, welcoming introduction
+  II: sharper contrast, cooler tones, rising tension
+  III: dramatic color blocking, bold highlights for the reveal

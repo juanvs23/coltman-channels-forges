@@ -1,0 +1,42 @@
+# The structures catalog — named structural spines.
+#
+# A structure declares a SHAPE: the ordered segment skeleton a story is built
+# from and the scene-function set the spine exercises. The channel NAMES a kind
+# and a template (`structure.kind`, `structure.template`); this catalog RESOLVES
+# them; the storytelling agent builds the script to the shape. Both keys resolve
+# here, because kind (the structural family) and template (the narrative
+# pattern) are two names for the same question: which spine.
+#
+# What a structure is NOT:
+#   - it is not the narration. The channel writes the per-segment mandate in
+#     `narrative.arc` (its own law); this entry names only the segment slots.
+#   - it is not a beat sheet. Beats are craft and belong to the agent's
+#     SKILL.md, never to declarative data.
+#   - it is not a length. Act percentages are the metronome anti-pattern the
+#     profile retired (`narrative.cast`), so a spine carries no percentages and
+#     no minutes (contract 2 L6, contract 12 L2).
+#
+# Fields of one spine (`structures/<slug>.yaml`):
+#   segments        REQUIRED. The ordered structural slots the spine defines
+#                   (prologue, acts, epilogue). Slot names, never content.
+#   scene_functions REQUIRED. The scene functions this spine draws on, each a
+#                   member of the closed set the `vocabulary` list below owns
+#                   (contract 2, L2). The spine selects from that set; it never
+#                   invents a new function.
+#
+# To add a spine: write `structures/<slug>.yaml` with both required fields.
+
+contract:
+  # A recipe is not trusted because it exists. `provisional` means: carried as a
+  # candidate shape, not yet exercised by a real storytelling pass. Validation
+  # arrives with the P2 storytelling agent's guard, not with this data file;
+  # until then `validated_against` stays null (AGENTS.md rule 15).
+  status: provisional
+  validated_against: null
+  fields:
+    required: [segments, scene_functions]
+    optional: []
+  # The closed vocabulary of scene functions (contract 2, L2). Single owner:
+  # no spine and no document restates this as a second list.
+  vocabulary:
+    scene_functions: [hook, context, escalation, reveal, turn, closure, cta]

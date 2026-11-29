@@ -1,0 +1,33 @@
+# The transitions catalog — how one shot hands off to the next.
+#
+# A transition is a named cut the assembly stage applies between shots. No
+# profile key reads this family yet: contract 7 names it `[planned: P1]`, and
+# the montage reader that consumes a named transition is P4. It ships now as a
+# small, honest set so the resolver answers a transition name when that reader
+# arrives, and it is not grown on speculation (YAGNI, AGENTS.md rule 1).
+#
+# What a transition is NOT:
+#   - it introduces no new content. Montage unifies what image and audio already
+#     delivered (contract 7, L1); a transition carries no scene, no text.
+#   - it carries no duration. The length of a cut is MEASURED at assembly, never
+#     declared as an input (contract 7, L3 and contract 12, L2);
+#     `forbidden_fields` names `duration` so no entry may reintroduce it.
+#   - its reproducibility is not this catalog's claim. A cut is reproducible
+#     from the manifest (contract 7, L4); that is the P4 montage guard's proof.
+#
+# Fields of one transition (`transitions/<slug>.yaml`):
+#   kind    REQUIRED. A token from the closed vocabulary below.
+#   easing  OPTIONAL. A declarative easing token when the kind has one.
+
+contract:
+  status: provisional
+  validated_against: null
+  fields:
+    required: [kind]
+    optional: [easing]
+  # Contract 12, L2: a duration is measured, never an input. A transition may be
+  # shaped but never timed here.
+  forbidden_fields: [duration]
+  # The closed vocabulary of transition kinds.
+  vocabulary:
+    kind: [cut, dissolve, fade, wipe]

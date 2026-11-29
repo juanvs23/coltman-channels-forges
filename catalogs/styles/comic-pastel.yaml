@@ -1,0 +1,9 @@
+prompt: comic book illustration, black ink linework, flat cel shading, halftone texture; soft pastel palette,
+  muted low-saturation tones, warm neutral light, easy on the eye
+negative_prompt: detached weapon, floating prop, empty hand, malformed hand, extra limbs
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period
+levels:
+  I: lightest pastel range, airy and open
+  II: deeper pastel shadows, one cooler accent
+  III: pastel floor, one deeper accent for the reveal

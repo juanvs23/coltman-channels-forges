@@ -1,0 +1,48 @@
+# Provenance
+
+Every catalog and craft in this project is a copy, not a link. This file
+records where each came from and on what date, so a snapshot is never mistaken
+for a live dependency.
+
+## Source
+
+| What | From | When |
+| --- | --- | --- |
+| `catalogs/styles/` (17) | `agentic-manages-network-channels/src/network/assets/catalogs/styles/` | 2026-11-29 |
+| `catalogs/voices/` (4) | same, `…/catalogs/voices/` | 2026-11-29 |
+| `catalogs/deliveries/` (4) | same, `…/catalogs/deliveries/` | 2026-11-29 |
+| `catalogs/directions/` (4) | same, `…/catalogs/directions/` | 2026-11-29 |
+| `catalogs/structures/` (3) | same, `…/catalogs/structures/` | 2026-11-29 |
+| `catalogs/music/` (4) | same, `…/catalogs/music/` | 2026-11-29 |
+| `catalogs/media/` (1) | same, `…/catalogs/media/` | 2026-11-29 |
+| `catalods/transitions/` (4) | same, `…/catalogs/transitions/` | 2026-11-29 |
+| `agents/*/SKILL.md` (5) | `…/src/network/application/agents/` | 2026-11-29 |
+| `schemas/profile.schema.json` | `…/src/network/domain/schemas/` | 2026-11-29 |
+| `channels/pasado-oscuro/` | `…/channels/pasado-oscuro/` | 2026-11-29 |
+| `docs-contracts.md` | `…/docs/contracts.md` | 2026-11-29 |
+
+## What was deliberately NOT copied
+
+The truth regimes and the narrative registers —five of each— lived only in the
+**archived** project (`agentic-manages-network-channels-old`), which declares
+in `docs/lessons-from-the-previous-system.md`:
+
+> *"The previous code base is evidence of how this product fails, not a model
+> of how it should work. Nothing from it is copied, imported or cited as
+> justification."*
+
+The live project dropped them: `narrative.register` is now a slug consumed by
+code, not a catalog. This project follows the live shape.
+
+## Why a snapshot and not a link
+
+The source is being rewritten —`network/` became `src/network/` and the
+catalogs were renamed (`delivery_levels.yml` → `deliveries/`) while this
+project was being built. A link into a moving codebase is debt; a dated copy is
+recoverable. To refresh, re-copy and update the date in the table above.
+
+## What is not here yet
+
+`catalogs/research/` — the truth regimes. The channel `pasado-oscuro` names
+`historica-dramatizada` and no catalog answers it, so `validate` reports it
+unresolved. That is honest: a name with no catalog is a gap, not a default.

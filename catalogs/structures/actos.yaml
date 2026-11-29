@@ -1,0 +1,7 @@
+# actos — the framed-act spine: a prologue, a body of acts and an epilogue.
+# The channel's own `narrative.arc` writes what each segment does; the spine
+# only names the slots. `acts` is a repeating group, so no act count is fixed
+# here — the number of acts is the channel's, never a percentage the catalog
+# would hard-code (the metronome the profile retired).
+segments: [prologue, acts, epilogue]
+scene_functions: [hook, context, escalation, reveal, turn, closure, cta]

@@ -1,0 +1,6 @@
+# The bed under a scene that has already gone wrong: low energy, dark valence,
+# slow tempo. Distinct from `tense` (medium/dark/slow, which anticipates) by
+# energy alone — this one accompanies instead of warning.
+energy: low
+valence: dark
+tempo: slow

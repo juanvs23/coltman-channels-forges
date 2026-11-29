@@ -1,0 +1,199 @@
+# =============================================================================
+# pasado-oscuro/profile.yaml — divulgación histórica contada como drama
+#
+# Copy of channels/profile.guide.yaml with every VALUE replaced. The key
+# structure is untouched, no Python changed, and the channel exists because
+# this file does (contract 1, L1).
+#
+# WHAT THIS CHANNEL IS: historical dissemination built on historical drama and
+# dramatization. It recounts what the record says, but it tells it the way a
+# story is told — declared pressure, scenes that carry the moment, a voice that
+# commits to it. It is NOT an academic history channel: it never lectures, never
+# enumerates dates for their own sake, and never mistakes sobriety for rigor.
+# Rigor is a discipline (every claim travels with its locator, contract 11),
+# not a register.
+#
+# Every prose value is written in the channel's declared language, `es`, in
+# neutral professional Spanish: the values are the channel's taste, never the
+# repository's (AGENTS.md rule 13).
+# =============================================================================
+
+profile_version: 4                    # [wired]  contract 1
+
+# -----------------------------------------------------------------------------
+# IDENTITY
+# -----------------------------------------------------------------------------
+id: pasado-oscuro                    # [wired]  equals the directory name
+name: "Pasado Oscuro"                 # [wired]  language: channel
+domain: history                       # [planned]
+focus: dramatization                  # [planned]
+
+# -----------------------------------------------------------------------------
+# LANGUAGE — one channel speaks one language: this one speaks Spanish.
+# -----------------------------------------------------------------------------
+language: es                          # [wired]  ISO 639-1
+
+# -----------------------------------------------------------------------------
+# CONTRACT 2 — STRUCTURE AND NARRATIVE CRAFT
+# Why:        the channel declares a SHAPE — how the story is built — never a
+#             number of minutes.
+# Philosophy: duration is an outcome measured after production (contract 12).
+#             Declaring minutes here would cap every story at a number nobody
+#             can know before the material exists.
+# -----------------------------------------------------------------------------
+structure:
+  kind: actos                         # [planned] a name from the structures catalog
+  template: narrative-history         # [planned] a name from the structures catalog
+  formats: ["16:9"]                   # [planned]
+
+# -----------------------------------------------------------------------------
+# CONTRACT 11 — RESEARCH
+# Why:        dramatizing the past raises the cost of getting it wrong.
+# Philosophy: claims travel with their locator. Verification is a discipline,
+#             not a blocking gate: the agent omits, declares a gap, or fails.
+#             Drama is a register, never a licence to invent.
+# -----------------------------------------------------------------------------
+research:
+  profile: historica-dramatizada     # [planned] a name from profiles/research/
+  # question_template: "..."          # [planned] language: channel
+
+# -----------------------------------------------------------------------------
+# CONTRACT 2 — NARRATIVE CRAFT
+# Why:        this is where the channel sounds like itself — as data, not a
+#             prompt.
+# Philosophy: the narration gives the listener instructions to build the scene;
+#             it never delivers the scene already assembled. A quiet stretch is
+#             retained only by a GAP: they want something, you promise to give
+#             it back, you do not give it yet.
+# -----------------------------------------------------------------------------
+narrative:
+  register: dramatic                  # [wired]  a slug, never prose
+  tone: "Cálido, contenido, con peso. La historia se cuenta, no se enumera."   # [planned] language: channel
+  arc:                                # [wired]  language: channel — per-act mandate
+    prologue: "Abre en la escena, no en la fecha: el oyente entra cuando algo ya está ocurriendo."
+    act1: "Planta el mundo y la grieta que lo va a romper; el tiempo avanza."
+    act2: "Sube la presión sin repetir el acto 1: cada escena cuesta más que la anterior."
+    act3: "Paga la promesa; nunca reanalices el acto anterior."
+    epilogue: "Cierra, y deja la invitación para la siguiente historia."
+  hooks_min: 3                        # [planned] the channel's floor of strong hooks
+  moods: [tense, somber]              # [wired]  first mood seeds the bed (catalog: P1)
+
+# -----------------------------------------------------------------------------
+# CONTRACT 6 — VOICE IDENTITY AND DELIVERY
+# Why:        the voice is the channel's most recognizable asset.
+# Philosophy: identity (WHO speaks) and delivery (HOW) are separate contracts.
+#             A stop is intensity, not velocity. Declaring the moment out loud
+#             is dramatization; withholding it is suspense. This channel does
+#             both, in that order.
+# -----------------------------------------------------------------------------
+narrator:
+  voice: lucia_grave                  # [wired]  read into the manifest; catalog P1
+  delivery: dramatic                  # [wired]  read into the manifest; catalog P1
+  instruct: >-                        # language: channel
+    Peso grave y cercano al micrófono. Baja antes de cada revelación y deja que
+    el silencio la sostenga. Declara el momento; nunca lo comentes, nunca lo
+    apures.
+
+# -----------------------------------------------------------------------------
+# CONTRACT 3 — RETENTION
+# Why:        the audience decides early; the channel declares its own tolerance
+#             instead of inheriting a generic one.
+# Philosophy: retention is judged on BEATS and measured on the retention curve,
+#             never on a stopwatch before the video exists.
+# -----------------------------------------------------------------------------
+retention:
+  open_loops_min: 2                   # [planned] loops tracked, not forgotten
+  max_revisions: 2                    # [wired]  POLICY: how many revision
+                                      # passes this channel tolerates. Drama
+                                      # decays faster than reportage under
+                                      # rewriting, so this channel tolerates
+                                      # one fewer than the example.
+
+# -----------------------------------------------------------------------------
+# CONTRACT 5 — IMAGE
+# Why:        the look is part of the promise.
+# Philosophy: direction decides HOW the shot is built; style decides how the
+#             FRAME looks. They are different axes and never collapse into one
+#             key. The dark look is the channel's signature, not a filter.
+# -----------------------------------------------------------------------------
+image:
+  direction: dramatic                 # [wired]  read into the manifest; catalog P1
+  default_style: gothic-ink-wash      # [wired]  read into the manifest
+  styles_available: [gothic-ink-wash, dark-fantasy-animated, noir-photo]
+                                      # [planned] roster the visual pass may draw from
+  style_palette: default              # [wired]  read into the manifest
+  representation:
+    directives:                       # [planned] language: channel — image content law
+      - "Representa la violencia de forma implícita y estilizada, nunca gráfica."
+      - "Ningún rostro inventado para personas documentadas: silueta y rastro."
+
+# -----------------------------------------------------------------------------
+# CONTRACT 6 — AUDIO MIX
+# Why:        the voice must be audible without the music disappearing; the mix
+#             is calibrated per channel, not guessed per video.
+# Philosophy: music and SFX sit UNDER the narration by construction (ducking),
+#             not by luck. A drama channel releases slower: the moment outlasts
+#             the line that produced it.
+# -----------------------------------------------------------------------------
+audio:
+  sfx_volume: 0.4                     # [planned]
+  output_gain_db: 0.0                 # [planned] 0.0 = identity
+  ducking:                            # [wired]  read into the manifest
+    threshold: 0.05
+    ratio: 5.0
+    attack: 15                        # 1-1000 ms
+    release: 600                      # 1-5000 ms
+
+# -----------------------------------------------------------------------------
+# CONTRACT 4 — SEO
+# Why:        discovery is a channel decision; the network must not spread one
+#             channel's keywords across another.
+# Philosophy: one owner per rule. The profile owns the vocabulary and the bounds.
+#             A title may promise drama; it may never promise a fact the story
+#             does not carry.
+# -----------------------------------------------------------------------------
+seo:
+  intents: [storytelling, mystery]    # [planned] closed list (schema enum)
+  keyword_lexicon: ["historia contada", "drama historico", "personajes reales", "hechos oscuros"]
+                                      # language: channel
+  description_contrast: "El registro dice una cosa; el silencio dice otra."   # language: channel
+  hashtags: ["#historia", "#drama"]   # language: channel
+  max_hashtags: 2                     # [wired]
+  cta_style: "Invita a la siguiente historia; nunca exijas."   # [planned] language: channel
+  brand_limits: >-                    # [planned] language: channel — narration content law
+    La violencia documentada puede narrarse con fidelidad. Sin morbo, sin
+    detalle sádico sin base documentada, y sin dramatizar un hecho que el
+    registro no sostiene: el drama es registro, no licencia.
+
+# -----------------------------------------------------------------------------
+# CONTRACT 8 — PUBLICATION
+# Why:        publishing is a human decision; the schedule only proposes WHEN.
+# Philosophy: the network ALWAYS delivers private. The schedule is a proposal;
+#             a public push is a human decision.
+# -----------------------------------------------------------------------------
+publication:
+  default_destination: youtube-main   # [wired]  must be one of the ids below
+  destinations:                       # [wired]  a channel may publish to several
+    - id: youtube-main                #            media; one run targets ONE.
+      medium: youtube                 # resolves in assets/catalogs/media/<medium>.yaml
+      category: education
+      video_language: es              # language: channel (declared to the platform)
+      made_for_kids: false
+      paid_promotion: false
+      uses_ai: true
+      default_visibility: private
+  schedule:                           # [planned]
+    slots: ["19:00", "21:00"]         # candidate times, HH:MM
+    timezone: "America/Bogota"        # IANA zone
+    review_buffer_hours: 24           # never schedule before now + buffer
+    days: [fri, sun]
+
+# -----------------------------------------------------------------------------
+# CONTRACT 9 — ANALYTICS FEEDBACK
+# Why:        the next episode is informed by the last one's measurement.
+# -----------------------------------------------------------------------------
+analytics:
+  targets:                            # [planned]
+    ctr: 0.05
+    average_view_duration_pct: 0.45
+    retention_30s: 0.60

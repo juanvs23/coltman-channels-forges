@@ -1,0 +1,8 @@
+prompt: dark fantasy 2D animated series illustration, painterly cel-shading with bold angular ink outlines
+  and visible brush strokes, gritty weathered characters with expressive faces and deep scars, desaturated
+  cold palette of slate blue and teal with warm orange rim lighting, overwhelming hard black shadows dominating
+  the composition, extreme chiaroscuro with stark value separation, ink-black negative space swallowing
+  the frame edges, moody atmosphere, cinematic wide framing, hand-painted animation still
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period

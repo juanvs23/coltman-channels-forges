@@ -1,0 +1,30 @@
+# The music catalog — narrative moods for the bed.
+#
+# A mood names the emotional register the music bed plays under a passage. The
+# channel names moods in `narrative.moods`; the first seeds the opening bed. The
+# bed sits under the voice by construction (ducking), and music and SFX never
+# determine the narrator's timbre (contract 6, L2 and L3): a mood describes the
+# bed, never the voice.
+#
+# Fields of one mood (`music/<slug>.yaml`), each a token from the closed
+# vocabulary below:
+#   energy  REQUIRED. How much activity the bed carries.
+#   valence REQUIRED. How dark or bright the bed sounds.
+#   tempo   REQUIRED. How slow or fast the bed moves (a token, not a BPM).
+#
+# Tokens, never numbers: a BPM, a key or a level without a measurement against
+# the real library is a guess with a key (contract 6). The moods are provisional
+# until measured against the music library this project actually uses, roadmap
+# P4 (V10); `validated_against` stays null until then (AGENTS.md rule 15).
+
+contract:
+  status: provisional
+  validated_against: null
+  fields:
+    required: [energy, valence, tempo]
+    optional: []
+  # The closed vocabulary of the three bed axes.
+  vocabulary:
+    energy: [low, medium, high]
+    valence: [dark, neutral, bright]
+    tempo: [slow, medium, fast]

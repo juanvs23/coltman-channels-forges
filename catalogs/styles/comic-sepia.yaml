@@ -1,0 +1,7 @@
+prompt: comic book illustration style, bold black ink outlines, halftone dot shading, dramatic comic inking,
+  characters in full color with natural warm skin tones and realistic facial colors, period-accurate warm
+  colored garments, sepia-toned background and environment, aged paper texture, muted warm brown environment
+  colors, harmonious warm palette throughout
+negative_prompt: ''
+anchor: every garment, building, tool and prop in this scene belongs exactly to the era described in the
+  scene; all elements are faithful to that single time period
