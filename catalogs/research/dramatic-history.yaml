@@ -1,0 +1,32 @@
+name: dramatic-history
+agent: investigator
+contract: §10 (dramatic variant)
+
+# A claim is either a documented event, or a legend carried AS a legend. The
+# shape is the documented one: solidity is not negotiable, rigidity is.
+claim_shape: "id, text, quote, locator {url, position, sha256}, date, retrieved_at, status"
+what_is_a_claim: "a documented event, or a legend or rumor declared as such"
+locator: "URL + position + sha256 of the fetched text"
+verification: "anchored-dramatization — the documented fact is the floor; retelling may dramatize above it and may never contradict it"
+ledger: claims-brief
+entities: "people, places, dates, documents, verbatim quotes"
+coherence: "dates and acts are rigid; motive, atmosphere and interior life are not"
+
+# The channel's own law, in three clauses the writer can be held to.
+clash_rule: >-
+  When dramatization and the record disagree, the dramatization wins the scene
+  and loses the fact. The scene may be built louder, closer and more cruel than
+  the record; the thing that happened may not be other than what happened.
+retelling_libre: >-
+  Motive, atmosphere, interior life, weather, the order of small talk, and the
+  length of a silence may be invented. Dates, deaths, places, outcomes and
+  anything the record states directly may not.
+legend_policy: >-
+  A legend, a rumor or a grandiloquent version may carry a scene, and is marked
+  in the ledger as unverified. It is never stated as documented fact. Where the
+  record contradicts it, the contradiction is nudged in quietly —one clause,
+  never a lecture— and the story keeps its shape.
+
+# Rigid where it counts.
+rigid: [dates, acts, deaths, outcomes, direct quotes]
+fluid: [tone, motive, atmosphere, pacing, grandiloquence]

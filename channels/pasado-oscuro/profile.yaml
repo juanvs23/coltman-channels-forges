@@ -54,7 +54,7 @@ structure:
 #             Drama is a register, never a licence to invent.
 # -----------------------------------------------------------------------------
 research:
-  profile: historica-dramatizada     # [planned] a name from profiles/research/
+  profile: dramatic-history     # [planned] a name from profiles/research/
   # question_template: "..."          # [planned] language: channel
 
 # -----------------------------------------------------------------------------

@@ -41,8 +41,15 @@ catalogs were renamed (`delivery_levels.yml` → `deliveries/`) while this
 project was being built. A link into a moving codebase is debt; a dated copy is
 recoverable. To refresh, re-copy and update the date in the table above.
 
-## What is not here yet
+## What is here and is NEW
 
-`catalogs/research/` — the truth regimes. The channel `pasado-oscuro` names
-`historica-dramatizada` and no catalog answers it, so `validate` reports it
-unresolved. That is honest: a name with no catalog is a gap, not a default.
+`catalogs/research/dramatic-history.yaml` is **not copied**. It did not exist in
+either project. It was written for this channel on 2026-11-30, from the
+operator's own specification: dramatization and the literary tools lead; the
+investigation is solid rather than rigid; where the two collide the
+dramatization wins the scene and loses the fact; dates and acts are rigid;
+legends, rumors and grandiloquence may carry a scene, marked as unverified and
+nudged quietly against the record.
+
+`contract.yaml` beside it declares the closed vocabulary a regime name must
+resolve to, so the next regime is a value in a map and not a new language.

@@ -49,6 +49,7 @@ RESOLVERS = {
     "image.direction": ("directions", None),
     "image.default_style": ("styles", ["anchor"]),  # the anchor is a LAW
     "structure.kind": ("structures", None),
+    "research": ("research", None),
     "structure.template": ("structures", None),
 }
 MOODS_CATALOG = "music"  # narrative.moods resolve to one file per mood
@@ -106,8 +107,17 @@ def brief(channel_id: str) -> dict:
         out["structure"][key] = resolved
 
     # --- research: how much rigor this channel owes ------------------------
+    # The regime's rules are RULES, not prompts: what a writer may invent, what
+    # it may not, and who wins when the story and the record disagree. They
+    # travel, because a driver that does not hold them decides wrongly.
     r = p.get("research") or {}
-    out["research"] = {"profile": r.get("profile"), "question_template": r.get("question_template")}
+    regime = _resolve("research", r.get("profile", ""),
+                     ["verification", "clash_rule", "retelling_libre",
+                      "legend_policy", "rigid", "fluid"])
+    out["research"] = {
+        "profile": regime,
+        "question_template": r.get("question_template"),
+    }
 
     # --- narrative: the channel's own taste (this IS channel data) --------
     n = p.get("narrative") or {}
