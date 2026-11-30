@@ -1,0 +1,14 @@
+contract:
+  status: provisional
+  validated_against: null
+  fields:
+    required: [name, scope, rule]
+    optional: [why, replaces]
+  vocabulary:
+    scope: [image, narration, both]
+  note: >-
+    An instrument is a visual or narrative tool a channel may pick up. It is
+    not a style, not a regime and not a channel's identity: the same instrument
+    serves any channel whose material needs it, the way a scalpel serves the
+    traumatologist and the aesthetic surgeon alike. A channel that needs no
+    intensity picks none, and that is a complete answer.

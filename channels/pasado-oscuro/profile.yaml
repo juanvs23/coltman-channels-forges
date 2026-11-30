@@ -44,7 +44,11 @@ language: es                          # [wired]  ISO 639-1
 structure:
   kind: actos                         # [planned] a name from the structures catalog
   template: narrative-history         # [planned] a name from the structures catalog
-  formats: ["16:9"]                   # [planned]
+  formats: ["16:9", "9:16"]           # [planned]
+  delivery:                          # the ratio is a delivery policy, not a content one
+    ratio: { long: 1, short: 3 }     # per long-form episode
+    shorts_are: "the funnel for the long-form channel"
+    cut_from: "the long-form episode's measured chapters"
 
 # -----------------------------------------------------------------------------
 # CONTRACT 11 — RESEARCH
@@ -123,9 +127,13 @@ image:
                                       # [planned] roster the visual pass may draw from
   style_palette: default              # [wired]  read into the manifest
   representation:
-    directives:                       # [planned] language: channel — image content law
-      - "Representa la violencia de forma implícita y estilizada, nunca gráfica."
-      - "Ningún rostro inventado para personas documentadas: silueta y rastro."
+    scope: image
+    # instruments, not a style: the same three serve any channel whose material
+    # needs them, and a channel that needs none picks none
+    instruments:
+      - blood-as-ink
+      - nudity-as-silhouette
+      - violence-implied
 
 # -----------------------------------------------------------------------------
 # CONTRACT 6 — AUDIO MIX

@@ -66,10 +66,23 @@ def validate(channel_id: str) -> tuple[list[str], list[str]]:
         if not (ROOT / "catalogs/styles" / f"{style}.yaml").is_file():
             missing.append(f"image.styles_available = {style!r}  (no file in catalogs/styles/)")
 
+    instruments = _dig(profile, "image.representation.instruments") or []
+    for name in instruments:
+        if not (ROOT / "catalogs/intensity" / f"{name}.yaml").is_file():
+            missing.append(f"image.representation.instruments = {name!r}  (no file in catalogs/intensity/)")
+
     moods = _dig(profile, ".".join(MOODS)) or []
     for mood in moods:
         if not (ROOT / "catalogs/music" / f"{mood}.yaml").is_file():
             missing.append(f"narrative.moods = {mood!r}  (no file in catalogs/music/)")
+
+    # the override is not a channel key. It releases the instruments and the
+    # regime's ceiling, so a channel that declared it would be a channel that
+    # declared its own licence; and an agent editing a channel could set it.
+    # It arrives with the operator's command, never with the data.
+    for leak in ("content_override", "content.override"):
+        if _dig(profile, leak) is not None:
+            missing.append(f"{leak} is not a channel key — the release is declared per run, by the operator")
 
     return [f"{dotted}" for dotted in NAMES if _dig(profile, dotted) is not None], missing
 

@@ -115,6 +115,8 @@ def brief(channel_id: str) -> dict:
                      ["verification", "clash_rule", "retelling_libre",
                       "legend_policy", "rigid", "fluid"])
     out["research"] = {
+        "content_ceiling": _load(CATALOGS / "research" / f"{r.get('profile','')}.yaml").get("content_ceiling"),
+        "content_override": _load(CATALOGS / "research" / f"{r.get('profile','')}.yaml").get("content_override"),
         "profile": regime,
         "question_template": r.get("question_template"),
     }
@@ -150,8 +152,12 @@ def brief(channel_id: str) -> dict:
         "default_style": _resolve("styles", im.get("default_style", ""), ["anchor"]),
         "styles_available": im.get("styles_available"),
         "style_palette": im.get("style_palette"),
-        # the channel's content law —scoped to the frame, never to the narration
-        "representation": im.get("representation"),
+        # the channel's instruments, resolved: each rule is short and travels,
+        # because a driver that renders a frame without them invents its own
+        "instruments": [
+            _resolve("intensity", name, ["scope", "rule"])
+            for name in (im.get("representation") or {}).get("instruments") or []
+        ],
     }
 
     # --- audio: the mix, as declared numbers -------------------------------

@@ -1,0 +1,15 @@
+name: technical-documentation
+agent: spec-reader
+contract: §10 (light)
+claim_shape: "id, text, quote, locator {url, version}, date, retrieved_at, status"
+what_is_a_claim: "a documented behaviour of a named version of a named system"
+locator: "URL + version + sha256 of the fetched text"
+verification: "versioned-precision — the fact is the fact of a version, and it expires"
+ledger: claims-brief
+entities: "versions, commands, flags, outputs, error codes, benchmarks"
+coherence: "version and platform are rigid; explanation style is not"
+
+content_ceiling: >-
+  none. No body, no blood, no injury, no violence and no nudity, at any
+  stylization level. A technical channel has no material that needs them, and
+  an instrument picked up without a reason is an instrument looking for a use.

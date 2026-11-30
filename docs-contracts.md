@@ -158,7 +158,7 @@ before any work is spent. After acceptance every cycle must improve the script
 earlier pass produced.
 
 **Catalog.** `none`. The rubric is the catalog:
-`agents/retention/references/rubric.md`.
+`craft/rubric.md`.
 
 **Laws.**
 
@@ -335,7 +335,7 @@ reproducibility check in one unit.
 **Interface.** `production_manifest.json` + `seo_package.json` + `publication`
 block → `PublishPort` → `publication.json`.
 
-**Catalog.** `catalogs/youtube_categories.yaml` `[planned: P1]`.
+**Catalog.** `catalogs/media/youtube.yaml` `[planned: P1]`.
 
 **Laws.**
 

@@ -30,3 +30,27 @@ legend_policy: >-
 # Rigid where it counts.
 rigid: [dates, acts, deaths, outcomes, direct quotes]
 fluid: [tone, motive, atmosphere, pacing, grandiloquence]
+
+# What the material may carry before any channel narrows it. The channel's
+# instruments narrow the RENDERING; this bounds the SUBJECT.
+content_ceiling: >-
+  Documented violence and period-accurate nudity may appear, rendered through
+  the channel's declared instruments, never as spectacle. Acts the record does
+  not carry are not admitted at any level.
+
+# The additional level: an operator-declared release, never a default.
+content_override:
+  levels: [none, stylized, implied, explicit]
+  default: none
+  declared_by: operator          # no agent may declare it; a run records it
+  releases:
+    - the channel's instruments
+    - this regime's content_ceiling
+  survives_always:
+    - the publication policy      # the override releases the brush, never the door
+  note: >-
+    `explicit` makes the video renderable: the instruments do not apply and the
+    ceiling is released. It does not make the video publishable. The declared
+    destinations are still filtered by their own medium policy, and a platform
+    that does not admit the content is not eligible. What the override buys is
+    the right to make the file; where the file goes is still the door's decision.

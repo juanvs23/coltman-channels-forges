@@ -1,0 +1,4 @@
+name: body-as-presence
+scope: narration
+rule: "A body is present and named once; it is never described"
+why: "The twin of nudity-as-silhouette: the narration knows a person is there and moves on"
