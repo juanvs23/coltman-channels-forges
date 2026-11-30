@@ -12,6 +12,8 @@ import json
 import subprocess
 import sys
 import unittest
+
+import yaml
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -107,6 +109,32 @@ class TheSplitCase(unittest.TestCase):
                 continue
             self.assertNotIn("seo-analytics", path.read_text(encoding="utf-8"),
                              f"{path} still cites the merged agent")
+
+
+class TheSymmetryCase(unittest.TestCase):
+    """Law: narration and image are two laws for one channel, and a channel
+    with only one side has half a law."""
+
+    def test_the_channel_names_both_sides(self) -> None:
+        profile = yaml.safe_load((ROOT / "channels/pasado-oscuro/profile.yaml").read_text(encoding="utf-8"))
+        frame = profile["image"]["representation"]["instruments"]
+        voice = profile["seo"]["representation"]["instruments"]
+        self.assertTrue(frame, "the frame declares no instrument")
+        self.assertTrue(voice, "the voice declares no instrument")
+
+    def test_each_instrument_serves_its_side(self) -> None:
+        profile = yaml.safe_load((ROOT / "channels/pasado-oscuro/profile.yaml").read_text(encoding="utf-8"))
+        for name in profile["image"]["representation"]["instruments"]:
+            data = yaml.safe_load((ROOT / f"catalogs/intensity/{name}.yaml").read_text(encoding="utf-8"))
+            self.assertEqual(data["scope"], "image", f"{name} governs a frame it cannot paint")
+        for name in profile["seo"]["representation"]["instruments"]:
+            data = yaml.safe_load((ROOT / f"catalogs/intensity/{name}.yaml").read_text(encoding="utf-8"))
+            self.assertEqual(data["scope"], "narration", f"{name} governs a voice it cannot speak")
+
+    def test_the_brief_carries_both_sides(self) -> None:
+        plan = json.loads(run("brief.py", "pasado-oscuro").stdout)
+        self.assertTrue(plan["image"]["instruments"])
+        self.assertTrue(plan["seo"]["instruments"])
 
 
 if __name__ == "__main__":

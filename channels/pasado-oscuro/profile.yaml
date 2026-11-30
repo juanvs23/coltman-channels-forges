@@ -168,6 +168,15 @@ seo:
   hashtags: ["#historia", "#drama"]   # language: channel
   max_hashtags: 2                     # [wired]
   cta_style: "Invita a la siguiente historia; nunca exijas."   # [planned] language: channel
+  # the voice's own instruments, symmetric to the frame's: the project's law
+  # says narration and image are different laws for one channel, and a law with
+  # only one side is half a law
+  representation:
+    scope: narration
+    instruments:
+      - aftermath-not-act
+      - body-as-presence
+      - injury-as-consequence
   brand_limits: >-                    # [planned] language: channel — narration content law
     La violencia documentada puede narrarse con fidelidad. Sin morbo, sin
     detalle sádico sin base documentada, y sin dramatizar un hecho que el

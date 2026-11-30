@@ -67,9 +67,13 @@ def validate(channel_id: str) -> tuple[list[str], list[str]]:
             missing.append(f"image.styles_available = {style!r}  (no file in catalogs/styles/)")
 
     instruments = _dig(profile, "image.representation.instruments") or []
+    narration_instruments = _dig(profile, "seo.representation.instruments") or []
     for name in instruments:
         if not (ROOT / "catalogs/intensity" / f"{name}.yaml").is_file():
             missing.append(f"image.representation.instruments = {name!r}  (no file in catalogs/intensity/)")
+    for name in narration_instruments:
+        if not (ROOT / "catalogs/intensity" / f"{name}.yaml").is_file():
+            missing.append(f"seo.representation.instruments = {name!r}  (no file in catalogs/intensity/)")
 
     moods = _dig(profile, ".".join(MOODS)) or []
     for mood in moods:
@@ -83,6 +87,22 @@ def validate(channel_id: str) -> tuple[list[str], list[str]]:
     for leak in ("content_override", "content.override"):
         if _dig(profile, leak) is not None:
             missing.append(f"{leak} is not a channel key — the release is declared per run, by the operator")
+
+    # a scope mismatch is a law applied to the wrong side: an image instrument
+    # on the voice's side governs a frame the voice does not paint
+    import yaml as _yaml2
+    for name in narration_instruments:
+        f = ROOT / "catalogs/intensity" / f"{name}.yaml"
+        if f.is_file():
+            scope = (_yaml2.safe_load(f.read_text(encoding="utf-8")) or {}).get("scope")
+            if scope != "narration":
+                missing.append(f"seo.representation.instruments = {name!r} has scope {scope!r}, not 'narration'")
+    for name in instruments:
+        f = ROOT / "catalogs/intensity" / f"{name}.yaml"
+        if f.is_file():
+            scope = (_yaml2.safe_load(f.read_text(encoding="utf-8")) or {}).get("scope")
+            if scope != "image":
+                missing.append(f"image.representation.instruments = {name!r} has scope {scope!r}, not 'image'")
 
     return [f"{dotted}" for dotted in NAMES if _dig(profile, dotted) is not None], missing
 

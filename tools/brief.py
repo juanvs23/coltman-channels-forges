@@ -172,6 +172,10 @@ def brief(channel_id: str) -> dict:
     # --- retention, seo, publication: declared bounds ----------------------
     out["retention"] = p.get("retention")
     out["seo"] = {
+        "instruments": [
+            _resolve("intensity", name, ["scope", "rule"])
+            for name in (p.get("seo") or {}).get("representation", {}).get("instruments") or []
+        ],
         "intents": (p.get("seo") or {}).get("intents"),
         "brand_limits": (p.get("seo") or {}).get("brand_limits"),
         "max_hashtags": (p.get("seo") or {}).get("max_hashtags"),
