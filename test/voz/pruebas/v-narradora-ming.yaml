@@ -1,0 +1,6 @@
+lines:
+  - voice: narradora-ming
+    text: "Ahí está la violencia. Real, documentada, con nombres y con cuerpos. No hace falta inventarla. Y aquí conviene ser exactos, porque es el punto donde casi todos los relatos mienten en las dos direcciones: lo que había en Čachtice era horror. Lo que no había era una tina de sangre."
+    emotion: { calm: 0.30 }
+    speed: 0.90
+    pause_after_ms: 0

@@ -1,0 +1,43 @@
+title: estudio ia local — locucion
+lines:
+  - voice: narrador-energico
+    text: "Esto es un estudio de vídeo entero, y cabe en un ordenador."
+    emotion: { calm: 0.55, surprised: 0.30 }
+    speed: 0.98
+    pause_after_ms: 700
+
+  - voice: narrador-energico
+    text: "Aquí no se alquila nada."
+    emotion: { happy: 0.45, calm: 0.40 }
+    speed: 1.00
+    pause_after_ms: 650
+
+  - voice: narrador-energico
+    text: "La voz, la música y las imágenes se fabrican en esta máquina, con modelos que ya viven en el disco."
+    emotion: { calm: 0.60 }
+    speed: 1.00
+    pause_after_ms: 700
+
+  - voice: narrador-energico
+    text: "Un guion se convierte en narración. Una idea, en música. Una frase, en imágenes."
+    emotion: { happy: 0.40, calm: 0.35 }
+    speed: 1.02
+    pause_after_ms: 750
+
+  - voice: narrador-energico
+    text: "Y una página web se convierte en vídeo."
+    emotion: { surprised: 0.50, calm: 0.30 }
+    speed: 1.00
+    pause_after_ms: 800
+
+  - voice: narrador-energico
+    text: "Todo local, todo determinista: el mismo guion da el mismo vídeo, cada vez."
+    emotion: { calm: 0.65 }
+    speed: 0.98
+    pause_after_ms: 700
+
+  - voice: narrador-energico
+    text: "Tu estudio no está en la nube. Está en tu mesa."
+    emotion: { happy: 0.55, calm: 0.30 }
+    speed: 0.96
+    pause_after_ms: 400

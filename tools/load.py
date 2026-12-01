@@ -15,6 +15,7 @@ Kinds (closed — a kind outside this map is refused, not searched):
     transition  catalogs/transitions/<name>.yaml
     media       catalogs/media/<name>.yaml
     channel     channels/<name>/profile.yaml    the channel itself
+    research    catalogs/research/<name>.yaml  how much proof a sentence needs
 
 WHY THIS EXISTS
 
@@ -50,6 +51,10 @@ KINDS: dict[str, tuple[str, str]] = {
     "transition": ("catalogs/transitions", "{name}.yaml"),
     "media": ("catalogs/media", "{name}.yaml"),
     "channel": ("channels", "{name}/profile.yaml"),
+    # research was missing, and its absence is what forces an actor to browse a
+    # catalog folder to answer a question about it. Same rule as every other
+    # kind: name it, get that file, or a refusal.
+    "research": ("catalogs/research", "{name}.yaml"),
 }
 
 

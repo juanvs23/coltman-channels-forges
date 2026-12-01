@@ -1,0 +1,69 @@
+Esta máquina tiene ocho gigabytes de memoria de vídeo, y de ellos solo siete mil novecientos son utilizables. Esa diferencia no es un detalle de marketing: es el escritorio, el navegador y el sistema operativo, que también viven en esa tarjeta. Cuando un modelo de inteligencia artificial pide memoria, no negocia con lo que decía la caja. Negocia con lo que queda. Y lo que queda, casi nunca, alcanza.
+
+Durante los próximos quince minutos vamos a medir el coste real de la memoria, no con precios de catálogo, sino con los números que esta máquina produce cada día. Vas a ver qué cabe en ocho gigabytes, qué no cabe, y qué hay que decidir cuando nada cabe. Y vas a ver por qué la decisión de compra de 2027 no es una decisión de dinero, sino de memoria.
+
+Empecemos por la unidad. Un modelo de inteligencia artificial no es un programa que ocupa memoria como un navegador. Es una lista enorme de números, y se lee entera, una y otra vez, en cada paso de su trabajo. Por eso la memoria manda: no es un recurso entre varios, es el recurso. La velocidad de cálculo importa, pero una tarjeta rápida sin memoria es un coche rápido sin depósito.
+
+El síntoma más claro de que la memoria manda es este. Un modelo de doce gigabytes no cabe en ocho. No cabe, y no hay ajuste que lo haga caber. La primera reacción de todo el mundo es buscar una tarjeta más grande, y ahí es casi siempre donde se empieza a gastar mal.
+
+En esta máquina está medido lo que cuesta cada decisión, y ninguna se mide en euros. La locución que estás escuchando se generó con un modelo de medio billón de parámetros que ocupa un gigabyte y medio en disco. Levantarlo consume mil seiscientos diez megabytes de memoria de vídeo. La música se compuso con otro modelo que planea el tempo y la armonía antes de escribir una sola nota, y llegar a ello costó cinco mil quinientos megabytes.
+
+Las imágenes de este vídeo se generaron con dos modelos distintos. El de borrador pico a cuatro mil ochocientos quince megabytes. El de producción pico a seis mil ciento ochenta y ocho. Once gigabytes de pesos en disco se convierten en once gigabytes que hay que poder cargar, y cargarlos es otra historia.
+
+Ninguno de esos modelos pidió una tarjeta más grande, porque ninguno de ellos necesita toda la tarjeta. Esa es la pieza que casi nadie explica: no toda la inteligencia artificial compite por el mismo recurso, y muchas tareas caben holgadas en ocho gigabytes. Lo que no cabe es querer hacer todo a la vez.
+
+Este vídeo se renderiza fotograma a fotograma. Un minuto de vídeo a mil novecientos veinte por mil ochenta son mil ochocientos fotogramas, y cada uno se captura por separado. Si cada fotograma necesitara la tarjeta, este vídeo no existiría. La renderización usa la tarjeta de otra manera: la usa para capturar, no para calcular. Medido hoy, un render de cinco minutos a esta resolución consumió trescientos siete megabytes, exactamente lo mismo que el reposo.
+
+De ahí la regla de esta máquina: una cosa a la vez, y soltar. Es una regla torpe, y funciona. El error más caro del proyecto fue dejar el motor de voz levantado mientras la música intentaba cargar. La música pidió veinte megabytes que no existían, y el trabajo se perdió. No fue un fallo de la máquina. Fue un fallo de disciplina.
+
+La cuantización es el nombre técnico de la decisión que toma casi todo el mundo. Guardar los números del modelo con menos precisión, a cambio de que quepa. Es la misma idea que comprimir una foto, con una diferencia importante: aquí se pierde un poco de calidad a cambio de poder funcionar, y esa pérdida se mide.
+
+En esta máquina está medido el intercambio. Un modelo de doce gigabytes que pasa a seis son seis gigabytes que otra cosa puede usar. Pero el trueque tiene un límite físico y un coste de calidad. En las imágenes de este vídeo, cuatro pasos de muestreo en lugar de ocho ahorran tiempo y producen un defecto concreto: una oclusión donde una parte del objeto se fusiona con el fondo. Seis y ocho pasos lo reparan, y por eso el valor por defecto es ocho y no cuatro.
+
+Elegir cuatro es elegir velocidad sabiendo exactamente qué se está perdiendo. Esa es toda la decisión de compra, en miniatura. No se trata de bueno contra malo, sino de qué se acepta perder a cambio de qué.
+
+Ahora hablemos del coste que casi nadie cuenta: el tiempo. Un still de imagen a ocho pasos cuesta diecisiete segundos. Un minuto de vídeo renderizado cuesta cuarenta segundos de máquina. La locución de quince minutos cuesta aproximadamente un cuarto de hora de síntesis. Suma todo y un vídeo como este cuesta media hora de GPU, no los quince minutos que dura.
+
+Y hay una segunda moneda, que es la atención. Las fuentes de edición coinciden en que una imagen debe cambiar cada cuatro a siete segundos, y que ninguna imagen quieta debe pasar de diez. Eso son entre ocho y quince imágenes por minuto, muy por encima de lo que la mayoría genera. La trampa es que un cambio visual no es una imagen nueva: un zoom, un paneo o una línea de texto que entra también cuentan. Una imagen con movimiento interno aguanta más tiempo quieta que una estática.
+
+Por eso este vídeo usa ochenta imágenes, no doscientas. Con movimiento interno y títulos que cambian, el ritmo percibido es el mismo y el coste es la mitad. Briefear doscientas imágenes distintas para quince minutos obliga a inventar concepto donde no hay idea, y se nota.
+
+Llegamos a la pregunta de 2027. Los modelos no dejan de crecer y la memoria no deja de escasear. Cuando la tarjeta se quede pequeña habrá tres salidas, no dos. Comprar más memoria, que es la salida obvia y la más cara. Cuantizar más, que es la salida barata y tiene un límite físico. Y decidir qué merece la memoria, que es la salida que casi nadie considera y la única que no cuesta dinero.
+
+Ocho gigabytes no son pocos cuando sabes exactamente qué estás guardando en ellos. El coste de una tarjeta no es su precio. Es todo lo que no puedes hacer con ella.
+
+Hay una segunda razón por la que la memoria manda, y es más técnica. Cuando un modelo lee un texto largo, no lo olvida: guarda una copia de trabajo de todo lo que ha leído, y esa copia también vive en la tarjeta. Se llama caché de contexto, y crece con cada palabra. Un modelo con una ventana de sesenta y cinco mil tokens puede necesitar varios gigabytes solo para recordar la conversación que está teniendo. Por eso ampliar el contexto no es un ajuste gratuito: se paga en memoria, y la factura crece con el uso.
+
+Esta máquina tiene medido ese coste. El modelo de locución trabaja con un contexto de sesenta y cinco mil tokens, y el de imagen con cincuenta y siete mil. No son números arbitrarios: son el punto donde el modelo sigue siendo útil y la tarjeta sigue respondiendo. Ampliarlos sería posible en papel y desastroso en la práctica.
+
+Hablemos de los tres generadores, uno a uno, porque cada uno gasta de forma distinta. La voz es la más barata. Un modelo de medio billón de parámetros, cuantizado, que ocupa un gigabyte y medio y pico mil seiscientos diez megabytes al funcionar. Rendera una locución de quince minutos en aproximadamente un cuarto de hora, casi en tiempo real. Es el único de los tres que podría correr en una tarjeta de cuatro gigabytes sin quejarse.
+
+La música es la más cara. Necesita dos modelos trabajando juntos: uno que planea la estructura, el tempo y la armonía, y otro que construye el audio. Levantarlos cuesta cinco mil quinientos megabytes. Generar cinco minutos de pieza cuesta medio minuto de cálculo, pero la carga inicial cuesta dos minutos. Por eso la música se genera en tandas largas y no clip a clip: cada arranque se paga.
+
+Las imágenes son las más variables. El modelo de borrador pico a cuatro mil ochocientos quince megabytes y produce un still en diecisiete segundos. El de producción pico a seis mil ciento ochenta y ocho y tarda alrededor de cincuenta segundos por imagen. La diferencia no es solo de calidad: es de qué cabe hacer con la otra. Con el de producción, una tanda de sesenta imágenes cuesta casi una hora de tarjeta exclusiva. Con el de borrador, veinte minutos.
+
+Por eso la asignación correcta no es la obvia. El modelo de producción no es para el volumen: es para la pieza final que se cuida. El de borrador es para explorar, para las variantes, para el material que se descarta. Un canal que publique a diario necesita el borrador y una revisión humana de los stills, no el modelo lento con esperanzas.
+
+Ahora, el ritmo. Las fuentes de edición coinciden en que una imagen debe cambiar cada cuatro a siete segundos, y que ninguna imagen quieta debe pasar de diez. Eso son entre ocho y quince imágenes por minuto. Pero hay un matiz que cambia la cuenta: un cambio visual no es una imagen nueva. Un zoom, un paneo, una línea de texto que entra, un número que cuenta: todo eso cuenta como cambio, y ninguno cuesta GPU.
+
+Una imagen con movimiento interno aguanta más tiempo quieta que una estática, porque el ojo tiene algo que seguir. Este vídeo usa ochenta imágenes en quince minutos, muy por debajo del ritmo estándar, y aun así cumple: porque cada imagen se mueve y los títulos cambian sobre ella. Briefear doscientas imágenes distintas para quince minutos obliga a inventar concepto donde no hay idea, y se nota en pantalla.
+
+Hay también una contrarréplica honesta. Las mismas fuentes advierten que cortar cada dos segundos es el enemigo de la comprensión. No se construye un modelo mental de algo técnico a base de fogonazos. Para un tema como este, el extremo rápido destruye la explicación. El ritmo correcto está en el lado lento del rango, no en el rápido.
+
+Sobre lo que no se puede medir. Los precios de 2027 no están en este vídeo, y no porque sean secretos, sino porque no los tengo verificados. Prefiero un vídeo con siete datos medidos y una pregunta honesta, que uno con veinte cifras que suenan bien. Si los precios importan para tu decisión, el dato que necesitas no es el precio de la tarjeta: es el coste por gigabyte utilizable, y eso se calcula con lo que ya tienes.
+
+La última pieza es la que no se compra. Cuando la tarjeta se quede pequeña, la salida que casi nadie considera es decidir qué merece la memoria. Apagar lo que no usas, medir antes de cargar, y saber qué puede vivir en el disco en lugar de en la tarjeta. Esa salida no cuesta dinero y es la que más rinde.
+
+Ocho gigabytes no son pocos cuando sabes exactamente qué estás guardando en ellos. El coste de una tarjeta no es su precio. Es todo lo que no puedes hacer con ella.
+
+Hay una lección de taller que solo se aprende renderizando. La primera versión de este vídeo tenía un defecto que ningún chequeo automático detectó: el título de apertura se renderizaba fuera del cuadro, treinta y cinco píxeles por encima del borde, invisible. El validador decía que todo estaba correcto, porque el texto existía y tenía contraste. Lo que fallaba era su posición, y solo lo vi cuando leí las coordenadas del aviso en vez de aceptar el resumen. La lección no es que los validadores fallen. Es que un resumen no es una prueba, y que un fotograma real se mira siempre.
+
+La segunda lección fue peor. Un motor de voz insertó un silencio de casi siete segundos en mitad de una frase corta, y lo hizo de forma intermitente. Dos renders salieron mal, un tercero salió bien, y eso bastó para dudar de mi propia medición. Cuando lo medí bien, el patrón apareció: el defecto solo ocurría con textos cortos que no fueran la primera petición de la sesión. Un párrafo largo no lo sufría nunca. No llegué a la causa raíz, que vive en el motor, pero sí a la receta segura: frases completas, y una petición por sesión cuando el texto es corto.
+
+La tercera lección es sobre cómo se mide el trabajo. La primera versión de este vídeo, de cinco minutos, se renderizó en tres minutos y veinte segundos. Eso es más rápido que el tiempo real, y cambia la planificación por completo: ya no se planifica el render como un cuello de botella, se planifica la escritura. La GPU dejó de ser el recurso escaso. El recurso escaso soy yo decidiendo qué se ve en pantalla.
+
+Por eso este vídeo tiene ochenta imágenes y no doscientas, y por eso sus escenas son HTML y no generadas una a una. Cada segundo de animación escrita a mano cuesta mi tiempo, no el de la tarjeta. Cada segundo de imagen generada cuesta diecisiete segundos de tarjeta y ninguno del mío. La elección entre dibujar y generar no es de calidad: es de qué recurso quiero gastar.
+
+Y esa es la única recomendación que este vídeo se atreve a dar. No compres memoria por la especificación. Compra por lo que ya no podrás hacer con la que tienes. Mide primero, genera después, y guarda en el disco todo lo que no necesites tener en la tarjeta.
+
+Ocho gigabytes no son pocos cuando sabes exactamente qué estás guardando en ellos. El coste de una tarjeta no es su precio. Es todo lo que no puedes hacer con ella.

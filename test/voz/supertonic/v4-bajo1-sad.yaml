@@ -1,0 +1,27 @@
+title: prueba intensidad — v4-bajo1-sad
+lines:
+  - voice: super-m5-bajo1
+    text: "Una piscina llena de sangre."
+    emotion: { sad: 0.7, melancholic: 0.4 }
+    speed: 0.88
+    pause_after_ms: 900
+  - voice: super-m5-bajo1
+    text: "La sangre de las doncellas secuestradas, arrastradas hasta Čachtice, vaciadas una a una."
+    emotion: { sad: 0.7, melancholic: 0.4 }
+    speed: 0.88
+    pause_after_ms: 700
+  - voice: super-m5-bajo1
+    text: "Sus cuerpos, descartados como vasijas vacías al lado del dantesco acto de sacrificio."
+    emotion: { sad: 0.7, melancholic: 0.4 }
+    speed: 0.88
+    pause_after_ms: 900
+  - voice: super-m5-bajo1
+    text: "Todo para mantener la juventud de nuestra protagonista."
+    emotion: { sad: 0.7, melancholic: 0.4 }
+    speed: 0.88
+    pause_after_ms: 1200
+  - voice: super-m5-bajo1
+    text: "Esa es la escena que el mundo recuerda. Y esa escena no aparece en ningún documento de su época."
+    emotion: { sad: 0.7, melancholic: 0.4 }
+    speed: 0.88
+    pause_after_ms: 0

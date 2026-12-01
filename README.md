@@ -2,22 +2,65 @@
 
 **The taste is the asset. The tools are sockets.**
 
-This project holds what makes a channel sound like itself —its voice, its
-styles, its crafts— and hands it out on request. It never calls a model, never
-renders, never decides.
+A channel is data. One directory, one file: `channels/<id>/profile.yaml`. This
+project resolves a channel into a brief an agent can hold, and serves the
+crafts on request. It never calls a model, never renders, never decides.
+
+Licensed under Apache License 2.0. See `LICENSE`.
+
+## The first rule
+
+Nothing is loaded until it is asked for. The only way in is the door:
 
 ```
+python3 tools/load.py <kind> <name>
+```
+
+`oficio · style · voice · delivery · direction · structure · music · transition
+· media · channel · research` — one call, one file, or a refusal. There is no
+second door and no glob. Read `AGENTS.md` before anything else: it is the law.
+
+## What is here
+
+| Directory | What it holds |
+|---|---|
+| `channels/` | a channel is data — profiles, and the assets a run produced |
+| `catalogs/` | **styles** (16 how the frame looks) · **voices** (3) · **deliveries**, **directions**, **structures**, **music**, **transitions** · **media** · **research** (5 regimes: how much proof a sentence needs) · **intensity** (6 instruments for rendering violence) |
+| `agents/` | the five crafts as files behind the door. Never installed |
+| `craft/` | the writing law: `law.md`, `montage.md`, `rubric.md`, `scenes.md`, `prose.md`, `prose-prompt.md`, `platform.md` |
+| `tools/` | `validate.py` (every NAME resolves), `brief.py` (the plan an agent can hold), `load.py` (the door), `measure.py`, `gate.sh` |
+| `docs/` | context, roadmap, changelog, and the honest record of the narration engine |
+| `workers/` | how to call the tools that exist. The tools are replaceable |
+
+## The five regimes
+
+Every regime is one decision repeated: how much proof a sentence needs before
+the narrator says it. The family is documented in `docs/context.md`, the port
+record is in `PROVENANCE.md`.
+
+| Regime | Agent | Verification | For |
+|---|---|---|---|
+| `dramatic-history` | investigator | anchored-dramatization | this channel: dramatisation above the record |
+| `technical-documentation` | spec-reader | versioned-precision | software, versions, flags — the fact expires |
+| `lore-canon` | lore-keeper | canon-consistency | universes with a source work; the wiki is not canon |
+| `curious-facts` | light-researcher | verifiability | the light, checkable datum |
+| `fiction-original` | imaginador | internal coherence | the bible is canon; what it does not say does not exist |
+
+Each regime declares a content ceiling — what may be shown at all — and the
+style picked for a channel must not contradict it.
+
+## Run it
+
+```bash
 python3 tools/validate.py pasado-oscuro   # every NAME resolves
-python3 tools/brief.py pasado-oscuro      # the plan an agent can hold
-python3 tools/load.py oficio storytelling # the one door
+python3 tools/brief.py pasado-oscuro      # the plan an agent can holds
+python3 tools/load.py research lore-canon # one file, or a refusal
 ```
 
-- **`channels/`** — a channel is data: one directory, one YAML.
-- **`catalogs/`** — 17 styles, 5 voices, deliveries, directions, structures,
-  music, transitions. Rules and prompts, kept apart on purpose.
-- **`agents/`** — the five crafts, as files behind the door. Never installed.
-- **`tools/`** — validate, brief, load. Three small programs, no models.
-- **`workers/`** — how to call the tools that already exist.
+## The honest record
 
-Read `AGENTS.md` before anything else. It is the law, and its first rule is
-that nothing here loads until it is asked for.
+This repository documents its own failures. `docs/narration-engine.md` records
+what was tried to make a model write in the channel's register, which passages
+were measured, the scores they got, and what the measurements showed — including
+the runs that failed. `docs/changelog.md` is the dated log. Nothing in that
+record was cleaned up after the fact.

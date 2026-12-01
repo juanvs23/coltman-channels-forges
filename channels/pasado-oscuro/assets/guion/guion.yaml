@@ -1,0 +1,392 @@
+# Báthory — la condesa, el número y el muro
+# Formato: voice-forge (voiceforge render guion.yaml --out narracion.wav --lufs -14)
+# Regla de esta versión: ritmo lento (speed 0.88-0.96), silencio variable por beat,
+# emoción por línea. Objetivo: ~27 min a ~145 ppm con ~11 % de silencio.
+title: Báthory — la condesa, el número y el muro
+lines:
+
+  # ── CAPÍTULO 1 · LA LEYENDA ────────────────────────────────────────────
+  - voice: lucia_grave
+    text: "La imagen es esta. Una mujer desnuda en una tina de piedra. El agua no es agua. Es sangre. Alrededor, doncellas que no llegan a los veinte años, sostenidas por otras manos, vaciadas como se vacía un animal. Se dice que fueron seiscientas cincuenta. Se dice que lo hizo para no envejecer."
+    emotion: { calm: 0.5 }
+    speed: 0.96
+    pause_after_ms: 1000
+
+  - voice: lucia_grave
+    text: "Esa imagen la has visto antes. Está en un cuadro del siglo diecinueve, en una novela, en tres películas, en un videojuego, en la portada de un disco de metal. Tiene cuatro siglos de antigüedad y se ha convertido en una de las escenas más reconocibles de la historia europea, junto al caballo de Troya y la guillotina."
+    emotion: { calm: 0.55 }
+    speed: 0.96
+    pause_after_ms: 800
+
+  - voice: lucia_grave
+    text: "Y tiene una particularidad que casi nadie menciona. Esa escena no aparece en ningún documento de su época. Ni en el sumario. Ni en las declaraciones de los testigos. Ni en la sentencia, porque no hubo sentencia. La primera vez que alguien escribió que Erzsébet Báthory se bañaba en sangre fue en 1729. Ciento diecinueve años después de que la encerraran entre cuatro paredes."
+    emotion: { calm: 0.4 }
+    speed: 0.93
+    pause_after_ms: 2400
+
+  - voice: lucia_grave
+    text: "Este es un episodio sobre una de las mujeres más ricas de su tiempo. Sobre un hombre que la investigó. Sobre trescientas diecisiete personas que declararon bajo juramento. Y sobre un número que cambió tres veces en cuatrocientos años: treinta y seis, seiscientas, seiscientas cincuenta."
+    emotion: { calm: 0.5 }
+    speed: 0.95
+    pause_after_ms: 1200
+
+  - voice: lucia_grave
+    text: "Y es, sobre todo, un episodio sobre lo que ocurre cuando una historia resulta mejor que la verdad. Porque la verdad, aquí, es más difícil de contar. Y bastante peor."
+    emotion: { calm: 0.38 }
+    speed: 0.92
+    pause_after_ms: 2800
+
+  # ── CAPÍTULO 2 · LA MUJER ──────────────────────────────────────────────
+  - voice: lucia_grave
+    text: "Nyírbátor, Hungría, 1560. Nace Erzsébet Báthory. La familia no es noble: es una de las dos casas que sostienen el reino. Su tío Esteban llegará a ser rey de Polonia. Su primo Gabriel, príncipe de Transilvania. La casa Báthory no compite por el favor del rey. Compite con el rey."
+    emotion: { calm: 0.55 }
+    speed: 0.96
+    pause_after_ms: 800
+
+  - voice: lucia_grave
+    text: "Erzsébet crece en un mundo donde una mujer de su rango no se educa para brillar en una corte, sino para gobernar una casa que es una empresa. Aprende a leer y a escribir en húngaro y en latín, a llevar cuentas, a revisar contratos, a firmar con sello propio. Cuando tenga veinte años administrará más tierra que la mayoría de los hombres que la rodean."
+    emotion: { calm: 0.55 }
+    speed: 0.95
+    pause_after_ms: 800
+
+  - voice: lucia_grave
+    text: "A los quince la casan con Ferenc Nádasdy, al que llaman el Barón Negro. No es un matrimonio de amor: es una fusión. Dos de las familias más poderosas del reino unen patrimonios, tropas y deudas. La ceremonia se celebra en una finca, con el contrato firmado antes que el banquete."
+    emotion: { calm: 0.52 }
+    speed: 0.95
+    pause_after_ms: 900
+
+  - voice: lucia_grave
+    text: "Y aquí está el detalle que lo cambia todo. Nádasdy es un hombre de guerra y pasa la mayor parte del año fuera de casa, combatiendo en la frontera con los otomanos. Ella se queda. Y mientras él combate, ella administra."
+    emotion: { calm: 0.5 }
+    speed: 0.94
+    pause_after_ms: 1400
+
+  - voice: lucia_grave
+    text: "No administra una casa. Administra un territorio. Čachtice, en la actual Eslovaquia. Sárvár, en el oeste de Hungría. Ecsed, en el este. Cientos de aldeas, molinos, viñas, herrerías. Tribunales propios. Guarniciones. Pleitos por lindes que duran generaciones."
+    emotion: { calm: 0.55 }
+    speed: 0.95
+    pause_after_ms: 900
+
+  - voice: lucia_grave
+    text: "Lo hace durante casi treinta años. Y lo hace bien: las cartas que se conservan la muestran exigente, minuciosa, dura en las cuentas y rápida en el castigo. Cuando un vecino le ocupa unas tierras, no escribe una queja. Manda hombres y las recupera."
+    emotion: { calm: 0.5 }
+    speed: 0.94
+    pause_after_ms: 1400
+
+  - voice: lucia_grave
+    text: "Čachtice en invierno es un castillo en la cresta de una colina de caliza, con el viento del norte colándose por cada rendija. Allí pasa Erzsébet los meses fríos, con un séquito de sirvientas, costureras, lavanderas y criadas que suben y bajan de las aldeas. Es una casa grande, gobernada por una mujer sola, en un territorio donde la justicia la ejerce ella."
+    emotion: { calm: 0.52 }
+    speed: 0.94
+    pause_after_ms: 1000
+
+  - voice: lucia_grave
+    text: "En 1604 Nádasdy muere. Erzsébet queda viuda, con cuatro hijos, al frente de una fortuna cuyas rentas superan las de la corona de Hungría. En la Europa de 1604, eso no es un privilegio. Es una posición política. Y las posiciones políticas, en Hungría, se disputan a mano armada."
+    emotion: { calm: 0.45 }
+    speed: 0.93
+    pause_after_ms: 1800
+
+  - voice: lucia_grave
+    text: "Hay dos cosas más, y las dos importan. La primera: es calvinista, en un reino católico gobernado por los Habsburgo, en plena Contrarreforma. La segunda: mantiene contacto con su primo Gabriel Báthory, que se ha levantado contra el emperador. Una viuda rica, hereje y emparentada con un rebelde no es una vecina incómoda. Es un problema de estado."
+    emotion: { calm: 0.4 }
+    speed: 0.92
+    pause_after_ms: 2600
+
+  # ── CAPÍTULO 3 · LOS RUMORES ───────────────────────────────────────────
+  - voice: lucia_grave
+    text: "Para entender lo que viene hay que entender dónde está Hungría en 1610. Lleva veinte años de guerra intermitente contra el imperio otomano. La frontera se ha movido tres veces. Hay aldeas quemadas, cosechas perdidas, soldados sin paga y señores que se han quedado con lo que no era suyo. En un país así, la violencia no es una excepción. Es el clima."
+    emotion: { calm: 0.48 }
+    speed: 0.94
+    pause_after_ms: 1000
+
+  - voice: lucia_grave
+    text: "Los rumores empiezan ahí, en ese ruido. Durante 1609 llegan a oídos de György Thurzó historias sobre lo que ocurre en las propiedades de la viuda Nádasdy. Historias de castigos, de sirvientas que desaparecen, de muchachas que no vuelven a su aldea. Doce denuncias llegan a la corte real."
+    emotion: { calm: 0.45 }
+    speed: 0.93
+    pause_after_ms: 1200
+
+  - voice: lucia_grave
+    text: "En diciembre de 1609 Thurzó es nombrado palatino de Hungría, la máxima autoridad civil del reino: juez supremo, representante del monarca, árbitro entre los señores. En marzo de 1610 ordena una investigación secreta. Y no la ordena sobre un rumor cualquiera. La ordena sobre la mujer que tiene más tierra que él."
+    emotion: { calm: 0.38 }
+    speed: 0.92
+    pause_after_ms: 2200
+
+  - voice: lucia_grave
+    text: "La investigación dura dieciséis meses. Entre marzo de 1610 y julio de 1611 declaran trescientas diecisiete personas. En Čachtice. En Vágújhely. Y en Sárvár, a más de doscientos kilómetros, donde supuestamente ocurrieron los crímenes más graves."
+    emotion: { calm: 0.4 }
+    speed: 0.93
+    pause_after_ms: 1600
+
+  - voice: lucia_grave
+    text: "Ese último dato debería hacerte levantar una ceja. Los crímenes más graves no ocurrieron en el castillo que todo el mundo señala con el dedo. Ocurrieron en la propiedad principal de la familia, lejos de la frontera, lejos de los testigos, lejos de todo. Una historia de terror concentrada en un castillo en la colina es una historia que se puede contar. Una historia repartida por medio país es un expediente."
+    emotion: { calm: 0.35 }
+    speed: 0.91
+    pause_after_ms: 2600
+
+  - voice: lucia_grave
+    text: "La investigación no la dirige un tribunal. La dirigen dos hombres de confianza del palatino, Mózes Cziráky y András Keresztúr, que recorren las aldeas tomando declaraciones. No hay acusación formal. No hay defensa. No hay confrontación entre testigos. Se pregunta, se anota, se archiva. Y el resultado se envía a quien ordenó la investigación, que es también quien decidirá qué significa."
+    emotion: { calm: 0.44 }
+    speed: 0.93
+    pause_after_ms: 1400
+
+  - voice: lucia_grave
+    text: "Trescientas diecisiete declaraciones. Y cuando el Archivo Nacional Húngaro las revisa, encuentra lo mismo una y otra vez: rumores, chismes, información de tercera mano. Ningún testigo que haya visto con sus ojos. Ninguno que pueda sostenerlo solo. Y algo aún más extraño: ninguna familia reclamando a las desaparecidas."
+    emotion: { calm: 0.34 }
+    speed: 0.90
+    pause_after_ms: 2400
+
+  - voice: lucia_grave
+    text: "Piensa en eso un momento. Si en tu aldea desaparecieran decenas de muchachas, alguien preguntaría. Una madre, un padre, un hermano. En un expediente de trescientas diecisiete declaraciones no hay ni una sola familia que se presente a decir: esta era mi hija. Solo hay gente que dice haber oído."
+    emotion: { calm: 0.32 }
+    speed: 0.90
+    pause_after_ms: 2800
+
+  - voice: lucia_grave
+    text: "Imagina una de esas aldeas. Una mujer declara que oyó decir que en el castillo castigaban a las sirvientas. ¿Quién se lo dijo? Una prima. ¿Y la prima lo vio? No, se lo contó un carretero. ¿Y el carretero? El carretero ya no está. Eso es lo que hay en el expediente: cadenas de ecos, cada uno un poco más nítido que el anterior, y ninguno con un par de ojos detrás."
+    emotion: { calm: 0.36 }
+    speed: 0.91
+    pause_after_ms: 2600
+
+  # ── CAPÍTULO 4 · EL ASALTO ─────────────────────────────────────────────
+  - voice: lucia_grave
+    text: "El 29 de diciembre de 1610 hace frío en los Cárpatos. La comitiva del palatino sube por el camino de carros hacia Čachtice con hombres armados y con dos acompañantes que no son policías ni escribanos: los dos maridos de las hijas de la condesa. La familia entra en el asalto. Eso también es política."
+    emotion: { calm: 0.42 }
+    speed: 0.93
+    pause_after_ms: 1600
+
+  - voice: lucia_grave
+    text: "29 de diciembre de 1610. Thurzó sube a Čachtice con dos de sus yernos y un grupo de hombres. No encuentra resistencia. La puerta está abierta. Lo primero que ve, en el patio, es a una sirvienta en el cepo, con la cadera fracturada."
+    emotion: { afraid: 0.3, calm: 0.3 }
+    speed: 0.92
+    pause_after_ms: 1600
+
+  - voice: lucia_grave
+    text: "Después, en el salón, a una muchacha desangrada. Y a otra que aún respira, con el cuerpo perforado. En la mazmorra hay una docena más, algunas todavía vivas, algunas con heridas de semanas. Los cuerpos se sacan al patio y se colocan delante de la condesa."
+    emotion: { afraid: 0.35, sad: 0.3 }
+    speed: 0.91
+    pause_after_ms: 1800
+
+  - voice: lucia_grave
+    text: "Thurzó pregunta a la herida quién le hizo eso. Y la respuesta queda escrita en el expediente: una mujer llamada Katalin me desgarró con unas tenazas. La señora viuda me golpeó con la mano."
+    emotion: { sad: 0.5 }
+    speed: 0.90
+    pause_after_ms: 2400
+
+  - voice: lucia_grave
+    text: "Ahí está la violencia. Real, documentada, con nombres y con cuerpos. No hace falta inventarla. Y aquí conviene ser exactos, porque es el punto donde casi todos los relatos mienten en las dos direcciones: lo que había en Čachtice era horror. Lo que no había era una tina de sangre."
+    emotion: { calm: 0.3 }
+    speed: 0.89
+    pause_after_ms: 3000
+
+  - voice: lucia_grave
+    text: "Esa distinción es el centro de todo este episodio, así que la repito de otra forma. Una mujer que golpea a sus sirvientas hasta matarlas es un crimen. Una mujer que se baña en su sangre para conservar la juventud es un mito. Lo primero puede probarse con un cuerpo. Lo segundo necesita otra cosa: necesita una historia que la gente quiera creer."
+    emotion: { calm: 0.3 }
+    speed: 0.90
+    pause_after_ms: 3200
+
+  - voice: lucia_grave
+    text: "Erzsébet Báthory es detenida esa noche. Tiene cincuenta años. Y tres meses antes, el 3 de septiembre, había dictado testamento y repartido todos sus bienes entre sus hijos. Lo sabía. Llevaba meses sabiendo lo que venía, y lo que hizo con ese tiempo no fue huir ni defenderse. Fue ordenar su herencia."
+    emotion: { calm: 0.4 }
+    speed: 0.92
+    pause_after_ms: 2400
+
+  # ── CAPÍTULO 5 · EL JUICIO QUE NO HUBO ─────────────────────────────────
+  - voice: lucia_grave
+    text: "Y aquí empieza la parte que no se cuenta. Una noble húngara acusada de crimen tenía derecho a ser oída y a ser juzgada. Erzsébet Báthory tenía ese derecho. No lo ejerció porque nadie se lo permitió. No hubo proceso. No hubo defensa. No hubo sentencia."
+    emotion: { calm: 0.35 }
+    speed: 0.92
+    pause_after_ms: 2200
+
+  - voice: lucia_grave
+    text: "El rey Matías Segundo pidió varias veces que la llevaran a juicio. Y me detengo en esto porque parece un detalle administrativo y no lo es: el propio rey, que tenía todo el interés del mundo en condenarla, reclamaba un juicio. Y Thurzó, una y otra vez, lo esquivó."
+    emotion: { angry: 0.3 }
+    speed: 0.92
+    pause_after_ms: 2600
+
+  - voice: lucia_grave
+    text: "¿Por qué evitaría un juicio el hombre que la acusa? Porque un juicio tiene reglas. Hay que presentar pruebas, escuchar a la defensa, sostener un cargo ante un tribunal. Y en dieciséis meses de investigación con trescientas diecisiete declaraciones, no apareció un solo testigo capaz de probar los crímenes."
+    emotion: { calm: 0.3 }
+    speed: 0.90
+    pause_after_ms: 2800
+
+  - voice: lucia_grave
+    text: "Lo que sí hubo fue un juicio, pero de otra cosa. En enero de 1611 se celebra en Bytča el proceso contra los cómplices: sus sirvientas y su criado. No el suyo. El de ellos. Se les interroga bajo tortura. Confiesan. Tres son ejecutados. Uno recibe cadena perpetua."
+    emotion: { sad: 0.4 }
+    speed: 0.92
+    pause_after_ms: 1600
+
+  - voice: lucia_grave
+    text: "El proceso de Bytča dura días. Se interroga a las sirvientas, se interroga al criado, y se aplica el tormento del modo habitual en la Hungría del siglo diecisiete: primero la cuerda, después el hierro. Lo que se dice bajo tortura no se firma como prueba plena en ningún tribunal moderno. En 1611 basta para ejecutar a tres personas y encerrar a una cuarta de por vida."
+    emotion: { sad: 0.42 }
+    speed: 0.91
+    pause_after_ms: 1600
+
+  - voice: lucia_grave
+    text: "De esas confesiones sale la única cifra con algún apoyo documental en todo el caso: treinta y seis. Treinta y siete, según la versión. No seiscientas. No seiscientas cincuenta. Treinta y seis mujeres, dichas por dos personas mientras las torturaban, sin que aparezca un solo cuerpo."
+    emotion: { calm: 0.3 }
+    speed: 0.90
+    pause_after_ms: 3000
+
+  - voice: lucia_grave
+    text: "La celda es una habitación de piedra sin ventanas, con la puerta tapiada y un agujero por el que entra la comida. Hay constancia de que le llevaban agua, pan y algo de carne. Y de que en invierno el frío de la colina sube desde el suelo. Tres inviernos."
+    emotion: { sad: 0.5 }
+    speed: 0.90
+    pause_after_ms: 2400
+
+  - voice: lucia_grave
+    text: "A Erzsébet la encierran en una habitación de Čachtice y tapián la puerta. Le dejan un hueco para pasar comida y agua. Y allí pasa tres años y ocho meses."
+    emotion: { sad: 0.5 }
+    speed: 0.90
+    pause_after_ms: 2600
+
+  - voice: lucia_grave
+    text: "Lo que las sirvientas describen bajo tormento no es un ritual. Es una casa. Golpes con la mano y con el mango de un cuchillo. Agujas bajo las uñas. Quemaduras con hierro. Muchachas atadas en el patio, a la nieve. Ninguna describe una tina. Ninguna describe sangre recogida en un recipiente. Describen castigos, y los castigos de una casa noble del siglo diecisiete no necesitaban demonios para ser atroces."
+    emotion: { sad: 0.46 }
+    speed: 0.90
+    pause_after_ms: 2600
+
+  - voice: lucia_grave
+    text: "No firma ninguna confesión. No declara ante nadie. No reconoce un solo cargo. La carta que anuncia su muerte, escrita por quien la custodiaba, dice algo extraño para una asesina en serie: que durante la noche la oyeron cantar himnos, y que cantaba durante mucho tiempo, y que lo hacía de rodillas."
+    emotion: { sad: 0.45 }
+    speed: 0.90
+    pause_after_ms: 2800
+
+  - voice: lucia_grave
+    text: "Muere el 21 de agosto de 1614. Tiene cincuenta y cuatro años. La entierran, según la costumbre de las grandes casas, con el salmo y la almohada bajo los pies. Y durante ciento diecinueve años, nadie escribe la palabra sangre."
+    emotion: { calm: 0.32 }
+    speed: 0.91
+    pause_after_ms: 3200
+
+  # ── CAPÍTULO 6 · LAS 650 ───────────────────────────────────────────────
+  - voice: lucia_grave
+    text: "1729. Trnava. Un jesuita llamado László Turóczi publica una historia de Hungría. En sus páginas aparece por primera vez la escena completa. La condesa se baña en sangre para conservar la juventud. Y con ella aparece el origen del mito: una sirvienta le tira del pelo al peinarla, Erzsébet la abofetea, la sangre salpica su mano, y la piel bajo la mancha parece más joven."
+    emotion: { calm: 0.45 }
+    speed: 0.94
+    pause_after_ms: 1800
+
+  - voice: lucia_grave
+    text: "Turóczi no es un novelista. Es un historiador jesuita que recopila las tradiciones de su país y escribe en latín para un público culto. Su libro se reimprime, se cita, se copia a mano. Y en cada copia la escena gana un poco de precisión, porque un detalle que se cuenta dos veces adquiere contorno y pierde origen. Así se fabrica un clásico."
+    emotion: { calm: 0.44 }
+    speed: 0.93
+    pause_after_ms: 1800
+
+  - voice: lucia_grave
+    text: "Un relato perfecto. Demasiado perfecto. Porque explica el crimen con el motivo que su época esperaba de una mujer: la vanidad. No la violencia, no el poder, no el dinero. La belleza. Y esa explicación viajó mejor que cualquier documento, porque encajaba en el prejuicio y el prejuicio no necesita pruebas."
+    emotion: { calm: 0.35 }
+    speed: 0.91
+    pause_after_ms: 2600
+
+  - voice: lucia_grave
+    text: "En 1765 aparecen los expedientes con las declaraciones de los testigos. En 1817 se publican. Son las voces de las trescientas diecisiete personas que declararon en 1610. Y en ellas no hay ningún baño de sangre. La prueba que debería sostener la leyenda, cuando por fin sale a la luz, la desmiente."
+    emotion: { calm: 0.3 }
+    speed: 0.90
+    pause_after_ms: 3400
+
+  - voice: lucia_grave
+    text: "Y entonces el número crece. En 1824, el historiador Ignác Fessler escribe que la condesa se lavaba cada día en sangre humana y que esa pasión costó la vida a seiscientas doncellas nobles. Seiscientas. De treinta y seis a seiscientas en doscientos años, sin que aparezca un solo documento nuevo."
+    emotion: { calm: 0.32 }
+    speed: 0.91
+    pause_after_ms: 2800
+
+  - voice: lucia_grave
+    text: "Mediado el siglo diecinueve, un académico húngaro llamado Alajos Mednyánszky recoge la historia en un libro de viajes por el río Váh y la adorna. Añade horror, añade detalle, añade esa prosa del romanticismo que disfruta con la ruina y con la sangre. Y el siglo que inventó al vampiro encontró en Erzsébet Báthory a su vampira húngara: con castillo, con nobleza y con un crimen imposible de comprobar."
+    emotion: { calm: 0.4 }
+    speed: 0.92
+    pause_after_ms: 2200
+
+  - voice: lucia_grave
+    text: "Después vienen las seiscientas cincuenta. Y después el cine, la novela, el videojuego, el museo, la ruta turística. Cada versión añade un detalle: la jaula, el hierro, el baño de medianoche, la doncella que escapa. Ninguna añade una prueba. Porque una leyenda no se construye sumando evidencia. Se construye sumando imágenes."
+    emotion: { calm: 0.35 }
+    speed: 0.93
+    pause_after_ms: 2600
+
+  - voice: lucia_grave
+    text: "Hay un detalle que casi nadie menciona y que a mí me parece el más elocuente de toda la historia. El relato del baño de sangre lo escribe un jesuita sobre una familia calvinista, cien años después, en un reino donde los Báthory habían desafiado al emperador. La leyenda no nace de un archivo. Nace de una conveniencia."
+    emotion: { calm: 0.28 }
+    speed: 0.90
+    pause_after_ms: 3200
+
+  - voice: lucia_grave
+    text: "Y hay una última capa, la más moderna. Cuando el cine necesitó un monstruo femenino, encontró a Erzsébet. Cuando el siglo veinte necesitó una vampira, la llamó la Drácula mujer. Cuando la cultura pop necesitó una villana elegante, la vistió de negro. Cada época no descubrió a Báthory: la reescribió para que sirviera a su propio miedo."
+    emotion: { calm: 0.33 }
+    speed: 0.92
+    pause_after_ms: 2800
+
+  # ── CAPÍTULO 7 · LA FORTUNA ────────────────────────────────────────────
+  - voice: lucia_grave
+    text: "Queda la pregunta que casi ningún documental hace. ¿A quién le convenía que Erzsébet Báthory fuera culpable? La respuesta está en el mapa."
+    emotion: { calm: 0.4 }
+    speed: 0.93
+    pause_after_ms: 2400
+
+  - voice: lucia_grave
+    text: "Sus dominios eran los más ricos del reino. Sus rentas superaban las de la corona. Y su familia estaba emparentada con el príncipe rebelde de Transilvania y con el rey de Polonia. En 1610, Hungría era un territorio disputado entre Viena y los señores locales. Una viuda calvinista con ese patrimonio no era una vecina. Era un actor político."
+    emotion: { calm: 0.35 }
+    speed: 0.92
+    pause_after_ms: 2400
+
+  - voice: lucia_grave
+    text: "Thurzó tenía agravios personales con ella. Y tenía, sobre todo, algo que la historia de Hungría no discute: tras la detención, los bienes de la condesa pasaron a la corona. La familia litigó durante décadas. Recuperó títulos, recuperó parte de las rentas. No recuperó el poder."
+    emotion: { angry: 0.25, calm: 0.3 }
+    speed: 0.92
+    pause_after_ms: 2600
+
+  - voice: lucia_grave
+    text: "El litigio se alarga generaciones. Los hijos reclaman, los nietos reclaman, la cámara real responde y aplaza. Al final la casa Nádasdy conserva el nombre y pierde la base: los castillos pasan a otras manos, las rentas se reparten, los archivos se dispersan. Cuando un patrimonio se dispersa, la historia que lo explicaba también."
+    emotion: { calm: 0.4 }
+    speed: 0.93
+    pause_after_ms: 2000
+
+  - voice: lucia_grave
+    text: "Dos explicaciones se han turnado durante cuatro siglos. La primera: Erzsébet Báthory fue una asesina protegida por su rango, que cayó cuando empezó a tocar a hijas de la nobleza menor. La segunda: fue una mujer incómoda a la que se le fabricó un crimen para quedarse con su tierra. Las dos tienen defensores serios. Y ninguna de las dos puede probarse con lo que hay."
+    emotion: { calm: 0.33 }
+    speed: 0.91
+    pause_after_ms: 3200
+
+  - voice: lucia_grave
+    text: "En el siglo veinte el caso se vuelve a abrir, y conviene decir que no hay consenso. La investigadora húngara Irma Szádeczky-Kardoss publicó en 1981 un libro titulado, sin rodeos, Justicia para Erzsébet Báthory, y sostuvo que fue víctima de un complot político. Otros historiadores aceptan el expediente y sostienen que hubo asesinatos, muchos, cometidos por una mujer que tenía poder para ocultarlos. Las dos lecturas caben en los documentos. Eso es lo que hace este caso tan difícil y tan útil."
+    emotion: { calm: 0.32 }
+    speed: 0.91
+    pause_after_ms: 3000
+
+  - voice: lucia_grave
+    text: "Y esa es, quizá, la conclusión más honesta que permite este caso. No sabemos si era culpable. Solo sabemos que no se le permitió demostrar que no lo era. La diferencia entre esas dos frases es toda la civilización."
+    emotion: { calm: 0.3 }
+    speed: 0.90
+    pause_after_ms: 3400
+
+  # ── CAPÍTULO 8 · EL MURO ───────────────────────────────────────────────
+  - voice: lucia_grave
+    text: "Queda el muro. Una habitación sin ventanas en un castillo en lo alto de una colina, en la actual Eslovaquia. Tres años y ocho meses. Comida por un agujero. Una mujer que había administrado un territorio del tamaño de un país, reducida a un cuarto y una rendija."
+    emotion: { sad: 0.5 }
+    speed: 0.90
+    pause_after_ms: 2800
+
+  - voice: lucia_grave
+    text: "Y queda una ausencia que no se puede rellenar con nada. En todo el expediente no hay un solo cuerpo identificado. No hay una fosa. No hay una lista de nombres. No hay una madre que haya reconocido a una hija. La historia más famosa de la nobleza húngara se sostiene sobre una violencia que existió y sobre unas víctimas que, en el papel, no tienen nombre."
+    emotion: { calm: 0.3 }
+    speed: 0.90
+    pause_after_ms: 3000
+
+  - voice: lucia_grave
+    text: "Hoy Čachtice es una ruina visitable. Hay entradas, hay folletos, hay una figura de cera. Y en el folleto está ella, bañándose en sangre, con seiscientas cincuenta víctimas. La leyenda es el negocio. La verdad no vende entradas."
+    emotion: { calm: 0.4 }
+    speed: 0.93
+    pause_after_ms: 2400
+
+  - voice: lucia_grave
+    text: "Así que no. No hay una tina. No hay seiscientas cincuenta doncellas. Hay trescientas diecisiete declaraciones, treinta y seis cuerpos posibles, un juicio que nunca se celebró y una historia escrita ciento diecinueve años tarde por un hombre que no la conoció."
+    emotion: { calm: 0.32 }
+    speed: 0.90
+    pause_after_ms: 3000
+
+  - voice: lucia_grave
+    text: "Erzsébet Báthory murió sin sentencia. La condenaron igual. Y después le fabricaron un crimen a la altura de la condena, porque treinta y seis mujeres muertas no bastaban para explicar por qué el mundo necesitaba odiarla."
+    emotion: { calm: 0.28 }
+    speed: 0.89
+    pause_after_ms: 3200
+
+  - voice: lucia_grave
+    text: "La peor condena no fue el muro. Fue el relato."
+    emotion: { calm: 0.25 }
+    speed: 0.88
+    pause_after_ms: 3800

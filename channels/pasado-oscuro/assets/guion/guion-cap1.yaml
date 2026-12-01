@@ -1,0 +1,120 @@
+# ─── CAPÍTULO 1 · LA LEYENDA Y EL EXPEDIENTE ─────────────────────────────
+# Escenas: hook → contexto (generado por el instrumento) → escalada.
+# El guion manda; la duración es suelo de referencia, no tijera.
+# Ritmo: cada línea es un beat; el silencio va escrito, nunca pedido al modelo.
+# Voz: pipeline ratificado — Ming 3 (freeform, temperature=1.0, seed=1895) →
+#      Chatterbox VC a super-m5/ref.wav. Sin emotion/speed: medidos inertes
+#      (speed) y contraproducentes (emotion sube el tono).
+# Registro: craft/prose.md + craft/prose-prompt.md + craft/platform.md.
+# Fuentes de los hechos rigid: índice al final del fichero.
+
+lines:
+
+  # ── ESCENA 1 · HOOK ─────────────────────────────────────────────────────
+  - text: "Imagina la escena."
+    pause_after_ms: 800
+
+  - text: "Una mujer desnuda en una tina de sangre, para mantener su juventud. Alrededor, doncellas desangradas, apartadas como vasijas vacías, mientras otras esperan su turno."
+    pause_after_ms: 1400
+
+  - text: "La llaman la primera asesina serial de la historia, la primera vampira... condesa sangrienta."
+    pause_after_ms: 900
+
+  - text: "Su nombre es Elisabeth Báthory. Condesa. Viuda. Dueña de tierras que no se acaban."
+    pause_after_ms: 1100
+
+  - text: "¿Buscaba la juventud con la vida de las muchachas de su castillo? ¿O fue una trampa para apartarla del poder?"
+    pause_after_ms: 1500
+
+  # ── ESCENA 2 · CONTEXTO — generado por el instrumento 2026-12-01 ───────
+  # Un escritor, cinco párrafos, composiciones que varían: 2L/3M/1S ·
+  # 1L/5M/1S · 3L/2M/1S · 0L/6M/1S · 2L/3M/1S con mapa invertido.
+  # Medida ~11,5/13 del rubric de prose-prompt.md. Residuos declarados en el
+  # chat: "pasó a su bandera" (metonimia), "los que la atendieron" (fuente
+  # estrechada) y la frase humana de P3 (institucional).
+  - text: "En 1560, al norte mandaba la casa de Habsburgo sobre sus obispados y sus ciudades. Al sur gobernaba el sultán desde la derrota de Mohács en 1526, cuando media Hungría pasó a su bandera con sus fortalezas y sus caminos. Los Báthory eran calvinistas entre católicos y aun así la familia más rica del reino. De esa casa había salido el tío Esteban, que fue rey de Polonia y príncipe de Transilvania. El noble no pagaba tributos, así que su trigo se quedaba en sus graneros, y al calabozo sólo entraba con un papel firmado por la corona. En Ecsed tiritaba una recién nacida."
+    pause_after_ms: 1000
+
+  - text: "Elisabeth nació en 1560 en el castillo de Ecsed y aprendió a leer en latín, griego, alemán y húngaro, cuatro lenguas con las que después disputaría, carta por carta, con los administradores de sus haciendas. Esas cartas sobreviven, y en ellas se la ve insistir línea a línea hasta que la respuesta trae su firma. De niña sufría ataques, y su siglo los llamaba la enfermedad de la caída; hoy se leen como epilepsia. La receta de entonces ponía sangre de alguien sano en los labios. De Elisabeth no consta esa sangre. Alta y de pelo claro, así la describen los que la atendieron. Quienes la servían cargaban con el humor de sus dolores de cabeza."
+    pause_after_ms: 1000
+
+  - text: "En 1575, a los quince años, la casaron con Ferenc Nádasdy por alianza, y recibió Čachtice con diecisiete pueblos y un castillo de piedra sobre una roca. Ferenc Nádasdy, el Señor Negro, era soldado célebre, y desde 1578 mandó las tropas del reino en la frontera, donde la larga guerra contra el turco no daba tregua. Mientras él estaba en la guerra, ella llevaba la casa y firmaba las órdenes que recogían las rentas. En la Guerra Larga curaba a los enfermos y refugiaba a los que huían del turco, así que la casa olía a vendajes y a sopa. Tuvo cinco hijos, dos murieron niños, y los otros crecieron con amas y preceptores. Nádasdy murió en 1604 y todo quedó suyo."
+    pause_after_ms: 1000
+
+  - text: "Čachtice se alza sobre una roca en el norte del reino, y sus inviernos duraban meses enteros. Cuando la nieve cerraba los pasos, el castillo se quedaba sin noticias del mundo. Las familias nobles enviaban a sus hijas uno o dos años a servir en una gran casa del reino. Allí aprendían a leer, bordar y servir en una corte, entre velas encendidas y galerías de piedra fría. Esa corte de muchachas, con sus vestidos y sus peines, era toda la población femenina de sus castillos. Una muchacha cruzaba las galerías con el hilo enredado en los dedos. De noche, sólo quedaba el silencio."
+    pause_after_ms: 1000
+
+  - text: "En 1514 la rebelión de los siervos se extinguió y el campesino quedó atado a la tierra para siempre, y su trabajo gratuito sostenía la casa del señor. El noble vivía al otro lado de esa ley, y nadie lo detenía sin juicio ni le cobraba tributos, porque en todo el reino su único juez era la corona. Las manos que araban esa tierra del señor no veían una moneda. En las casas nobles los castigos eran la disciplina de cada día. La muerte de una criada no encontraba perseguidor. La de una muchacha de familia noble llegaba hasta el oído del rey."
+    pause_after_ms: 1600
+
+  # ── ESCENA 3 · ESCALADA — el expediente abre la grieta ─────────────────
+  - text: "En ese mundo, en 1610, llegó una orden del rey de Hungría: investigar lo que se contaba de los castillos de Elisabeth Báthory."
+    pause_after_ms: 900
+
+  - text: "El encargado fue György Thurzó, el palatino: el juez supremo del reino, el hombre que hablaba en nombre de la corona."
+    pause_after_ms: 700
+
+  - text: "Thurzó no fue en persona. Envió notarios, y los notarios recorrieron los pueblos uno por uno, casa por casa, pregunta por pregunta."
+    pause_after_ms: 800
+
+  - text: "Casi trescientas personas declararon: campesinos, criados, curas, amas de cría, algún noble de los alrededores. Todos los que habían pasado cerca de un castillo de la condesa en los últimos veinte años."
+    pause_after_ms: 900
+
+  - text: "La mayoría no había visto nada. Repetían lo que les había llegado, y lo que les había llegado llevaba años circulando de cocina en cocina por todo el reino."
+    pause_after_ms: 1000
+
+  - text: "Cuatro criados de la casa fueron detenidos y los interrogaron bajo tortura, que era la forma habitual de arrancar una confesión en aquel siglo."
+    pause_after_ms: 900
+
+  - text: "De sus confesiones salieron entre treinta y seis y cincuenta y una muertes."
+    pause_after_ms: 1200
+
+  - text: "El número que hoy se repite no salió de ahí."
+    pause_after_ms: 1600
+
+# ─── ÍNDICE DE FUENTES DE LOS HECHOS RIGID ────────────────────────────────
+# SOCIEDAD
+# Mohács 1526, reino partido, nobleza exenta de impuestos, siervo atado a la
+#   tierra, derecho del noble a no ser arrestado sin juicio / obediencia solo
+#   al rey / siervos sin dónde reclamar:
+#   https://es.wikipedia.org/wiki/Nobleza_y_realeza_en_el_Reino_de_Hungr%C3%ADa
+# rebelión sierva de 1514 y ejecución de Dózsa sobre trono de hierro candente;
+#   "verdadera y eterna servidumbre"; trabajo gratuito del campesino como
+#   soporte de la economía:
+#   http://cdsa.aacademica.org/000-010/174.pdf
+# matar a una criada no era un crimen perseguido (la alcurnia de la víctima
+#   cambiaba las reglas) — lectura de Bledsaw vía National Geographic:
+#   https://historia.nationalgeographic.com.es/a/elizabeth-bathory-condesa-sangrienta_25570
+# MUJER
+# 1560 Ecsed, sobrina de Esteban Báthory, calvinista, latín/griego/alemán/
+#   húngaro; 1578 Nádasdy jefe de las tropas; refugio a los que huían del turco;
+#   responsabilidad sanaria de sus tierras; Guerra Larga 1593-1606; hijos y
+#   muertes infantiles (Andrés 1603); Nádasdy muere 1604; herencia del hermano
+#   Esteban 1605; Čachtice y diecisiete pueblos como regalo de bodas; la
+#   correspondencia sobreviviente muestra que llevaba la casa con mano dura:
+#   https://en.wikipedia.org/wiki/Elizabeth_B%C3%A1thory
+#   https://www.foundagrave.com/grave/elizabeth-bathory
+#   http://www.ecs-imperial.org/library/essays/Article-Bathory.pdf
+# ataques de la infancia ("falling sickness", hoy posible epilepsia) y el
+#   tratamiento contemporáneo con sangre del no enfermo — consta el tratamiento
+#   de la época, NO que a Elisabeth se lo aplicaran:
+#   https://en.wikipedia.org/wiki/Elizabeth_B%C3%A1thory
+# dolores de cabeza frecuentes y mal humor consecuente; ATRIBUCIÓN de la
+#   descripción física y del carácter (alta, pelo claro, inteligente,
+#   obstinada, viva de genio) — atribución, no registro duro:
+#   https://headstuff.org/culture/history/elizabeth-bathory-the-bloody-countess
+# corte de muchachas (hijas de nobles enviadas a aprender servicio de corte):
+#   https://www.historyhit.com/the-blood-countess-facts-about-elizabeth-bathory
+# EXPEDIENTE
+# 1610 orden del rey / Thurzó palatino / notarios Keresztúry y Cziráky:
+#   https://en.wikipedia.org/wiki/Elizabeth_B%C3%A1thory
+# criados detenidos e interrogados bajo tortura (Bytča, 1611):
+#   https://www.britannica.com/biography/Elizabeth-Bathory
+# ~300 declaraciones, mayoría sin información útil (rumor o nada):
+#   https://truecrimeart.com/cases/elizabeth-bathory  (recuento de Várkonyi)
+# confesiones: entre 36 y 51 muertes:
+#   https://www.biography.com/crime/elizabeth-bathory
+# nunca fue juzgada — material del capítulo 5, NO se paga aquí:
+#   https://www.britannica.com/biography/Elizabeth-Bathory
+# Leyenda del baño de sangre, primera aparición en Turóczi 1729 (cap. 6):
+#   https://es.wikipedia.org/wiki/Erzs%C3%A9bet_B%C3%A1thory

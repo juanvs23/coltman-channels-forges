@@ -1,0 +1,70 @@
+<template id="bars-template">
+  <div data-composition-id="bars" data-width="1920" data-height="1080" data-duration="300">
+    <canvas id="scene"></canvas>
+    <style>[data-composition-id="bars"] #scene { width:1920px; height:1080px; display:block; }</style>
+    <script type="module">
+      import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js";
+
+      const CEILING = 7857;
+      const CARD = 8188;
+      const HMAX = 9000;
+      const bars = [
+        { label: "voz",     value: 1610, color: 0x4a9eff, at: 75  },
+        { label: "musica",  value: 5500, color: 0x9b5de5, at: 100 },
+        { label: "klein",   value: 4815, color: 0x4ac9a8, at: 125 },
+        { label: "MOSS",    value: 6188, color: 0xf15bb5, at: 150 },
+        { label: "no cabe", value: 8514, color: 0xff4d4d, at: 175 },
+        { label: "si cabe", value: 6261, color: 0x4ade80, at: 200 },
+      ];
+      const canvas = document.getElementById("scene");
+      const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false });
+      renderer.setSize(1920, 1080, false);
+      renderer.setClearColor(0x0b0b12, 1);
+      const scene3 = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(38, 1920/1080, 0.1, 100);
+      camera.position.set(0, 3.2, 13);
+      camera.lookAt(0, 1.6, 0);
+      scene3.add(new THREE.AmbientLight(0xffffff, 0.55));
+      const key = new THREE.DirectionalLight(0xffffff, 1.1);
+      key.position.set(4, 8, 6); scene3.add(key);
+      const rim = new THREE.DirectionalLight(0x6688ff, 0.35);
+      rim.position.set(-6, 3, -4); scene3.add(rim);
+      const floor = new THREE.Mesh(new THREE.PlaneGeometry(15, 20),
+        new THREE.MeshStandardMaterial({ color: 0x14141c, roughness: 0.9 }));
+      floor.rotation.x = -Math.PI/2; scene3.add(floor);
+      const ceilGeo = new THREE.BufferGeometry().setFromPoints([
+        new THREE.Vector3(-9, CEILING/HMAX*5, 0), new THREE.Vector3(9, CEILING/HMAX*5, 0)]);
+      scene3.add(new THREE.Line(ceilGeo, new THREE.LineBasicMaterial({ color: 0xffd166 })));
+      const meshes = bars.map((b, i) => {
+        const geo = new THREE.BoxGeometry(1.5, 1, 1.5);
+        geo.translate(0, 0.5, 0);
+        const mat = new THREE.MeshStandardMaterial({ color: b.color, roughness: 0.35,
+          metalness: 0.15, transparent: true, opacity: 0 });
+        const m = new THREE.Mesh(geo, mat);
+        m.position.x = -5.5 + i * 2.2; m.scale.y = 0.0001;
+        scene3.add(m);
+        return { ...b, mesh: m, mat, h: b.value/HMAX*5 };
+      });
+      function barState(b, t) {
+        const grow = Math.max(0, Math.min(1, (t - b.at) / 1.5));
+        const ease = 1 - Math.pow(1 - grow, 3);
+        return { h: b.h * Math.max(ease, 0.0001), opacity: Math.min(1, grow * 1.4) };
+      }
+      function renderAt(t) {
+        for (const b of meshes) {
+          const s = barState(b, t);
+          b.mesh.scale.y = s.h; b.mat.opacity = s.opacity;
+        }
+        camera.position.x = Math.sin(t * 0.12) * 0.6;
+        camera.lookAt(0, 1.6, 0);
+        renderer.render(scene3, camera);
+      }
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      window.__hf.buildReady["bars"] = Promise.resolve(renderer);
+      window.addEventListener("hf-seek", (e) => renderAt(e.detail.time));
+      renderAt(0);
+
+    </script>
+  </div>
+</template>

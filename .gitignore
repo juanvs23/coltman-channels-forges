@@ -4,4 +4,16 @@ __pycache__/
 .hyperframes/
 *.mp4
 *.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
 measurements/
+
+# binaries — an installer is not an asset of this project (2026-12-01)
+*.rpm
+*.wav
+*.mp4
+*.deb
+*.AppImage

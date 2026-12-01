@@ -1,0 +1,16 @@
+# Portado el 2026-12-01 desde agentic-manages-network-channels-old,
+#   network/application/profiles/research/fiction-original.yaml
+# Verificado campo por campo contra el original. `contract: §11` refiere a
+# docs/contracts.md del repo origen, que no cruza: la referencia queda como
+# trazabilidad, no como promesa de un fichero presente.
+
+name: fiction-original
+agent: imaginador
+contract: §11
+claim_shape: campos id, text, quote, url, retrieved_at
+ledger: world-bible
+what_is_a_claim: "un hecho establecido por la biblia del canal"
+locator: "id de entrada de la biblia"
+verification: "coherencia interna — el mundo no se contradice"
+entities: "personajes, lugares, leyes, objetos de la biblia"
+coherence: "las reglas del mundo tal como la biblia las declara"

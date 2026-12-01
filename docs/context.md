@@ -1,0 +1,62 @@
+# Context
+
+The purpose, the structure, the vocabulary, and the known issues. This file is
+the map a new session reads first; it changes when the project does.
+
+## Purpose
+
+Build the system that turns one channel's taste into narrated video. Not one
+video —the system. A channel is data; the narrators, the images and the
+rendering are replaceable sockets behind it.
+
+## Structure
+
+```
+channels/<id>/profile.yaml        the channel: identity, research regime,
+                                  narrator, image law, SEO bounds, publication
+catalogs/                        the taste: styles, voices, deliveries,
+                                  directions, structures, music, transitions,
+                                  media, research regimes, intensity instruments
+agents/                          the five crafts, files behind the door
+craft/                           the writing law: montage, rubric, scenes,
+                                  prose, prose-prompt, platform
+tools/                           validate, brief, load, measure, gate
+workers/                         how each replaceable tool is called
+docs/                            this map, the roadmap, the changelog, and the
+                                  honest record of the narration engine
+```
+
+## Domain vocabulary
+
+| Term | Meaning |
+|---|---|
+| **regime** | how much proof a sentence needs before the narrator says it. Five exist; see below |
+| **posture** | whose mouth narrates, and where it stands toward the record. Five: witness of the scene, reader of the file, carrier of the rumor, borrowed mouth, chronicle |
+| **ceiling** | what a regime allows to be shown at all. A style that contradicts the ceiling is refused, not rounded |
+| **instrument** | a rule that keeps violent material renderable and monetizable: `blood-as-ink`, `nudity-as-silhouette`, `violence-implied`, `aftermath-not-act`, `body-as-presence`, `injury-as-consequence` |
+| **the brief** | what an actor can hold: rules that travel, prompts that stay |
+| **the door** | `tools/load.py`. One kind, one name, one file —or a refusal |
+
+## The five regimes
+
+`dramatic-history` (this channel) · `technical-documentation` ·
+`lore-canon` · `curious-facts` · `fiction-original`. Their port record and
+origins are in `PROVENANCE.md`.
+
+## Known issues
+
+1. **The prose registry is undocumented for four regimes.** Only
+   `dramatic-history` declares a narration register and a ceiling. The other
+   four inherit nothing, and a style that contradicts an existing ceiling has
+   no rule refusing it yet. See roadmap debt `REGIME-REGISTRY`.
+2. **No prose checker.** The narration engine's invariables (names, figures,
+   statuses, length) are verified by the operator's eye. See roadmap debt
+   `PROSE-LINT`.
+3. **`docs-contracts.md` disagrees with the crafts.** It predates
+   `craft/scenes.md` and `craft/platform.md`; the crafts are authoritative.
+4. **The chapter's second half is unwritten.** Chapter 1 exists (18 lines,
+   798 words, ~6:27). Chapters 2–8 are briefs and beats; the 650's birth is
+   briefed in `channels/pasado-oscuro/assets/guion/cap2-brief-completo.md`.
+5. **The git history predates this session's work** on the narration engine;
+   the crafts, the regimes and the engine record are uncommitted until the
+   first commit of this documentation set.

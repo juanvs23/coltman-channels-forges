@@ -1,0 +1,34 @@
+<template id="hook-template">
+  <div data-composition-id="hook" data-width="720" data-height="1280" data-duration="3.6">
+    <div id="hook-inner">
+      <div class="kicker">IA local · sin cuentas</div>
+      <div class="claim">Tu estudio de vídeo cabe en un ordenador</div>
+    </div>
+    <style>
+      [data-composition-id="hook"] #hook-inner {
+        position: absolute; left: 90px; width: 480px; bottom: 700px;
+        text-align: center; opacity: 1;
+      }
+      [data-composition-id="hook"] .kicker {
+        font-family: "Outfit", sans-serif; font-weight: 700; font-size: 28px;
+        letter-spacing: 0.16em; text-transform: uppercase; color: #ffd166;
+      }
+      [data-composition-id="hook"] .claim {
+        font-family: "Archivo Black", sans-serif; font-size: 46px; line-height: 1.1;
+        color: #ffffff; margin-top: 12px;
+      }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script>
+      (function () {
+        // Visible at frame 0 — that frame is the thumbnail — so it settles
+        // instead of fading in from nothing.
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#hook-inner", { scale: 1.04 }, { scale: 1.0, duration: 0.6, ease: "power2.out" }, 0);
+        tl.to("#hook-inner", { opacity: 0, duration: 0.4, ease: "power2.in" }, 3.2);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["hook"] = tl;
+      })();
+    </script>
+  </div>
+</template>

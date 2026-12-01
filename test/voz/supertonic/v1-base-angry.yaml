@@ -1,0 +1,27 @@
+title: prueba intensidad — v1-base-angry
+lines:
+  - voice: super-m5
+    text: "Una piscina llena de sangre."
+    emotion: { angry: 0.7 }
+    speed: 0.9
+    pause_after_ms: 900
+  - voice: super-m5
+    text: "La sangre de las doncellas secuestradas, arrastradas hasta Čachtice, vaciadas una a una."
+    emotion: { angry: 0.7 }
+    speed: 0.9
+    pause_after_ms: 700
+  - voice: super-m5
+    text: "Sus cuerpos, descartados como vasijas vacías al lado del dantesco acto de sacrificio."
+    emotion: { angry: 0.7 }
+    speed: 0.9
+    pause_after_ms: 900
+  - voice: super-m5
+    text: "Todo para mantener la juventud de nuestra protagonista."
+    emotion: { angry: 0.7 }
+    speed: 0.9
+    pause_after_ms: 1200
+  - voice: super-m5
+    text: "Esa es la escena que el mundo recuerda. Y esa escena no aparece en ningún documento de su época."
+    emotion: { angry: 0.7 }
+    speed: 0.9
+    pause_after_ms: 0

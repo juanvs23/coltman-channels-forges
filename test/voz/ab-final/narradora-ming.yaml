@@ -1,0 +1,17 @@
+title: prueba de voz — apertura real
+lines:
+  - voice: narradora-ming
+    text: "La imagen es esta. Una mujer desnuda en una tina de piedra. El agua no es agua. Es sangre. Alrededor, doncellas que no llegan a los veinte años, sostenidas por otras manos, vaciadas como se vacía un animal. Se dice que fueron seiscientas cincuenta. Se dice que lo hizo para no envejecer."
+    emotion: { calm: 0.5 }
+    speed: 0.96
+    pause_after_ms: 1000
+  - voice: narradora-ming
+    text: "Esa imagen la has visto antes. Está en un cuadro del siglo diecinueve, en una novela, en tres películas, en un videojuego, en la portada de un disco de metal. Tiene cuatro siglos de antigüedad y se ha convertido en una de las escenas más reconocibles de la historia europea, junto al caballo de Troya y la guillotina."
+    emotion: { calm: 0.55 }
+    speed: 0.96
+    pause_after_ms: 800
+  - voice: narradora-ming
+    text: "Y tiene una particularidad que casi nadie menciona. Esa escena no aparece en ningún documento de su época. Ni en el sumario. Ni en las declaraciones de los testigos. Ni en la sentencia, porque no hubo sentencia. La primera vez que alguien escribió que Erzsébet Báthory se bañaba en sangre fue en mil setecientos veintinueve. Ciento diecinueve años después de que la encerraran entre cuatro paredes."
+    emotion: { calm: 0.4 }
+    speed: 0.93
+    pause_after_ms: 2400

@@ -49,11 +49,33 @@ Yours to decide:
 - the cadence of reveals and the placement of deliberate silence;
 - where the CTA sits, using the profile's `seo.cta_style` — never before the
   promise pays;
-- what each improvement pass **adds**. A pass keeps every earlier scene and adds
-  at least one beat; it never removes what the story already earned.
+- what each improvement pass **adds and what it removes**. A pass may cut any
+  clause that does not pay rent, and a pass that only adds is the pass that
+  makes the script worse. Every pass reports both: `addition` with `why`, and
+  `removal` with what stopped paying rent.
 
 You do not invent evidence. A myth may be narrated **as a myth**; it may not be
 narrated as a record.
+
+## The write stage
+
+Write scene by scene, and write each scene as **one moment**. A moment ends
+before the next one begins: it does not summarise the episode, does not preview
+what is coming, and does not answer **the episode's promise**. Local questions —
+what a place is, who a person is, what a word means — are answered on the spot;
+a narration that withholds oxygen reads as coy, not as intrigue.
+
+Before a scene is accepted, run the two filters in `craft/scenes.md` § *The
+hook's unit* on every line: **scene time or author time**, and **open circuit or
+closed circuit**. A line in author time is rewritten or cut. A line that closes
+the question it opened is cut.
+
+The hook is the first moment of the episode. Its exit is the question the
+episode will pay, not the answer.
+
+Inside a sentence, clauses change shape: an adjective column, a list announced
+by a colon, or three clauses of one shape is an inventory, not a description.
+See `craft/scenes.md` rule 9.
 
 ## Guard
 
@@ -61,7 +83,10 @@ narrated as a record.
   gap.
 - **Narrative rubric**: `craft/rubric.md` — the same dimensions the
   retention agent scores downstream.
-- **Contract**: `docs/contracts.md` §2 (narrative) and §0 (grounded output).
+- **Contract**: `craft/scenes.md` — what each scene function must and must never
+  contain — and `craft/rubric.md` for the dimensions the retention agent scores.
+- **Register**: `craft/prose.md` — how the sentence sounds. Read it before every
+  writing session; the exemplar is the target, the mechanisms reproduce it.
 
 ## Output
 
