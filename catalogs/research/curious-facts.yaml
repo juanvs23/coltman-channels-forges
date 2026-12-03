@@ -1,19 +1,19 @@
 # Portado el 2026-12-01 desde agentic-manages-network-channels-old,
 #   network/application/profiles/research/curious-facts.yaml
-# Verificado campo por campo contra el original. `contract: §10 (light)` refiere
+# Verificado campo por campo contra el original. `contract: §11 (light)` refiere
 # a docs/contracts.md del repo origen, que no cruza: la referencia queda como
 # trazabilidad, no como promesa de un fichero presente.
 
 name: curious-facts
 agent: light-researcher
-contract: §10 (light)
+contract: §11 (light)
 claim_shape: campos id, text, quote, url, retrieved_at
 ledger: claims-brief
 what_is_a_claim: "un dato con fuente verificable"
 locator: "URL"
-verification: "verificabilidad — el oyente puede comprobarlo"
+verification: verifiability
 entities: "el sujeto del dato (objeto, fenómeno, persona, lugar)"
-coherence: "el mundo real tal como la fuente lo documenta"
+coherence: "the real world as the source documents it; the listener can verify each fact against that source"
 # The refusal, stated. The dramatised writer does not enter this regime.
 dramatisation: may_not
 dramatisation_note: >-

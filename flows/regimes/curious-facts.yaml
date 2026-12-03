@@ -6,7 +6,7 @@
 include: tail
 stages:
   research:
-    actor: oficio:storytelling
+    actor: oficio:researcher
     transitions:
       stage.succeeded: write
       stage.failed: end

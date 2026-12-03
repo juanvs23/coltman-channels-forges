@@ -1,0 +1,147 @@
+# Research
+
+Research turns supplied source material into a claims brief. It grounds what a
+writer may say; it does not write the narration, acquire sources, or audit the
+world beyond the material it received. The stage assembles the world, and the
+agent never fetches its own facts (contract §0).
+
+## The boundary
+
+The research world has three inputs:
+
+- `brief` — the operator's topic and requested investigation;
+- `regime` — one named file from `catalogs/research/`, carrying the role label,
+  claim shape, verification policy, ledger and coherence law;
+- `source_notes` — supplied documents or notes with verbatim excerpts and
+  locator metadata, or an explicit empty set.
+
+A channel's voice, mood, delivery, SEO and image choices are not research
+inputs. They can narrow a later rendering, never the rigor applied here.
+Memory is not a source. A URL in a note is a locator, not permission to retrieve
+anything, and no corroboration threshold is inferred from a source count.
+
+## Claim discipline
+
+A claim is one atomic statement that the supplied material can carry without
+strengthening it.
+
+- Give each claim an `id` unique within the artifact and a plain `text`.
+- Copy `quote` verbatim from the supplied note. Never manufacture a quotation
+  or improve its wording.
+- Carry `support` from the contract's closed set: `canon`, `tradition` or
+  `ambient`. Verification does not silently upgrade it.
+- Preserve a declared status: a legend or rumor remains unverified and is never
+  serialized as a documented event.
+- Copy dates, versions, retrieval timestamps and hashes from the note. A
+  missing required field is a gap, not a value for the researcher to invent.
+- Keep incompatible accounts as separate claims. More notes do not erase a
+  disagreement, and no source-count rule promotes a claim.
+
+`support`, `verification` and a canon `tier` answer different questions:
+respectively, what kind of statement this is, which regime policy governs it,
+and which canon source carries it. None substitutes for another.
+
+## Typed locators
+
+The claim layout follows the regime's declared `claim_shape`; its locator prose
+and its serialized fields must agree.
+
+| Regime | Required source identity |
+| --- | --- |
+| `dramatic-history` | `locator {url, position, sha256}`, plus the declared date and retrieval fields |
+| `technical-documentation` | `locator {url, version, sha256}`, plus the declared date and retrieval fields |
+| `curious-facts` | the claim-level `url` declared by its shape, plus `retrieved_at` |
+| `lore-canon` | `locator {work, edition, position, tier}`, plus `retrieved_at`; `date_in_world` is optional |
+| `fiction-original` | `locator {bible_entry}`, plus `retrieved_at`; this is the declared shape for the deferred world-bible lifecycle, not an imaginador implementation |
+
+For the two URL-and-hash shapes, `position` identifies the passage where the
+regime declares it, and `sha256` identifies the fetched text supplied by the
+stage. The researcher checks that these values are present; it does not fetch a
+document to produce them. `curious-facts` deliberately keeps its declared
+claim-level `url` rather than acquiring a different locator wrapper.
+
+## The lore-canon extension
+
+Every lore-canon claim carries `primary`, `secondary` or `tertiary` in
+`locator.tier`. The tier travels with that claim and is never upgraded by
+another source. The supplied material must support the tier assignment; an
+unstated tier is a gap.
+
+A contradiction is a relation between claims, never a new blended claim:
+
+```json
+{
+  "claims": ["c1", "c2"],
+  "relation": "contradicts",
+  "note": "The supplied accounts disagree about the event; neither account is withdrawn."
+}
+```
+
+Both sides remain in `claims`, each with its own work, edition, position and
+tier. The relation names the disagreement; it does not choose a winner,
+reconcile chronology, merge wording or retcon either side. This is the input
+`canon-writer` needs to mark the contradiction rather than smooth it away.
+
+## Gaps and refusal
+
+A gap is a legal, non-blocking outcome. Omit an unsupported candidate or record
+a gap that names the missing evidence or locator field. An explicit empty
+`source_notes` set produces an empty `claims` list and a gap naming the
+uninvestigated brief; it does not license invention.
+
+Fail the research stage only when the interface itself cannot be honored: the
+regime or its policy is missing or invalid, `source_notes` was not supplied even
+as an explicit empty set, or the requested regime is not routed to this agent.
+A refusal names the stage, the offending or absent input, and the exit required
+from the operator or supplying stage. A refusal is never disguised as a claim
+or a gap.
+
+## `research.json` and the claims brief
+
+For every regime whose ledger is `claims-brief`, `research.json` is the brief
+passed to the writer. There is one serialization, not a second summary that can
+drift from it:
+
+```json
+{
+  "agent": "researcher",
+  "stage": "research",
+  "regime": "lore-canon",
+  "role": "lore-keeper",
+  "verification": "canon-consistency",
+  "ledger": "claims-brief",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "An atomic claim carried by the supplied work.",
+      "quote": "The exact supplied excerpt.",
+      "support": "canon",
+      "locator": {
+        "work": "The supplied work",
+        "edition": "The supplied edition",
+        "position": "chapter/episode/page",
+        "tier": "primary"
+      },
+      "date_in_world": null,
+      "retrieved_at": "The supplied retrieval timestamp"
+    }
+  ],
+  "contradictions": [],
+  "gaps": [],
+  "source_notes": ["the full locator of each supplied note"]
+}
+```
+
+`agent` is the actual agent name; `role` copies the regime's declared role label
+and is never an agent filename. `verification` is the closed-vocabulary token,
+not its explanatory prose. `claims` uses the active regime's full declared
+shape, so other regimes replace the example locator with their own typed
+locator and declared fields. `contradictions` carries the relation above when
+lore-canon needs it and remains an empty list otherwise. `gaps` and
+`source_notes` are always explicit lists; an empty source list means the stage
+supplied no material, not that the researcher may remember some.
+
+The claims brief contains no scenes, narration, visual sheets or channel
+packaging. `fiction-original` keeps its `world-bible` ledger and provisional
+storytelling route until the deferred imaginador decision; this core does not
+serialize a world bible or author new world entries.

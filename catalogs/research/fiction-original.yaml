@@ -7,13 +7,13 @@
 name: fiction-original
 agent: imaginador
 contract: §11
-claim_shape: campos id, text, quote, url, retrieved_at
+claim_shape: "id, text, quote, locator {bible_entry}, retrieved_at"
 ledger: world-bible
 what_is_a_claim: "un hecho establecido por la biblia del canal"
 locator: "id de entrada de la biblia"
-verification: "coherencia interna — el mundo no se contradice"
+verification: internal-coherence
 entities: "personajes, lugares, leyes, objetos de la biblia"
-coherence: "las reglas del mundo tal como la biblia las declara"
+coherence: "the world's rules as the bible declares them; the world does not contradict itself"
 dramatisation: may
 dramatisation_note: >-
   El mundo es propio del canal: la dramatización inventa dentro de ese mundo y

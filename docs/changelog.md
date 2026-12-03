@@ -2,6 +2,34 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-03 · the hybrid research layer
+
+### Research
+
+- **`craft/research.md` and `agents/researcher/SKILL.md` — one shared core and
+  one regime-policy researcher.** The core owns atomic claims, closed support
+  values, typed locators, legal gaps, refusal-with-exits, the `research.json`
+  claims-brief envelope, and the lore-canon extension: `primary`, `secondary`
+  and `tertiary` tiers plus contradiction relations whose sides are preserved,
+  never merged. The researcher consumes supplied source notes or documents;
+  it never fetches its own facts and never becomes a writer or channel stylist.
+- **The declared regime agents stay role labels.** `investigator`,
+  `light-researcher`, `lore-keeper`, `spec-reader` and `imaginador` remain the
+  regimes' own vocabulary; the actual evidence-stage agent is `researcher`.
+  The verification drift is repaired against the closed English tokens, the
+  copied contract references now say §11, technical claims declare the SHA-256
+  their locator requires, and fiction claims use `bible_entry` instead of a URL.
+- **The four evidence flows route research to `oficio:researcher`.**
+  `fiction-original` remains provisionally on `oficio:storytelling`, explicitly
+  awaiting the imaginador and world-bible lifecycle decision.
+  `tests/test_research.py` adds seven guards for the door, closed verification
+  tokens, role labels, repaired shapes, flow routing and resolution, and the
+  canon-ready core.
+- **Not built, deliberately:** no source-acquisition adapter or fetch budget,
+  no imaginador or world-bible authoring, no engine, no state file or event log,
+  and no corroboration threshold. `AGENTS.md` §7 is untouched: this layer calls
+  no model and executes no stage.
+
 ## 2026-12-03 · the second channel, born from the Immaterium
 
 ### Channels

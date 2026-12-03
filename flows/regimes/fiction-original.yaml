@@ -4,6 +4,7 @@
 include: tail
 stages:
   research:
+    # Provisional until imaginador and the world-bible lifecycle are decided.
     actor: oficio:storytelling
     transitions:
       stage.succeeded: write

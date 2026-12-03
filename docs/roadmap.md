@@ -36,6 +36,16 @@ marker names the shortcut; the resolution is a step here, not a wish.
   and `AGENTS.md` §7 still holds — `flows/` never calls a model and never
   decides.
 
+- [ ] **Source acquisition and imaginador remain decisions, not components.**
+  The hybrid research layer has landed: `craft/research.md` owns the shared
+  claim and claims-brief law, `agents/researcher/SKILL.md` applies each evidence
+  regime's policy, and the four evidence flows route research to it. The agent
+  consumes supplied source notes and never fetches its own facts; who acquires
+  those notes, from where and with what budget is a separate decision.
+  `fiction-original` stays provisionally on storytelling until the world-bible
+  lifecycle decides imaginador. No acquisition adapter, imaginador, engine,
+  state file or event log is part of this layer.
+
 ## Debts
 
 ### [DEBT] PROSE-LINT — there is no checker for the prose

@@ -1,16 +1,16 @@
 name: dramatic-history
 agent: investigator
-contract: §10 (dramatic variant)
+contract: §11 (dramatic variant)
 
 # A claim is either a documented event, or a legend carried AS a legend. The
 # shape is the documented one: solidity is not negotiable, rigidity is.
 claim_shape: "id, text, quote, locator {url, position, sha256}, date, retrieved_at, status"
 what_is_a_claim: "a documented event, or a legend or rumor declared as such"
 locator: "URL + position + sha256 of the fetched text"
-verification: "anchored-dramatization — the documented fact is the floor; retelling may dramatize above it and may never contradict it"
+verification: anchored-dramatization
 ledger: claims-brief
 entities: "people, places, dates, documents, verbatim quotes"
-coherence: "dates and acts are rigid; motive, atmosphere and interior life are not"
+coherence: "dates and acts are rigid; motive, atmosphere and interior life are not; the documented fact is the floor, and retelling may dramatize above it without ever contradicting it"
 
 # The channel's own law, in three clauses the writer can be held to.
 clash_rule: >-

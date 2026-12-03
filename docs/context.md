@@ -17,13 +17,14 @@ channels/<id>/profile.yaml        the channel: identity, research regime,
 catalogs/                        the taste: styles, voices, deliveries,
                                   directions, structures, music, transitions,
                                   media, research regimes, intensity instruments
-agents/                          the five crafts, files behind the door,
-                                  plus the writer family —one writer per
-                                  regime family: screenwriter,
+agents/                          the crafts, files behind the door, plus the
+                                  shared researcher and the writer family —one
+                                  writer per regime family: screenwriter,
                                   documentary-writer, facts-writer,
                                   canon-writer
-craft/                           the writing law: montage, rubric, scenes,
-                                  dramatisation, prose, prose-prompt, platform
+craft/                           the research and writing law: research, montage,
+                                  rubric, scenes, dramatisation, prose,
+                                  prose-prompt, platform
 flows/                           the declarative flow: contract vocabulary,
                                   the shared tail, five regime flows —
                                   resolved by tools/flows.py, never executed
@@ -47,6 +48,8 @@ docs/                            this map, the roadmap, the changelog, and the
 | **the door** | `tools/load.py`. One kind, one name, one file —or a refusal |
 | **flow** | a regime's declared graph — stages, actors, transitions, loop budgets — resolved and validated by `tools/flows.py` (laws V1–V5). It prints the graph or refuses; it never executes a stage |
 | **writer family** | four writers, one per regime family, sharing `craft/prose.md` § *The oral register*; each refuses a regime whose `dramatisation` is `undeclared` or absent — silence is never a permission |
+| **researcher** | the one research agent for the four evidence regimes. It applies `craft/research.md` and the named regime policy to supplied source notes; `regime.agent` is a role label, not another agent filename |
+| **research.json** | the research artifact and, for a `claims-brief` regime, the writer's brief: closed support values, regime-shaped locators, explicit gaps and source locators; lore-canon adds tiers and unmerged contradiction relations |
 | **operator release** | the per-run override over a deterministic gate: it arrives with the operator's command on the request, never with the data, and its absence there is the default gate deciding — never a prohibition. Declared in `docs-contracts.md` §10, *The gate, and who may release it* |
 
 ## The five regimes
