@@ -47,6 +47,64 @@ mechanisms below reproduce — quoted as evidence, not adopted as a tool.
    shown doing, being done to, or saying. The narrator judges what the record
    says, never what a person was.
 
+## The oral register
+
+These laws are universal to any narration this project writes, whatever the
+regime and whatever the posture: the sentence is heard before it is read. Every
+writer references them from here instead of carrying a copy, because a law
+pasted into four agents is four laws that drift apart. What is
+dramatisation-specific —the close rule, the physical anchor, the intrigue and
+the speculation on the void— stays with the writer that owns them.
+
+**Oral syntax.** Prose breathes as a person telling a story aloud breathes.
+
+- Mandatory subordination: relative (`that`, `which`), temporal (`when`,
+  `while`, `before`), causal (`because`, `as`), concessive (`although`, `even
+  though`), conditional (`if`, `unless`). At least one subordinate clause every
+  three sentences.
+- Oral connectors: `and`, `but`, `because`, `although`, `while`, `when`, `so`,
+  `then`, `well`, `and so`.
+- Forbidden connectors (written register, AI register): `however`,
+  `nevertheless`, `therefore`, `consequently`, `likewise`, `it should be
+  noted`, `on the other hand`, `in short`, `firstly`.
+- No pure parataxis: no more than two simple sentences in a row without
+  subordination or connector. An isolated simple sentence is a deliberate beat,
+  not the default.
+- No inventory: chained existentials (`there was X. There was Y.`) and chained
+  attributives (`it was X. It was Y.`) are grouped with a colon or
+  subordinated.
+- Length variation: no three consecutive sentences of the same length. Long,
+  short, medium.
+- Air test: read it aloud. If you run out of breath, or if it sounds like a
+  file card, rewrite it.
+
+**Anti-AI prose.** The patterns below are the ones a reader recognises
+instantly, each with the repair that replaces it.
+
+- Closing aphorism —"and that is the misfortune", "and that was all", "it said
+  no more", "The largest is the most orphaned" —is replaced by leaving the
+  scene without a sententious close.
+- "not because X, but because Y" → show X and Y in separate scenes.
+- List of three or more parallel elements —"without the cell, without the
+  cold, without the bench" → one or two elements; the listener completes the
+  rest.
+- Simile of the kind "as one looks at..." → concrete detail, without the
+  comparison.
+- "something in the way that..." → name the detail: "the phone was on its edge
+  and Marco never left it like that."
+- Symmetric parallelisms, personification of abstractions, double decorative
+  adjectives ("a thick and ancient silence") and chained sensory description
+  are forbidden without repair.
+
+Dialogue: characters do not say exactly what they feel —they interrupt, fall
+silent, repeat, change subject. Exposition in a character's mouth, symmetric
+question-answer, and a character who explains his own emotion ("I am
+devastated") are forbidden.
+
+Kitchen test: would this line be said by someone telling the story in a
+kitchen? If yes, it stays. If it sounds like a record or generated text,
+rewrite it.
+
 ## Anti-patterns, each with the repair
 
 | Anti-pattern | Why it fails | Repair |

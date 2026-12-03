@@ -14,3 +14,8 @@ locator: "obra + edición + capítulo/episodio/página + tier (primary | seconda
 verification: "consistencia con el canon; contradicciones marcadas, nunca fusionadas"
 entities: "personajes, facciones, lugares, artefactos, eventos del canon"
 coherence: "las reglas del universo tal como la obra las establece"
+dramatisation: undeclared
+dramatisation_note: >-
+  Permiso no declarado: manda la consistencia con el canon y la obra fuente
+  decide, y el escritor dramatizado rechaza este régimen hasta que este fichero
+  declare uno. La deuda del régimen posee la decisión.

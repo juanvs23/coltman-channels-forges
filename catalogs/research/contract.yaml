@@ -4,12 +4,14 @@ contract:
   fields:
     required: [name, agent, contract, claim_shape, what_is_a_claim, locator,
                verification, ledger, entities, coherence]
-    optional: [legend_policy, clash_rule, retelling_libre, question_template]
+    optional: [legend_policy, clash_rule, retelling_libre, question_template,
+               dramatisation, dramatisation_note]
   vocabulary:
     agent: [investigator, light-researcher, lore-keeper, spec-reader, imaginador]
     ledger: [claims-brief, world-bible]
     verification: [correspondence, verifiability, canon-consistency,
                    versioned-precision, internal-coherence, anchored-dramatization]
+    dramatisation: [may, may_not, undeclared]
   # a regime outside this vocabulary is a name that resolves to nothing
   note: >-
     Every regime is one decision repeated: how much proof a sentence needs

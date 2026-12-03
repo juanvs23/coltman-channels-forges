@@ -1,12 +1,21 @@
 # CAPÍTULO 2 · El parto del número — BRIEF COMPLETO para decorar
 
-Canal: pasado-oscuro · régimen: dramatic-history · idioma: es · ~5 párrafos, ~110 palabras cada uno (450–550 total).
+Canal: pasado-oscuro · régimen: dramatic-history · idioma: es.
+
+Esta fase no cuenta palabras ni párrafos. El capítulo debe dar **al menos 3
+minutos de lectura en voz alta**, y esa es la única medida que se nombra aquí:
+la duración la da el material, no la instrucción. Se mide después, en la fase
+que segmenta; si falta tiempo, lo que falta es material.
 
 **EL CONTRATO DE COMPLETITUD.** Todo lo que el capítulo necesita está en este
 brief. Si un dato, un lugar, un nombre, una circunstancia o una razón NO está
 aquí, no existe: no se completa, no se supone, no se adorna. Los huecos de un
 brief incompleto se rellenan con invención, y una invención vestida de dato es
 el defecto que este brief existe para eliminar.
+
+**LOS CUATRO ESTADOS.** Cada dato llega marcado — DOCUMENTADO · ATRIBUIDO ·
+DISPUTADO · DESCONOCIDO. Un dato no cambia de estado en la prosa: lo que aquí
+es desconocido no se vuelve hecho por sonar mejor.
 
 **LO QUE EL OYENTE DEBE SOSTENER AL FINAL.** La cifra más grande del caso
 —650— salió del dato con menos cuerpo: una testigo de segunda boca sobre un
@@ -36,9 +45,9 @@ tribunal. (Fuente: Wikipedia EN; Britannica.)
 
 **P4 · La testigo.** ATRIBUIDO: una testigo declaró que Elisabeth llevaba un
 registro con 650 víctimas. El dato era de segunda boca: lo que un funcionario
-del tribunal supuestamente había visto. DESCONOCIDO: el funcionario nunca
-declaró; el registro nunca fue producido; la cifra quedó en el expediente sin
-el objeto que la sostenía. (Fuente: biography.com — "a secondhand accounting
+del tribunal decía haber visto. DESCONOCIDO: el funcionario nunca declaró; el
+registro nunca fue producido; la cifra quedó en el expediente sin el objeto que
+la sostenía. (Fuente: biography.com — "a secondhand accounting
 of what a court official had discovered — yet the official who'd supposedly
 seen this information didn't testify".)
 
@@ -80,5 +89,10 @@ registro · una testigo.
 ## CIERRE
 
 Contenido fijo, forma libre en prosa: la cifra que hoy se repite no salió de
-las confesiones ni del juicio: salió de una testigo que dijo haber visto un
-libro que nadie más vio.
+las confesiones ni del juicio. Salió de una testigo que contó lo que un
+funcionario decía haber visto: el funcionario nunca declaró y el registro nunca
+apareció.
+
+El cierre no asciende a la testigo: no vio el libro, contó lo que otro decía
+haber visto. Si el cierre la convierte en testigo ocular, el capítulo entero se
+cae.

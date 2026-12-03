@@ -14,3 +14,7 @@ locator: "id de entrada de la biblia"
 verification: "coherencia interna — el mundo no se contradice"
 entities: "personajes, lugares, leyes, objetos de la biblia"
 coherence: "las reglas del mundo tal como la biblia las declara"
+dramatisation: may
+dramatisation_note: >-
+  El mundo es propio del canal: la dramatización inventa dentro de ese mundo y
+  nunca contra el brief.

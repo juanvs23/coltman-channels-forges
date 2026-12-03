@@ -17,9 +17,13 @@ channels/<id>/profile.yaml        the channel: identity, research regime,
 catalogs/                        the taste: styles, voices, deliveries,
                                   directions, structures, music, transitions,
                                   media, research regimes, intensity instruments
-agents/                          the five crafts, files behind the door
+agents/                          the five crafts, files behind the door,
+                                  plus the writer family —one writer per
+                                  regime family: screenwriter,
+                                  documentary-writer, facts-writer,
+                                  canon-writer
 craft/                           the writing law: montage, rubric, scenes,
-                                  prose, prose-prompt, platform
+                                  dramatisation, prose, prose-prompt, platform
 tools/                           validate, brief, load, measure, gate
 workers/                         how each replaceable tool is called
 docs/                            this map, the roadmap, the changelog, and the
@@ -35,7 +39,10 @@ docs/                            this map, the roadmap, the changelog, and the
 | **ceiling** | what a regime allows to be shown at all. A style that contradicts the ceiling is refused, not rounded |
 | **instrument** | a rule that keeps violent material renderable and monetizable: `blood-as-ink`, `nudity-as-silhouette`, `violence-implied`, `aftermath-not-act`, `body-as-presence`, `injury-as-consequence` |
 | **the brief** | what an actor can hold: rules that travel, prompts that stay |
+| **scene sheet** | the dramatised layer between brief and prose: place, hour, body, object, stake, forbidden claims |
+| **visual sheet** | the eye-layer deliverable: style, character sheet, scene sheet, image prompts —produced by the screenwriter, consumed by production |
 | **the door** | `tools/load.py`. One kind, one name, one file —or a refusal |
+| **writer family** | four writers, one per regime family, sharing `craft/prose.md` § *The oral register*; each refuses a regime that has not granted it permission |
 
 ## The five regimes
 

@@ -2,6 +2,104 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-02 · the writer family
+
+### Craft
+
+- **Three new writers, one per regime family: `agents/documentary-writer`,
+  `agents/facts-writer`, `agents/canon-writer`.** Same skeleton, same idiom, same
+  contract (`"2"`, inherited from the screenwriter), same input table without a
+  `scene_sheet` row, because `craft/dramatisation.md` is not for their regimes.
+  Each carries only its own law —the documentary writer's versioned precision,
+  the facts writer's one artefact, the canon writer's tier discipline and marked
+  contradictions— and references the crafts for everything shared.
+- **`craft/prose.md` § *The oral register* — the oral syntax and the anti-AI
+  prose laws extracted from `agents/screenwriter/SKILL.md`.** They are universal
+  to any narration this project writes, and they were being carried by one agent
+  and would have been copied into four. Four copies of one law is four laws that
+  drift apart, which is the bloat defect this project rejects: the section now
+  lives once, in the generation layer, and every writer references it. What is
+  dramatisation-specific —the close rule, the physical anchor, the intrigue and
+  the speculation on the void— stayed with the screenwriter that owns them.
+- **Honest record of the state of the three: two of them serve regimes whose
+  dramatisation permission is `undeclared`.** `facts-writer` serves
+  `curious-facts` and `canon-writer` serves `lore-canon`; both regime files
+  declare `undeclared`, so both agents are built and refuse to run until the
+  operator decides, and both say so plainly in their `## Identity`. Only
+  `documentary-writer` can write today, because
+  `technical-documentation` declares `may_not` —which it honours as the
+  documentary register it is, not as a prohibition it works around. See roadmap
+  debt `REGIME-REGISTRY`.
+- The screenwriter's prose block is now one paragraph pointing at the craft, so
+  the agent is shorter by the laws it no longer repeats and its Guard is
+  unchanged.
+
+### Repo
+
+- `docs/context.md` — the `agents/` line lists the family plainly, and the
+  vocabulary table gains **writer family**.
+- `tests/e2e/screenwriter-cap2/README.md` — one sentence recording that the
+  screenwriter's prose hygiene was moved to the craft after that run, so the
+  record is of the pre-split contract. No measured result or sha256 was touched.
+
+## 2026-12-02 · the screenwriter
+
+### Craft
+
+- `agents/screenwriter/SKILL.md` — new: the dramatised narration for the ear
+  and the visual sheets for the eye, implementing `agente-version-21.md`.
+  The sections the project already owned —the scene functions and the
+  hook's unit (`craft/scenes.md`), the register and the exemplar
+  (`craft/prose.md`), the scene sheet (`craft/dramatisation.md`), and the
+  dramatisation-versus-record law
+  (`catalogs/research/dramatic-history.yaml`) —were referenced, not
+  re-pasted. The agent adds what the source contract lacked: an input
+  contract (`profile`, `brief`, `regime`, `scene_sheet`, `source_notes`) with
+  the brief as the only source of fact. Visual sheets are declared and bounded
+  against `agents/production`: the screenwriter produces them, production
+  turns them into a manifest, and the narration is never rewritten to serve a
+  sheet.
+- `agents/storytelling/SKILL.md` — one paragraph naming the screenwriter as the
+  commissionable narration agent, on the same scene sheet and the same world
+  law.
+
+### Catalogs
+
+- `catalogs/research/contract.yaml` — two new optional fields,
+  `dramatisation` and `dramatisation_note`, and a closed vocabulary for the
+  first: `may`, `may_not`, `undeclared`. A regime that has not decided declares
+  `undeclared` —never a guessed permission— which is the doctrine
+  `craft/dramatisation.md` § Activation Contract already carried in prose.
+- One declaration per regime, placed after its coherence and ceiling fields:
+  `dramatic-history` and `fiction-original` declare `may`;
+  `technical-documentation` declares `may_not`, because the fact is the fact of
+  a named version of a named system and dramatising it produces a false fact;
+  `curious-facts` and `lore-canon` declare `undeclared` and leave the decision
+  to the operator, through the regime debt.
+- `agents/screenwriter/SKILL.md` — the gate. Before the first word the agent
+  reads `regime.dramatisation`: it writes on `may`, and it refuses on
+  `may_not` or `undeclared` —or when the field is absent— naming the regime,
+  the value it declares and what the operator must decide. The inputs table
+  records the field alongside what may be dramatised and what is rigid.
+- **Honest record of the defect this closes:** four of the five regimes were
+  silent, and in this project silence is read as permission. The screenwriter
+  took `regime` as an input while nothing declared for which regimes it may
+  write, so the dramatised writer could have applied dramatic law to
+  `technical-documentation`, where dramatising is forbidden. The silence is now
+  a recorded refusal, not a licence.
+
+## 2026-12-01 · dramatisation before prose
+
+### Craft
+
+- `craft/dramatisation.md` and `craft/assets/scene-sheet-template.md` — new:
+  the model generates the scene sheet from the complete brief and a human
+  audits it before prose is written.
+- The prose engine's "The dramatic imperative" and "Character and human drama"
+  were not enough: the brief supplied no place or body, so the prose reported
+  instead of dramatising. The sheet supplies the scene material; it does not
+  replace the prose pass.
+
 ## 2026-12-01 · the narration engine, the regimes, and the record
 
 ### Catalogs

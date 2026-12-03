@@ -59,6 +59,16 @@ narrated as a record.
 
 ## The write stage
 
+Before any prose, build the scene sheet with `craft/dramatisation.md`: one block
+per movement, carrying the place, the body and the stake the narration will
+render. The prose pass may not add a scene the sheet does not carry, and the
+sheet may not assert a fact the brief does not give.
+
+The narration may also be commissioned to the screenwriter agent
+(`python3 tools/load.py oficio screenwriter`) when a chapter needs oral syntax,
+anti-AI prose, intrigue per scene and the visual sheets. It inherits the same
+scene sheet and the same world law.
+
 Write scene by scene, and write each scene as **one moment**. A moment ends
 before the next one begins: it does not summarise the episode, does not preview
 what is coming, and does not answer **the episode's promise**. Local questions —

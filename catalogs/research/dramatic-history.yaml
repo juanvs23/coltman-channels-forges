@@ -38,6 +38,14 @@ content_ceiling: >-
   the channel's declared instruments, never as spectacle. Acts the record does
   not carry are not admitted at any level.
 
+# The writer's admission, and its law. The value opens the door to the
+# dramatised writer; the law that governs him once inside is already above.
+dramatisation: may
+dramatisation_note: >-
+  Dramatisation wins the scene and loses the fact: the clash_rule and
+  retelling_libre above are its operative law, and this declaration only admits
+  the writer.
+
 # The additional level: an operator-declared release, never a default.
 content_override:
   levels: [none, stylized, implied, explicit]

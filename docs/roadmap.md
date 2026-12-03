@@ -49,7 +49,20 @@ and only one posture is proven. **Target:** each regime declares a
 and the profile's style choice is validated against the regime's ceiling.
 **Steps:** (1) write the four blocks in the regime files; (2) split
 `craft/prose.md` into hygiene (universal) and registers (per posture);
-(3) `validate` refuses a style that contradicts the ceiling.
+(3) `validate` refuses a style that contradicts the ceiling. The universal
+dramatisation layer now exists at `craft/dramatisation.md`; the permission is
+declared per regime in `catalogs/research/contract.yaml` —`may`, `may_not`,
+`undeclared`— with one line of law per regime file, and the screenwriter
+(`agents/screenwriter/SKILL.md`) —which imports the ten speculation conditions
+and the eight forbidden validation gates— refuses a regime that is refused or
+undeclared, never guessing a permission on its behalf. What remains open is
+the narration register per regime, whether speculation on the void is
+admitted, and the operator's decision on `curious-facts` and `lore-canon`,
+which still declare `undeclared`. The writer family now exists —`screenwriter`
+(`dramatic-history`, `may`), `documentary-writer` (`technical-documentation`,
+`may_not`), `facts-writer` (`curious-facts`) and `canon-writer`
+(`lore-canon`)—, and `facts-writer` and `canon-writer` are built but gated until
+`curious-facts` and `lore-canon` declare permission.
 
 ### [DEBT] CEILING-PER-REGIME — two regimes declare one
 

@@ -17,3 +17,6 @@ measurements/
 *.mp4
 *.deb
 *.AppImage
+
+# e2e run products: committed README, gitignored evidence (rule 11)
+tests/e2e/*/evidence/
