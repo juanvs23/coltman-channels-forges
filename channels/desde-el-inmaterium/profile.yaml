@@ -1,0 +1,197 @@
+# =============================================================================
+# desde-el-inmaterium/profile.yaml — lore de Warhammer 40k contado desde el
+#   Inmaterium
+#
+# A channel exists because this file does (contract 1, L1). The key structure
+# is the one in `channels/profile.guide.yaml`; every VALUE is this channel's
+# own taste, in its declared language.
+#
+# WHAT THIS CHANNEL IS: the whole setting, narrated from the Immaterium — the
+# vantage that exists outside linear time, so it can begin at the War in
+# Heaven and keep going to M41, M42 and what has not been written yet. It is
+# NOT a faction channel and NOT a novice channel: canon decides what is true,
+# contradictions between sources are marked and cited rather than merged
+# (regime `lore-canon`), and speculation is said as speculation.
+#
+# Every prose value is written in the channel's declared language, `es`, in
+# neutral professional Spanish: the values are the channel's taste, never the
+# repository's.
+# =============================================================================
+
+profile_version: 4                    # [wired]  contract 1
+
+# -----------------------------------------------------------------------------
+# IDENTITY
+# -----------------------------------------------------------------------------
+id: desde-el-inmaterium               # [wired]  equals the directory name
+name: "Desde el Inmaterium"           # [wired]  language: channel
+domain: lore                           # [planned]
+focus: canon-lore                      # [planned]
+
+# -----------------------------------------------------------------------------
+# LANGUAGE — one channel speaks one language: this one speaks Spanish.
+# -----------------------------------------------------------------------------
+language: es                          # [wired]  ISO 639-1
+
+# -----------------------------------------------------------------------------
+# CONTRACT 2 — STRUCTURE AND NARRATIVE CRAFT
+# Why:        the channel declares a SHAPE — how the story is built — never a
+#             number of minutes.
+# Philosophy: duration is an outcome measured after production (contract 12).
+# -----------------------------------------------------------------------------
+structure:
+  kind: actos                         # [planned] a name from the structures catalog
+  template: narrative-history         # [planned] a name from the structures catalog
+  formats: ["16:9"]                   # [planned]
+
+# -----------------------------------------------------------------------------
+# CONTRACT 11 — RESEARCH
+# Why:        a lore channel owes fidelity, not volume: a line that
+#             contradicts canon is not a reading — it is an invention.
+# Philosophy: claims travel with their locator. Canon decides what is true;
+#             the narration admits dramatisation (scene, atmosphere,
+#             interiority) and never invents a canon event.
+# -----------------------------------------------------------------------------
+research:
+  profile: lore-canon                 # [planned] a name from profiles/research/
+
+# -----------------------------------------------------------------------------
+# CONTRACT 2 — NARRATIVE CRAFT
+# Why:        this is where a channel sounds like itself — as data, not a prompt.
+# Philosophy: the narration gives the listener instructions to build the scene;
+#             it never delivers the scene already assembled.
+# -----------------------------------------------------------------------------
+narrative:
+  register: dramatic                  # [wired]  a slug, never prose
+  tone: "Grave y cercano, con el peso de lo que el Immaterium ya vio."  # [planned] language: channel
+  arc:                                # [wired] language: channel — per-act mandate
+    prologue: "Abre fuera del tiempo: el oyente ya está dentro antes de saber qué siglo pisa."
+    act1: "Planta el mundo y la grieta que lo va a romper; el tiempo avanza en el relato, no en la fecha."
+    act2: "Sube la presión sin repetir el acto 1: cada era cuesta más que la anterior."
+    act3: "Paga la promesa; nunca reanalices el acto anterior."
+    epilogue: "Cierra, y deja la pregunta que abre la siguiente era."
+  hooks_min: 3                        # [planned] the channel's floor of strong hooks
+  moods: [somber, tense]              # [wired]  first mood seeds the bed (catalog: P1)
+
+# -----------------------------------------------------------------------------
+# CONTRACT 6 — VOICE IDENTITY AND DELIVERY
+# Why:        the voice is the channel's most recognizable asset.
+# Philosophy: identity (WHO speaks) and delivery (HOW) are separate contracts.
+#             The only Spanish voice this project catalogs is lucia_grave.
+# -----------------------------------------------------------------------------
+narrator:
+  voice: lucia_grave                  # [wired]  read into the manifest; catalog P1
+  delivery: dramatic                  # [wired]  read into the manifest; catalog P1
+  instruct: >-                        # language: channel
+    Peso grave y cercano al micrófono. El tiempo se declara, no se comenta.
+    Baja la voz antes de cada revelación y deja que el silencio la sostenga;
+    nunca informes como un boletín, nunca apures una tragedia.
+
+# -----------------------------------------------------------------------------
+# CONTRACT 3 — RETENTION
+# -----------------------------------------------------------------------------
+retention:
+  open_loops_min: 2                   # [planned] loops tracked, not forgotten
+  max_revisions: 2                    # [wired]  POLICY: how many revision passes
+                                      # this channel tolerates. Drama decays
+                                      # under rewriting, so the policy stays
+                                      # at two, as the first channel's.
+
+# -----------------------------------------------------------------------------
+# CONTRACT 5 — IMAGE
+# Philosophy: direction decides HOW the shot is built; style decides how the
+#             FRAME looks. The dark look is the channel's signature, not a
+#             filter.
+# -----------------------------------------------------------------------------
+image:
+  direction: dramatic                 # [wired]  read into the manifest; catalog P1
+  default_style: dark-fantasy-animated  # [wired]  read into the manifest
+  styles_available: [dark-fantasy-animated, gothic-ink-wash, hard-shadows]
+                                      # [planned] roster the visual pass may draw from
+  style_palette: default              # [wired]  read into the manifest
+  representation:
+    scope: image
+    instruments:
+      - violence-implied              # war is the setting's air, never a spectacle
+
+# -----------------------------------------------------------------------------
+# CONTRACT 6 — AUDIO MIX
+# Philosophy: music and SFX sit UNDER the narration by construction (ducking).
+# -----------------------------------------------------------------------------
+audio:
+  sfx_volume: 0.4                     # [planned]
+  output_gain_db: 0.0                 # [planned] 0.0 = identity
+  ducking:                            # [wired]  read into the manifest
+    threshold: 0.05
+    ratio: 5.0
+    attack: 15                        # 1-1000 ms
+    release: 600                      # 1-5000 ms
+
+# -----------------------------------------------------------------------------
+# CONTRACT 4 — SEO
+# Why:        discovery is a channel decision; the network must not spread one
+#             channel's keywords across another.
+# Philosophy: the profile owns the vocabulary and the bounds. A title may
+#             promise drama; it may never promise a canon fact the sources do
+#             not carry.
+# -----------------------------------------------------------------------------
+seo:
+  intents: [documentary, storytelling, educational]   # [planned] closed list
+  keyword_lexicon:                    # language: channel — validated against real
+    - "warhammer 40k lore en español"  # autocomplete (Google + YouTube), 2026-12-03
+    - "inmaterium warhammer 40k"
+    - "trasfondo warhammer 40k"
+    - "warhammer 40k cronología completa"
+    - "línea temporal warhammer 40k"
+    - "gran cruzada warhammer 40k"
+    - "herejía de horus cronología"
+    - "primarcas warhammer 40k"
+    - "grimdark warhammer 40k"
+    - "warhammer 40k teorías"
+  description_contrast: "El Codex dice lo que el Imperium quiere que creas; el Inmaterium recuerda lo que ocurrió."   # language: channel
+  hashtags: ["#Warhammer40k", "#LoreEnEspañol"]   # language: channel
+  max_hashtags: 2                     # [wired]
+  cta_style: "Invita a la siguiente era; nunca exijas."   # [planned] language: channel
+  representation:
+    scope: narration
+    instruments:
+      - aftermath-not-act             # the setting's wars are consequences
+  brand_limits: >-                    # [planned] language: channel — narration content law
+    Fidelidad al canon primero: las contradicciones entre fuentes se marcan y
+    se citan, nunca se fusionan en una versión única. La dramatización es
+    registro, no licencia: escena, atmósfera e interioridad vienen de la obra,
+    y ningún personaje actúa por una razón que Black Library o el Codex no
+    sostengan. La especulación se dice como especulación, separada del
+    trasfondo publicado.
+
+# -----------------------------------------------------------------------------
+# CONTRACT 8 — PUBLICATION
+# Why:        publishing is a human decision; the schedule only proposes WHEN.
+# Philosophy: the network ALWAYS delivers private. A public push is a human
+#             decision.
+# -----------------------------------------------------------------------------
+publication:
+  default_destination: youtube-main   # [wired]  must be one of the ids below
+  destinations:                       # [wired]  a channel may publish to several
+    - id: youtube-main                #            media; one run targets ONE.
+      medium: youtube                 # resolves in catalogs/media/<medium>.yaml
+      category: education
+      video_language: es              # language: channel (declared to the platform)
+      made_for_kids: false
+      paid_promotion: false
+      uses_ai: true
+      default_visibility: private
+  schedule:                           # [planned]
+    slots: ["19:00", "21:00"]         # candidate times, HH:MM
+    timezone: "America/Bogota"        # IANA zone
+    review_buffer_hours: 24           # never schedule before now + buffer
+    days: [fri, sun]
+
+# -----------------------------------------------------------------------------
+# CONTRACT 9 — ANALYTICS FEEDBACK
+# -----------------------------------------------------------------------------
+analytics:
+  targets:                            # [planned]
+    ctr: 0.05
+    average_view_duration_pct: 0.45
+    retention_30s: 0.60

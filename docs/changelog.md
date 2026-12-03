@@ -2,6 +2,30 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-03 · the second channel, born from the Immaterium
+
+### Channels
+
+- **`channels/desde-el-inmaterium/` — the first channel of a second regime.**
+  A Spanish Warhammer 40k lore channel on the `lore-canon` regime, narrating
+  the whole setting from the vantage that sits outside linear time: from the
+  War in Heaven to M41, M42 and the speculation, with meta-lore as a declared
+  series, not a byproduct. The name comes from the operator's own proposal
+  after three rounds of naming research — the term is the setting's own
+  (`inmaterium` carries real autocomplete in both Google and YouTube) and it
+  collides with nothing. The honest caveats, recorded rather than hidden: the
+  phrase itself has no autocomplete, so the search work rides the descriptor
+  and the per-episode metadata (`seo.keyword_lexicon`), and the community
+  already uses "regreso del inmaterium" as a joke for going silent.
+- Every declared name resolves — `validate.py` and `brief.py` both exit 0
+  with `_unresolved_names: []` — and the `lore-canon` flow now resolves for a
+  REAL channel with its gate accepted: the dramatisation declaration of the
+  same date stops being a test fixture and becomes a channel. This is the
+  second real channel the project has ever had; the second voice (`es`)
+  existed, the second regime did not.
+- Not in this work unit, on purpose: the run. `AGENTS.md` §7 is untouched —
+  nothing here executes a stage. The first real episode is its own decision.
+
 ## 2026-12-03 · the operator release, declared
 
 ### Contracts

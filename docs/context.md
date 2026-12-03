@@ -51,8 +51,9 @@ docs/                            this map, the roadmap, the changelog, and the
 
 ## The five regimes
 
-`dramatic-history` (this channel) · `technical-documentation` ·
-`lore-canon` · `curious-facts` · `fiction-original`. Their port record and
+`dramatic-history` (pasado-oscuro) · `technical-documentation` (no channel
+yet) · `lore-canon` (desde-el-inmaterium) · `curious-facts` and
+`fiction-original` (no channel yet). Their port record and
 origins are in `PROVENANCE.md`.
 
 ## Known issues
