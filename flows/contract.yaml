@@ -1,0 +1,96 @@
+# The closed vocabulary of a flow. A value outside it fails validate rather
+# than being rounded to the nearest one — the same law as
+# catalogs/research/contract.yaml.
+#
+# Lineage note: docs-contracts.md §10 (transition keys, L8) and §13 (the
+# pipeline's head) are cited below for traceability, not authority — that
+# file predates the crafts, and the crafts are authoritative (docs/context.md,
+# known issue 3). What governs here is this file plus the tools/ idiom.
+contract:
+  status: provisional
+  validated_against: null
+
+  # The pipeline in run order. The order is also the law for loop detection
+  # (V4): a transition back to an earlier stage closes a loop.
+  stage_ids: [research, write, retention, seo, produce, publish]
+  terminal: [end]
+
+  # Transition keys, projected from docs-contracts.md §10 "Transition keys"
+  # (traceability, not authority — see the header). The five decision keys of
+  # the topic gate belong to §13's graph, which a flow does not include:
+  # declared so a flow that routes on one fails instead of inventing it.
+  # [planned] = declared, no reader in this feature today; never [wired].
+  outcomes:
+    wired: [stage.succeeded, stage.failed, decision.improve, decision.pass]
+    planned: [decision.accept, decision.reject, decision.custom,
+              decision.cancel, decision.archive]
+
+  # What each stage can produce. A flow's `transitions` must cover every
+  # outcome of its stages and may declare no other (V2).
+  produces:
+    research: [stage.succeeded, stage.failed]
+    write: [stage.succeeded, stage.failed]
+    retention: [decision.improve, decision.pass, stage.failed]
+    seo: [stage.succeeded, stage.failed]
+    produce: [stage.succeeded, stage.failed]
+    publish: [stage.succeeded, stage.failed]
+
+  # Actor kinds (V1), with where each resolves:
+  #   operator          the operator's own stage — resolves by kind alone
+  #   oficio:<name>     agents/<name>/SKILL.md
+  #   tool:<path>       tools/<path>, one segment, never a walk
+  actor_kinds:
+    wired: [oficio]
+    planned:
+      operator: no stage of any flow is the operator's today
+      tool: no flow names a tool under tools/ today
+
+  # Loop budgets (V4). A loop's bound is declared on the stage whose
+  # transition closes it: a self-retry closes on itself (docs-contracts.md
+  # §10 L12 — traceability), the improve loop closes on retention
+  # (docs-contracts.md §3 L3 — traceability).
+  loop_budgets:
+    wired: [revision_budget]
+    planned: [max_attempts]   # accepted by V4; no flow declares a retry loop
+    values:
+      max_attempts: positive-integer
+      revision_budget: channel    # the number is the channel's policy (§3 L3)
+
+  # include: a regime flow references the shared tail by name, written once.
+  includes:
+    wired: [tail]
+
+  # V5 — each writer's dramatisation gate, derived from its SKILL.md, never
+  # invented (the verbatim lines are quoted in the flows report and in
+  # odd/tasks/flows.md):
+  #   write   = the writer writes the regime
+  #   refuse  = the writer refuses the stage and names the exit
+  # A `refuse` verdict is flagged at load, not fatal: the flow document is
+  # valid, the refusal belongs to the write stage, and naming it at load is
+  # how the runtime refusal moves earlier — before the research is paid.
+  dramatisation_gate:
+    screenwriter:
+      may: write            # "With `may` you write."
+      may_not: refuse       # "With `may_not` you refuse the stage and name the exit."
+      undeclared: refuse    # "With `undeclared` ... you refuse too"
+      absent: refuse        # "...or when the field is absent"
+    documentary-writer:
+      may_not: write        # "the regime declares `may_not`"
+      may: refuse           # ambiguous in its SKILL — conservative, never guess
+      undeclared: refuse
+      absent: refuse
+    facts-writer:
+      may: write            # "Use when ... its regime has declared dramatisation."
+      may_not: write
+      undeclared: refuse    # "If it is `undeclared`, or the field is absent, refuse the stage"
+      absent: refuse
+    canon-writer:
+      may: write            # "Use when ... its regime has declared dramatisation."
+      may_not: write
+      undeclared: refuse    # "If it is `undeclared`, or the field is absent, refuse the stage"
+      absent: refuse
+
+  note: >-
+    Every stage, outcome, actor kind and budget key is declared here; a value
+    outside this vocabulary fails validate rather than being rounded to the
+    nearest one. [planned] marks a declared key with no reader today.

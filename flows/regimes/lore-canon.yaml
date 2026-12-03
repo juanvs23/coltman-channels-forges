@@ -1,0 +1,17 @@
+# lore-canon — the head (research → write), then the shared tail.
+# The writer follows the regime's dramatisation gate (V5): this regime
+# declares `undeclared`, and canon-writer refuses the stage while it is
+# undeclared. The flow resolves and the refusal is flagged at load — the
+# gate is checked early, not opened; the regime debt owns the decision.
+include: tail
+stages:
+  research:
+    actor: oficio:storytelling
+    transitions:
+      stage.succeeded: write
+      stage.failed: end
+  write:
+    actor: oficio:canon-writer
+    transitions:
+      stage.succeeded: retention
+      stage.failed: end

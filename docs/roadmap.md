@@ -22,6 +22,18 @@ marker names the shortcut; the resolution is a step here, not a wish.
   witness-of-the-scene and carrier-of-the-rumour; the reader-of-the-file needs
   another throat and it is cloned with a measured reason, not on faith.
 
+- [ ] **The flows resolver landed; the motor has not.** `flows/` now holds
+  the declarative flow — contract vocabulary, shared tail, five regime flows,
+  the V1–V5 validator — and `tools/flows.py` resolves a regime's graph or
+  refuses; nothing executes it. The engine decision is deferred (provisional
+  B1: the session is the motor). Three things it does not close: prose is
+  still unchecked (`PROSE-LINT` stays open — flows validate the graph, not
+  the text); the dramatisation gate is checked at load but not open —
+  `curious-facts` and `lore-canon` still declare `undeclared` and
+  `facts-writer`/`canon-writer` stay gated (`REGIME-REGISTRY` stays open);
+  and `AGENTS.md` §7 still holds — `flows/` never calls a model and never
+  decides.
+
 ## Debts
 
 ### [DEBT] PROSE-LINT — there is no checker for the prose

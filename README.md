@@ -27,8 +27,9 @@ second door and no glob. Read `AGENTS.md` before anything else: it is the law.
 | `channels/` | a channel is data — profiles, and the assets a run produced |
 | `catalogs/` | **styles** (16 how the frame looks) · **voices** (3) · **deliveries**, **directions**, **structures**, **music**, **transitions** · **media** · **research** (5 regimes: how much proof a sentence needs) · **intensity** (6 instruments for rendering violence) |
 | `agents/` | the five crafts as files behind the door. Never installed |
+| `flows/` | the declarative flow: closed contract vocabulary, the shared tail, five regime flows — resolved by `tools/flows.py`, never executed |
 | `craft/` | the writing law: `law.md`, `montage.md`, `rubric.md`, `scenes.md`, `prose.md`, `prose-prompt.md`, `platform.md` |
-| `tools/` | `validate.py` (every NAME resolves), `brief.py` (the plan an agent can hold), `load.py` (the door), `measure.py`, `gate.sh` |
+| `tools/` | `validate.py` (every NAME resolves), `brief.py` (the plan an agent can hold), `load.py` (the door), `flows.py` (a regime's graph, V1–V5), `measure.py`, `gate.sh` |
 | `docs/` | context, roadmap, changelog, and the honest record of the narration engine |
 | `workers/` | how to call the tools that exist. The tools are replaceable |
 

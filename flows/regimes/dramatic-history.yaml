@@ -1,0 +1,15 @@
+# dramatic-history — the head (research → write), then the shared tail.
+# The writer follows the regime's dramatisation gate (V5): this regime
+# declares `may`, and the screenwriter writes on `may`.
+include: tail
+stages:
+  research:
+    actor: oficio:storytelling
+    transitions:
+      stage.succeeded: write
+      stage.failed: end
+  write:
+    actor: oficio:screenwriter
+    transitions:
+      stage.succeeded: retention
+      stage.failed: end

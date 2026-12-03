@@ -24,7 +24,10 @@ agents/                          the five crafts, files behind the door,
                                   canon-writer
 craft/                           the writing law: montage, rubric, scenes,
                                   dramatisation, prose, prose-prompt, platform
-tools/                           validate, brief, load, measure, gate
+flows/                           the declarative flow: contract vocabulary,
+                                  the shared tail, five regime flows —
+                                  resolved by tools/flows.py, never executed
+tools/                           validate, brief, load, measure, gate, flows
 workers/                         how each replaceable tool is called
 docs/                            this map, the roadmap, the changelog, and the
                                   honest record of the narration engine
@@ -42,6 +45,7 @@ docs/                            this map, the roadmap, the changelog, and the
 | **scene sheet** | the dramatised layer between brief and prose: place, hour, body, object, stake, forbidden claims |
 | **visual sheet** | the eye-layer deliverable: style, character sheet, scene sheet, image prompts —produced by the screenwriter, consumed by production |
 | **the door** | `tools/load.py`. One kind, one name, one file —or a refusal |
+| **flow** | a regime's declared graph — stages, actors, transitions, loop budgets — resolved and validated by `tools/flows.py` (laws V1–V5). It prints the graph or refuses; it never executes a stage |
 | **writer family** | four writers, one per regime family, sharing `craft/prose.md` § *The oral register*; each refuses a regime that has not granted it permission |
 
 ## The five regimes
@@ -64,6 +68,7 @@ origins are in `PROVENANCE.md`.
 4. **The chapter's second half is unwritten.** Chapter 1 exists (18 lines,
    798 words, ~6:27). Chapters 2–8 are briefs and beats; the 650's birth is
    briefed in `channels/pasado-oscuro/assets/guion/cap2-brief-completo.md`.
-5. **The git history predates this session's work** on the narration engine;
-   the crafts, the regimes and the engine record are uncommitted until the
-   first commit of this documentation set.
+5. **The only untracked path is `.atl/`.** The crafts, the regimes, the
+   flows and the documentation set are committed; `.atl/` is a tool-generated
+   skill registry and is deliberately not part of this repository's content —
+   it stays out of the tree.

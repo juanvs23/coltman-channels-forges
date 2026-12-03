@@ -59,6 +59,17 @@ for something.
 Everything else resolves through `tools/brief.py`, which is code. It reads the
 catalogs so the agent does not have to.
 
+A flow resolves through its own tool, never through the door:
+
+```
+python3 tools/flows.py <regime>
+```
+
+It reads the flow YAML, validates the graph against `flows/contract.yaml`
+(V1–V5) and prints it, or refuses. It serves no catalog, runs no stage and
+executes nothing — the door above is still the only way a craft is read, and
+§7 still holds: it never calls a model, never decides.
+
 ## 3. Rules travel, prompts stay
 
 A catalog field is either a RULE or a PROMPT, and the difference is kind, not

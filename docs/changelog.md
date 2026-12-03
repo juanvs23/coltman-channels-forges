@@ -2,6 +2,54 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-03 · the declarative flow resolver
+
+### Flows
+
+- **`flows/` — the flow as data: `contract.yaml` (the closed vocabulary —
+  stage ids, transition keys, actor kinds, loop budgets, and each writer's
+  dramatisation gate), `tail.yaml` (the shared tail
+  `retention → seo → produce → publish`, written once), and five regime flows,
+  each a head (`research → write`) plus `include: tail`.** Five regimes ×
+  the tail composes by addition instead of by product. `docs-contracts.md`
+  §10 (L8) and §13 are cited for lineage only — traceability, not authority:
+  that file predates the crafts and the crafts govern (context known issue 3);
+  what governs here is `flows/contract.yaml` plus the `tools/` idiom.
+- **`tools/flows.py` — resolves and validates a graph; it never executes
+  anything.** Same idiom as `validate.py` and `load.py`: read YAML, print or
+  refuse, no model, no network, no writes. The laws: V1 every actor resolves
+  (`operator`, `oficio:<name>`, `tool:<path>`); V2 every stage declares a
+  transition for every outcome it can produce; V3 every transition targets a
+  stage that exists (or `end`); V4 every loop declares its budget; V5 the
+  writer's dramatisation gate against the regime's declared value. Exit 0 the
+  graph holds, 1 a refused law, 2 usage or unknown regime — every refusal
+  names the offending value and the exit.
+- **V5 moves the regime refusal from runtime to load time; it does not open
+  the gate.** `curious-facts` and `lore-canon` still declare
+  `dramatisation: undeclared`: their flows resolve with the refusal FLAGGED
+  (exit 0) because the SKILLs refuse the *write stage*, not the flow
+  document — the refusal text (regime, value, writer, exits) is named at
+  load, before the research is paid for. `facts-writer` and `canon-writer`
+  remain gated and still need the operator's decision. Gate checked at load
+  is not gate open: roadmap debt `REGIME-REGISTRY` stays fully open.
+- **What this does not close.** Flows validate the graph, not the prose:
+  nothing in `flows/` checks names, figures, statuses or length, and
+  roadmap debt `PROSE-LINT` stays fully open. Nothing under `flows/` calls a
+  model, spawns a stage, walks the graph or keeps state, a log or a resume —
+  `AGENTS.md` §7 remains in force ("it never calls a model, never decides"),
+  and the motor that walks a resolved graph is a separate, undecided question
+  (provisional B1: the session is the motor).
+
+### Repo
+
+- `tests/test_flows.py` — one test per law V1–V5, each asserting the refusal
+  text (V5 twice: the load-time flag and the fatal path), one happy path per
+  regime, and the tool's exits: 16 → 30 tests, all green.
+- `README.md`, `AGENTS.md` (routing note: flows resolve, the door still
+  serves), `docs/context.md` (structure, the **flow** vocabulary entry, and
+  known issue 5 corrected — only `.atl/` stays untracked, deliberately),
+  `docs/roadmap.md` (the flows line).
+
 ## 2026-12-02 · the writer family
 
 ### Craft
