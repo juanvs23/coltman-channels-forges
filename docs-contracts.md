@@ -630,6 +630,23 @@ says whether the number came from `config` or from `env`. A log therefore answer
 record, and an unparseable or non-positive override fails the build rather than
 running on a number nobody wrote.
 
+**The gate, and who may release it.** A compatibility or routing gate is
+deterministic and closed by default: it routes, or it refuses and names its
+exits, and it never decides on taste. The release belongs to the operator and
+it is **per run**: it arrives with the operator's command on the request,
+never with the data — no channel profile, flow or catalog carries it, the
+same law `tools/validate.py` holds for `content_override`, because a channel
+that declared it would be a channel that declared its own licence. The
+absence of a release in a request is the default gate deciding — **it is not
+a statement that the release is unavailable**, and a reader that treats that
+silence as prohibition has read a law the contract never wrote. One run's
+release never becomes the next run's default: a default that moves is a
+channel law changing its profile on purpose. What holds today is the leak
+check that refuses a channel declaring its own licence; the reader that would
+honour a per-run release over a routing gate belongs to the deferred motor
+(roadmap: the engine decision) and is declared `[planned]` here, so the rule
+cannot be lost while it waits.
+
 **How to extend it.** Add the member to the enum, the row to this table, the
 payload to the test, and the consumer in the same work unit. A consumer without a
 declared event is a subscriber to a lie. A new limit follows the same shape: the

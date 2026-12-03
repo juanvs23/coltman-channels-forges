@@ -68,6 +68,11 @@ contract:
   # A `refuse` verdict is flagged at load, not fatal: the flow document is
   # valid, the refusal belongs to the write stage, and naming it at load is
   # how the runtime refusal moves earlier — before the research is paid.
+  #
+  # The gate's release is the operator's, per run: it arrives with the
+  # operator's command on the request, never in this file. Its absence in a
+  # request is the gate deciding, not a prohibition. Declared in
+  # docs-contracts.md §10, "The gate, and who may release it."
   dramatisation_gate:
     screenwriter:
       may: write            # "With `may` you write."

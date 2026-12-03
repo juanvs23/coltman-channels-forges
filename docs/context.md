@@ -47,6 +47,7 @@ docs/                            this map, the roadmap, the changelog, and the
 | **the door** | `tools/load.py`. One kind, one name, one file —or a refusal |
 | **flow** | a regime's declared graph — stages, actors, transitions, loop budgets — resolved and validated by `tools/flows.py` (laws V1–V5). It prints the graph or refuses; it never executes a stage |
 | **writer family** | four writers, one per regime family, sharing `craft/prose.md` § *The oral register*; each refuses a regime whose `dramatisation` is `undeclared` or absent — silence is never a permission |
+| **operator release** | the per-run override over a deterministic gate: it arrives with the operator's command on the request, never with the data, and its absence there is the default gate deciding — never a prohibition. Declared in `docs-contracts.md` §10, *The gate, and who may release it* |
 
 ## The five regimes
 

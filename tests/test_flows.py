@@ -285,5 +285,37 @@ class TheToolCase(TheFlowsCase):
         self.assertEqual(plan["exit"], 0)
 
 
+class TheReleaseIsDeclaredCase(unittest.TestCase):
+    """A rule a reader cannot find is a rule a reader will invent around.
+
+    The operator's reason for this guard (2026-12-03): a model reading a
+    contract where the per-run release is not mentioned can conclude that
+    silence means prohibition. The absence of a release in a request is the
+    default gate deciding — never an unavailable release — and that sentence
+    must survive in every file a reader might look at first.
+    """
+
+    CONTRACTS = ROOT / "docs-contracts.md"
+    FLOW_CONTRACT = ROOT / "flows" / "contract.yaml"
+    CONTEXT = ROOT / "docs" / "context.md"
+
+    @staticmethod
+    def _flat(path: Path) -> str:
+        return " ".join(path.read_text(encoding="utf-8").split())
+
+    def test_the_contract_declares_the_release_and_its_default(self) -> None:
+        text = self._flat(self.CONTRACTS)
+        self.assertIn("The gate, and who may release it.", text)
+        self.assertIn(
+            "it is not a statement that the release is unavailable", text)
+        self.assertIn("it arrives with the operator's command on the request",
+                      text)
+
+    def test_both_readers_point_at_the_declaration(self) -> None:
+        self.assertIn("The gate, and who may release it",
+                      self._flat(self.FLOW_CONTRACT))
+        self.assertIn("operator release", self._flat(self.CONTEXT))
+
+
 if __name__ == "__main__":
     unittest.main()

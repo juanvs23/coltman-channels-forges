@@ -2,6 +2,27 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-03 · the operator release, declared
+
+### Contracts
+
+- **`docs-contracts.md` §10 gains *The gate, and who may release it.*** A
+  compatibility or routing gate is closed by default; the release is the
+  operator's, per run, arriving with the operator's command on the request
+  never with the data; one run's release never becomes the next run's
+  default. And the sentence the whole entry exists for: **the absence of a
+  release in a request is the default gate deciding — it is not a statement
+  that the release is unavailable.** The operator's reason, recorded
+  verbatim in intent: a model can read "not mentioned" as "forbidden", and
+  silence must not become law. What is wired today is the `content_override`
+  leak check in `tools/validate.py` (a channel may not declare its own
+  licence); the reader that would honour a per-run release over a routing
+  gate belongs to the deferred motor and is declared `[planned]`.
+- `flows/contract.yaml` now points its V5 gate at that paragraph,
+  `docs/context.md` gains the **operator release** vocabulary row, and
+  `tests/test_flows.py::TheReleaseIsDeclaredCase` fails if the declaration
+  disappears from either reader — a rule without a guard is prose.
+
 ## 2026-12-03 · the dramatisation declaration
 
 ### Regimes
