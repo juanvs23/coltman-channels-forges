@@ -2,6 +2,38 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-03 · the dramatisation declaration
+
+### Regimes
+
+- **The operator's decision on the two gated regimes, declared in the regime
+  files: `lore-canon` → `dramatisation: may`, `curious-facts` →
+  `dramatisation: may_not`.** Canon is fantasy and literary writing — the
+  dramatisation is part of the interest — so `lore-canon` admits the
+  dramatised writer with the bound that canon decides what is true: build
+  scene, atmosphere and interiority from the work, invent no canon event,
+  merge no marked contradiction, retcon nothing, complete nothing.
+  `curious-facts` stays non-dramatic: ameno and simple, no strong plot, one
+  artefact plainly carried, with the operator's register kept verbatim in
+  the note.
+- **Both flows now resolve with the gate accepted** — the
+  `REFUSED (flagged)` line is gone from `lore-canon` and `curious-facts`.
+  V5 still flags an `undeclared` gate, now from a fixture the test owns
+  (`v5-undeclared-gate`, flow file and regime file written and removed by
+  the test), because no real regime declares `undeclared` anymore.
+- **SKILLs rewritten where the declaration falsified a claim:**
+  `agents/canon-writer/SKILL.md` — Identity now declares `may` with the
+  bound (dramatisation admitted, canon decides truth), the screenwriter
+  refusal is reframed to inventing, and the scene-sheet question is recorded
+  open; `agents/facts-writer/SKILL.md` — the `undeclared` declaration is
+  replaced by `may_not`, and "no dramatisation is admitted here" is now true,
+  not aspirational. The refusal gate on `undeclared`/absent is kept in both.
+- **What this does not close:** roadmap debt `REGIME-REGISTRY` stays open —
+  the narration register per regime and, for `lore-canon`, whether the scene
+  sheet `craft/dramatisation.md` now applies. No `narration:` field was
+  added, no scene sheet was imported, `flows/contract.yaml` needed no change
+  (its gate table already mapped both writers).
+
 ## 2026-12-03 · the declarative flow resolver
 
 ### Flows

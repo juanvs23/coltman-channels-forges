@@ -28,9 +28,11 @@ marker names the shortcut; the resolution is a step here, not a wish.
   refuses; nothing executes it. The engine decision is deferred (provisional
   B1: the session is the motor). Three things it does not close: prose is
   still unchecked (`PROSE-LINT` stays open — flows validate the graph, not
-  the text); the dramatisation gate is checked at load but not open —
-  `curious-facts` and `lore-canon` still declare `undeclared` and
-  `facts-writer`/`canon-writer` stay gated (`REGIME-REGISTRY` stays open);
+  the text); the dramatisation gate is now open — the operator declared
+  `lore-canon: may` and `curious-facts: may_not` on 2026-12-03, so both
+  writers resolve accepted — but `REGIME-REGISTRY` stays open (the narration
+  register per regime, and whether the scene sheet `craft/dramatisation.md`
+  now applies to `lore-canon`);
   and `AGENTS.md` §7 still holds — `flows/` never calls a model and never
   decides.
 
@@ -67,14 +69,18 @@ declared per regime in `catalogs/research/contract.yaml` —`may`, `may_not`,
 `undeclared`— with one line of law per regime file, and the screenwriter
 (`agents/screenwriter/SKILL.md`) —which imports the ten speculation conditions
 and the eight forbidden validation gates— refuses a regime that is refused or
-undeclared, never guessing a permission on its behalf. What remains open is
-the narration register per regime, whether speculation on the void is
-admitted, and the operator's decision on `curious-facts` and `lore-canon`,
-which still declare `undeclared`. The writer family now exists —`screenwriter`
+undeclared, never guessing a permission on its behalf. The operator's
+decision on `curious-facts` and `lore-canon` is MADE (2026-12-03):
+`curious-facts: may_not`, `lore-canon: may` — both writers now resolve
+accepted, no flag. What remains open, flagged and NOT closed by that
+decision: the narration register per regime (the `narration:` block, this
+debt's target), whether speculation on the void is admitted, and, for
+`lore-canon`, whether the scene sheet `craft/dramatisation.md` now applies
+under `may`. The writer family now exists —`screenwriter`
 (`dramatic-history`, `may`), `documentary-writer` (`technical-documentation`,
-`may_not`), `facts-writer` (`curious-facts`) and `canon-writer`
-(`lore-canon`)—, and `facts-writer` and `canon-writer` are built but gated until
-`curious-facts` and `lore-canon` declare permission.
+`may_not`), `facts-writer` (`curious-facts`, `may_not`) and `canon-writer`
+(`lore-canon`, `may`)—, and neither `facts-writer` nor `canon-writer` is
+gated on its own regime anymore.
 
 ### [DEBT] CEILING-PER-REGIME — two regimes declare one
 

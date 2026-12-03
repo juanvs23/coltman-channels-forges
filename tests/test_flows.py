@@ -102,6 +102,31 @@ stages:
       stage.failed: end
 """
 
+# Structurally perfect — V1..V5 all hold — and the test owns BOTH sides:
+# the flow and the regime file that declares `undeclared`. No real regime
+# declares it since the operator's decision of 2026-12-03, so the V5 flag
+# law keeps a witness the test controls instead of one the regime files
+# happen to provide.
+V5_UNDECLARED_GATE = """\
+include: tail
+stages:
+  research:
+    actor: oficio:storytelling
+    transitions:
+      stage.succeeded: write
+      stage.failed: end
+  write:
+    actor: oficio:facts-writer
+    transitions:
+      stage.succeeded: retention
+      stage.failed: end
+"""
+
+V5_UNDECLARED_REGIME = """\
+name: v5-undeclared-gate
+dramatisation: undeclared
+"""
+
 
 def run(*args: str) -> subprocess.CompletedProcess:
     """Run one tool: the FIRST argument is the tool, the rest are its arguments."""
@@ -113,6 +138,11 @@ def run(*args: str) -> subprocess.CompletedProcess:
 class TheFlowsCase(unittest.TestCase):
     def make_flow(self, name: str, body: str) -> None:
         path = REGIMES / f"{name}.yaml"
+        path.write_text(body, encoding="utf-8")
+        self.addCleanup(path.unlink, missing_ok=True)
+
+    def make_regime(self, name: str, body: str) -> None:
+        path = ROOT / "catalogs" / "research" / f"{name}.yaml"
         path.write_text(body, encoding="utf-8")
         self.addCleanup(path.unlink, missing_ok=True)
 
@@ -157,15 +187,19 @@ class TheLawsCase(TheFlowsCase):
         self.assertIn("exit 1", out.stderr)
 
     def test_v5_an_undeclared_gate_is_flagged_with_the_refusal_text(self) -> None:
-        # curious-facts declares `undeclared` and facts-writer refuses it.
-        # The flow document is valid: the refusal moves to load time as a
-        # flag (exit 0), it is not a refusal of the flow itself.
-        out = run("flows.py", "curious-facts")
+        # The fixture is owned by the test: a valid flow plus a regime file
+        # declaring `undeclared`. No real regime declares it since the
+        # operator's decision of 2026-12-03, and the law must not depend on
+        # the regime files: the refusal moves to load time as a flag
+        # (exit 0), it is not a refusal of the flow itself.
+        self.make_flow("v5-undeclared-gate", V5_UNDECLARED_GATE)
+        self.make_regime("v5-undeclared-gate", V5_UNDECLARED_REGIME)
+        out = run("flows.py", "v5-undeclared-gate")
         self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
         self.assertIn("undeclared", out.stdout)
         self.assertIn("facts-writer", out.stdout)
         self.assertIn("REFUSED", out.stdout)
-        self.assertIn("curious-facts", out.stdout)
+        self.assertIn("v5-undeclared-gate", out.stdout)
         self.assertIn("exit 1", out.stdout)
         self.assertIn("exit 0", out.stdout)
 
@@ -207,15 +241,23 @@ class TheFiveFlowsCase(TheFlowsCase):
         out = run("flows.py", "technical-documentation")
         self.assertIn("writer 'documentary-writer' accepted", out.stdout)
 
-    def test_curious_facts_resolves_with_the_gate_flagged(self) -> None:
+    def test_curious_facts_resolves_with_may_not_and_no_refusal(self) -> None:
+        # The operator declared `may_not` on 2026-12-03: the facts-writer
+        # writes the ameno artefact and no refusal flag is printed.
         self.assert_resolves("curious-facts")
         out = run("flows.py", "curious-facts")
-        self.assertIn("writer 'facts-writer' REFUSED", out.stdout)
+        self.assertIn("dramatisation 'may_not'", out.stdout)
+        self.assertIn("writer 'facts-writer' accepted", out.stdout)
+        self.assertNotIn("REFUSED", out.stdout)
 
-    def test_lore_canon_resolves_with_the_gate_flagged(self) -> None:
+    def test_lore_canon_resolves_with_may_and_no_refusal(self) -> None:
+        # The operator declared `may` on 2026-12-03: dramatisation is
+        # admitted, canon decides truth, no refusal flag is printed.
         self.assert_resolves("lore-canon")
         out = run("flows.py", "lore-canon")
-        self.assertIn("writer 'canon-writer' REFUSED", out.stdout)
+        self.assertIn("dramatisation 'may'", out.stdout)
+        self.assertIn("writer 'canon-writer' accepted", out.stdout)
+        self.assertNotIn("REFUSED", out.stdout)
 
 
 class TheToolCase(TheFlowsCase):

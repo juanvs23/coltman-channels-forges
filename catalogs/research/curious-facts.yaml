@@ -14,7 +14,11 @@ locator: "URL"
 verification: "verificabilidad — el oyente puede comprobarlo"
 entities: "el sujeto del dato (objeto, fenómeno, persona, lugar)"
 coherence: "el mundo real tal como la fuente lo documenta"
-dramatisation: undeclared
+# The refusal, stated. The dramatised writer does not enter this regime.
+dramatisation: may_not
 dramatisation_note: >-
-  Permiso no declarado: el escritor dramatizado rechaza este régimen hasta que
-  este fichero declare uno, y la deuda del régimen posee la decisión.
+  No scene, no mystery, no tension, no intrigue — one ameno artefact, plainly
+  carried. The operator's register, kept verbatim: ameno and simple, no strong
+  plot, a narration that binds with the listener, soft questions, a narration
+  that does NOT seek mystery, tension or intrigue, but pleases the listener
+  and says there is more coming.

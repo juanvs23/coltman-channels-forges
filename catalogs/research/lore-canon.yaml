@@ -14,8 +14,12 @@ locator: "obra + edición + capítulo/episodio/página + tier (primary | seconda
 verification: "consistencia con el canon; contradicciones marcadas, nunca fusionadas"
 entities: "personajes, facciones, lugares, artefactos, eventos del canon"
 coherence: "las reglas del universo tal como la obra las establece"
-dramatisation: undeclared
+# The writer's admission, and its law. The value opens the door to the
+# dramatised writer; the law that governs him once inside is below.
+dramatisation: may
 dramatisation_note: >-
-  Permiso no declarado: manda la consistencia con el canon y la obra fuente
-  decide, y el escritor dramatizado rechaza este régimen hasta que este fichero
-  declare uno. La deuda del régimen posee la decisión.
+  Canon decides what is true, and dramatisation is admitted because canon is
+  fantasy — literary writing, and the dramatisation is part of the interest:
+  it may build scene, atmosphere and interiority from the work, and it may
+  invent no canon event, merge no marked contradiction, retcon nothing and
+  complete nothing. Dramatisation wins the scene and never the canon.

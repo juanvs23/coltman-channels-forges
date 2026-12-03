@@ -46,7 +46,7 @@ docs/                            this map, the roadmap, the changelog, and the
 | **visual sheet** | the eye-layer deliverable: style, character sheet, scene sheet, image prompts —produced by the screenwriter, consumed by production |
 | **the door** | `tools/load.py`. One kind, one name, one file —or a refusal |
 | **flow** | a regime's declared graph — stages, actors, transitions, loop budgets — resolved and validated by `tools/flows.py` (laws V1–V5). It prints the graph or refuses; it never executes a stage |
-| **writer family** | four writers, one per regime family, sharing `craft/prose.md` § *The oral register*; each refuses a regime that has not granted it permission |
+| **writer family** | four writers, one per regime family, sharing `craft/prose.md` § *The oral register*; each refuses a regime whose `dramatisation` is `undeclared` or absent — silence is never a permission |
 
 ## The five regimes
 
