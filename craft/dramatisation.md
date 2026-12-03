@@ -15,10 +15,12 @@ Activate when a complete brief exists and narration is about to be written.
 Produce the scene sheet, never the narration. Do not use this craft to segment
 prose (`craft/scenes.md`) or choose a register (`craft/prose.md`).
 
-`dramatic-history` and `fiction-original` may dramatise. `technical-documentation`
-may not. `curious-facts` and `lore-canon` declare no permission yet: do not
-guess one — the regime debt owns it (`docs/roadmap.md`, `REGIME-REGISTRY`). In
-`dramatic-history`, dramatisation wins the scene and loses the fact.
+`dramatic-history`, `fiction-original` and `lore-canon` may dramatise.
+`technical-documentation` and `curious-facts` may not. No regime declares
+`undeclared` today; if one ever does, do not guess a permission on its behalf —
+the regime debt owns that decision (`docs/roadmap.md`, `REGIME-REGISTRY`). In
+`dramatic-history`, dramatisation wins the scene and loses the fact. In
+`lore-canon` it never wins the canon.
 
 ## Hard Rules
 

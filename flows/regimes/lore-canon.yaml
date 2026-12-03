@@ -1,8 +1,8 @@
 # lore-canon — the head (research → write), then the shared tail.
 # The writer follows the regime's dramatisation gate (V5): this regime
-# declares `undeclared`, and canon-writer refuses the stage while it is
-# undeclared. The flow resolves and the refusal is flagged at load — the
-# gate is checked early, not opened; the regime debt owns the decision.
+# declares `may` (operator, 2026-12-03), and canon-writer accepts the stage —
+# dramatisation is admitted, and canon decides what is true. The gate is
+# checked at load and accepted; nothing is flagged.
 include: tail
 stages:
   research:
