@@ -127,5 +127,103 @@ class TheResearchCraftCase(unittest.TestCase):
                 self.assertIn(required, text)
 
 
+class TheResearchRigorCase(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.contract = yaml.safe_load(
+            (RESEARCH / "contract.yaml").read_text(encoding="utf-8"))
+        cls.lore_text = (RESEARCH / "lore-canon.yaml").read_text(encoding="utf-8")
+        cls.lore = yaml.safe_load(cls.lore_text)
+        cls.craft = (ROOT / "craft" / "research.md").read_text(encoding="utf-8")
+        cls.researcher = (ROOT / "agents" / "researcher" / "SKILL.md").read_text(
+            encoding="utf-8")
+        cls.source_types = {
+            source["name"]: source
+            for source in cls.lore["rigor"]["source_types"]
+        }
+
+    def test_rigor_is_optional_and_its_shape_is_declared(self) -> None:
+        contract = self.contract["contract"]
+        self.assertIn("rigor", contract["fields"]["optional"])
+        self.assertNotIn("rigor", contract["fields"]["required"])
+
+        shape = contract["rigor"]
+        self.assertEqual(
+            set(shape["required"] + shape["optional"]),
+            {"source_types", "required_locator", "support_ceiling", "min_sources",
+             "retrieval_budget", "contradiction_policy"},
+        )
+        self.assertEqual(
+            set(shape["source_type"]["required"]),
+            {"name", "tier", "support_ceiling"},
+        )
+        self.assertEqual(contract["vocabulary"]["support_ceiling"],
+                         ["canon", "tradition", "ambient"])
+        self.assertEqual(contract["vocabulary"]["rigor_tier"],
+                         ["primary", "secondary", "tertiary"])
+
+    def test_lore_canon_names_its_source_classes_and_ceilings(self) -> None:
+        expected = {
+            "official": ("primary", "canon"),
+            "specialized_wiki": ("secondary", "tradition"),
+            "fandom_forums_communities": ("tertiary", "ambient"),
+        }
+        self.assertEqual(set(self.source_types), set(expected))
+        for name, (tier, ceiling) in expected.items():
+            with self.subTest(source_type=name):
+                self.assertEqual(self.source_types[name]["tier"], tier)
+                self.assertEqual(self.source_types[name]["support_ceiling"], ceiling)
+
+        self.assertEqual(self.source_types["official"]["sources"],
+                         ["Black Library", "Codex", "Games Workshop"])
+        self.assertEqual(self.source_types["specialized_wiki"]["sources"],
+                         ["Wikihammer", "Lexicanum"])
+        self.assertEqual(self.lore["rigor"]["required_locator"],
+                         ["work", "edition", "position", "tier"])
+        self.assertEqual(self.lore["rigor"]["support_ceiling"], "canon")
+        self.assertIn("Named sources, not platform rules", self.lore_text)
+        self.assertIn("Wikihammer is hosted on fandom.com", self.lore_text)
+
+    def test_no_source_rule_is_domain_based(self) -> None:
+        platform_selectors = {
+            "domain", "domains", "domain_pattern", "host", "hosts", "hostname",
+            "url", "url_pattern", "match",
+        }
+        for name, source in self.source_types.items():
+            with self.subTest(source_type=name):
+                self.assertTrue(platform_selectors.isdisjoint(source),
+                                "source acceptance must name sources, not platforms")
+                for named_source in source.get("sources", []):
+                    self.assertNotRegex(
+                        named_source,
+                        r"(?:https?://|www\.|\.[a-z]{2,}(?:/|$))",
+                        "a domain is not a named source",
+                    )
+
+    def test_ambient_is_a_ceiling_and_promotion_is_refused(self) -> None:
+        rumor = self.source_types["fandom_forums_communities"]
+        self.assertEqual(rumor["support_ceiling"], "ambient")
+        self.assertEqual(rumor["tier"], "tertiary")
+        self.assertIn("never promoted", rumor["rule"])
+        self.assertIn("Refuse any request to promote an `ambient` claim",
+                      self.researcher)
+        self.assertIn("an `ambient` support ceiling", self.researcher)
+        self.assertIn("Name the claim, its source and that ceiling", self.researcher)
+
+    def test_the_shared_core_declares_precedence_without_merger(self) -> None:
+        for required in (
+            "Every regime uses the same precedence ladder",
+            "CANON MANDA > CONOCIDO, PERO SIN SOPORTE > RUMOR",
+            "`support: canon`",
+            "`support: tradition`",
+            "`support: ambient`",
+            "Precedence without merger",
+            "locators in `contradictions`",
+            "separate source-tier axis",
+        ):
+            with self.subTest(required=required):
+                self.assertIn(required, self.craft)
+
+
 if __name__ == "__main__":
     unittest.main()

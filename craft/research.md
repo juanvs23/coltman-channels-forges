@@ -41,6 +41,47 @@ strengthening it.
 respectively, what kind of statement this is, which regime policy governs it,
 and which canon source carries it. None substitutes for another.
 
+## Universal support precedence
+
+Every regime uses the same precedence ladder:
+
+> **CANON MANDA > CONOCIDO, PERO SIN SOPORTE > RUMOR**
+
+1. **Canon manda** maps to `support: canon`: the official line wins a conflict,
+   and the writer may assert it.
+2. **Conocido, pero sin soporte** maps to `support: tradition`: the claim is
+   known without official support, so the writer attributes it and never
+   asserts it as the official line.
+3. **Rumor** maps to `support: ambient`: theory and speculation stay marked as
+   rumor and are never promoted.
+
+**Precedence without merger** governs every conflict. Canon takes precedence,
+but it does not erase the other account: both claims survive with their
+locators in `contradictions`. The ladder controls what the writer may do with
+each side — assert, attribute or mark as rumor. It maps to support without
+collapsing the separate source-tier axis.
+
+## Declared rigor
+
+A regime may declare the optional `rigor` block. Its absence means that no
+rigor policy has been decided; the researcher never invents one for that
+regime. When the block is present:
+
+- Resolve each source through the named entry in `source_types`. Its `tier`
+  and `support_ceiling` travel with the claim. Acceptance is per named source,
+  never a hosting domain or platform rule.
+- A claim cannot exceed its named source's `support_ceiling` or the regime's
+  overall `support_ceiling`. More notes, a conflict winner and verification
+  never raise either ceiling.
+- `required_locator` makes the listed fields mandatory for that regime. Never
+  substitute another regime's locator shape; the regime's other declared claim
+  and retrieval fields remain required as well.
+- `min_sources` and `retrieval_budget` apply only when the regime declares
+  them. An omitted bound is undeclared, not zero or unlimited; no source count
+  promotes a claim, and no budget authorizes the researcher to fetch.
+- `contradiction_policy` preserves conflicting claims under the universal
+  precedence ladder. It never licenses a blended replacement claim.
+
 ## Typed locators
 
 The claim layout follows the regime's declared `claim_shape`; its locator prose
@@ -78,9 +119,12 @@ A contradiction is a relation between claims, never a new blended claim:
 ```
 
 Both sides remain in `claims`, each with its own work, edition, position and
-tier. The relation names the disagreement; it does not choose a winner,
-reconcile chronology, merge wording or retcon either side. This is the input
-`canon-writer` needs to mark the contradiction rather than smooth it away.
+tier. The relation names the disagreement without reconciling chronology,
+merging wording or retconning either side. Universal precedence then governs
+use: the writer may assert the canon side, attribute the tradition side and
+mark the ambient side as rumor. That precedence withdraws neither claim; both
+locators remain in `contradictions`. This is the input `canon-writer` needs to
+mark the contradiction rather than smooth it away.
 
 ## Gaps and refusal
 

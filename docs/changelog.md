@@ -2,6 +2,31 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-03 · declared research rigor
+
+### Research
+
+- **The regime contract gains an optional `rigor` block, and lore-canon is its
+  first declaration.** Official sources — Black Library, Codex and Games
+  Workshop — are `primary` with a `canon` ceiling; Wikihammer and Lexicanum are
+  explicitly named `secondary` sources with a `tradition` ceiling; fandom,
+  forums and communities are `tertiary` with an `ambient` ceiling for marked
+  rumor that is never promoted. Acceptance is per named source, not a hosting
+  domain: fandom.com hosting does not demote Wikihammer. Source-count and
+  retrieval bounds stay optional and undeclared rather than invented.
+- **The shared research core now declares the universal precedence ladder:**
+  `CANON MANDA > CONOCIDO, PERO SIN SOPORTE > RUMOR`. Canon may be asserted,
+  tradition attributed and ambient marked as rumor; precedence never merges or
+  erases conflicting claims, whose locators survive in `contradictions`. The
+  researcher enforces named-source and regime ceilings, per-regime required
+  locators, and refuses ambient promotion while naming the claim, source and
+  ceiling that forbid it. The other four regimes receive no guessed rigor, and
+  no acquisition adapter or fetching behavior was added.
+- `tests/test_research.py` adds five guards for the optional contract shape,
+  the three named lore-canon source classes, the prohibition on domain-based
+  source rules, the ambient ceiling and refusal, and the shared precedence
+  ladder. `docs/context.md` records the rigor and precedence vocabulary.
+
 ## 2026-12-03 · the hybrid research layer
 
 ### Research

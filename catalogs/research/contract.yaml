@@ -5,13 +5,32 @@ contract:
     required: [name, agent, contract, claim_shape, what_is_a_claim, locator,
                verification, ledger, entities, coherence]
     optional: [legend_policy, clash_rule, retelling_libre, question_template,
-               dramatisation, dramatisation_note]
+               dramatisation, dramatisation_note, rigor]
+  rigor:
+    required: [source_types, required_locator, support_ceiling,
+               contradiction_policy]
+    optional: [min_sources, retrieval_budget]
+    source_type:
+      required: [name, tier, support_ceiling]
+      optional: [sources, rule]
+    note: >-
+      Rigor is optional for every regime. When declared, source_types is a
+      list of named source classes; each class declares its tier and highest
+      support it can carry, with sources listing accepted named sources where
+      the class is not generic. required_locator lists the regime's mandatory
+      locator fields, support_ceiling caps the whole regime, min_sources and
+      retrieval_budget are optional positive integers, and
+      contradiction_policy declares how conflicts survive. An omitted rigor
+      block or optional bound is undeclared, never a guessed threshold or
+      permission to acquire sources.
   vocabulary:
     agent: [investigator, light-researcher, lore-keeper, spec-reader, imaginador]
     ledger: [claims-brief, world-bible]
     verification: [correspondence, verifiability, canon-consistency,
                    versioned-precision, internal-coherence, anchored-dramatization]
     dramatisation: [may, may_not, undeclared]
+    rigor_tier: [primary, secondary, tertiary]
+    support_ceiling: [canon, tradition, ambient]
   # a regime outside this vocabulary is a name that resolves to nothing
   note: >-
     Every regime is one decision repeated: how much proof a sentence needs

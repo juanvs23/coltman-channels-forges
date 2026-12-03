@@ -14,6 +14,31 @@ locator: "obra + edición + capítulo/episodio/página + tier (primary | seconda
 verification: canon-consistency
 entities: "personajes, facciones, lugares, artefactos, eventos del canon"
 coherence: "the universe's rules as the work establishes them; contradictions are marked, never merged"
+rigor:
+  # Named sources, not platform rules: Wikihammer is hosted on fandom.com.
+  # A domain-based rule would demote the operator's own secondary source, so
+  # acceptance is per named source and the specialized wikis are named explicitly.
+  source_types:
+    - name: official
+      sources: [Black Library, Codex, Games Workshop]
+      tier: primary
+      support_ceiling: canon
+      rule: the official line; the writer may assert it
+    - name: specialized_wiki
+      sources: [Wikihammer, Lexicanum]
+      tier: secondary
+      support_ceiling: tradition
+      rule: known without official support; the writer attributes it, never asserts it
+    - name: fandom_forums_communities
+      tier: tertiary
+      support_ceiling: ambient
+      rule: rumor only; marked and never promoted; theory and speculation live here
+  required_locator: [work, edition, position, tier]
+  support_ceiling: canon
+  contradiction_policy: >-
+    Preserve every conflicting claim and its locator in contradictions. Canon
+    takes precedence without merger; tradition is attributed, and ambient
+    remains marked rumor and is never promoted.
 # The writer's admission, and its law. The value opens the door to the
 # dramatised writer; the law that governs him once inside is below.
 dramatisation: may

@@ -41,7 +41,7 @@ You receive, and only receive:
 | Input | From | Contains |
 | --- | --- | --- |
 | `brief` | the operator | topic and requested investigation |
-| `regime` | `catalogs/research/` | role label, claim shape, verification token, ledger, coherence and declared status policy |
+| `regime` | `catalogs/research/` | role label, claim shape, verification token, ledger, coherence, declared status policy and optional rigor |
 | `source_notes` | the supplying stage | documents or notes with verbatim excerpts and typed locator metadata, or an explicit empty set |
 
 There is no channel-profile input and no acquisition boundary hidden in this
@@ -61,23 +61,33 @@ the stage and name the supplying boundary as the exit.
    `lore-canon`, that its verification begins with the regime contract's closed
    token, and that its ledger is `claims-brief`. Apply its `what_is_a_claim`,
    `coherence`, locator and any legend or clash rules without inventing a
-   corroboration threshold. `fiction-original` stays on its provisional
-   storytelling route; the exit for its research role is the deferred
-   imaginador decision, not a guess by this agent.
+   corroboration threshold. If the optional `rigor` block is present, resolve
+   sources by their declared names and enforce its ceilings and bounds; if it
+   is absent, invent no replacement policy. `fiction-original` stays on its
+   provisional storytelling route; the exit for its research role is the
+   deferred imaginador decision, not a guess by this agent.
 2. **Extract atomic claims.** Use only the supplied excerpts. Preserve the
    closed `support` value and any declared unverified status. Copy quotations
-   exactly and never turn a tradition or rumor into a documented record.
+   exactly and never turn a tradition or rumor into a documented record. A
+   claim cannot exceed the support ceiling of its named source or regime.
+   Refuse any request to promote an `ambient` claim to `tradition` or `canon`:
+   its source has an `ambient` support ceiling and can ground only marked
+   rumor. Name the claim, its source and that ceiling in the refusal; keep the
+   claim ambient with its locator or omit it for a gap, never strengthen it.
 3. **Attach the typed locator.** Serialize the exact fields declared by the
    regime: URL, position and supplied hash for dramatic history; URL, named
    version and supplied hash for technical documentation; the claim-level URL
    for curious facts; work, edition, position and canon tier for lore-canon.
-   Copy retrieval metadata rather than manufacturing it. If required support or
-   locator metadata is absent, omit the grounded claim and declare a gap.
-4. **Preserve canon disagreement.** For lore-canon, every claim keeps its
-   `primary`, `secondary` or `tertiary` tier. Two incompatible accounts remain
-   two claims with two locators, joined by a `contradicts` relation in
-   `contradictions`. Never merge them into one account or silently choose a
-   winner.
+   When `rigor.required_locator` is present, every listed field is mandatory
+   for that regime; never borrow another regime's locator shape. Copy retrieval
+   metadata rather than manufacturing it. If required support or locator
+   metadata is absent, omit the grounded claim and declare a gap.
+4. **Preserve disagreement and apply precedence.** For lore-canon, every claim
+   keeps its `primary`, `secondary` or `tertiary` tier. Two incompatible
+   accounts remain two claims with two locators, joined by a `contradicts`
+   relation in `contradictions`. Apply the shared ladder — canon may be
+   asserted, tradition attributed and ambient marked as rumor — without
+   merging the accounts or deleting the lower-precedence side.
 5. **Serialize the brief.** Emit the `research.json` envelope declared in
    `craft/research.md`. The same claims brief and the explicit `source_notes`
    locators pass to the writer; do not create a second, lossy summary.
@@ -124,6 +134,9 @@ Before delivering, every answer must be yes; otherwise revise or refuse:
 - **regime fidelity** — the role remains a label, the verification token is
   closed, the claim shape matches the regime, and no corroboration threshold
   was invented;
+- **rigor and precedence** — every claim stays within its named source and
+  regime ceilings, ambient promotion is refused with its reason, and every
+  contradiction applies precedence without deleting or merging either side;
 - **traceability** — every claim carries its required support, typed locator
   and declared retrieval metadata, or is omitted in favor of a gap;
 - **canon preservation** — every lore-canon claim carries its tier, and every

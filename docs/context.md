@@ -50,6 +50,8 @@ docs/                            this map, the roadmap, the changelog, and the
 | **writer family** | four writers, one per regime family, sharing `craft/prose.md` § *The oral register*; each refuses a regime whose `dramatisation` is `undeclared` or absent — silence is never a permission |
 | **researcher** | the one research agent for the four evidence regimes. It applies `craft/research.md` and the named regime policy to supplied source notes; `regime.agent` is a role label, not another agent filename |
 | **research.json** | the research artifact and, for a `claims-brief` regime, the writer's brief: closed support values, regime-shaped locators, explicit gaps and source locators; lore-canon adds tiers and unmerged contradiction relations |
+| **rigor** | an optional per-regime evidence bar: named source classes with separate source tiers and support ceilings, required locators, a contradiction policy, and only those source-count or retrieval bounds the operator has declared. Absence is undeclared, never permission to guess or fetch |
+| **support precedence** | the universal ladder `CANON MANDA > CONOCIDO, PERO SIN SOPORTE > RUMOR`: assert canon, attribute tradition, and keep ambient marked as rumor. Conflicting claims and their locators survive in `contradictions`; precedence never merges them |
 | **operator release** | the per-run override over a deterministic gate: it arrives with the operator's command on the request, never with the data, and its absence there is the default gate deciding — never a prohibition. Declared in `docs-contracts.md` §10, *The gate, and who may release it* |
 
 ## The five regimes
