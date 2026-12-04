@@ -2,6 +2,31 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-03 · research relations, not only precedence
+
+### Research
+
+- **The operator's refinement turns the strict support ladder into a universal
+  three-relations model.** `contradicts` keeps canon first on the factual
+  conflict without merging or deleting either side; `fills_gap` is solape, so
+  tradition layers over canon when canon is silent or only mentions the
+  material, and both live with no winner; `refuted_by` marks a rumor refuted by
+  canon or tradition. The model is the shared default for history, technology,
+  feasible facts and lore, and a regime's `rigor` must declare any modification
+  explicitly rather than silently changing the default.
+- **The two approved precisions are law.** Refuted means refuted, not deleted:
+  the rumor stays on record with its locator and the refuting claim linked.
+  Narrative potential is the writer's judgment, never the researcher's: the
+  researcher reports layers, locators and gaps without putting taste into
+  evidence. The researcher Guard now enforces both precisions alongside the
+  existing refusal to promote ambient material.
+- The regime contract declares the closed relation vocabulary and shared
+  inheritance rule. The lore-canon rigor block needs no change because its
+  `contradiction_policy` was already scoped to conflicts; no rigor was invented
+  for the other four regimes, and no acquisition adapter or engine was added.
+  `tests/test_research.py` adds guards for the three relations, the refutation
+  record, writer-only narrative potential and universal-by-default inheritance.
+
 ## 2026-12-03 · declared research rigor
 
 ### Research

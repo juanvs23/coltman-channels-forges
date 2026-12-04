@@ -210,6 +210,60 @@ class TheResearchRigorCase(unittest.TestCase):
         self.assertIn("an `ambient` support ceiling", self.researcher)
         self.assertIn("Name the claim, its source and that ceiling", self.researcher)
 
+    def test_the_relation_model_is_the_shared_default(self) -> None:
+        contract = self.contract["contract"]
+        self.assertEqual(contract["vocabulary"]["relation"],
+                         ["contradicts", "fills_gap", "refuted_by"])
+
+        model = contract["relation_model"]
+        self.assertIs(model["inherited_by_default"], True)
+        self.assertEqual(model["modifiable_by"], "rigor")
+        for required in (
+            "shared default every regime inherits",
+            "may modify it explicitly",
+            "never silently different per regime",
+        ):
+            with self.subTest(required=required):
+                self.assertIn(required, model["note"])
+
+        for required in (
+            "universal by default and modifiable per regime",
+            "Every regime inherits this shared default",
+            "a regime's `rigor` may modify it explicitly",
+            "default is never silently different per regime",
+        ):
+            with self.subTest(required=required):
+                self.assertIn(required, self.craft)
+
+    def test_the_core_declares_all_three_relations(self) -> None:
+        for required in (
+            "`contradicts`",
+            "canon manda** on the fact",
+            "`fills_gap`",
+            "solape**: both live, no winner",
+            "tradition layers over canon and completes it",
+            "`refuted_by`",
+            "CANON      goes first. Kills nobody.",
+        ):
+            with self.subTest(required=required):
+                self.assertIn(required, self.craft)
+
+    def test_a_refuted_rumor_stays_on_record_with_its_refutation(self) -> None:
+        for name, text in (("core", self.craft), ("researcher", self.researcher)):
+            with self.subTest(artifact=name):
+                self.assertIn("`refuted_by`", text)
+                self.assertIn("on record", text)
+                self.assertIn("locator", text)
+                self.assertIn("refuting claim linked", text)
+                self.assertRegex(text, r"never eras(?:e|ed)")
+
+    def test_narrative_potential_belongs_to_the_writer_not_the_researcher(self) -> None:
+        rule = "Narrative potential is the writer's judgment, never the researcher's."
+        self.assertIn(rule, self.craft)
+        self.assertIn(rule, self.researcher)
+        self.assertIn("reports both layers with locators and gaps marked", self.craft)
+        self.assertIn("Report the layers, locators and gaps", self.researcher)
+
     def test_the_shared_core_declares_precedence_without_merger(self) -> None:
         for required in (
             "Every regime uses the same precedence ladder",

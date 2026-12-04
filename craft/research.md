@@ -41,31 +41,69 @@ strengthening it.
 respectively, what kind of statement this is, which regime policy governs it,
 and which canon source carries it. None substitutes for another.
 
-## Universal support precedence
+## Universal support relations
 
-Every regime uses the same precedence ladder:
+**The model is universal by default and modifiable per regime.** It applies to
+history, technology, feasible facts and lore.
+Every regime inherits this shared default;
+a regime's `rigor` may modify it explicitly;
+the default is never silently different per regime.
+
+The strict precedence ladder handled only conflict. The material has three
+relations:
+
+| Relation | Meaning | Rule |
+| --- | --- | --- |
+| `contradicts` | canon says A, tradition says not-A | **canon manda** on the fact; both survive with locators, never merged |
+| `fills_gap` | canon is silent, or tradition develops what canon only mentions | **solape**: both live, no winner — tradition layers over canon and completes it |
+| `refuted_by` | a rumor is contradicted by canon or by tradition | the rumor is **refuted** — but kept on record with its locator and the refuting claim linked, never erased |
+
+```
+CANON      goes first. Kills nobody.
+TRADITION  layers (solape): fills gaps, and with more potential complements
+           canon. On a factual conflict canon wins; on a gap both live.
+RUMOR      residual, at a distance. May be REFUTED by canon or tradition
+           (recorded as refuted, with the refutation linked). Un-refuted it
+           lives as marked rumor, never promoted.
+```
+
+**Refuted means refuted, not deleted.** A refuted rumor stays in the record as
+refuted, with its own locator and the refuting claim linked; it is never
+erased. Deleting it would lose why it was discarded and allow the same rumor to
+be caught again.
+
+**Narrative potential is the writer's judgment, never the researcher's.** The
+researcher reports both layers with locators and gaps marked — "canon is silent
+here, tradition develops here" — and never decides which layer has more
+narrative potential. The writer makes that judgment inside the operator's
+taste; putting potential into research would put taste into evidence.
+
+Within `contradicts`, **Precedence without merger** still applies.
+Every regime uses the same precedence ladder for that factual conflict:
 
 > **CANON MANDA > CONOCIDO, PERO SIN SOPORTE > RUMOR**
 
-1. **Canon manda** maps to `support: canon`: the official line wins a conflict,
-   and the writer may assert it.
+1. **Canon manda** maps to `support: canon`: the official line wins the factual
+   conflict, and the writer may assert it.
 2. **Conocido, pero sin soporte** maps to `support: tradition`: the claim is
    known without official support, so the writer attributes it and never
    asserts it as the official line.
 3. **Rumor** maps to `support: ambient`: theory and speculation stay marked as
    rumor and are never promoted.
 
-**Precedence without merger** governs every conflict. Canon takes precedence,
-but it does not erase the other account: both claims survive with their
-locators in `contradictions`. The ladder controls what the writer may do with
-each side — assert, attribute or mark as rumor. It maps to support without
-collapsing the separate source-tier axis.
+Canon takes precedence, but it does not erase the other account: both claims
+survive with their locators in `contradictions`. The ladder controls what the
+writer may do with each side — assert, attribute or mark as rumor. It maps to
+support without collapsing the separate source-tier axis. It does not turn a
+`fills_gap` relation into a contest and does not license deleting a rumor
+linked by `refuted_by`.
 
 ## Declared rigor
 
 A regime may declare the optional `rigor` block. Its absence means that no
-rigor policy has been decided; the researcher never invents one for that
-regime. When the block is present:
+regime-specific rigor policy or relation-model modification has been decided;
+the shared three-relations default still applies, and the researcher never
+invents a regime-specific policy. When the block is present:
 
 - Resolve each source through the named entry in `source_types`. Its `tier`
   and `support_ceiling` travel with the claim. Acceptance is per named source,
@@ -80,7 +118,9 @@ regime. When the block is present:
   them. An omitted bound is undeclared, not zero or unlimited; no source count
   promotes a claim, and no budget authorizes the researcher to fetch.
 - `contradiction_policy` preserves conflicting claims under the universal
-  precedence ladder. It never licenses a blended replacement claim.
+  three-relations model. It never licenses a blended replacement claim. Any
+  explicit regime modification of that model must be declared in `rigor`;
+  silence inherits the shared default unchanged.
 
 ## Typed locators
 
@@ -120,11 +160,13 @@ A contradiction is a relation between claims, never a new blended claim:
 
 Both sides remain in `claims`, each with its own work, edition, position and
 tier. The relation names the disagreement without reconciling chronology,
-merging wording or retconning either side. Universal precedence then governs
-use: the writer may assert the canon side, attribute the tradition side and
-mark the ambient side as rumor. That precedence withdraws neither claim; both
-locators remain in `contradictions`. This is the input `canon-writer` needs to
-mark the contradiction rather than smooth it away.
+merging wording or retconning either side. On this factual `contradicts`
+relation, canon takes precedence: the writer may assert the canon side,
+attribute the tradition side and mark the ambient side as rumor. That
+precedence withdraws neither claim; both locators remain in `contradictions`.
+This is the input `canon-writer` needs to mark the contradiction rather than
+smooth it away. A `fills_gap` relation instead preserves two live layers, and
+a `refuted_by` relation preserves the refuted rumor and its refutation.
 
 ## Gaps and refusal
 

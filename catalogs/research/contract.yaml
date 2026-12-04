@@ -23,6 +23,14 @@ contract:
       contradiction_policy declares how conflicts survive. An omitted rigor
       block or optional bound is undeclared, never a guessed threshold or
       permission to acquire sources.
+  relation_model:
+    inherited_by_default: true
+    modifiable_by: rigor
+    note: >-
+      The three-relations model is the shared default every regime inherits.
+      A regime's rigor may modify it explicitly; the default is never silently
+      different per regime. It applies to history, technology, feasible facts
+      and lore. An omitted rigor block inherits the model unchanged.
   vocabulary:
     agent: [investigator, light-researcher, lore-keeper, spec-reader, imaginador]
     ledger: [claims-brief, world-bible]
@@ -31,6 +39,7 @@ contract:
     dramatisation: [may, may_not, undeclared]
     rigor_tier: [primary, secondary, tertiary]
     support_ceiling: [canon, tradition, ambient]
+    relation: [contradicts, fills_gap, refuted_by]
   # a regime outside this vocabulary is a name that resolves to nothing
   note: >-
     Every regime is one decision repeated: how much proof a sentence needs
