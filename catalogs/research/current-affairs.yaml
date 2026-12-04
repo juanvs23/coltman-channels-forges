@@ -1,0 +1,59 @@
+name: current-affairs
+agent: investigator
+contract: §11 (current affairs)
+claim_shape: "id, text, quote, claim_class (record | assertion), support, locator {url, position, sha256}, date, retrieved_at, status; journalism locators also carry spectrum"
+what_is_a_claim: "an atomic statement of what is on record or what is asserted about reality, carried by supplied current source notes"
+locator: "URL + position + sha256 of the supplied text; journalism locators also carry spectrum (left | right), and every claim carries retrieved_at"
+verification: correspondence
+ledger: claims-brief
+entities: "laws, vote tallies, institutions, dated statements, public events and identifiable people"
+coherence: "record and assertion stay separate; incompatible located claims remain disputed with no winner; every claim expires unless re-verified for the current run"
+claim_classes:
+  record:
+    definition: "what is on record: a law's text, a vote tally, or a dated statement on video"
+    support_rule: "support canon only with a primary source; the record establishes that the statement or artifact exists, not that its content is true"
+  assertion:
+    definition: "what is claimed about reality"
+    support_rule: "support is established independently from evidence for the asserted reality and NEVER inherits the record's support"
+rigor:
+  source_types:
+    - name: primary_record
+      tier: primary
+      support_ceiling: canon
+      rule: a primary source may establish a record as canon; it never canonizes an assertion merely because the assertion appears in that record
+    - name: journalism
+      tier: secondary
+      support_ceiling: tradition
+      spectrum:
+        poles: [left, right]
+        source_field: locator.spectrum
+      rule: every located journalism source declares one spectrum pole in locator.spectrum; unattributed or unlabelled journalism is a coverage gap
+  required_locator: [url, position, sha256]
+  support_ceiling: canon
+  contradiction_policy: >-
+    Preserve every incompatible claim and its locator. Apply the shared
+    contradicts, fills_gap and refuted_by relations without merger, and apply
+    the explicitly declared disputed relation under dispute_rule. Neither a
+    conflict nor a source count raises a support ceiling or chooses a winner.
+  dispute_rule: >-
+    Two or more located sources carrying incompatible claims produce a
+    disputed relation: preserve every claim and locator, choose no winner, and
+    narrate the disputed fact AS a dispute, never as a fact. Before the writer
+    may go beyond the record on a disputed assertion, located journalism
+    sources must cover both declared spectrum poles; one-sided coverage is a
+    declared coverage gap and is never silently filled.
+legal_bar: >-
+  Refuse any assertion about an identifiable living person without a primary
+  record. The primary record is necessary but never sufficient support for the
+  assertion's truth.
+re_verification_policy: >-
+  Every claim carries retrieved_at copied from its supplied source note.
+  Re-verify every claim against supplied current source notes before each new
+  writing run and whenever the source changes. A claim not re-verified for the
+  current run is omitted as stale and declared as a gap; it is never silently
+  carried forward.
+dramatisation: may_not
+dramatisation_note: >-
+  Current-affairs narration is documentary. It may report a record, attribute
+  an assertion, and narrate a dispute as a dispute; it may invent no scene,
+  person, motive, event, reconciliation or winner.

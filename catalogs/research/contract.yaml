@@ -5,14 +5,21 @@ contract:
     required: [name, agent, contract, claim_shape, what_is_a_claim, locator,
                verification, ledger, entities, coherence]
     optional: [legend_policy, clash_rule, retelling_libre, question_template,
-               dramatisation, dramatisation_note, rigor]
+               dramatisation, dramatisation_note, rigor, claim_classes,
+               legal_bar, re_verification_policy]
   rigor:
     required: [source_types, required_locator, support_ceiling,
                contradiction_policy]
-    optional: [min_sources, retrieval_budget]
+    optional: [min_sources, retrieval_budget, dispute_rule]
     source_type:
       required: [name, tier, support_ceiling]
-      optional: [sources, rule]
+      optional: [sources, rule, spectrum]
+    spectrum:
+      required: [poles, source_field]
+      note: >-
+        Spectrum is declared on a journalism source type. poles names the two
+        declared political signs and source_field names the locator field that
+        must carry one of those signs on every located journalism source.
     note: >-
       Rigor is optional for every regime. When declared, source_types is a
       list of named source classes; each class declares its tier and highest
@@ -39,7 +46,8 @@ contract:
     dramatisation: [may, may_not, undeclared]
     rigor_tier: [primary, secondary, tertiary]
     support_ceiling: [canon, tradition, ambient]
-    relation: [contradicts, fills_gap, refuted_by]
+    claim_class: [record, assertion]
+    relation: [contradicts, fills_gap, refuted_by, disputed]
   # a regime outside this vocabulary is a name that resolves to nothing
   note: >-
     Every regime is one decision repeated: how much proof a sentence needs

@@ -41,6 +41,15 @@ strengthening it.
 respectively, what kind of statement this is, which regime policy governs it,
 and which canon source carries it. None substitutes for another.
 
+Where a regime declares `claim_class`, the closed shared vocabulary separates:
+
+- `record` — what is on record. It may carry `support: canon` only from a
+  primary source; the record establishes the statement or artifact, not the
+  truth of what it says.
+- `assertion` — what is claimed about reality. Its support is established
+  independently and **never inherits the record's support**. "He said X" is a
+  record; "X is true" is a separate assertion.
+
 ## Universal support relations
 
 **The model is universal by default and modifiable per regime.** It applies to
@@ -57,6 +66,18 @@ relations:
 | `contradicts` | canon says A, tradition says not-A | **canon manda** on the fact; both survive with locators, never merged |
 | `fills_gap` | canon is silent, or tradition develops what canon only mentions | **solape**: both live, no winner — tradition layers over canon and completes it |
 | `refuted_by` | a rumor is contradicted by canon or by tradition | the rumor is **refuted** — but kept on record with its locator and the refuting claim linked, never erased |
+
+The three relations above are the shared default. A regime may also declare
+the first-class `disputed` relation explicitly in its `rigor`; silence never
+invents that modification:
+
+| Relation | Meaning | Rule |
+| --- | --- | --- |
+| `disputed` | two or more located sources carry incompatible claims | preserve every claim and locator, choose **no winner**, and narrate the disputed fact **AS a dispute, never as a fact** |
+
+`disputed` is not `contradicts`: the support ladder does not settle it, merge
+it or promote either side. Any additional coverage requirement, such as
+declared source-spectrum poles, must be explicit in the regime's dispute rule.
 
 ```
 CANON      goes first. Kills nobody.
@@ -133,9 +154,10 @@ and its serialized fields must agree.
 | `technical-documentation` | `locator {url, version, sha256}`, plus the declared date and retrieval fields |
 | `curious-facts` | the claim-level `url` declared by its shape, plus `retrieved_at` |
 | `lore-canon` | `locator {work, edition, position, tier}`, plus `retrieved_at`; `date_in_world` is optional |
+| `current-affairs` | `locator {url, position, sha256}`, plus `claim_class`, `date`, `retrieved_at` and `status`; journalism locators also carry `spectrum` |
 | `fiction-original` | `locator {bible_entry}`, plus `retrieved_at`; this is the declared shape for the deferred world-bible lifecycle, not an imaginador implementation |
 
-For the two URL-and-hash shapes, `position` identifies the passage where the
+For the URL-and-hash shapes, `position` identifies the passage where the
 regime declares it, and `sha256` identifies the fetched text supplied by the
 stage. The researcher checks that these values are present; it does not fetch a
 document to produce them. `curious-facts` deliberately keeps its declared
@@ -167,6 +189,37 @@ precedence withdraws neither claim; both locators remain in `contradictions`.
 This is the input `canon-writer` needs to mark the contradiction rather than
 smooth it away. A `fills_gap` relation instead preserves two live layers, and
 a `refuted_by` relation preserves the refuted rumor and its refutation.
+
+## The current-affairs extension
+
+Every current-affairs claim carries `claim_class` and `retrieved_at`. A
+`record` may be canon only with a primary source. An `assertion` never inherits
+that record's support: the researcher grounds its truth separately or marks the
+gap. The researcher refuses an assertion about an identifiable living person
+without a primary record; the primary record is necessary, not sufficient
+proof of the assertion.
+
+A current-affairs dispute is a relation between intact claims, never a blended
+replacement or a settled fact:
+
+```json
+{
+  "claims": ["c1", "c2"],
+  "relation": "disputed",
+  "note": "The located sources carry incompatible claims; both sides survive and no winner is chosen."
+}
+```
+
+Every journalism locator declares `spectrum: left` or `spectrum: right`. Before
+the writer may go beyond the record on a disputed assertion, located journalism
+sources must cover both declared poles. One-sided coverage is a declared
+coverage gap, never silently filled. Even with both poles, the disputed fact
+may be narrated only AS a dispute, never as a fact.
+
+The regime's re-verification policy requires every claim to be checked against
+supplied current source notes before each new writing run and whenever its
+source changes. A claim not re-verified for the current run is omitted as stale
+and declared as a gap; `retrieved_at` is copied, never manufactured.
 
 ## Gaps and refusal
 
@@ -222,8 +275,9 @@ drift from it:
 and is never an agent filename. `verification` is the closed-vocabulary token,
 not its explanatory prose. `claims` uses the active regime's full declared
 shape, so other regimes replace the example locator with their own typed
-locator and declared fields. `contradictions` carries the relation above when
-lore-canon needs it and remains an empty list otherwise. `gaps` and
+locator and declared fields. `contradictions` carries relation objects when
+the active regime needs them, including a declared `disputed` relation, and
+remains an empty list otherwise. `gaps` and
 `source_notes` are always explicit lists; an empty source list means the stage
 supplied no material, not that the researcher may remember some.
 

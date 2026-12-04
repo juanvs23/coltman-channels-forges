@@ -2,6 +2,34 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-03 · current-affairs and disputed canon
+
+### Research
+
+- **The sixth regime is `current-affairs`, with `correspondence` verification,
+  a `claims-brief` ledger, the `investigator` role label and
+  `dramatisation: may_not`.** Its flow routes research to `researcher` and
+  writing to `documentary-writer`; V5 accepts the gate. The shared
+  three-relations default and support ladder remain intact, while the regime
+  explicitly declares `disputed`: incompatible located claims survive with
+  their locators, no winner is chosen, and the dispute may be narrated only as
+  a dispute, never as a settled fact.
+- **Record and assertion are separate by construction.** A record may be canon
+  only with a primary source; an assertion never inherits that support. The
+  researcher refuses an assertion about an identifiable living person without
+  a primary record. Journalism locators declare `spectrum: left` or
+  `spectrum: right`; going beyond the record on a disputed assertion requires
+  located sources on both poles, and one-sided coverage is an explicit gap.
+  Every claim carries `retrieved_at` and must be re-verified for the current
+  writing run or omitted as stale.
+- `tests/test_research.py` and `tests/test_flows.py` guard the regime, claim
+  classes, legal refusal, disputed relation, spectrum poles, expiry and flow
+  gate: 48 → 54 tests, all green. No rigor was invented for dramatic-history,
+  curious-facts, technical-documentation or fiction-original.
+- **Not built, deliberately:** no acquisition adapter, no engine, no new writer
+  and no politics channel profile. A channel remains a separate operator
+  decision; `AGENTS.md` §7, the writers and `tools/` are untouched.
+
 ## 2026-12-03 · research relations, not only precedence
 
 ### Research

@@ -1,0 +1,16 @@
+# current-affairs — the head (research → write), then the shared tail.
+# The writer follows the regime's dramatisation gate (V5): this regime declares
+# `may_not`, and documentary-writer accepts that refusal of dramatisation.
+# Disputes remain disputes; the flow grants no fact or winner.
+include: tail
+stages:
+  research:
+    actor: oficio:researcher
+    transitions:
+      stage.succeeded: write
+      stage.failed: end
+  write:
+    actor: oficio:documentary-writer
+    transitions:
+      stage.succeeded: retention
+      stage.failed: end

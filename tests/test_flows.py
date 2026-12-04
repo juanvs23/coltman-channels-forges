@@ -215,7 +215,7 @@ class TheLawsCase(TheFlowsCase):
         self.assertIn("exit 1", out.stderr)
 
 
-class TheFiveFlowsCase(TheFlowsCase):
+class TheSixFlowsCase(TheFlowsCase):
     """One happy path per regime: exit 0 and a valid graph."""
 
     def assert_resolves(self, regime: str) -> None:
@@ -257,6 +257,13 @@ class TheFiveFlowsCase(TheFlowsCase):
         out = run("flows.py", "lore-canon")
         self.assertIn("dramatisation 'may'", out.stdout)
         self.assertIn("writer 'canon-writer' accepted", out.stdout)
+        self.assertNotIn("REFUSED", out.stdout)
+
+    def test_current_affairs_resolves_with_may_not_and_no_refusal(self) -> None:
+        self.assert_resolves("current-affairs")
+        out = run("flows.py", "current-affairs")
+        self.assertIn("dramatisation 'may_not'", out.stdout)
+        self.assertIn("writer 'documentary-writer' accepted", out.stdout)
         self.assertNotIn("REFUSED", out.stdout)
 
 

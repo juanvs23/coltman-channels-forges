@@ -26,7 +26,7 @@ craft/                           the research and writing law: research, montage
                                   rubric, scenes, dramatisation, prose,
                                   prose-prompt, platform
 flows/                           the declarative flow: contract vocabulary,
-                                  the shared tail, five regime flows —
+                                  the shared tail, six regime flows —
                                   resolved by tools/flows.py, never executed
 tools/                           validate, brief, load, measure, gate, flows
 workers/                         how each replaceable tool is called
@@ -38,7 +38,7 @@ docs/                            this map, the roadmap, the changelog, and the
 
 | Term | Meaning |
 |---|---|
-| **regime** | how much proof a sentence needs before the narrator says it. Five exist; see below |
+| **regime** | how much proof a sentence needs before the narrator says it. Six exist; see below |
 | **posture** | whose mouth narrates, and where it stands toward the record. Five: witness of the scene, reader of the file, carrier of the rumor, borrowed mouth, chronicle |
 | **ceiling** | what a regime allows to be shown at all. A style that contradicts the ceiling is refused, not rounded |
 | **instrument** | a rule that keeps violent material renderable and monetizable: `blood-as-ink`, `nudity-as-silhouette`, `violence-implied`, `aftermath-not-act`, `body-as-presence`, `injury-as-consequence` |
@@ -48,24 +48,26 @@ docs/                            this map, the roadmap, the changelog, and the
 | **the door** | `tools/load.py`. One kind, one name, one file —or a refusal |
 | **flow** | a regime's declared graph — stages, actors, transitions, loop budgets — resolved and validated by `tools/flows.py` (laws V1–V5). It prints the graph or refuses; it never executes a stage |
 | **writer family** | four writers, one per regime family, sharing `craft/prose.md` § *The oral register*; each refuses a regime whose `dramatisation` is `undeclared` or absent — silence is never a permission |
-| **researcher** | the one research agent for the four evidence regimes. It applies `craft/research.md` and the named regime policy to supplied source notes; `regime.agent` is a role label, not another agent filename |
-| **research.json** | the research artifact and, for a `claims-brief` regime, the writer's brief: closed support values, regime-shaped locators, explicit gaps and source locators; lore-canon adds tiers and unmerged contradiction relations |
+| **researcher** | the one research agent for the five evidence regimes. It applies `craft/research.md` and the named regime policy to supplied source notes; `regime.agent` is a role label, not another agent filename |
+| **research.json** | the research artifact and, for a `claims-brief` regime, the writer's brief: closed support values, regime-shaped locators, explicit gaps and source locators; lore-canon adds tiers and unmerged contradiction relations; current-affairs adds claim classes, spectrum labels, re-verification and disputed relations |
 | **rigor** | an optional per-regime evidence bar: named source classes with separate source tiers and support ceilings, required locators, a contradiction policy, and only those source-count or retrieval bounds the operator has declared. Absence is undeclared, never permission to guess or fetch |
-| **support relations** | the shared default for every regime, explicitly modifiable only through its `rigor`: `contradicts` means canon wins on the fact while both claims survive unmerged; `fills_gap` is solape, with canon and tradition both live and no winner; `refuted_by` keeps a refuted rumor on record with its locator and refuting claim linked. Narrative potential belongs to the writer, never the researcher |
+| **support relations** | the shared default for every regime, explicitly modifiable only through its `rigor`: `contradicts` means canon wins on the fact while both claims survive unmerged; `fills_gap` is solape, with canon and tradition both live and no winner; `refuted_by` keeps a refuted rumor on record with its locator and refuting claim linked. A declared `disputed` relation preserves incompatible located claims with no winner and permits narration only as a dispute. Narrative potential belongs to the writer, never the researcher |
+| **claim class** | current-affairs separates `record` (what is on record, canon only from a primary source) from `assertion` (what is claimed about reality, never inheriting record support). An assertion about an identifiable living person without a primary record is refused |
 | **operator release** | the per-run override over a deterministic gate: it arrives with the operator's command on the request, never with the data, and its absence there is the default gate deciding — never a prohibition. Declared in `docs-contracts.md` §10, *The gate, and who may release it* |
 
-## The five regimes
+## The six regimes
 
 `dramatic-history` (pasado-oscuro) · `technical-documentation` (no channel
-yet) · `lore-canon` (desde-el-inmaterium) · `curious-facts` and
-`fiction-original` (no channel yet). Their port record and
-origins are in `PROVENANCE.md`.
+yet) · `lore-canon` (desde-el-inmaterium) · `curious-facts`,
+`fiction-original` and `current-affairs` (no channel yet). Their port record
+and origins are in `PROVENANCE.md`; `current-affairs` is the operator-approved
+addition of 2026-12-03, not a ported catalog.
 
 ## Known issues
 
-1. **The prose registry is undocumented for four regimes.** Only
+1. **The prose registry is undocumented for five regimes.** Only
    `dramatic-history` declares a narration register and a ceiling. The other
-   four inherit nothing, and a style that contradicts an existing ceiling has
+   five inherit nothing, and a style that contradicts an existing ceiling has
    no rule refusing it yet. See roadmap debt `REGIME-REGISTRY`.
 2. **No prose checker.** The narration engine's invariables (names, figures,
    statuses, length) are verified by the operator's eye. See roadmap debt

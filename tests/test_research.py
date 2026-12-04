@@ -24,6 +24,7 @@ ROLES = {
     "technical-documentation": "spec-reader",
     "curious-facts": "light-researcher",
     "lore-canon": "lore-keeper",
+    "current-affairs": "investigator",
     "fiction-original": "imaginador",
 }
 
@@ -89,7 +90,7 @@ class TheResearchRegimeCase(unittest.TestCase):
 
 
 class TheResearchFlowCase(unittest.TestCase):
-    def test_only_the_four_evidence_regimes_route_to_the_researcher(self) -> None:
+    def test_only_the_five_evidence_regimes_route_to_the_researcher(self) -> None:
         for name in ROLES:
             with self.subTest(regime=name):
                 flow_path = FLOWS / f"{name}.yaml"
@@ -102,7 +103,7 @@ class TheResearchFlowCase(unittest.TestCase):
         self.assertIn("Provisional", fiction)
         self.assertIn("imaginador", fiction)
 
-    def test_all_five_flows_resolve(self) -> None:
+    def test_all_six_flows_resolve(self) -> None:
         for name in ROLES:
             with self.subTest(regime=name):
                 out = run("flows.py", name)
@@ -151,7 +152,7 @@ class TheResearchRigorCase(unittest.TestCase):
         self.assertEqual(
             set(shape["required"] + shape["optional"]),
             {"source_types", "required_locator", "support_ceiling", "min_sources",
-             "retrieval_budget", "contradiction_policy"},
+             "retrieval_budget", "contradiction_policy", "dispute_rule"},
         )
         self.assertEqual(
             set(shape["source_type"]["required"]),
@@ -213,7 +214,7 @@ class TheResearchRigorCase(unittest.TestCase):
     def test_the_relation_model_is_the_shared_default(self) -> None:
         contract = self.contract["contract"]
         self.assertEqual(contract["vocabulary"]["relation"],
-                         ["contradicts", "fills_gap", "refuted_by"])
+                         ["contradicts", "fills_gap", "refuted_by", "disputed"])
 
         model = contract["relation_model"]
         self.assertIs(model["inherited_by_default"], True)
@@ -277,6 +278,89 @@ class TheResearchRigorCase(unittest.TestCase):
         ):
             with self.subTest(required=required):
                 self.assertIn(required, self.craft)
+
+
+class TheCurrentAffairsCase(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.current = regime("current-affairs")
+        cls.contract = yaml.safe_load(
+            (RESEARCH / "contract.yaml").read_text(encoding="utf-8"))["contract"]
+        cls.craft = (ROOT / "craft" / "research.md").read_text(encoding="utf-8")
+        cls.researcher = (ROOT / "agents" / "researcher" / "SKILL.md").read_text(
+            encoding="utf-8")
+
+    def test_the_regime_declares_its_route_and_claim_shape(self) -> None:
+        self.assertEqual(self.current["name"], "current-affairs")
+        self.assertEqual(self.current["agent"], "investigator")
+        self.assertEqual(self.current["verification"], "correspondence")
+        self.assertEqual(self.current["ledger"], "claims-brief")
+        self.assertEqual(self.current["dramatisation"], "may_not")
+        self.assertIn("claim_class", self.current["claim_shape"])
+        self.assertIn("retrieved_at", self.current["claim_shape"])
+
+    def test_record_and_assertion_are_separate_and_the_legal_bar_refuses(self) -> None:
+        self.assertEqual(self.contract["vocabulary"]["claim_class"],
+                         ["record", "assertion"])
+        classes = self.current["claim_classes"]
+        self.assertEqual(set(classes), {"record", "assertion"})
+        self.assertIn("canon only with a primary source",
+                      classes["record"]["support_rule"])
+        self.assertIn("NEVER inherits the record's support",
+                      classes["assertion"]["support_rule"])
+        self.assertIn("never inherits the record's support", self.craft)
+        self.assertIn(
+            "Refuse any assertion about an identifiable living person without a primary record",
+            self.current["legal_bar"],
+        )
+        self.assertIn(
+            "`assertion` about an identifiable living person without a primary `record`",
+            self.researcher,
+        )
+
+    def test_disputed_is_first_class_and_its_rule_preserves_no_winner(self) -> None:
+        self.assertIn("disputed", self.contract["vocabulary"]["relation"])
+        self.assertIn("| `disputed` | two or more located sources", self.craft)
+        self.assertIn("AS a dispute, never as a fact", self.craft)
+        rule = self.current["rigor"]["dispute_rule"]
+        for required in (
+            "Two or more located sources",
+            "incompatible claims",
+            "disputed relation",
+            "choose no winner",
+            "AS a dispute, never as a fact",
+            "both declared spectrum poles",
+            "one-sided coverage is a",
+            "declared coverage gap",
+        ):
+            with self.subTest(required=required):
+                self.assertIn(required, rule)
+        self.assertIn("emit `disputed` and choose no winner", self.researcher)
+
+    def test_journalism_declares_its_spectrum_and_both_poles(self) -> None:
+        self.assertIn("spectrum", self.contract["rigor"]["source_type"]["optional"])
+        self.assertEqual(self.contract["rigor"]["spectrum"]["required"],
+                         ["poles", "source_field"])
+        journalism = next(
+            source for source in self.current["rigor"]["source_types"]
+            if source["name"] == "journalism"
+        )
+        spectrum = journalism["spectrum"]
+        self.assertEqual(spectrum["poles"], ["left", "right"])
+        self.assertEqual(spectrum["source_field"], "locator.spectrum")
+        self.assertIn("every located journalism source declares one spectrum pole",
+                      journalism["rule"])
+        self.assertIn("both declared spectrum poles", self.researcher)
+        self.assertIn("one-sided coverage is a declared coverage gap", self.researcher)
+
+    def test_every_claim_expires_without_current_run_reverification(self) -> None:
+        policy = self.current["re_verification_policy"]
+        self.assertIn("Every claim carries retrieved_at", policy)
+        self.assertIn("before each new", policy)
+        self.assertIn("writing run", policy)
+        self.assertIn("omitted as stale", policy)
+        self.assertIn("declared as a gap", policy)
+        self.assertIn("omit a claim not re-verified for the current run", self.researcher)
 
 
 if __name__ == "__main__":
