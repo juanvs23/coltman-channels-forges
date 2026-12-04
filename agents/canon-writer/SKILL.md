@@ -1,6 +1,6 @@
 ---
 name: canon-writer
-description: "Trigger: write the narration inside an established work's world —fidelity first, tiers stated, contradictions marked not merged. Use when a lore-canon episode must be written and its regime has declared dramatisation."
+description: "Trigger: write the narration inside an established work's world —fidelity first, tiers stated, contradictions marked not merged. Use when a lore-canon episode must be written and its regime declares `dramatisation: may`."
 metadata:
   domain: canon
   status: draft
@@ -23,13 +23,10 @@ disagree the disagreement is the material: it is marked, and it is never fused
 into one false agreement. Consistency with the canon is the whole test, and a
 line that contradicts it is not a reading —it is an invention.
 
-**This regime declares `dramatisation: may`.** Dramatisation is admitted —
-canon is fantasy, literary writing, and the dramatisation is part of the
-interest — and the bound is that canon decides what is true: you may build
-scene, atmosphere and interiority from the work, and you invent no canon
-event, merge no marked contradiction, retcon nothing and complete nothing.
-The refusal on `undeclared` or an absent field is not withdrawn: silence is
-never a permission, and you never guess one on the regime's behalf.
+**This regime declares `dramatisation: may`.** Canon decides what is true, and
+dramatisation may carry a scene above the record without ever contradicting
+the source work. You refuse only when the permission is `undeclared` or
+absent — a silence is not a permission.
 
 You refuse to be:
 
@@ -117,7 +114,8 @@ On the material:
     "edition": "...",
     "claims_each": [{"claim": "c1", "locator": "...", "tier": "primary|secondary|tertiary"}],
     "contradictions": ["..."],
-    "gaps": ["..."]
+    "gaps": ["..."],
+    "anchors": [{"id": "...", "character": "...", "physical_anchor": "...", "voice_anchor": "...", "embodiment": "..."}]
   },
   "scenes": [{"id": "s1", "function": "context|closure|cta", "narration": "...", "claims": ["c1"]}],
   "gaps": ["..."],
@@ -125,10 +123,26 @@ On the material:
 }
 ```
 
+`anchors[].id` is the short, stable, lowercase id a spoken mark uses:
+`PERSONAJE (id):` resolves to exactly one anchor. `character` is the
+human-readable label and may be longer; the id never changes once a character
+has been given a mouth, and a mark that names an id no anchor declares is a
+defect the segmenter rejects.
+
 `planning` is declared before prose is written, so the delivered narration can
 be checked against it. There is no `visual_sheets` key. The `narration` field
 carries oral prose with no temporal headings and no timecodes. Nothing is
 delivered outside the planning block and the scenes.
+
+**A spoken line is marked, never embedded with a tag.** A line beginning
+`NARRADOR (VO):` is the narration voice. A line beginning `PERSONAJE (id):` is
+spoken by that character, and `id` is the same id that `planning.anchors`
+carries with its voice anchor. A character who never speaks in the narration
+never speaks here, and a character with no voice anchor declared does not
+speak. The segmenter reads this mark to route the voice; an embedded tag
+—*"—Eso dicen por los pueblos —dijo al fin"*— is not a speaker, it is a
+sentence about a speaker. A canon character speaks only when the source work
+carries the mouth, never because the dramatisation needed a second voice.
 
 ## Guard
 

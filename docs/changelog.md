@@ -2,6 +2,167 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-04 · the speaker frontier verified
+
+### Craft
+
+- **The anchor id is declared and the two-voice axis is verified.**
+  `screenwriter` and `canon-writer` now declare `planning.anchors[].id`, and
+  `tests/test_speaker_frontier.py` guards the id, its resolution to exactly one
+  anchor, and the refusal of an undeclared id. The chapter-2 run at
+  `tests/e2e/speaker-frontier-cap2/` measured 4 marked lines becoming 4 routed
+  dialogue lines, with 0 unmarked lines. The missing id was a defect found by
+  that run, not by reading the contract; its README keeps every measurement
+  unchanged and records the pre-fix manual join in a dated addendum.
+
+## 2026-12-04 · the speaker frontier restored
+
+### Craft
+
+- **The speaker mark is restored in the four writers' Output contracts.**
+  `screenwriter` and `canon-writer` mark spoken lines `NARRADOR (VO):` /
+  `PERSONAJE (id):`, bind the character id to `planning.anchors`, and refuse an
+  embedded prose tag as a speaker. `documentary-writer` and `facts-writer`
+  declare narration only: every line is `NARRADOR (VO):`, and a `PERSONAJE
+  (id):` mark is refused as a dramatised mouth. `storytelling` points its
+  `script.json` at the same law.
+- **The segmenter now reads the mark instead of guessing a voice.** Its World
+  declares both arriving marks and the voice-anchor binding; its Craft maps
+  `PERSONAJE (id):` to `voice: dialogue` with `speaker: <id>`, `NARRADOR (VO):`
+  to `voice: narration`, and refuses an unmarked line as a defect.
+  `tests/test_speaker_frontier.py` guards the four writers, the segmenter's
+  reading rule, and the refusal of an embedded tag as speaker.
+- **The two-voice axis is still unverified.** This is a contract repair, not a
+  measured render result: until a fresh run produces a tagged dialogue line and
+  routes it to the second voice, the chapter-2 record remains the pre-fix
+  frontier. Its E2E README gained only a dated addendum; no measurement moved.
+
+## 2026-12-04 · the sockets law gets teeth
+
+### Tools
+
+- **`AGENTS.md` §4 was a comment with no enforcement until now.** The law —
+  nothing under `catalogs/` or `agents/` may name a tool, a model, an
+  endpoint or a version — had no tool and no test behind it: a catalog could
+  spell `HyperFrames` or `FLUX` and nothing would refuse it. The operator's
+  requirement was that a tool be swappable without friction — adoptable when
+  a better one appears, discardable when it stops serving — and swappability
+  with no guard is a promise, not a property.
+- **`tests/test_sockets.py` — the guard, two assertions in one file.** It
+  declares, in one place at the top, every name this project has ever wired:
+  the workers' own tools and the discarded history. Then: (A) the list does
+  not drift from the workers — every name `workers/` writes in backticks or
+  on a `**Tool:**` line must be declared, so a worker naming a new tool fails
+  the suite until the name is declared; that is the test before the tool
+  enters, and it makes the guard learn instead of being maintained by
+  memory. (B) the boundary holds — no declared name appears in any file under
+  `catalogs/` or `agents/`, and on failure it prints the offending file, the
+  line number and the line. The suite moves 54 → 56 tests, all green.
+- **`tools/probe.py` — a candidate is tested before it is registered.** No
+  arguments lists the sockets and their entries. `--dry` (the default)
+  checks every entry structurally: the call shape, the capability, the auth
+  expectation, the cost or limit note and the retire note, reporting per
+  entry what is missing by name — no network, no process, no side effect.
+  `--live` runs one entry's smoke command, prints the call before making it,
+  and reports the observed latency and the outcome; it requires an explicit
+  entry name and refuses more than one entry per invocation, because the
+  card is one GPU at a measured 8188 MiB and two heavy generators at once is
+  a measured impossibility, not a preference. Same refusal idiom and exit
+  codes as `load.py` and `validate.py`: an unknown socket or entry is
+  refused by name, never guessed.
+- **The swap, in three steps** (now in `workers/README.md`): write the
+  candidate's entry; probe the socket dry and once live; re-run the suite —
+  it fails until the new tool's name is declared in the banned list, which
+  is the moment the swap is recorded. **Retiring is deleting the entry:**
+  nothing under `catalogs/` or `agents/` moves, because nothing there names
+  the tool — that is the whole point of §4, and the guard is what keeps it
+  true. A socket may be left empty and the flow declares the gap rather than
+  failing silently.
+- **The four worker files gained the fields the probe checks** — `**Auth:**`
+  and `**Retire:**` per entry, next to the measured prose, which is
+  untouched. The measured numbers (the 8188 MiB card, the 480 s music
+  budget, the 8-step draft) stay where they were written; the guard and the
+  probe read them, they do not carry them.
+
+## 2026-12-04 · two writers retired, and what they left behind
+
+### Craft
+
+- **`agents/facts-writer/` and `agents/canon-writer/` are archived verbatim in
+  `docs/archive/` and deleted.** `docs/archive/facts-writer-2026-12-02.md` and
+  `docs/archive/canon-writer-2026-12-02.md` hold each agent's complete
+  `SKILL.md` — frontmatter included, byte for byte — preceded only by a
+  retirement header that says when and why. The convention is new: `docs/archive/`
+  is where a retired craft lives, so a later regime change can revive the law
+  without a git archaeology dig.
+- **Why: the regime moved underneath them.** Both were written on 2026-12-02
+  against the silence, when `curious-facts` and `lore-canon` each declared
+  `dramatisation: undeclared` and both agents correctly refused to run until the
+  operator decided. The operator decided on 2026-12-03: `curious-facts` →
+  `may_not`, `lore-canon` → `may`. That decision falsified `facts-writer` at the
+  root — a regime that refuses dramatisation does not need the dramatised
+  writer's shape, and its gate is now a door onto a room that will never open —
+  and it made `canon-writer`'s refusal gate a prohibition against a regime that
+  admits what it refuses. `canon-writer` never wrote a line; `facts-writer`
+  never wrote a line. Deleting an agent two days old is not a failure to hide:
+  it is the honest consequence of a premise the operator withdrew.
+- **What was deliberately kept, so this is a handoff and not an obituary.**
+  From `facts-writer`: **one artefact per episode** (a second fact entering the
+  narration is a defect, not generosity), **clarity before wonder** (the fact
+  arrives and the wonder is what it produces, never an adjective added to it),
+  the reduction of the seven scene functions to `context`, `closure` and `cta`
+  with no `hook`, `escalation`, `reveal` or `turn`, because a verifiable
+  artefact is not an enigma, and the facts test — *if the listener could check
+  the claim and would fail, the episode failed*. From `canon-writer`: the
+  locator shape — work, edition, position and tier (`primary` | `secondary` |
+  `tertiary`) — a tier stated with the claim it supports, and a contradiction
+  **marked, never merged**. Both headers say plainly what must NOT come back
+  with them: the dramatised frame, and the obsolete gate.
+- **The consequence, recorded rather than hidden: `curious-facts`, `lore-canon`
+  and `current-affairs` now have no writer of their own.** The family is
+  `screenwriter` and `documentary-writer`; `current-affairs` only borrows the
+  documentary writer provisionally. `flows/regimes/lore-canon.yaml` and
+  `flows/regimes/curious-facts.yaml` still name the retired writers, so V1
+  refuses them until a writer is decided — that is the flow resolver correctly
+  reporting the truth, not a defect introduced here. Roadmap debt
+  `REGIME-REGISTRY` stays open and now carries the assignment as its own
+  outstanding step.
+
+## 2026-12-04 · two writers restored, and the retirement retracted
+
+### Craft
+
+- **`agents/facts-writer/` and `agents/canon-writer/` are back, byte-exact from
+  the archive.** Each `SKILL.md` is the body of its
+  `docs/archive/{facts,canon}-writer-2026-12-02.md` file with the retirement
+  header removed, and the restoration was verified with `cmp` before anything
+  else was touched. The only edits after the restore are the two paragraphs the
+  regime files' change requires — no craft text was rewritten to fit.
+- **The retirement diagnosis above is retracted. It was wrong.**
+  `facts-writer` was never a dramatised writer waiting for permission: its
+  Identity carries the artefact *"without a scene built around it"*, states that
+  *"the fact carries itself and needs no scene dressing"* — no invented witness,
+  no invented weather, no built tension —, and it refuses the screenwriter
+  because *"no dramatisation is admitted here, and the scene sheet does not
+  exist here"*. That is exactly what `curious-facts` now declares with
+  `may_not`. `canon-writer`'s refusal gate was stale in its wording, but its
+  law — the locator of **work + edition + position + tier**, and a contradiction
+  **marked, never merged** — is what `lore-canon` needs, and that regime now
+  declares `may`. Each agent now declares the permission its regime declares
+  and refuses only when the permission is `undeclared` or absent: a silence is
+  not a permission.
+- **Five tests were red only because the agents were missing, and nothing
+  else.** With the two directories away, `python3 -m unittest discover -s
+  tests` reported `Ran 54 tests ... FAILED (failures=5)`, every one of them the
+  V1 refusal *"actor 'oficio:facts-writer' does not resolve — no
+  agents/facts-writer/SKILL.md"* — a missing file, not a refused law. With the
+  files restored the suite is `Ran 54 tests ... OK`, and no test, flow or craft
+  was edited to get there.
+- **What this does not close: `current-affairs` still has no writer of its
+  own.** Its permission is `may_not` and it borrows `documentary-writer`
+  provisionally, and the narration register per regime is still outstanding.
+  Roadmap debt `REGIME-REGISTRY` stays open.
+
 ## 2026-12-03 · current-affairs and disputed canon
 
 ### Research

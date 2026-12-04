@@ -251,7 +251,7 @@ does not carry.
     "planned_interiorities": [{"scene": "s1", "what": "...", "device": "..."}],
     "invented_dialogues": [{"scene": "s1", "which": "...", "marking": "..."}],
     "paths": [{"premise": "...", "opens_on": "...", "closure": "..."}],
-    "anchors": [{"character": "...", "physical_anchor": "...", "voice_anchor": "...", "embodiment": "..."}],
+    "anchors": [{"id": "...", "character": "...", "physical_anchor": "...", "voice_anchor": "...", "embodiment": "..."}],
     "techniques": ["... two or three from the influence repertoire"]
   },
   "scenes": [{"id": "s1", "function": "hook|context|escalation|reveal|turn|closure|cta", "narration": "...", "claims": ["c1"], "gap": null}],
@@ -266,6 +266,12 @@ does not carry.
 }
 ```
 
+`anchors[].id` is the short, stable, lowercase id a spoken mark uses:
+`PERSONAJE (id):` resolves to exactly one anchor. `character` is the
+human-readable label and may be longer; the id never changes once a character
+has been given a mouth, and a mark that names an id no anchor declares is a
+defect the segmenter rejects.
+
 `planning` is declared before prose is written, and it declares what will be
 done so that the delivered script can be checked against it. The estimated
 duration is measured from the written prose at the profile's words-per-minute
@@ -276,6 +282,15 @@ The `narration` field carries oral prose with no temporal headings and no
 timecodes. Sober production marks —`NARRATOR (VO)`, `CHARACTER`, `STAGE
 DIRECTION` —appear only when the scene demands them. Nothing is delivered
 outside the planning block, the scenes and the sheets.
+
+**A spoken line is marked, never embedded with a tag.** A line beginning
+`NARRADOR (VO):` is the narration voice. A line beginning `PERSONAJE (id):` is
+spoken by that character, and `id` is the same id that `planning.anchors`
+carries with its voice anchor. A character who never speaks in the narration
+never speaks here, and a character with no voice anchor declared does not
+speak. The segmenter reads this mark to route the voice; an embedded tag
+—*"—Eso dicen por los pueblos —dijo al fin"*— is not a speaker, it is a
+sentence about a speaker.
 
 ## Guard
 

@@ -129,6 +129,10 @@ that can contradict the fact.
 The `narration` field carries oral prose with no temporal headings and no
 timecodes. Nothing is delivered outside the planning block and the scenes.
 
+**There is no second voice here.** Every line is `NARRADOR (VO):`. A
+`PERSONAJE (id):` mark would be a dramatised mouth, and this regime admits none;
+the fact carries itself, and no invented witness speaks it.
+
 ## Guard
 
 Before delivering, run the checks. Each one is answered yes or it is a rewrite,

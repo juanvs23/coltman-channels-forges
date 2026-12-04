@@ -18,10 +18,11 @@ catalogs/                        the taste: styles, voices, deliveries,
                                   directions, structures, music, transitions,
                                   media, research regimes, intensity instruments
 agents/                          the crafts, files behind the door, plus the
-                                  shared researcher and the writer family —one
-                                  writer per regime family: screenwriter,
-                                  documentary-writer, facts-writer,
-                                  canon-writer
+                                  shared researcher and the writer family —four
+                                  live writers: screenwriter,
+                                  documentary-writer, facts-writer and
+                                  canon-writer; a retired craft is archived
+                                  under docs/archive/
 craft/                           the research and writing law: research, montage,
                                   rubric, scenes, dramatisation, prose,
                                   prose-prompt, platform
@@ -30,8 +31,9 @@ flows/                           the declarative flow: contract vocabulary,
                                   resolved by tools/flows.py, never executed
 tools/                           validate, brief, load, measure, gate, flows
 workers/                         how each replaceable tool is called
-docs/                            this map, the roadmap, the changelog, and the
-                                  honest record of the narration engine
+docs/                            this map, the roadmap, the changelog, archive/
+                                  (retired agents, verbatim) and the honest
+                                  record of the narration engine
 ```
 
 ## Domain vocabulary
@@ -47,7 +49,7 @@ docs/                            this map, the roadmap, the changelog, and the
 | **visual sheet** | the eye-layer deliverable: style, character sheet, scene sheet, image prompts —produced by the screenwriter, consumed by production |
 | **the door** | `tools/load.py`. One kind, one name, one file —or a refusal |
 | **flow** | a regime's declared graph — stages, actors, transitions, loop budgets — resolved and validated by `tools/flows.py` (laws V1–V5). It prints the graph or refuses; it never executes a stage |
-| **writer family** | four writers, one per regime family, sharing `craft/prose.md` § *The oral register*; each refuses a regime whose `dramatisation` is `undeclared` or absent — silence is never a permission |
+| **writer family** | four live writers, one per regime family, sharing `craft/prose.md` § *The oral register*: `screenwriter` (`dramatic-history`, `fiction-original`), `documentary-writer` (`technical-documentation`), `facts-writer` (`curious-facts`) and `canon-writer` (`lore-canon`). `current-affairs` is the only regime with no writer of its own and routes provisionally to `documentary-writer`. `facts-writer` and `canon-writer` were retired on 2026-12-04 and restored the same day, byte-exact from `docs/archive/`: the retirement was a wrong diagnosis — each writer was already the one its regime asks for — and the archived copies stay as the record of the mistake |
 | **researcher** | the one research agent for the five evidence regimes. It applies `craft/research.md` and the named regime policy to supplied source notes; `regime.agent` is a role label, not another agent filename |
 | **research.json** | the research artifact and, for a `claims-brief` regime, the writer's brief: closed support values, regime-shaped locators, explicit gaps and source locators; lore-canon adds tiers and unmerged contradiction relations; current-affairs adds claim classes, spectrum labels, re-verification and disputed relations |
 | **rigor** | an optional per-regime evidence bar: named source classes with separate source tiers and support ceilings, required locators, a contradiction policy, and only those source-count or retrieval bounds the operator has declared. Absence is undeclared, never permission to guess or fetch |

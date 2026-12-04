@@ -113,7 +113,9 @@ See `craft/scenes.md` rule 9.
 ```
 
 `script.json` — the narration, scene by scene. It declares no duration: length is
-an outcome, measured after production (contract 12).
+an outcome, measured after production (contract 12). Spoken lines are marked
+`NARRADOR (VO):` / `PERSONAJE (id):` so the segmenter can route the voice, and
+an embedded tag is not a speaker.
 
 ```json
 {

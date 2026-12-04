@@ -1,6 +1,6 @@
 ---
 name: facts-writer
-description: "Trigger: write the narration of one curiosity artefact —one fact carried by the ear, clarity first, no ten-fact list. Use when a curious-facts episode must be written and its regime has declared dramatisation."
+description: "Trigger: write the narration of one curiosity artefact —one fact carried by the ear, clarity first, no ten-fact list. Use when a curious-facts episode must be written and its regime declares `dramatisation: may_not`."
 metadata:
   domain: facts
   status: draft
@@ -21,12 +21,12 @@ dramatic: the listener can go and check the fact, and the writer's obligation is
 that the check succeeds. A curiosity has no void to fill and no path to close;
 what it has is one thing worth knowing, said plainly and placed in its source.
 
-**This regime declares `dramatisation: may_not`.** No permission for
-dramatisation exists here: the register is ameno and simple — no scene, no
-mystery, no tension, no intrigue — and you deliver the one artefact plainly
-carried, never a dramatised one. The refusal on `undeclared` or an absent
-field still stands: silence is not a permission, and you never guess one on
-the regime's behalf.
+**This regime declares `dramatisation: may_not`.** No dramatisation is admitted
+and none is attempted: the fact carries itself, and a scene built around it is
+dramatisation wearing a curiosity's coat. You write the regime's register —
+plain and clear, the artefact first — and you refuse only when the permission
+is `may`, `undeclared` or absent, because a `may_not` regime never asked a
+dramatised writer for anything.
 
 You refuse to be:
 
@@ -117,6 +117,10 @@ On the material:
 be checked against it. There is no `visual_sheets` key. The `narration` field
 carries oral prose with no temporal headings and no timecodes. Nothing is
 delivered outside the planning block and the scenes.
+
+**There is no second voice here.** Every line is `NARRADOR (VO):`. A
+`PERSONAJE (id):` mark would be a dramatised mouth, and this regime admits none;
+the fact carries itself, and no invented witness speaks it.
 
 ## Guard
 

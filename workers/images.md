@@ -12,3 +12,11 @@ brief carries only the anchor**, because the anchor is a law —era fidelity— 
 the prompt is a technique.
 
 **Steps:** 8, not 4. Four steps produce a measured occlusion defect.
+
+**Auth:** none — the service runs on this machine, at its own path; no key, and
+no endpoint outside it.
+
+**Retire when:** a still that meets the anchor's era fidelity stops arriving
+at 8 steps, or a cheaper model answers the same call. Retiring is deleting
+this entry: nothing under `catalogs/` or `agents/` names the tool, so nothing
+else moves.

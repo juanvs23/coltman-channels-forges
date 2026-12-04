@@ -12,3 +12,10 @@ per render**, never one sentence.
 **The voice is a name.** The catalog declares `language`, `pitch`, `timbre`.
 The channel's `instruct` is the taste. The recipe and the WAV belong to the
 tool, not to this project.
+
+**Auth:** none — it renders locally under `uv`; no key, and no call outside
+this machine.
+
+**Retire when:** the ~6,9 s silence on short texts is not fixed upstream, or
+another throat serves `catalogs/voices/` with the same instruct. Retiring is
+deleting this entry; nothing under `catalogs/` or `agents/` names the tool.

@@ -5,6 +5,24 @@ marker names the shortcut; the resolution is a step here, not a wish.
 
 ## Now
 
+- [x] **The sockets law (§4) has a guard and a probe.** `AGENTS.md` §4 — no
+  catalog, craft or channel may name a tool — was a comment with no
+  enforcement; nothing refused a tool name below the boundary. Landed
+  2026-12-04: `tests/test_sockets.py` declares in one place every tool,
+  model, endpoint and version this project has ever wired, fails while a
+  name in `workers/` is undeclared (the swap is recorded at the moment the
+  list grows, so the guard learns instead of being remembered), and refuses
+  any declared name under `catalogs/` or `agents/`, naming the file, the
+  line number and the line. `tools/probe.py` tests a candidate before it is
+  registered: `--dry` (the default) checks every worker entry structurally —
+  the call shape, the capability, the auth expectation, the cost note and
+  the retire note — with no network and no process; `--live` runs one
+  entry's smoke command and refuses more than one per invocation, because
+  the card is one GPU at a measured 8188 MiB and two heavy generators at
+  once is an impossibility, not a preference. The swap is now: write the
+  entry, probe it dry and once live, re-run the suite — it fails until the
+  new tool's name is declared. Retiring is deleting the entry: nothing
+  below the boundary moves, because nothing there names the tool.
 - [ ] **The repo name and the public push.** The operator proposed to publish
   under GitHub user `juanvs23`; the name is chosen from the proposals in the
   changelog entry of the same date, and the push happens after.
@@ -28,11 +46,13 @@ marker names the shortcut; the resolution is a step here, not a wish.
   refuses; nothing executes it. The engine decision is deferred (provisional
   B1: the session is the motor). Three things it does not close: prose is
   still unchecked (`PROSE-LINT` stays open — flows validate the graph, not
-  the text); the dramatisation gate is now open — the operator declared
-  `lore-canon: may` and `curious-facts: may_not` on 2026-12-03, so both
-  writers resolve accepted — but `REGIME-REGISTRY` stays open (the narration
-  register per regime, and whether the scene sheet `craft/dramatisation.md`
-  now applies to `lore-canon`);
+  the text); the dramatisation gate is declared — the operator declared
+  `lore-canon: may` and `curious-facts: may_not` on 2026-12-03, and both
+  regimes now resolve their writer —`facts-writer` and `canon-writer`,
+  restored on 2026-12-04 after a wrong retirement — and `REGIME-REGISTRY`
+  stays open (the narration register per regime, whether the scene sheet
+  `craft/dramatisation.md` now applies to `lore-canon`, and who writes the
+  one regime that has no writer of its own, `current-affairs`);
   and `AGENTS.md` §7 still holds — `flows/` never calls a model and never
   decides.
 
@@ -81,16 +101,36 @@ declared per regime in `catalogs/research/contract.yaml` —`may`, `may_not`,
 and the eight forbidden validation gates— refuses a regime that is refused or
 undeclared, never guessing a permission on its behalf. The operator's
 decision on `curious-facts` and `lore-canon` is MADE (2026-12-03):
-`curious-facts: may_not`, `lore-canon: may` — both writers now resolve
-accepted, no flag. What remains open, flagged and NOT closed by that
-decision: the narration register per regime (the `narration:` block, this
-debt's target), whether speculation on the void is admitted, and, for
-`lore-canon`, whether the scene sheet `craft/dramatisation.md` now applies
-under `may`. The writer family now exists —`screenwriter`
-(`dramatic-history`, `may`), `documentary-writer` (`technical-documentation`,
-`may_not`), `facts-writer` (`curious-facts`, `may_not`) and `canon-writer`
-(`lore-canon`, `may`)—, and neither `facts-writer` nor `canon-writer` is
-gated on its own regime anymore.
+`curious-facts: may_not`, `lore-canon: may` — and both regimes now have the
+writer that decision released: `facts-writer` and `canon-writer` were retired
+to `docs/archive/` on 2026-12-04 on a wrong diagnosis and restored the same
+day, byte-exact, because each was already the writer its regime asks for.
+The writer family is four live writers —`screenwriter` (`dramatic-history`,
+`may`; `fiction-original`, `may`), `documentary-writer`
+(`technical-documentation`, `may_not`), `facts-writer` (`curious-facts`,
+`may_not`) and `canon-writer` (`lore-canon`, `may`)—, and `current-affairs`
+is the only regime with no writer of its own: it borrows
+`documentary-writer` provisionally, and its permission is `may_not`.
+What remains open, flagged and NOT closed by any of this: the narration
+register per regime (the `narration:` block, this debt's target), whether
+speculation on the void is admitted, and, for `lore-canon`, whether the
+scene sheet `craft/dramatisation.md` now applies under `may`.
+
+### [DEBT] SPEAKER-FRONTIER — resolved 2026-12-04
+
+**What was shortcut:** `script.json` dropped the source contract's speaker mark,
+so dialogue arrived embedded in prose and the chapter-2 segmenter run routed
+zero lines to a second voice. **Why it is justified:** the contract repair and
+its guard land without rewriting the immutable pre-fix measurement; only a new
+run can prove the axis. **Fix landed 2026-12-04:** the four writers now declare
+`NARRADOR (VO):` / `PERSONAJE (id):` or their narration-only refusal, the
+segmenter maps the marks to `voice` and `speaker`, and
+`tests/test_speaker_frontier.py` guards the frontier. **Resolved 2026-12-04:**
+both dramatised writers declare `planning.anchors[].id`, and the guard requires
+one-anchor resolution and rejection of undeclared ids.
+`tests/e2e/speaker-frontier-cap2/` verifies the two-voice axis: 4 marked lines
+became 4 routed dialogue lines, with 0 unmarked lines. Its dated addendum
+identifies the manual join as pre-fix; no measured result was changed.
 
 ### [DEBT] CEILING-PER-REGIME — two regimes declare one
 

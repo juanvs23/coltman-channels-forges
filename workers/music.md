@@ -11,3 +11,10 @@ two jobs.
 
 **The mood is a name.** `narrative.moods` resolves to `catalogs/music/<mood>.yaml`
 —`energy`, `valence`, `tempo`—which are rules, not a prompt.
+
+**Auth:** none — the API listens on port 8011 on this machine; no key, no
+token.
+
+**Retire when:** the 480 s budget per job stops covering the tier's pieces, or
+a composer answers the same `catalogs/music/` rules. Retiring is deleting this
+entry; nothing under `catalogs/` or `agents/` names the tool.
