@@ -2,6 +2,36 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-04 · segmentation and montage enter the flow vocabulary
+
+### The requirement that changed (recorded before any test was edited)
+
+The operator's pipeline redesign added two stages and re-sequenced the tail.
+The old vocabulary was `[research, write, retention, seo, produce, publish]`
+with `retention → seo → produce → publish`. The new one is
+`[research, write, retention, segmentation, produce, montage, seo, publish]`
+with `retention → segmentation → produce → montage → seo → publish`: retention
+hands its CTAs to the segmenter rather than to seo, `produce` decides the
+manifest, `montage` executes it, and `seo` delivers its package to the
+publisher. The `decision.improve → write` loop and its `revision_budget:
+channel` are untouched.
+
+### Flows
+
+- `flows/contract.yaml` declares the two new stages in `stage_ids` and in
+  `produces`. `flows/tail.yaml` routes them with `oficio:segmenter` and
+  `oficio:assembler`. All six regime flows resolve — `OK … V1-V5 hold`.
+- No gate was invented for either agent: neither owns a dramatisation gate,
+  so `dramatisation_gate` was left alone.
+
+### Tests, changed separately and for the stated reason
+
+- `tests/test_flows.py::assert_resolves` expected `"6 stages"`; the graph now
+  carries eight. `test_json_carries_the_resolved_graph_and_the_gate` expected
+  `len(plan["stages"]) == 6`. Both numbers follow the requirement change, and
+  no assertion was weakened — the same graph shape is asserted, with the two
+  new stages now also named so the change is covered rather than dropped.
+
 ## 2026-12-04 · the assembler and resumable runs
 
 ### Tools

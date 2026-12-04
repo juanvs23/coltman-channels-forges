@@ -10,15 +10,25 @@ stages:
     revision_budget: channel
     transitions:
       decision.improve: write
-      decision.pass: seo
+      decision.pass: segmentation
       stage.failed: end
-  seo:
-    actor: oficio:seo
+  segmentation:
+    actor: oficio:segmenter
     transitions:
       stage.succeeded: produce
       stage.failed: end
   produce:
     actor: oficio:production
+    transitions:
+      stage.succeeded: montage
+      stage.failed: end
+  montage:
+    actor: oficio:assembler
+    transitions:
+      stage.succeeded: seo
+      stage.failed: end
+  seo:
+    actor: oficio:seo
     transitions:
       stage.succeeded: publish
       stage.failed: end

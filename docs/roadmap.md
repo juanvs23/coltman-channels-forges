@@ -29,10 +29,11 @@ marker names the shortcut; the resolution is a step here, not a wish.
   atomic resume record. `agents/assembler` owns the single plan-and-execute
   montage pass: audio, scene track, then montage, with no committed stage
   re-rendered and no uncommitted stage skipped. The `segmentation` and
-  `montage` stages are still NOT declared in `flows/contract.yaml`'s closed
-  stage vocabulary; declaring them is the remaining contract change before
-  the flows can route these stages. This is a contract landing, not a measured
-  video render.
+  `montage` stages are now declared in `flows/contract.yaml` and routed by
+  every regime flow through `flows/tail.yaml`
+  (`retention → segmentation → produce → montage → seo → publish`), and the
+  six flows resolve V1–V5. This is a contract landing, not a measured video
+  render.
 - [ ] **The repo name and the public push.** The operator proposed to publish
   under GitHub user `juanvs23`; the name is chosen from the proposals in the
   changelog entry of the same date, and the push happens after.

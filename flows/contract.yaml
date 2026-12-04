@@ -12,7 +12,7 @@ contract:
 
   # The pipeline in run order. The order is also the law for loop detection
   # (V4): a transition back to an earlier stage closes a loop.
-  stage_ids: [research, write, retention, seo, produce, publish]
+  stage_ids: [research, write, retention, segmentation, produce, montage, seo, publish]
   terminal: [end]
 
   # Transition keys, projected from docs-contracts.md §10 "Transition keys"
@@ -31,8 +31,10 @@ contract:
     research: [stage.succeeded, stage.failed]
     write: [stage.succeeded, stage.failed]
     retention: [decision.improve, decision.pass, stage.failed]
+    segmentation: [stage.succeeded, stage.failed]
     seo: [stage.succeeded, stage.failed]
     produce: [stage.succeeded, stage.failed]
+    montage: [stage.succeeded, stage.failed]
     publish: [stage.succeeded, stage.failed]
 
   # Actor kinds (V1), with where each resolves:
