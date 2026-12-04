@@ -23,6 +23,16 @@ marker names the shortcut; the resolution is a step here, not a wish.
   entry, probe it dry and once live, re-run the suite — it fails until the
   new tool's name is declared. Retiring is deleting the entry: nothing
   below the boundary moves, because nothing there names the tool.
+- [ ] **Run persistence and the assembler contract land; flow routing remains
+  open.** `tools/store.py` now keeps runs, artifacts, claims, gaps and
+  capability calls in one SQLite database, with hashed stage artifacts and an
+  atomic resume record. `agents/assembler` owns the single plan-and-execute
+  montage pass: audio, scene track, then montage, with no committed stage
+  re-rendered and no uncommitted stage skipped. The `segmentation` and
+  `montage` stages are still NOT declared in `flows/contract.yaml`'s closed
+  stage vocabulary; declaring them is the remaining contract change before
+  the flows can route these stages. This is a contract landing, not a measured
+  video render.
 - [ ] **The repo name and the public push.** The operator proposed to publish
   under GitHub user `juanvs23`; the name is chosen from the proposals in the
   changelog entry of the same date, and the push happens after.

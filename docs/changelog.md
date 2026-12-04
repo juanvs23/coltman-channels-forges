@@ -2,6 +2,41 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-04 · the assembler and resumable runs
+
+### Tools
+
+- **`tools/store.py` adds SQLite run persistence in `.store/studio.db`.** One
+  stdlib-only schema records runs, hashed artifacts, claims, gaps and
+  capability calls. The CLI initialises idempotently, lists runs, shows one
+  run's execution record, and logs a stage atomically; unknown verbs are
+  refused by name. An artifact is committed only from an existing file whose
+  computed digest matches any supplied assertion, and a second artifact for
+  the same run and stage is refused. `.store/` is ignored as runtime state,
+  not evidence. There is no network access and no model call.
+
+### Craft
+
+- **`agents/assembler` is the single plan-and-execute render agent.** The
+  operator chose one assembler rather than separate planning and execution
+  agents because the second half would otherwise have to re-derive intent at
+  render time, where guesses are expensive. Production still decides
+  direction, voice, sound and montage; the assembler executes them and invents
+  no replacement when a capability cannot serve the manifest.
+- **Capabilities, never names.** The assembler asks `workers/` for what a
+  socket must answer and names no generation tool, model, endpoint or version.
+  Its order is audio, scene track, then montage. Authored silences become
+  exact timeline gaps, voices resolve to declared speaker anchors, and heavy
+  generation stays serial on the measured 8188 MiB card.
+- **The resume contract is the committed store row.** Every completed stage
+  records its artifact and SHA-256. An interrupted run verifies committed
+  artifacts, resumes from the last committed stage, never re-renders a
+  committed stage and never skips an uncommitted one; an orphaned file alone
+  proves nothing. Achieved duration is measured against the segmenter's
+  achieved duration and any signed difference is declared, never padded or
+  trimmed away. No finished video or render measurement is claimed by this
+  contract change.
+
 ## 2026-12-04 · the speaker frontier verified
 
 ### Craft

@@ -18,18 +18,19 @@ catalogs/                        the taste: styles, voices, deliveries,
                                   directions, structures, music, transitions,
                                   media, research regimes, intensity instruments
 agents/                          the crafts, files behind the door, plus the
-                                  shared researcher and the writer family —four
-                                  live writers: screenwriter,
-                                  documentary-writer, facts-writer and
-                                  canon-writer; a retired craft is archived
-                                  under docs/archive/
+                                  shared researcher, the assembler and the
+                                  writer family —four live writers:
+                                  screenwriter, documentary-writer,
+                                  facts-writer and canon-writer; a retired
+                                  craft is archived under docs/archive/
 craft/                           the research and writing law: research, montage,
                                   rubric, scenes, dramatisation, prose,
                                   prose-prompt, platform
 flows/                           the declarative flow: contract vocabulary,
                                   the shared tail, six regime flows —
                                   resolved by tools/flows.py, never executed
-tools/                           validate, brief, load, measure, gate, flows
+tools/                           validate, brief, load, measure, gate, flows,
+                                  store.py
 workers/                         how each replaceable tool is called
 docs/                            this map, the roadmap, the changelog, archive/
                                   (retired agents, verbatim) and the honest

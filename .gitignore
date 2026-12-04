@@ -11,6 +11,9 @@ __pycache__/
 *.webp
 measurements/
 
+# runtime state, not evidence
+.store/
+
 # binaries — an installer is not an asset of this project (2026-12-01)
 *.rpm
 *.wav
