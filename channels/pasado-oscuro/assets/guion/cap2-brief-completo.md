@@ -9,11 +9,16 @@ se supone, no se adorna.
 **Los cuatro estados.** Cada dato llega marcado — DOCUMENTADO · ATRIBUIDO ·
 DISPUTADO · DESCONOCIDO — y no cambia de estado en la prosa.
 
-**La escena es material, no afirmación.** Los campos `Escena`, `Cuerpo`,
-`Objeto` y `Lo que se juega` son atmósfera genérica: se inventan para que el
-oyente tenga dónde estar, y no afirman un lugar, un nombre o una costumbre
-concreta. `Cuerpo` y `Objeto` pueden valer `ninguno` cuando el brief no sostiene
-uno: un campo vacío no se rellena.
+**La escena la construye el narrador, no este brief.** Este documento entrega
+los hechos con su estado y su fuente, el material que la escena puede usar y lo
+que no puede afirmar. No prescribe una habitación, un cuerpo ni un objeto: esos
+los genera el narrador a partir del material permitido. Si un campo de material
+dice `ninguno`, no hay nada que inventar en ese campo, y un campo vacío no se
+rellena.
+
+**El material permitido es atmósfera, no afirmación.** Lo que aquí se permite
+es genérico y nunca afirma un lugar, un nombre o una costumbre concreta. El
+narrador lo convierte en escena; no lo convierte en hecho.
 
 **No hay tesis.** Este brief no dice qué debe concluir el oyente. Da los hechos
 y el material; la conclusión es del guion, y llega cuando la escena la ha
@@ -30,13 +35,9 @@ de 1610.
 (Fuentes: truecrimeart.com/cases/elizabeth-bathory, recuento de Várkonyi;
 guinnessworldrecords.com 2023.)
 
-- Escena: la casa más grande de un pueblo de los dominios, sin nombre. Una
-  mesa y un banco, la puerta abierta al frío.
-- Cuerpo: un notario que alisa la hoja con el canto de la mano antes de
-  escribir, y un declarante que espera de pie con el sombrero en el puño.
-- Objeto: el pliego y la pluma seca; la tinta espesa que hay que calentar.
-- Lo que se juega: el declarante no vio nada, y su nombre queda escrito con la
-  misma letra que el de quien sí vio.
+- Material permitido: una mesa y un banco en una casa grande de pueblo sin
+  nombre; la puerta abierta al frío; el pliego y la pluma seca; la tinta espesa
+  que hay que calentar; el sombrero en el puño de quien espera de pie.
 - Prohibido afirmar: que hubo taberna, que hubo una queja previa, que el
   notario tiene nombre.
 
@@ -47,15 +48,11 @@ tortura, la forma habitual de arrancar una confesión en aquel siglo; de sus
 confesiones salieron entre 36 y 51 muertes.
 (Fuente: biography.com.)
 
-- Escena: una celda que huele a metal y a encierro. Al otro lado del muro, la
-  mesa donde se escribe.
-- Cuerpo: un criado sentado en el banco, las manos sobre las rodillas, que no
-  sabe contar el tiempo.
-- Objeto: la correa con que el notario cierra el cuaderno. **Ningún
-  instrumento**: el brief no da método, y sin método no hay objeto que lo
-  sostenga.
-- Lo que se juega: los cuatro no saben qué cifra quiere oír la habitación, y
-  una más alta puede parecer que calma el frío.
+- Material permitido: una celda que huele a metal y a encierro; el banco y las
+  manos sobre las rodillas; el muro que separa la celda de la mesa donde se
+  escribe; la correa con que se cierra un cuaderno.
+- Material prohibido: **ningún instrumento**. El brief no da método, y sin
+  método no hay objeto que lo sostenga.
 - Prohibido afirmar: el método, la forma de la ejecución, que esas cifras sean
   documentadas, confirmadas o probadas.
 
@@ -66,13 +63,9 @@ DOCUMENTADO: los criados fueron juzgados en Bytča el 2 y el 7 de enero de
 el caso 80 muertes; Elisabeth no compareció jamás ante ese tribunal.
 (Fuentes: Wikipedia EN; Britannica.)
 
-- Escena: la sala del tribunal en enero, con dos puertas: una al patio y otra
-  a los presos.
-- Cuerpo: la que queda en prisión, que cuenta la luz de una ventana alta
-  mientras la sala se vacía.
-- Objeto: el acta con la fecha y el sello. Por la puerta del patio salen tres;
-  por la de los presos, una.
-- Lo que se juega: ella queda viva y no consta por qué a ella sí.
+- Material permitido: una sala de tribunal en enero con dos puertas, una al
+  patio y otra a los presos; el acta con la fecha y el sello; una ventana alta
+  que da luz un rato y después no da nada.
 - Prohibido afirmar: el destino de Elisabeth, la forma de la ejecución, que
   ella estuvo presente, el nombre del tribunal más allá de Bytča.
 
@@ -87,13 +80,9 @@ cifra quedó en el expediente sin el objeto que la sostenía.
 discovered — yet the official who'd supposedly seen this information didn't
 testify".)
 
-- Escena: la misma mesa, otra declaración.
-- Cuerpo: la testigo, que levanta la mano antes de dar la cifra y mira el
-  suelo al decirla.
-- Objeto: una silla junto a la mesa que nadie ocupa. El funcionario no está
-  en la sala, y no estuvo en ninguna otra.
-- Lo que se juega: habla por una boca que no está, y cuando le preguntan dónde
-  lo vio no hay sala, ni descuido, ni momento que señalar.
+- Material permitido: la misma mesa de las otras declaraciones; una mano que se
+  levanta antes de dar una cifra; la mirada al suelo al decirla; una silla
+  junto a la mesa que nadie ocupa.
 - Prohibido afirmar: que la testigo vio el libro, que el funcionario existió
   como persona presente, que el registro existió.
 
@@ -104,13 +93,10 @@ después —el libro de 1729 donde la cifra se vuelve leyenda— es del capítul
 y NO se paga acá.
 (Fuente: Wikipedia ES.)
 
-- Escena: una cocina, alguien amasando.
-- Cuerpo: la mujer que repite la cifra mientras amasa, y quien la recibe sin
-  preguntar de dónde salió.
-- Objeto: ninguno. Ese es el punto del movimiento: no hay objeto que sostenga
-  la cifra, y el guion no debe fabricarlo.
-- Lo que se juega: la cifra viaja sin su procedencia, y cada boca que la
-  suelta la deja un poco más grande.
+- Material permitido: una cocina con alguien amasando; el camino polvoriento;
+  la bruma que deja el rumor.
+- Material prohibido: **ningún objeto que sostenga la cifra**. No hay registro
+  que mostrar, y el guion no debe fabricarlo.
 - Prohibido afirmar: el libro de 1729, la leyenda, qué fue del registro.
 
 ## BLOQUE EXACTO —copiar sin deformar
