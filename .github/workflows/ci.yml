@@ -1,0 +1,43 @@
+# The canonical checks, run where nobody can forget them.
+#
+# The runner is unittest, never pytest: a system pytest plugin (libtmux)
+# breaks every pytest invocation on some machines — that breakage once went
+# unnoticed precisely because no pipeless eye ran the suite. The proof and the
+# workaround are recorded in docs/changelog.md, 2026-12-05.
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      # the tools and the suite read YAML; that is the only dependency
+      - name: install the one dependency
+        run: pip install pyyaml
+
+      # the suite of laws: the door, the sockets guard, the rubric, the splits,
+      # the research vocabulary, the speaker frontier and the flows
+      - name: run the canonical suite
+        run: python3 -m unittest discover -s tests
+
+      # every NAME a channel declares must resolve against a catalog
+      - name: validate both channels
+        run: |
+          python3 tools/validate.py pasado-oscuro
+          python3 tools/validate.py desde-el-inmaterium
+
+      # every regime's graph resolves V1-V5, or the change broke a flow
+      - name: resolve every regime flow
+        run: |
+          for regime in dramatic-history technical-documentation lore-canon curious-facts fiction-original current-affairs; do
+            python3 tools/flows.py "$regime"
+          done
