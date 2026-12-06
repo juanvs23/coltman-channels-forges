@@ -23,8 +23,8 @@ marker names the shortcut; the resolution is a step here, not a wish.
   entry, probe it dry and once live, re-run the suite — it fails until the
   new tool's name is declared. Retiring is deleting the entry: nothing
   below the boundary moves, because nothing there names the tool.
-- [ ] **Run persistence and the assembler contract land; flow routing remains
-  open.** `tools/store.py` now keeps runs, artifacts, claims, gaps and
+- [x] **Run persistence and the assembler contract land; the shared tail routes
+  both new stages.** `tools/store.py` now keeps runs, artifacts, claims, gaps and
   capability calls in one SQLite database, with hashed stage artifacts and an
   atomic resume record. `agents/assembler` owns the single plan-and-execute
   montage pass: audio, scene track, then montage, with no committed stage
@@ -51,8 +51,8 @@ marker names the shortcut; the resolution is a step here, not a wish.
   witness-of-the-scene and carrier-of-the-rumour; the reader-of-the-file needs
   another throat and it is cloned with a measured reason, not on faith.
 
-- [ ] **The flows resolver landed; the motor has not.** `flows/` now holds
-  the declarative flow — contract vocabulary, shared tail, five regime flows,
+- [x] **The flows resolver landed; the motor has not.** `flows/` now holds
+  the declarative flow — contract vocabulary, shared tail, six regime flows,
   the V1–V5 validator — and `tools/flows.py` resolves a regime's graph or
   refuses; nothing executes it. The engine decision is deferred (provisional
   B1: the session is the motor). Three things it does not close: prose is

@@ -2,7 +2,8 @@
 
 **Feature:** `current-affairs`
 **Branch:** `research-layer` (continues)
-**Status:** authorized (operator: "hagamos ese regimen", 2026-12-03)
+**Status:** done — the six pieces landed 2026-12-03, commit `504ee2b` (`research-layer`);
+48+ tests, both channels and the six flows green.
 **Route:** delegated direct (writer trigger: 6+ non-trivial files)
 **Parent:** `odd/tasks/research-layer.md`, `odd/tasks/research-rigor.md`
 

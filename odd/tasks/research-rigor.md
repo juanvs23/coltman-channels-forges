@@ -2,7 +2,8 @@
 
 **Feature:** `research-rigor`
 **Branch:** `research-layer` (continues)
-**Status:** authorized (operator answered the lore-canon rigor question, 2026-12-03)
+**Status:** done — T1–T5 and R1–R5 landed 2026-12-03 (`abed9f6` onward, `research-layer`);
+39+ tests, five flows and both channels green at the time, six now.
 **Route:** delegated direct (writer trigger: 5+ non-trivial files)
 **Parent:** `odd/tasks/research-layer.md` (the hybrid core + researcher)
 
