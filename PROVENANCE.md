@@ -15,7 +15,7 @@ for a live dependency.
 | `catalogs/structures/` (3) | same, `…/catalogs/structures/` | 2026-11-29 |
 | `catalogs/music/` (4) | same, `…/catalogs/music/` | 2026-11-29 |
 | `catalogs/media/` (1) | same, `…/catalogs/media/` | 2026-11-29 |
-| `catalods/transitions/` (4) | same, `…/catalogs/transitions/` | 2026-11-29 |
+| `catalogs/transitions/` (4) | same, `…/catalogs/transitions/` | 2026-11-29 |
 | `agents/*/SKILL.md` (5) | `…/src/network/application/agents/` | 2026-11-29 |
 | `schemas/profile.schema.json` | `…/src/network/domain/schemas/` | 2026-11-29 |
 | `channels/pasado-oscuro/` | `…/channels/pasado-oscuro/` | 2026-11-29 |

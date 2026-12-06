@@ -25,27 +25,35 @@ second door and no glob. Read `AGENTS.md` before anything else: it is the law.
 | Directory | What it holds |
 |---|---|
 | `channels/` | a channel is data — profiles, and the assets a run produced |
-| `catalogs/` | **styles** (16 how the frame looks) · **voices** (3) · **deliveries**, **directions**, **structures**, **music**, **transitions** · **media** · **research** (5 regimes: how much proof a sentence needs) · **intensity** (6 instruments for rendering violence) |
-| `agents/` | the five crafts as files behind the door. Never installed |
-| `flows/` | the declarative flow: closed contract vocabulary, the shared tail, five regime flows — resolved by `tools/flows.py`, never executed |
+| `catalogs/` | **styles** (17 how the frame looks) · **voices** (4) · **deliveries**, **directions**, **structures**, **music**, **transitions** · **media** · **research** (6 regimes: how much proof a sentence needs) · **intensity** (7 instruments for rendering violence) |
+| `agents/` | the thirteen crafts as files behind the door. Never installed |
+| `flows/` | the declarative flow: closed contract vocabulary, the shared tail, six regime flows — resolved by `tools/flows.py`, never executed |
 | `craft/` | the writing law: `law.md`, `montage.md`, `rubric.md`, `scenes.md`, `prose.md`, `prose-prompt.md`, `platform.md` |
 | `tools/` | `validate.py` (every NAME resolves), `brief.py` (the plan an agent can hold), `load.py` (the door), `flows.py` (a regime's graph, V1–V5), `measure.py`, `gate.sh` |
 | `docs/` | context, roadmap, changelog, and the honest record of the narration engine |
 | `workers/` | how to call the tools that exist. The tools are replaceable |
 
-## The five regimes
+## The six regimes
 
 Every regime is one decision repeated: how much proof a sentence needs before
 the narrator says it. The family is documented in `docs/context.md`, the port
 record is in `PROVENANCE.md`.
 
-| Regime | Agent | Verification | For |
+| Regime | Role label | Verification | For |
 |---|---|---|---|
 | `dramatic-history` | investigator | anchored-dramatization | this channel: dramatisation above the record |
 | `technical-documentation` | spec-reader | versioned-precision | software, versions, flags — the fact expires |
 | `lore-canon` | lore-keeper | canon-consistency | universes with a source work; the wiki is not canon |
 | `curious-facts` | light-researcher | verifiability | the light, checkable datum |
-| `fiction-original` | imaginador | internal coherence | the bible is canon; what it does not say does not exist |
+| `fiction-original` | imaginador | internal-coherence | the bible is canon; what it does not say does not exist |
+| `current-affairs` | investigator | correspondence | the record is disputed — canon first, solape, refuted rumor |
+
+The role label is the regime's own vocabulary, not an agent file: the flows
+declare `oficio:researcher` at the research stage of the five evidence regimes,
+and `oficio:storytelling` for `fiction-original` (provisional, until
+`imaginador` exists). Dramatisation decides the writer at the write stage:
+`dramatic-history`, `lore-canon` and `fiction-original` declare `may`, every
+other regime declares `may_not`.
 
 Each regime declares a content ceiling — what may be shown at all — and the
 style picked for a channel must not contradict it.

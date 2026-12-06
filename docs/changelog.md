@@ -2,6 +2,39 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-05 · the README answers for the project on disk
+
+### What drifted (found in the review of 2026-12-05, not in a run)
+
+`README.md` described a smaller project than the one in the repository: it
+counted 16 styles (there are 17), 3 voices (4), 5 research regimes (6 —
+`current-affairs` had no row in the table), 6 intensity instruments (7), "the
+five crafts" (there are 13), and "five regime flows" (6). Its regime table's
+Agent column named role labels — `investigator`, `spec-reader`, `lore-keeper`,
+`light-researcher`, `imaginador` — as if they were agent files; they are the
+regimes' own vocabulary, and no flow declares them.
+
+### Fixed in this unit
+
+- `README.md`: every count corrected, the `current-affairs` row added, the
+  column renamed Role label, and the declared actors stated — `oficio:researcher`
+  at the research stage of the five evidence regimes, `oficio:storytelling` for
+  `fiction-original` (provisional until `imaginador` exists), with the writer
+  split by dramatisation declaration. Verified against `flows/regimes/*.yaml`
+  and the catalogs before writing, not from memory.
+- `PROVENANCE.md`: `catalods/transitions/` corrected to `catalogs/` — the
+  provenance record is law here, and a typo in it is a provenance that lies.
+- `.gitignore`: `.atl/` ignored, next to `.store/` — global workflow state is
+  not evidence of this project.
+
+### Not fixed, and now scheduled here
+
+- No CI runs the canonical check (`python3 -m unittest discover -s tests`).
+  This is why a system `libtmux` pytest plugin that breaks every `pytest`
+  invocation went unnoticed: the repository's own checks never ran anywhere.
+  The fix is a workflow, not a test edit — recorded so the next session does
+  not "fix" the tests.
+
 ## 2026-12-04 · segmentation and montage enter the flow vocabulary
 
 ### The requirement that changed (recorded before any test was edited)
