@@ -34,9 +34,14 @@ marker names the shortcut; the resolution is a step here, not a wish.
   (`retention → segmentation → produce → montage → seo → publish`), and the
   six flows resolve V1–V5. This is a contract landing, not a measured video
   render.
-- [ ] **The repo name and the public push.** The operator proposed to publish
-  under GitHub user `juanvs23`; the name is chosen from the proposals in the
-  changelog entry of the same date, and the push happens after.
+- [x] **The repository is named and publicly published.** `origin` resolves to
+  `https://github.com/juanvs23/coltman-channels-forges.git`; the operator
+  confirmed on 2026-12-07 that the remote exists and is public.
+  `origin/docs-hygiene` records the published branch at commit `096b885` when
+  this correction was prepared.
+- [ ] **Integration preparation remains separate.** Publication does not close
+  the Feature Branch Chain planning or the remaining remote steps tracked in
+  `odd/tasks/integration.md`.
 
 ## Next
 
@@ -95,14 +100,14 @@ content words; (5) `prose-lint <guion> <brief>` prints a report, exit 2 on
 any invariant. **Guard:** a test in `tests/` with the corrupted run D text
 must fail the lint by exactly the two findings named.
 
-### [DEBT] REGIME-REGISTRY — four regimes have no narration register
+### [DEBT] REGIME-REGISTRY — six regimes have no narration register
 
 **What was shortcut:** the prose craft was written for dramatic-history and
 inherited as universal. **Why justified:** the register follows the posture,
 and only one posture is proven. **Target:** each regime declares a
 `narration:` block (register, posture, rhythm, human sentence, atmosphere)
 and the profile's style choice is validated against the regime's ceiling.
-**Steps:** (1) write the four blocks in the regime files; (2) split
+**Steps:** (1) write the six blocks in the regime files; (2) split
 `craft/prose.md` into hygiene (universal) and registers (per posture);
 (3) `validate` refuses a style that contradicts the ceiling. The universal
 dramatisation layer now exists at `craft/dramatisation.md`; the permission is
@@ -122,10 +127,12 @@ The writer family is four live writers —`screenwriter` (`dramatic-history`,
 `may_not`) and `canon-writer` (`lore-canon`, `may`)—, and `current-affairs`
 is the only regime with no writer of its own: it borrows
 `documentary-writer` provisionally, and its permission is `may_not`.
-What remains open, flagged and NOT closed by any of this: the narration
-register per regime (the `narration:` block, this debt's target), whether
-speculation on the void is admitted, and, for `lore-canon`, whether the
-scene sheet `craft/dramatisation.md` now applies under `may`.
+What remains open, flagged and NOT closed by any of this: every regime's
+`narration:` block (all six were absent when resolved through
+`tools/load.py research <name>` on 2026-12-07), the prose hygiene/register
+split, style-ceiling validation, whether speculation on the void is admitted,
+and, for `lore-canon`, whether the scene sheet `craft/dramatisation.md` now
+applies under `may`.
 
 ### [DEBT] SPEAKER-FRONTIER — resolved 2026-12-04
 
@@ -146,8 +153,11 @@ identifies the manual join as pre-fix; no measured result was changed.
 ### [DEBT] CEILING-PER-REGIME — two regimes declare one
 
 **What was shortcut:** only `dramatic-history` and `technical-documentation`
-declare a `content_ceiling`. **Target:** the other three declare one;
+declare a `content_ceiling`. **Target:** the other four —`lore-canon`,
+`curious-facts`, `fiction-original` and `current-affairs`— declare one;
 `validate` refuses a channel whose style contradicts its regime's ceiling.
+The 2026-12-07 door audit corrected these counts only: the four declarations
+and style-ceiling validation remain open.
 
 ## Done this session
 

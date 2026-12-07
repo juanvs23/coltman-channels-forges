@@ -2,7 +2,7 @@
 
 **Feature:** `research-layer`
 **Branch:** `research-layer` (from `flows`)
-**Status:** authorized
+**Status:** completed (closing commit `0a87f6c05329a996b1268bbc4eae85e58ae3892a`)
 **Route:** delegated direct (writer trigger: 6+ non-trivial files, one coherent design)
 **Delivery:** `ask-on-risk` (default); chain strategy deferred to the first push.
 

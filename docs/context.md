@@ -68,10 +68,13 @@ addition of 2026-12-03, not a ported catalog.
 
 ## Known issues
 
-1. **The prose registry is undocumented for five regimes.** Only
-   `dramatic-history` declares a narration register and a ceiling. The other
-   five inherit nothing, and a style that contradicts an existing ceiling has
-   no rule refusing it yet. See roadmap debt `REGIME-REGISTRY`.
+1. **No regime declares a prose narration register.** The 2026-12-07 audit
+   through `tools/load.py research <name>` found `narration:` absent from all
+   six regimes. Only `dramatic-history` and `technical-documentation` declare
+   `content_ceiling`; `lore-canon`, `curious-facts`, `fiction-original` and
+   `current-affairs` do not. The prose hygiene/register split and the rule
+   refusing a style that contradicts a ceiling are still unimplemented. See
+   roadmap debts `REGIME-REGISTRY` and `CEILING-PER-REGIME`.
 2. **No prose checker.** The narration engine's invariables (names, figures,
    statuses, length) are verified by the operator's eye. See roadmap debt
    `PROSE-LINT`.
@@ -80,7 +83,6 @@ addition of 2026-12-03, not a ported catalog.
 4. **The chapter's second half is unwritten.** Chapter 1 exists (18 lines,
    798 words, ~6:27). Chapters 2–8 are briefs and beats; the 650's birth is
    briefed in `channels/pasado-oscuro/assets/guion/cap2-brief-completo.md`.
-5. **The only untracked path is `.atl/`.** The crafts, the regimes, the
-   flows and the documentation set are committed; `.atl/` is a tool-generated
-   skill registry and is deliberately not part of this repository's content —
-   it stays out of the tree.
+5. **Generated tool state stays out of the repository.** `.atl/` is a
+   tool-generated skill registry and is deliberately not part of this
+   repository's content; it remains ignored and out of the tree.

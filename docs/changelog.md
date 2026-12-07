@@ -2,6 +2,20 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · project tracking matches current evidence
+
+### Documentation
+
+- The research-layer feature record is marked completed against its existing
+  closing commit; its historical verification evidence is unchanged.
+- The roadmap records the operator-confirmed public repository and published
+  `docs-hygiene` branch without presenting integration preparation as done.
+- Resolving all six regimes through the door found no `narration:` declarations
+  and only two `content_ceiling` declarations. The context and roadmap counts
+  now match; the prose register split, missing declarations and style-ceiling
+  validation remain open debts. No source, catalog, flow, craft or remote state
+  changed in this documentation unit.
+
 ## 2026-12-05 · the README answers for the project on disk
 
 ### What drifted (found in the review of 2026-12-05, not in a run)
