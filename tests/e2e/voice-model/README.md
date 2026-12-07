@@ -88,9 +88,25 @@ a **time-stretch** (`tempo`, added to voice-forge 0.20.0: 140 wpm on the real
 chapter). A connected text of this paragraph's kind at 174 wpm with `tempo 0.8` is
 about 139 wpm, the design.
 
-Proposed rule for the writer's craft (not applied): *punctuate for the ear. A
-comma at every breath group of 6 to 10 words, a full stop where the thought ends,
-no sentence over about 22 words; a comma is a pause of 0.3 s, a new line is none.*
+The pace follows the **density of marks** (commas, full stops, ellipses per word):
+
+| Text | marks per word | words/min |
+| --- | --- | --- |
+| no punctuation | 0.00 | 209 |
+| the original (one mark every ~8 words) | 0.13 | 197 |
+| the telegram (one every ~4 words) | 0.26 | 183 |
+| connected, commas at each phrase (one every ~3 words) | 0.30 | 174 |
+
+About 12 wpm less per 0.1 marks per word. An earlier draft of this report proposed
+"a comma every 6 to 10 words"; the numbers above refute it, because that density
+is the original's 197 wpm.
+
+Proposed rule for the writer's craft (not applied): *punctuate for the ear: a
+comma at every phrase boundary, about one mark every 3 to 4 words, a full stop
+where the thought ends, no sentence over about 22 words; a comma is a pause of
+0.3 s, a new line is none.* Density and `tempo` trade against each other (less
+punctuation needs a lower tempo), so the rule and the tempo are chosen together.
+Both must be listened to before they are law.
 
 ## Not measured, honestly
 
