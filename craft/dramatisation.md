@@ -19,7 +19,8 @@ prose (`craft/scenes.md`) or choose a register (`craft/prose.md`).
 `technical-documentation` and `curious-facts` may not. No regime declares
 `undeclared` today; if one ever does, do not guess a permission on its behalf —
 the regime debt owns that decision (`docs/roadmap.md`, `REGIME-REGISTRY`). In
-`dramatic-history`, dramatisation wins the scene and loses the fact. In
+`dramatic-history`, dramatisation governs the atmosphere of a scene and never the
+fact: a fact the brief holds is stated, not replaced by atmosphere. In
 `lore-canon` it never wins the canon.
 
 ## Hard Rules
@@ -40,7 +41,9 @@ the regime debt owns that decision (`docs/roadmap.md`, `REGIME-REGISTRY`). In
 - `Stake` names one person and the thing they can lose. If nobody can lose
   anything, mark the movement as summary; do not dress it as a scene.
 - A figure enters only through a hand that writes it or a mouth that says it.
-  A figure with no body holding it stays out.
+  A figure with no body holding it stays out. The bodies can be the ones it
+  counts: "casi trescientas personas declararon" is a figure held by mouths, and
+  the hook may say it that way.
 - If the brief ends on a reveal, earlier blocks carry its seed without stating
   the outcome early.
 - No word counts, sentence counts or paragraph quotas.

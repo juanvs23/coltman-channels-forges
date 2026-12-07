@@ -20,7 +20,7 @@ a missing answer is a gap the run records, not a free pass.
 | Dimension | Question | Floor | Owner | Gate |
 | --- | --- | --- | --- | --- |
 | `grounding` | Does every claim trace to `source_notes`, or declare a gap? | — | writer | writer (world law) |
-| `hook` | Does the first scene open a question that is **still open** when the scene ends? | 0.7 | writer | retention |
+| `hook` | Does the first scene open a question that is **still open** when the scene ends, and does it carry at least one located fact of the brief (a claim)? | 0.7 | writer | retention |
 | `arc` | Does the story move forward in time, or circle? | — | writer | retention |
 | `tension` | Is there unresolved pressure at every scene boundary? | — | writer | retention |
 | `payoff` | Does the ending pay what the opening promised? | 0.7 | writer | retention |
@@ -33,6 +33,12 @@ a missing answer is a gap the run records, not a free pass.
 
 A `—` floor means the dimension has no numeric floor: it is answered yes or
 no, and a no is a gap named in the run, not a score.
+
+A dimension is gated only on a function the writer owes. A writer that owes no
+`hook` (`documentary-writer`, `facts-writer`, `canon-writer`: they refuse a
+manufactured question) is not gated on `hook`, `open_loops` or `tension`; it is
+gated on `context`, `closure`, `cta` and the dimensions that do not need a
+question.
 
 ## Verdicts
 

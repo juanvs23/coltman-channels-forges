@@ -110,6 +110,18 @@ marker names the shortcut; the resolution is a step here, not a wish.
 - [ ] **Who owns the pause between lines?** `agents/segmenter` ("you write it")
   and `agents/production` ("the pauses that carry weight") both claim it; decide
   one owner.
+- [x] **The agents were reviewed in full and the hook rewritten** (2026-12-07):
+  five independent reviews, about 85 findings, the load-bearing ones verified
+  (`docs/agents-review.md`, raw reports in `docs/review-2026-12-07/`). The hook
+  rules that made atmosphere the only legal material were fixed and guarded, the
+  breathing rules became `tools/narration_lint.py`, `guion.py` gained `--tempo`, and
+  the chapter-2 hook was rewritten with all four facts of its brief at 137 wpm
+  (`tests/e2e/hook-v3/`). **Pending the operator's ear.** Open, by weight: the
+  production to segmenter scene key and the manifest to `guion.py` link; the reading
+  rate (five values, no owner); the thumbnail nobody produces and the publish gate that
+  does not exist; the retention loop (5 of 11 dimensions, additions-only against the
+  rubric's removals); ownership of loudness, music level, captions and the pause between
+  lines; the other 159 lines of the chapter still fail the linter.
 - [ ] **The narration sounds rushed, flat and empty: four causes, four fixes**
   (`tests/e2e/pacing-diagnosis/`). (1) Pace: the voice speaks at 192–196 wpm
   against a 137 design; a time-stretch to 0.70–0.75 reaches it, to be decided by

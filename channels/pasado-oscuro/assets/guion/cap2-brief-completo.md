@@ -35,6 +35,9 @@ de 1610.
 (Fuentes: truecrimeart.com/cases/elizabeth-bathory, recuento de Várkonyi;
 guinnessworldrecords.com 2023.)
 
+- El gancho abre con al menos uno de los datos de arriba, dicho tal como el brief
+  lo marca (DOCUMENTADO, o DESCONOCIDO como "no consta"); el material permitido
+  de abajo lo viste, no lo sustituye.
 - Material permitido: una mesa y un banco en una casa grande de pueblo sin
   nombre; la puerta abierta al frío; el pliego y la pluma seca; la tinta espesa
   que hay que calentar; el sombrero en el puño de quien espera de pie.

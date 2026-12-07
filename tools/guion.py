@@ -1,7 +1,7 @@
 """channels guion — the segmenter's lines, spelled for the voice socket.
 
 Usage:
-    python3 tools/guion.py <segmented.yaml> <channel-id> [--cast <speaker>=<voice>]...
+    python3 tools/guion.py <segmented.yaml> <channel-id> [--cast <speaker>=<voice>]... [--tempo <0.5..1.5>]
 
 The segmenter writes who speaks as a ROLE (`narration`, `dialogue`) and the
 voice socket needs a NAME it can render. This is that translation and nothing
@@ -18,6 +18,11 @@ more. It prints the guion on stdout, in the order it was given:
     dialogue  -> the voice the operator casts for that speaker (`--cast`); the
                  writer declares a character's voice as free text, so nothing in
                  the data can choose it and this tool will not guess
+
+`--tempo` writes the same `tempo` on every line (the voice tool time-stretches the
+rendered line, pitch kept: the one pace control that works). It is the value
+production's manifest declares (`voice.tempo`), carried here because this tool does
+not read the manifest.
 
 Everything the segmenter keeps for its own guards (scene, claims, gap, cta,
 speaker) stays in the segmented file and is not forwarded. Emotion and speed are
@@ -63,7 +68,7 @@ def _slug(name: str, slugs: dict) -> str:
     return str(slug)
 
 
-def build(segmented: dict, profile: dict, cast: dict[str, str], slugs: dict) -> dict:
+def build(segmented: dict, profile: dict, cast: dict[str, str], slugs: dict, tempo: float | None = None) -> dict:
     lines = segmented.get("lines")
     if not isinstance(lines, list) or not lines:
         raise Refused("the segmented file has no `lines`")
@@ -90,14 +95,27 @@ def build(segmented: dict, profile: dict, cast: dict[str, str], slugs: dict) -> 
             if speaker not in cast:
                 raise Refused(f"line {number}: speaker {speaker!r} is not cast; pass --cast {speaker}=<voice>")
             voice = _slug(cast[speaker], slugs)
-        out.append({"voice": voice, "text": text, "pause_after_ms": pause})
+        item = {"voice": voice, "text": text, "pause_after_ms": pause}
+        if tempo is not None:
+            item["tempo"] = tempo
+        out.append(item)
     return {"title": str(segmented.get("episode", "")), "lines": out}
 
 
 def main(argv: list[str]) -> int:
-    args, cast, i = [], {}, 0
+    args, cast, i, tempo = [], {}, 0, None
     while i < len(argv):
-        if argv[i] == "--cast":
+        if argv[i] == "--tempo":
+            try:
+                tempo = float(argv[i + 1])
+            except (IndexError, ValueError):
+                print("REFUSED: --tempo takes a number", file=sys.stderr)
+                return 1
+            if not 0.5 <= tempo <= 1.5:
+                print("REFUSED: --tempo must be within 0.5..1.5", file=sys.stderr)
+                return 1
+            i += 2
+        elif argv[i] == "--cast":
             if i + 1 >= len(argv) or "=" not in argv[i + 1]:
                 print("REFUSED: --cast takes <speaker>=<voice>", file=sys.stderr)
                 return 1
@@ -116,7 +134,7 @@ def main(argv: list[str]) -> int:
         slugs = _read(SLUGS, "slug table") or {}
         if not isinstance(segmented, dict) or not isinstance(profile, dict):
             raise OSError("an input is not a mapping")
-        guion = build(segmented, profile, cast, slugs)
+        guion = build(segmented, profile, cast, slugs, tempo)
     except OSError as error:
         print(f"UNREADABLE: {error}", file=sys.stderr)
         return 2

@@ -298,6 +298,9 @@ Before delivering, run the checks. Each one is answered yes or it is a rewrite,
 not an annotation:
 
 - **traceability** —every fact narrated as true is pointed to in the brief;
+- **the hook carries a fact** —scene `s1` (function `hook`) lists at least one
+  claim id in `claims`, and says it in its first two sentences; a hook made only
+  of the brief's permitted scene material is a rewrite;
 - **provenance** —no created, amplified, substituted or affirmed consequence;
 - **voids** —no void is filled as fact and no speculation is validated, by
   direct confirmation, corroboration, accumulation, elimination, narrator

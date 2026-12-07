@@ -2,6 +2,31 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · the thirteen agents reviewed, and the hook rewritten
+
+Five independent read-only reviews, each finding with a quote and a `file:line`
+(about 85 findings; `docs/agents-review.md`, raw reports in
+`docs/review-2026-12-07/`), then the load-bearing ones checked against the files
+and the data. **Why the hook was empty:** `craft/dramatisation.md` said "dramatisation
+wins the scene and loses the fact" and "a figure with no body holding it stays out",
+`craft/scenes.md` banned the forms the facts came in (rule 8, "no thesis", author time)
+while its line 119 let the hook state "an absence", the brief said "el material
+permitido es atmósfera", and nothing obliged the hook to carry a fact or could see it
+did not: the rubric asked only whether a question stayed open. **Fixed:** those rules,
+the rubric's `hook` (a claim) and its scope (gated only on the functions a writer
+owes), the `screenwriter` guard, the brief; the breathing rules became code,
+`tools/narration_lint.py` (it finds the 51 long sentences and 11 unbreathed lines the
+reviewer counted by hand), and `tools/guion.py --tempo` carries the pace control to the
+voice tool. The chapter-2 hook was rewritten with all four facts of its brief, no
+sentence over 22 words and zero linter violations, and renders at 137 wpm with
+`tempo 0.82` against the old hook's 194 (`tests/e2e/hook-v3/`): a draft for the
+operator's ear. **The reviews also caught the author's own errors:** the segmenter's
+"1.86 min short" ignored its 140 s of silence (the chapter is 22.5 min at 150 wpm and
+17.9 at the measured 194), "tempo about 0.77" for 190 wpm is 0.79, and a leftover
+"retention's CTA". The open findings (the joins, the reading rate, the thumbnail and
+the publish gate, the retention loop, the unowned decisions) are listed by weight in
+`docs/agents-review.md`. Suite: 97 tests.
+
 ## 2026-12-07 · the crafts told the writer not to punctuate for breath
 
 The operator asked which skill owns the punctuation rule and for a review of every

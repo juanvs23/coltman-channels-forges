@@ -99,7 +99,9 @@ date, a marked gap, or the CTA's placement.
    scene time or author time, and open circuit or closed circuit. A line in
    author time is cut, not repaired.
 5. **Count.** Sum the words, divide by the reading rate the analysis declares
-   (the e2e used 150 words per minute), and report the
+   (the e2e used 150 words per minute), **add every silence you wrote**
+   (`pause_after_ms`: 140 s in the chapter-2 run, which turned a reported 1.86 min
+   shortfall into 22.5 min against a 22 min target), and report the
    achieved duration against the declared target with the difference named.
    Do not tune the cut to close a gap you were told to report.
 

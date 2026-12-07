@@ -113,6 +113,17 @@ class TheHandoffCase(unittest.TestCase):
         self.assertIn('"tempo"', read(ROOT / "agents" / "production")[1])
         self.assertIn("tempo", read(ROOT / "agents" / "assembler")[1])
 
+    def test_the_hook_must_carry_a_fact_and_no_rule_makes_atmosphere_the_only_legal_material(self) -> None:
+        # the 2026-12-07 review traced the empty hook to rules that said what the hook
+        # may not do and never that it must carry a fact; one read "dramatisation wins
+        # the scene and loses the fact"
+        scenes = (ROOT / "craft" / "scenes.md").read_text(encoding="utf-8")
+        self.assertIn("at least one fact of the brief", scenes)
+        self.assertIn("The hook is never", scenes)
+        self.assertNotIn("loses the fact", (ROOT / "craft" / "dramatisation.md").read_text(encoding="utf-8"))
+        self.assertIn("carry at least one located fact", (ROOT / "craft" / "rubric.md").read_text(encoding="utf-8"))
+        self.assertIn("the hook carries a fact", read(ROOT / "agents" / "screenwriter")[1])
+
     def test_no_craft_names_the_origin_project_as_a_source(self) -> None:
         for agent in AGENTS:
             _, body = read(agent)

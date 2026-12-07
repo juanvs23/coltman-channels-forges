@@ -19,7 +19,9 @@ episode earns the right to spend it.
    **the promise the hook made**, and only before the scene designed to pay it.
    Leaving a loop open forever is also a defect: the rubric gates `open_loops`.
    And a scene may owe nothing at all: a quiet scene with no question is not a
-   failed scene, and a narration is not a promise machine.
+   failed scene, and a narration is not a promise machine. **The hook is never
+   that scene**: it always opens a question and always carries a fact (see *The
+   hook, specifically*).
 2. **Every clause pays rent.** If removing a clause changes nothing, it goes.
    Prose improves by subtraction. A pass that can only add is a pass that makes
    the script worse, one clarification at a time.
@@ -45,9 +47,12 @@ episode earns the right to spend it.
    question and costs the listener nothing. A dated room, a named witness, two
    numbers that cannot both be right — that is an enigma, because the listener
    can see it and cannot close it.
-8. **Absence is dramatised, never declared.** `No hubo juicio` is a verdict on
-   what did not happen. The room emptying, the papers gathered, the candles put
-   out — that is the absence, and the listener supplies the word.
+8. **A verdict on an absence is dramatised, never declared.** `No hubo juicio` is
+   a verdict on what did not happen. The room emptying, the papers gathered, the
+   candles put out — that is the absence, and the listener supplies the word. What
+   the brief holds as `DESCONOCIDO` is not a verdict: it is said as what it is,
+   with its state, as a located absence (`no consta ninguna queja antes de 1610`),
+   and the hook may state it.
 9. **A description is a moment, not an inventory.** An adjective column, a colon
    that announces a list, and three clauses in the same shape are one failure:
    the sentence has stopped moving and started filing. A trait enters through
@@ -81,7 +86,7 @@ It may not end on what the queue means.
 
 | Function | Must contain | Must never contain | Exit test |
 | --- | --- | --- | --- |
-| `hook` | one concrete unresolved particular: an image, a number, a contradiction the viewer cannot close with what they already know | its own answer; the thesis; the method (`vamos a ver cómo`); the running order (`en los próximos N minutos`); a verdict on a legend | Can the viewer state the open question in one sentence, and still be unable to answer it? |
+| `hook` | one concrete unresolved particular, **carried by at least one located fact of the brief** (a claim id: a person, a date, a number or a documented absence) —an image, a number, a contradiction the viewer cannot close with what they already know | its own answer; the thesis; the method (`vamos a ver cómo`); the running order (`en los próximos N minutos`); a verdict on a legend | Can the viewer state the open question in one sentence, and still be unable to answer it? |
 | `context` | who, where, when — only what the next scene needs | drama with no claim behind it; a second paragraph of setup once a turn was available | Would the next scene be unintelligible without it? |
 | `escalation` | a higher cost, or tighter pressure, on a question already open | a fact already established; a new question no later scene will pay | Is the question more expensive than it was? |
 | `reveal` | the payment of a debt named in an earlier scene | a payment with no prior debt; an explanation of what the listener already inferred | Which earlier scene opened this debt? |
@@ -119,6 +124,9 @@ debt; it does not finance it.
 It **may** state: an image, a number, an attribution, an absence.
 It **may not** state: a verdict, a thesis, a method, a running order, or the
 conclusion of the last scene.
+It **must** carry at least one fact of the brief, in its first two sentences,
+with its claim id: atmosphere dresses a fact, it does not stand in for one. A
+hook of image and no claim has opened nothing the listener can owe.
 
 The test is mechanical: read the hook, then read `closure`. If the hook already
 contains the closure's conclusion, the hook is a summary and the episode has

@@ -102,6 +102,20 @@ class TheDialogueCase(unittest.TestCase):
         self.assertEqual(out["lines"][1]["text"], "No lo sé.")
 
 
+class TheTempoCase(unittest.TestCase):
+    def test_tempo_is_written_on_every_line_only_when_asked(self) -> None:
+        plain = yaml.safe_load(guion(REAL, "pasado-oscuro").stdout)
+        self.assertTrue(all("tempo" not in item for item in plain["lines"]))
+        stretched = yaml.safe_load(guion(REAL, "pasado-oscuro", "--tempo", "0.78").stdout)
+        self.assertTrue(all(item["tempo"] == 0.78 for item in stretched["lines"]))
+
+    def test_a_tempo_outside_the_range_or_not_a_number_is_refused(self) -> None:
+        for bad in ("2.0", "0.2", "rapido"):
+            result = guion(REAL, "pasado-oscuro", "--tempo", bad)
+            self.assertEqual(result.returncode, 1, bad)
+            self.assertEqual(result.stdout, "", "a refusal prints no guion")
+
+
 class TheSlugTableCase(unittest.TestCase):
     def test_every_slug_is_for_a_catalog_voice(self) -> None:
         slugs = yaml.safe_load((ROOT / "workers" / "voice-slugs.yaml").read_text(encoding="utf-8"))
