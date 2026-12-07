@@ -2,6 +2,24 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · the model answers to punctuation; voice-forge gets a real pace control
+
+Measured on one paragraph, 24 renders (`tests/e2e/voice-model/`): no instruction or
+structured control moves the pace more than 7% (English freeform and the model's own
+structured slow value included); **punctuation does** — a comma or full stop is a
+pause of 0.2–0.4 s, 209 wpm with none against 174 with a comma at every breath, and a
+new line adds nothing; connected prose with commas gets more silence than the same
+idea cut into short sentences, so a slow read needs no telegram. `temperature` 0.4
+widened the pitch variability (47.7 against 40.6 Hz); `guidance_scale` did nothing
+and `sigma` is ignored. The operator allowed changes to voice-forge, and **0.20.0**
+adds `tempo` (`render --tempo`, or per line): the rendered line is time-stretched,
+pitch kept, the written silences untouched. A new port and adapter; 301 existing
+tests pass plus 7 new; a real 14-line chapter went from 195 to 140 wpm. The
+"telegram" the operator heard was the author's own length test (`cortas.wav`), not
+the pipeline: the real chapter averages 18.2 words per sentence, and its fault is
+the opposite, 26% of sentences of 25 words or more. The writer's craft is not yet
+changed; a punctuation rule is proposed in the report.
+
 ## 2026-12-07 · why the narration sounds rushed, flat and empty
 
 The operator's complaint, taken apart (`tests/e2e/pacing-diagnosis/`). **Pace:**

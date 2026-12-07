@@ -90,6 +90,11 @@ marker names the shortcut; the resolution is a step here, not a wish.
 - [x] **Role to voice** (2026-12-07): `tools/guion.py` writes the voice socket's
   guion from the segmenter's lines; `workers/voice-slugs.yaml` is the adapter
   table; refusals instead of guesses.
+- [x] **A pace control that works** (2026-12-07): voice-forge 0.20.0 gained
+  `tempo` (`render --tempo 0.72`); the model's pauses come from punctuation
+  (`tests/e2e/voice-model/`). Open: listen to it, and write the punctuation rule
+  into the writer's craft (a comma at every breath group, no sentence over ~22
+  words).
 - [ ] **The narration sounds rushed, flat and empty: four causes, four fixes**
   (`tests/e2e/pacing-diagnosis/`). (1) Pace: the voice speaks at 192–196 wpm
   against a 137 design; a time-stretch to 0.70–0.75 reaches it, to be decided by

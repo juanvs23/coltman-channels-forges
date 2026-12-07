@@ -37,10 +37,14 @@ Per-line rendering with `pause_after_ms` works; the old "one paragraph per rende
 rule cost the narration its written silences.
 
 **The pace.** The engine speaks at **192–196 words per minute** on this voice,
-against the 137 the chapters are designed for. Neither `speed` nor a hint such as
-"narra muy despacio" slows it (+0 to +4%); a time-stretch of the rendered audio
-does (0.70 gives 137 wpm, 0.75 gives 147). Measured in
-`tests/e2e/pacing-diagnosis/`; the stretch has not been listened to.
+against the 137 the chapters are designed for. Measured (`tests/e2e/pacing-diagnosis/`,
+`tests/e2e/voice-model/`): no instruction or structured control moves it more than
+7% (not `speed`, not English freeform, not the structured slow value); **punctuation
+does** (a comma or full stop is a pause of 0.2–0.4 s: 209 wpm with none, 174 with a
+comma at every breath, a new line adds nothing); and a **time-stretch** does. The
+tool now has it: `voice-forge render <guion> --tempo 0.72` (voice-forge 0.20.0, or
+`tempo:` on a line), pitch kept, the written silences not stretched: a 14-line
+chapter went from 195 to 140 wpm. Nobody has listened to the result.
 
 **The voice is a name.** The catalog declares `language`, `pitch`, `timbre`.
 The channel's `instruct` is the taste. The recipe and the WAV belong to the
