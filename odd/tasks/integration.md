@@ -2,7 +2,7 @@
 
 **Feature:** `integration`
 **Branch:** `docs-hygiene`
-**Status:** T1 and T2 done; remote steps await the operator
+**Status:** done; the operator chose a direct fast-forward merge over the five-PR chain (see Decision)
 **Route:** delegated direct (writer trigger: multiple non-trivial documentation files)
 **Delivery strategy:** `ask-on-risk`
 **Chain strategy:** `feature-branch-chain` (operator-selected)
@@ -113,10 +113,21 @@ replaces this rule.
 4. Open the five PRs in order, each against the previous slice, and let CI run.
 5. Merge in order; no rebase, no force-push.
 
+## Decision (2026-12-07)
+
+The operator approved merging now and doing what the branches need, in place of
+the five-PR chain above. `master` on origin is unprotected and `origin/master`
+(`26245eb`) is an ancestor of `docs-hygiene`, so `master` moved by fast-forward
+with no merge commit and no history rewrite. The chain map stays as the
+reviewable record of how the 24 commits group; the slice branches, issues and
+PRs were not created. Both parties were right with what each knew: the map
+warned that three slices exceed the size advisory, and the operator chose
+speed with the whole history already public and CI-checked on the branch.
+
 ## Progress
 
 - 2026-12-07: feature created; T1 is next. The existing integration diff is large, but the new documentation work is forecast below 400 authored changed lines.
 
 ## Next step
 
-The operator decides the base branch and the issue gate; then the remote steps above run in order.
+None. Work continues on the core (agents and flows) and on documenting the tool sockets.
