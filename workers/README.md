@@ -14,6 +14,26 @@ endpoint or a version. If one does, it has taken a level below its own.
 | `images.md` | `coltman-images-service` —FLUX.2 klein / MOSS-Image | any image model |
 | `render.md` | `HyperFrames` —HTML to MP4, deterministic | any renderer |
 
+## Watched, not wired
+
+Two tools were reviewed on 2026-12-07 and given **no entry**: an entry is a
+promise that `probe.py` can run it, and neither has been run here.
+
+- **FableCut** (a browser video editor, MIT, `ronak-create/FableCut`) —a
+  timeline held in one `project.json`, driven by MCP tools and a REST API on
+  localhost; it needs Node 22+ and Chromium. It overlaps the render socket only
+  at "timeline to MP4"; its fit would be a finishing step (cuts, mix, captions,
+  loudness). Five months old and releasing almost daily: spike one pinned
+  release and one headless export before wiring.
+- **Blender** (optional 3D for animation) —headless as `blender -b scene.blend
+  -P script.py`, producing frames or an MP4 that a composition or editor takes
+  as media. Pin the 5.2 LTS line; use a subprocess adapter with parametrised
+  templates and skip the interactive MCP servers (they drive a running GUI and
+  run arbitrary Python). Flags unverified against 5.3.
+
+A render alternative to HyperFrames is not needed today: the one that is wired
+is alive and maintained (see `render.md`).
+
 ## The entry
 
 A worker file opens with its capability — `# <socket> — what it answers` —

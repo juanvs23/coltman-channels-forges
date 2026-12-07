@@ -159,6 +159,20 @@ declare a `content_ceiling`. **Target:** the other four —`lore-canon`,
 The 2026-12-07 door audit corrected these counts only: the four declarations
 and style-ceiling validation remain open.
 
+### [DEBT] SOCKET-GAPS — the sockets are documented, three joins are not built
+
+**What was shortcut:** the 2026-12-07 review of the four tools found three
+joins that a person does by hand. **Why justified:** the harness drives the
+tools and the core had to work first. **Target:** (1) a role-to-voice mapper:
+the segmenter emits `narration`/`dialogue`, voice-forge needs a catalog slug
+with its own spelling, and the channel's `instruct` has no field there;
+(2) a mood-to-parameters mapping for music (`energy`/`valence`/`tempo` to
+prompt, `bpm`, `key_scale`), unheard and still `provisional`, plus a strategy
+for pieces above the 480 s job; (3) per-line timings from the voice render, now
+estimated. **Steps:** each is an adapter, never a catalog or a craft; the port
+contracts in `workers/*.md` say what it must answer. The profile still has no
+key that chooses an adapter (`adapters:`); that is the swap point for paid tools.
+
 ## Done this session
 
 See `docs/changelog.md`. The short list: the research family completed and

@@ -44,6 +44,8 @@ GUARDED = (ROOT / "catalogs", ROOT / "agents")
 BANNED: tuple[str, ...] = (
     # named in the workers today, in backticks or on a **Tool:** line
     "ace-step",
+    "ace-step-1.5",  # the engine under the music wrapper
+    "ace-step-mcp",  # the wrapper itself
     "coltman-images",  # the binary of the images service
     "coltman-images-service",
     "hyperframes",
@@ -52,11 +54,13 @@ BANNED: tuple[str, ...] = (
     "dall",
     "fablecut",
     "flux",
+    "flux2-klein-4b-gguf-q4",  # the images service draft entry
     "flux.2",
     "gemma",
     "llama.cpp",
     "midjourney",
     "ming-3",
+    "moss-dmd-int8",  # the images service production entry
     "moss-image",
     "omniroute",
     "qwen",

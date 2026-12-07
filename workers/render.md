@@ -10,7 +10,25 @@ only one that can run beside any other.
 timeline time —no clocks, no random, no network. Libraries are inlined, not
 fetched.
 
+**Provenance, checked 2026-12-07.** HyperFrames is maintained at
+`github.com/heygen-com/hyperframes` (Apache-2.0); it is not deleted or
+archived. The account `github.com/hyperframes` is an unrelated empty one, and
+the name `fffframes` does not exist on GitHub. The CLI on this machine is
+0.9.104 and the repository was already several minors ahead —pin a version and
+re-run `tools/gate.sh` on a golden composition before moving it. The determinism
+above is the project's own measurement, not re-run on 2026-12-07.
+
+**Telemetry:** it becomes account-linked after `auth login`; set
+`HYPERFRAMES_NO_TELEMETRY=1`.
+
 **Auth:** none — it renders locally; no key, no account.
+
+**Smoke:** `hyperframes --version`
+
+**The port.** Any renderer takes one composition directory and answers an MP4
+plus a checks report; `tools/gate.sh` refuses a composition that fails the
+law, and refuses to pass without a report this run produced. A paid or cloud
+renderer must keep that: the same composition, the same video.
 
 **Retire when:** the MP4 stops being a function of timeline time, or another
 renderer answers the same HTML for less. Retiring is deleting this entry;

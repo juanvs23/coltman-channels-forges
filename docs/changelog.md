@@ -2,6 +2,44 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · the crafts are read against each other, and the sockets against their tools
+
+### What was wrong (found reading the stages, not in a run)
+
+- **The CTA had two authors.** The four writers, the rubric and `retention`
+  treat it as a writer's scene (function `cta`) that retention only judges; the
+  `segmenter` expected retention to author its text and placement, a field
+  retention never emits. The segmenter's e2e had passed on a *simulated*
+  retention output, so the gap was never exercised. The writer is the author
+  now (retention cannot grade its own text); the segmenter holds the CTA to the
+  same verbatim check as every line.
+- **`upload` looked for the video in the wrong stage** (`production_manifest`,
+  which runs before the video exists) and for `chapters` in an SEO package that
+  has none. It reads the assembler's `render_manifest` and derives chapters
+  from its scene starts.
+- `production` named "the network" as a catalog source; the routing table
+  said five rows over six and sent "the script" to the provisional writer.
+
+### What changed
+
+- `agents/segmenter`, `agents/upload`, `agents/production` and the routing table
+  in `AGENTS.md` say what the stages actually exchange.
+- New `tests/test_oficios.py` (the crafts as valid Agent Skills: frontmatter,
+  the four sections, references that exist, every craft run by a flow or
+  explained) and `TheHandoffCase`, which fails on the three defects above.
+  Measured: against the previous crafts it fails 3, against the fixed ones it
+  passes. Suite: 71 tests OK.
+- `workers/*.md` rewritten from a read-only review of each tool: the music
+  worker named a folder and a port that do not exist (`ACE-Step`/8011; real
+  `ACE-Step-1.5`/8001, owned by the wrapper); the images worker quoted a
+  timing the service never documents; voice records the role/slug gap. Each
+  entry gains a port contract and, where a cheap command exists, a `**Smoke:**`
+  line. Watched-not-wired candidates (FableCut, Blender) are in `workers/README.md`;
+  HyperFrames is alive at `heygen-com/hyperframes`, and `fffframes` does not
+  exist on GitHub. Open joins are the roadmap debt `SOCKET-GAPS`.
+- `master` was fast-forwarded on origin by the operator's decision (see
+  `odd/tasks/integration.md`).
+
 ## 2026-12-07 · the integration map is recorded
 
 `odd/tasks/integration.md` now holds the Feature Branch Chain map: five slices
