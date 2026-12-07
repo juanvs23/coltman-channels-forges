@@ -38,9 +38,10 @@ marker names the shortcut; the resolution is a step here, not a wish.
   `https://github.com/juanvs23/coltman-channels-forges.git`. On 2026-12-07 the
   operator chose a direct fast-forward merge over the five-PR chain
   (`odd/tasks/integration.md`, *Decision*): `origin/master` moved from `26245eb`
-  to `fd4d624`. Commits after that sit on `docs-hygiene` until the operator
-  advances `master` again; the chain map stays as the record of how the 24
-  commits group.
+  to `fd4d624`, and at the close of the day he advanced it again to `3c4d7c1`
+  (everything then on `docs-hygiene`). Later commits sit on `docs-hygiene` until
+  the operator advances `master` again; the chain map stays as the record of how
+  the 24 commits group.
 - [x] **The crafts exchange what they say they exchange.** Reading the stages
   against each other found three broken handoffs: the CTA had two authors (the
   writers and the rubric own it, the segmenter expected retention to write it,
