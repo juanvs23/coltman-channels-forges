@@ -111,6 +111,30 @@ class TheSplitCase(unittest.TestCase):
                              f"{path} still cites the merged agent")
 
 
+class TheOriginResidueCase(unittest.TestCase):
+    """Law: documentation must not lie (rule 4). The surfaces an operator or an
+    agent follows —channels, agents, crafts, tools, workers, flows and the root
+    docs— name no path or command of the origin project. Provenance headers
+    (`catalogs/`), `PROVENANCE.md`, `docs/contracts.md` (a declared snapshot) and
+    the changelog are history and are not scanned."""
+
+    SURFACES = ("channels", "agents", "craft", "tools", "workers", "flows")
+    ROOT_FILES = ("README.md", "AGENTS.md")
+    RESIDUE = ("src/network", "network.tools", "profiles/research", "assets/catalogs")
+
+    def test_no_live_surface_names_the_origin(self) -> None:
+        paths = [ROOT / f for f in self.ROOT_FILES]
+        for surface in self.SURFACES:
+            paths += [p for p in (ROOT / surface).rglob("*")
+                      if p.is_file() and p.suffix in {".md", ".yaml", ".py", ".sh"}
+                      and "__pycache__" not in p.parts]
+        for path in paths:
+            for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+                for token in self.RESIDUE:
+                    self.assertNotIn(token, line,
+                                     f"{path.relative_to(ROOT)}:{number} names the origin: {line.strip()}")
+
+
 class TheSymmetryCase(unittest.TestCase):
     """Law: narration and image are two laws for one channel, and a channel
     with only one side has half a law."""

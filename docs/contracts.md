@@ -1,5 +1,15 @@
 # Contract registry
 
+> **Provenance notice (read first).** This file is a snapshot of the origin
+> project's registry (see `PROVENANCE.md`). The laws are this repository's
+> reference; the **guards, paths and layers it names are the origin's**:
+> `src/network/...`, `application/...`, `domain/...` and every
+> `tests/test_*_contract.py`-style file below do not exist here. The guards that
+> run in this repository are `tests/test_laws.py`, `test_sockets.py`,
+> `test_flows.py`, `test_research.py` and `test_speaker_frontier.py`. Where a
+> law below names an origin guard, treat it as unguarded here until a guard
+> exists in `tests/`.
+
 This file is the product. A contract is the only place where a rule about the
 system's behaviour is allowed to live, and a rule without a guard is prose.
 

@@ -53,7 +53,7 @@ structure:
 #             interiority) and never invents a canon event.
 # -----------------------------------------------------------------------------
 research:
-  profile: lore-canon                 # [planned] a name from profiles/research/
+  profile: lore-canon                 # [planned] a name from catalogs/research/
 
 # -----------------------------------------------------------------------------
 # CONTRACT 2 — NARRATIVE CRAFT

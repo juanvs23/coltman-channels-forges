@@ -309,7 +309,7 @@ class TheReleaseIsDeclaredCase(unittest.TestCase):
     must survive in every file a reader might look at first.
     """
 
-    CONTRACTS = ROOT / "docs-contracts.md"
+    CONTRACTS = ROOT / "docs" / "contracts.md"
     FLOW_CONTRACT = ROOT / "flows" / "contract.yaml"
     CONTEXT = ROOT / "docs" / "context.md"
 

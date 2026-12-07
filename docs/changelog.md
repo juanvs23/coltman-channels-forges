@@ -2,6 +2,38 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · the documentation stops naming the origin project
+
+### What drifted (found in the review of 2026-12-07, not in a run)
+
+The channel README, the profile guide and both profiles still pointed at the
+origin project: the validation command was `uv run python -m
+network.tools.validate_profile` (the real one is `python3 tools/validate.py
+<id>`), the catalog table listed `src/network/assets/catalogs/...`, and
+`research.profile` resolved in `profiles/research/`. The first instruction of
+"create a channel" failed. Five crafts and the guide cited `docs/contracts.md`
+while the file sat at the root as `docs-contracts.md`. None of the 26 guards
+that file names exist in this repository.
+
+### What changed
+
+- Paths and the validation command now name this repository; the stale
+  `[not deployed]` on the research catalog is gone (it resolves through the
+  door).
+- `docs-contracts.md` moved to `docs/contracts.md`; flows, the context, the
+  provenance table and `tests/test_flows.py` follow. Historical changelog
+  entries keep the old name on purpose.
+- `docs/contracts.md` opens with a provenance notice: its guards are the
+  origin's, and the five suites that run here are listed.
+- New guard `TheOriginResidueCase` in `tests/test_laws.py`: channels, agents,
+  crafts, tools, workers, flows and the root docs may not name `src/network`,
+  `network.tools`, `profiles/research` or `assets/catalogs`. Measured: an
+  injected line fails it naming file and line. The provenance headers under
+  `catalogs/`, `PROVENANCE.md`, `docs/contracts.md` and this changelog are
+  history and are not scanned.
+
+Suite: 62 tests OK; both channels validate. No behaviour changed.
+
 ## 2026-12-07 · project tracking matches current evidence
 
 ### Documentation

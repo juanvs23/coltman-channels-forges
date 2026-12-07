@@ -20,7 +20,7 @@
 #   3. Replace every value with the new channel's own taste, written in the
 #      language declared by `language:` — including this header, which should
 #      describe the channel it now belongs to.
-#   4. Validate: `uv run python -m network.tools.validate_profile <path>`.
+#   4. Validate: `python3 tools/validate.py <id>`.
 #   5. Every catalog NAME must resolve; a name that does not is a stage failure,
 #      never a silent default.
 #
@@ -93,7 +93,7 @@ structure:
 #             not a blocking gate: the agent omits, declares a gap, or fails.
 # -----------------------------------------------------------------------------
 research:
-  profile: historical-documentary     # [planned] a name from profiles/research/
+  profile: historical-documentary     # [planned] a name from catalogs/research/
   # question_template: "..."          # [planned] language: channel
 
 # -----------------------------------------------------------------------------
@@ -214,7 +214,7 @@ publication:
   default_destination: youtube-main   # [wired]  must be one of the ids below
   destinations:                       # [wired]  a channel may publish to several
     - id: youtube-main                #            media; one run targets ONE.
-      medium: youtube                 # resolves in assets/catalogs/media/<medium>.yaml
+      medium: youtube                 # resolves in catalogs/media/<medium>.yaml
       category: education
       video_language: en              # language: channel (declared to the platform)
       made_for_kids: false
@@ -250,15 +250,15 @@ analytics:
 # that does not exist yet is *not deployed*: it contradicts nothing, so its
 # names resolve until the family ships and then denies them.
 # =============================================================================
-# src/network/assets/catalogs/media/<medium>.yaml  → publication.destinations[].medium
-# src/network/assets/catalogs/styles/<slug>.yaml   → image.default_style,
-#                                                    image.styles_available,
-#                                                    image.style_palette
-# src/network/assets/catalogs/voices/<slug>.yaml    → narrator.voice
-# src/network/assets/catalogs/deliveries/<slug>.yaml→ narrator.delivery
-# src/network/assets/catalogs/directions/<slug>.yaml→ image.direction
-# src/network/assets/catalogs/structures/<slug>.yaml→ structure.kind, structure.template
-# src/network/assets/catalogs/music/<slug>.yaml     → narrative.moods
-# src/network/assets/catalogs/transitions/<slug>.yaml → contract 7 (montage); no
-#                                                    profile key names it yet
-# src/network/assets/catalogs/research/<name>.yaml  → research.profile  [not deployed]
+# catalogs/media/<medium>.yaml  → publication.destinations[].medium
+# catalogs/styles/<slug>.yaml   → image.default_style,
+#                                 image.styles_available,
+#                                 image.style_palette
+# catalogs/voices/<slug>.yaml    → narrator.voice
+# catalogs/deliveries/<slug>.yaml→ narrator.delivery
+# catalogs/directions/<slug>.yaml→ image.direction
+# catalogs/structures/<slug>.yaml→ structure.kind, structure.template
+# catalogs/music/<slug>.yaml     → narrative.moods
+# catalogs/transitions/<slug>.yaml → contract 7 (montage); no
+#                                 profile key names it yet
+# catalogs/research/<name>.yaml  → research.profile

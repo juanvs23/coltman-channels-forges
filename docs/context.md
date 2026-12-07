@@ -56,7 +56,7 @@ docs/                            this map, the roadmap, the changelog, archive/
 | **rigor** | an optional per-regime evidence bar: named source classes with separate source tiers and support ceilings, required locators, a contradiction policy, and only those source-count or retrieval bounds the operator has declared. Absence is undeclared, never permission to guess or fetch |
 | **support relations** | the shared default for every regime, explicitly modifiable only through its `rigor`: `contradicts` means canon wins on the fact while both claims survive unmerged; `fills_gap` is solape, with canon and tradition both live and no winner; `refuted_by` keeps a refuted rumor on record with its locator and refuting claim linked. A declared `disputed` relation preserves incompatible located claims with no winner and permits narration only as a dispute. Narrative potential belongs to the writer, never the researcher |
 | **claim class** | current-affairs separates `record` (what is on record, canon only from a primary source) from `assertion` (what is claimed about reality, never inheriting record support). An assertion about an identifiable living person without a primary record is refused |
-| **operator release** | the per-run override over a deterministic gate: it arrives with the operator's command on the request, never with the data, and its absence there is the default gate deciding — never a prohibition. Declared in `docs-contracts.md` §10, *The gate, and who may release it* |
+| **operator release** | the per-run override over a deterministic gate: it arrives with the operator's command on the request, never with the data, and its absence there is the default gate deciding — never a prohibition. Declared in `docs/contracts.md` §10, *The gate, and who may release it* |
 
 ## The six regimes
 
@@ -78,7 +78,7 @@ addition of 2026-12-03, not a ported catalog.
 2. **No prose checker.** The narration engine's invariables (names, figures,
    statuses, length) are verified by the operator's eye. See roadmap debt
    `PROSE-LINT`.
-3. **`docs-contracts.md` disagrees with the crafts.** It predates
+3. **`docs/contracts.md` disagrees with the crafts.** It predates
    `craft/scenes.md` and `craft/platform.md`; the crafts are authoritative.
 4. **The chapter's second half is unwritten.** Chapter 1 exists (18 lines,
    798 words, ~6:27). Chapters 2–8 are briefs and beats; the 650's birth is

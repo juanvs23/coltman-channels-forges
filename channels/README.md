@@ -20,7 +20,7 @@ channels/
 4. Validate:
 
 ```bash
-uv run python -m network.tools.validate_profile channels/<id>/profile.yaml
+python3 tools/validate.py <id>
 ```
 
 An unknown key fails validation. It would claim a reader the network does not

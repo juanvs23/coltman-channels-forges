@@ -19,7 +19,7 @@ for a live dependency.
 | `agents/*/SKILL.md` (5) | `…/src/network/application/agents/` | 2026-11-29 |
 | `schemas/profile.schema.json` | `…/src/network/domain/schemas/` | 2026-11-29 |
 | `channels/pasado-oscuro/` | `…/channels/pasado-oscuro/` | 2026-11-29 |
-| `docs-contracts.md` | `…/docs/contracts.md` | 2026-11-29 |
+| `docs/contracts.md` | `…/docs/contracts.md` | 2026-11-29 |
 
 ## What was deliberately NOT copied
 

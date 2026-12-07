@@ -2,7 +2,7 @@
 # than being rounded to the nearest one — the same law as
 # catalogs/research/contract.yaml.
 #
-# Lineage note: docs-contracts.md §10 (transition keys, L8) and §13 (the
+# Lineage note: docs/contracts.md §10 (transition keys, L8) and §13 (the
 # pipeline's head) are cited below for traceability, not authority — that
 # file predates the crafts, and the crafts are authoritative (docs/context.md,
 # known issue 3). What governs here is this file plus the tools/ idiom.
@@ -15,7 +15,7 @@ contract:
   stage_ids: [research, write, retention, segmentation, produce, montage, seo, publish]
   terminal: [end]
 
-  # Transition keys, projected from docs-contracts.md §10 "Transition keys"
+  # Transition keys, projected from docs/contracts.md §10 "Transition keys"
   # (traceability, not authority — see the header). The five decision keys of
   # the topic gate belong to §13's graph, which a flow does not include:
   # declared so a flow that routes on one fails instead of inventing it.
@@ -48,9 +48,9 @@ contract:
       tool: no flow names a tool under tools/ today
 
   # Loop budgets (V4). A loop's bound is declared on the stage whose
-  # transition closes it: a self-retry closes on itself (docs-contracts.md
+  # transition closes it: a self-retry closes on itself (docs/contracts.md
   # §10 L12 — traceability), the improve loop closes on retention
-  # (docs-contracts.md §3 L3 — traceability).
+  # (docs/contracts.md §3 L3 — traceability).
   loop_budgets:
     wired: [revision_budget]
     planned: [max_attempts]   # accepted by V4; no flow declares a retry loop
@@ -74,7 +74,7 @@ contract:
   # The gate's release is the operator's, per run: it arrives with the
   # operator's command on the request, never in this file. Its absence in a
   # request is the gate deciding, not a prohibition. Declared in
-  # docs-contracts.md §10, "The gate, and who may release it."
+  # docs/contracts.md §10, "The gate, and who may release it."
   dramatisation_gate:
     screenwriter:
       may: write            # "With `may` you write."

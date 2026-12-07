@@ -58,7 +58,7 @@ structure:
 #             Drama is a register, never a licence to invent.
 # -----------------------------------------------------------------------------
 research:
-  profile: dramatic-history     # [planned] a name from profiles/research/
+  profile: dramatic-history     # [planned] a name from catalogs/research/
   # question_template: "..."          # [planned] language: channel
 
 # -----------------------------------------------------------------------------
@@ -192,7 +192,7 @@ publication:
   default_destination: youtube-main   # [wired]  must be one of the ids below
   destinations:                       # [wired]  a channel may publish to several
     - id: youtube-main                #            media; one run targets ONE.
-      medium: youtube                 # resolves in assets/catalogs/media/<medium>.yaml
+      medium: youtube                 # resolves in catalogs/media/<medium>.yaml
       category: education
       video_language: es              # language: channel (declared to the platform)
       made_for_kids: false
