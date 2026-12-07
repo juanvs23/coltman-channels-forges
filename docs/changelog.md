@@ -2,6 +2,22 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · why the narration sounds rushed, flat and empty
+
+The operator's complaint, taken apart (`tests/e2e/pacing-diagnosis/`). **Pace:**
+the voice speaks at 192–196 wpm, the chapters are designed for 137; `speed` and
+"speak slowly" hints do not move it (+0 to +4%), a time-stretch to 0.70 gives
+exactly 137. **Silences:** the real render sent each paragraph as one line with no
+pause and joined three of them with two 0.9 s gaps, discarding the 140 s of
+silence the segmentation wrote; the "6.9 s on short texts" defect that justified
+it did not reproduce in two tests, so `workers/voice.md` now says per-line
+rendering works. **Emotion:** none was ever sent. **Content:** the brief offered
+five documented facts for the hook and the text used one (the year); 2 of 24 hook
+lines carry a fact, against 37% for the chapter, and the hook's rule asks for a
+number or a contradiction. The sentences run 27–38 words. Retention never ran on
+this output. Samples for the operator: `/mnt/1TB/IA/voice-forge/out/pacing-ab/`.
+No flow, craft or catalog changed; the fixes are listed in the roadmap.
+
 ## 2026-12-07 · emotion and speed in the voice socket, measured
 
 The real chapter-2 render sent no `emotion` and no `speed`, so the flat voice the

@@ -90,6 +90,15 @@ marker names the shortcut; the resolution is a step here, not a wish.
 - [x] **Role to voice** (2026-12-07): `tools/guion.py` writes the voice socket's
   guion from the segmenter's lines; `workers/voice-slugs.yaml` is the adapter
   table; refusals instead of guesses.
+- [ ] **The narration sounds rushed, flat and empty: four causes, four fixes**
+  (`tests/e2e/pacing-diagnosis/`). (1) Pace: the voice speaks at 192–196 wpm
+  against a 137 design; a time-stretch to 0.70–0.75 reaches it, to be decided by
+  ear. (2) Silences: render per segmented line with `pause_after_ms` (the 6.9 s
+  defect did not reproduce); the real render discarded 140 s of written silence.
+  (3) Sentences of 27–38 words fail the craft's own air test: pick a ceiling and
+  guard it (`PROSE-LINT`). (4) Content: the hook used 1 of the 5 documented facts
+  the brief offered, 2 of 24 hook lines carry a fact against 37% for the chapter;
+  the hook must carry a located fact or contradiction, and retention must run on it.
 - [ ] **Listen to the emotion samples and decide.** Seven WAVs of one paragraph
   (`/mnt/1TB/IA/voice-forge/out/emotion-ab/`, report in
   `tests/e2e/voice-emotion/`): does the hint or the axes sound better than the
