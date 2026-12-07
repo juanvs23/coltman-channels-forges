@@ -26,16 +26,24 @@ promise that `probe.py` can run it, and none has been run here.
   `render`. It ducks music under voice (`duck_under_voice`), has captions and
   draws on the GPU through Vulkan, which this machine has for the NVIDIA card
   as well as the Intel one. Its `inspect` and `audio analyze` are the shape of
-  the checks report the port asks for. **Not wired because:** there is no Rust
-  toolchain here (no `cargo`, `rustc`, `clang`, `nasm` or the x264, x265, opus
-  and vpx development packages); the toolchain must live under `/mnt/1TB`
-  (`CARGO_HOME`, `RUSTUP_HOME`) because the NVMe root is 84% full; its README
-  installs the skill with `npx skills add`, which §1 forbids —read it as a
-  snapshot with provenance instead; and its "30x faster than Remotion" is its
-  own benchmark on Apple silicon, while on Linux it encodes with x264 on the
-  CPU, so the gain here is unmeasured. Spike: one render of its smallest example and one
-  voice-over with ducking, timed against HyperFrames' 3 m 20 s for five minutes.
-
+  the checks report the port asks for.
+  **Spike, measured 2026-12-07 on this machine** (Rust and the clone both under the IA folder
+  of the data disk, v1.4.4): it builds and renders. The smallest
+  example (30 s, 1080p, silent) renders in 2.5 s; the audio example (47 s with a
+  video layer, waveform and subtitles) in 47 s —about real time, on the CPU—,
+  and its `inspect` and `audio analyze` (−24.9 LUFS, true peak −6.8 dBTP) work.
+  The GPU did not help: `--renderer gpu` gave the same time (the audio example
+  does not register Skia, so it ran on the CPU), and on the trivial scene the
+  CPU x264 encode dominates. Not comparable with HyperFrames' 3 m 20 s for five
+  minutes, which was a real composition. **Not measured:** ducking under a
+  voice-over, a real channel composition, determinism. **Costs:** a first build
+  of 4–8 minutes, Rust plus clang, nasm and the x264, x265, opus and vpx
+  development packages; the prebuilt FFmpeg it downloads expects x264 build 163
+  while Nobara ships 165, so a build with only `h264` fails to link until
+  `FFMPEG_FORCE_BUILD=1` is set and the `ffmpeg-sys-fframes` package is cleaned.
+  Its README installs the skill with `npx skills add`, which §1 forbids: read
+  it as a snapshot with provenance. Verdict: **watch**; the next evidence is a
+  voice-over with `duck_under_voice` and one real episode composition.
 - **FableCut** (a browser video editor, MIT, `ronak-create/FableCut`) —a
   timeline held in one `project.json`, driven by MCP tools and a REST API on
   localhost; it needs Node 22+ and Chromium. It overlaps the render socket only

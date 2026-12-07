@@ -2,6 +2,20 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · the `fframes` spike: it builds and renders here, the gain is unproven
+
+Rust 1.100.1 went under `/mnt/1TB/IA/rust-toolchain` and the repo under
+`/mnt/1TB/IA/fframes` (v1.4.4), after the operator installed the system
+packages. The smallest example renders 30 s of 1080p in 2.5 s; the audio
+example renders 47 s in 47 s on the CPU, and its `inspect` and `audio analyze`
+work. The GPU backend gave no gain in either. Two environment findings: a
+build that enables only the `h264` feature links a prebuilt FFmpeg against x264
+build 163 and fails on Nobara's 165 (`undefined symbol: x264_encoder_open_163`)
+until FFmpeg is built from source; and a first attempt at that failed silently
+because cargo reused the cached package (`cargo clean -p ffmpeg-sys-fframes`).
+Ducking under a voice-over, a real composition and determinism are not yet
+measured, so the entry stays *watched, not wired*.
+
 ## 2026-12-07 · `fframes` is the render candidate the operator meant
 
 The review of the render tools reported that `fffframes` does not exist on

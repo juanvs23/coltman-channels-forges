@@ -55,6 +55,7 @@ BANNED: tuple[str, ...] = (
     "fablecut",
     "flux",
     "fframes",  # a render candidate, watched and not wired
+    "ffmpeg-sys-fframes",  # its FFmpeg binding crate
     "flux2-klein-4b-gguf-q4",  # the images service draft entry
     "flux.2",
     "gemma",
