@@ -1,6 +1,6 @@
 ---
 name: segmenter
-description: "Trigger: segment a complete narration into the lines, silences, voices and scenes the audio and video models consume, with the retention CTAs placed. Use when narration exists and production must start."
+description: "Trigger: segment a complete narration into the lines, silences, voices and scenes the audio and video models consume, with the writer's CTA carried. Use when narration exists and production must start."
 metadata:
   domain: segmentation
   status: draft
@@ -60,9 +60,11 @@ Yours to decide:
 - **where a beat ends.** A line is one thing said. When the sentence finishes
   and the next one starts a new thought, the beat ends —never mid-thought, and
   never two thoughts in one line;
-- **the length of each silence.** You write it. The voice pipeline concatenates
-  authored silences; it does not read punctuation, and a pause left to the model
-  is a pause nobody chose;
+- **the length of each silence.** You write the pause after every line. Inside a
+  line the voice model reads the writer's punctuation: each comma, full stop or
+  ellipsis is a pause of 0.2–0.45 s, so your silence is added on top of the line's own
+  breathing and is not the only breathing it gets. A pause between lines left
+  unwritten is a pause nobody chose;
 - **which voice speaks each line.** Two, at most: the narration voice carries
   everything a character does not say; a second voice speaks the dialogue, and
   enters framed by the narration —never the reverse. The mark decides it: a
@@ -70,8 +72,8 @@ Yours to decide:
   `speaker: <id>`, a line marked `NARRADOR (VO):` is `voice: narration`, and an
   unmarked line is a defect to reject, not a default to guess;
 - **which scene each line belongs to**, following the scene order and the
-  functions the writer declared in its `planning`, and the placement retention
-  named for each CTA. A scene boundary you did not find in that order is
+  functions the writer declared in its `planning`, with the CTA in the writer's
+  own `cta` scene. A scene boundary you did not find in that order is
   declared as a deviation, not moved in silence.
 
 **You cut at line boundaries and nowhere else.** A line you emit is a whole
@@ -96,7 +98,8 @@ date, a marked gap, or the CTA's placement.
 4. **Read back with two filters**, from `craft/scenes.md` § *The hook's unit*:
    scene time or author time, and open circuit or closed circuit. A line in
    author time is cut, not repaired.
-5. **Count.** Sum the words, divide by the profile's rate, and report the
+5. **Count.** Sum the words, divide by the reading rate the analysis declares
+   (the e2e used 150 words per minute), and report the
    achieved duration against the declared target with the difference named.
    Do not tune the cut to close a gap you were told to report.
 
@@ -162,6 +165,10 @@ not an annotation:
   that landed inside a claim was sent back, not moved;
 - **duration reported** —achieved words, rate and shortfall are declared, and
   the shortfall was reported rather than cut around;
+- **breathing** —no sentence of the narration is over the ceiling in
+  `craft/prose.md` (22 words), and no line of more than about 12 words has no
+  comma or full stop inside it; the batch that breaks it goes back to the writer,
+  because cutting inside a sentence is rewriting and adding a comma is writing;
 - **evidence kept** —the source index travels with the lines.
 
 `craft/rubric.md` governs the dimensions the retention agent scores.

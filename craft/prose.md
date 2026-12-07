@@ -77,6 +77,20 @@ the speculation on the void— stays with the writer that owns them.
   short, medium.
 - Air test: read it aloud. If you run out of breath, or if it sounds like a
   file card, rewrite it.
+- **Punctuate for the ear.** The voice model reads punctuation as breathing: every
+  comma, full stop or ellipsis is a pause of 0.2–0.45 s (which mark you choose does
+  not set its length reliably: comma 440 ms, full stop 280, ellipsis 200), a new
+  line is none, and a text with no punctuation runs about 10% faster (measured,
+  `tests/e2e/voice-model/`, `docs/narration-engine.md`).
+  Put a comma at every phrase boundary —about one mark every three or four
+  words— and a full stop only where the thought ends. Connected prose with commas
+  gets more silence than the same idea cut into short sentences, so breathing is
+  never a reason to write a telegram: "The notary writes, with his face inside
+  that light, and the rest of the house in shadow", not "The notary writes. With
+  his face inside that light. The house in shadow."
+- **Sentence ceiling.** No sentence of more than 22 words. A longer one is cut at
+  its connector, or given a colon, and the air test judges the cut. The segmenter
+  sends back a narration that breaks the ceiling; it does not cut inside it.
 
 **Anti-AI prose.** The patterns below are the ones a reader recognises
 instantly, each with the repair that replaces it.

@@ -93,6 +93,26 @@ class TheHandoffCase(unittest.TestCase):
         self.assertIn("render_manifest", body)
         self.assertNotIn("the media file path", body)
 
+    def test_no_craft_says_the_voice_ignores_punctuation(self) -> None:
+        # measured 2026-12-07: a comma or a full stop is a pause of about 0.3 s.
+        # Two instructions claimed the opposite and told the writer not to use
+        # punctuation for breath, which is how 27-38 word sentences got written.
+        stale = ("does not read punctuation", "does not buy a pause", "Breath is not yours to author")
+        paths = [*(a / "SKILL.md" for a in AGENTS), ROOT / "craft" / "prose.md", ROOT / "craft" / "prose-prompt.md"]
+        for path in paths:
+            text = path.read_text(encoding="utf-8")
+            for phrase in stale:
+                self.assertNotIn(phrase, text, f"{path.relative_to(ROOT)} still says: {phrase}")
+
+    def test_the_writers_law_carries_the_ceiling_and_the_segmenter_sends_it_back(self) -> None:
+        for name in ("prose.md", "prose-prompt.md"):
+            self.assertIn("22 words", (ROOT / "craft" / name).read_text(encoding="utf-8"), name)
+        self.assertIn("22 words", read(ROOT / "agents" / "segmenter")[1])
+
+    def test_production_declares_the_tempo_and_the_assembler_passes_it(self) -> None:
+        self.assertIn('"tempo"', read(ROOT / "agents" / "production")[1])
+        self.assertIn("tempo", read(ROOT / "agents" / "assembler")[1])
+
     def test_no_craft_names_the_origin_project_as_a_source(self) -> None:
         for agent in AGENTS:
             _, body = read(agent)

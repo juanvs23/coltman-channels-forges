@@ -38,7 +38,10 @@ the channel did not choose.
 - **Direction**: how each shot is built — subject, action, lighting, camera,
   tension — and how the visual arc moves across acts.
 - **Voice**: the declared delivery stop, the emotional instruction, the pauses
-  that carry weight.
+  that carry weight, and the **tempo**. The voice model reads at about 190 words
+  per minute whatever it is asked and a time-stretch is the one control that moves
+  it, so the tempo is the measured reading rate divided into the rate the analysis
+  declares (190 into 150 is about 0.77). `1.0` means untouched.
 - **Sound**: bed per mood, silence as a deliberate instrument, ducking under the
   voice by construction.
 - **Montage**: shot length rhythm, transitions, where the cut accelerates and
@@ -67,7 +70,7 @@ the channel did not choose.
     "direction": "<catalog name>",
     "style": "<catalog name>",
     "shot": {"subject": "...", "action": "...", "lighting": "...", "camera": "..."},
-    "voice": {"delivery": "<catalog name>", "instruct": "..."},
+    "voice": {"delivery": "<catalog name>", "instruct": "...", "tempo": 1.0},
     "sound": {"mood": "<catalog name>", "bed": "<catalog name>", "sfx": []},
     "montage": {"duration_s": 0, "transition_in": "<catalog name>"}
   }],

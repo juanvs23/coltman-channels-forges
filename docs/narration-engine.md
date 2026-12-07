@@ -29,8 +29,11 @@ Ming 3.0 (freeform, temperature 1.0, seed 1895) → Chatterbox VC → super-m5 t
   s), `pitch` 3.2 Hz, `emotion` raises the register, `volume` the only real
   knob. The performance comes from the instruct and the authored silences,
   and those are written, not requested.
-- Punctuation does not control pause (comma 440 ms, period 280 ms, ellipsis
-  200 ms). The air is authored in the script.
+- Punctuation does not control pause *length* (comma 440 ms, period 280 ms,
+  ellipsis 200 ms: no ordering to rely on). That was read as "punctuation buys no
+  pause", and it is wrong: each of those marks is a pause of 0.2–0.45 s, and a text
+  with none runs about 10% faster (re-measured 2026-12-07, `tests/e2e/voice-model/`).
+  The long silences are authored in the script; the breathing comes from the marks.
 
 The ratified take: `test/voz/chatterbox/vc-t10-a-m5.wav`, 84.1 Hz, 24.0 s.
 

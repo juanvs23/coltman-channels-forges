@@ -2,6 +2,27 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · the crafts told the writer not to punctuate for breath
+
+The operator asked which skill owns the punctuation rule and for a review of every
+agent. The answer: the **writers**, through the one law they share (`craft/prose.md`);
+the segmenter cannot add a comma ("you cut, you do not add"). The review found two
+instructions that said the opposite of what was measured: the prose engine
+(`craft/prose-prompt.md`) ordered "Breath is not yours to author… a comma, a dash or
+an ellipsis does not buy a pause", and the segmenter's skill said the voice
+pipeline "does not read punctuation". The project's own record
+(`docs/narration-engine.md`) had measured comma 440 ms, period 280, ellipsis 200 and
+read it as "punctuation does not control pause"; the measurement was right and the
+reading wrong: each mark is a pause of 0.2–0.45 s, only its length is unpredictable.
+Fixed: a punctuation rule and a 22-word sentence ceiling in `craft/prose.md` and the
+engine, a `breathing` guard in the segmenter that sends a narration back to the
+writer (it never cuts inside a sentence), the `tempo` a voice needs (190 wpm read
+against a declared 150) declared by production and passed by the assembler, and
+leftovers of the CTA fix removed from the segmenter. Three new guards in
+`TheHandoffCase` fail on the old text; suite 86. Open and listed in the roadmap: the
+reading rate is unanchored (the writers leave `Z wpm` free), and the segmenter and
+production both claim the pause between lines.
+
 ## 2026-12-07 · the model answers to punctuation; voice-forge gets a real pace control
 
 Measured on one paragraph, 24 renders (`tests/e2e/voice-model/`): no instruction or

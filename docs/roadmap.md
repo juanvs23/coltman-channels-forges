@@ -90,11 +90,26 @@ marker names the shortcut; the resolution is a step here, not a wish.
 - [x] **Role to voice** (2026-12-07): `tools/guion.py` writes the voice socket's
   guion from the segmenter's lines; `workers/voice-slugs.yaml` is the adapter
   table; refusals instead of guesses.
-- [x] **A pace control that works** (2026-12-07): voice-forge 0.20.0 gained
-  `tempo` (`render --tempo 0.72`); the model's pauses come from punctuation
-  (`tests/e2e/voice-model/`). Open: listen to it, and write the punctuation rule
-  into the writer's craft (a comma at every breath group, no sentence over ~22
-  words).
+- [x] **A pace control that works, and the instructions that contradicted it**
+  (2026-12-07). voice-forge 0.20.0 gained `tempo` (`render --tempo 0.72`); the
+  model's pauses come from punctuation (`tests/e2e/voice-model/`). The review of
+  every agent found that the writers' prose engine (`craft/prose-prompt.md`) told
+  the writer *not* to punctuate for breath ("a comma does not buy a pause") and the
+  segmenter's skill said the pipeline "does not read punctuation": both false, both
+  fixed, with a shared rule in `craft/prose.md` (a mark every 3–4 words, no
+  sentence over 22 words), a sentence-ceiling guard in the segmenter, and a
+  declared `tempo` in production's manifest passed on by the assembler. Three
+  guards in `TheHandoffCase` fail on the old text. The numbers (3–4 words, 22) are
+  the operator's to confirm by ear.
+- [ ] **Anchor the reading rate.** The writers' `estimated_duration` leaves the
+  words per minute (`Z wpm`) free, the segmentation e2e assumed 150 and the voice
+  reads at ~194: the planned and the real duration disagree by construction
+  (3021 words: 20.1 min planned, ~18 min real). The rate belongs to the channel
+  (the `narrator` block, with a schema key) and `tempo` is measured rate over
+  declared rate.
+- [ ] **Who owns the pause between lines?** `agents/segmenter` ("you write it")
+  and `agents/production` ("the pauses that carry weight") both claim it; decide
+  one owner.
 - [ ] **The narration sounds rushed, flat and empty: four causes, four fixes**
   (`tests/e2e/pacing-diagnosis/`). (1) Pace: the voice speaks at 192–196 wpm
   against a 137 design; a time-stretch to 0.70–0.75 reaches it, to be decided by

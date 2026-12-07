@@ -101,7 +101,8 @@ About 12 wpm less per 0.1 marks per word. An earlier draft of this report propos
 "a comma every 6 to 10 words"; the numbers above refute it, because that density
 is the original's 197 wpm.
 
-Proposed rule for the writer's craft (not applied): *punctuate for the ear: a
+Rule applied to the writer's craft on 2026-12-07 (`craft/prose.md`, `craft/prose-prompt.md`,
+`agents/segmenter`), pending the operator's ear on the numbers: *punctuate for the ear: a
 comma at every phrase boundary, about one mark every 3 to 4 words, a full stop
 where the thought ends, no sentence over about 22 words; a comma is a pause of
 0.3 s, a new line is none.* Density and `tempo` trade against each other (less

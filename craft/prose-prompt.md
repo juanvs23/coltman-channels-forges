@@ -242,7 +242,8 @@ Literary prose requires structural freedom.
 
 Vary sentence length according to narrative intention.
 
-- Long sentences can carry accumulation, complexity, atmosphere, continuity.
+- Long sentences can carry accumulation, complexity, atmosphere, continuity —up
+  to 22 words, and with commas where the voice breathes.
 - Medium sentences advance information and develop relationships.
 - Short sentences create impact, interruption, revelation, finality.
 
@@ -268,11 +269,15 @@ Do not sacrifice sophistication for simpleness: the goal is prose that is
 sophisticated and still sounds natural. The listener must never have to
 reconstruct a sentence mentally to understand it.
 
-**Breath is not yours to author.** Silence, pause and air belong to the next
-pass, written as explicit silence there. Do not spend punctuation trying to
-place them here: a comma, a dash or an ellipsis does not buy a pause, and an
-ellipsis buys less than a full stop. Write the sentence that deserves the
-silence; the silence will be added.
+**Punctuation is your breath.** The voice model reads punctuation as breathing:
+every comma, full stop, dash or ellipsis is a pause of 0.2–0.45 s (which mark you
+choose does not set its length reliably), a new line adds none, and a text with no
+punctuation is read about 10% faster (measured: `tests/e2e/voice-model/`). Put a comma at every phrase boundary, about
+one mark every three or four words, and a full stop only where the thought ends:
+connected prose with commas gets more silence than the same idea cut into short
+sentences, so breathing is never a reason to write a telegram. The longer
+silences between lines belong to the next pass, written there as explicit silence.
+No sentence of more than 22 words.
 
 Read the prose internally as a performance. Where the cadence goes flat,
 reconsider the construction. Where the listener would lose the thread, restore
