@@ -2,6 +2,15 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · the integration map is recorded
+
+`odd/tasks/integration.md` now holds the Feature Branch Chain map: five slices
+with their commit boundaries and line counts, three honest `size:exception`
+entries, the dependency order, the verification and rollback boundaries, and
+the remote steps that stay with the operator. Boundary suites were run in
+detached worktrees (32, 54, 61, 61 tests OK; the tip 62). Documentation only;
+no remote state changed.
+
 ## 2026-12-07 · the documentation stops naming the origin project
 
 ### What drifted (found in the review of 2026-12-07, not in a run)
