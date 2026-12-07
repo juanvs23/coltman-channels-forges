@@ -2,6 +2,19 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · `fframes` is the render candidate the operator meant
+
+The review of the render tools reported that `fffframes` does not exist on
+GitHub; the operator meant `fframes` (two f's), `dmtrKovalenko/fframes`. It
+exists and is a different tool from HyperFrames: MIT, Rust, v1.4.4 released the
+same day, with an agent skill whose CLI has `timeline`, `inspect`, `frame`,
+`audio analyze` and `render`, ducking under voice and GPU drawing through
+Vulkan. `workers/README.md` records it as watched, not wired, with the
+reasons (no Rust toolchain here, the NVMe root is 84% full so the toolchain
+goes under `/mnt/1TB`, the skill's `npx skills add` install conflicts with §1,
+and its speed claim is unmeasured on this machine) and the spike that would
+decide it. `workers/render.md` no longer says the name does not exist.
+
 ## 2026-12-07 · the crafts are read against each other, and the sockets against their tools
 
 ### What was wrong (found reading the stages, not in a run)

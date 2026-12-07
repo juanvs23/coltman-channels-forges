@@ -12,8 +12,9 @@ fetched.
 
 **Provenance, checked 2026-12-07.** HyperFrames is maintained at
 `github.com/heygen-com/hyperframes` (Apache-2.0); it is not deleted or
-archived. The account `github.com/hyperframes` is an unrelated empty one, and
-the name `fffframes` does not exist on GitHub. The CLI on this machine is
+archived. The account `github.com/hyperframes` is an unrelated empty one. The
+operator's other candidate is `fframes` (two f's), a different tool: see
+`workers/README.md`, *Watched, not wired*. The CLI on this machine is
 0.9.104 and the repository was already several minors ahead —pin a version and
 re-run `tools/gate.sh` on a golden composition before moving it. The determinism
 above is the project's own measurement, not re-run on 2026-12-07.

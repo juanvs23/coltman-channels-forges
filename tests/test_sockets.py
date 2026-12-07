@@ -54,6 +54,7 @@ BANNED: tuple[str, ...] = (
     "dall",
     "fablecut",
     "flux",
+    "fframes",  # a render candidate, watched and not wired
     "flux2-klein-4b-gguf-q4",  # the images service draft entry
     "flux.2",
     "gemma",
