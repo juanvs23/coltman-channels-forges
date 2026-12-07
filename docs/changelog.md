@@ -2,6 +2,21 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · emotion and speed in the voice socket, measured
+
+The real chapter-2 render sent no `emotion` and no `speed`, so the flat voice the
+operator found was never tried against them. voice-forge composes the axes, the
+free-text `hint` and `speed` into one Spanish instruction for the model (read in
+its code): `speed` is only a three-state switch (below 0.92 "ritmo lento", above
+1.08 "ritmo rápido") and the global `intensity` is not read. `workers/voice.md`
+said the channel's `instruct` had no field; it has one, the `hint`. Seven renders
+of one paragraph (CUDA, 3.5–4.8 s each) against a repeat of the base as the noise
+floor: a hint slows the delivery about 6%, any instruction narrows the pitch
+variability 12–19%, loudness does not move, and **`speed` does not control speed**
+(0.85 changed nothing, 1.15 was slower). Whether the emotions sound right needs
+listening: the WAVs are outside the repository. `tools/guion.py` still emits none
+of them. Report and script: `tests/e2e/voice-emotion/`.
+
 ## 2026-12-07 · role to voice: the segmenter's lines reach the voice socket
 
 `tools/guion.py` turns the segmenter's roles into the script the voice tool

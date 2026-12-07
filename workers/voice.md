@@ -21,9 +21,13 @@ voice with no declared slug is refused. voice-forge's own parser accepted the
 166 lines of the chapter-2 segmentation. Emotion and speed are not emitted.
 **What stays open.** Two of the three catalog voices have no declared slug
 (`alex_deep` has candidates nobody has heard against its descriptors;
-`iris_warm` has no counterpart). The channel's `instruct` and `delivery` have no
-field in the tool: the render takes only a per-line emotion and speed, and
-mapping a delivery to them is a listening decision.
+`iris_warm` has no counterpart). The channel's `instruct` does have a field: the
+per-line free-text `emotion.hint`; with the eight emotion axes and `speed` it is
+composed into one Spanish instruction for the model. Measured 2026-12-07
+(`tests/e2e/voice-emotion/`): a hint slows the delivery about 6% and any
+instruction narrows the pitch variability, but **`speed` does not control speed**
+(0.85 changed nothing, 1.15 was slower) and nobody has listened to whether the
+emotions sound right. Mapping a delivery to axes stays a listening decision.
 
 **The defect:** short texts render a ~6,9 s silence when they are not the first
 request of a session; recorded here, and not found in voice-forge's own docs

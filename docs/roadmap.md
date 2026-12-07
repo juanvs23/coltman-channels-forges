@@ -90,6 +90,11 @@ marker names the shortcut; the resolution is a step here, not a wish.
 - [x] **Role to voice** (2026-12-07): `tools/guion.py` writes the voice socket's
   guion from the segmenter's lines; `workers/voice-slugs.yaml` is the adapter
   table; refusals instead of guesses.
+- [ ] **Listen to the emotion samples and decide.** Seven WAVs of one paragraph
+  (`/mnt/1TB/IA/voice-forge/out/emotion-ab/`, report in
+  `tests/e2e/voice-emotion/`): does the hint or the axes sound better than the
+  flat base? `speed` is measured not to work, so do not build on it. Then
+  `tools/guion.py` may emit the `hint`.
 - [ ] **Close the rest of `SOCKET-GAPS`, in this order:** the profile's
   `adapters:` key (the swap point towards paid tools), slugs for `alex_deep` and
   `iris_warm` once heard, then mood-to-music parameters, listened to before
