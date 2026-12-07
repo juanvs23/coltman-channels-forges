@@ -44,12 +44,12 @@ format is not publishing it. **Validate, never install.**
 
 ## 2. The routing table
 
-Five rows. This table is the whole of what an agent holds before it is asked
+Six rows. This table is the whole of what an agent holds before it is asked
 for something.
 
 | The operator asks for | Read, through the door |
 | --- | --- |
-| the script | `oficio storytelling` |
+| the script | the regime's writer: `oficio screenwriter` (dramatic-history), `canon-writer` (lore-canon), `documentary-writer` (technical-documentation, current-affairs), `facts-writer` (curious-facts), `storytelling` (fiction-original, provisional) |
 | judging it | `oficio retention` |
 | producing it | `oficio production` |
 | discovering it | `oficio seo` |

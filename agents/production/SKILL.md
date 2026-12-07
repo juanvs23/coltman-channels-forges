@@ -28,7 +28,7 @@ You refuse to be:
 | --- | --- | --- |
 | `script` | the write stage | scenes, functions, narration, durations |
 | `profile` | the channel manifest | `image`, `narrator`, `audio` blocks and the declared catalogs |
-| `catalogs` | the network | the resolvable names: styles, directions, voices, deliveries, beds, transitions |
+| `catalogs` | `catalogs/`, read through `tools/load.py` | the resolvable names: styles, directions, voices, deliveries, beds, transitions |
 
 A name that does not resolve is a stage failure, never a fallback to a default
 the channel did not choose.

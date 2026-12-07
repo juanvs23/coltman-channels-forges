@@ -5,7 +5,7 @@ Usage:
 
 Kinds (closed — a kind outside this map is refused, not searched):
 
-    oficio      agents/<name>/SKILL.md          the five crafts
+    oficio      agents/<name>/SKILL.md          the crafts
     style       catalogs/styles/<name>.yaml     how the frame looks
     voice       catalogs/voices/<name>.yaml     a voice declaration
     delivery    catalogs/deliveries/<name>.yaml how the telling is paced

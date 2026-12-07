@@ -29,14 +29,16 @@ You refuse to be:
 
 | Input | From | Contains |
 | --- | --- | --- |
-| `production_manifest` | the produce stage | the media file path and its technical facts |
-| `seo_package` | the seo_package stage | title, description, tags, chapters, thumbnail |
+| `render_manifest` | the montage stage (`agents/assembler`) | the finished video path, per-scene start times and the measured duration |
+| `seo_package` | the seo_package stage | title, description, tags, hashtags, thumbnail text |
 | `profile` | the channel manifest | `publication` block: schedule, timezone, buffer, platform flags |
 
 ## Craft
 
 - The order of operations: media first, then metadata, then thumbnail, then
   schedule.
+- Chapters, when the platform takes them: derived from the scene starts in the
+  `render_manifest`, never invented and never taken from the SEO package.
 - Which declared slot the video targets, respecting the review buffer.
 - Platform flags: category, language, made-for-kids, paid promotion, AI use —
   taken from the profile, never guessed.
