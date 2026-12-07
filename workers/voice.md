@@ -11,13 +11,19 @@ generation and with nothing heavier. Output is a 44.1 kHz mono WAV.
 errors go to stderr with exit 2; keys it does not know are ignored in silence,
 and the render returns no per-line timings.
 
-**The gap, measured on 2026-12-07.** The segmenter's lines say `voice:
-narration` or `dialogue` —a role— while voice-forge needs a catalog slug, and
-nothing maps one to the other. Its slugs use hyphens where this
-project's catalog names use underscores, and one catalog voice (`iris_warm`)
-has no counterpart there. The channel's `instruct` and `delivery` have no field there: the
-render takes only a per-line emotion and speed. Until an adapter owns that
-mapping, a render needs it done by hand.
+**The role-to-voice join, closed for narration on 2026-12-07.** The segmenter's
+lines say `voice: narration` or `dialogue` —a role— while voice-forge needs a
+catalog slug. `tools/guion.py <segmented.yaml> <channel>` writes the guion this
+tool reads: narration takes the channel's `narrator.voice` through
+`workers/voice-slugs.yaml`; dialogue needs `--cast <speaker>=<voice>`, because
+the writer declares a character's voice as free text and nothing may guess it; a
+voice with no declared slug is refused. voice-forge's own parser accepted the
+166 lines of the chapter-2 segmentation. Emotion and speed are not emitted.
+**What stays open.** Two of the three catalog voices have no declared slug
+(`alex_deep` has candidates nobody has heard against its descriptors;
+`iris_warm` has no counterpart). The channel's `instruct` and `delivery` have no
+field in the tool: the render takes only a per-line emotion and speed, and
+mapping a delivery to them is a listening decision.
 
 **The defect:** short texts render a ~6,9 s silence when they are not the first
 request of a session; recorded here, and not found in voice-forge's own docs

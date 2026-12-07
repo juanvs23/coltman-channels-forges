@@ -1,0 +1,17 @@
+# Adapter data for the voice socket: a catalog voice NAME (catalogs/voices/) to
+# the slug the voice tool answers to. This is the one place the spelling of the
+# tool's catalog is allowed to live (AGENTS.md §4: nothing under catalogs/ or
+# agents/ names a tool), and `tools/guion.py` is its only reader.
+#
+# An entry is an operator decision about which throat plays which voice. A name
+# that has no entry here is REFUSED, never guessed: the voice tool spells its
+# slugs with hyphens where the catalog uses underscores, and that is a
+# coincidence for one name, not a rule.
+#
+# Measured 2026-12-07 against the tool's own catalog:
+#   lucia_grave  same name, hyphenated                        -> declared
+#   alex_deep    candidates exist (alex, a grave and a hybrid
+#                derivation) but none was heard against the
+#                catalog's `pitch: low, timbre: deep`         -> NOT declared
+#   iris_warm    no counterpart in the tool's catalog         -> NOT declared
+lucia_grave: lucia-grave

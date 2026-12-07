@@ -1,0 +1,113 @@
+"""tools/guion.py: the segmenter's roles become names the voice socket can render.
+
+Run: python3 -m unittest discover -s tests
+
+The real segmented chapter (tests/e2e/segmenter-cap2) is the data; the dialogue
+path, which that chapter does not exercise, uses a small file written here.
+"""
+
+from __future__ import annotations
+
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+REAL = ROOT / "tests" / "e2e" / "segmenter-cap2" / "evidence" / "segmented-cap2.yaml"
+
+
+def guion(segmented: Path, channel: str, *extra: str) -> subprocess.CompletedProcess:
+    return subprocess.run([sys.executable, str(ROOT / "tools" / "guion.py"), str(segmented), channel, *extra],
+                          capture_output=True, text=True)
+
+
+def write(directory: str, lines: list[dict]) -> Path:
+    path = Path(directory) / "seg.yaml"
+    path.write_text(yaml.safe_dump({"episode": "t/ep", "lines": lines}, allow_unicode=True), encoding="utf-8")
+    return path
+
+
+def line(role: str, speaker: str | None = None, text: str = "Una frase.", pause: int = 500) -> dict:
+    return {"scene": "hook", "text": text, "voice": role, "speaker": speaker, "pause_after_ms": pause,
+            "claims": [], "gap": None, "cta": None}
+
+
+class TheRealChapterCase(unittest.TestCase):
+    def test_the_narration_keeps_every_line_in_order_and_gets_the_channel_voice(self) -> None:
+        result = guion(REAL, "pasado-oscuro")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        out = yaml.safe_load(result.stdout)
+        src = yaml.safe_load(REAL.read_text(encoding="utf-8"))["lines"]
+        self.assertEqual(len(out["lines"]), len(src))
+        for got, want in zip(out["lines"], src):
+            self.assertEqual(got["text"], want["text"], "the text must stay verbatim")
+            self.assertEqual(got["pause_after_ms"], want["pause_after_ms"])
+            self.assertEqual(got["voice"], "lucia-grave")
+
+    def test_nothing_the_segmenter_keeps_for_itself_is_forwarded(self) -> None:
+        out = yaml.safe_load(guion(REAL, "pasado-oscuro").stdout)
+        for item in out["lines"]:
+            self.assertEqual(set(item), {"voice", "text", "pause_after_ms"})
+
+    def test_the_output_is_deterministic(self) -> None:
+        self.assertEqual(guion(REAL, "pasado-oscuro").stdout, guion(REAL, "pasado-oscuro").stdout)
+
+
+class TheRefusalCase(unittest.TestCase):
+    def refused(self, lines: list[dict], *extra: str, channel: str = "pasado-oscuro") -> str:
+        with tempfile.TemporaryDirectory() as directory:
+            result = guion(write(directory, lines), channel, *extra)
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        self.assertEqual(result.stdout, "", "a refusal prints no guion")
+        return result.stderr
+
+    def test_a_dialogue_line_without_a_cast_names_the_speaker(self) -> None:
+        self.assertIn("'inquisidor' is not cast", self.refused([line("dialogue", "inquisidor")]))
+
+    def test_a_cast_voice_with_no_slug_is_refused_not_guessed(self) -> None:
+        message = self.refused([line("dialogue", "inquisidor")], "--cast", "inquisidor=alex_deep")
+        self.assertIn("alex_deep", message)
+        self.assertIn("voice-slugs.yaml", message)
+
+    def test_a_voice_in_no_catalog_is_refused(self) -> None:
+        self.assertIn("in no catalog", self.refused([line("dialogue", "x")], "--cast", "x=nobody"))
+
+    def test_an_unknown_role_is_refused(self) -> None:
+        self.assertIn("neither narration nor dialogue", self.refused([line("chorus")]))
+
+    def test_a_missing_silence_is_refused(self) -> None:
+        broken = line("narration")
+        del broken["pause_after_ms"]
+        self.assertIn("pause_after_ms", self.refused([broken]))
+
+    def test_an_empty_text_is_refused(self) -> None:
+        self.assertIn("text is empty", self.refused([line("narration", text="  ")]))
+
+    def test_a_dialogue_line_with_no_speaker_is_refused(self) -> None:
+        self.assertIn("names no speaker", self.refused([line("dialogue", None)]))
+
+
+class TheDialogueCase(unittest.TestCase):
+    def test_a_cast_speaker_gets_the_cast_voice_and_the_narrator_keeps_the_channel_voice(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = write(directory, [line("narration"), line("dialogue", "reo", "No lo sé."), line("narration")])
+            result = guion(path, "pasado-oscuro", "--cast", "reo=lucia_grave")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        out = yaml.safe_load(result.stdout)
+        self.assertEqual([item["voice"] for item in out["lines"]], ["lucia-grave"] * 3)
+        self.assertEqual(out["lines"][1]["text"], "No lo sé.")
+
+
+class TheSlugTableCase(unittest.TestCase):
+    def test_every_slug_is_for_a_catalog_voice(self) -> None:
+        slugs = yaml.safe_load((ROOT / "workers" / "voice-slugs.yaml").read_text(encoding="utf-8"))
+        for name in slugs:
+            self.assertTrue((ROOT / "catalogs" / "voices" / f"{name}.yaml").is_file(), name)
+
+
+if __name__ == "__main__":
+    unittest.main()

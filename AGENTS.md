@@ -70,6 +70,11 @@ It reads the flow YAML, validates the graph against `flows/contract.yaml`
 executes nothing — the door above is still the only way a craft is read, and
 §7 still holds: it never calls a model, never decides.
 
+The segmenter's lines become the voice socket's script the same way, through code
+and not a craft: `python3 tools/guion.py <segmented.yaml> <channel> [--cast
+<speaker>=<voice>]` (narration from the profile, dialogue only from an explicit
+cast, a voice with no declared slug refused).
+
 ## 3. Rules travel, prompts stay
 
 A catalog field is either a RULE or a PROMPT, and the difference is kind, not

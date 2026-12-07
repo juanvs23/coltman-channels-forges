@@ -2,6 +2,21 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · role to voice: the segmenter's lines reach the voice socket
+
+`tools/guion.py` turns the segmenter's roles into the script the voice tool
+reads. Narration takes the channel's `narrator.voice` through the adapter table
+`workers/voice-slugs.yaml`; dialogue needs an explicit `--cast`, because the
+writer declares a character's voice as free text and nothing in the data can
+choose it; a voice with no declared slug, a missing silence, an empty text or an
+unknown role is refused and prints no script. Verified: the real chapter-2
+segmentation (166 lines) keeps every line, text and pause in order, and the voice
+tool's own parser accepted it; `tests/test_guion.py` (12 tests) fails on a wrong
+slug. Only `lucia_grave` has a slug: `alex_deep` has candidates nobody has heard
+against its descriptors, and `iris_warm` has no counterpart. Emotion and speed are
+not emitted (a delivery-to-emotion mapping is a listening decision). Nothing
+touched a GPU service. Suite: 83 tests.
+
 ## 2026-12-07 · the render decision, and the Blender MCP installed
 
 The operator decided: HyperFrames stays primary, fframes is the second option

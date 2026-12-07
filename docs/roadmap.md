@@ -87,10 +87,13 @@ marker names the shortcut; the resolution is a step here, not a wish.
   witness-of-the-scene and carrier-of-the-rumour; the reader-of-the-file needs
   another throat and it is cloned with a measured reason, not on faith.
 
-- [ ] **Close the socket joins (`SOCKET-GAPS`), in this order:** the role-to-voice
-  mapper (the segmenter emits `narration`/`dialogue`; voice-forge needs a catalog
-  slug), the profile's `adapters:` key (the swap point towards paid tools), then
-  mood-to-music parameters, listened to before trusted.
+- [x] **Role to voice** (2026-12-07): `tools/guion.py` writes the voice socket's
+  guion from the segmenter's lines; `workers/voice-slugs.yaml` is the adapter
+  table; refusals instead of guesses.
+- [ ] **Close the rest of `SOCKET-GAPS`, in this order:** the profile's
+  `adapters:` key (the swap point towards paid tools), slugs for `alex_deep` and
+  `iris_warm` once heard, then mood-to-music parameters, listened to before
+  trusted, and delivery to emotion and speed.
 - [ ] **One scene decides the renderer.** Ken Burns on a still, word-by-word
   captions in Spanish, a transition and a lower third, built in HyperFrames and in
   fframes: time, picture quality and what it costs an agent to write each.
@@ -209,13 +212,16 @@ declare a `content_ceiling`. **Target:** the other four —`lore-canon`,
 The 2026-12-07 door audit corrected these counts only: the four declarations
 and style-ceiling validation remain open.
 
-### [DEBT] SOCKET-GAPS — the sockets are documented, three joins are not built
+### [DEBT] SOCKET-GAPS — the sockets are documented, two joins are not built
 
 **What was shortcut:** the 2026-12-07 review of the four tools found three
-joins that a person does by hand. **Why justified:** the harness drives the
-tools and the core had to work first. **Target:** (1) a role-to-voice mapper:
-the segmenter emits `narration`/`dialogue`, voice-forge needs a catalog slug
-with its own spelling, and the channel's `instruct` has no field there;
+joins that a person did by hand. **Why justified:** the harness drives the
+tools and the core had to work first. **Closed 2026-12-07: (1) role to voice**
+for narration, by `tools/guion.py` and the adapter table
+`workers/voice-slugs.yaml` (dialogue needs an explicit `--cast`; voice-forge's
+own parser accepted the 166 lines of the chapter-2 segmentation). **Still open
+within it:** a slug for `alex_deep` and `iris_warm` after hearing candidates, and
+delivery to emotion and speed. **Target of the rest:**
 (2) a mood-to-parameters mapping for music (`energy`/`valence`/`tempo` to
 prompt, `bpm`, `key_scale`), unheard and still `provisional`, plus a strategy
 for pieces above the 480 s job; (3) per-line timings from the voice render, now
