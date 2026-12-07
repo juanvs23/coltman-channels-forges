@@ -14,6 +14,15 @@ endpoint or a version. If one does, it has taken a level below its own.
 | `images.md` | `coltman-images-service` —FLUX.2 klein / MOSS-Image | any image model |
 | `render.md` | `HyperFrames` —HTML to MP4, deterministic | any renderer |
 
+## Decision of 2026-12-07 (the operator)
+
+HyperFrames stays the **primary** renderer; fframes is the **second option**,
+for fast batch renders, 3D or shader sequences and audio-heavy pieces. The
+choice is per channel or per scene through the port, never a migration: nothing
+under `catalogs/` or `agents/` changes either way. 3D from Blender is an
+**operator tool** (the official Blender Lab MCP, below), not part of the
+automated flows.
+
 ## Watched, not wired
 
 Three tools were reviewed on 2026-12-07 and given **no entry**: an entry is a
@@ -53,11 +62,25 @@ promise that `probe.py` can run it, and none has been run here.
   at "timeline to MP4"; its fit would be a finishing step (cuts, mix, captions,
   loudness). Five months old and releasing almost daily: spike one pinned
   release and one headless export before wiring.
-- **Blender** (optional 3D for animation) —headless as `blender -b scene.blend
-  -P script.py`, producing frames or an MP4 that a composition or editor takes
-  as media. Pin the 5.2 LTS line; use a subprocess adapter with parametrised
-  templates and skip the interactive MCP servers (they drive a running GUI and
-  run arbitrary Python). Flags unverified against 5.3.
+- **Blender** (optional 3D for animation) —**installed 2026-12-07 as an operator
+  tool**, in two forms. (1) The official **Blender Lab MCP**
+  (`projects.blender.org/lab/blender_mcp`, v1.0.3, GPL-3.0-or-later, updated for
+  Blender 5.2): a Blender add-on plus an MCP server over stdio, joined by a local
+  TCP socket (port 9876). Installed under the IA folder of the data disk, with the
+  add-on enabled in Blender 5.2.4 LTS (it needs 5.1 or newer). Its tests: 41 of
+  41 server tests pass, and 38 of 41 against a real Blender; the 3 errors are the
+  documentation tools (API docs, manual search), a defect upstream shares with
+  its own parser test, which fails on Python 3.14 and on 3.12 alike. (2) For the
+  automated pipeline, still only the plan: a subprocess adapter, headless,
+  with parametrised templates, producing frames or an MP4 that a composition
+  takes as media. **Risk:** the MCP runs arbitrary Python as the invoking user
+  (its own weak sandbox is guidance, not isolation): work on copies of the
+  `.blend`, with a dedicated output folder. It is not registered in any harness;
+  that is the operator's step. The community server with the most stars
+  (ahujasid) was not chosen: it adds cloud 3D generators and a default
+  anonymous usage record. Blender prints an OpenColorIO error at start (its 2.5
+  colour config against the system's 2.4 library): check colour on a first
+  render.
 
 The wired renderer is alive and maintained (see `render.md`); the spike above
 is the evidence that decides whether a second one earns an entry.

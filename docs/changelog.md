@@ -2,6 +2,17 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · the render decision, and the Blender MCP installed
+
+The operator decided: HyperFrames stays primary, fframes is the second option
+(`workers/README.md`, *Decision*). The official Blender Lab MCP was installed as
+an operator tool under the IA folder of the data disk (server in a venv, add-on
+enabled in Blender 5.2.4 LTS): 41 of 41 server tests pass; against a real Blender
+38 of 41, the 3 errors being the documentation tools, which fail upstream too, on
+Python 3.14 and 3.12 and with two docutils versions. It is not registered in a
+harness (operator's step) and it runs arbitrary Python, so it works on copies.
+Documentation and tools only; no flow, catalog or craft changed.
+
 ## 2026-12-07 · fframes renders the real hook 1.6× to 7× faster than HyperFrames
 
 The first pass measured the repo's own examples and concluded "no GPU gain,
