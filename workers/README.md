@@ -27,23 +27,26 @@ promise that `probe.py` can run it, and none has been run here.
   draws on the GPU through Vulkan, which this machine has for the NVIDIA card
   as well as the Intel one. Its `inspect` and `audio analyze` are the shape of
   the checks report the port asks for.
-  **Spike, measured 2026-12-07 on this machine** (Rust and the clone both under the IA folder
-  of the data disk, v1.4.4): it builds and renders. The smallest
-  example (30 s, 1080p, silent) renders in 2.5 s; the audio example (47 s with a
-  video layer, waveform and subtitles) in 47 s —about real time, on the CPU—,
-  and its `inspect` and `audio analyze` (−24.9 LUFS, true peak −6.8 dBTP) work.
-  The GPU did not help: `--renderer gpu` gave the same time (the audio example
-  does not register Skia, so it ran on the CPU), and on the trivial scene the
-  CPU x264 encode dominates. Not comparable with HyperFrames' 3 m 20 s for five
-  minutes, which was a real composition. **Not measured:** ducking under a
-  voice-over, a real channel composition, determinism. **Costs:** a first build
-  of 4–8 minutes, Rust plus clang, nasm and the x264, x265, opus and vpx
-  development packages; the prebuilt FFmpeg it downloads expects x264 build 163
-  while Nobara ships 165, so a build with only `h264` fails to link until
-  `FFMPEG_FORCE_BUILD=1` is set and the `ffmpeg-sys-fframes` package is cleaned.
-  Its README installs the skill with `npx skills add`, which §1 forbids: read
-  it as a snapshot with provenance. Verdict: **watch**; the next evidence is a
-  voice-over with `duck_under_voice` and one real episode composition.
+  **Spike, measured 2026-12-07 on this machine** (full report and raw log in
+  `tests/e2e/fframes-hook/`): it renders the same chapter-2 hook that
+  HyperFrames rendered in 43.8 s (three stills, 45.2 s of narration, 1080p30)
+  in 6–28 s depending on the x264 preset and the machine load —1.6× to 7×
+  faster, files 2–4× larger—, byte-identically on repeat. `inspect`, `timeline`
+  and `audio analyze` work; `duck_under_voice` drops a bed exactly 12 dB under
+  the voice, but a single narration file never releases the duck in its own
+  pauses (one track per paragraph releases partially). The NVIDIA card halves
+  the CPU load without changing the wall time, and only when
+  `VK_ICD_FILENAMES` points at it. **Not measured:** motion, captions, quality
+  against HyperFrames, ducking during the voice, an agent writing the Rust.
+  **Costs:** a first build of 4–8 minutes; Rust plus clang, nasm and the x264,
+  x265, opus and vpx development packages; the prebuilt FFmpeg it downloads
+  expects x264 build 163 while Nobara ships 165, so a build with only `h264`
+  fails to link until `FFMPEG_FORCE_BUILD=1` is set and `ffmpeg-sys-fframes` is
+  cleaned. Its README installs the skill with `npx skills add`, which §1
+  forbids: read it as a snapshot with provenance. Verdict: **a viable second
+  adapter for the render port**, still unwired: what remains is a gate built
+  from `inspect` and `audio analyze`, motion and captions on a real scene, and
+  one full chapter.
 - **FableCut** (a browser video editor, MIT, `ronak-create/FableCut`) —a
   timeline held in one `project.json`, driven by MCP tools and a REST API on
   localhost; it needs Node 22+ and Chromium. It overlaps the render socket only

@@ -2,7 +2,24 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
-## 2026-12-07 · the `fframes` spike: it builds and renders here, the gain is unproven
+## 2026-12-07 · fframes renders the real hook 1.6× to 7× faster than HyperFrames
+
+The first pass measured the repo's own examples and concluded "no GPU gain,
+about real time". Both were wrong: that example encodes with `preset slower`, and
+Vulkan had picked the Intel iGPU. The second pass built the chapter-2 hook as an
+fframes composition from the same stills and narration HyperFrames rendered in
+43.8 s: 6–28 s by preset and load (two runs, the second under load average 14),
+files 2–4× larger, byte-identical on repeat, `inspect` clean. `duck_under_voice`
+drops the bed exactly 12 dB, but a single narration file never releases it in its
+own pauses; one track per paragraph releases 8.6–9.7 dB of it. The NVIDIA card
+halves CPU load without changing wall time, once forced through
+`VK_ICD_FILENAMES`. The narration measures −12.5 LUFS, above the −14 the tool's
+guide recommends. Evidence and the script that repeats it:
+`tests/e2e/fframes-hook/`. Verdict in `workers/README.md`: a viable second
+adapter, unwired; ducking during the voice, motion, captions and quality are
+unmeasured.
+
+## 2026-12-07 · the `fframes` spike, first pass (superseded by the entry above it)
 
 Rust 1.100.1 went under `/mnt/1TB/IA/rust-toolchain` and the repo under
 `/mnt/1TB/IA/fframes` (v1.4.4), after the operator installed the system
