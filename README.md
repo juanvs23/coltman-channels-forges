@@ -31,7 +31,7 @@ second door and no glob. Read `AGENTS.md` before anything else: it is the law.
 | `craft/` | the writing law: `law.md`, `montage.md`, `rubric.md`, `scenes.md`, `prose.md`, `prose-prompt.md`, `platform.md` |
 | `tools/` | `validate.py` (every NAME resolves), `brief.py` (the plan an agent can hold), `load.py` (the door), `flows.py` (a regime's graph, V1–V5), `measure.py`, `gate.sh` |
 | `docs/` | context, roadmap, changelog, and the honest record of the narration engine |
-| `workers/` | how to call the tools that exist. The tools are replaceable |
+| `workers/` | the four sockets: how to call each tool and what any replacement must answer. The tools are replaceable; HyperFrames is the primary renderer, fframes the second option |
 
 ## The six regimes
 

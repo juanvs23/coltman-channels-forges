@@ -31,7 +31,11 @@ flows/                           the declarative flow: contract vocabulary,
                                   resolved by tools/flows.py, never executed
 tools/                           validate, brief, load, measure, gate, flows,
                                   store.py
-workers/                         how each replaceable tool is called
+workers/                         the four sockets (images, voice, music, render) as
+                                  ports: how each tool is called and what any
+                                  replacement must answer; watched candidates
+tests/                           the laws as tests (unittest, never pytest) and
+                                  e2e evidence per run
 docs/                            this map, the roadmap, the changelog, archive/
                                   (retired agents, verbatim) and the honest
                                   record of the narration engine
@@ -78,11 +82,26 @@ addition of 2026-12-03, not a ported catalog.
 2. **No prose checker.** The narration engine's invariables (names, figures,
    statuses, length) are verified by the operator's eye. See roadmap debt
    `PROSE-LINT`.
-3. **`docs/contracts.md` disagrees with the crafts.** It predates
-   `craft/scenes.md` and `craft/platform.md`; the crafts are authoritative.
+3. **`docs/contracts.md` is the origin project's registry.** It predates
+   `craft/scenes.md` and `craft/platform.md`, and the 26 guards it names are not
+   in this repository; the crafts are authoritative. See roadmap debt
+   `CONTRACT-GUARDS`.
 4. **The chapter's second half is unwritten.** Chapter 1 exists (18 lines,
    798 words, ~6:27). Chapters 2–8 are briefs and beats; the 650's birth is
    briefed in `channels/pasado-oscuro/assets/guion/cap2-brief-completo.md`.
 5. **Generated tool state stays out of the repository.** `.atl/` is a
    tool-generated skill registry and is deliberately not part of this
    repository's content; it remains ignored and out of the tree.
+6. **The sockets have three joins that a person does by hand**: role to voice
+   slug, mood to music parameters, per-line timings from the voice render. See
+   roadmap debt `SOCKET-GAPS`. The profile has no `adapters:` key yet.
+7. **Renderers.** HyperFrames is primary and fframes the second option
+   (operator, 2026-12-07); fframes has no gate, motion or captions measured
+   (`tests/e2e/fframes-hook/`). The HyperFrames CLI here is 0.9.104 against 0.10.20
+   upstream.
+8. **The narration is hot**: −12.5 LUFS integrated against the −14 target, so a
+   music bed under it is inaudible in the numbers until both levels are decided.
+9. **Blender MCP** is installed (`/mnt/1TB/IA/blender-mcp`, add-on enabled in
+   Blender 5.2.4) and not registered in a harness. Its three documentation tools
+   fail upstream; Blender prints an OpenColorIO error at start, so check colour on
+   a first render.

@@ -34,14 +34,44 @@ marker names the shortcut; the resolution is a step here, not a wish.
   (`retention → segmentation → produce → montage → seo → publish`), and the
   six flows resolve V1–V5. This is a contract landing, not a measured video
   render.
-- [x] **The repository is named and publicly published.** `origin` resolves to
-  `https://github.com/juanvs23/coltman-channels-forges.git`; the operator
-  confirmed on 2026-12-07 that the remote exists and is public.
-  `origin/docs-hygiene` records the published branch at commit `096b885` when
-  this correction was prepared.
-- [ ] **Integration preparation remains separate.** Publication does not close
-  the Feature Branch Chain planning or the remaining remote steps tracked in
-  `odd/tasks/integration.md`.
+- [x] **The repository is public and `master` follows the work.** `origin` is
+  `https://github.com/juanvs23/coltman-channels-forges.git`. On 2026-12-07 the
+  operator chose a direct fast-forward merge over the five-PR chain
+  (`odd/tasks/integration.md`, *Decision*): `origin/master` moved from `26245eb`
+  to `fd4d624`. Commits after that sit on `docs-hygiene` until the operator
+  advances `master` again; the chain map stays as the record of how the 24
+  commits group.
+- [x] **The crafts exchange what they say they exchange.** Reading the stages
+  against each other found three broken handoffs: the CTA had two authors (the
+  writers and the rubric own it, the segmenter expected retention to write it,
+  and its e2e had run on a simulated retention); `upload` looked for the video in
+  the production manifest, which runs before the video exists, and for `chapters`
+  the SEO package does not have; `production` named the origin project as a
+  source. Fixed, with `tests/test_oficios.py` (every craft a valid Agent Skill,
+  referenced files exist, every craft run by a flow or explained) and
+  `TheHandoffCase`, which fails on the three defects against the old crafts.
+- [x] **The documentation stops naming the origin project.** `TheOriginResidueCase`
+  fails any live surface that names `src/network`, `network.tools`,
+  `profiles/research` or `assets/catalogs`; `docs-contracts.md` moved to
+  `docs/contracts.md` with a provenance notice (its 26 named guards are the
+  origin's; see the debt `CONTRACT-GUARDS`).
+- [x] **The four sockets are documented against the tools as they are.** Each
+  `workers/*.md` was rewritten from a read-only review: a port contract (what any
+  local or paid replacement must answer), real versions, ports and measured
+  limits, and a `**Smoke:**` where a cheap command exists. The music worker named
+  a folder and port that do not exist; the images worker quoted an undocumented
+  timing; voice records a role-to-slug gap. Open joins: `SOCKET-GAPS`.
+- [x] **Render decision: HyperFrames primary, fframes second.** The operator's
+  call after the spike in `tests/e2e/fframes-hook/`: the same hook HyperFrames
+  rendered in 43.8 s renders in 6–28 s in fframes (1.6× to 7×, files 2–4× larger,
+  byte-identical on repeat, `inspect` and `audio analyze` working); ducking drops
+  the bed exactly 12 dB but never releases inside a single narration file. Not
+  wired: no gate, motion, captions or full chapter yet.
+- [x] **Blender MCP installed as an operator tool.** The official Blender Lab MCP
+  runs under `/mnt/1TB/IA/blender-mcp` with its add-on enabled in Blender 5.2.4
+  LTS: 41 of 41 server tests, 38 of 41 against a real Blender (the 3 errors are
+  its documentation tools, an upstream defect). Not registered in any harness; it
+  runs arbitrary Python, so it works on copies.
 
 ## Next
 
@@ -55,6 +85,25 @@ marker names the shortcut; the resolution is a step here, not a wish.
 - [ ] **The narrator per posture.** Measured: the current throat serves
   witness-of-the-scene and carrier-of-the-rumour; the reader-of-the-file needs
   another throat and it is cloned with a measured reason, not on faith.
+
+- [ ] **Close the socket joins (`SOCKET-GAPS`), in this order:** the role-to-voice
+  mapper (the segmenter emits `narration`/`dialogue`; voice-forge needs a catalog
+  slug), the profile's `adapters:` key (the swap point towards paid tools), then
+  mood-to-music parameters, listened to before trusted.
+- [ ] **One scene decides the renderer.** Ken Burns on a still, word-by-word
+  captions in Spanish, a transition and a lower third, built in HyperFrames and in
+  fframes: time, picture quality and what it costs an agent to write each.
+- [ ] **A quality gate for the second renderer.** `inspect` and `audio analyze`
+  are the raw material; nothing wires them as `gate.sh` does for HyperFrames.
+- [ ] **Narration mastering.** voice-forge's narration measures −12.5 LUFS
+  integrated, 1.5 LU hotter than the −14 target; a −18 dB bed under it is
+  inaudible in the numbers. Decide the voice level and the bed level together.
+- [ ] **Pin HyperFrames.** The CLI on this machine is 0.9.104; the repository is
+  at 0.10.20. Pin one version and run `tools/gate.sh` on a golden composition
+  before moving it.
+- [ ] **Blender, when a channel needs 3D:** register the MCP (the operator's
+  step), then one scene exported to glTF or frames and taken as media by a
+  composition; for automation, the headless subprocess adapter.
 
 - [x] **The flows resolver landed; the motor has not.** `flows/` now holds
   the declarative flow — contract vocabulary, shared tail, six regime flows,
@@ -173,9 +222,22 @@ estimated. **Steps:** each is an adapter, never a catalog or a craft; the port
 contracts in `workers/*.md` say what it must answer. The profile still has no
 key that chooses an adapter (`adapters:`); that is the swap point for paid tools.
 
+### [DEBT] CONTRACT-GUARDS — `docs/contracts.md` names guards that are not here
+
+**What was shortcut:** the registry was copied from the origin project with its
+26 named guards (`tests/test_*_contract.py` and others); none exist in this
+repository, and a provenance notice opens the file. **Why justified:** the laws are
+the reference and the five suites that run here cover the door, the sockets, the
+crafts, the flows and the research. **Target:** for each law, port its guard or
+retire the law from the registry. **Steps:** (1) list the laws whose guard is
+absent; (2) port the guards of the contracts a flow depends on first (retention,
+publication, grounding); (3) delete what no longer applies, in the same commit.
+
 ## Done this session
 
-See `docs/changelog.md`. The short list: the research family completed and
-provenanced, the door opened to `research`, the prose register and engine
-written and measured, the YouTube line documented with citations, chapter 1
-written, and the first honest record of what the measurements actually showed.
+See `docs/changelog.md` (2026-12-07 entries). In short: the PR chain was
+mapped and then replaced by a direct merge; the crafts' handoffs and the
+documentation's origin residue were fixed and guarded; the four sockets were
+rewritten from their tools; fframes was measured against HyperFrames (primary
+stays HyperFrames); the Blender MCP was installed; the vault and `documentacion/`
+got their notes. Tests: 71, all passing.

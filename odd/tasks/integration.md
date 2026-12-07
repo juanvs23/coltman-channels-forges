@@ -127,6 +127,8 @@ speed with the whole history already public and CI-checked on the branch.
 ## Progress
 
 - 2026-12-07: feature created; T1 is next. The existing integration diff is large, but the new documentation work is forecast below 400 authored changed lines.
+- 2026-12-07: T1 closed in `3855f3e` (tracking matches the evidence) and the origin-residue cleanup in `59c6beb`; T2 recorded in `f137350` with the chain map and boundary verification (32, 54, 61, 61 tests OK at the four slice tips).
+- 2026-12-07 (close of day): feature complete. The operator chose a direct fast-forward over the chain; `master` was advanced to `fd4d624`, and the later commits stay on `docs-hygiene` until the operator advances `master` again.
 
 ## Next step
 
