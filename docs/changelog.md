@@ -2,6 +2,23 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-07 · `retention` ran for the first time
+
+Two blind runs of the craft on the rewritten hook, by agents that read it through the
+door and saw only the inputs it allows (`tests/e2e/retention-hook-v3/`). Both returned
+`improve` in the craft's format and agree on three things: the waiting man is opened and
+dropped, the closing contradiction is implicit, the opening is a header. The `hook`
+score came out 0.6 and 0.75 against a floor of 0.7, so a gate on it would pass or fail
+the same text by chance (the scale has no anchor). The runs caught a mistake of the
+author's: the hook opens on a date, against the channel's prologue mandate "abre en la
+escena, no en la fecha"; both can be met with the scene first and the fact in the second
+sentence. And by running it they confirmed the craft's defects that the review had only
+read: five dimensions against the rubric's eleven, no way to write "cannot be judged"
+(both wrote `null`), `addition` against `change`, additions asked for without a source,
+an additive law that cannot ask for a reorder, a hook rule retention cannot check
+(it cannot see which sentence carries which claim: the linter can), no hook floor in
+the profile. Nothing was changed in the craft yet.
+
 ## 2026-12-07 · the thirteen agents reviewed, and the hook rewritten
 
 Five independent read-only reviews, each finding with a quote and a `file:line`

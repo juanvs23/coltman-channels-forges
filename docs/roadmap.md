@@ -122,6 +122,15 @@ marker names the shortcut; the resolution is a step here, not a wish.
   does not exist; the retention loop (5 of 11 dimensions, additions-only against the
   rubric's removals); ownership of loudness, music level, captions and the pause between
   lines; the other 159 lines of the chapter still fail the linter.
+- [x] **`retention` ran for the first time, twice, blind** (2026-12-07,
+  `tests/e2e/retention-hook-v3/`): both reviews `improve`; they agree that the waiting
+  man is opened and dropped, that the closing contradiction is implicit and that the
+  opening is a header; the `hook` score straddles the 0.7 gate (0.6 and 0.75). It found
+  that the hook breaks the channel's own prologue mandate ("abre en la escena, no en la
+  fecha"), and confirmed by running it the craft's defects: 5 of 11 dimensions, no way
+  to say "cannot be judged", `addition` against `change`, no hook floor in the profile.
+  **Next:** the writer applies the converged additions with a scene-first opening, a
+  second review closes the loop, and the retention craft is fixed.
 - [ ] **The narration sounds rushed, flat and empty: four causes, four fixes**
   (`tests/e2e/pacing-diagnosis/`). (1) Pace: the voice speaks at 192–196 wpm
   against a 137 design; a time-stretch to 0.70–0.75 reaches it, to be decided by
