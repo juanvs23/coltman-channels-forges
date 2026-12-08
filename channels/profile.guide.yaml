@@ -133,6 +133,8 @@ narrator:
   instruct: >-                        # language: channel
     Calm weight. Lower and closer to the mic before each revelation. Contain the
     tension; never inform, never hurry.
+  reading_rate_wpm: 150               # [planned] the pace the script is written and timed for;
+                                      # the voice reads ~190 untouched, `tempo` brings it here
 
 # -----------------------------------------------------------------------------
 # CONTRACT 3 — RETENTION
@@ -142,10 +144,19 @@ narrator:
 #             never on a stopwatch before the video exists.
 # -----------------------------------------------------------------------------
 retention:
-  open_loops_min: 2                   # [planned] loops tracked, not forgotten
-  max_revisions: 3                    # [wired]  POLICY: how many revision
-                                      # passes this channel tolerates. Never a
-                                      # forecast of how many the script needs.
+  cta:                                # the CTA policy: `retention` reads the finished
+                                      # script and writes and places the CTAs; the
+                                      # count grows with the length of the video
+    style: "Invite the viewer to the next episode; never demand."   # [planned] language: channel
+    protected_first_s: 15             # [planned] no CTA in the first 15 seconds
+    keep_watching_every_min: 10       # [planned] at most one keep-watching CTA per
+                                      # 10 min, right after a resolution
+    gap_ms: 1200                      # [planned] silence before and after a CTA line
+    kinds: [keep_watching, subscribe, end_screen]   # [planned] add `community` only
+                                      # with a `community: {say, url}` block below
+    # community:                      # [planned] "únanse a nuestra comunidad en…":
+    #   say: "..."                    #   what the narrator says, language: channel
+    #   url: "https://..."            #   the link for the description, never spoken
 
 # -----------------------------------------------------------------------------
 # CONTRACT 5 — IMAGE
@@ -197,8 +208,6 @@ seo:
                                       # language: channel
   hashtags: ["#history", "#documentary"]   # language: channel
   max_hashtags: 3                     # [wired]
-  cta_style: "Invite the viewer to the next episode; never demand."  # [planned]
-                                      # language: channel
   brand_limits: >-                    # [planned] language: channel — narration content law
     Documented violence may be described faithfully. No gratuitous gore, no
     sadistic detail without a documented basis. The image has its own law

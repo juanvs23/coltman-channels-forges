@@ -115,9 +115,12 @@ On the material:
     "claims_each": [{"claim": "c1", "locator": "...", "tier": "primary|secondary|tertiary"}],
     "contradictions": ["..."],
     "gaps": ["..."],
-    "anchors": [{"id": "...", "character": "...", "physical_anchor": "...", "voice_anchor": "...", "embodiment": "..."}]
+    "anchors": [{"id": "...", "character": "...", "physical_anchor": "...", "voice_anchor": "...", "embodiment": "..."}],
+    "hooks": [],
+    "resolutions": [],
+    "peak": null
   },
-  "scenes": [{"id": "s1", "function": "context|closure|cta", "narration": "...", "claims": ["c1"]}],
+  "scenes": [{"id": "s1", "function": "context|closure", "narration": "...", "claims": ["c1"]}],
   "gaps": ["..."],
   "measurements": []
 }

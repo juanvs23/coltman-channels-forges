@@ -2,6 +2,27 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-08 · `retention` becomes the CTA agent; the writer declares hooks and resolutions
+
+Implemented from the operator's rules, with one research pass behind them (no controlled
+study on how many CTAs a video takes; the sources agree on asking after a resolution, never
+at the start, and personalised; Google documents end screens in the last 5 to 20 seconds).
+The writer's `planning` now declares `hooks` (at least one per chapter, the first the
+prologue's, `high`), the `resolutions` that pay them and one `peak`, never the first hook's
+(`craft/scenes.md`; checked by `narration_lint.py --plan`); `retention` is rewritten: an end
+screen, a subscribe right after the peak, keep-watching CTAs that scale with the length
+(one per `keep_watching_every_min`, a ceiling and never a quota), none in the first
+`protected_first_s` (15 s), none right before a hook or while one is open, each personalised;
+the channel profile carries the policy (`retention.cta`, `narrator.reading_rate_wpm`;
+`seo.cta_style` moved there; `open_loops_min` and `max_revisions` removed); the improve loop
+is gone from `flows/` and the rubric is the writer's own; the writers no longer write a
+`cta` scene. `narration_lint.py --ctas` checks the CTAs. A blind two-run test on chapter 2
+(`tests/e2e/cta-cap2/`) found the same three violations in both runs and an honest result:
+a 19-minute chapter takes no keep-watching CTA. It also exposed two defects of the checker
+(it counted the speaker marks as words: 3176 against 2868) and ambiguities both agents
+named, all closed. Also found, not caused by this work: `tools/validate.py` does not enforce
+the profile schema, which has drifted from both profiles on 7 keys. Suite: 123 tests.
+
 ## 2026-12-08 · the roles of the writer and of `retention`, as the operator defines them
 
 The literary **hook** —the point of highest tension, what keeps the listener— is the

@@ -2,15 +2,12 @@
 # `include: tail`. The head (research → write) lives in flows/regimes/.
 stages:
   retention:
+    # `retention` reads the finished script and writes and places the CTAs
+    # (operator's design, 2026-12-08). It judges nothing and loops back to
+    # nothing: the writer owns the hooks and answers the rubric itself.
     actor: oficio:retention
-    # The improve loop closes here, so its bound is declared here. The number
-    # is the channel's policy (docs/contracts.md §3 L3 — traceability, not
-    # authority): the flow declares that the loop is bounded, and `channel`
-    # says where the bound comes from.
-    revision_budget: channel
     transitions:
-      decision.improve: write
-      decision.pass: segmentation
+      stage.succeeded: segmentation
       stage.failed: end
   segmentation:
     actor: oficio:segmenter

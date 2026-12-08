@@ -38,8 +38,8 @@ You receive, and only receive:
 | Input | From | Contains |
 | --- | --- | --- |
 | `narration` | any writer | the complete spoken prose, in the channel's language, with its claims and gaps declared; spoken lines arrive marked `NARRADOR (VO):` / `PERSONAJE (id):`, and `id` is the character whose voice anchor the writer declared in `planning.anchors` |
-| `retention` | `agents/retention` | each CTA's **text**, its placement, and nothing else —the text is retention's, the line it lands on is yours |
-| `planning` | the writer | the declared scene order and the function each scene carries |
+| `retention` | `agents/retention` | each CTA's **text**, its placement (`ctas` in `retention.json`: the scene it follows and the silence around it), and nothing else —the text is retention's, the line it lands on is yours |
+| `planning` | the writer | the declared scene order, the function each scene carries, and its `hooks`, `resolutions` and `peak` |
 | `profile` | the channel manifest | the duration target, the voice set, the language, the register |
 | `regime` | `catalogs/research/` | what is dramatised, and therefore which silences and which voices are admitted |
 
@@ -92,9 +92,11 @@ date, a marked gap, or the CTA's placement.
 2. **Mark the beats**, then the scenes, then the silences. In that order. The
    silence is chosen after the beat, because its length is what the beat needs,
    not what fills the gap between paragraphs.
-3. **Place the CTAs where retention put them.** If a CTA's placement falls in
-   the middle of a claim, the placement is wrong and retention is asked again —
-   you do not move it yourself.
+3. **Place the CTAs where retention put them**, right after the resolution it named,
+   with its `gap_ms` of silence before the CTA line (raising the previous line's
+   pause to it) and after it. If the placement falls in the middle of a claim, or
+   right before a hook of the writer's `planning`, it is wrong and retention is
+   asked again —you do not move it yourself.
 4. **Read back with two filters**, from `craft/scenes.md` § *The hook's unit*:
    scene time or author time, and open circuit or closed circuit. A line in
    author time is cut, not repaired.
@@ -163,8 +165,9 @@ not an annotation:
   silence was used to reach a duration;
 - **two voices at most** —a second voice exists only where the writer put a
   mouth, and never opens a scene;
-- **CTA honoured** —each CTA sits where retention placed it, and a placement
-  that landed inside a claim was sent back, not moved;
+- **CTA honoured** —each CTA sits where retention placed it, with at least its
+  `gap_ms` of silence on both sides, and never right before a hook; a placement that
+  landed inside a claim or before a hook was sent back, not moved;
 - **duration reported** —achieved words, rate and shortfall are declared, and
   the shortfall was reported rather than cut around;
 - **breathing** —no sentence of the narration is over the ceiling in
@@ -173,5 +176,5 @@ not an annotation:
   because cutting inside a sentence is rewriting and adding a comma is writing;
 - **evidence kept** —the source index travels with the lines.
 
-`craft/rubric.md` governs the dimensions the retention agent scores.
+`craft/rubric.md` is the writer's own bar; the segmenter does not apply it.
 </content>

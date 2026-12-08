@@ -97,6 +97,8 @@ narrator:
     Peso grave y cercano al micrófono. Baja antes de cada revelación y deja que
     el silencio la sostenga. Declara el momento; nunca lo comentes, nunca lo
     apures.
+  reading_rate_wpm: 150               # [planned] the pace the script is written and timed for;
+                                      # the voice reads ~190 untouched, `tempo` brings it here
 
 # -----------------------------------------------------------------------------
 # CONTRACT 3 — RETENTION
@@ -106,12 +108,19 @@ narrator:
 #             never on a stopwatch before the video exists.
 # -----------------------------------------------------------------------------
 retention:
-  open_loops_min: 2                   # [planned] loops tracked, not forgotten
-  max_revisions: 2                    # [wired]  POLICY: how many revision
-                                      # passes this channel tolerates. Drama
-                                      # decays faster than reportage under
-                                      # rewriting, so this channel tolerates
-                                      # one fewer than the example.
+  cta:                                # the CTA policy: `retention` reads the finished
+                                      # script and writes and places the CTAs; the
+                                      # count grows with the length of the video
+    style: "Invita a la siguiente historia; nunca exijas."   # [planned] language: channel
+    protected_first_s: 15             # [planned] no CTA in the first 15 seconds
+    keep_watching_every_min: 10       # [planned] at most one keep-watching CTA per
+                                      # 10 min, right after a resolution
+    gap_ms: 1200                      # [planned] silence before and after a CTA line
+    kinds: [keep_watching, subscribe, end_screen]   # [planned] add `community` only
+                                      # with a `community: {say, url}` block below
+    # community:                      # [planned] "únanse a nuestra comunidad en…":
+    #   say: "..."                    #   what the narrator says, language: channel
+    #   url: "https://..."            #   the link for the description, never spoken
 
 # -----------------------------------------------------------------------------
 # CONTRACT 5 — IMAGE
@@ -167,7 +176,6 @@ seo:
   description_contrast: "El registro dice una cosa; el silencio dice otra."   # language: channel
   hashtags: ["#historia", "#drama"]   # language: channel
   max_hashtags: 2                     # [wired]
-  cta_style: "Invita a la siguiente historia; nunca exijas."   # [planned] language: channel
   # the voice's own instruments, symmetric to the frame's: the project's law
   # says narration and image are different laws for one channel, and a law with
   # only one side is half a law

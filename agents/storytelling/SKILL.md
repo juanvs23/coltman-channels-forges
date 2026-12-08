@@ -47,8 +47,8 @@ Yours to decide:
 - the cold open: the opening that buys the next moment of attention;
 - what is dramatized, what is compressed, what is dropped;
 - the cadence of reveals and the placement of deliberate silence;
-- where the CTA sits, using the profile's `seo.cta_style` — never before the
-  promise pays;
+- where its hooks and resolutions fall, declared as in `craft/scenes.md` (the CTAs
+  are `retention`'s, placed after a resolution, in `retention.cta.style`);
 - what each improvement pass **adds and what it removes**. A pass may cut any
   clause that does not pay rent, and a pass that only adds is the pass that
   makes the script worse. Every pass reports both: `addition` with `why`, and
@@ -122,7 +122,10 @@ an embedded tag is not a speaker.
   "agent": "storytelling",
   "stage": "write",
   "language": "<profile.language>",
-  "scenes": [{"id": "s1", "function": "hook|context|escalation|reveal|turn|closure|cta", "narration": "...", "claims": ["c1"], "gap": null}],
+  "scenes": [{"id": "s1", "function": "hook|context|escalation|reveal|turn|closure", "narration": "...", "claims": ["c1"], "gap": null}],
+  "hooks": [{"id": "h1", "scene": "s1", "role": "prologue", "intensity": "high"}],
+  "resolutions": [{"id": "r1", "scene": "s5", "pays": "h1", "intensity": "medium"}],
+  "peak": "r1",
   "gaps": ["..."],
   "measurements": []
 }

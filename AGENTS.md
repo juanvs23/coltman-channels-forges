@@ -50,7 +50,7 @@ for something.
 | The operator asks for | Read, through the door |
 | --- | --- |
 | the script | the regime's writer: `oficio screenwriter` (dramatic-history), `canon-writer` (lore-canon), `documentary-writer` (technical-documentation, current-affairs), `facts-writer` (curious-facts), `storytelling` (fiction-original, provisional) |
-| judging it | `oficio retention` |
+| the calls to action | `oficio retention` |
 | producing it | `oficio production` |
 | discovering it | `oficio seo` |
 | the feedback | `oficio analyst` |

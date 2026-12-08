@@ -80,9 +80,8 @@ stages:
   retention:
     actor: oficio:retention
     transitions:
-      decision.improve: write
-      decision.pass: end
-      stage.failed: end
+      stage.succeeded: end
+      stage.failed: write
 """
 
 # Structurally perfect — V1..V5 all hold — but its regime file does not

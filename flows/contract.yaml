@@ -21,16 +21,16 @@ contract:
   # declared so a flow that routes on one fails instead of inventing it.
   # [planned] = declared, no reader in this feature today; never [wired].
   outcomes:
-    wired: [stage.succeeded, stage.failed, decision.improve, decision.pass]
-    planned: [decision.accept, decision.reject, decision.custom,
-              decision.cancel, decision.archive]
+    wired: [stage.succeeded, stage.failed]
+    planned: [decision.improve, decision.pass, decision.accept, decision.reject,
+              decision.custom, decision.cancel, decision.archive]
 
   # What each stage can produce. A flow's `transitions` must cover every
   # outcome of its stages and may declare no other (V2).
   produces:
     research: [stage.succeeded, stage.failed]
     write: [stage.succeeded, stage.failed]
-    retention: [decision.improve, decision.pass, stage.failed]
+    retention: [stage.succeeded, stage.failed]
     segmentation: [stage.succeeded, stage.failed]
     seo: [stage.succeeded, stage.failed]
     produce: [stage.succeeded, stage.failed]
@@ -49,11 +49,11 @@ contract:
 
   # Loop budgets (V4). A loop's bound is declared on the stage whose
   # transition closes it: a self-retry closes on itself (docs/contracts.md
-  # §10 L12 — traceability), the improve loop closes on retention
-  # (docs/contracts.md §3 L3 — traceability).
+  # §10 L12 — traceability). The improve loop that closed on retention was
+  # removed on 2026-12-08: `retention` is the CTA agent now and loops to nothing.
   loop_budgets:
-    wired: [revision_budget]
-    planned: [max_attempts]   # accepted by V4; no flow declares a retry loop
+    wired: []
+    planned: [max_attempts, revision_budget]   # accepted by V4; no flow declares a loop
     values:
       max_attempts: positive-integer
       revision_budget: channel    # the number is the channel's policy (§3 L3)

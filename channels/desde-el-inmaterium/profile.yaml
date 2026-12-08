@@ -86,16 +86,26 @@ narrator:
     Peso grave y cercano al micrófono. El tiempo se declara, no se comenta.
     Baja la voz antes de cada revelación y deja que el silencio la sostenga;
     nunca informes como un boletín, nunca apures una tragedia.
+  reading_rate_wpm: 150               # [planned] the pace the script is written and timed for;
+                                      # the voice reads ~190 untouched, `tempo` brings it here
 
 # -----------------------------------------------------------------------------
 # CONTRACT 3 — RETENTION
 # -----------------------------------------------------------------------------
 retention:
-  open_loops_min: 2                   # [planned] loops tracked, not forgotten
-  max_revisions: 2                    # [wired]  POLICY: how many revision passes
-                                      # this channel tolerates. Drama decays
-                                      # under rewriting, so the policy stays
-                                      # at two, as the first channel's.
+  cta:                                # the CTA policy: `retention` reads the finished
+                                      # script and writes and places the CTAs; the
+                                      # count grows with the length of the video
+    style: "Invita a la siguiente era; nunca exijas."   # [planned] language: channel
+    protected_first_s: 15             # [planned] no CTA in the first 15 seconds
+    keep_watching_every_min: 10       # [planned] at most one keep-watching CTA per
+                                      # 10 min, right after a resolution
+    gap_ms: 1200                      # [planned] silence before and after a CTA line
+    kinds: [keep_watching, subscribe, end_screen]   # [planned] add `community` only
+                                      # with a `community: {say, url}` block below
+    # community:                      # [planned] "únanse a nuestra comunidad en…":
+    #   say: "..."                    #   what the narrator says, language: channel
+    #   url: "https://..."            #   the link for the description, never spoken
 
 # -----------------------------------------------------------------------------
 # CONTRACT 5 — IMAGE
@@ -151,7 +161,6 @@ seo:
   description_contrast: "El Codex dice lo que el Imperium quiere que creas; el Inmaterium recuerda lo que ocurrió."   # language: channel
   hashtags: ["#Warhammer40k", "#LoreEnEspañol"]   # language: channel
   max_hashtags: 2                     # [wired]
-  cta_style: "Invita a la siguiente era; nunca exijas."   # [planned] language: channel
   representation:
     scope: narration
     instruments:

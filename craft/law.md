@@ -40,7 +40,7 @@ A taste change that fails validation is reverted, not patched.
 | `image.default_style`, `styles_available` | `language` —one channel, one language |
 | `narrator.delivery` —the stop, not the voice | `structure.kind`, `structure.template` |
 | `narrative.tone`, `act_arc` prose | the content laws (`representation`, `brand_limits`) |
-| `retention.max_revisions`, `open_loops_min` | `research.profile` —rigor is not a taste |
+| `retention.cta` —how the channel invites | `research.profile` —rigor is not a taste |
 | `seo.keyword_lexicon`, `intents` | `publication.schedule` —operational, not creative |
 
 The left column is what the audience responds to. The right column is what the

@@ -80,17 +80,19 @@ class TheBriefCase(unittest.TestCase):
 
 
 class TheRubricCase(unittest.TestCase):
-    """Law: one rubric, one owner; the two readers point at the same file."""
+    """Law: one rubric, one owner, one reader: the writer. Retention is not a reader."""
 
     def test_there_is_exactly_one_rubric(self) -> None:
         copies = list(ROOT.rglob("rubric.md"))
         self.assertEqual(len(copies), 1, f"found {[str(c) for c in copies]}")
 
-    def test_both_readers_point_at_it(self) -> None:
-        for agent in ("storytelling", "retention"):
+    def test_the_writers_read_it_and_retention_does_not(self) -> None:
+        for agent in ("storytelling", "screenwriter", "canon-writer", "documentary-writer", "facts-writer"):
             text = (ROOT / "agents" / agent / "SKILL.md").read_text(encoding="utf-8")
             self.assertIn("craft/rubric.md", text, f"{agent} does not cite the one rubric")
             self.assertNotIn("references/rubric.md", text)
+        retention = (ROOT / "agents" / "retention" / "SKILL.md").read_text(encoding="utf-8")
+        self.assertNotIn("craft/rubric.md", retention, "retention writes CTAs; it does not score against the rubric")
 
 
 class TheSplitCase(unittest.TestCase):

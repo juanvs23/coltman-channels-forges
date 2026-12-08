@@ -7,6 +7,7 @@ must find exactly those.
 
 from __future__ import annotations
 
+import json
 import subprocess
 import sys
 import tempfile
@@ -65,6 +66,211 @@ class TheRulesCase(unittest.TestCase):
     def test_a_chapter_with_no_lines_is_unreadable_not_clean(self) -> None:
         with self.assertRaises(ValueError):
             narration_lint.lint({"lines": []})
+
+
+GOOD_PLAN = {
+    "hooks": [{"id": "h1", "scene": "s1", "role": "prologue", "intensity": "high"},
+              {"id": "h2", "scene": "s4", "role": "chapter", "intensity": "medium"}],
+    "resolutions": [{"id": "r1", "scene": "s3", "pays": "h1", "intensity": "medium"},
+                    {"id": "r2", "scene": "s7", "pays": "h2", "intensity": "high"}],
+    "peak": "r2",
+}
+
+
+class ThePlanCase(unittest.TestCase):
+    def broken(self, **change) -> list[str]:
+        plan = {**GOOD_PLAN, **change}
+        return narration_lint.lint_plan(plan)
+
+    def test_a_good_plan_passes_and_the_whole_writer_output_is_accepted_too(self) -> None:
+        self.assertEqual(narration_lint.lint_plan(GOOD_PLAN), [])
+        self.assertEqual(narration_lint.lint_plan({"planning": GOOD_PLAN}), [])
+
+    def test_a_plan_with_no_declaration_is_refused(self) -> None:
+        self.assertEqual(narration_lint.lint_plan({"title": "x"}), ["plan: `hooks` and `resolutions` are not declared"])
+
+    def test_the_first_hook_must_be_the_prologues_high_and_in_s1(self) -> None:
+        bad = [dict(GOOD_PLAN["hooks"][0], intensity="medium"), GOOD_PLAN["hooks"][1]]
+        self.assertTrue(any("first hook must be" in f for f in self.broken(hooks=bad)))
+        bad = [dict(GOOD_PLAN["hooks"][0], scene="s2"), GOOD_PLAN["hooks"][1]]
+        self.assertTrue(any("first hook must be" in f for f in self.broken(hooks=bad)))
+
+    def test_an_unpaid_hook_and_a_resolution_that_pays_nothing_are_found(self) -> None:
+        self.assertTrue(any("never paid" in f for f in self.broken(resolutions=[GOOD_PLAN["resolutions"][0]], peak="r1")))
+        orphan = [GOOD_PLAN["resolutions"][0], dict(GOOD_PLAN["resolutions"][1], pays="h9")]
+        self.assertTrue(any("which is no hook" in f for f in self.broken(resolutions=orphan)))
+
+    def test_a_resolution_before_its_hook_does_not_pay_it(self) -> None:
+        early = [dict(GOOD_PLAN["resolutions"][0], scene="s1"), GOOD_PLAN["resolutions"][1]]
+        self.assertTrue(any("comes after" in f for f in self.broken(resolutions=early)))
+
+    def test_the_peak_is_one_declared_resolution_and_never_the_first_hooks(self) -> None:
+        self.assertTrue(any("exactly one" in f for f in self.broken(peak="r9")))
+        self.assertTrue(any("never" in f or "cannot be the first" in f for f in self.broken(peak="r1")))
+
+    def test_an_intensity_outside_high_medium_low_is_found(self) -> None:
+        bad = [GOOD_PLAN["hooks"][0], dict(GOOD_PLAN["hooks"][1], intensity="loud")]
+        self.assertTrue(any("not high, medium or low" in f for f in self.broken(hooks=bad)))
+
+    def test_a_writer_that_owes_no_hook_declares_none_and_passes(self) -> None:
+        self.assertEqual(narration_lint.lint_plan({"hooks": [], "resolutions": [], "peak": None}), [])
+
+    def test_the_command_reads_a_plan_file(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            plan = Path(directory) / "plan.json"
+            plan.write_text(json.dumps(dict(GOOD_PLAN, peak="r1")), encoding="utf-8")
+            result = subprocess.run([sys.executable, str(ROOT / "tools" / "narration_lint.py"), str(REAL), "--plan", str(plan)],
+                                    capture_output=True, text=True)
+        self.assertIn("plan: the peak cannot be the first hook's resolution", result.stdout)
+
+
+POLICY = {"protected_first_s": 15, "keep_watching_every_min": 10, "gap_ms": 1200,
+          "kinds": ["keep_watching", "subscribe", "end_screen"]}
+RATE = 150
+
+
+def make_script(first_scene_words: int = 300) -> dict:
+    functions = ["hook", "context", "reveal", "context", "hook", "escalation", "turn", "reveal", "closure"]
+    scenes = []
+    for number, function in enumerate(functions, 1):
+        count = first_scene_words if number == 1 else 300
+        scenes.append({"id": f"s{number}", "function": function, "narration": " ".join(["palabra"] * count)})
+    return {"scenes": scenes}
+
+
+CTA_PLAN = {
+    "hooks": [{"id": "h1", "scene": "s1", "role": "prologue", "intensity": "high"},
+              {"id": "h2", "scene": "s5", "role": "chapter", "intensity": "medium"}],
+    "resolutions": [{"id": "r1", "scene": "s3", "pays": "h1", "intensity": "medium"},
+                    {"id": "r2", "scene": "s8", "pays": "h2", "intensity": "high"}],
+    "peak": "r2",
+}
+
+
+def cta(cid: str, kind: str, scene: str, resolution: str | None = None, **extra) -> dict:
+    item = {"id": cid, "kind": kind, "after_scene": scene, "gap_ms": 1200, "text": "Sigue viendo.", "personalised_to": "h2"}
+    if resolution:
+        item["after_resolution"] = resolution
+    item.update(extra)
+    return item
+
+
+def good_ctas() -> dict:
+    return {"ctas": [cta("c1", "keep_watching", "s3", "r1", personalised_to="h2"),
+                     cta("c2", "subscribe", "s8", "r2"),
+                     cta("c3", "end_screen", "end")]}
+
+
+class TheCtaCase(unittest.TestCase):
+    def check(self, ctas: dict, script: dict | None = None, policy: dict | None = None) -> list[str]:
+        return narration_lint.lint_ctas(ctas, CTA_PLAN, script or make_script(), policy or POLICY, RATE)
+
+    def test_good_ctas_pass(self) -> None:
+        self.assertEqual(self.check(good_ctas()), [])
+
+    def test_no_ctas_is_refused(self) -> None:
+        self.assertEqual(self.check({"ctas": []}), ["ctas: `retention` wrote none"])
+
+    def test_there_is_exactly_one_end_screen_and_it_is_last(self) -> None:
+        ctas = good_ctas(); del ctas["ctas"][-1]
+        self.assertTrue(any("end_screen" in f for f in self.check(ctas)))
+
+    def test_the_subscribe_follows_the_peak_resolution(self) -> None:
+        ctas = good_ctas(); ctas["ctas"][1] = cta("c2", "subscribe", "s3", "r1")
+        self.assertTrue(any("peak resolution" in f for f in self.check(ctas)))
+
+    def test_a_keep_watching_right_before_a_hook_is_found(self) -> None:
+        ctas = good_ctas()
+        plan = dict(CTA_PLAN, resolutions=[dict(CTA_PLAN["resolutions"][0], scene="s4"), CTA_PLAN["resolutions"][1]])
+        ctas["ctas"][0] = cta("c1", "keep_watching", "s4", "r1", personalised_to="h2")
+        found = narration_lint.lint_ctas(ctas, plan, make_script(), POLICY, RATE)
+        self.assertTrue(any("right before a hook" in f for f in found))
+
+    def test_a_cta_not_after_a_resolution_is_found(self) -> None:
+        ctas = good_ctas(); ctas["ctas"][0] = cta("c1", "keep_watching", "s2", "r1", personalised_to="h2")
+        self.assertTrue(any("right after a declared resolution" in f for f in self.check(ctas)))
+
+    def test_a_cta_inside_the_protected_first_seconds_is_found(self) -> None:
+        # s1 is 30 words = 12 s at 150 wpm: a CTA after it falls inside the first 15 s
+        plan = dict(CTA_PLAN, resolutions=[dict(CTA_PLAN["resolutions"][0], scene="s1"), CTA_PLAN["resolutions"][1]])
+        ctas = good_ctas(); ctas["ctas"][0] = cta("c1", "keep_watching", "s1", "r1", personalised_to="h2")
+        found = narration_lint.lint_ctas(ctas, plan, make_script(first_scene_words=30), POLICY, RATE)
+        self.assertTrue(any("protected first 15 s" in f for f in found))
+
+    def test_the_count_grows_with_the_length_and_is_capped_by_it(self) -> None:
+        # 9 scenes of 300 words at 150 wpm = 18 min: one keep-watching per 10 min = at most 1
+        ctas = good_ctas()
+        ctas["ctas"].insert(1, cta("c1b", "keep_watching", "s8", "r2", personalised_to="h2"))
+        self.assertTrue(any("keep-watching CTAs for a 18.0 min video" in f for f in self.check(ctas)))
+        longer = {"scenes": make_script()["scenes"] * 1}
+        for scene in longer["scenes"]:
+            scene["narration"] = " ".join(["palabra"] * 600)   # 36 min
+        self.assertEqual([f for f in narration_lint.lint_ctas(ctas, CTA_PLAN, longer, POLICY, RATE) if "keep-watching CTAs for" in f], [])
+
+    def test_two_ctas_closer_than_the_spacing_are_found(self) -> None:
+        plan = dict(CTA_PLAN, resolutions=[dict(CTA_PLAN["resolutions"][0], scene="s7"), CTA_PLAN["resolutions"][1]])
+        ctas = good_ctas(); ctas["ctas"][0] = cta("c1", "keep_watching", "s7", "r1", personalised_to="h2")
+        found = narration_lint.lint_ctas(ctas, plan, make_script(), POLICY, RATE)
+        self.assertTrue(any("apart" in f for f in found))
+
+    def test_a_kind_the_channel_does_not_allow_and_a_community_with_none_are_found(self) -> None:
+        ctas = good_ctas(); ctas["ctas"].insert(1, cta("c1c", "community", "s3", "r1", personalised_to="h2"))
+        found = self.check(ctas)
+        self.assertTrue(any("does not allow" in f for f in found))
+        policy = dict(POLICY, kinds=POLICY["kinds"] + ["community"])
+        self.assertTrue(any("declares no community" in f for f in self.check(ctas, policy=policy)))
+
+    def test_a_keep_watching_leans_on_the_next_hook_and_the_subscribe_on_the_hook_the_peak_pays(self) -> None:
+        ctas = good_ctas(); ctas["ctas"][0]["personalised_to"] = "h1"
+        self.assertTrue(any("next hook after it (h2)" in f for f in self.check(ctas)))
+        ctas = good_ctas(); ctas["ctas"][1]["personalised_to"] = "h1"
+        self.assertTrue(any("hook the peak pays" in f for f in self.check(ctas)))
+
+    def test_a_cta_that_falls_while_a_hook_is_open_is_found(self) -> None:
+        # the real chapter 2: r1 and hook h2 share scene s3, so after s3 h2 is still unpaid
+        plan = dict(CTA_PLAN, hooks=[CTA_PLAN["hooks"][0], dict(CTA_PLAN["hooks"][1], scene="s3")])
+        ctas = good_ctas(); ctas["ctas"][0] = cta("c1", "keep_watching", "s3", "r1", personalised_to="h2")
+        found = narration_lint.lint_ctas(ctas, plan, make_script(), POLICY, RATE)
+        self.assertTrue(any("is still open" in f for f in found))
+
+    def test_a_cta_pushes_the_later_ones_back_by_its_own_words_and_silences(self) -> None:
+        ctas = good_ctas()
+        ctas["ctas"][0]["text"] = " ".join(["palabra"] * 150)   # 60 s of speech
+        # c1 falls at 360 s; c2 at 960 s alone, pushed to 960 + 60 + 2.4 = 1022.4 s: 662.4 s apart.
+        # Without the push they would be 600 s apart and 11 minutes (660 s) would refuse them.
+        eleven = narration_lint.lint_ctas(ctas, CTA_PLAN, make_script(), dict(POLICY, keep_watching_every_min=11), RATE)
+        self.assertFalse(any("apart" in f for f in eleven))
+        twelve = narration_lint.lint_ctas(ctas, CTA_PLAN, make_script(), dict(POLICY, keep_watching_every_min=12), RATE)
+        self.assertTrue(any("apart" in f for f in twelve))
+
+    def test_a_cta_that_names_no_hook_has_no_text_or_too_little_silence_is_found(self) -> None:
+        ctas = good_ctas(); ctas["ctas"][0] = cta("c1", "keep_watching", "s3", "r1", personalised_to="h9", text="", gap_ms=100)
+        found = self.check(ctas)
+        for expected in ("must lean on the next hook", "no text", "less than the channel's 1200 ms"):
+            self.assertTrue(any(expected in f for f in found), expected)
+
+    def test_the_real_channels_policy_loads_and_the_command_demands_its_inputs(self) -> None:
+        result = subprocess.run([sys.executable, str(ROOT / "tools" / "narration_lint.py"), str(REAL), "--ctas", "x.json"],
+                                capture_output=True, text=True)
+        self.assertEqual(result.returncode, 2)
+        self.assertIn("--ctas needs --plan, --script and --channel", result.stderr)
+        for channel in ("pasado-oscuro", "desde-el-inmaterium"):
+            profile = yaml.safe_load((ROOT / "channels" / channel / "profile.yaml").read_text(encoding="utf-8"))
+            cta_policy = profile["retention"]["cta"]
+            self.assertEqual(cta_policy["protected_first_s"], 15)
+            self.assertIn("subscribe", cta_policy["kinds"])
+            self.assertEqual(profile["narrator"]["reading_rate_wpm"], 150)
+
+
+class TheSpokenWordsCase(unittest.TestCase):
+    def test_a_speaker_mark_is_not_a_spoken_word(self) -> None:
+        text = "NARRADOR (VO): Uno dos tres.\nNARRADOR (VO): Cuatro cinco.\nPERSONAJE (reo): Seis."
+        self.assertEqual(narration_lint.spoken_words(text), 6)
+        self.assertEqual(narration_lint.spoken_words("Sin marcas aqui."), 3)
+
+    def test_the_cap2_script_is_2868_spoken_words_not_3176(self) -> None:
+        script = json.loads((ROOT / "tests" / "e2e" / "cta-cap2" / "evidence" / "script.json").read_text(encoding="utf-8"))
+        self.assertEqual(sum(narration_lint.spoken_words(s["narration"]) for s in script["scenes"]), 2868)
 
 
 class TheFlagsCase(unittest.TestCase):

@@ -92,7 +92,7 @@ It may not end on what the queue means.
 | `reveal` | the payment of a debt named in an earlier scene | a payment with no prior debt; an explanation of what the listener already inferred | Which earlier scene opened this debt? |
 | `turn` | a change in what the story means | a restatement of the same meaning in stronger words | If this scene were cut, would the story still mean the same thing? |
 | `closure` | the last debt paid, and the residue the episode leaves | a new question; a summary of what was already said | Every thread closed or declared, the narration concluded, the premise may stand open |
-| `cta` | the invitation, after the payoff | anything before the payoff; a promise the episode did not keep | Has the promise already paid? |
+| `cta` | *not the writer's*: the invitation, written and placed by `retention` right after a resolution | a CTA written into the narration by the writer; anything before the payoff; a promise the episode did not keep | Has the promise already paid, and is the next scene not a hook? |
 
 ## The premise, not the question
 
@@ -115,6 +115,30 @@ What is never legitimate is a loose thread.
 - **The closing test.** After `closure`, name every thread the episode opened.
   Each one is closed or deliberately declared. Anything else is a defect, and
   the comments will find it within the hour.
+
+## Hooks and resolutions: what the writer declares
+
+The literary **hook** —a point of high tension that keeps the listener— is the writer's
+to create and to measure. It recurs: **at least one per chapter** (a chapter is a block
+of the brief), with an intensity that depends on the moment. The **first** is the
+prologue's: `high`, scene `s1`, and it carries the first 30 seconds.
+
+Every hook is paid by a **resolution**. The writer declares both in `planning`, because
+`retention` reads them to place the CTAs (after a resolution, never right before a
+hook, the subscribe after the peak) and for nothing else:
+
+```json
+"hooks": [{"id": "h1", "scene": "s1", "role": "prologue", "intensity": "high"}],
+"resolutions": [{"id": "r1", "scene": "s5", "pays": "h1", "intensity": "medium"}],
+"peak": "r3"
+```
+
+`intensity` is `high`, `medium` or `low`. `peak` is the resolution the writer judges the
+most important of the episode, the most intense: exactly one, and **never the first
+hook's** (`pays: h1`). A writer that owes no hook (`documentary-writer`,
+`facts-writer`, `canon-writer`) declares `"hooks": []`, and as resolutions the scenes
+where a question the brief itself poses is answered, if there are any. Checked by
+`tools/narration_lint.py --plan`.
 
 ## The hook, specifically
 

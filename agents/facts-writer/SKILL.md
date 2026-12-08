@@ -66,8 +66,8 @@ Yours to decide:
   what it produces, never an adjective added to it.
 
 Every extra fact is a candidate for a later episode, not for this one. Of the
-seven scene functions in `craft/scenes.md`, this narration uses `context`,
-`closure` and `cta`: it owes no `hook`, `escalation`, `reveal` or `turn`,
+seven scene functions in `craft/scenes.md`, this narration uses `context`
+and `closure`: it owes no `hook`, `escalation`, `reveal` or `turn`,
 because a verifiable artefact is not an enigma, and a manufactured question in
 front of it is dramatisation wearing a curiosity's coat.
 
@@ -105,9 +105,12 @@ On the material:
     "estimated_duration": "X min — Y narration words at Z wpm",
     "artefact": "...",
     "claims_each": [{"claim": "c1", "locator": "..."}],
-    "gaps": ["..."]
+    "gaps": ["..."],
+    "hooks": [],
+    "resolutions": [],
+    "peak": null
   },
-  "scenes": [{"id": "s1", "function": "context|closure|cta", "narration": "...", "claims": ["c1"]}],
+  "scenes": [{"id": "s1", "function": "context|closure", "narration": "...", "claims": ["c1"]}],
   "gaps": ["..."],
   "measurements": []
 }

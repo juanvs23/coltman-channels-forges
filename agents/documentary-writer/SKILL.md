@@ -71,10 +71,11 @@ Yours to decide:
   not this episode's fact;
 - the **documentary register** —a voice that reports, explains and closes, and
   never performs;
-- where the **cta** sits —the one place the channel's bounds may be addressed.
+- where the narration **closes** —the one place the channel's bounds may be
+  addressed; the CTA is `retention`'s, not the writer's.
 
 Of the seven scene functions in `craft/scenes.md`, this narration uses
-`context`, `closure` and `cta`. It owes no `hook`, `escalation`, `reveal` or
+`context` and `closure`. It owes no `hook`, `escalation`, `reveal` or
 `turn`, because there is no enigma to seed: a documented behaviour is not a
 mystery, and a fabricated question in front of it is dramatisation wearing a
 technical coat.
@@ -113,9 +114,12 @@ On the material:
     "estimated_duration": "X min — Y narration words at Z wpm",
     "subject": "...",
     "claims_each": [{"claim": "c1", "version": "...", "locator": "..."}],
-    "gaps": ["..."]
+    "gaps": ["..."],
+    "hooks": [],
+    "resolutions": [],
+    "peak": null
   },
-  "scenes": [{"id": "s1", "function": "context|closure|cta", "narration": "...", "claims": ["c1"]}],
+  "scenes": [{"id": "s1", "function": "context|closure", "narration": "...", "claims": ["c1"]}],
   "gaps": ["..."],
   "measurements": []
 }

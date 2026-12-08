@@ -248,13 +248,16 @@ does not carry.
     "marked_consequences": ["... quoted from the brief; or none"],
     "planned_speculations": [{"hypothesis": "...", "who": "...", "device": "...", "non_validation": "..."}],
     "planned_intrigues": [{"scene": "s1", "question": "...", "connects_to": "..."}],
+    "hooks": [{"id": "h1", "scene": "s1", "role": "prologue", "intensity": "high"}],
+    "resolutions": [{"id": "r1", "scene": "s5", "pays": "h1", "intensity": "medium"}],
+    "peak": "r1",
     "planned_interiorities": [{"scene": "s1", "what": "...", "device": "..."}],
     "invented_dialogues": [{"scene": "s1", "which": "...", "marking": "..."}],
     "paths": [{"premise": "...", "opens_on": "...", "closure": "..."}],
     "anchors": [{"id": "...", "character": "...", "physical_anchor": "...", "voice_anchor": "...", "embodiment": "..."}],
     "techniques": ["... two or three from the influence repertoire"]
   },
-  "scenes": [{"id": "s1", "function": "hook|context|escalation|reveal|turn|closure|cta", "narration": "...", "claims": ["c1"], "gap": null}],
+  "scenes": [{"id": "s1", "function": "hook|context|escalation|reveal|turn|closure", "narration": "...", "claims": ["c1"], "gap": null}],
   "visual_sheets": {
     "style": "...",
     "characters": [{"name": "...", "fields": {}}],
@@ -297,6 +300,10 @@ sentence about a speaker.
 Before delivering, run the checks. Each one is answered yes or it is a rewrite,
 not an annotation:
 
+- **hooks and resolutions declared** —`planning` lists the hooks (at least one per
+  chapter, the first `high` in `s1`), the resolution that pays each, and one `peak`
+  that is not the first hook's (`craft/scenes.md`); the writer leaves the CTAs to
+  `retention`;
 - **traceability** —every fact narrated as true is pointed to in the brief;
 - **the hook carries a fact** —scene `s1` (function `hook`) lists at least one
   claim id in `claims`, and says it in its first two sentences; a hook made only

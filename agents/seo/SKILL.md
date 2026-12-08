@@ -32,7 +32,7 @@ You refuse to be:
 
 | Input | From | Contains |
 | --- | --- | --- |
-| `profile` | the channel manifest | intents, keyword lexicon, title patterns, hashtag limits, CTA style, brand limits, `publication` |
+| `profile` | the channel manifest | intents, keyword lexicon, title patterns, hashtag limits, brand limits, `publication` |
 | `brief` | the operator | the topic, its content flags |
 | `script` | the write stage | finished narration and scene functions —present only in `seo_package`, never in `topic_options` |
 
