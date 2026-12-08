@@ -1,43 +1,134 @@
-# What a narrator does with silence: the norms behind `gap_ms`
+# What a narrator does: articulation, spacing, and why `tempo` is not narration
 
-Research report, 2026-12-08. It grounds one number — the silence around a CTA —
-in what is published about voice-over and spoken delivery. Sources are ranked
-**official > secondary > rumor**, and every claim below carries its tier.
+Research report, 2026-12-08. It grounds how this system should shape the pace of a
+voice-over, and what to build in channel-studio and voice-forge. Sources are ranked
+**official > secondary > rumor** and every claim carries its tier and what was
+actually read.
 
-## Sources
+## 1. The model the operator set, and what the evidence did to it
 
-| Tier | Source | What it gives |
+Three axes, not one:
+
+| Axis | What it is | Use in narration |
 | --- | --- | --- |
-| Official | EC1583 "Aplicación de técnicas de locución en medios masivos y digitales" (CONOCER, Mexico), elements E4898 institutional, commercial, scientific, narrative/documentary | What a competent locutor does: diaphragmatic support, inhale through the nose and exhale through the mouth, "ritmo de locución claro y comprensible", intention matched to the script, no hesitations. Rhythm is only named: slow, medium, fast. **No numeric pace or pause.** |
-| Official | RAE (rae.es) | Not reachable (403). Not used. |
-| Secondary | Bailly & Gouvernayre 2012, peer-reviewed, one French audiobook reader | Pause means: sentence-internal 366 ± 159 ms, sentence-initial 692 ± 172 ms, sentence-final 874 ± 293 ms, end of paragraph 1426 ± 425 ms. Breath mean 355 ± 145 ms, present in 69.7 % of mid/long pauses. Shortest pause carrying an inhalation: 250 ms. Rate 5.67 syllables/s. |
-| Secondary | Rodero, pilot study on radio news | Listeners prefer a moderate, *varied* pace; slow reading and abuse of pauses are disliked; pauses should be strategic. |
-| Rumor | Vendor and blog pace tables (130–160 wpm for narration, etc.) | Consistent with each other, none carries method or data. Used only as a sanity check on the channel's `reading_rate_wpm: 150`. |
+| **Articulation** | How the sounds are pronounced: clear diction vs rushed | Played with |
+| **Spacing** | Silence between phrases and sense groups | Played with |
+| **Tempo / speed** | The whole signal slowed or sped, like a record | Not for narration. A theatrical effect only (a character losing strength, a robot out of energy) |
 
-## What the evidence says
+Modes follow from the axes:
 
-1. **A paragraph-closing pause lasts about 1.0–1.9 s** in a real reader (secondary,
-   n = one speaker). A CTA is a change of register, so it is a paragraph boundary
-   in the ear: the floor is the mean minus one standard deviation, about 1000 ms.
-2. **A long breath is the pause that carries an inhalation.** Breath itself
-   averages ~355 ms; "one or two long breaths" is therefore about 1.0–2.8 s of
-   silence (secondary, derived: 2 × 1426 ≈ 2850 ms).
-3. **Silence is a tool, not a texture.** Rodero: abuse of pauses and slow pace
-   are penalised. So the range needs a ceiling, and a CTA must not be wrapped in
-   more silence than a narrator would take (secondary, pilot study).
-4. **The standard is qualitative.** EC1583 demands clarity, intention and
-   breath support but fixes no number. Any number we set is a channel decision
-   and an ear test, not a norm (official, by absence).
+- **Paused** (a report, a speaker who wants to be understood): slow, clear articulation
+  plus generous spacing.
+- **Normal:** natural articulation, medium spacing.
+- **Frenetic** (the scene takes over): fast articulation, little spacing, and it may be
+  cut dead to leave the listener in suspense. A deliberate technique of oratory and
+  theatre, a mode of a scene, not a defect.
 
-## Limits of this evidence
+Each claim against the evidence:
 
-One reader, one language (French), audiobook rather than documentary
-voice-over; Rodero is a pilot. The range is a *defensible bracket*, not a law.
-The operator's ear decides the default inside it.
+| Claim | Verdict | Evidence |
+| --- | --- | --- |
+| Articulation and spacing are separate axes | **Confirmed** | Phonetics separates *articulation rate* (pauses removed) from *speaking rate* (pauses included). Goldman-Eisler (1956): speaking rate correlated with the proportion of pause time (r = -.94) and not with articulation rate (r = -.17, n.s.). Grosjean and Deschamps: French is faster than English mainly through fewer pauses, not faster articulation. Secondary, peer-reviewed, read through summaries |
+| Clear, report-style speech is slow and spaced | **Confirmed with a nuance** | Clear speech is slower *and* has reduced articulation rate, longer segments, longer and more frequent pauses (Smiljanic and Bradlow 2009, review). Clear speech at a normal rate gains less intelligibility than at a slow rate (Krause and Braida 2004): both axes contribute. Secondary, through citing papers |
+| Frenetic narration is a technique; emotion speeds it; it can cut dead | **Confirmed in rhetoric, qualified empirically** | The cut is *aposiopesis*, a figure of silence: breaking off mid-sentence from strong feeling, distinct from ending early (Quintilian, Institutio Oratoria 9.2.54; primary classical source). Juslin and Laukka (2003) meta-analysis links anger, fear and happiness to fast speech and sadness to slow, but later work finds the link inconsistent and much of the data is acted. Secondary, through summaries, not the full paper |
+| Silence leaves the listener on edge | **Qualified downward** | A hesitation directly before a word improves its recall, but briefly, and did not replicate in lectures (Elmers, ICPhS 2023). No study found on narrative suspense. Secondary |
+| `tempo` is not for narration | **Confirmed** | Time-stretching introduces phasiness and smears transients (Laroche and Dolson 1997; Roberts and Paliwal, TSM subjective-quality dataset). A human who speaks slower changes mostly the pauses; a stretch scales articulation uniformly, which no speaker does (an inference from Goldman-Eisler, not a tested result). Secondary. **Operator listening test, 2026-12-08:** the rubberband and atempo renders at 0.82 sounded robotic, raw and mastered renders without tempo were the best |
+| `tempo` for theatre | **Not refuted, not proved** | No evidence either way; a style decision |
 
-## Decision
+## 2. A named scale for the pace
 
-`retention.cta.gap_ms`: schema range **1000–2800** (was 0–5000), default stays
-**1200** — inside the bracket, one breath. A longer, two-breath CTA is a channel
-choice up to 2800. The retention agent treats the silence as a narrator's
-breath, not a gap to be minimised or padded.
+Wainschenker, Doorn and Castro (MAVEBA 2001; secondary, peer-reviewed, read in full):
+40 Rioplatense texts, 31 listeners assigning one of five labels, measured in allophones
+per second **with pauses included**, converted at 5.1 allophones per word.
+
+| Label | Mean (words/min) | Upper limit (words/min) |
+| --- | --- | --- |
+| very slow | 39 | 62 |
+| slow | 100 | 126 |
+| normal | 152 | 179 |
+| fast | 208 | 241 |
+| very fast | 287 | - |
+
+Also cited there: Navarro Tomas, Castilian, normal about 205 words/min; Loprete,
+Rioplatense, 120-150. Limits: one study, one variety, a global rate (the paper warns
+that pauses distort it, mostly in slow speech), and it says how paces are *named*, not
+which is *best* for narrating. Rodero (pilot, radio news; secondary) prefers a moderate,
+varied pace and dislikes abuse of pauses. Blog and vendor figures (130-160 words/min,
+ACX about 155 for English audiobooks) agree with each other and carry no method: rumor,
+used only as a sanity check on `narrator.reading_rate_wpm: 150`.
+
+## 3. What the engine does (measured here, not from literature)
+
+- It articulates at about **193 words/min** whatever it is asked. With the pauses of 14
+  real lines the global rate is **178**, at the edge of normal and fast. The operator's
+  complaint "it sounds rushed" matches.
+- Any punctuation mark gives a pause of 0.2-0.45 s. Repeating marks (`;;;`, `,,,`, `...`)
+  adds nothing; marks separated by spaces add a little (five spaced commas: +1.2 s over
+  one sign). A line with no sign still gets its own breathing pauses. Punctuation is a
+  weak lever for pauses above 0.4 s.
+- `pause_after_ms` between lines is exact, and now each line can be its own file
+  (`render --fragments`, voice-forge `4af67f2`), so the silence between them is a decision
+  of the montage.
+- `speed` barely moves the pace, an emotion hint lowers it by about 6 %, a text with no
+  punctuation runs about 10 % faster. **Articulation is the axis we control worst.**
+
+To reach a normal global rate (150) with the engine's fixed articulation, silence must be
+about 22 % of the piece (it is 8 % in the 14-line sample). Put only between lines that is
+~2.2 s each, too long, so it has to be spread over sense groups, not only sentences.
+
+## 4. The silence around a CTA
+
+The channel's CTA silence (`retention.cta.gap_ms`) was bracketed from Bailly and
+Gouvernayre (2012; secondary, one French audiobook reader: end-of-sentence pause 874 ms,
+end-of-paragraph 1426 ms, breath about 355 ms) and EC1583 (CONOCER; official, fixes no
+number). The operator's ear: 2.4 s is too much, **0.9-1.5 s** is best. With the montage
+placing the silence, `gap_ms` becomes the exact silence between two fragments, and the
+operator's range applies directly. Open question: whether 0.9-1.5 s is the total heard or
+what is added (each fragment carries a natural tail of about 0.3 s that the montage can
+trim).
+
+## 5. How to implement it
+
+**voice-forge (own project; additive, nothing existing breaks):**
+
+1. Done: `render --fragments` (one wav per line plus `manifest.json`).
+2. `--trim`: cut each fragment's leading and trailing silence at a threshold and record
+   it in the manifest, so the spacing the montage adds is exact.
+3. `join <manifest> --out`: assemble the fragments with a gap per line (the script's
+   `pause_after_ms` or an override), short crossfades (5-20 ms) and mastering of the
+   whole, reusing the existing `AudioAssembler`. Mastering per fragment would make levels
+   jump.
+4. The manifest also reports each line's words and articulation rate in words/min, so a
+   delivery can be checked against the scale above.
+5. `tempo` stays, documented as a theatrical effect; the help text says narration does
+   not use it.
+6. Experiment before any promise: whether a per-line instruction ("calm and clear",
+   "urgent") or another voice moves articulation. Today nothing does it well.
+
+**channel-studio:**
+
+1. `catalogs/deliveries` already has `pace: [slow, measured, brisk]` and says its
+   calibration is open (`validated_against: null`). Calibrate the tokens against the scale
+   above as global words/min bands in code, not in the catalog (the catalog keeps tokens,
+   never numbers): slow 62-126, measured 126-179, brisk 179-241. Add `frantic` only as a
+   per-scene override, never a channel default.
+2. The segmenter already writes `pause_after_ms` per line and decides where a beat ends.
+   Teach it the spacing policy of each pace: for a slow delivery, split at sense groups and
+   spread the silence; for a frantic scene, short lines with little spacing and a long
+   silence after the cut.
+3. A check in the style of `narration_lint.py`: given the segmented lines, the engine's
+   measured articulation and the delivery, report the global rate and refuse a script
+   whose rate falls outside its band.
+4. `tools/guion.py` stays without tempo for narration, and refuses it on the narrator's
+   voice (it may carry it for a declared theatrical line).
+5. A montage tool that reads the manifest and the `gap_ms` of the profile, joins the
+   fragments with exact silences, and returns the global timings the video needs.
+
+## 6. Not verified
+
+The original papers of Goldman-Eisler, Lane and Grosjean, and Juslin and Laukka (summaries
+only); a spoken-voice study comparing time-stretch with natural rate change; articulation
+figures per mode in Spanish (the scale is a global rate); whether a lighter stretch (0.92,
+0.95) is still audible. The operator's ear is the only judge of voice quality here: Claude
+has no audio input, and the local audio model (Qwen2.5-Omni-3B) called every sample
+"natural", so it is not a valid judge.

@@ -2,6 +2,15 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-08 · the pace has three axes: articulation, spacing, tempo
+
+`docs/locutor-norms.md` rewritten from the operator's model and the evidence for and against it
+(pauses explain speaking rate more than articulation does; clear speech slows both; a cut-off is
+the rhetorical figure aposiopesis; time-stretch is not narration, confirmed by ear: the stretched
+renders sounded robotic). A named scale for the pace in words/min (Wainschenker 2001) and a plan
+for voice-forge and for this repository. No code changed in this entry; voice-forge gained
+`render --fragments` (`4af67f2`) the same day.
+
 ## 2026-12-08 · the silence around a CTA is a narrator's breath
 
 Researched before changing (`docs/locutor-norms.md`, sources ranked official > secondary > rumor):
