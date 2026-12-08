@@ -58,7 +58,9 @@ recording as the clone reference. The harness (trim, join) was verified bit-exac
 the raw engine output, so the defect was the engine. A longer clean reference clones better
 (pitch spread between lines 7.2 st with a 3 s derived voice, 1.8 st with a 118 s one).
 Chatterbox misreads digits (7 of 9 cases), so `tools/guion.py` spells them in words first
-(`tools/spoken.py`). Not yet wired into voice-forge: it runs through `audiocpp_cli` today.
+(`tools/spoken.py`). It is wired into voice-forge (0.21): `VOICEFORGE_SPEECH_ENGINE=auto` picks it when
+its model is on disk, and `voice-forge verify-lines <manifest>` transcribes each fragment and
+reports the share of the text heard, because an engine can drop words without failing (Zonos3 did).
 
 **The voice is a name.** The catalog declares `language`, `pitch`, `timbre`.
 The channel's `instruct` is the taste. The recipe and the WAV belong to the

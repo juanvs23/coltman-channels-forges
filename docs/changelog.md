@@ -2,6 +2,16 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-08 · the voice engine is Chatterbox, checked line by line
+
+voice-forge now narrates through Chatterbox (`9ee7d97` there) and ships `verify-lines`. The choice
+was made by the operator's ear with the operator's own 118 s recording as the clone reference:
+clean, where Ming was boxy and Zonos3 had rain-like noise and clipped word endings (and dropped
+words on some seeds). The harness (trim, join) was verified bit-exact against the engine's raw
+output, so those defects belonged to the engines. 24 kHz native is accepted, joined at 48 kHz.
+`docs/locutor-norms.md` still holds the research; `workers/voice.md` no longer says the engine
+is unwired.
+
 ## 2026-12-08 · the voice receives words, not digits
 
 `tools/spoken.py` spells the numbers of a line the way a Spanish voice must say them, and
