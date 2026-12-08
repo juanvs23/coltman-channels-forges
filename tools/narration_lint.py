@@ -26,7 +26,8 @@ With `--ctas` (which needs `--plan`, `--script` and `--channel`) it checks the C
 `retention` wrote against the plan, the script and the channel's `retention.cta` policy:
 one end screen, last; one subscribe, right after the `peak` resolution; every keep-watching
 CTA right after a resolution and never before a hook; none inside the protected first
-seconds; at most one per `keep_watching_every_min` of video and none closer than that; only
+seconds; the subscribe and the end screen within 30 s when the peak is the last scene (one
+closing gesture); at most one per `keep_watching_every_min` of video and none closer than that; only
 the declared kinds; each personalised to a declared hook; each with at least the profile's
 silence. Times are estimated as words over `narrator.reading_rate_wpm`.
 
@@ -179,6 +180,10 @@ def lint_ctas(ctas_doc: dict, plan: dict, script: dict, policy: dict, rate_wpm: 
         found.append("ctas: there must be exactly one subscribe")
     elif subscribes[0].get("after_resolution") != plan.get("peak"):
         found.append("ctas: the subscribe must come right after the peak resolution")
+    if len(subscribes) == 1 and kinds.count("end_screen") == 1 and order and subscribes[0].get("after_scene") == order[-1]:
+        closing = at(ctas[-1]) - at(subscribes[0])
+        if closing > 30:
+            found.append(f"ctas: the subscribe and the end screen are one closing gesture, {closing:.0f} s apart (maximum 30)")
     keep = [c for c in ctas if c.get("kind") == "keep_watching"]
     limit = int(duration_s / 60 // policy["keep_watching_every_min"])
     if len(keep) > min(limit, len(resolutions)):

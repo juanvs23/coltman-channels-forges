@@ -142,8 +142,12 @@ marker names the shortcut; the resolution is a step here, not a wish.
   the policy (`retention.cta`, `narrator.reading_rate_wpm`); the improve loop and the
   retention rubric gates are gone (the rubric is the writer's own); `--ctas` checks the CTAs.
   Run twice blind on chapter 2 it found that a 19-minute chapter takes no keep-watching CTA.
-  **Open:** the subscribe and the end screen collide when the peak is the last scene; the
-  channel has no `community` block; a real run where the writer declares its own hooks.
+  The operator settled that the subscribe and the end screen close the video as one gesture
+  (the hat passed at the very end, then the notice of the next show, faded in the montage).
+  **Open:** a real run where the writer declares its own hooks.
+- [ ] **Create the community** (the operator's, wanted soon). It does not exist, so no profile
+  declares it and `retention` writes no community CTA; when it does, add `retention.cta.community`
+  (`say`, `url`) and `community` to `kinds` in each profile.
 - [ ] **The profile schema is not enforced and has drifted** (found 2026-12-08). `tools/validate.py`
   checks names only: a `gap_ms` of 99999 passed. Validated by hand with `jsonschema`, both real
   channels fail the schema on 7 keys that predate this work (`structure.delivery`,

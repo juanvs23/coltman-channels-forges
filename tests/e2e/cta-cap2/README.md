@@ -57,10 +57,13 @@ The notes of both agents listed the same ambiguities; each was closed in
 
 ## Open, for the operator
 
-- **The subscribe and the end screen land ~15 s apart** when the peak is the last scene, as
-  here. The craft allows it (the end screen is not subject to the spacing); whether to merge
-  them or to require the peak earlier is a design call.
-- The channel has no `community` block: `kinds` has no `community` CTA until it declares one.
+- **Settled by the operator (2026-12-08):** when the peak is the last scene, as here, the
+  subscribe and the end screen landing ~15 s apart is right, and best as **one closing
+  gesture, like street theatre that passes the hat at the very end and leaves the notice of
+  the next show**; the montage fades between them. The craft and the checker now say so (at
+  most 30 s apart).
+- **The community does not exist yet**, so it is not declared and no community CTA is written;
+  the operator wants it created soon (a task for them, not for the system).
 - Whether a keep-watching should ever appear in a video under ~25 minutes is a number: with
   `keep_watching_every_min: 10` and a peak near the end, almost never.
 

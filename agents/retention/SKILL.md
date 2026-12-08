@@ -66,6 +66,13 @@ You decide, for this video:
    the channel's `style` (an invitation, never a demand). A keep-watching CTA promises
    what comes next without revealing it; a subscribe says what the viewer gets.
 
+**The closing.** When the `peak` is the last scene, the subscribe and the end screen are
+**one gesture**, like street theatre that passes the hat at the very end and leaves the
+notice of the next show: the subscribe first (the hat), then the notice of the next
+story, no more than 30 seconds apart. The montage fades between them (production's
+transition, not yours). When the peak falls earlier, the subscribe sits at the peak and
+the end screen alone closes the video.
+
 The web-design principle holds: a call to action belongs at the end of a section that has
 delivered its value —after the resolution— and not at the pivot of the argument.
 
@@ -80,7 +87,8 @@ to the spacing.
 Each check is answered yes or it is a rewrite. They are code in
 `tools/narration_lint.py --ctas`:
 
-- **end screen** —exactly one `end_screen`, last;
+- **end screen** —exactly one `end_screen`, last; when the subscribe follows the last
+  scene, within 30 seconds of it;
 - **subscribe** —exactly one `subscribe`, after the `peak` resolution;
 - **resolution** —every keep-watching CTA is placed right after a declared resolution,
   the scene that follows it is not a hook, and no hook is open at that point;

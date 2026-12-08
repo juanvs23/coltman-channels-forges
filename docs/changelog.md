@@ -23,6 +23,13 @@ a 19-minute chapter takes no keep-watching CTA. It also exposed two defects of t
 named, all closed. Also found, not caused by this work: `tools/validate.py` does not enforce
 the profile schema, which has drifted from both profiles on 7 keys. Suite: 123 tests.
 
+*Same day, the operator's answers:* the web-design analogy was read right (the hero is the
+prologue and a "subscribe" there would be a slap); the subscribe and the end screen as one
+closing gesture, like street theatre that passes the hat at the very end and leaves the
+notice of the next show, is right: the craft and the checker now require them within 30 s
+when the peak is the last scene (125 tests); the community does not exist, so it is not
+declared, and creating it soon is the operator's task.
+
 ## 2026-12-08 · the roles of the writer and of `retention`, as the operator defines them
 
 The literary **hook** —the point of highest tension, what keeps the listener— is the

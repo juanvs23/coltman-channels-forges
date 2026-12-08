@@ -213,6 +213,17 @@ class TheCtaCase(unittest.TestCase):
         found = narration_lint.lint_ctas(ctas, plan, make_script(), POLICY, RATE)
         self.assertTrue(any("apart" in f for f in found))
 
+    def test_when_the_peak_is_the_last_scene_the_subscribe_and_the_end_screen_are_one_closing(self) -> None:
+        plan = dict(CTA_PLAN, resolutions=[CTA_PLAN["resolutions"][0], dict(CTA_PLAN["resolutions"][1], scene="s9")])
+        near = {"ctas": [cta("c2", "subscribe", "s9", "r2"), cta("c3", "end_screen", "end")]}
+        self.assertEqual(narration_lint.lint_ctas(near, plan, make_script(), POLICY, RATE), [])
+        far = {"ctas": [cta("c2", "subscribe", "s9", "r2", text=" ".join(["palabra"] * 100)), cta("c3", "end_screen", "end")]}
+        found = narration_lint.lint_ctas(far, plan, make_script(), POLICY, RATE)
+        self.assertTrue(any("one closing gesture" in f for f in found))
+
+    def test_a_peak_earlier_than_the_last_scene_has_no_closing_distance(self) -> None:
+        self.assertEqual(self.check(good_ctas()), [])   # subscribe after s8, the end screen after s9: no 30 s rule
+
     def test_a_kind_the_channel_does_not_allow_and_a_community_with_none_are_found(self) -> None:
         ctas = good_ctas(); ctas["ctas"].insert(1, cta("c1c", "community", "s3", "r1", personalised_to="h2"))
         found = self.check(ctas)
