@@ -2,6 +2,18 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-08 · the voice receives words, not digits
+
+`tools/spoken.py` spells the numbers of a line the way a Spanish voice must say them, and
+`tools/guion.py` sends that form to the voice: the chosen engine (Chatterbox) misread digits in
+7 of 9 measured cases (1610 as "2610", 1492 as "142", 1.500 as "500", "siglo XVI" as "siglo
+XI", 9:30 as "9 parientas") and read all 9 correctly when they were words. It spells cardinals
+and years, thousands separators, decimals, percentages, times, ranges, ordinals 1-20 and Roman
+numerals after "siglo" or a capitalised name, with gender agreement guessed from the noun; it
+REFUSES instead of guessing (3.5, 12-10-2024, A4, over 999 999 999, an ordinal above 20). The
+segmented file keeps the original text for captions. `guion.py` warns on `--tempo` (stretched
+narration sounded robotic) and `workers/voice.md` says so. 146 tests pass (19 new + 3).
+
 ## 2026-12-08 · the pace has three axes: articulation, spacing, tempo
 
 `docs/locutor-norms.md` rewritten from the operator's model and the evidence for and against it

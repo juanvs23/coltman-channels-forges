@@ -18,7 +18,7 @@ tool reads: narration takes the channel's `narrator.voice` through
 `workers/voice-slugs.yaml`; dialogue needs `--cast <speaker>=<voice>`, because
 the writer declares a character's voice as free text and nothing may guess it; a
 voice with no declared slug is refused. voice-forge's own parser accepted the
-166 lines of the chapter-2 segmentation. Emotion and speed are not emitted.
+166 lines of the chapter-2 segmentation. Emotion and speed are not emitted, and the digits are spelled in words (`spoken`).
 **What stays open.** Two of the three catalog voices have no declared slug
 (`alex_deep` has candidates nobody has heard against its descriptors;
 `iris_warm` has no counterpart). The channel's `instruct` does have a field: the
@@ -41,10 +41,24 @@ against the 137 the chapters are designed for. Measured (`tests/e2e/pacing-diagn
 `tests/e2e/voice-model/`): no instruction or structured control moves it more than
 7% (not `speed`, not English freeform, not the structured slow value); **punctuation
 does** (a comma or full stop is a pause of 0.2–0.4 s: 209 wpm with none, 174 with a
-comma at every breath, a new line adds nothing); and a **time-stretch** does. The
-tool now has it: `voice-forge render <guion> --tempo 0.72` (voice-forge 0.20.0, or
-`tempo:` on a line), pitch kept, the written silences not stretched: a 14-line
-chapter went from 195 to 140 wpm. Nobody has listened to the result.
+comma at every breath, a new line adds nothing, repeating a sign adds nothing); and a
+**time-stretch** does, but **it is not for narration**: `voice-forge render --tempo` (0.20.0)
+stretches the rendered line, and both stretchers (rubberband, atempo at 0.82) sounded
+robotic to the operator on 2026-12-08, while the raw and the mastered renders did not.
+Keep it for a declared theatrical effect. The pace of a narration is the engine's
+articulation (about 190 words/min on Ming, 187 on Chatterbox, against ~145 for a real
+narrator) plus **spacing**: `voice-forge render --fragments --trim` writes one wav per
+line and `voice-forge join --gap-ms N --rate 48000` puts them together with the silence the
+montage chose (measured exact within 50 ms). See `docs/locutor-norms.md`.
+
+**The engine is a measured choice, not a given.** On 2026-12-08 the operator's ear found
+Ming (the default) metallic with a generated reference and boxy with a human one, and found
+Chatterbox (GGUF, same `audio.cpp` host, MIT, 24 kHz native) clean with the operator's 118 s
+recording as the clone reference. The harness (trim, join) was verified bit-exact against
+the raw engine output, so the defect was the engine. A longer clean reference clones better
+(pitch spread between lines 7.2 st with a 3 s derived voice, 1.8 st with a 118 s one).
+Chatterbox misreads digits (7 of 9 cases), so `tools/guion.py` spells them in words first
+(`tools/spoken.py`). Not yet wired into voice-forge: it runs through `audiocpp_cli` today.
 
 **The voice is a name.** The catalog declares `language`, `pitch`, `timbre`.
 The channel's `instruct` is the taste. The recipe and the WAV belong to the

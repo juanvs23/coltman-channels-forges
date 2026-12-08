@@ -43,10 +43,30 @@ class TheRealChapterCase(unittest.TestCase):
         out = yaml.safe_load(result.stdout)
         src = yaml.safe_load(REAL.read_text(encoding="utf-8"))["lines"]
         self.assertEqual(len(out["lines"]), len(src))
+        sys.path.insert(0, str(ROOT / "tools"))
+        from spoken import spoken
+        digits = 0
         for got, want in zip(out["lines"], src):
-            self.assertEqual(got["text"], want["text"], "the text must stay verbatim")
+            self.assertEqual(got["text"], spoken(want["text"]), "the text is the spoken form of the original")
+            if not any(ch.isdigit() for ch in want["text"]):
+                self.assertEqual(got["text"], want["text"], "a line without digits stays verbatim")
+            digits += any(ch.isdigit() for ch in want["text"])
+            self.assertFalse(any(ch.isdigit() for ch in got["text"]), "no digit may reach the voice")
             self.assertEqual(got["pause_after_ms"], want["pause_after_ms"])
             self.assertEqual(got["voice"], "lucia-grave")
+
+    def test_a_number_the_normaliser_cannot_resolve_refuses_the_guion(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            result = guion(write(tmp, [line("narration", text="Medía 3.5 metros de ancho.")]), "pasado-oscuro")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("line 1", result.stderr)
+        self.assertIn("3.5", result.stderr)
+
+    def test_a_year_is_spelled_for_the_voice(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            result = guion(write(tmp, [line("narration", text="Fue en 1610, ante el notario.")]), "pasado-oscuro")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(yaml.safe_load(result.stdout)["lines"][0]["text"], "Fue en mil seiscientos diez, ante el notario.")
 
     def test_nothing_the_segmenter_keeps_for_itself_is_forwarded(self) -> None:
         out = yaml.safe_load(guion(REAL, "pasado-oscuro").stdout)

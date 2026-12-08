@@ -10,7 +10,7 @@ more. It prints the guion on stdout, in the order it was given:
     title: <episode>
     lines:
       - voice: <slug>
-        text: "<verbatim>"
+        text: "<spoken: digits written as words>"
         pause_after_ms: <int>
 
     narration -> the channel's `narrator.voice` (profile), resolved through
@@ -19,10 +19,16 @@ more. It prints the guion on stdout, in the order it was given:
                  writer declares a character's voice as free text, so nothing in
                  the data can choose it and this tool will not guess
 
+The text each line carries is `spoken(text)` (tools/spoken.py): the digits are written
+as Spanish words, because the voice engine misread them (measured 2026-12-08). The
+segmented file keeps the original for captions and on-screen text. A number the
+normaliser cannot resolve with certainty (3.5, 12-10-2024, A4) REFUSES the guion: write
+it in words.
+
 `--tempo` writes the same `tempo` on every line (the voice tool time-stretches the
-rendered line, pitch kept: the one pace control that works). It is the value
-production's manifest declares (`voice.tempo`), carried here because this tool does
-not read the manifest.
+rendered line, pitch kept). It is NOT for narration: heard 2026-12-08, both stretchers
+(rubberband, atempo) sound robotic. Keep it for a declared theatrical effect only (a
+character losing strength, a robot out of energy); the tool warns on stderr when used.
 
 Everything the segmenter keeps for its own guards (scene, claims, gap, cta,
 speaker) stays in the segmented file and is not forwarded. Emotion and speed are
@@ -41,6 +47,9 @@ import sys
 from pathlib import Path
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from spoken import Unresolved, spoken  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SLUGS = ROOT / "workers" / "voice-slugs.yaml"
@@ -95,7 +104,11 @@ def build(segmented: dict, profile: dict, cast: dict[str, str], slugs: dict, tem
             if speaker not in cast:
                 raise Refused(f"line {number}: speaker {speaker!r} is not cast; pass --cast {speaker}=<voice>")
             voice = _slug(cast[speaker], slugs)
-        item = {"voice": voice, "text": text, "pause_after_ms": pause}
+        try:
+            said = spoken(text)
+        except Unresolved as error:
+            raise Refused(f"line {number}: {error}") from error
+        item = {"voice": voice, "text": said, "pause_after_ms": pause}
         if tempo is not None:
             item["tempo"] = tempo
         out.append(item)
@@ -114,6 +127,8 @@ def main(argv: list[str]) -> int:
             if not 0.5 <= tempo <= 1.5:
                 print("REFUSED: --tempo must be within 0.5..1.5", file=sys.stderr)
                 return 1
+            print("WARNING: --tempo is a theatrical effect; stretched narration sounds robotic "
+                  "(heard 2026-12-08). Narration is paced by spacing, not by tempo.", file=sys.stderr)
             i += 2
         elif argv[i] == "--cast":
             if i + 1 >= len(argv) or "=" not in argv[i + 1]:
