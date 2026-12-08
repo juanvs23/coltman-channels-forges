@@ -129,8 +129,16 @@ marker names the shortcut; the resolution is a step here, not a wish.
   that the hook breaks the channel's own prologue mandate ("abre en la escena, no en la
   fecha"), and confirmed by running it the craft's defects: 5 of 11 dimensions, no way
   to say "cannot be judged", `addition` against `change`, no hook floor in the profile.
-  **Next:** the writer applies the converged additions with a scene-first opening, a
-  second review closes the loop, and the retention craft is fixed.
+  **Correction (2026-12-08):** that run used the craft as written, a judge of the hook; the
+  operator's design is that the hook is the writer's and `retention` writes and places the
+  CTAs. **Next:** the writer reworks the hook (scene first, the fact in the second
+  sentence: the profile's prologue mandate); `retention` is rewritten as the CTA agent,
+  which needs the decisions listed below.
+- [ ] **Redefine `retention` as the CTA agent** (operator's design, 2026-12-08). Open, theirs
+  to decide: what becomes of the improve loop (`decision.improve` to `write`, the revision
+  budget, the channel's `retention.max_revisions` and `open_loops_min`) and of the rubric's
+  hook, arc, tension and open-loops gates that name `retention`; where a CTA's URL or
+  community handle comes from (the profile has none); how many CTAs and of which types.
 - [ ] **The narration sounds rushed, flat and empty: four causes, four fixes**
   (`tests/e2e/pacing-diagnosis/`). (1) Pace: the voice speaks at 192–196 wpm
   against a 137 design; a time-stretch to 0.70–0.75 reaches it, to be decided by

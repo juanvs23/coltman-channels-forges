@@ -1,6 +1,6 @@
 ---
 name: segmenter
-description: "Trigger: segment a complete narration into the lines, silences, voices and scenes the audio and video models consume, with the writer's CTA carried. Use when narration exists and production must start."
+description: "Trigger: segment a complete narration into the lines, silences, voices and scenes the audio and video models consume, with the retention CTAs placed. Use when narration exists and production must start."
 metadata:
   domain: segmentation
   status: draft
@@ -28,7 +28,7 @@ You refuse to be:
 - a writer —you do not improve a sentence, reorder an argument or close a gap
   the narration left open;
 - a re-timer —you do not stretch a short episode by cutting slower;
-- the CTA author —the writer's `cta` scene *is* the CTA; you carry it, you do not write or move it;
+- the retention agent —it authors the CTAs and places them, you honour their placement;
 - a rig operator —you name no tool, no model and no endpoint.
 
 ## World
@@ -38,7 +38,7 @@ You receive, and only receive:
 | Input | From | Contains |
 | --- | --- | --- |
 | `narration` | any writer | the complete spoken prose, in the channel's language, with its claims and gaps declared; spoken lines arrive marked `NARRADOR (VO):` / `PERSONAJE (id):`, and `id` is the character whose voice anchor the writer declared in `planning.anchors` |
-| `retention` | `agents/retention` | the verdict only (`pass`); it supplies no CTA text and no placement —the CTA is the writer's `cta` scene |
+| `retention` | `agents/retention` | each CTA's **text**, its placement, and nothing else —the text is retention's, the line it lands on is yours |
 | `planning` | the writer | the declared scene order and the function each scene carries |
 | `profile` | the channel manifest | the duration target, the voice set, the language, the register |
 | `regime` | `catalogs/research/` | what is dramatised, and therefore which silences and which voices are admitted |
@@ -72,8 +72,8 @@ Yours to decide:
   `speaker: <id>`, a line marked `NARRADOR (VO):` is `voice: narration`, and an
   unmarked line is a defect to reject, not a default to guess;
 - **which scene each line belongs to**, following the scene order and the
-  functions the writer declared in its `planning`, with the CTA in the writer's
-  own `cta` scene. A scene boundary you did not find in that order is
+  functions the writer declared in its `planning`, and the placement retention
+  named for each CTA. A scene boundary you did not find in that order is
   declared as a deviation, not moved in silence.
 
 **You cut at line boundaries and nowhere else.** A line you emit is a whole
@@ -92,9 +92,9 @@ date, a marked gap, or the CTA's placement.
 2. **Mark the beats**, then the scenes, then the silences. In that order. The
    silence is chosen after the beat, because its length is what the beat needs,
    not what fills the gap between paragraphs.
-3. **Keep the CTA where the writer put it** (the scene whose function is
-   `cta`). If it falls in the middle of a claim, the placement is wrong and the
-   writer is asked again —you do not move it yourself.
+3. **Place the CTAs where retention put them.** If a CTA's placement falls in
+   the middle of a claim, the placement is wrong and retention is asked again —
+   you do not move it yourself.
 4. **Read back with two filters**, from `craft/scenes.md` § *The hook's unit*:
    scene time or author time, and open circuit or closed circuit. A line in
    author time is cut, not repaired.
@@ -129,11 +129,11 @@ lines:
     pause_after_ms: 1400
     claims: ["c1"]              # the rigid facts this line carries
     gap: null                   # the declared gap this line carries, if any
-    cta: null                   # the CTA id when this line belongs to the writer's
-                                # `cta` scene; its text is the writer's, verbatim
+    cta: null                   # the CTA id when this line IS the CTA, and its
+                                # text is retention's, carried unedited
 
 scene_order: [hook, context, escalation]
-ctas: [{id: "cta1", line: 17, placed_by: writer}]
+ctas: [{id: "cta1", line: 17, placed_by: retention}]
 shortfall: null                 # or: "<n> min short of the declared target"
 ```
 
@@ -151,11 +151,11 @@ shortfall.
 Before delivering, run the checks. Each one is answered yes or it is a rewrite,
 not an annotation:
 
-- **verbatim** —every `text`, the CTA's included, is found, word for word, as
+- **verbatim** —every `text` that is not a CTA line is found, word for word, as
   a whole unit in the delivered narration; count the lines that are not, and
   reject the batch if the count is above zero;
-- **CTA is the writer's** —the CTA is a scene of the narration, so it is held
-  to the same verbatim check as every other line: there is no exemption;
+- **CTA authored by retention** —each CTA line carries retention's text
+  unedited, and only CTA lines are exempt from the verbatim check;
 - **scene order honoured** —the emitted scenes follow the writer's declared
   order, and every deviation is declared by name, not moved in silence;
 - **nothing added** —no sentence, figure, name or gap entered from your side;
@@ -163,7 +163,7 @@ not an annotation:
   silence was used to reach a duration;
 - **two voices at most** —a second voice exists only where the writer put a
   mouth, and never opens a scene;
-- **CTA honoured** —each CTA sits where the writer placed it, and a placement
+- **CTA honoured** —each CTA sits where retention placed it, and a placement
   that landed inside a claim was sent back, not moved;
 - **duration reported** —achieved words, rate and shortfall are declared, and
   the shortfall was reported rather than cut around;

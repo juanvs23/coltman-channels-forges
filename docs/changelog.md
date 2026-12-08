@@ -2,6 +2,22 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-08 · the roles of the writer and of `retention`, as the operator defines them
+
+The literary **hook** —the point of highest tension, what keeps the listener— is the
+**writer's**. `retention` reads the finished script and **writes and places the CTA
+phrases** (subscribe, join the community, a "keep watching" nudge), choosing the exact
+point and the most useful way to turn a viewer into a subscriber; it does not judge
+hooks. Two things done on 2026-12-07 contradicted this and are corrected: the CTA
+authorship had been moved from `retention` to the writer in the segmenter (decided by
+counting five documents against one, without asking: the repo contradicted itself and
+the design was the operator's to state), and `retention` had been run as a judge of the
+hook. The segmenter, the assembler and the guard test are back to "retention authors and
+places the CTA, the segmenter honours the placement and exempts the CTA text from the
+verbatim check". Not yet changed, because they depend on decisions the operator has not
+made: the retention craft itself, the improve loop in `flows/tail.yaml`, the rubric's
+gates and the channel's `retention` block.
+
 ## 2026-12-07 · `retention` ran for the first time
 
 Two blind runs of the craft on the rewritten hook, by agents that read it through the

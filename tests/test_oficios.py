@@ -79,14 +79,16 @@ class TheHandoffCase(unittest.TestCase):
     a contradiction between two crafts, not a style: one stage promised what
     another never produced."""
 
-    def test_the_cta_has_one_author_and_it_is_the_writer(self) -> None:
-        # the rubric owns `cta` to the writer and retention only gates it; the
-        # segmenter once expected retention to author it, a field retention
-        # never emitted
-        for agent in AGENTS:
-            _, body = read(agent)
-            for stale in ("placed_by: retention", "retention's text", "text is retention's"):
-                self.assertNotIn(stale, body, f"{agent.name} still makes retention the CTA author")
+    def test_the_cta_is_authored_and_placed_by_retention(self) -> None:
+        # the operator's design (2026-12-08): retention reads the finished script and
+        # writes the CTA phrases and places them; the writer owns the literary hook, not
+        # the CTA. On 2026-12-07 the segmenter was changed to say the writer authors it
+        # (five documents against one, without asking); that was reverted.
+        body = read(ROOT / "agents" / "segmenter")[1]
+        self.assertIn("placed_by: retention", body)
+        self.assertNotIn("placed_by: writer", body)
+        self.assertNotIn("CTA is the writer's", body)
+        self.assertIn("retention's text", body)
 
     def test_upload_takes_the_video_from_the_stage_that_makes_it(self) -> None:
         _, body = read(ROOT / "agents" / "upload")

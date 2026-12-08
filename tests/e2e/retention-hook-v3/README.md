@@ -1,5 +1,14 @@
 # E2E · `retention` run on the rewritten hook, twice, blind
 
+> **Correction, 2026-12-08.** The operator clarified the roles: the literary **hook**
+> (the point of highest tension that keeps the listener) belongs to the **writer**;
+> `retention` reads the finished script and **writes and places the CTAs** (subscribe,
+> join the community, "keep watching" nudges) at the exact point and in the most useful
+> way to turn a viewer into a subscriber. It does not judge hooks. This run exercised
+> the craft **as it is written today** (a judge that scores the hook and asks for
+> additions), which is the wrong role, so read it as evidence of that craft's defects
+> and of the hook's weak points as two readers felt them, not as a retention review.
+
 ## What this run proves
 
 That the `retention` craft can be executed by an independent agent that reads it

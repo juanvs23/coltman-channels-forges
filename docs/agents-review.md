@@ -63,8 +63,9 @@ is 0.79; a leftover "retention's CTA" remained in the assembler.
 - The breathing rules became code: `tools/narration_lint.py` (ceiling, breath, hook
   claim), which finds exactly the hand counts above, and `tools/guion.py --tempo`
   closes the broken `tempo` chain.
-- Earlier today: punctuation told as breath, the CTA's single owner, upload's inputs,
-  production's tempo, the assembler's pass-through.
+- Earlier today: punctuation told as breath, upload's inputs, production's tempo, the
+  assembler's pass-through. (The CTA's "single owner" fix, the writer, was **reverted on
+  2026-12-08**: the operator's design is that `retention` writes and places the CTA.)
 - Guards: 97 tests; `TheHandoffCase` fails on the old text of each fix.
 
 ## Open, by weight
