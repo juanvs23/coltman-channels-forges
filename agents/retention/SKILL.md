@@ -50,7 +50,8 @@ You decide, for this video:
    count is a ceiling, **never a quota**: if no slot satisfies every rule below, write
    none (a 19 minute video with the peak at its last scene usually has none). Each sits
    **right after a resolution**, with `gap_ms` of silence before and after so it does
-   not run into the story. A CTA after a resolution that is followed directly by a
+   not run into the story. That silence is a narrator's breath (one or two long ones),
+   not a hole to shrink or to pad. A CTA after a resolution that is followed directly by a
    hook is moved to another resolution: **never right before a hook**.
 4. **Where never.** Never inside the first `protected_first_s` seconds; never at a turn
    or inside a tension, which includes **while any hook is open** (declared, and not yet

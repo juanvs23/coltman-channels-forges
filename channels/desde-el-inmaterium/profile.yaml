@@ -100,7 +100,7 @@ retention:
     protected_first_s: 15             # [planned] no CTA in the first 15 seconds
     keep_watching_every_min: 10       # [planned] at most one keep-watching CTA per
                                       # 10 min, right after a resolution
-    gap_ms: 1200                      # [planned] silence before and after a CTA line
+    gap_ms: 1200                      # [planned] a narrator's breath around a CTA line, 1000-2800 ms
     kinds: [keep_watching, subscribe, end_screen]   # [planned] add `community` only
                                       # with a `community: {say, url}` block below
     # community:                      # [planned] "únanse a nuestra comunidad en…":

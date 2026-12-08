@@ -2,6 +2,14 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-08 · the silence around a CTA is a narrator's breath
+
+Researched before changing (`docs/locutor-norms.md`, sources ranked official > secondary > rumor):
+EC1583 (official) fixes no number; Bailly & Gouvernayre 2012 and Rodero (secondary) bracket it.
+`retention.cta.gap_ms` schema range is now 1000-2800 ms (was 0-5000), default 1200 unchanged;
+profile comments and `agents/retention/SKILL.md` say it is a breath. Evidence is one reader,
+one language: the operator's ear still sets the default. No audio, no code. 125 tests pass.
+
 ## 2026-12-08 · `retention` becomes the CTA agent; the writer declares hooks and resolutions
 
 Implemented from the operator's rules, with one research pass behind them (no controlled

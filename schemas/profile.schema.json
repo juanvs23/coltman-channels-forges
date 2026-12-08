@@ -291,10 +291,10 @@
             },
             "gap_ms": {
               "type": "integer",
-              "minimum": 0,
-              "maximum": 5000,
+              "minimum": 1000,
+              "maximum": 2800,
               "x-status": "planned",
-              "x-why": "The silence before and after a CTA line, so it does not run into the story."
+              "x-why": "The silence before and after a CTA line is a narrator's breath: one to two long breaths (docs/locutor-norms.md)."
             },
             "kinds": {
               "type": "array",
