@@ -100,13 +100,19 @@ marker names the shortcut; the resolution is a step here, not a wish.
   sentence over 22 words), a sentence-ceiling guard in the segmenter, and a
   declared `tempo` in production's manifest passed on by the assembler. Three
   guards in `TheHandoffCase` fail on the old text. The numbers (3–4 words, 22) are
-  the operator's to confirm by ear.
+  the operator's to confirm by ear. **Corrected 2026-12-08: `tempo` is not for narration.**
+  Heard: both stretchers (rubberband, atempo at 0.82) sound robotic, the raw and mastered
+  renders do not. Narration is paced by articulation plus spacing (`docs/locutor-norms.md`);
+  `guion.py --tempo` stays as a theatrical effect and warns.
 - [ ] **Anchor the reading rate.** The writers' `estimated_duration` leaves the
   words per minute (`Z wpm`) free, the segmentation e2e assumed 150 and the voice
   reads at ~194: the planned and the real duration disagree by construction
   (3021 words: 20.1 min planned, ~18 min real). The rate belongs to the channel
-  (the `narrator` block, with a schema key) and `tempo` is measured rate over
-  declared rate.
+  (the `narrator` block, with a schema key). **Measured 2026-12-08** with the chosen voice
+  (Chatterbox + `storyteller_grave`): articulation ~198 words/min, ~170 with 1.2 s between lines,
+  against ~145 for a real narrator (a commercial one, calibration only, never cloned). The gap
+  is closed by spacing, not by `tempo`: set `reading_rate_wpm` from the measured global rate and
+  make `narration_lint.py` check a script's global rate against its delivery band.
 - [ ] **Who owns the pause between lines?** `agents/segmenter` ("you write it")
   and `agents/production` ("the pauses that carry weight") both claim it; decide
   one owner.
@@ -154,31 +160,58 @@ marker names the shortcut; the resolution is a step here, not a wish.
   `image.representation`, `seo.representation`). Enforce it in `validate.py` and bring the
   schema up to the profiles.
 - [ ] **The narration sounds rushed, flat and empty: four causes, four fixes**
-  (`tests/e2e/pacing-diagnosis/`). (1) Pace: the voice speaks at 192–196 wpm
-  against a 137 design; a time-stretch to 0.70–0.75 reaches it, to be decided by
-  ear. (2) Silences: render per segmented line with `pause_after_ms` (the 6.9 s
-  defect did not reproduce); the real render discarded 140 s of written silence.
+  (`tests/e2e/pacing-diagnosis/`). (1) Pace: the voice speaks at 192–198 wpm
+  against a 137 design; a time-stretch was tried and **rejected by ear** (robotic), so the
+  pace is spacing (`docs/locutor-norms.md`). (2) Silences: **done 2026-12-08**:
+  `render --fragments --trim` plus `join --gap-ms` give exact silences (measured within 50 ms);
+  what is left is to split lines at sense groups (next item).
   (3) Sentences of 27–38 words fail the craft's own air test: pick a ceiling and
   guard it (`PROSE-LINT`). (4) Content: the hook used 1 of the 5 documented facts
   the brief offered, 2 of 24 hook lines carry a fact against 37% for the chapter;
   the hook must carry a located fact or contradiction, and retention must run on it.
-- [ ] **Listen to the emotion samples and decide.** Seven WAVs of one paragraph
-  (`/mnt/1TB/IA/voice-forge/out/emotion-ab/`, report in
-  `tests/e2e/voice-emotion/`): does the hint or the axes sound better than the
-  flat base? `speed` is measured not to work, so do not build on it. Then
-  `tools/guion.py` may emit the `hint`.
+- [x] **Listen to the emotion samples and decide** (2026-12-08). Decided by the operator's ear:
+  Chatterbox at its defaults (`exaggeration` 0.5, `guidance_scale` 0.5) interprets best; the
+  expressive settings (1.1, 1.4) did not sound better and the measured intonation did not move
+  across the whole grid (7.0–7.6 semitones). Ming has a free-text emotion channel that does move
+  intonation (8.3 against 6.5 semitones) but sounds thin and high to the operator; CosyVoice3's
+  `instruct` moves pace and intonation but the operator hears the voice rising at the end of every
+  word. **Open:** emotion lives in the script and the spacing (short lines, a silence before each
+  revelation, the cut-off), or Ming on the strongest lines only (risk: two timbres in one video).
+  `tools/guion.py` still emits no `emotion`; `speed` and `tempo` are not levers.
 - [ ] **Close the rest of `SOCKET-GAPS`, in this order:** the profile's
   `adapters:` key (the swap point towards paid tools), slugs for `alex_deep` and
   `iris_warm` once heard, then mood-to-music parameters, listened to before
   trusted, and delivery to emotion and speed.
+- [ ] **Audio montage in this repository** (next, from `docs/locutor-norms.md` §5). A tool that reads
+  voice-forge's fragments manifest (file, real duration, `pause_after_ms`) and the profile's `gap_ms`,
+  and returns the global timings a video needs (today estimated). The join itself is `voice-forge join`.
+- [ ] **Split lines at sense groups** in the segmenter, by the delivery's `pace` token: a slow delivery
+  spreads the silence over groups of 0.5–1 s, a frantic scene uses short lines and a long silence after
+  the cut. To reach ~150 words/min global with an articulation of ~198 the silence must be ~23 % of the
+  piece; between whole lines only it would be ~2.2 s each, too long.
+- [ ] **Calibrate the `pace` tokens** (`catalogs/deliveries`: `slow`, `measured`, `brisk`; `validated_against: null`)
+  as global words/min bands in code, not in the catalog (Wainschenker 2001, Rioplatense: slow 62–126,
+  normal 126–179, fast 179–241); `frantic` only as a per-scene override.
+- [ ] **Wire the voice checks into the flow:** run `voice-forge verify-lines` on every render and refuse
+  a script whose numbers `tools/spoken.py` cannot resolve (3.5, 12-10-2024, A4); decide who runs it
+  (production). The check found a real defect on its first run (the language never reached the engine).
+- [ ] **Push voice-forge** (the operator's order): 7 local commits from `1f92109` to `3cca7d6`.
+- [ ] **Voices for other channels, untried:** design with Qwen3-TTS VoiceDesign or VoxCPM2 (Apache); voice
+  conversion with Chatterbox's own VC task; dots.tts and FireRedTTS3 as engines. Zonos3 (1.2 GB) and
+  CosyVoice3 (2.2 GB) are installed and rejected; the operator keeps them for now.
+- [ ] **Emotion with Chatterbox is unmeasured by ear:** `exaggeration_for` folds the eight axes into one
+  number by arousal (a heuristic); the operator has not heard it with a directed line.
+
 - [ ] **One scene decides the renderer.** Ken Burns on a still, word-by-word
   captions in Spanish, a transition and a lower third, built in HyperFrames and in
   fframes: time, picture quality and what it costs an agent to write each.
 - [ ] **A quality gate for the second renderer.** `inspect` and `audio analyze`
   are the raw material; nothing wires them as `gate.sh` does for HyperFrames.
-- [ ] **Narration mastering.** voice-forge's narration measures −12.5 LUFS
-  integrated, 1.5 LU hotter than the −14 target; a −18 dB bed under it is
-  inaudible in the numbers. Decide the voice level and the bed level together.
+- [x] **Narration mastering** (2026-12-08): the operator heard `loudnorm` as dirt. voice-forge's master
+  is now one constant gain plus a true-peak limiter, default **−18 LUFS** (the voice is quiet and peaky:
+  −33 LUFS raw, 22 dB crest; −14 would squash 8 dB of peaks). **Still open:** decide the music bed level
+  against the voice at −18 LUFS, and whether −18 is the final delivery level for YouTube (the −14 reference
+  comes from third-party sources, not from YouTube's own page).
 - [ ] **Pin HyperFrames.** The CLI on this machine is 0.9.104; the repository is
   at 0.10.20. Pin one version and run `tools/gate.sh` on a golden composition
   before moving it.
@@ -301,8 +334,8 @@ within it:** a slug for `alex_deep` and `iris_warm` after hearing candidates, an
 delivery to emotion and speed. **Target of the rest:**
 (2) a mood-to-parameters mapping for music (`energy`/`valence`/`tempo` to
 prompt, `bpm`, `key_scale`), unheard and still `provisional`, plus a strategy
-for pieces above the 480 s job; (3) per-line timings from the voice render, now
-estimated. **Steps:** each is an adapter, never a catalog or a craft; the port
+for pieces above the 480 s job; (3) per-line timings from the voice render: **now
+provided** by voice-forge's fragments manifest, not yet read by a montage tool. **Steps:** each is an adapter, never a catalog or a craft; the port
 contracts in `workers/*.md` say what it must answer. The profile still has no
 key that chooses an adapter (`adapters:`); that is the swap point for paid tools.
 
@@ -325,3 +358,9 @@ documentation's origin residue were fixed and guarded; the four sockets were
 rewritten from their tools; fframes was measured against HyperFrames (primary
 stays HyperFrames); the Blender MCP was installed; the vault and `documentacion/`
 got their notes. Tests: 71, all passing.
+
+**2026-12-08, the voice** (`docs/locutor-norms.md`, `workers/voice.md`): pace is articulation plus spacing,
+never `tempo`; voice-forge gained fragments, trim, join, `--rate`, a constant-gain master, Chatterbox as the
+engine and `verify-lines`; `tools/spoken.py` spells the numbers; the channel's voice is `storyteller_grave`
+(Chatterbox, defaults), chosen by the operator's ear after Ming, Zonos3 and CosyVoice3 were rejected.
+Tests: 146, all passing.

@@ -94,9 +94,10 @@ addition of 2026-12-03, not a ported catalog.
    tool-generated skill registry and is deliberately not part of this
    repository's content; it remains ignored and out of the tree.
 6. **The sockets have joins that a person still does by hand**: mood to music
-   parameters, per-line timings from the voice render, delivery to emotion and
-   speed, and a voice slug for `alex_deep` and `iris_warm` (role to voice is
-   closed: `tools/guion.py`). See
+   parameters, delivery to emotion (the voice's per-line timings now exist in
+   voice-forge's fragments manifest but no tool here reads them yet), and a voice
+   slug for `alex_deep` and `iris_warm` (role to voice is closed: `tools/guion.py`;
+   the narration text reaches the voice with its digits spelled: `tools/spoken.py`). See
    roadmap debt `SOCKET-GAPS`. The profile has no `adapters:` key yet.
 7. **Renderers.** HyperFrames is primary and fframes the second option
    (operator, 2026-12-07); fframes has no gate, motion or captions measured

@@ -124,7 +124,32 @@ trim).
 5. A montage tool that reads the manifest and the `gap_ms` of the profile, joins the
    fragments with exact silences, and returns the global timings the video needs.
 
-## 6. Not verified
+## 6. Status of the plan (2026-12-08)
+
+| Item of §5 | State |
+| --- | --- |
+| voice-forge: `render --fragments` | Done (`4af67f2`) |
+| voice-forge: `--trim`, `join`, output `--rate` | Done (`de9e08b`, `84368e4`); silences measured within 50 ms |
+| voice-forge: manifest with articulation per line | Partly: durations and `pause_after_ms` are there; words/min is not |
+| voice-forge: `tempo` documented as theatrical only | Done in `workers/voice.md` and a warning in `guion.py --tempo`; the flag stays in voice-forge |
+| voice-forge: an articulation lever | **Not found.** Zonos3's `speaking_rate_bps` moves it (12 bps ~155 wpm) but the engine was rejected; CosyVoice3's `instruct` moves it (143 wpm) but was rejected by ear |
+| channel-studio: calibrate `pace` tokens | Open (roadmap) |
+| channel-studio: sense-group splitting in the segmenter | Open (roadmap) |
+| channel-studio: a check of a script's global rate | Open (roadmap) |
+| channel-studio: `guion.py` refuses `tempo` for the narrator | Warns only |
+| channel-studio: an audio montage tool | Open (roadmap) |
+
+Built that this report did not plan: the master (a constant gain and a true-peak limiter, default -18 LUFS,
+because `loudnorm` compressed 8 dB of peaks on this voice), `tools/spoken.py` (numbers in words),
+Chatterbox as the engine, `verify-lines`, and the voice `storyteller_grave`.
+
+**What the voice work taught about instruments.** Almost every automatic measure disagreed with the operator's ear
+(spectral energy for the stretch artefact, NISQA, UTMOSv2, two audio language models, noise between words, pitch
+at line ends). The ones that held: transcription coverage (a cut line, a language bug), pitch spread between lines,
+bit-exact comparisons of the harness stages, and controlled A/B with the ear. A candidate instrument is judged
+against samples with a known defect before it is trusted, and the ear is the judge of voice quality.
+
+## 7. Not verified
 
 The original papers of Goldman-Eisler, Lane and Grosjean, and Juslin and Laukka (summaries
 only); a spoken-voice study comparing time-stretch with natural rate change; articulation
