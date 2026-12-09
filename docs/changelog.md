@@ -2,6 +2,16 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-08 · the interpretation: Chatterbox at its defaults
+
+The operator's ear picked Chatterbox with `exaggeration` 0.5 and `guidance_scale` 0.5 as the best
+interpretation of `storyteller_grave`; the more expressive settings did not sound better and the
+measured intonation did not move with them. CosyVoice3 was tried (clone plus an `instruct` template
+that really moves the pace, 143 words/min, and the intonation) and rejected by ear: the voice seems to
+rise at the end of every word. Nothing measured shows it (final pitch slope and fast rises per second
+do not separate it), another reminder that the operator's ear is the only judge of voice quality here.
+Emotion stays in the script and the spacing.
+
 ## 2026-12-08 · Pasado Oscuro's narrator is `storyteller_grave`
 
 Chosen by the operator's ear among cloned references: Chatterbox cloning `voice_grave_storyteller`

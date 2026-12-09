@@ -58,7 +58,11 @@ recording as the clone reference. The harness (trim, join) was verified bit-exac
 the raw engine output, so the defect was the engine. A longer clean reference clones better
 (pitch spread between lines 7.2 st with a 3 s derived voice, 1.8 st with a 118 s one).
 Chatterbox misreads digits (7 of 9 cases), so `tools/guion.py` spells them in words first
-(`tools/spoken.py`). It is wired into voice-forge (0.21): `VOICEFORGE_SPEECH_ENGINE=auto` picks it when
+(`tools/spoken.py`). **The channel's voice is `storyteller_grave`**: Chatterbox cloning a generated 34 s reference, at
+its default `exaggeration` 0.5 and `guidance_scale` 0.5 (the operator's ear, 2026-12-08, over 1.1 and 1.4). Tried and not
+adopted: Ming (thin, high), Zonos3 (rain-like noise, clipped word endings, dropped words), CosyVoice3 (Apache, 2.2 GB, its
+`instruct` template moves the pace to 143 words/min and the intonation up, but the operator hears the voice rising at the
+end of each word; no measurement of ours shows it, so the ear stands). It is wired into voice-forge (0.21): `VOICEFORGE_SPEECH_ENGINE=auto` picks it when
 its model is on disk, and `voice-forge verify-lines <manifest>` transcribes each fragment and
 reports the share of the text heard, because an engine can drop words without failing (Zonos3 did).
 
