@@ -50,6 +50,7 @@ BANNED: tuple[str, ...] = (
     "coltman-images-service",
     "hyperframes",
     "voice-forge",
+    "verify-lines",  # its command that checks each fragment against its text
     # named in the README table without backticks, and the discarded history
     "dall",
     "fablecut",

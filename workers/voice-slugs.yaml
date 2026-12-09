@@ -15,3 +15,4 @@
 #                catalog's `pitch: low, timbre: deep`         -> NOT declared
 #   iris_warm    no counterpart in the tool's catalog         -> NOT declared
 lucia_grave: lucia-grave
+storyteller_grave: storyteller-grave   # 2026-12-08: the operator's ear, Chatterbox cloning a generated 34 s reference

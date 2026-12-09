@@ -91,14 +91,15 @@ narrative:
 #             both, in that order.
 # -----------------------------------------------------------------------------
 narrator:
-  voice: lucia_grave                  # [wired]  read into the manifest; catalog P1
+  voice: storyteller_grave            # [wired]  read into the manifest; catalog P1
   delivery: dramatic                  # [wired]  read into the manifest; catalog P1
   instruct: >-                        # language: channel
     Peso grave y cercano al micrófono. Baja antes de cada revelación y deja que
     el silencio la sostenga. Declara el momento; nunca lo comentes, nunca lo
     apures.
   reading_rate_wpm: 150               # [planned] the pace the script is written and timed for;
-                                      # the voice reads ~190 untouched, `tempo` brings it here
+                                      # the voice articulates ~198 words/min, so the rest is SPACING
+                                      # (~170 with 1.2 s between lines), never `tempo` (it sounds robotic)
 
 # -----------------------------------------------------------------------------
 # CONTRACT 3 — RETENTION

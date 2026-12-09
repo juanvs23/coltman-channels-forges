@@ -2,6 +2,18 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-08 · Pasado Oscuro's narrator is `storyteller_grave`
+
+Chosen by the operator's ear among cloned references: Chatterbox cloning `voice_grave_storyteller`
+(34 s, a generated voice from an earlier project, no real person behind it) sounds clean; the same
+engine cloning the operator's own recording sounded dark and noisy (dark reference, not a fault of
+the model or of the harness: trim and join are bit-exact; the master was rebuilt), and Ming sounded
+thinner. Measured with it (14 lines): 91 Hz median pitch, 1.9 semitones between the extremes of the
+lines, 198 words/min articulation (about 170 with 1.2 s between lines). `catalogs/voices/
+storyteller_grave.yaml`, `workers/voice-slugs.yaml` and the channel profile say so; `verify-lines`
+is declared in the sockets law. Emotion: Chatterbox's `exaggeration` and `guidance_scale` did not move
+the measured intonation (7.0-7.6 semitones across the whole grid), so it is open (see the roadmap).
+
 ## 2026-12-08 · the voice engine is Chatterbox, checked line by line
 
 voice-forge now narrates through Chatterbox (`9ee7d97` there) and ships `verify-lines`. The choice

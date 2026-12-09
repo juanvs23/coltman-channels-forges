@@ -1,0 +1,8 @@
+# storyteller_grave — Pasado Oscuro's narrator since 2026-12-08: a low, grave voice, close to
+# the microphone. Chosen by the operator's ear among five candidate references cloned by the
+# voice engine (the others had a boxy or dirty sound); measured 91 Hz median pitch, 1.9 semitones
+# between the extremes of 14 lines. Identity only; how the lines are delivered is `deliveries/`.
+# Provisional like every entry here: `timbre` is the one token the measurement supports.
+language: es
+pitch: low
+timbre: [deep]

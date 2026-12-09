@@ -53,7 +53,7 @@ class TheRealChapterCase(unittest.TestCase):
             digits += any(ch.isdigit() for ch in want["text"])
             self.assertFalse(any(ch.isdigit() for ch in got["text"]), "no digit may reach the voice")
             self.assertEqual(got["pause_after_ms"], want["pause_after_ms"])
-            self.assertEqual(got["voice"], "lucia-grave")
+            self.assertEqual(got["voice"], "storyteller-grave")
 
     def test_a_number_the_normaliser_cannot_resolve_refuses_the_guion(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -118,7 +118,8 @@ class TheDialogueCase(unittest.TestCase):
             result = guion(path, "pasado-oscuro", "--cast", "reo=lucia_grave")
         self.assertEqual(result.returncode, 0, result.stderr)
         out = yaml.safe_load(result.stdout)
-        self.assertEqual([item["voice"] for item in out["lines"]], ["lucia-grave"] * 3)
+        # the narrator keeps the channel voice and the cast speaker gets the one cast for them
+        self.assertEqual([item["voice"] for item in out["lines"]], ["storyteller-grave", "lucia-grave", "storyteller-grave"])
         self.assertEqual(out["lines"][1]["text"], "No lo sé.")
 
 
