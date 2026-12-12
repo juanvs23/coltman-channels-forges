@@ -97,7 +97,7 @@ Out:
       validate/brief). Fix the guide's phantom
       `tests/test_profile_readers.py` claim — point it at the real guard or
       create the named test if that is the honest fix.
-- [ ] **T3** Minimal tests: `store.py` (atomic transaction, SHA mismatch
+- [x] **T3** Minimal tests: `store.py` (atomic transaction, SHA mismatch
       refused, duplicate stage on resume refused), `probe.py` dry path,
       `measure.py` `plan()` against a fixture. One test per contract, no
       ceremony beyond it.
@@ -172,7 +172,11 @@ recorded 51-ceiling / 11-breath counts.
 - T1 (commit `17f606f`, doc update rides T2 because T1 contains exactly the
   15 pending files): 161 insertions / 57 deletions verified before commit;
   after: unittest 147 OK, gate 5 ok, validate both channels OK, six flows OK.
-- T2: profile-shape truth landed (progress hash recorded with T3).
+- T2 (commit `1dca586`, doc update rides T3): schema enforced by
+  `validate.py` hand-checks; after: unittest 158 OK, gate 5 ok, validate both
+  OK, six flows OK, `brief.py` `_unresolved_names` empty for both channels.
+- T3: store/probe/measure contract tests landed (progress hash recorded
+  with T4).
 
 ## Decisions log
 
