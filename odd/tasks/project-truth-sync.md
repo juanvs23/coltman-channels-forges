@@ -125,6 +125,23 @@ Out:
       only — no voice call). Audit the existing cap2 narration and the new
       specimen with the SAME density metrics. Location and shape follow the
       existing e2e/lint precedents in `tests/e2e/`.
+- [x] **T8** Duration-scope reconciliation — the specific detail behind the
+      padding: a duration figure belongs to the COMPLETE script (the sum of
+      all its chapters), never to a single chapter. A chapter that tries to
+      carry the whole script's duration is born chasing minutes. Fix every
+      layer that applies a total to a part: the screenwriter craft's
+      identity («twenty to twenty-seven minutes», loaded through the door),
+      the segmenter craft's `duration_target_min` / `shortfall` output
+      shape, any tool or test asserting a per-chapter target, and the docs
+      that speak of «length in range» (`docs/narration-engine.md`) without
+      scope. Guard the new law in tests (authoritative craft texts state
+      the script-total rule and carry no per-chapter target; segmented
+      output carries a measured estimate as outcome, never a chapter
+      target or shortfall). Historical e2e evidence (cap2) is immutable
+      record and stays untouched; the doctrine supersedes its
+      interpretation in the changelog and narration-engine doc. The
+      reading rate (`reading_rate_wpm`) remains a measurement of the
+      finished piece, never a quota a chapter must fill.
 
 ## Route declaration (why delegated)
 
@@ -207,6 +224,26 @@ recorded 51-ceiling / 11-breath counts.
   cap2 specimen, but the numeric target lives in writer-identity/segmented
   metadata and rate arithmetic, not in the profile philosophy or the lint
   (ceiling/breath/hook only). Full evidence in the folder README.
+- T8 (commit `7e591fe`, this closing doc commit is the immediately following
+  commit for the hash record): every duration claim mapped by scope through
+  the door (12 crafts) plus tools/docs/schemas/guide. Only the screenwriter
+  identity and the segmenter output spec were mis-scoped; both rescoped to
+  the complete script (sum of chapters), the segmenter's per-chapter
+  `duration_target_min`/`shortfall` fields removed in favour of a measured
+  `duration_estimate_s` outcome. Canon/documentary/facts writers (measurement,
+  never a length to fill), storytelling, assembler, production, retention,
+  upload, analyst, seo, `guion.py`, `narration_lint.py` and `measure.py`
+  checked and left untouched — all already speak in measured or finished-piece
+  terms; no tool read or emitted a chapter target. Docs rescoped in the same
+  unit (`narration-engine.md` hierarchy + superseded "length in range",
+  `locutor-norms.md`, guide/schema rate wording, changelog; `context.md` and
+  roadmap restate no per-chapter target, left untouched; prosa README already
+  declares its specimen goal-free, left untouched). Historical cap2 evidence
+  untouched. Guards: two new `test_oficios.py` cases (167 tests). Observed:
+  unittest Ran 167 OK, gate 5 ok, validate both channels OK, narration_lint
+  over the T7 specimen 0 violations exit 0, guion.py exit 0 dry.
+  `duration_target_min` grep over tools/tests/docs/schemas/guide: sole hit is
+  the new guard's own `assertNotIn`; over the 12 door-loaded crafts: 0.
 
 ## Decisions log
 
@@ -217,3 +254,7 @@ recorded 51-ceiling / 11-breath counts.
 - **2026-12-12 — T1 before T2.** The pending block is committed verbatim
   first, so later alignment edits diff against committed truth instead of
   rewriting uncommitted operator work in place.
+- **2026-12-12 — a duration figure belongs to the complete script.** The sum
+  of all chapters, measured at the reading rate with silences included; never
+  a chapter target, never a shortfall a chapter is scored against. A short
+  chapter is declared at its measured length, not padded (T8).
