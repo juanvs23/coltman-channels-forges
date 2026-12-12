@@ -1,0 +1,185 @@
+# Project truth sync — schema, tests, CI and doc drift
+
+**Feature:** `project-truth-sync`
+**Status:** in progress — created 2026-12-12 from the read-only project review
+**Route:** delegated direct (writer trigger: 2+ non-trivial files; preparation trigger: reading prepares the write)
+**Delivery strategy:** `ask-on-risk` (default) — forecast above the ~400 authored-line advisory heuristic once T1's preserved block and the new tests are counted. Chain strategy deferred to the first push (same precedent as `odd/tasks/flows.md`).
+
+## Objective
+
+Make the project's declared contracts true again: the profile schema, the
+channel guide, the two live profiles, `validate.py` and `brief.py` must
+describe one and the same profile shape; the three contract-bearing tools
+without tests gain guards; CI runs the gate test; and the maintained docs
+stop describing a state that no longer exists.
+
+## Why
+
+The 2026-12-12 review found the core laws (door, rules-travel, flows V1–V5)
+enforced in code, but the edges drifting:
+
+- `schemas/profile.schema.json` does not declare
+  `*.representation.instruments`, which `validate.py`, `brief.py` and
+  `tests/test_laws.py` require; `seo` lacks `representation` in the schema.
+- `structure.target_duration_min` is read by `brief.py` but declared in
+  neither schema nor guide; likewise `structure.delivery` is cited in the
+  roadmap.
+- `validate.py` does not import or enforce the schema at all.
+- `tools/store.py`, `tools/probe.py` and `tools/measure.py` (461 + 259 + 201
+  lines) have no tests despite holding contracts (resume, socket dry-check,
+  measurement plan).
+- `tests/test_gate.sh` is outside the CI canonical suite.
+- Doc drift: `AGENTS.md` omits the `research` kind; README/context tool
+  tables omit half the tools; `workers/README.md` still names Ming-3 as the
+  voice engine; the guide cites a non-existent
+  `tests/test_profile_readers.py`.
+- The 2026-12-09 work block is uncommitted: HEAD is `67526e9` (2026-12-08)
+  and 15 files are modified in the working tree on `docs-hygiene`.
+
+## Scope
+
+In:
+
+- T1: preserve the pending 2026-12-09 block verbatim as its own work-unit
+  commit, before any edit below touches the same files.
+- T2: one profile-shape truth across schema, guide, live profiles,
+  `validate.py` and `brief.py`, guarded by a drift test.
+- T3: minimal contract tests for `store.py`, `probe.py`, `measure.py`.
+- T4: `bash tests/test_gate.sh` as a CI step.
+- T5: doc sync in the same work units (governance rule 9).
+- T6: small robustness fix in `narration_lint.py` if it stays small.
+- T7 (blocked, see Acceptance): prepare a prose narration once the operator
+  decides channel/regime and topic.
+
+Out:
+
+- No reading of `catalogs/**` contents or `agents/*/SKILL.md` bodies beyond
+  what a task explicitly needs (AGENTS §0). Diff `--stat` for the T1 block is
+  enough; T1 commits the operator's own pending work as-is.
+- No model call, no rendering, no voice synthesis (§7 stands).
+- No new runtime dependency without evidence (see Constraints).
+- No push, no PR, no merge — delivery stays the operator's decision.
+
+## Constraints
+
+1. **Project idiom**: stdlib + `yaml` only in `tools/` (`odd/tasks/flows.md`
+   constraint 1; CI installs `pyyaml` as "the only dependency"). The schema
+   becomes the declarative contract, enforced by `validate.py` hand-checks
+   plus a drift-guard test — not by adding `jsonschema` to the tools. If the
+   writer finds this infeasible, report blocked with evidence instead of
+   adding a dependency silently.
+2. **Code is evidence, not automatically truth.** For each drifted key the
+   writer must say which side wins and why (live profiles + tests are the
+   strongest evidence; the schema/guide are claims). Dead reads
+   (`target_duration_min`, `structure.delivery`) are either declared properly
+   in schema + guide with their reader, or removed — never left half-true.
+3. **A refusal is the design working**: failures name the offending value,
+   never guess (same law as the door and flows).
+4. **Docs must not lie**: every behaviour change updates its maintained doc
+   in the same work unit.
+5. **TDD mode: unresolved.** No project/session config declares TDD on/off;
+   test presence alone does not enable it. Runner: canonical
+   `python3 -m unittest discover -s tests`. Ordinary functional checks per
+   task; never invent RED/GREEN evidence.
+6. **400 authored lines per task is an advisory heuristic only** — never
+   trim tests or correctness to fit it.
+
+## Tasks
+
+- [x] **T1** Commit the pending block as-is (15 files, `git diff --stat`
+      already inspected by the parent: 161 insertions, 57 deletions).
+      Conventional Commit message describing the 2026-12-09 block from
+      `docs/changelog.md`. No edit to those files inside this task.
+- [x] **T2** Profile-shape truth: align `schemas/profile.schema.json`,
+      `channels/profile.guide.yaml`, both live profiles, `validate.py`
+      checks and `brief.py` reads. Add a drift-guard test (schema-declared
+      keys vs guide keys vs live-profile keys vs keys read by
+      validate/brief). Fix the guide's phantom
+      `tests/test_profile_readers.py` claim — point it at the real guard or
+      create the named test if that is the honest fix.
+- [ ] **T3** Minimal tests: `store.py` (atomic transaction, SHA mismatch
+      refused, duplicate stage on resume refused), `probe.py` dry path,
+      `measure.py` `plan()` against a fixture. One test per contract, no
+      ceremony beyond it.
+- [ ] **T4** CI: add `bash tests/test_gate.sh` to
+      `.github/workflows/ci.yml` after the canonical suite.
+- [ ] **T5** Doc sync: `AGENTS.md` kinds list gains `research`; README tool
+      table lists all of `tools/`; `docs/context.md` tool list completed;
+      `workers/README.md` voice row corrected to the chosen engine
+      (verify against `workers/voice.md` and the changelog, do not guess);
+      `docs/changelog.md` dated entry; `docs/roadmap.md` debts closed or
+      adjusted to what actually landed.
+- [ ] **T6** `narration_lint.py`: a missing `retention.cta` must produce the
+      project's named refusal, not a raw `KeyError` traceback. Small fix +
+      one test.
+- [ ] **T7** Prose narration preparation — **blocked pending operator
+      decision**: channel/regime and topic. Once decided: load the regime's
+      writer craft through the door (`python3 tools/load.py oficio <name>`),
+      resolve the channel with `tools/brief.py`, write the prose narration,
+      and check it with `tools/narration_lint.py` and `tools/guion.py` (dry
+      socket resolution only — no voice call). Location and shape follow the
+      existing e2e/lint precedents in `tests/e2e/`.
+
+## Route declaration (why delegated)
+
+| Task | Route | Trigger evidence |
+| --- | --- | --- |
+| T1–T6 | delegated direct, **one writer** | writer trigger: 2+ non-trivial files per task; preparation trigger: reading prepares each write |
+| T7 | pending decision, then delegated | needs the craft through the door plus brief/lint tooling |
+| this feature doc | inline (parent) | one already-understood file |
+
+No SDD: the operator accepted the review's recommended order in this
+conversation; no remaining spec/design ambiguity needs a planning stack.
+
+## Acceptance criteria
+
+- [ ] T1's commit exists and contains exactly the 15 pending files, no more.
+- [ ] `python3 tools/validate.py pasado-oscuro` and
+      `python3 tools/validate.py desde-el-inmaterium` exit 0.
+- [ ] A deliberately broken profile key (e.g. an undeclared
+      `representation.instruments` omission) is refused by `validate.py` or
+      the drift-guard test — proven, not asserted.
+- [ ] `python3 -m unittest discover -s tests` green, including the new
+      store/probe/measure tests and the T6 refusal test.
+- [ ] `bash tests/test_gate.sh` green and present in CI.
+- [ ] All six regime flows resolve: `python3 tools/flows.py <regime>` exit 0.
+- [ ] Every task closes with its own work-unit commit on `docs-hygiene`;
+      commit identities recorded in Progress below.
+- [ ] T7 stays unchecked until the operator decides; no narration artifact
+      is invented in the meantime.
+
+## Checks (run every task close)
+
+```
+python3 -m unittest discover -s tests
+bash tests/test_gate.sh
+python3 tools/validate.py pasado-oscuro
+python3 tools/validate.py desde-el-inmaterium
+for r in dramatic-history technical-documentation lore-canon curious-facts fiction-original current-affairs; do python3 tools/flows.py "$r" >/dev/null || echo "FLOW FAIL $r"; done
+```
+
+Plus, only where a task touches it: `python3 tools/brief.py <channel>`
+(`_unresolved_names` must be empty) and `python3 tools/probe.py` dry paths.
+Known environmental expectation, NOT a failure: `narration_lint.py` over
+`tests/e2e/segmenter-cap2/evidence/segmented-cap2.yaml` exits 1 with the
+recorded 51-ceiling / 11-breath counts.
+
+## Progress
+
+- 2026-12-12: feature doc created by the parent before the first source
+  write; T1–T6 delegated to one writer; T7 blocked on the operator's
+  channel/topic decision.
+- T1 (commit `17f606f`, doc update rides T2 because T1 contains exactly the
+  15 pending files): 161 insertions / 57 deletions verified before commit;
+  after: unittest 147 OK, gate 5 ok, validate both channels OK, six flows OK.
+- T2: profile-shape truth landed (progress hash recorded with T3).
+
+## Decisions log
+
+- **2026-12-12 — schema enforced without a new dependency.** The schema
+  becomes the accurate declarative contract; enforcement lives in
+  `validate.py` hand-checks plus a drift-guard test, honouring the
+  stdlib + `yaml` idiom and CI's single-dependency install.
+- **2026-12-12 — T1 before T2.** The pending block is committed verbatim
+  first, so later alignment edits diff against committed truth instead of
+  rewriting uncommitted operator work in place.

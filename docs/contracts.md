@@ -102,15 +102,17 @@ single owner of the key structure; the example profile is a valid instance.
 - **L7** `[wired]` is a claim with a reader. A key tagged `[wired]` is read by the
   code during a stub run, at key granularity; a key with no tag is treated as
   `[planned]`; `profile_version` is read by the schema validator. *Guard*:
-  `tests/test_profile_readers.py` — verified by mutation (a dead nested key and a
-  dead block both fail).
+  `tests/test_profile_shape.py` — schema-declared keys, guide keys, live-profile
+  keys and the keys `validate.py`/`brief.py` read must name one shape, and
+  deliberately broken profile copies (an omitted `instruments`, an undeclared
+  key, an out-of-bounds value) are refused by `validate.py` by name.
 
 **How to extend it.** Add the key to the schema with its `x-contract`,
 `x-status` and `x-why`; add it to `channels/profile.guide.yaml`; declare its
 reader; ship its guard. A key without a reader is `[planned]`, never presented as
 `[wired]`.
 
-**Guards.** `tests/test_profile_contract.py`, `tests/test_profile_readers.py`.
+**Guards.** `tests/test_profile_shape.py`.
 
 ---
 

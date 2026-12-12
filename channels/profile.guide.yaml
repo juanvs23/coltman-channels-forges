@@ -28,8 +28,11 @@
 #   An unknown key is rejected: it would claim a reader it does not have.
 #
 # ── STATUS LEGEND ──────────────────────────────────────────────────────────
-#   [wired]    a reader consumes it today. This is a CLAIM, and a test proves it
-#              (tests/test_profile_readers.py).
+#   [wired]    a reader consumes it today. This is a CLAIM; the declared key
+#              structure (schema, this guide, the live profiles and the
+#              validate/brief readers) is guarded against drift by
+#              tests/test_profile_shape.py — check the reader before trusting
+#              any single tag.
 #   [planned]  declared, read in a later roadmap phase (docs/roadmap.md).
 #   [retired]  declared on purpose, NEVER read; visible so intent is not lost.
 #   A key with no tag is treated as [planned]. Only [wired] is a claim.
@@ -85,6 +88,10 @@ structure:
   kind: actos                         # [planned] a name from the structures catalog
   template: narrative-history         # [planned] a name from the structures catalog
   formats: ["16:9"]                   # [planned]
+  # delivery:                         # [planned] optional, declared by pasado-oscuro;
+  #   ratio: { long: 1, short: 3 }    #   a delivery policy, not a content one; no
+  #   shorts_are: "..."               #   reader yet — declared, never claimed wired.
+  #   cut_from: "..."                 # language: channel for the two prose values
 
 # -----------------------------------------------------------------------------
 # CONTRACT 11 — RESEARCH
@@ -175,6 +182,8 @@ image:
                                       # [planned] roster the visual pass may draw from
   style_palette: default              # [wired]  read into the manifest
   representation:
+    scope: image                      # [wired] the side these instruments govern
+    instruments: [violence-implied]   # [wired] names in catalogs/intensity/, scope: image
     directives:                       # [planned] language: channel — image content law
       - "Represent violence implicitly and stylized, never graphically."
       - "No invented faces for documented people; use trace and silhouette."
@@ -211,6 +220,9 @@ seo:
                                       # language: channel
   hashtags: ["#history", "#documentary"]   # language: channel
   max_hashtags: 3                     # [wired]
+  representation:                     # [wired] the voice's instruments, symmetric to the frame's
+    scope: narration                  # [wired] the side these instruments govern
+    instruments: [aftermath-not-act]  # [wired] names in catalogs/intensity/, scope: narration
   brand_limits: >-                    # [planned] language: channel — narration content law
     Documented violence may be described faithfully. No gratuitous gore, no
     sadistic detail without a documented basis. The image has its own law

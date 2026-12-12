@@ -99,7 +99,6 @@ def brief(channel_id: str) -> dict:
         "kind": st.get("kind"),
         "template": st.get("template"),
         "formats": st.get("formats"),
-        "target_duration_min": st.get("target_duration_min"),
     }
     for key, path in (("kind", "structure.kind"), ("template", "structure.template")):
         catalog = RESOLVERS[path][0]
