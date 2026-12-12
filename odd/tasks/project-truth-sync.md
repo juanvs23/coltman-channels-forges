@@ -109,7 +109,7 @@ Out:
       (verify against `workers/voice.md` and the changelog, do not guess);
       `docs/changelog.md` dated entry; `docs/roadmap.md` debts closed or
       adjusted to what actually landed.
-- [ ] **T6** `narration_lint.py`: a missing `retention.cta` must produce the
+- [x] **T6** `narration_lint.py`: a missing `retention.cta` must produce the
       project's named refusal, not a raw `KeyError` traceback. Small fix +
       one test.
 - [ ] **T7** Prose narration preparation — **blocked pending operator
@@ -133,19 +133,19 @@ conversation; no remaining spec/design ambiguity needs a planning stack.
 
 ## Acceptance criteria
 
-- [ ] T1's commit exists and contains exactly the 15 pending files, no more.
-- [ ] `python3 tools/validate.py pasado-oscuro` and
+- [x] T1's commit exists and contains exactly the 15 pending files, no more.
+- [x] `python3 tools/validate.py pasado-oscuro` and
       `python3 tools/validate.py desde-el-inmaterium` exit 0.
-- [ ] A deliberately broken profile key (e.g. an undeclared
+- [x] A deliberately broken profile key (e.g. an undeclared
       `representation.instruments` omission) is refused by `validate.py` or
       the drift-guard test — proven, not asserted.
-- [ ] `python3 -m unittest discover -s tests` green, including the new
+- [x] `python3 -m unittest discover -s tests` green, including the new
       store/probe/measure tests and the T6 refusal test.
-- [ ] `bash tests/test_gate.sh` green and present in CI.
-- [ ] All six regime flows resolve: `python3 tools/flows.py <regime>` exit 0.
+- [x] `bash tests/test_gate.sh` green and present in CI.
+- [x] All six regime flows resolve: `python3 tools/flows.py <regime>` exit 0.
 - [ ] Every task closes with its own work-unit commit on `docs-hygiene`;
       commit identities recorded in Progress below.
-- [ ] T7 stays unchecked until the operator decides; no narration artifact
+- [x] T7 stays unchecked until the operator decides; no narration artifact
       is invented in the meantime.
 
 ## Checks (run every task close)
@@ -179,11 +179,12 @@ recorded 51-ceiling / 11-breath counts.
   5 ok, validate both OK, six flows OK, probe dry all four sockets exit 0.
 - T4 (commit `2793796`, doc update rides T5): after: unittest 164 OK, gate
   5 ok, validate both OK, six flows OK.
-- T5: doc sync landed — `research` in `AGENTS.md`, all eleven `tools/` files
-  in README/context, voice row corrected to Chatterbox/`storyteller_grave`
-  (verified in `workers/voice.md` and changelog 2026-12-08), changelog entry
-  dated 2026-12-12, roadmap schema debt closed and `CONTRACT-GUARDS`
-  adjusted (progress hash recorded with T6).
+- T5 (commit `48ce538`, doc update rides T6): after: unittest 164 OK, gate
+  5 ok, validate both OK, six flows OK.
+- T6: missing `retention.cta` (and `reading_rate_wpm`) now refuse by name
+  through the tool's `UNREADABLE` exit 2, proven at the command with a temp
+  channel fixture; the known cap2 expectation still exits 1 with 51 ceiling
+  / 11 breath (progress hash recorded in the closing doc commit).
 
 ## Decisions log
 

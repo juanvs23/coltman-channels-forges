@@ -8,6 +8,7 @@ must find exactly those.
 from __future__ import annotations
 
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -271,6 +272,29 @@ class TheCtaCase(unittest.TestCase):
             self.assertEqual(cta_policy["protected_first_s"], 15)
             self.assertIn("subscribe", cta_policy["kinds"])
             self.assertEqual(profile["narrator"]["reading_rate_wpm"], 150)
+
+    def test_a_channel_with_no_cta_policy_is_refused_by_name_not_a_traceback(self) -> None:
+        fixture = ROOT / "channels" / "tmp-lint-no-cta"
+        self.addCleanup(shutil.rmtree, fixture, ignore_errors=True)
+        fixture.mkdir(parents=True, exist_ok=True)
+        (fixture / "profile.yaml").write_text(
+            "id: tmp-lint-no-cta\nnarrator:\n  reading_rate_wpm: 150\n", encoding="utf-8")
+        with tempfile.TemporaryDirectory() as directory:
+            plan = Path(directory) / "plan.json"
+            script = Path(directory) / "script.json"
+            ctas = Path(directory) / "ctas.json"
+            plan.write_text(json.dumps(CTA_PLAN), encoding="utf-8")
+            script.write_text(json.dumps(make_script()), encoding="utf-8")
+            ctas.write_text(json.dumps(good_ctas()), encoding="utf-8")
+            result = subprocess.run(
+                [sys.executable, str(ROOT / "tools" / "narration_lint.py"), str(REAL),
+                 "--plan", str(plan), "--script", str(script), "--ctas", str(ctas),
+                 "--channel", "tmp-lint-no-cta"],
+                capture_output=True, text=True)
+        self.assertEqual(result.returncode, 2, result.stderr)
+        self.assertIn("declares no `retention.cta` policy", result.stderr)
+        self.assertNotIn("Traceback", result.stderr)
+        self.assertNotIn("KeyError", result.stderr)
 
 
 class TheSpokenWordsCase(unittest.TestCase):

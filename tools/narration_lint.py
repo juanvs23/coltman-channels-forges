@@ -260,10 +260,22 @@ def main(argv: list[str]) -> int:
             if not (plan_path and script_path and channel):
                 raise ValueError("--ctas needs --plan, --script and --channel")
             profile = yaml.safe_load((Path(__file__).resolve().parents[1] / "channels" / channel / "profile.yaml").read_text(encoding="utf-8"))
+            if not isinstance(profile, dict):
+                raise ValueError(f"channel {channel!r} has no readable profile")
+            retention = profile.get("retention")
+            policy = retention.get("cta") if isinstance(retention, dict) else None
+            if not isinstance(policy, dict):
+                raise ValueError(f"channel {channel!r} declares no `retention.cta` policy — "
+                                 "--ctas needs it; declare it or do not run --ctas for this channel")
+            narrator = profile.get("narrator")
+            rate = narrator.get("reading_rate_wpm") if isinstance(narrator, dict) else None
+            if rate is None:
+                raise ValueError(f"channel {channel!r} declares no `narrator.reading_rate_wpm` — "
+                                 "--ctas needs it to estimate CTA times")
             found += lint_ctas(json.loads(Path(ctas_path).read_text(encoding="utf-8")),
                                json.loads(Path(plan_path).read_text(encoding="utf-8")),
                                json.loads(Path(script_path).read_text(encoding="utf-8")),
-                               profile["retention"]["cta"], profile["narrator"]["reading_rate_wpm"])
+                               policy, rate)
     except (OSError, yaml.YAMLError, ValueError) as error:
         print(f"UNREADABLE: {error}", file=sys.stderr)
         return 2

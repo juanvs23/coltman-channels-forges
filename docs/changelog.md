@@ -19,7 +19,9 @@ each; CI runs `bash tests/test_gate.sh` right after the canonical suite. Doc syn
 list every file in `tools/`, and `workers/README.md` names the chosen voice engine —
 Chatterbox behind `storyteller_grave` at its defaults (`workers/voice.md`, 2026-12-08) —
 instead of Ming-3. The roadmap's schema debt is closed; `CONTRACT-GUARDS` advances by
-contract 1's guard and stays open for the rest.
+contract 1's guard and stays open for the rest. And `narration_lint.py --ctas` refuses a
+channel with no `retention.cta` policy by name (exit 2), where it used to die with a raw
+`KeyError` traceback.
 
 ## 2026-12-09 · the reading rate gets one meaning; the thirteen agents reviewed again
 
