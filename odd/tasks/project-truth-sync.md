@@ -112,12 +112,18 @@ Out:
 - [x] **T6** `narration_lint.py`: a missing `retention.cta` must produce the
       project's named refusal, not a raw `KeyError` traceback. Small fix +
       one test.
-- [ ] **T7** Prose narration preparation — **blocked pending operator
-      decision**: channel/regime and topic. Once decided: load the regime's
-      writer craft through the door (`python3 tools/load.py oficio <name>`),
-      resolve the channel with `tools/brief.py`, write the prose narration,
-      and check it with `tools/narration_lint.py` and `tools/guion.py` (dry
-      socket resolution only — no voice call). Location and shape follow the
+- [x] **T7** Prose narration preparation — operator decided 2026-12-12:
+      channel `pasado-oscuro` (regime `dramatic-history`, writer
+      `screenwriter`); the operator only wants to SEE the narration text.
+      Standing suspicion to verify with evidence, not assume: narrations
+      carry excess prose and little content, padding toward word/duration
+      numbers and losing substance. The specimen must therefore be
+      content-first (facts govern length; no padding to a target), loaded
+      through the door (`python3 tools/load.py oficio screenwriter`),
+      resolved with `tools/brief.py pasado-oscuro`, and checked with
+      `tools/narration_lint.py` and `tools/guion.py` (dry socket resolution
+      only — no voice call). Audit the existing cap2 narration and the new
+      specimen with the SAME density metrics. Location and shape follow the
       existing e2e/lint precedents in `tests/e2e/`.
 
 ## Route declaration (why delegated)
@@ -187,6 +193,20 @@ recorded 51-ceiling / 11-breath counts.
   tool's `UNREADABLE` exit 2, proven at the command with a temp channel
   fixture; the known cap2 expectation still exits 1 with 51 ceiling / 11
   breath. After: unittest 165 OK, gate 5 ok, validate both OK, six flows OK.
+- T7 (commit `399097a`, this closing doc commit is the immediately following
+  commit for the hash record): content-first specimen at
+  `tests/e2e/prosa-pasado-oscuro/` (same cap2 subject, facts restricted to
+  cap2 prose; prose + segmented YAML committed at folder root because
+  `evidence/` is gitignored and cap2's prose is untracked). Observed:
+  `narration_lint.py` 0 violations exit 0; `guion.py` exit 0, 42 lines
+  resolved dry to `storyteller-grave`, no voice called; `validate.py
+  pasado-oscuro` OK; `brief.py` `_unresolved_names` `[]`; unittest Ran 165
+  OK. Same-method metrics (words / sentences / avg / numbers-per-100 /
+  proper-per-100): cap2 3021 / 167 / 18.09 / 2.88 / 0.70 vs specimen
+  626 / 42 / 14.90 / 4.31 / 1.92 — suspicion nuanced: confirmed for the
+  cap2 specimen, but the numeric target lives in writer-identity/segmented
+  metadata and rate arithmetic, not in the profile philosophy or the lint
+  (ceiling/breath/hook only). Full evidence in the folder README.
 
 ## Decisions log
 
