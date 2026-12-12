@@ -170,12 +170,23 @@ every attempt —
 - names and figures exact (the diff against the brief's exact block);
 - statuses (a DESCONOCIDO never stated as documented);
 - nothing outside the brief;
-- length in range —
+- the complete script's measured duration (the sum of all its chapters) —
 
 are a **verification** problem, not a generation problem. The architecture the
 project already uses for montage (`tools/gate.sh`: a composition that fails
 the law does not render) has no sibling for prose yet. Building it was
 proposed and is not built. See `docs/roadmap.md`, debt `PROSE-LINT`.
+
+**Duration scope (2026-12-12).** A duration figure belongs to the COMPLETE
+script —the sum of all its chapters, measured at the channel's reading rate
+with the silences included— never to a single chapter. A chapter's length is
+an outcome of its material: a short chapter is declared at its measured
+length, not padded to a figure. A script-level total, when a complete script
+declares one, constrains how much material is commissioned; it never obliges
+prose inside a chapter to stretch. The runs above were judged against an
+unscoped "length in range" and per-chapter targets; that reading is
+superseded (see `docs/changelog.md`, 2026-12-12), and the runs themselves
+stand as record.
 
 ## Registry of the files this record refers to
 

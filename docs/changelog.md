@@ -2,6 +2,27 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-12 · a duration figure belongs to the complete script, never to a chapter
+
+The operator's rule, stated after the T7 specimen audit: a duration figure
+belongs to the COMPLETE script —the sum of all its chapters— never to a single
+chapter. Trying to make one chapter carry the whole script's duration is
+exactly what produces prose padding; a chapter's length is an outcome of its
+material, and a short chapter is declared, not filled. Rescoped to match: the
+screenwriter's identity no longer hands a chapter "twenty to twenty-seven
+minutes" (that band now names the complete script, with no chapter inheriting
+it); the segmenter no longer emits a per-chapter `duration_target_min` or a
+`shortfall` — a chapter carries `duration_estimate_s` as a measured outcome,
+and a script-level total, when a complete script declares one, is the sum of
+the chapter estimates at script level; `docs/narration-engine.md`'s unscoped
+"length in range" is superseded by the same scope statement, and
+`reading_rate_wpm: 150` stays what it was — the global pace the finished piece
+(complete script, silences included) is measured against, never a chapter
+quota. Guarded in `tests/test_oficios.py`. The cap2 e2e evidence
+(`tests/e2e/screenwriter-cap2/`, `tests/e2e/segmenter-cap2/`) still records
+`duration_target_min`/`shortfall` against a 22-minute chapter target: it is
+historical record, untouched, and this doctrine supersedes its interpretation.
+
 ## 2026-12-12 · project truth sync: the schema enforced, the contract tools guarded, the docs caught up
 
 The review's recommended order, landed as work units on `docs-hygiene`. The pending

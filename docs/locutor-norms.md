@@ -55,7 +55,9 @@ that pauses distort it, mostly in slow speech), and it says how paces are *named
 which is *best* for narrating. Rodero (pilot, radio news; secondary) prefers a moderate,
 varied pace and dislikes abuse of pauses. Blog and vendor figures (130-160 words/min,
 ACX about 155 for English audiobooks) agree with each other and carry no method: rumor,
-used only as a sanity check on `narrator.reading_rate_wpm: 150`.
+used only as a sanity check on `narrator.reading_rate_wpm: 150` —the GLOBAL pace of the
+finished piece, the complete script (all its chapters with their silences), never a
+per-chapter quota a chapter must fill.
 
 ## 3. What the engine does (measured here, not from literature)
 

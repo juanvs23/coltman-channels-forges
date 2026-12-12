@@ -111,6 +111,35 @@ class TheHandoffCase(unittest.TestCase):
             self.assertIn("22 words", (ROOT / "craft" / name).read_text(encoding="utf-8"), name)
         self.assertIn("22 words", read(ROOT / "agents" / "segmenter")[1])
 
+    def test_a_duration_figure_belongs_to_the_complete_script(self) -> None:
+        # Operator rule, 2026-12-12 (contract change; replaces the unscoped identity
+        # band): a duration belongs to the complete script, the sum of all its
+        # chapters. A single chapter never inherits that total, and a short
+        # chapter is declared, not padded. The old identity line made one chapter
+        # carry the whole script's minutes — exactly what produces prose padding.
+        body = read(ROOT / "agents" / "screenwriter")[1]
+        self.assertIn("belongs to the COMPLETE script", body)
+        self.assertIn("sum of all its chapters", body)
+        self.assertIn("never inherits that total", body)
+        self.assertIn("a short chapter is declared, not padded", body)
+        self.assertNotIn("a spoken narration of twenty to twenty-seven minutes", body)
+
+    def test_the_segmenter_reports_a_measured_estimate_never_a_chapter_target(self) -> None:
+        # Same 2026-12-12 contract change: the segmenter emits no per-chapter
+        # duration target and no shortfall field. A chapter carries a measured
+        # estimate as an outcome; a script-level total is the sum of the chapter
+        # estimates and lives at script level. Prohibition prose may still name
+        # "target"/"shortfall"; the emitted fields and the old reporting verbs
+        # may not return.
+        body = read(ROOT / "agents" / "segmenter")[1]
+        self.assertIn("measured estimate", body)
+        self.assertIn("sum of its", body)
+        self.assertIn("`duration_estimate_s`", body)
+        self.assertNotIn("duration_target_min", body)
+        self.assertNotIn("shortfall:", body)
+        self.assertNotIn("duration against the declared target", body)
+        self.assertNotIn("report the shortfall", body)
+
     def test_no_agent_uses_tempo_to_pace_the_narration(self) -> None:
         # Replaces the 2026-12-07 test that required production to declare `tempo` and
         # the assembler to route it. The operator heard both stretchers sound robotic

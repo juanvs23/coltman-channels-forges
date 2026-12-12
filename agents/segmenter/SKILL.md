@@ -46,12 +46,16 @@ You receive, and only receive:
 There is no `scene_sheet` and no `brief`: those belong to the writer, and their
 work is already inside the narration.
 
-**The duration target arrives from analysis, not from you.** The competitive
-analysis declares how long this niche holds a listener; the writer wrote
-material to sustain it; you cut to it. When the narration does not reach it,
-**you report the shortfall and stop** —you do not slow the reading, you do not
-breath-pad, and you do not ask a model for filler. A short episode is a
-measurement, and the fix belongs to the brief, not to the cut.
+**No duration target arrives with a chapter.** A duration figure belongs to
+the COMPLETE script —the sum of all its chapters— when analysis declares one
+for the script as a whole, and it lives at script level, never copied into a
+chapter as its target. You cut the narration you were given and report its
+**measured estimate** (`duration_estimate_s`: speech plus the silences you
+wrote) as an outcome, never as a shortfall against a target —you do not slow
+the reading, you do not breath-pad, and you do not ask a model for filler. A
+short chapter is declared at its measured length, not padded, and the fix for
+a script that comes up short belongs to the brief and its material, not to
+the cut.
 
 ## Craft
 
@@ -103,11 +107,12 @@ date, a marked gap, or the CTA's placement.
 5. **Count, with one formula.** `speech_s = speech_words / articulation_wpm × 60`
    (the voice's own rate, silences excluded, inner punctuation breath included);
    `duration_s = speech_s + Σ pause_after_ms / 1000`; `global_wpm = speech_words /
-   duration_s × 60`. Report `global_wpm` against `narrator.reading_rate_wpm` and the
-   duration against the declared target, with the difference named. Never divide the
+   duration_s × 60`. Report `global_wpm` against `narrator.reading_rate_wpm`, and
+   the duration as your measured estimate —an outcome of the words and silences
+   you wrote, never a gap against a chapter target. Never divide the
    words by the global rate **and** add the silences: the global rate already
-   contains them, so that counts them twice. Do not tune the cut to close a gap you
-   were told to report.
+   contains them, so that counts them twice. Do not tune the cut to reach a
+   duration figure.
 
 **On silence.** It is written in milliseconds, never asked of the model, and
 never used to hide a short episode. A silence after a reveal is longer than a
@@ -120,8 +125,8 @@ time-stretch (`tempo` is not for narration: it sounds robotic). The budget is
 `speech_words × (1 / reading_rate_wpm − 1 / articulation_wpm) × 60` seconds, spread
 over the lines by what each beat needs (longer after a reveal, longest before a
 question, short inside a run of facts). Spacing the piece to its rate is required;
-padding a short episode to reach a duration target is forbidden: the first is sized
-by words and the channel's rate, the second by a gap you were told to report. When
+padding a short chapter to reach a duration figure is forbidden: the first is sized
+by words and the channel's rate, the second by a figure no chapter is obliged to reach. When
 the profile declares no `articulation_wpm` the voice has not been measured: write the
 silences by the beats, report the `global_wpm` you reached, and do not claim the rate
 was met. You own `pause_after_ms`; `production` does not declare it and the
@@ -135,12 +140,11 @@ that line. A character who never speaks in the prose never speaks here.
 
 ```yaml
 episode: <channel>/<chapter>
-duration_target_min: <from analysis>
 speech_words: <counted, speaker marks excluded>
 pause_total_ms: <Σ pause_after_ms>
 global_wpm: <speech_words / (speech_s + pauses) × 60>
 reading_rate_wpm: <copied from narrator.reading_rate_wpm>
-duration_estimate_s: <speech_s + pauses>
+duration_estimate_s: <speech_s + pauses>   # this chapter's measured estimate: an outcome, never a target
 voice_set: [<narration voice>, <optional second voice>]
 
 lines:
@@ -156,8 +160,11 @@ lines:
 
 scene_order: [hook, context, escalation]
 ctas: [{id: "cta1", line: 17, placed_by: retention}]
-shortfall: null                 # or: "<n> min short of the declared target"
 ```
+
+A complete script's declared total, when one exists, is the sum of its
+chapters' `duration_estimate_s` values and lives at script level; it is
+never emitted in a chapter's output.
 
 The reference file `channels/pasado-oscuro/assets/guion/guion-cap1.yaml` is this
 same shape in its human-readable form, with the scenes as comments and a source
@@ -166,7 +173,7 @@ fact keeps the pointer to the source that proves it, so the render never loses
 the evidence.
 
 Nothing is delivered outside the lines, the CTA placement, the count and the
-shortfall.
+measured estimate.
 
 ## Guard
 
@@ -182,15 +189,16 @@ not an annotation:
   order, and every deviation is declared by name, not moved in silence;
 - **nothing added** —no sentence, figure, name or gap entered from your side;
 - **silence written** —every line carries an explicit `pause_after_ms`, sized to
-  the channel's rate and never to reach a duration target;
+  the channel's rate and never to reach a duration figure;
 - **two voices at most** —a second voice exists only where the writer put a
   mouth, and never opens a scene;
 - **CTA honoured** —each CTA sits where retention placed it, with at least its
   `gap_ms` of silence on both sides, and never right before a hook; a placement that
   landed inside a claim or before a hook was sent back, not moved;
-- **duration reported** —`speech_words`, `global_wpm` against `reading_rate_wpm`,
-  the duration estimate and the shortfall are declared, and the shortfall was
-  reported rather than cut around;
+- **duration reported as measured** —`speech_words`, `global_wpm` against
+  `reading_rate_wpm` and `duration_estimate_s` are declared as outcomes of the
+  cut; no chapter target is emitted and no shortfall against one is reported,
+  and the estimate was reported rather than cut around to reach a figure;
 - **breathing** —no sentence of the narration is over the ceiling in
   `craft/prose.md` (22 words), and no line of more than about 12 words has no
   comma or full stop inside it; the batch that breaks it goes back to the writer,

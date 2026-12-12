@@ -289,7 +289,7 @@
           "minimum": 100,
           "maximum": 220,
           "x-status": "planned",
-          "x-why": "The GLOBAL pace of the finished piece, in words per minute, silences included: the number a script is written and timed for. The voice articulates faster (see articulation_wpm); the difference is closed by the silence the segmenter writes between lines, never by a time-stretch (`tempo` sounds robotic)."
+          "x-why": "The GLOBAL pace of the finished piece, in words per minute, silences included: the number the complete script (all its chapters) is measured against — never a quota a single chapter must fill. The voice articulates faster (see articulation_wpm); the difference is closed by the silence the segmenter writes between lines, never by a time-stretch (`tempo` sounds robotic)."
         },
         "articulation_wpm": {
           "type": "integer",
