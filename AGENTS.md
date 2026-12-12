@@ -23,7 +23,7 @@ python3 tools/load.py <kind> <name>
 ```
 
 `oficio` · `style` · `voice` · `delivery` · `direction` · `structure` ·
-`music` · `transition` · `media` · `channel`
+`music` · `transition` · `media` · `channel` · `research`
 
 One call, one file, or a refusal. There is no second door, no glob, no
 "let me look at the folder". If the door refuses, the name is wrong: fix the

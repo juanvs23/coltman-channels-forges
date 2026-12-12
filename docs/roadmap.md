@@ -155,11 +155,14 @@ marker names the shortcut; the resolution is a step here, not a wish.
 - [ ] **Create the community** (the operator's, wanted soon). It does not exist, so no profile
   declares it and `retention` writes no community CTA; when it does, add `retention.cta.community`
   (`say`, `url`) and `community` to `kinds` in each profile.
-- [ ] **The profile schema is not enforced and has drifted** (found 2026-12-08). `tools/validate.py`
-  checks names only: a `gap_ms` of 99999 passed. Validated by hand with `jsonschema`, both real
-  channels fail the schema on 7 keys that predate this work (`structure.delivery`,
-  `image.representation`, `seo.representation`). Enforce it in `validate.py` and bring the
-  schema up to the profiles.
+- [x] **The profile schema is enforced and brought up to the profiles** (found 2026-12-08, landed
+  2026-12-12 in `project-truth-sync`). `tools/validate.py` now hand-checks the schema (stdlib
+  only, no `jsonschema` dependency): undeclared keys, missing required blocks and out-of-bounds
+  values such as a `gap_ms` of 99999 are refused by name. The schema declares what the live
+  profiles and readers already said (`representation.scope` + `instruments` on both sides,
+  `structure.delivery` as [planned]); `directives` is optional and [planned]. Drift between
+  schema, guide, live profiles and the validate/brief readers is guarded by
+  `tests/test_profile_shape.py`.
 - [ ] **The narration sounds rushed, flat and empty: four causes, four fixes**
   (`tests/e2e/pacing-diagnosis/`). (1) Pace: the voice speaks at 192–198 wpm
   against a 137 design; a time-stretch was tried and **rejected by ear** (robotic), so the
@@ -343,8 +346,12 @@ key that chooses an adapter (`adapters:`); that is the swap point for paid tools
 ### [DEBT] CONTRACT-GUARDS — `docs/contracts.md` names guards that are not here
 
 **What was shortcut:** the registry was copied from the origin project with its
-26 named guards (`tests/test_*_contract.py` and others); none exist in this
-repository, and a provenance notice opens the file. **Why justified:** the laws are
+26 named guards (`tests/test_*_contract.py` and others); none existed in this
+repository when the debt was recorded, and a provenance notice opens the file.
+**Progress 2026-12-12:** contract 1's profile-shape guard now exists
+(`tests/test_profile_shape.py`, with `validate.py` enforcing the schema by
+hand-checks) and the registry's claim for that guard was corrected; the rest
+of the named guards are still absent. **Why justified:** the laws are
 the reference and the five suites that run here cover the door, the sockets, the
 crafts, the flows and the research. **Target:** for each law, port its guard or
 retire the law from the registry. **Steps:** (1) list the laws whose guard is

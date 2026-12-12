@@ -9,7 +9,7 @@ endpoint or a version. If one does, it has taken a level below its own.
 
 | Worker | Calls | Replaced by |
 | --- | --- | --- |
-| `voice.md` | `voice-forge` —local TTS, Ming-3 + tone-color-vc | any TTS |
+| `voice.md` | `voice-forge` —local TTS, Chatterbox (the channel voice `storyteller_grave`, at its defaults) | any TTS |
 | `music.md` | `ACE-Step` —local music composition | any music model |
 | `images.md` | `coltman-images-service` —FLUX.2 klein / MOSS-Image | any image model |
 | `render.md` | `HyperFrames` —HTML to MP4, deterministic | any renderer |

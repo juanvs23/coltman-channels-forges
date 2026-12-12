@@ -29,7 +29,7 @@ second door and no glob. Read `AGENTS.md` before anything else: it is the law.
 | `agents/` | the thirteen crafts as files behind the door. Never installed |
 | `flows/` | the declarative flow: closed contract vocabulary, the shared tail, six regime flows — resolved by `tools/flows.py`, never executed |
 | `craft/` | the writing law: `law.md`, `montage.md`, `rubric.md`, `scenes.md`, `prose.md`, `prose-prompt.md`, `platform.md` |
-| `tools/` | `validate.py` (every NAME resolves), `brief.py` (the plan an agent can hold), `load.py` (the door), `flows.py` (a regime's graph, V1–V5), `measure.py`, `gate.sh` |
+| `tools/` | `validate.py` (every NAME resolves; the profile schema is enforced), `brief.py` (the plan an agent can hold), `load.py` (the door), `flows.py` (a regime's graph, V1–V5), `guion.py` (segmented lines become the voice socket's script), `store.py` (durable run state), `probe.py` (a candidate tool, tested before it is registered), `measure.py` (the montage numbers), `narration_lint.py` (prose, pacing and CTA checks), `spoken.py` (numbers spelled as words), `gate.sh` (the gate test's harness) |
 | `docs/` | context, roadmap, changelog, and the honest record of the narration engine |
 | `workers/` | the four sockets: how to call each tool and what any replacement must answer. The tools are replaceable; HyperFrames is the primary renderer, fframes the second option |
 

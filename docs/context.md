@@ -29,9 +29,9 @@ craft/                           the research and writing law: research, montage
 flows/                           the declarative flow: contract vocabulary,
                                   the shared tail, six regime flows —
                                   resolved by tools/flows.py, never executed
-tools/                           validate, brief, load, measure, gate, flows,
-                                  guion,
-                                  store.py
+tools/                           validate, brief, load, flows, guion, store,
+                                  probe, measure, narration_lint, spoken,
+                                  gate (the gate test's harness)
 workers/                         the four sockets (images, voice, music, render) as
                                   ports: how each tool is called and what any
                                   replacement must answer; watched candidates
@@ -84,9 +84,10 @@ addition of 2026-12-03, not a ported catalog.
    statuses, length) are verified by the operator's eye. See roadmap debt
    `PROSE-LINT`.
 3. **`docs/contracts.md` is the origin project's registry.** It predates
-   `craft/scenes.md` and `craft/platform.md`, and the 26 guards it names are not
-   in this repository; the crafts are authoritative. See roadmap debt
-   `CONTRACT-GUARDS`.
+   `craft/scenes.md` and `craft/platform.md`, and most of the 26 guards it
+   names are not in this repository (contract 1's profile-shape guard landed
+   2026-12-12 as `tests/test_profile_shape.py`); the crafts are authoritative.
+   See roadmap debt `CONTRACT-GUARDS`.
 4. **The chapter's second half is unwritten.** Chapter 1 exists (18 lines,
    798 words, ~6:27). Chapters 2–8 are briefs and beats; the 650's birth is
    briefed in `channels/pasado-oscuro/assets/guion/cap2-brief-completo.md`.

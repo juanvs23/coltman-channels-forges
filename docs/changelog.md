@@ -2,6 +2,25 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-12 · project truth sync: the schema enforced, the contract tools guarded, the docs caught up
+
+The review's recommended order, landed as work units on `docs-hygiene`. The pending
+2026-12-09 block was committed verbatim first. Then one profile-shape truth: the schema
+declares what the live profiles and the readers already said — `representation.scope` and
+`instruments` on both the image and the narration side, `structure.delivery` declared
+[planned] with no reader yet, `image.representation.directives` optional and [planned] —
+and the dead `structure.target_duration_min` read left `brief.py`. `tools/validate.py`
+hand-checks the schema with the standard library alone (no `jsonschema` dependency):
+an undeclared key, a missing required block or an out-of-bounds value is refused by name,
+proven on deliberately broken copies in `tests/test_profile_shape.py`. The guide's phantom
+guard citation is gone. `store.py`, `probe.py` and `measure.py` gained one contract test
+each; CI runs `bash tests/test_gate.sh` right after the canonical suite. Doc sync: the
+`research` kind joined the eleventh door kind in `AGENTS.md`, README and `docs/context.md`
+list every file in `tools/`, and `workers/README.md` names the chosen voice engine —
+Chatterbox behind `storyteller_grave` at its defaults (`workers/voice.md`, 2026-12-08) —
+instead of Ming-3. The roadmap's schema debt is closed; `CONTRACT-GUARDS` advances by
+contract 1's guard and stays open for the rest.
+
 ## 2026-12-09 · the reading rate gets one meaning; the thirteen agents reviewed again
 
 Five independent read-only reviews of the thirteen crafts (claims, not facts: the load-bearing ones

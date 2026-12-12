@@ -103,7 +103,7 @@ Out:
       ceremony beyond it.
 - [x] **T4** CI: add `bash tests/test_gate.sh` to
       `.github/workflows/ci.yml` after the canonical suite.
-- [ ] **T5** Doc sync: `AGENTS.md` kinds list gains `research`; README tool
+- [x] **T5** Doc sync: `AGENTS.md` kinds list gains `research`; README tool
       table lists all of `tools/`; `docs/context.md` tool list completed;
       `workers/README.md` voice row corrected to the chosen engine
       (verify against `workers/voice.md` and the changelog, do not guess);
@@ -177,8 +177,13 @@ recorded 51-ceiling / 11-breath counts.
   OK, six flows OK, `brief.py` `_unresolved_names` empty for both channels.
 - T3 (commit `8ae0314`, doc update rides T4): after: unittest 164 OK, gate
   5 ok, validate both OK, six flows OK, probe dry all four sockets exit 0.
-- T4: gate step added to CI right after the canonical suite; every other
-  step byte-identical (progress hash recorded with T5).
+- T4 (commit `2793796`, doc update rides T5): after: unittest 164 OK, gate
+  5 ok, validate both OK, six flows OK.
+- T5: doc sync landed — `research` in `AGENTS.md`, all eleven `tools/` files
+  in README/context, voice row corrected to Chatterbox/`storyteller_grave`
+  (verified in `workers/voice.md` and changelog 2026-12-08), changelog entry
+  dated 2026-12-12, roadmap schema debt closed and `CONTRACT-GUARDS`
+  adjusted (progress hash recorded with T6).
 
 ## Decisions log
 
