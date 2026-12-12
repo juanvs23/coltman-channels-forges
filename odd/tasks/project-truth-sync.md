@@ -143,7 +143,7 @@ conversation; no remaining spec/design ambiguity needs a planning stack.
       store/probe/measure tests and the T6 refusal test.
 - [x] `bash tests/test_gate.sh` green and present in CI.
 - [x] All six regime flows resolve: `python3 tools/flows.py <regime>` exit 0.
-- [ ] Every task closes with its own work-unit commit on `docs-hygiene`;
+- [x] Every task closes with its own work-unit commit on `docs-hygiene`;
       commit identities recorded in Progress below.
 - [x] T7 stays unchecked until the operator decides; no narration artifact
       is invented in the meantime.
@@ -181,10 +181,12 @@ recorded 51-ceiling / 11-breath counts.
   5 ok, validate both OK, six flows OK.
 - T5 (commit `48ce538`, doc update rides T6): after: unittest 164 OK, gate
   5 ok, validate both OK, six flows OK.
-- T6: missing `retention.cta` (and `reading_rate_wpm`) now refuse by name
-  through the tool's `UNREADABLE` exit 2, proven at the command with a temp
-  channel fixture; the known cap2 expectation still exits 1 with 51 ceiling
-  / 11 breath (progress hash recorded in the closing doc commit).
+- T6 (commit `b1eb1cd`, this closing doc commit is the immediately
+  following commit the task contract allows for the hash record): missing
+  `retention.cta` (and `reading_rate_wpm`) now refuse by name through the
+  tool's `UNREADABLE` exit 2, proven at the command with a temp channel
+  fixture; the known cap2 expectation still exits 1 with 51 ceiling / 11
+  breath. After: unittest 165 OK, gate 5 ok, validate both OK, six flows OK.
 
 ## Decisions log
 
