@@ -29,6 +29,10 @@ jobs:
       - name: run the canonical suite
         run: python3 -m unittest discover -s tests
 
+      # the gate test: a checker that does not run cannot pass a stale report
+      - name: run the gate test
+        run: bash tests/test_gate.sh
+
       # every NAME a channel declares must resolve against a catalog
       - name: validate both channels
         run: |

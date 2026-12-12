@@ -101,7 +101,7 @@ Out:
       refused, duplicate stage on resume refused), `probe.py` dry path,
       `measure.py` `plan()` against a fixture. One test per contract, no
       ceremony beyond it.
-- [ ] **T4** CI: add `bash tests/test_gate.sh` to
+- [x] **T4** CI: add `bash tests/test_gate.sh` to
       `.github/workflows/ci.yml` after the canonical suite.
 - [ ] **T5** Doc sync: `AGENTS.md` kinds list gains `research`; README tool
       table lists all of `tools/`; `docs/context.md` tool list completed;
@@ -175,8 +175,10 @@ recorded 51-ceiling / 11-breath counts.
 - T2 (commit `1dca586`, doc update rides T3): schema enforced by
   `validate.py` hand-checks; after: unittest 158 OK, gate 5 ok, validate both
   OK, six flows OK, `brief.py` `_unresolved_names` empty for both channels.
-- T3: store/probe/measure contract tests landed (progress hash recorded
-  with T4).
+- T3 (commit `8ae0314`, doc update rides T4): after: unittest 164 OK, gate
+  5 ok, validate both OK, six flows OK, probe dry all four sockets exit 0.
+- T4: gate step added to CI right after the canonical suite; every other
+  step byte-identical (progress hash recorded with T5).
 
 ## Decisions log
 
