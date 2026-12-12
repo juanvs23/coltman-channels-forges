@@ -124,3 +124,28 @@ spoken text, an English-only connector list applied to Spanish narration.
 Each entry in `docs/review-2026-12-07/` has a severity, a `file:line`, the quote, what it
 contradicts and a one-line fix. They are the reviewers' words; line numbers are as the
 door printed them on 2026-12-07 and will drift.
+
+## Addendum 2026-12-09: second review, five read-only reviewers
+
+Same method (a report is a claim). **Fixed today** (verified against the text): the reading
+rate (one meaning, `articulation_wpm`, the writers' `Z`, the segmenter's double count), `tempo`
+removed from production, the assembler, the schema and the guide, and the pause owner decided
+(the segmenter). **Reported and not yet verified or decided**, by weight:
+
+- The regime catalog for dramatic history still says the dramatisation "loses the fact" and the
+  craft hierarchy puts the regime above the crafts (screenwriter).
+- `narration_lint.py --ctas` cannot pass for a writer that declares no hooks (the three non-hook
+  writers): it demands a declared resolution and a peak.
+- The screenwriter's output template fails its own `--plan` check (the peak is the first hook's
+  resolution).
+- `upload` blocks on a thumbnail nobody produces and names a human gate that does not exist; its
+  archived path and duration range contradict the profile; the analyst is in no flow.
+- Pre-12-08 residue: storytelling and the three writers still say the retention agent scores the
+  rubric (`craft/rubric.md` says no downstream scorer exists); the documentary writer gives the CTA
+  place to the writer in one line and to retention in another.
+- The join key between scenes (`s1` / function names / `after_scene`), `instruct` and loudness,
+  bed, captions and shots with no owner (segmenter, production, assembler).
+- The subscribe rule can be unsatisfiable (peak followed by a hook); a fixed 30 s closing limit
+  in `narration_lint.py` is not a profile parameter.
+- Digits as written in `documentary-writer` (`3.11.4`) against `tools/spoken.py`, which refuses
+  ambiguous numbers.

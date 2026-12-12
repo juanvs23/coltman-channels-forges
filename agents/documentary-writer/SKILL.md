@@ -44,7 +44,7 @@ You receive, and only receive:
 
 | Input | From | Contains |
 | --- | --- | --- |
-| `profile` | the channel manifest | identity, language, register, duration |
+| `profile` | the channel manifest | identity, language, register, `narrator.reading_rate_wpm` |
 | `brief` | the research stage | the claims, each with version and locator, the declared absences |
 | `regime` | `catalogs/research/` | `dramatisation` (`may`, `may_not`, `undeclared`), what may be dramatised, what is rigid |
 | `source_notes` | the research stage | locators, or an explicit empty set |
@@ -126,7 +126,11 @@ On the material:
 ```
 
 `planning` is declared before prose is written, so the delivered narration can
-be checked against it. There is no `visual_sheets` key: this regime's material
+be checked against it, **except `estimated_duration`, which is back-filled after
+the prose**: `Y` is the spoken words (speaker marks are not counted), `Z` is
+`narrator.reading_rate_wpm` copied from the profile (the global rate, silences
+included) and `X = Y / Z`; it is a measurement, never a length to fill. There is no
+`visual_sheets` key: this regime's material
 needs no drawn frame, and an image generated for a versioned fact is decoration
 that can contradict the fact.
 

@@ -37,11 +37,10 @@ the channel did not choose.
 
 - **Direction**: how each shot is built — subject, action, lighting, camera,
   tension — and how the visual arc moves across acts.
-- **Voice**: the declared delivery stop, the emotional instruction, the pauses
-  that carry weight, and the **tempo**. The voice model reads at about 190 words
-  per minute whatever it is asked and a time-stretch is the one control that moves
-  it, so the tempo is the measured reading rate divided into the rate the analysis
-  declares (150 over a measured 190–194 is about 0.78). `1.0` means untouched.
+- **Voice**: the declared delivery stop and the emotional instruction. You declare
+  no tempo and no pause: a time-stretch sounds robotic and narration is never
+  stretched, and the pause after every line belongs to the segmenter, who sizes it
+  to `narrator.reading_rate_wpm`.
 - **Sound**: bed per mood, silence as a deliberate instrument, ducking under the
   voice by construction.
 - **Montage**: shot length rhythm, transitions, where the cut accelerates and
@@ -70,7 +69,7 @@ the channel did not choose.
     "direction": "<catalog name>",
     "style": "<catalog name>",
     "shot": {"subject": "...", "action": "...", "lighting": "...", "camera": "..."},
-    "voice": {"delivery": "<catalog name>", "instruct": "...", "tempo": 1.0},
+    "voice": {"delivery": "<catalog name>", "instruct": "..."},
     "sound": {"mood": "<catalog name>", "bed": "<catalog name>", "sfx": []},
     "montage": {"duration_s": 0, "transition_in": "<catalog name>"}
   }],

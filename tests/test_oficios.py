@@ -111,9 +111,30 @@ class TheHandoffCase(unittest.TestCase):
             self.assertIn("22 words", (ROOT / "craft" / name).read_text(encoding="utf-8"), name)
         self.assertIn("22 words", read(ROOT / "agents" / "segmenter")[1])
 
-    def test_production_declares_the_tempo_and_the_assembler_passes_it(self) -> None:
-        self.assertIn('"tempo"', read(ROOT / "agents" / "production")[1])
-        self.assertIn("tempo", read(ROOT / "agents" / "assembler")[1])
+    def test_no_agent_uses_tempo_to_pace_the_narration(self) -> None:
+        # Replaces the 2026-12-07 test that required production to declare `tempo` and
+        # the assembler to route it. The operator heard both stretchers sound robotic
+        # (2026-12-08): narration is paced by spacing, and the segmenter owns the pause.
+        self.assertNotIn('"tempo"', read(ROOT / "agents" / "production")[1])
+        self.assertNotIn("and tempo", read(ROOT / "agents" / "assembler")[1])
+        self.assertNotIn("one pace control", read(ROOT / "agents" / "assembler")[1])
+        for path in (ROOT / "schemas" / "profile.schema.json", ROOT / "channels" / "profile.guide.yaml"):
+            self.assertNotIn("`tempo` brings it", path.read_text(encoding="utf-8"), path.name)
+            self.assertNotIn("tempo` brings it to this", path.read_text(encoding="utf-8"), path.name)
+
+    def test_one_reading_rate_the_writers_read_and_the_segmenter_counts_once(self) -> None:
+        # The rate has one owner (the channel's `narrator` block) and one meaning: global,
+        # silences included. The old text divided by it and then added the silences.
+        for name in ("screenwriter", "canon-writer", "documentary-writer", "facts-writer"):
+            body = read(ROOT / "agents" / name)[1]
+            self.assertIn("narrator.reading_rate_wpm", body, f"{name} leaves Z free")
+            self.assertIn("back-filled after", body, f"{name} declares the estimate before the prose")
+        segmenter = read(ROOT / "agents" / "segmenter")[1]
+        self.assertIn("narrator.articulation_wpm", segmenter)
+        self.assertNotIn("the e2e used 150", segmenter)
+        self.assertIn("counts them twice", segmenter)
+        self.assertNotIn("pauses that carry weight", read(ROOT / "agents" / "production")[1])
+        self.assertIn("articulation_wpm", (ROOT / "schemas" / "profile.schema.json").read_text(encoding="utf-8"))
 
     def test_the_hook_must_carry_a_fact_and_no_rule_makes_atmosphere_the_only_legal_material(self) -> None:
         # the 2026-12-07 review traced the empty hook to rules that said what the hook

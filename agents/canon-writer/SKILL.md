@@ -44,7 +44,7 @@ You receive, and only receive:
 
 | Input | From | Contains |
 | --- | --- | --- |
-| `profile` | the channel manifest | identity, language, register, duration |
+| `profile` | the channel manifest | identity, language, register, `narrator.reading_rate_wpm` |
 | `brief` | the research stage | the claims established by the work, each with its full locator, the declared absences |
 | `regime` | `catalogs/research/` | `dramatisation` (`may`, `may_not`, `undeclared`), what may be dramatised, what is rigid |
 | `source_notes` | the research stage | locators, or an explicit empty set |
@@ -133,7 +133,11 @@ has been given a mouth, and a mark that names an id no anchor declares is a
 defect the segmenter rejects.
 
 `planning` is declared before prose is written, so the delivered narration can
-be checked against it. There is no `visual_sheets` key. The `narration` field
+be checked against it, **except `estimated_duration`, which is back-filled after
+the prose**: `Y` is the spoken words (speaker marks are not counted), `Z` is
+`narrator.reading_rate_wpm` copied from the profile (the global rate, silences
+included) and `X = Y / Z`; it is a measurement, never a length to fill. There is no
+`visual_sheets` key. The `narration` field
 carries oral prose with no temporal headings and no timecodes. Nothing is
 delivered outside the planning block and the scenes.
 

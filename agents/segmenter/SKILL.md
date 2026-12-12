@@ -40,7 +40,7 @@ You receive, and only receive:
 | `narration` | any writer | the complete spoken prose, in the channel's language, with its claims and gaps declared; spoken lines arrive marked `NARRADOR (VO):` / `PERSONAJE (id):`, and `id` is the character whose voice anchor the writer declared in `planning.anchors` |
 | `retention` | `agents/retention` | each CTA's **text**, its placement (`ctas` in `retention.json`: the scene it follows and the silence around it), and nothing else —the text is retention's, the line it lands on is yours |
 | `planning` | the writer | the declared scene order, the function each scene carries, and its `hooks`, `resolutions` and `peak` |
-| `profile` | the channel manifest | the duration target, the voice set, the language, the register |
+| `profile` | the channel manifest | `narrator.reading_rate_wpm` (global, silences included), `narrator.articulation_wpm` (the voice without silences, when measured), the voice roles, the language, the register |
 | `regime` | `catalogs/research/` | what is dramatised, and therefore which silences and which voices are admitted |
 
 There is no `scene_sheet` and no `brief`: those belong to the writer, and their
@@ -100,16 +100,32 @@ date, a marked gap, or the CTA's placement.
 4. **Read back with two filters**, from `craft/scenes.md` § *The hook's unit*:
    scene time or author time, and open circuit or closed circuit. A line in
    author time is cut, not repaired.
-5. **Count.** Sum the words, divide by the reading rate the analysis declares
-   (the e2e used 150 words per minute), **add every silence you wrote**
-   (`pause_after_ms`: 140 s in the chapter-2 run, which turned a reported 1.86 min
-   shortfall into 22.5 min against a 22 min target), and report the
-   achieved duration against the declared target with the difference named.
-   Do not tune the cut to close a gap you were told to report.
+5. **Count, with one formula.** `speech_s = speech_words / articulation_wpm × 60`
+   (the voice's own rate, silences excluded, inner punctuation breath included);
+   `duration_s = speech_s + Σ pause_after_ms / 1000`; `global_wpm = speech_words /
+   duration_s × 60`. Report `global_wpm` against `narrator.reading_rate_wpm` and the
+   duration against the declared target, with the difference named. Never divide the
+   words by the global rate **and** add the silences: the global rate already
+   contains them, so that counts them twice. Do not tune the cut to close a gap you
+   were told to report.
 
 **On silence.** It is written in milliseconds, never asked of the model, and
 never used to hide a short episode. A silence after a reveal is longer than a
 silence after a fact; a silence before a question is the longest of the three.
+
+**The silence budget is the channel's pace, not your taste.** The voice articulates
+faster than the channel's global rate (`narrator.articulation_wpm` against
+`narrator.reading_rate_wpm`); the difference is closed by spacing, never by a
+time-stretch (`tempo` is not for narration: it sounds robotic). The budget is
+`speech_words × (1 / reading_rate_wpm − 1 / articulation_wpm) × 60` seconds, spread
+over the lines by what each beat needs (longer after a reveal, longest before a
+question, short inside a run of facts). Spacing the piece to its rate is required;
+padding a short episode to reach a duration target is forbidden: the first is sized
+by words and the channel's rate, the second by a gap you were told to report. When
+the profile declares no `articulation_wpm` the voice has not been measured: write the
+silences by the beats, report the `global_wpm` you reached, and do not claim the rate
+was met. You own `pause_after_ms`; `production` does not declare it and the
+assembler only executes it.
 
 **On the voices.** The narration voice speaks when the narration speaks. The
 second voice speaks a line only when the writer put a mouth on it, and only for
@@ -120,7 +136,11 @@ that line. A character who never speaks in the prose never speaks here.
 ```yaml
 episode: <channel>/<chapter>
 duration_target_min: <from analysis>
-achieved_words: <counted>
+speech_words: <counted, speaker marks excluded>
+pause_total_ms: <Σ pause_after_ms>
+global_wpm: <speech_words / (speech_s + pauses) × 60>
+reading_rate_wpm: <copied from narrator.reading_rate_wpm>
+duration_estimate_s: <speech_s + pauses>
 voice_set: [<narration voice>, <optional second voice>]
 
 lines:
@@ -161,15 +181,16 @@ not an annotation:
 - **scene order honoured** —the emitted scenes follow the writer's declared
   order, and every deviation is declared by name, not moved in silence;
 - **nothing added** —no sentence, figure, name or gap entered from your side;
-- **silence written** —every line carries an explicit `pause_after_ms`, and no
-  silence was used to reach a duration;
+- **silence written** —every line carries an explicit `pause_after_ms`, sized to
+  the channel's rate and never to reach a duration target;
 - **two voices at most** —a second voice exists only where the writer put a
   mouth, and never opens a scene;
 - **CTA honoured** —each CTA sits where retention placed it, with at least its
   `gap_ms` of silence on both sides, and never right before a hook; a placement that
   landed inside a claim or before a hook was sent back, not moved;
-- **duration reported** —achieved words, rate and shortfall are declared, and
-  the shortfall was reported rather than cut around;
+- **duration reported** —`speech_words`, `global_wpm` against `reading_rate_wpm`,
+  the duration estimate and the shortfall are declared, and the shortfall was
+  reported rather than cut around;
 - **breathing** —no sentence of the narration is over the ceiling in
   `craft/prose.md` (22 words), and no line of more than about 12 words has no
   comma or full stop inside it; the batch that breaks it goes back to the writer,

@@ -2,6 +2,17 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-09 · the reading rate gets one meaning; the thirteen agents reviewed again
+
+Five independent read-only reviews of the thirteen crafts (claims, not facts: the load-bearing ones
+were checked against the text). Confirmed and fixed: the segmenter divided words by the global rate and
+then added the silences (counting them twice); production and the assembler still carried `tempo` as the
+pace control, rejected by ear on 2026-12-08; the four writers left `Z wpm` free; the schema and the
+guide still said `tempo` brings the voice to the rate. Fixed with the operator's two decisions (global
+rate plus `articulation_wpm`; the segmenter owns the pause) and two guard tests. The old test that
+required production to declare `tempo` was replaced, because the decision it encoded was reversed.
+The remaining findings are listed in `docs/agents-review.md` (addendum), unverified or not yet decided.
+
 ## 2026-12-08 · the interpretation: Chatterbox at its defaults
 
 The operator's ear picked Chatterbox with `exaggeration` 0.5 and `guidance_scale` 0.5 as the best

@@ -45,7 +45,7 @@ You receive, and only receive:
 
 | Input | From | Contains |
 | --- | --- | --- |
-| `profile` | the channel manifest | identity, language, register, duration |
+| `profile` | the channel manifest | identity, language, register, `narrator.reading_rate_wpm` |
 | `brief` | the operator | the complete thematic brief with every claim state-marked: DOCUMENTADO / ATRIBUIDO / DISPUTADO / DESCONOCIDO, the exact block, the declared absences |
 | `regime` | `catalogs/research/` | `dramatisation` (`may`, `may_not`, `undeclared`), what may be dramatised, what is rigid |
 | `scene_sheet` | `craft/dramatisation.md` | one block per movement with place, body, object, stake and forbidden claims |
@@ -276,10 +276,14 @@ has been given a mouth, and a mark that names an id no anchor declares is a
 defect the segmenter rejects.
 
 `planning` is declared before prose is written, and it declares what will be
-done so that the delivered script can be checked against it. The estimated
-duration is measured from the written prose at the profile's words-per-minute
-and declared after the fact: no word count, sentence count or paragraph quota
-is a target, and no script is built to fill a length.
+done so that the delivered script can be checked against it, **except
+`estimated_duration`, which is back-filled after the prose**: `Y` is the spoken
+words (speaker marks such as `NARRADOR (VO):` are not spoken and are not
+counted), `Z` is `narrator.reading_rate_wpm` copied from the profile (the
+channel's global rate, silences included; the writer invents no other rate) and
+`X = Y / Z`. No word count, sentence count or paragraph quota is a target, and no
+script is built to fill a length. You do not write for speed either: the voice's
+pace is closed downstream by the silence between lines, never by a time-stretch.
 
 The `narration` field carries oral prose with no temporal headings and no
 timecodes. Sober production marks —`NARRATOR (VO)`, `CHARACTER`, `STAGE

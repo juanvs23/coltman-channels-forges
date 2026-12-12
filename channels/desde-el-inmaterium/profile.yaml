@@ -86,8 +86,8 @@ narrator:
     Peso grave y cercano al micrófono. El tiempo se declara, no se comenta.
     Baja la voz antes de cada revelación y deja que el silencio la sostenga;
     nunca informes como un boletín, nunca apures una tragedia.
-  reading_rate_wpm: 150               # [planned] the pace the script is written and timed for;
-                                      # the voice reads ~190 untouched, `tempo` brings it here
+  reading_rate_wpm: 150               # [planned] the GLOBAL pace of the finished piece, silences included
+                                      # articulation_wpm: not declared; this channel's voice has not been measured
 
 # -----------------------------------------------------------------------------
 # CONTRACT 3 — RETENTION

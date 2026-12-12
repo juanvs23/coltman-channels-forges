@@ -133,8 +133,11 @@ narrator:
   instruct: >-                        # language: channel
     Calm weight. Lower and closer to the mic before each revelation. Contain the
     tension; never inform, never hurry.
-  reading_rate_wpm: 150               # [planned] the pace the script is written and timed for;
-                                      # the voice reads ~190 untouched, `tempo` brings it here
+  reading_rate_wpm: 150               # [planned] the GLOBAL pace of the finished piece, silences included;
+                                      # the script is written and timed for it
+  articulation_wpm: 198               # [planned, optional] how fast THIS voice speaks without silences,
+                                      # measured; the gap to reading_rate_wpm is closed by spacing
+                                      # between lines, never by `tempo` (it sounds robotic)
 
 # -----------------------------------------------------------------------------
 # CONTRACT 3 — RETENTION

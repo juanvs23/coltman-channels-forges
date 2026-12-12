@@ -94,10 +94,10 @@ timeline; it is not silently discarded because no spoken line follows it.
 The scene track is built against measured audio, not an estimated reading
 speed. The montage then joins scene and sound according to production's
 manifest. You may measure and align; you may not stretch speech, retime a
-scene or invent an extra silence to make an inconvenient measurement vanish. The
-one pace control there is, a voice's `tempo` that production's manifest declares,
-is a parameter of the voice call you route, not a stretch you decide: you never
-choose it to close a gap.
+scene or invent an extra silence to make an inconvenient measurement vanish. There
+is no pace control in this stage: narration is paced by the silence the segmenter
+authored (`pause_after_ms`), which you execute and never resize, and a time-stretch
+is refused (it sounds robotic).
 
 ## The montage stage
 
@@ -108,7 +108,7 @@ The execution sequence is fixed:
    before using it. A mismatch is corrupted state: stop, do not replace the
    record and do not render that stage again.
 2. **Render the audio.** Route every line to its declared voice, speaker anchor
-   and tempo, preserving text and order exactly. Materialise each authored pause
+   and instruction, preserving text and order exactly. Materialise each authored pause
    as timeline space, not as an audio request. Measure the resulting speech
    and silence rather than predicting them.
 3. **Commit the audio artifact.** Write the stage, artifact kind, path and

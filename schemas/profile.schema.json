@@ -244,7 +244,14 @@
           "minimum": 100,
           "maximum": 220,
           "x-status": "planned",
-          "x-why": "The pace the script is written and timed for, in words per minute. The voice model reads at about 190-194 untouched; production's `tempo` brings it to this."
+          "x-why": "The GLOBAL pace of the finished piece, in words per minute, silences included: the number a script is written and timed for. The voice articulates faster (see articulation_wpm); the difference is closed by the silence the segmenter writes between lines, never by a time-stretch (`tempo` sounds robotic)."
+        },
+        "articulation_wpm": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 260,
+          "x-status": "planned",
+          "x-why": "How fast the chosen voice speaks WITHOUT silences, measured with that voice (not a taste). The segmenter needs it to size the silence: duration = speech words / articulation_wpm + the sum of the pauses, and the pauses are sized so the piece lands on reading_rate_wpm. Optional because it exists only once the voice has been measured; without it the segmenter reports the global rate it achieved and refuses to claim it met the target."
         }
       }
     },

@@ -104,18 +104,19 @@ marker names the shortcut; the resolution is a step here, not a wish.
   Heard: both stretchers (rubberband, atempo at 0.82) sound robotic, the raw and mastered
   renders do not. Narration is paced by articulation plus spacing (`docs/locutor-norms.md`);
   `guion.py --tempo` stays as a theatrical effect and warns.
-- [ ] **Anchor the reading rate.** The writers' `estimated_duration` leaves the
-  words per minute (`Z wpm`) free, the segmentation e2e assumed 150 and the voice
-  reads at ~194: the planned and the real duration disagree by construction
-  (3021 words: 20.1 min planned, ~18 min real). The rate belongs to the channel
-  (the `narrator` block, with a schema key). **Measured 2026-12-08** with the chosen voice
-  (Chatterbox + `storyteller_grave`): articulation ~198 words/min, ~170 with 1.2 s between lines,
-  against ~145 for a real narrator (a commercial one, calibration only, never cloned). The gap
-  is closed by spacing, not by `tempo`: set `reading_rate_wpm` from the measured global rate and
-  make `narration_lint.py` check a script's global rate against its delivery band.
-- [ ] **Who owns the pause between lines?** `agents/segmenter` ("you write it")
-  and `agents/production` ("the pauses that carry weight") both claim it; decide
-  one owner.
+- [x] **The reading rate has one meaning and one owner** (2026-12-09, decided by the operator).
+  `narrator.reading_rate_wpm` is the GLOBAL pace of the finished piece, silences included;
+  `narrator.articulation_wpm` (optional, measured: 198 for Pasado Oscuro's voice, not declared for
+  the other channel) is the voice without silences. The four writers copy Z from the profile and
+  back-fill `estimated_duration` after the prose; the segmenter counts once (`speech_s +
+  Σ pauses`, never words over the global rate plus the silences) and sizes the silence budget
+  from the two rates, reporting `global_wpm`; production and the assembler no longer carry
+  `tempo`. Guards: `TheHandoffCase` (two tests that fail on the old text). **Still open:**
+  `narration_lint.py` does not yet check a script's global rate against its delivery band, and
+  the `pace` tokens are not calibrated (items below).
+- [x] **The pause between lines is the segmenter's** (2026-12-09, decided by the operator).
+  `production` declares no pause and no tempo; the assembler executes `pause_after_ms` and never
+  resizes it.
 - [x] **The agents were reviewed in full and the hook rewritten** (2026-12-07):
   five independent reviews, about 85 findings, the load-bearing ones verified
   (`docs/agents-review.md`, raw reports in `docs/review-2026-12-07/`). The hook

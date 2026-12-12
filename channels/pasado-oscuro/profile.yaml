@@ -97,9 +97,9 @@ narrator:
     Peso grave y cercano al micrófono. Baja antes de cada revelación y deja que
     el silencio la sostenga. Declara el momento; nunca lo comentes, nunca lo
     apures.
-  reading_rate_wpm: 150               # [planned] the pace the script is written and timed for;
-                                      # the voice articulates ~198 words/min, so the rest is SPACING
-                                      # (~170 with 1.2 s between lines), never `tempo` (it sounds robotic)
+  reading_rate_wpm: 150               # [planned] the GLOBAL pace of the finished piece, silences included
+  articulation_wpm: 198               # [planned] measured 2026-12-08 with this voice (no silences); the gap
+                                      # to 150 is SPACING (~170 with 1.2 s between lines), never `tempo`
 
 # -----------------------------------------------------------------------------
 # CONTRACT 3 — RETENTION
