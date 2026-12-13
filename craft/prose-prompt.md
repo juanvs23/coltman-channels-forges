@@ -374,6 +374,7 @@ not write toward it: write, then read the whole thing against it.
 - Repetitive rhetorical structures; the same hinge three times.
 - Excessive metaphor; ornament where directness was available.
 - Predictable dramatic language; adjectives doing the work of actions.
+- The same distinction restated in synonymic variants: state it once, plainly; after that, refer plainly or stay silent.
 - Redundant explanation; a sentence that tells what the last one showed.
 - Abstract passages without human significance.
 - Long sentences that become hard to hear.

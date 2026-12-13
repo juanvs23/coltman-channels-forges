@@ -1,14 +1,14 @@
 episode: pasado-oscuro/reintento-pasado-oscuro
-speech_words: 636
-pause_total_ms: 61900
-global_wpm: 149.9
+speech_words: 594
+pause_total_ms: 59500
+global_wpm: 148.8
 reading_rate_wpm: 150
-duration_estimate_s: 254.63
+duration_estimate_s: 239.5
 voice_set:
 - narration
 lines:
 - scene: hook
-  text: El notario escribió, con la misma mano, lo que el declarante había visto y lo que repetía de oído.
+  text: El notario escribió, con la misma mano, todo lo que el declarante dijera.
   voice: narration
   speaker: null
   pause_after_ms: 1200
@@ -25,7 +25,7 @@ lines:
   gap: null
   cta: null
 - scene: hook
-  text: ¿Qué podía probar un expediente levantado, aldea por aldea, sin separar la vista del oído?
+  text: ¿Qué podía probar un expediente levantado así, aldea por aldea?
   voice: narration
   speaker: null
   pause_after_ms: 2000
@@ -84,7 +84,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: Ninguna marca separaba en la hoja lo visto de lo oído, ni una firma comprometía a cada declarante.
+  text: Ninguna marca lo distinguía en la hoja, ni una firma comprometía a cada declarante.
   voice: narration
   speaker: null
   pause_after_ms: 1200
@@ -96,14 +96,6 @@ lines:
   voice: narration
   speaker: null
   pause_after_ms: 1200
-  claims: []
-  gap: null
-  cta: null
-- scene: context
-  text: El volumen del expediente prueba cuántas voces fueron oídas, no cuántas personas habían visto los hechos.
-  voice: narration
-  speaker: null
-  pause_after_ms: 2400
   claims: []
   gap: null
   cta: null
@@ -252,7 +244,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'Preguntada por cómo lo sabía, no describió una vista propia: nombró a quien se lo había dicho.'
+  text: Preguntada por cómo lo sabía, nombró a quien se lo había dicho.
   voice: narration
   speaker: null
   pause_after_ms: 1100
@@ -284,7 +276,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: La cifra entró con la misma mano que las demás declaraciones, y sin una pregunta registrada sobre quién la había visto.
+  text: La cifra entró en el expediente como las demás, y sin una pregunta registrada sobre quién la había visto.
   voice: narration
   speaker: null
   pause_after_ms: 1400
@@ -332,7 +324,7 @@ lines:
   gap: null
   cta: null
 - scene: closure
-  text: Salió de una declaración de oídas, que el expediente escribió con la misma mano que las demás.
+  text: Salió de una declaración de oídas, que el expediente guardó como las demás.
   voice: narration
   speaker: null
   pause_after_ms: 1200
@@ -365,5 +357,5 @@ scene_order:
 - cta
 ctas:
 - id: cta1
-  line: 42
+  line: 41
   placed_by: retention

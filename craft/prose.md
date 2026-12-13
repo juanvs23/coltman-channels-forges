@@ -91,6 +91,10 @@ the speculation on the void— stays with the writer that owns them.
 - **Sentence ceiling.** No sentence of more than 22 words. A longer one is cut at
   its connector, or given a colon, and the air test judges the cut. The segmenter
   sends back a narration that breaks the ceiling; it does not cut inside it.
+- **Say it once.** A distinction is stated once, plainly, in concrete words;
+  after that, refer with a pronoun or a plain noun, or be silent. The same motif
+  restated in synonymic variants —«sin separar la vista del oído», «lo visto de
+  lo oído»— is a defect, not style.
 
 **Anti-AI prose.** The patterns below are the ones a reader recognises
 instantly, each with the repair that replaces it.

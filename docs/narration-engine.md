@@ -188,6 +188,26 @@ unscoped "length in range" and per-chapter targets; that reading is
 superseded (see `docs/changelog.md`, 2026-12-12), and the runs themselves
 stand as record.
 
+**Repetition guard (2026-12-12, T10).** `tools/narration_lint.py` gained a
+fourth check, counted in its summary as `repetition`, for the law
+`craft/prose.md` now states as **Say it once**: a distinction is stated once,
+plainly, then referred to or dropped; restating one motif in synonymic
+variants is a defect, not style. The guard is lexical, not semantic:
+accent-folded, crudely stemmed content words (vista/visto and oído/oídas
+collapse; stopwords as closed classes, numeral words and digits, and proper
+names attested capitalized mid-sentence are excluded; identical-stem
+distributives like «aldea por aldea» are excluded) refuse when a stem pair
+shares at least max(4, sentences/12) sentences or an ordered content phrase
+repeats at least max(3, sentences/14) times, once per motif. The density
+scaling is the honest limit: tuned on cap2/T7/T9, it refuses the pre-rewrite
+T9 chapter twice (the vista/oído stems sharing 5 of 42 sentences; «misma
+mano» ×3) and passes the rewritten chapter clean, flags the untouched T7
+specimen once («misma mano» ×3), and stays silent on the 166-sentence cap2
+segmentation — where cap2's own «misma mano» ×3 falls below the scaled
+threshold, a known false negative in long texts by design; a lexical counter
+cannot tell elegant variation from two topic words that legitimately share
+sentences, and it does not pretend to.
+
 ## Registry of the files this record refers to
 
 | File | What it is |

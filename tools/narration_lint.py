@@ -5,7 +5,7 @@ Usage:
                                     [--plan <planning.json|writer-output.json>]
                                     [--ctas <retention.json> --script <script.json> --channel <id>]
 
-Three checks on the segmenter's lines, each of which the crafts state and none of
+Four checks on the segmenter's lines, each of which the crafts state and none of
 which could be tested while it was only a sentence (the 2026-12-07 review):
 
   ceiling  a sentence of more than 22 words (craft/prose.md: "Sentence ceiling")
@@ -14,6 +14,13 @@ which could be tested while it was only a sentence (the 2026-12-07 review):
            a long line with none is read in one breath
   hook     the first two lines of the `hook` scene carry at least one claim
            (craft/scenes.md: the hook "must carry at least one fact of the brief")
+  repetition  one motif restated in variants (craft/prose.md: "Say it once"):
+           accent-folded, crudely stemmed content words —stopwords, numeral
+           words, digits and proper names excluded— where a pair of stems
+           shares at least max(4, sentences/12) sentences, or an ordered
+           content phrase (identical stems excluded) repeats at least
+           max(3, sentences/14) times. Lexical, not semantic: it counts
+           word-forms sharing sentences, never meanings
 
 With `--plan` it also checks the hooks and resolutions the writer declares in its
 `planning` (craft/scenes.md, *Hooks and resolutions*): the first hook is the prologue's,
@@ -40,9 +47,12 @@ Exit codes: 0 clean · 1 violations · 2 the file is unreadable.
 
 from __future__ import annotations
 
+import itertools
 import json
+import math
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 import yaml
@@ -62,6 +72,121 @@ def sentences(text: str) -> list[str]:
     return [part for part in SENTENCE_END.split(text.strip()) if part.strip()]
 
 
+# The repetition guard's closed classes, in folded form. STOPWORDS are Spanish
+# function words only (articles, prepositions, conjunctions, pronouns,
+# demonstratives, possessives, auxiliaries haber/ser/estar and quantifier
+# determiners); NUMERAL_WORDS are cardinals and ordinals as words. "mismo/a"
+# is deliberately not a stopword: "the same hand" is a claim, not glue.
+STOPWORDS = frozenset("""
+de del la el los las un una unos unas en y o u a ante bajo cabe con contra desde
+durante entre hacia hasta mediante para por segun sin sobre tras excepto salvo como
+se que quien quienes cual cuales cuanto cuanta cuantos cuantas cuyo cuya donde
+cuando porque pues aunque mientras si
+yo tu ella nosotros nosotras vosotros vosotras ellos ellas me te nos os le les lo
+mi mis tu tus su sus nuestro nuestra nuestros nuestras vuestro vuestra vuestros
+vuestras este esta esto estos estas ese esa eso esos esas aquel aquella aquello
+aquellos aquellas
+he has ha hemos haber habia habian haya hayan hay habido habiendo
+soy eres era eras eramos eran fui fue fueron sea sean ser siendo es son estoy
+estas estaba estabais estaban estar estando
+cada ningun ninguna ninguno todo toda todos todas algun alguna algunos algunas
+otro otra otros otras tal tales
+ya tambien tampoco nunca jamas aun todavia apenas casi muy tan asi no ni mas
+""".split())
+
+NUMERAL_WORDS = frozenset("""
+uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce
+quince dieciseis diecisiete dieciocho diecinueve veinte veintiuno veintidos
+veintitres veinticuatro veinticinco veintiseis veintisiete veintiocho
+veintinueve treinta cuarenta cincuenta sesenta setenta ochenta noventa cien
+ciento doscientos doscientas trescientos trescientas cuatrocientos cuatrocientas
+quinientos quinientas seiscientos seiscientas setecientos setecientas
+ochocientos ochocientas novecientos novecientas mil millon millones
+primero primera segundo segunda tercero tercera cuarto cuarta quinto quinta
+sexto sexta septimo septima octavo octava noveno novena decimo decima doble
+triple
+""".split())
+
+WORD_TOKEN = re.compile(r"[^\W\d_]+|\d+")
+
+
+def _fold(word: str) -> str:
+    return "".join(ch for ch in unicodedata.normalize("NFD", word.lower())
+                   if unicodedata.category(ch) != "Mn")
+
+
+def _stem(folded: str) -> str:
+    """A crude suffix stem, defined here and not a lemmatiser: strip a plural
+    -es/-s, then a final -a/-e/-o, so vista/visto and oído/oídas collapse."""
+    if len(folded) > 4 and folded.endswith("es"):
+        folded = folded[:-2]
+    elif len(folded) > 3 and folded.endswith("s"):
+        folded = folded[:-1]
+    if len(folded) > 3 and folded[-1] in "aeo":
+        folded = folded[:-1]
+    return folded
+
+
+def _repetition_violations(lines: list) -> list[str]:
+    """One motif restated in variants, counted lexically (see module docstring)."""
+    entries: list[tuple[int, str]] = []
+    for number, line in enumerate(lines, 1):
+        text = SPEAKER_MARK.sub("", str(line.get("text", "")))
+        entries.extend((number, sentence) for sentence in sentences(text))
+    if not entries:
+        return []
+    tokenised = [(number, WORD_TOKEN.findall(sentence)) for number, sentence in entries]
+    proper = {_stem(_fold(word)) for _, words in tokenised for word in words[1:]
+              if word[:1].isupper() and word.isalpha()}
+    pair_hits: dict[tuple[str, str], list[tuple[int, int]]] = {}
+    pair_example: dict[tuple[str, str], tuple[str, str]] = {}
+    phrase_hits: dict[tuple[str, str], list[int]] = {}
+    phrase_example: dict[tuple[str, str], tuple[str, str]] = {}
+    for index, (number, words) in enumerate(tokenised):
+        content: list[tuple[str, str]] = []
+        for word in words:
+            if word.isdigit():
+                continue
+            folded = _fold(word)
+            stem = _stem(folded)
+            if folded in STOPWORDS or folded in NUMERAL_WORDS or stem in proper:
+                continue
+            content.append((stem, word))
+        stems = [stem for stem, _ in content]
+        for pair in itertools.combinations(sorted(set(stems)), 2):
+            pair_hits.setdefault(pair, []).append((index, number))
+            pair_example.setdefault(pair, (next(w for s, w in content if s == pair[0]),
+                                           next(w for s, w in content if s == pair[1])))
+        for (first, first_word), (second, second_word) in zip(content, content[1:]):
+            if first == second:  # "aldea por aldea": a distributive, not a variant
+                continue
+            phrase_hits.setdefault((first, second), []).append(number)
+            phrase_example.setdefault((first, second), (first_word, second_word))
+    total = len(entries)
+    pair_threshold = max(4, math.ceil(total / 12))
+    phrase_threshold = max(3, math.ceil(total / 14))
+    found: list[str] = []
+    flagged_pairs: set[tuple[str, str]] = set()
+    for pair, hits in sorted(pair_hits.items(), key=lambda item: (-len(item[1]), item[0])):
+        if len(hits) < pair_threshold:
+            continue
+        flagged_pairs.add(pair)
+        line_nos = ", ".join(str(n) for n in sorted({number for _, number in hits}))
+        first, second = pair_example[pair]
+        found.append(f"lines {line_nos}: repetition — «{first}» / «{second}» share {len(hits)} "
+                     f"sentences (threshold {pair_threshold}): state the distinction once, "
+                     "plainly, then refer or be silent")
+    for phrase, hits in sorted(phrase_hits.items(), key=lambda item: (-len(item[1]), item[0])):
+        if len(hits) < phrase_threshold or tuple(sorted(phrase)) in flagged_pairs:
+            continue
+        line_nos = ", ".join(str(n) for n in sorted(set(hits)))
+        first, second = phrase_example[phrase]
+        found.append(f"lines {line_nos}: repetition — «{first} {second}» repeats {len(hits)} "
+                     f"times (threshold {phrase_threshold}): state it once, then refer "
+                     "plainly or be silent")
+    return found
+
+
 def lint(segmented: dict, ceiling: int = 22, long_line: int = 12) -> list[str]:
     lines = segmented.get("lines")
     if not isinstance(lines, list) or not lines:
@@ -76,6 +201,7 @@ def lint(segmented: dict, ceiling: int = 22, long_line: int = 12) -> list[str]:
         words = len(text.split())
         if words > long_line and not INNER_MARK.search(text.rstrip(".!?… ")):
             found.append(f"line {number}: breath — {words} words and no mark inside: {text[:60]}…")
+    found += _repetition_violations(lines)
     hook = [line for line in lines if line.get("scene") == "hook"][:2]
     if hook and not any(line.get("claims") for line in hook):
         found.append("hook: none of the first two lines carries a claim")
@@ -281,8 +407,8 @@ def main(argv: list[str]) -> int:
         return 2
     for item in found:
         print(item)
-    by = {kind: sum(1 for f in found if f" {kind} " in f or f.startswith(kind)) for kind in ("ceiling", "breath", "hook", "plan", "ctas")}
-    print(f"{len(found)} violation(s): ceiling {by['ceiling']}, breath {by['breath']}, hook {by['hook']}, plan {by['plan']}, ctas {by['ctas']}")
+    by = {kind: sum(1 for f in found if f" {kind} " in f or f.startswith(kind)) for kind in ("ceiling", "breath", "hook", "plan", "ctas", "repetition")}
+    print(f"{len(found)} violation(s): ceiling {by['ceiling']}, breath {by['breath']}, hook {by['hook']}, plan {by['plan']}, ctas {by['ctas']}, repetition {by['repetition']}")
     return 1 if found else 0
 
 

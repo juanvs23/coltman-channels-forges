@@ -191,3 +191,47 @@ $ python3 tools/guion.py tests/e2e/reintento-pasado-oscuro/segmented-pasado-oscu
 - The chapter is short because its facts ran out. 636 words and the
   measured estimate above are outcomes reported after the fact; no
   figure was aimed at, and nothing was padded to reach one.
+
+## T10 note (2026-12-12) — the elegant-variation tic, killed
+
+The T9 record above stays intact; every value in it is the pre-T10 outcome.
+The operator heard the chapter restate one motif in elegant variants —
+«repetirlo de oído», «a la vista del oído», «lo visto de lo oído»— and
+«con la misma mano» three times. Before counts, grep-verified on the T9
+text: vista ×3, visto ×8, oído ×4, oídas ×2, «con la misma mano» ×3; the
+vista/oído contrast was restated three times after its first statement
+(hook question, «viniera de su vista o de su oído», «lo visto de lo oído»,
+plus «cuántas voces fueron oídas, no cuántas personas habían visto»).
+
+A craft rule and a deterministic guard landed with this note (screenwriter
+craft, `craft/prose.md`, `craft/prose-prompt.md`; `narration_lint.py`
+`repetition` kind: accent-folded crude stems, stopwords/numeral
+words/digits/proper names excluded, pair threshold max(4, sentences/12),
+phrase threshold max(3, sentences/14)). Detector behaviour on the three
+corpora: cap2 segmented (166 sentences; thresholds 14/12) — 0 repetitions
+(its most-shared pair reaches 7 sentences; its own «misma mano» ×3 sits
+below the scaled phrase threshold, a known false negative in long texts);
+T7 specimen (42 sentences; thresholds 4/3), untouched as record — 1
+repetition («misma mano» ×3, lines 9, 35, 41); T9 pre-rewrite — 2
+repetitions (vista/oído stems sharing 5 sentences, lines 1, 3, 6, 10, 12;
+«misma mano» ×3, lines 1, 34, 40), proven by running the lint on the HEAD
+copy of the pre-rewrite segmented file (exit 1; the temporary evidence
+copy was deleted after the run); T9 post-rewrite — 0, exit 0.
+
+Rewrite, facts/numbers/names unchanged: the sight/hearsay distinction now
+stands once, plainly, in the notaries' order sentence (unchanged); the
+hook question, the «Ninguna marca separaba…» sentence and the witness
+clause («no describió una vista propia: …») were reworded to plain
+reference or cut; the «volumen…
+voces fueron oídas» sentence was deleted (silence); «con la misma mano»
+survives only in the first sentence. After counts: vista ×1, visto ×5,
+oído ×1, oídas ×1, «con la misma mano» ×1 — the remaining visto forms are
+single factual uses in the register-claim chain, not restatements of the
+contrast. New word count as outcome: **594 words** (was 636), 41
+sentences/lines, re-segmented verbatim (rejoined segmented texts equal
+the narration exactly). Pauses were kept per line except the deleted
+line's 2400 ms: speech `594 / 198 × 60 = 180.00 s` + pauses 59.50 s =
+`duration_estimate_s` **239.50 s**; `global_wpm = 594 / 239.50 × 60 =
+148.8` against the profile's 150 — measured as it falls, not retuned to
+the rate (T8: the rate is a measurement, never a quota). `guion.py` dry:
+exit 0, 41 lines resolved to `storyteller-grave`, no voice called.

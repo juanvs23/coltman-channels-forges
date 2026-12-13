@@ -2,6 +2,36 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-12 · say it once: the elegant-variation tic gets a craft rule, a lint guard and a rewritten chapter
+
+The operator heard the classic AI verbal tic in the T9 chapter: one motif
+restated in elegant variants —«repetirlo de oído», «a la vista del oído»,
+«lo visto de lo oído»— and «con la misma mano» three times. No installed
+skill covers Spanish prose tics (the deslop skill is frontend-only, and
+AGENTS.md §1 forbids installing crafts as skills), `craft/scenes.md` barred
+restatement only at scene level, and `narration_lint.py` had no repetition
+check. The project-way fix, in one work unit: the screenwriter craft and
+`craft/prose.md`'s oral register now state the law —a conceptual distinction
+is stated once, plainly, in concrete words, where it is factual; after that
+the text refers (pronoun, plain noun) or is silent; synonymic restatement
+is a defect, not style— with one line in `craft/prose-prompt.md`'s
+inspection list; and `narration_lint.py` gained a `repetition` guard
+counted in its summary: accent-folded, crudely stemmed content words
+(stopwords, numeral words, digits and proper names excluded) refuse when a
+stem pair shares ≥ max(4, sentences/12) sentences or a content phrase
+repeats ≥ max(3, sentences/14) times. Tuned empirically on cap2/T7/T9: cap2
+adds no repetition (density scaling; its own «misma mano» ×3 in 166
+sentences is a known false negative), the untouched T7 specimen refuses
+once, and the pre-rewrite T9 chapter refused twice —the vista/oído stems
+sharing 5 sentences and «misma mano» ×3. The T9 chapter was rewritten under
+the rule with facts, numbers and names unchanged (636 → 594 words; the
+sight/hearsay distinction now stands once, in the notaries' order;
+«con la misma mano» once; word-forms vista×1, visto×5, oído×1, oídas×1),
+re-segmented verbatim to 41 lines (measured 239.50 s, global 148.8 wpm), and
+passes the lint clean. Historical specimens stay untouched as record.
+Guarded in `tests/test_narration_lint.py` and `tests/test_oficios.py`; the
+lint summary gains the `repetition` count.
+
 ## 2026-12-12 · a duration figure belongs to the complete script, never to a chapter
 
 The operator's rule, stated after the T7 specimen audit: a duration figure

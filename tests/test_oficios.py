@@ -124,6 +124,23 @@ class TheHandoffCase(unittest.TestCase):
         self.assertIn("a short chapter is declared, not padded", body)
         self.assertNotIn("a spoken narration of twenty to twenty-seven minutes", body)
 
+    def test_a_distinction_is_stated_once_not_restated_in_variants(self) -> None:
+        # Operator rule, 2026-12-12 (T10): a conceptual distinction is stated
+        # once, plainly, in concrete words; afterwards the text refers or is
+        # silent. Restating one motif in synonymic/elegant variants («sin
+        # separar la vista del oído», «lo visto de lo oído») is the AI verbal
+        # tic this kills — a defect, not style.
+        body = read(ROOT / "agents" / "screenwriter")[1]
+        self.assertIn("Say it once", body)
+        self.assertIn("stated once, plainly", body)
+        self.assertIn("elegant variants", body)
+        self.assertIn("defect, not style", body)
+        prose = (ROOT / "craft" / "prose.md").read_text(encoding="utf-8")
+        self.assertIn("Say it once", prose)
+        self.assertIn("stated once, plainly", prose)
+        prompt = (ROOT / "craft" / "prose-prompt.md").read_text(encoding="utf-8")
+        self.assertIn("restated in synonymic variants", prompt)
+
     def test_the_segmenter_reports_a_measured_estimate_never_a_chapter_target(self) -> None:
         # Same 2026-12-12 contract change: the segmenter emits no per-chapter
         # duration target and no shortfall field. A chapter carries a measured

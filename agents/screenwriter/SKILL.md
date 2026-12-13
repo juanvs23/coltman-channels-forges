@@ -93,6 +93,13 @@ anti-AI patterns with their repairs, the dialogue rules and the kitchen
 test— is in `craft/prose.md` § *The oral register*. Read it before every
 writing session; it is not repeated here.
 
+**Say it once.** A conceptual distinction is stated once, plainly, in concrete
+words, where it is factual. After that the text refers —pronoun, plain noun—
+or is silent. Restating the same distinction in synonymic or elegant variants
+is a defect, not style: «vino de su vista o de su oído», then «lo visto de lo
+oído», then «sin separar la vista del oído» says one thing three times. The
+ear hears the repetition before the mind names it.
+
 The close is the last test of the prose. It is an action, an image, or a line
 of character —never a sentence. The constructions "not because X but because
 Y", "it was not X, it was Y" and "what had changed was not X but Y" are

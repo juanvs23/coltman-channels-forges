@@ -33,6 +33,10 @@ class TheRealChapterCase(unittest.TestCase):
         found = narration_lint.lint(yaml.safe_load(REAL.read_text(encoding="utf-8")))
         self.assertEqual(sum(1 for f in found if ": ceiling" in f), 51)
         self.assertEqual(sum(1 for f in found if ": breath" in f), 11)
+        # the repetition guard's density thresholds are scaled to the file's
+        # sentence count: cap2's pairs recur at most 7 times in 166 sentences,
+        # below the scaled threshold, so the guard adds nothing here
+        self.assertEqual(sum(1 for f in found if ": repetition" in f), 0)
 
     def test_the_command_exits_1_on_violations_and_names_the_line(self) -> None:
         result = subprocess.run([sys.executable, str(ROOT / "tools" / "narration_lint.py"), str(REAL)],
@@ -40,6 +44,7 @@ class TheRealChapterCase(unittest.TestCase):
         self.assertEqual(result.returncode, 1)
         self.assertRegex(result.stdout, r"line \d+: ceiling")
         self.assertIn("violation(s)", result.stdout)
+        self.assertIn("repetition 0", result.stdout)
 
 
 class TheRulesCase(unittest.TestCase):
@@ -67,6 +72,65 @@ class TheRulesCase(unittest.TestCase):
     def test_a_chapter_with_no_lines_is_unreadable_not_clean(self) -> None:
         with self.assertRaises(ValueError):
             narration_lint.lint({"lines": []})
+
+
+class TheRepetitionCase(unittest.TestCase):
+    def test_a_motif_restated_in_variants_is_refused_by_name_with_its_lines(self) -> None:
+        data = {"lines": [
+            line("El notario escribió lo que el declarante había visto y oído.", "hook", ["c1"]),
+            line("La hoja no separaba la vista del oído."),
+            line("Todo quedó junto, sin marcar lo visto ni lo oído."),
+            line("Nadie distinguió lo visto de lo oído en el papel."),
+            line("La sala quedó en silencio tras la lectura."),
+            line("El siguiente declaró a la mañana siguiente."),
+        ]}
+        found = [f for f in narration_lint.lint(data) if "repetition" in f]
+        self.assertEqual(len(found), 1, found)
+        self.assertIn("lines 1, 2, 3, 4", found[0])
+        self.assertIn("share 4 sentences", found[0])
+        self.assertIn("«oído»", found[0])
+        self.assertIn("«visto»", found[0])
+
+    def test_a_phrase_repeated_three_times_is_refused(self) -> None:
+        data = {"lines": [
+            line("El notario escribió, con la misma mano, la primera declaración.", "hook", ["c1"]),
+            line("La segunda declaración quedó escrita con la misma mano."),
+            line("La cifra final entró con la misma mano que las demás."),
+            line("La sala quedó en silencio tras la lectura."),
+            line("El siguiente declaró a la mañana siguiente."),
+            line("Nadie preguntó por el origen de aquella frase."),
+        ]}
+        found = [f for f in narration_lint.lint(data) if "repetition" in f]
+        self.assertEqual(len(found), 1, found)
+        self.assertIn("«misma mano» repeats 3 times", found[0])
+        self.assertIn("lines 1, 2, 3", found[0])
+
+    def test_plain_referent_repetition_passes(self) -> None:
+        # a name, a number in words and the subject noun repeated plainly, with
+        # a different partner each time: referents, not a restated motif
+        data = {"lines": [
+            line("György Thurzó abrió el expediente en 1610 por orden del rey.", "hook", ["c1"]),
+            line("El expediente creció aldea por aldea durante aquel otoño."),
+            line("De la casa salieron cuatro criados hacia Bytča."),
+            line("Los cuatro criados esperaban junto a la puerta."),
+            line("El expediente guardó cada nombre en orden."),
+            line("Elisabeth no compareció ante el tribunal en enero."),
+        ]}
+        self.assertEqual(narration_lint.lint(data), [])
+
+    def test_the_pair_threshold_boundary_three_passes_four_refuses(self) -> None:
+        # the pair co-occurs without ever sitting adjacent, so only the pair
+        # threshold (4) can refuse these — the phrase threshold is not in play
+        variants = [
+            "Unos contaron lo visto en la sala, otros repitieron lo oído.",
+            "La vista de unos quedó mezclada en la hoja con el oído de otros, sin marca.",
+            "Lo visto aquel día en la aldea se juntó con lo oído en el camino, sin firma.",
+            "Nadie separó en el papel, lo visto aquella mañana, de lo oído la víspera.",
+        ]
+        three = {"lines": [line(variants[0], "hook", ["c1"])] + [line(v) for v in variants[1:3]]}
+        self.assertEqual([f for f in narration_lint.lint(three) if "repetition" in f], [])
+        four = {"lines": [line(variants[0], "hook", ["c1"])] + [line(v) for v in variants[1:]]}
+        self.assertTrue(any("share 4 sentences" in f for f in narration_lint.lint(four)))
 
 
 GOOD_PLAN = {
