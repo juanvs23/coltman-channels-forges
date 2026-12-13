@@ -74,7 +74,7 @@ and the spaces between audio moments (phrase/segment breaks).
   the same silence twice. No code change in `tools/` expected; if wording in
   `tools/guion.py` contradicts, fix the comment only.
   Check: grep shows one owner statement per file; `tools/guion.py` tests pass.
-- [ ] **T4 — Tests.** Extend the existing suite (unittest, `tests/`) to lock
+- [x] **T4 — Tests.** Extend the existing suite (unittest, `tests/`) to lock
   the new truth: `pasado-oscuro` reading rate 155 with articulation 198 still
   declared, and the segmenter craft's ordinary pause band 500–800 ms if
   `test_oficios.py` asserts craft text. Update any fixture that legitimately

@@ -330,12 +330,20 @@ class TheCtaCase(unittest.TestCase):
                                 capture_output=True, text=True)
         self.assertEqual(result.returncode, 2)
         self.assertIn("--ctas needs --plan, --script and --channel", result.stderr)
-        for channel in ("pasado-oscuro", "desde-el-inmaterium"):
+        # pasado-oscuro rebased 150 -> 155 on 2026-12-13 (reference-MP3 pause policy,
+        # T1 of narration-pacing-mp3-rebase); desde-el-inmaterium is untouched at 150
+        # with no declared articulation. Both values are locked, neither is loosened.
+        expected_rates = {"pasado-oscuro": (155, 198), "desde-el-inmaterium": (150, None)}
+        for channel, (reading_rate, articulation) in expected_rates.items():
             profile = yaml.safe_load((ROOT / "channels" / channel / "profile.yaml").read_text(encoding="utf-8"))
             cta_policy = profile["retention"]["cta"]
             self.assertEqual(cta_policy["protected_first_s"], 15)
             self.assertIn("subscribe", cta_policy["kinds"])
-            self.assertEqual(profile["narrator"]["reading_rate_wpm"], 150)
+            self.assertEqual(profile["narrator"]["reading_rate_wpm"], reading_rate, channel)
+            if articulation is None:
+                self.assertNotIn("articulation_wpm", profile["narrator"], channel)
+            else:
+                self.assertEqual(profile["narrator"]["articulation_wpm"], articulation, channel)
 
     def test_a_channel_with_no_cta_policy_is_refused_by_name_not_a_traceback(self) -> None:
         fixture = ROOT / "channels" / "tmp-lint-no-cta"

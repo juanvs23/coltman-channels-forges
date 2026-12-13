@@ -182,6 +182,23 @@ class TheHandoffCase(unittest.TestCase):
         self.assertNotIn("pauses that carry weight", read(ROOT / "agents" / "production")[1])
         self.assertIn("articulation_wpm", (ROOT / "schemas" / "profile.schema.json").read_text(encoding="utf-8"))
 
+    def test_the_segmenters_ordinary_pause_is_the_faithful_band(self) -> None:
+        # Reference MP3 measured 2026-12-13: phrase-break gaps median 0.57 s, concentrated
+        # in 0.5-0.8 s. Ordinary pauses target that band; routine 1200-1800 ms guidance
+        # and the old 1400 example are gone (narration-pacing-mp3-rebase, T2).
+        body = read(ROOT / "agents" / "segmenter")[1]
+        self.assertIn("500–800 ms", body)
+        self.assertIn("~600", body)
+        self.assertNotIn("pause_after_ms: 1400", body)
+
+    def test_one_mechanism_materialises_the_pause(self) -> None:
+        # Single pause owner (T3): the voice capability's per-line fragment join makes
+        # the gap once; the assembler preserves it and adds no second empty segment.
+        assembler = read(ROOT / "agents" / "assembler")[1]
+        self.assertIn("never add a second empty", assembler)
+        voice = (ROOT / "workers" / "voice.md").read_text(encoding="utf-8")
+        self.assertIn("materialised here and nowhere else", voice)
+
     def test_the_hook_must_carry_a_fact_and_no_rule_makes_atmosphere_the_only_legal_material(self) -> None:
         # the 2026-12-07 review traced the empty hook to rules that said what the hook
         # may not do and never that it must carry a fact; one read "dramatisation wins
