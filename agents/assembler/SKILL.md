@@ -70,9 +70,12 @@ Yours to decide:
 - **the execution plan.** Audio comes first, then the scene track, then the
   montage. Within that order you choose the smallest sequence of capability
   calls that renders every input line once and leaves a resumable record;
-- **how silence occupies the timeline.** `pause_after_ms` becomes an empty
-  interval after its line, never a generated breath, room tone, music swell or
-  spoken filler. The interval is exactly the authored number of milliseconds;
+- **how silence occupies the timeline.** The voice capability materialises each
+  line's `pause_after_ms` exactly once, when it joins its per-line fragments —
+  that materialised silence is the only place the gap is ever made. You preserve
+  it on the timeline exactly as authored, never a generated breath, room tone,
+  music swell or spoken filler, and you never add a second empty interval or
+  segment for a pause that is already materialised in the audio;
 - **how the scene track meets each line.** You align the visual sheets to the
   segmenter's scene and line boundaries without changing either one;
 - **when to stop.** A capability mismatch, a broken input reference, an
@@ -88,13 +91,16 @@ Not yours to decide:
 - the sound design, the bed, a transition or the montage's rhythm.
 
 A line's `start` and `end` delimit its audible speech. The next line starts
-only after that line's authored pause. A final authored pause remains in the
+only after that line's authored pause —already materialised in the audio by the
+voice capability, not inserted again here. A final authored pause remains in the
 timeline; it is not silently discarded because no spoken line follows it.
 
 The scene track is built against measured audio, not an estimated reading
 speed. The montage then joins scene and sound according to production's
 manifest. You may measure and align; you may not stretch speech, retime a
-scene or invent an extra silence to make an inconvenient measurement vanish. There
+scene, invent an extra silence to make an inconvenient measurement vanish, or
+add a second empty segment on top of a pause the voice capability already
+materialised —the same silence twice is double silence. There
 is no pace control in this stage: narration is paced by the silence the segmenter
 authored (`pause_after_ms`), which you execute and never resize, and a time-stretch
 is refused (it sounds robotic).
@@ -108,8 +114,10 @@ The execution sequence is fixed:
    before using it. A mismatch is corrupted state: stop, do not replace the
    record and do not render that stage again.
 2. **Render the audio.** Route every line to its declared voice, speaker anchor
-   and instruction, preserving text and order exactly. Materialise each authored pause
-   as timeline space, not as an audio request. Measure the resulting speech
+   and instruction, preserving text and order exactly. The voice capability
+   materialises each authored `pause_after_ms` once, in the audio it returns;
+   keep that silence as timeline space and add no empty segment of your own for
+   the same pause. Measure the resulting speech
    and silence rather than predicting them.
 3. **Commit the audio artifact.** Write the stage, artifact kind, path and
    observed SHA-256 to `tools/store.py`, together with the capability call's
@@ -155,7 +163,7 @@ render_manifest:
       end: "00:00:02.840"
       voice: narration              # or: dialogue
       speaker: null                 # the declared character id for dialogue
-      pause_after_ms: 1400
+      pause_after_ms: 600
       scene: hook
 measurements:
   segmenter_duration_ms: <measured from segmented>
@@ -190,7 +198,9 @@ Before delivering, every check is answered yes or the run stops with a gap:
 - **one render per line** —every input line appears exactly once, in order,
   with verbatim text, and no extra line entered from your side;
 - **authored silence preserved** —each timeline gap equals that line's
-  `pause_after_ms`, including a final authored pause, and contains no sound;
+  `pause_after_ms`, including a final authored pause, and contains no sound; the
+  pause was materialised once by the voice capability, and no second empty
+  segment was added for it here;
 - **voices anchored** —narration uses the declared narration anchor and every
   dialogue line resolves its speaker to exactly one declared speaker anchor;
 - **production executed** —direction, visual style, sound, montage and CTA

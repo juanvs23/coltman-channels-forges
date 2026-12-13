@@ -47,9 +47,15 @@ stretches the rendered line, and both stretchers (rubberband, atempo at 0.82) so
 robotic to the operator on 2026-12-08, while the raw and the mastered renders did not.
 Keep it for a declared theatrical effect. The pace of a narration is the engine's
 articulation (about 190 words/min on Ming, 187 on Chatterbox, against ~145 for a real
-narrator) plus **spacing**: `voice-forge render --fragments --trim` writes one wav per
-line and `voice-forge join --gap-ms N --rate 48000` puts them together with the silence the
-montage chose (measured exact within 50 ms). See `docs/locutor-norms.md`.
+narrator) plus **spacing**, and spacing has exactly one owner: the per-line
+`pause_after_ms` the segmenter authored, materialised here and nowhere else —
+`voice-forge render --fragments --trim` writes one wav per line and `voice-forge join`
+puts them together with each line's `pause_after_ms` as its per-line override
+(exactly the authored milliseconds, measured exact within 50 ms; a uniform
+`--gap-ms` is a fallback default, never an addition on top of a line's authored
+pause). No later stage adds silence for the same pause: the assembler preserves
+the materialised gap on the timeline and must not insert a second empty segment
+for it (double silence). See `docs/locutor-norms.md`.
 
 **The engine is a measured choice, not a given.** On 2026-12-08 the operator's ear found
 Ming (the default) metallic with a generated reference and boxy with a human one, and found

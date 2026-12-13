@@ -68,7 +68,7 @@ and the spaces between audio moments (phrase/segment breaks).
   music carrying transitions as in the reference.
   Check: `python3 -m unittest tests.test_oficios tests.test_guion` passes
   (adjust only assertions this change legitimately invalidates, per T4).
-- [ ] **T3 — Single pause owner.** Align `agents/assembler/SKILL.md` and
+- [x] **T3 — Single pause owner.** Align `agents/assembler/SKILL.md` and
   `workers/voice.md` so exactly one mechanism materialises `pause_after_ms`
   (fragments + per-line join); remove/qualify any instruction that would add
   the same silence twice. No code change in `tools/` expected; if wording in
