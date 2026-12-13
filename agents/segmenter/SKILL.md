@@ -61,14 +61,21 @@ the cut.
 
 Yours to decide:
 
-- **where a beat ends.** A line is one thing said. When the sentence finishes
-  and the next one starts a new thought, the beat ends —never mid-thought, and
-  never two thoughts in one line;
+- **where a beat ends.** A line is one thing said —one sense group. When the
+  sentence finishes and the next one starts a new thought, the beat ends; inside
+  a longer sentence, the beat ends where the writer's own punctuation closes a
+  sense group. Never mid-thought, where no punctuation has closed the sense,
+  and never two thoughts in one line. Lines stay short enough (roughly 7–9
+  words a sense group) that the ordinary pause band below is reachable without
+  long lines;
 - **the length of each silence.** You write the pause after every line. Inside a
   line the voice model reads the writer's punctuation: each comma, full stop or
   ellipsis is a pause of 0.2–0.45 s, so your silence is added on top of the line's own
   breathing and is not the only breathing it gets. A pause between lines left
-  unwritten is a pause nobody chose;
+  unwritten is a pause nobody chose. An ordinary pause lands in the **500–800 ms**
+  band, targeting ~600 ms —the measured phrase-break rhythm of the reference
+  narration (median 0.57 s, 2026-12-13); a longer pause is never routine, only
+  the explicit, rare case below;
 - **which voice speaks each line.** Two, at most: the narration voice carries
   everything a character does not say; a second voice speaks the dialogue, and
   enters framed by the narration —never the reverse. The mark decides it: a
@@ -81,8 +88,10 @@ Yours to decide:
   declared as a deviation, not moved in silence.
 
 **You cut at line boundaries and nowhere else.** A line you emit is a whole
-unit of the narration —a sentence or a paragraph the writer already closed—
-never a trimmed fragment of one. Editing inside a line is rewriting, and this
+unit of the narration —a sentence or a paragraph the writer already closed, or a
+sense group the writer's own punctuation already closed inside a longer
+sentence— never a trimmed fragment of one, and never a cut where no punctuation
+has closed the sense. Editing inside a line is rewriting, and this
 pass does not rewrite. What you may cut: a whole line that repeats what another
 line already said, a restatement the narration made twice, a transition that
 announces the next thing. What you may never cut: a claim, a figure, a name, a
@@ -115,16 +124,21 @@ date, a marked gap, or the CTA's placement.
    duration figure.
 
 **On silence.** It is written in milliseconds, never asked of the model, and
-never used to hide a short episode. A silence after a reveal is longer than a
-silence after a fact; a silence before a question is the longest of the three.
+never used to hide a short episode. Ordinary inter-phrase pauses sit in the
+500–800 ms band (target ~600 ms). A silence after a reveal may run longer than
+that band, and a silence before a question may be the longest of the three;
+a longer scene-boundary pause is kept only when it is explicit and rare —music
+carries section transitions, as in the reference, not a routine gap of silence.
+The CTA's `gap_ms` around a retention placement is retention's own figure,
+not an ordinary pause, and is honoured as written.
 
 **The silence budget is the channel's pace, not your taste.** The voice articulates
 faster than the channel's global rate (`narrator.articulation_wpm` against
 `narrator.reading_rate_wpm`); the difference is closed by spacing, never by a
 time-stretch (`tempo` is not for narration: it sounds robotic). The budget is
 `speech_words × (1 / reading_rate_wpm − 1 / articulation_wpm) × 60` seconds, spread
-over the lines by what each beat needs (longer after a reveal, longest before a
-question, short inside a run of facts). Spacing the piece to its rate is required;
+over the lines by what each beat needs: ordinary lines take the 500–800 ms band
+(target ~600 ms), longer only after a reveal or before a question. Spacing the piece to its rate is required;
 padding a short chapter to reach a duration figure is forbidden: the first is sized
 by words and the channel's rate, the second by a figure no chapter is obliged to reach. When
 the profile declares no `articulation_wpm` the voice has not been measured: write the
@@ -152,7 +166,7 @@ lines:
     text: "<verbatim from the narration>"
     voice: narration            # or: dialogue
     speaker: null               # the character id when voice is dialogue
-    pause_after_ms: 1400
+    pause_after_ms: 600
     claims: ["c1"]              # the rigid facts this line carries
     gap: null                   # the declared gap this line carries, if any
     cta: null                   # the CTA id when this line IS the CTA, and its
@@ -189,7 +203,9 @@ not an annotation:
   order, and every deviation is declared by name, not moved in silence;
 - **nothing added** —no sentence, figure, name or gap entered from your side;
 - **silence written** —every line carries an explicit `pause_after_ms`, sized to
-  the channel's rate and never to reach a duration figure;
+  the channel's rate and never to reach a duration figure; ordinary pauses land
+  in the 500–800 ms band (target ~600 ms), and any longer pause is the explicit,
+  rare reveal, question, scene-boundary or CTA case —never routine;
 - **two voices at most** —a second voice exists only where the writer put a
   mouth, and never opens a scene;
 - **CTA honoured** —each CTA sits where retention placed it, with at least its
@@ -200,9 +216,11 @@ not an annotation:
   cut; no chapter target is emitted and no shortfall against one is reported,
   and the estimate was reported rather than cut around to reach a figure;
 - **breathing** —no sentence of the narration is over the ceiling in
-  `craft/prose.md` (22 words), and no line of more than about 12 words has no
+  `craft/prose.md` (22 words) without its writer-closed punctuation closing sense
+  groups the lines can break at, and no line of more than about 12 words has no
   comma or full stop inside it; the batch that breaks it goes back to the writer,
-  because cutting inside a sentence is rewriting and adding a comma is writing;
+  because cutting where no punctuation closed the sense is rewriting and adding
+  a comma is writing;
 - **evidence kept** —the source index travels with the lines.
 
 `craft/rubric.md` is the writer's own bar; the segmenter does not apply it.

@@ -59,7 +59,7 @@ and the spaces between audio moments (phrase/segment breaks).
   MP3 measured 2026-12-13, articulation 179 not renderable (engine fixed
   ~198, kept), global forecast ~155 with 500–800 ms sense-group pauses.
   Check: `python3 tools/validate.py pasado-oscuro` passes.
-- [ ] **T2 — Segmenter pause policy.** In `agents/segmenter/SKILL.md`, make
+- [x] **T2 — Segmenter pause policy.** In `agents/segmenter/SKILL.md`, make
   ordinary `pause_after_ms` values land in the 500–800 ms band (target ~600),
   split lines at sense groups so the band is reachable without long lines,
   and keep the existing duration formula (`speech_s` from `articulation_wpm`
