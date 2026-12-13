@@ -97,9 +97,17 @@ narrator:
     Peso grave y cercano al micrófono. Baja antes de cada revelación y deja que
     el silencio la sostenga. Declara el momento; nunca lo comentes, nunca lo
     apures.
-  reading_rate_wpm: 150               # [planned] the GLOBAL pace of the finished piece, silences included
-  articulation_wpm: 198               # [planned] measured 2026-12-08 with this voice (no silences); the gap
-                                      # to 150 is SPACING (~170 with 1.2 s between lines), never `tempo`
+  reading_rate_wpm: 155               # [planned] the GLOBAL pace of the finished piece, silences included:
+                                      # forecast under the reference-MP3 pause policy (measured 2026-12-13:
+                                      # articulation ~179 wpm, global ~140 wpm, phrase-break gaps median
+                                      # 0.57 s concentrated in 0.5-0.8 s). The reference articulation is
+                                      # NOT renderable here — this engine voices at a fixed ~198 wpm with
+                                      # no articulation lever (`tempo`/`speed` must not pace narration) —
+                                      # so the gap to 155 is SPACING only: ordinary 500-800 ms pauses
+                                      # (target ~600) between sense-group lines, never `tempo`.
+  articulation_wpm: 198               # [planned] this voice's measured rate in this engine (no silences,
+                                      # measured 2026-12-08, reconfirmed fixed 2026-12-13); kept at 198
+                                      # because the reference's 179 wpm cannot be rendered here
 
 # -----------------------------------------------------------------------------
 # CONTRACT 3 — RETENTION
