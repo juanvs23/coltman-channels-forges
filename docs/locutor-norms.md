@@ -55,7 +55,8 @@ that pauses distort it, mostly in slow speech), and it says how paces are *named
 which is *best* for narrating. Rodero (pilot, radio news; secondary) prefers a moderate,
 varied pace and dislikes abuse of pauses. Blog and vendor figures (130-160 words/min,
 ACX about 155 for English audiobooks) agree with each other and carry no method: rumor,
-used only as a sanity check on `narrator.reading_rate_wpm: 150` —the GLOBAL pace of the
+used only as a sanity check on `narrator.reading_rate_wpm` (150 at the time of writing;
+`pasado-oscuro` rebased to 155 on 2026-12-13, §3 below) —the GLOBAL pace of the
 finished piece, the complete script (all its chapters with their silences), never a
 per-chapter quota a chapter must fill.
 
@@ -69,14 +70,32 @@ per-chapter quota a chapter must fill.
   one sign). A line with no sign still gets its own breathing pauses. Punctuation is a
   weak lever for pauses above 0.4 s.
 - `pause_after_ms` between lines is exact, and now each line can be its own file
-  (`render --fragments`, voice-forge `4af67f2`), so the silence between them is a decision
-  of the montage.
+  (`render --fragments`, voice-forge `4af67f2`). The segmenter decides each silence; the
+  voice capability's per-line fragment join is the only mechanism that materialises it
+  (single pause owner, 2026-12-13), and the montage preserves that materialised gap
+  without adding a second empty segment for the same pause.
 - `speed` barely moves the pace, an emotion hint lowers it by about 6 %, a text with no
   punctuation runs about 10 % faster. **Articulation is the axis we control worst.**
 
 To reach a normal global rate (150) with the engine's fixed articulation, silence must be
 about 22 % of the piece (it is 8 % in the 14-line sample). Put only between lines that is
 ~2.2 s each, too long, so it has to be spread over sense groups, not only sentences.
+
+**Rebased on the reference MP3 (measured 2026-12-13).** The reference narration
+(3351 s) articulates at ~179 wpm (whisper-base word timestamps, four 120 s samples) with a
+global pace of ~140 wpm; phrase-break gaps (over 0.25 s) have a median of 0.57 s,
+concentrated in 0.5–0.8 s, at roughly 7 words per phrase, and section transitions are
+carried by music, not silence. That 179 wpm is **not renderable here**: this engine's
+articulation is fixed at ~198 wpm for this voice and there is no articulation lever
+(`tempo`/`speed` are measured ineffective or robotic and are never used to pace
+narration). The operator chose faithful pauses instead: ordinary `pause_after_ms` in the
+500–800 ms band (target ~600 ms) with lines split at sense groups the writer's punctuation
+already closed, which at the fixed 198 wpm forecasts a global pace of ~152–160 wpm for
+7–9-word groups. `pasado-oscuro` therefore declares `reading_rate_wpm: 155` (was 150) with
+`articulation_wpm: 198` kept and explained in the profile; the remaining open item is a
+true articulation lever, which belongs to voice-forge upstream (§6). Longer pauses stay
+explicit and rare (reveal, question, scene boundary, the CTA's own `gap_ms`); music
+carries transitions.
 
 ## 4. The silence around a CTA
 
@@ -134,9 +153,9 @@ trim).
 | voice-forge: `--trim`, `join`, output `--rate` | Done (`de9e08b`, `84368e4`); silences measured within 50 ms |
 | voice-forge: manifest with articulation per line | Partly: durations and `pause_after_ms` are there; words/min is not |
 | voice-forge: `tempo` documented as theatrical only | Done in `workers/voice.md` and a warning in `guion.py --tempo`; the flag stays in voice-forge |
-| voice-forge: an articulation lever | **Not found.** Zonos3's `speaking_rate_bps` moves it (12 bps ~155 wpm) but the engine was rejected; CosyVoice3's `instruct` moves it (143 wpm) but was rejected by ear |
+| voice-forge: an articulation lever | **Not found.** Zonos3's `speaking_rate_bps` moves it (12 bps ~155 wpm) but the engine was rejected; CosyVoice3's `instruct` moves it (143 wpm) but was rejected by ear. The reference MP3's 179 wpm (2026-12-13) is likewise not renderable here; a true lever belongs to voice-forge upstream |
 | channel-studio: calibrate `pace` tokens | Open (roadmap) |
-| channel-studio: sense-group splitting in the segmenter | Open (roadmap) |
+| channel-studio: sense-group splitting in the segmenter | Done for ordinary narration (2026-12-13): punctuation-closed sense groups, ordinary pauses 500–800 ms targeting ~600 ms; pace-token calibration remains open (roadmap) |
 | channel-studio: a check of a script's global rate | Open (roadmap) |
 | channel-studio: `guion.py` refuses `tempo` for the narrator | Warns only |
 | channel-studio: an audio montage tool | Open (roadmap) |

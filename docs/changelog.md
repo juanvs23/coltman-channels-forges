@@ -2,6 +2,26 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-13 · narration pacing rebased on the reference MP3: faithful pauses, one pause owner
+
+The reference narration (3351 s) was measured: articulation ~179 wpm, global pace ~140 wpm,
+phrase-break gaps with a median of 0.57 s concentrated in 0.5–0.8 s, roughly 7 words per
+phrase, section transitions carried by music rather than silence. The 179 wpm cannot be
+rendered here — this voice articulates at a fixed ~198 wpm in this engine and `tempo`/`speed`
+are not pacing levers — so the operator chose faithful pauses: `pasado-oscuro` now declares
+`reading_rate_wpm: 155` (was 150) with `articulation_wpm: 198` kept and explained, and the
+segmenter writes ordinary `pause_after_ms` values in the 500–800 ms band (target ~600 ms),
+splitting lines at sense groups the writer's punctuation already closed. The duration formula
+(`speech_s` from `articulation_wpm` plus Σ pauses) is unchanged. Single pause owner resolved:
+the voice capability's per-line fragment join (`render --fragments --trim` plus per-line
+`join`) is the only mechanism that materialises a gap; the assembler craft and
+`workers/voice.md` now say it must not add a second empty segment for the same pause.
+`desde-el-inmaterium` is untouched. Still open, upstream in voice-forge: a true articulation
+lever. Guarded in `tests/test_oficios.py` and `tests/test_narration_lint.py`; the
+`reading_rate_wpm` assertion there changed from 150 to the per-channel truth (155/198 for
+`pasado-oscuro`, 150 for `desde-el-inmaterium`) because T1 changed the contract value —
+no assertion was weakened.
+
 ## 2026-12-12 · say it once: the elegant-variation tic gets a craft rule, a lint guard and a rewritten chapter
 
 The operator heard the classic AI verbal tic in the T9 chapter: one motif

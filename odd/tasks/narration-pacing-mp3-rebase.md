@@ -82,7 +82,7 @@ and the spaces between audio moments (phrase/segment breaks).
   assertion to make a red test pass.
   Check: full `python3 -m unittest discover -s tests` passes (or every
   failure is a documented pre-existing base failure, verified on the base).
-- [ ] **T5 — Docs truth.** Record the MP3 measurement, the faithful-pause
+- [x] **T5 — Docs truth.** Record the MP3 measurement, the faithful-pause
   decision, the single-owner resolution, and the remaining open item (true
   articulation lever belongs to voice-forge upstream) in `docs/locutor-norms.md`
   and the matching `docs/roadmap.md` lines; add a `docs/changelog.md` entry.
@@ -90,12 +90,23 @@ and the spaces between audio moments (phrase/segment breaks).
 
 ## Verification evidence
 
-- Pending.
+- Baseline (untouched base, before T1): `python3 -m unittest discover -s tests` —
+  Ran 172 tests, OK.
+- After T4 and after T5: `python3 -m unittest discover -s tests` — Ran 174 tests, OK
+  (172 + 2 new locks; the one changed assertion is the per-channel reading-rate truth).
+- `python3 tools/validate.py pasado-oscuro` — OK after T1 and again at close.
+- The literal form `python3 -m unittest tests.test_oficios tests.test_guion` cannot
+  import (`tests/` has no `__init__.py`) — pre-existing on the base, not introduced here;
+  the equivalent discover forms (`-p test_oficios.py`, `-p test_guion.py`) pass (19 + 16).
 
 ## Commits (work-unit evidence)
 
-- Pending — one Conventional Commit per task on `feat/narration-pacing-mp3-rebase`,
-  tests/docs alongside the behavior they describe. No push/PR/merge (operator's call).
+- T1 `803f2ff` feat(pacing): rebase pasado-oscuro reading rate to 155
+- T2 `453e53d` feat(pacing): segmenter ordinary pauses in the 500-800 ms band
+- T3 `6736ff0` fix(pacing): one owner materialises pause_after_ms
+- T4 `bc74944` test(pacing): lock 155/198 rates, pause band and single owner
+- T5 this commit — docs(pacing): record the MP3 rebase and the single pause owner.
+  No push/PR/merge (operator's call).
 
 ## Next step
 

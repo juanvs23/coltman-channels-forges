@@ -117,6 +117,16 @@ marker names the shortcut; the resolution is a step here, not a wish.
 - [x] **The pause between lines is the segmenter's** (2026-12-09, decided by the operator).
   `production` declares no pause and no tempo; the assembler executes `pause_after_ms` and never
   resizes it.
+- [x] **Narration pacing rebased on the reference MP3; one mechanism materialises the pause**
+  (2026-12-13). Measured reference: articulation ~179 wpm, global ~140 wpm, phrase-break
+  gaps median 0.57 s concentrated in 0.5–0.8 s at ~7 words per phrase. The 179 wpm is not
+  renderable here (engine articulation fixed ~198, kept in `pasado-oscuro`'s profile);
+  `reading_rate_wpm` moved 150 → 155 as the forecast global pace under faithful pauses —
+  ordinary `pause_after_ms` 500–800 ms (target ~600) at punctuation-closed sense groups,
+  longer pauses explicit and rare, music carrying transitions. Single pause owner:
+  `voice-forge render --fragments --trim` plus the per-line `join` override materialises
+  each gap once; the assembler preserves it and adds no second empty segment. Still open,
+  upstream: a true articulation lever in voice-forge (`docs/locutor-norms.md` §3/§6).
 - [x] **The agents were reviewed in full and the hook rewritten** (2026-12-07):
   five independent reviews, about 85 findings, the load-bearing ones verified
   (`docs/agents-review.md`, raw reports in `docs/review-2026-12-07/`). The hook
@@ -189,10 +199,11 @@ marker names the shortcut; the resolution is a step here, not a wish.
 - [ ] **Audio montage in this repository** (next, from `docs/locutor-norms.md` §5). A tool that reads
   voice-forge's fragments manifest (file, real duration, `pause_after_ms`) and the profile's `gap_ms`,
   and returns the global timings a video needs (today estimated). The join itself is `voice-forge join`.
-- [ ] **Split lines at sense groups** in the segmenter, by the delivery's `pace` token: a slow delivery
-  spreads the silence over groups of 0.5–1 s, a frantic scene uses short lines and a long silence after
-  the cut. To reach ~150 words/min global with an articulation of ~198 the silence must be ~23 % of the
-  piece; between whole lines only it would be ~2.2 s each, too long.
+- [x] **Split lines at sense groups** in the segmenter (2026-12-13, ordinary narration): lines break
+  where the writer's punctuation closes a sense group, ordinary pauses land in the 500–800 ms band
+  (target ~600 ms), forecasting ~155 wpm global at the fixed ~198 articulation. Still open: doing
+  this by the delivery's `pace` token (next item) — a slow delivery spreading silence over groups of
+  0.5–1 s, a frantic scene with short lines and a long silence after the cut.
 - [ ] **Calibrate the `pace` tokens** (`catalogs/deliveries`: `slow`, `measured`, `brisk`; `validated_against: null`)
   as global words/min bands in code, not in the catalog (Wainschenker 2001, Rioplatense: slow 62–126,
   normal 126–179, fast 179–241); `frantic` only as a per-scene override.
