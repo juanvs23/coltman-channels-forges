@@ -101,6 +101,11 @@ one-engine-at-a-time policy; Spanish pronunciation fails the ear test
 - Reference transcript: catalog had none (`ref_transcript: null`); derived
   via faster-whisper `small` es, then re-derived for the 10.2 s clip actually
   fed to F5. See run README.
+- Parent spot check (2026-12-13, orchestrator re-run): 12 evidence wavs present
+  on disk; commits `ed71870` + `73d1c92` on `feat/f5-spanish-prototype`, tree
+  clean; `python3 -m unittest discover -s tests` re-run unpiped — exit 0, OK.
+  Ear column remains PENDING OPERATOR; licence waiver pending. Nothing wired
+  into voice-forge; no push/PR/merge.
 
 ## Commits (work-unit evidence)
 
