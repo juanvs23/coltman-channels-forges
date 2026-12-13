@@ -58,12 +58,12 @@ closed (`lines.yaml`, committed):
 
 | Piece | Value |
 | --- | --- |
-| Venv | `/mnt/1TB/f5-proto/f5-venv` (Python 3.11.16, `uv venv`) — outside both repos; `/tmp/opencode/f5-venv` was rejected because `/tmp` here is a 16 GiB tmpfs and torch's CUDA wheels are multi-GB |
+| Venv | `/mnt/1TB/IA/voice-forge/engines/f5-proto/venv` (Python 3.11.16, `uv venv`) — relocated 2026-12-13 from a former disk-root scratch directory into voice-forge per the operator's inside-the-project rule; `/tmp/opencode/f5-venv` was rejected at creation time because `/tmp` here is a 16 GiB tmpfs and torch's CUDA wheels are multi-GB |
 | f5-tts | 1.2.0 |
 | torch / torchaudio | 2.15.0 (+cu132) / 2.11.1 |
 | vocos | 0.1.0 (vocoder `charactr/vocos-mel-24khz`, 53 MB in HF cache) |
 | Checkpoint | `jpgallegoar/F5-Spanish` @ `4765c14ffd01075479c2fde8615831acc0adca9a`, `model_1200000.safetensors` 1,348,435,761 bytes, sha256 `9cd5757a92c0b979e9769558fea922243c4916090ad93dd2c595b73e6f05a3b2`, plus its `vocab.txt` (14 KB). Loaded on the `F5TTS_Base` architecture; seeds fixed per line (4201–4203, same across speeds) |
-| Sizes | venv 6.5 GiB, uv cache ~8 GiB, models 1.3 GiB, HF cache 53 MB — all under `/mnt/1TB/f5-proto/`, nothing installed into voice-forge's venv, channel-studio's env, or system python |
+| Sizes | venv 6.5 GiB, uv cache ~8 GiB, models 1.3 GiB, HF cache 53 MB — checkpoint + vocab under voice-forge `models/f5-proto/`, venv + caches (`cache/hf`, `cache/uv`) + reference clips under voice-forge `engines/f5-proto/`; nothing installed into voice-forge's core venv, channel-studio's env, or system python |
 
 Install note: the first `uv pip install f5-tts` was killed by the author
 mid-download (PyPI CDN at ~1.7 MB/s) and resumed from uv's cache; total
@@ -92,19 +92,22 @@ occupant; that is a scheduling constraint, not a model property.
 ## Exact commands
 
 ```bash
-# T1 environment (isolated venv, HF cache outside both repos)
-uv venv --python 3.11 /mnt/1TB/f5-proto/f5-venv
-HF_HOME=/mnt/1TB/f5-proto/hf-cache UV_CACHE_DIR=/mnt/1TB/f5-proto/uv-cache \
-  uv pip install --python /mnt/1TB/f5-proto/f5-venv/bin/python f5-tts
+# T1 environment (isolated venv inside voice-forge, engines/f5-proto/)
+uv venv --python 3.11 /mnt/1TB/IA/voice-forge/engines/f5-proto/venv
+HF_HOME=/mnt/1TB/IA/voice-forge/engines/f5-proto/cache/hf \
+UV_CACHE_DIR=/mnt/1TB/IA/voice-forge/engines/f5-proto/cache/uv \
+  uv pip install --python /mnt/1TB/IA/voice-forge/engines/f5-proto/venv/bin/python f5-tts
 hf download jpgallegoar/F5-Spanish model_1200000.safetensors vocab.txt \
-  --local-dir /mnt/1TB/f5-proto/models    # HF_HOME as above
+  --local-dir /mnt/1TB/IA/voice-forge/models/f5-proto    # HF_HOME as above
 
 # T2 F5 matrix (render_f5.py; --smoke = L1 @ 1.0 first)
-HF_HOME=/mnt/1TB/f5-proto/hf-cache /mnt/1TB/f5-proto/f5-venv/bin/python \
+HF_HOME=/mnt/1TB/IA/voice-forge/engines/f5-proto/cache/hf \
+  /mnt/1TB/IA/voice-forge/engines/f5-proto/venv/bin/python \
   tests/e2e/f5-spanish-prototype/render_f5.py \
-  --ckpt /mnt/1TB/f5-proto/models/model_1200000.safetensors \
-  --vocab /mnt/1TB/f5-proto/models/vocab.txt \
-  --ref /mnt/1TB/f5-proto/ref10.wav --ref-text /mnt/1TB/f5-proto/ref10-transcript.txt \
+  --ckpt /mnt/1TB/IA/voice-forge/models/f5-proto/model_1200000.safetensors \
+  --vocab /mnt/1TB/IA/voice-forge/models/f5-proto/vocab.txt \
+  --ref /mnt/1TB/IA/voice-forge/engines/f5-proto/ref10.wav \
+  --ref-text /mnt/1TB/IA/voice-forge/engines/f5-proto/ref10-transcript.txt \
   --device cuda [--smoke]
 
 # T2 baseline (documented voice-forge cycle, fragments path)
@@ -217,5 +220,6 @@ Committed: `README.md` (this file), `lines.yaml`, `render_f5.py`,
 with `git check-ignore`): the 12 wavs, `measurements.json`,
 `baseline-guion.yaml`, `chatterbox-fragments/`, `render-log.txt`.
 Reproduce with the commands above. Clean up the prototype entirely with
-`rm -rf /mnt/1TB/f5-proto` (venv, cache, checkpoint, clips) — nothing of
-this prototype lives inside either repo except this folder.
+`rm -rf /mnt/1TB/IA/voice-forge/models/f5-proto /mnt/1TB/IA/voice-forge/engines/f5-proto`
+(checkpoint, venv, caches, clips) — besides this folder, the prototype's
+assets live only under those two gitignored voice-forge directories.

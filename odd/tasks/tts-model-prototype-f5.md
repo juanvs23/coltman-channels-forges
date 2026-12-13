@@ -50,7 +50,7 @@ one-engine-at-a-time policy; Spanish pronunciation fails the ear test
 
 ## Tasks
 
-- [x] **T1 — Isolated environment. DONE (observed):** venv `/mnt/1TB/f5-proto/f5-venv` (Python 3.11.16; outside both repos — `/tmp` is a 16 GiB tmpfs here), f5-tts 1.2.0, torch 2.15.0+cu132, torchaudio 2.11.1, vocos 0.1.0; checkpoint `model_1200000.safetensors` 1,348,435,761 B, sha256 `9cd5757a…a3b2`, repo `4765c14f…`. Licence observed verbatim on the HF card: frontmatter/API `cc-by-nc-4.0` vs body "released under the CC0-1.0 license" — contradiction recorded, not resolved. VRAM: session start 6176/8188 MiB used (game 5735 MiB, never touched) → F5 GPU load OOM at 1.62 GiB allocated, Chatterbox warm failed; operator freed the GPU (321/8188 used) → GPU smoke 24 kHz, 6.8 s/line, ASR verbatim. One CPU smoke (9m07s) exists in the log as the blocked-path evidence. Full record: run README. Create a throwaway venv outside both
+- [x] **T1 — Isolated environment. DONE (observed):** venv `/mnt/1TB/IA/voice-forge/engines/f5-proto/venv` (Python 3.11.16; relocated 2026-12-13 from a former disk-root scratch directory into voice-forge per the operator's inside-the-project rule — `/tmp` is a 16 GiB tmpfs here), f5-tts 1.2.0, torch 2.15.0+cu132, torchaudio 2.11.1, vocos 0.1.0; checkpoint `model_1200000.safetensors` 1,348,435,761 B, sha256 `9cd5757a…a3b2`, repo `4765c14f…`. Licence observed verbatim on the HF card: frontmatter/API `cc-by-nc-4.0` vs body "released under the CC0-1.0 license" — contradiction recorded, not resolved. VRAM: session start 6176/8188 MiB used (game 5735 MiB, never touched) → F5 GPU load OOM at 1.62 GiB allocated, Chatterbox warm failed; operator freed the GPU (321/8188 used) → GPU smoke 24 kHz, 6.8 s/line, ASR verbatim. One CPU smoke (9m07s) exists in the log as the blocked-path evidence. Full record: run README. Create a throwaway venv outside both
   repos (e.g. `/tmp/opencode/f5-venv`), install F5-TTS + the Spanish
   checkpoint (record exact versions, download sizes, license text found on
   the card/repo). Never install into voice-forge's core venv or
@@ -101,6 +101,15 @@ one-engine-at-a-time policy; Spanish pronunciation fails the ear test
 - Reference transcript: catalog had none (`ref_transcript: null`); derived
   via faster-whisper `small` es, then re-derived for the 10.2 s clip actually
   fed to F5. See run README.
+- Relocation (2026-12-13): per the operator's rule that everything
+  voice-forge-related stays inside the project in a clear destination
+  folder, the F5 prototype assets moved from the former disk-root
+  scratch directory to `models/f5-proto/` (checkpoint + vocab) and
+  `engines/f5-proto/` (venv, `cache/hf`, `cache/uv`, reference clips)
+  inside voice-forge; checkpoint sha256 unchanged (`9cd5757a…a3b2`);
+  venv recreated at the new path from the moved uv cache (offline)
+  and verified (imports + entry points). No model, engine, profile,
+  craft or production behaviour changed.
 - Parent spot check (2026-12-13, orchestrator re-run): 12 evidence wavs present
   on disk; commits `ed71870` + `73d1c92` on `feat/f5-spanish-prototype`, tree
   clean; `python3 -m unittest discover -s tests` re-run unpiped — exit 0, OK.
