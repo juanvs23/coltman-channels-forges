@@ -2,7 +2,7 @@
 
 **Feature:** `narration-pacing-mp3-rebase`
 **Branch:** `feat/narration-pacing-mp3-rebase`
-**Status:** in progress
+**Status:** done — parent-verified 2026-12-13 (spot check below); no push/PR/merge (operator's call)
 **Route:** delegated direct (writer trigger: profile + segmenter craft + assembler/voice docs + tests)
 **Delivery strategy:** `ask-on-risk` (forecast well under 400 authored lines; no chain expected)
 **Receipt-driven development:** off until the operator enables it; do not enable
@@ -98,6 +98,13 @@ and the spaces between audio moments (phrase/segment breaks).
 - The literal form `python3 -m unittest tests.test_oficios tests.test_guion` cannot
   import (`tests/` has no `__init__.py`) — pre-existing on the base, not introduced here;
   the equivalent discover forms (`-p test_oficios.py`, `-p test_guion.py`) pass (19 + 16).
+- Parent spot check (2026-12-13, orchestrator re-run, not the writer's report):
+  `python3 tools/validate.py pasado-oscuro` — OK (`7 names declared, all resolve`);
+  `python3 -m unittest discover -s tests` — exit 0, OK (174 tests per writer count,
+  re-run confirmed unpiped after a masked-pipe false read); `git status` clean;
+  `desde-el-inmaterium` untouched at 150 with no articulation declared.
+- Receipt-driven development: **off** (global setting, verified read-only at close);
+  no review run, delivery unmanaged per the operator's switch.
 
 ## Commits (work-unit evidence)
 
