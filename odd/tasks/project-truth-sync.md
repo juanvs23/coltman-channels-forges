@@ -153,6 +153,21 @@ Out:
       and dry `guion.py`, and compare density metrics three ways (cap2,
       T7 specimen, T9 chapter) with the same method. Text only: no voice,
       no render, no model call.
+- [x] **T10** Kill the AI verbal tic: elegant-variation restatement of one
+      motif («vista / oído», «con la misma mano») at phrase level. No
+      installed skill covers Spanish prose tics (the deslop skill is UI;
+      §1 forbids installing anyway), `craft/scenes.md:93` bars restatement
+      only at scene level, and `narration_lint.py` guards only
+      ceiling/breath/hook/plan/CTA. The project way: (a) a craft rule —
+      a conceptual distinction is stated once, plainly; afterwards the
+      text refers (pronoun, plain noun) or is silent; synonymic
+      restatement («seen / heard by ear / vista del oído») is the defect;
+      (b) a deterministic repetition guard in `narration_lint.py`, tuned
+      empirically on cap2/T7/T9 so it catches the motif without refusing
+      legitimate referent repetition (names, «cuatro criados»); (c) rewrite
+      the T9 chapter under the rule with facts and numbers unchanged,
+      re-segment verbatim, re-run lint/guion. Historical specimens stay
+      untouched as record.
 
 ## Route declaration (why delegated)
 
@@ -274,6 +289,33 @@ recorded 51-ceiling / 11-breath counts.
   4.09 / 1.73 — the chapter held density freed from the total, diluted
   only slightly by its required hook questions and CTA. Full evidence
   in the folder README.
+- T10 (commit `fdb92f3`, this closing doc commit is the immediately following
+  commit for the hash record): the elegant-variation tic («vista / oído»,
+  «con la misma mano») got the project-way treatment — a **Say it once**
+  craft rule in the screenwriter, `craft/prose.md` and one line in
+  `craft/prose-prompt.md`'s inspection list (stated once, plainly, where
+  factual; afterwards pronoun/plain noun or silence; synonymic restatement
+  is a defect, not style), and a deterministic `repetition` guard in
+  `narration_lint.py` (counted in the summary line —contract change
+  named in the changelog—; accent-folded crude stems, closed-class
+  stopwords, numeral words/digits and proper names excluded; pair ≥
+  max(4, sentences/12) shared sentences or phrase ≥ max(3, sentences/14)
+  repeats, once per motif). Empirically tuned on the three corpora: cap2
+  segmented adds 0 repetition (max pair 7/166 sentences; its «misma mano»
+  ×3 below the scaled threshold —documented known false negative), the
+  untouched T7 specimen refuses once («misma mano» ×3), pre-rewrite T9
+  refused twice (vista/oído stems sharing 5 sentences; «misma mano» ×3).
+  The T9 chapter was rewritten under the rule, facts/numbers/names
+  unchanged (digit and name sequences verified identical): 636 → 594
+  words, vista×1/visto×5/oído×1/oídas×1, «con la misma mano» ×1, the
+  distinction standing once in the notaries' order; re-segmented verbatim
+  to 41 lines, `duration_estimate_s` 239.50 s (594/198×60 = 180.00 s +
+  59.50 s pauses), global 148.8 vs 150 measured, not retuned. Detector-
+  bites proof: lint over the HEAD pre-rewrite segmented copy exited 1
+  with both named repetitions (temporary evidence copy deleted). T7 and
+  cap2 evidence untouched. After: unittest Ran 172 OK, gate 5 ok,
+  validate pasado-oscuro OK, narration_lint over the rewritten chapter
+  0 violations (`repetition 0`) exit 0, guion.py exit 0 dry (41 lines).
 
 ## Decisions log
 
