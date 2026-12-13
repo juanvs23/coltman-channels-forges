@@ -1,0 +1,369 @@
+episode: pasado-oscuro/reintento-pasado-oscuro
+speech_words: 636
+pause_total_ms: 61900
+global_wpm: 149.9
+reading_rate_wpm: 150
+duration_estimate_s: 254.63
+voice_set:
+- narration
+lines:
+- scene: hook
+  text: El notario escribió, con la misma mano, lo que el declarante había visto y lo que repetía de oído.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: Detrás de esa mano estaba la investigación que György Thurzó, palatino, abrió en 1610 por orden del rey de Hungría.
+  voice: narration
+  speaker: null
+  pause_after_ms: 2000
+  claims:
+  - c1
+  gap: null
+  cta: null
+- scene: hook
+  text: ¿Qué podía probar un expediente levantado, aldea por aldea, sin separar la vista del oído?
+  voice: narration
+  speaker: null
+  pause_after_ms: 2000
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: Antes de esa orden, no consta una sola queja presentada ante ninguna autoridad.
+  voice: narration
+  speaker: null
+  pause_after_ms: 2400
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Thurzó envió notarios a los pueblos que rodeaban las propiedades de Elisabeth, aldea por aldea.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims:
+  - c2
+  gap: null
+  cta: null
+- scene: context
+  text: La orden era levantar por escrito lo que cada declarante dijera, viniera de su vista o de su oído.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Cada aldea le costaba al notario un día de camino, y el expediente creció a medida que las aldeas fueron visitadas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Se juntaron casi trescientas declaraciones.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims:
+  - c3
+  gap: null
+  cta: null
+- scene: context
+  text: 'La mayoría de quienes declararon no había visto nada: repetían lo que les había llegado.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims:
+  - c4
+  gap: null
+  cta: null
+- scene: context
+  text: Ninguna marca separaba en la hoja lo visto de lo oído, ni una firma comprometía a cada declarante.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Al terminar su declaración, cada persona se iba, y la siguiente ocupaba su lugar ante el notario.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: El volumen del expediente prueba cuántas voces fueron oídas, no cuántas personas habían visto los hechos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 2400
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: De la casa de Elisabeth fueron sacados cuatro criados.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims:
+  - c5
+  gap: null
+  cta: null
+- scene: escalation
+  text: Los detuvieron y los interrogaron bajo tortura, que era la forma habitual de arrancar una confesión en aquel siglo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: De esas confesiones salieron entre 36 y 51 muertes.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1800
+  claims:
+  - c6
+  gap: null
+  cta: null
+- scene: escalation
+  text: Esas cifras constan como confesiones bajo tortura, no como muertes documentadas y probadas una por una.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: El expediente guardó los dos extremos del rango, sin distinguir entre una muerte contada y una cifra confesada bajo tortura.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Tampoco guardó nombre ni edad de los cuatro criados, ni constancia del método empleado en la sala donde fueron interrogados.
+  voice: narration
+  speaker: null
+  pause_after_ms: 2400
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  text: Los cuatro criados fueron juzgados en Bytča, el 2 y el 7 de enero de 1611.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1400
+  claims:
+  - c7
+  gap: null
+  cta: null
+- scene: reveal
+  text: El tribunal cargó sobre el caso 80 muertes, y dictó sentencia con esa carga.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1800
+  claims:
+  - c8
+  gap: null
+  cta: null
+- scene: reveal
+  text: Tres de los cuatro fueron ejecutados y una quedó en prisión.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1400
+  claims:
+  - c9
+  gap: null
+  cta: null
+- scene: reveal
+  text: Elisabeth no compareció jamás ante ese tribunal.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1600
+  claims:
+  - c10
+  gap: null
+  cta: null
+- scene: reveal
+  text: ¿De dónde salieron las 80 muertes, si las confesiones hablaban de entre 36 y 51?
+  voice: narration
+  speaker: null
+  pause_after_ms: 2000
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  text: El tribunal no explicó el origen de esa carga.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  text: Tampoco consta por qué una criada quedó en prisión, mientras los otros tres eran ejecutados.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  text: Del lugar de las ejecuciones, y de quién estuvo presente, tampoco deja constancia el expediente.
+  voice: narration
+  speaker: null
+  pause_after_ms: 2400
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: En el mismo expediente, una testigo declaró que Elisabeth llevaba un registro con 650 víctimas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1400
+  claims:
+  - c11
+  gap: null
+  cta: null
+- scene: turn
+  text: La testigo no había visto ese registro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Contó lo que un funcionario del tribunal decía haber visto, de modo que la cifra llegó al papel por segunda boca.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  claims:
+  - c12
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Preguntada por cómo lo sabía, no describió una vista propia: nombró a quien se lo había dicho.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: El funcionario del tribunal nunca declaró en el expediente.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: El registro nunca se produjo, y no consta en qué circunstancias habría visto el funcionario el libro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Ninguna línea posterior dice qué fue de ese registro, ni si alguna vez existió como objeto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: La cifra entró con la misma mano que las demás declaraciones, y sin una pregunta registrada sobre quién la había visto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1400
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Aquella hoja quedó como único apoyo escrito de la cifra de 650.
+  voice: narration
+  speaker: null
+  pause_after_ms: 2400
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: El expediente se cerró con la carga de 80 muertes fijada por el tribunal, y no volvió a abrirse por ese asunto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1400
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Fuera de esos papeles, la cifra que siguió circulando fue la de 650, atribuida a Elisabeth.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Esa cifra no salió de las confesiones de los criados, que hablaron de entre 36 y 51.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Tampoco salió de la sentencia de Bytča, que fijó 80 muertes.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Salió de una declaración de oídas, que el expediente escribió con la misma mano que las demás.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Quien busque el registro entre los papeles del caso, no encontrará ninguna hoja suya.
+  voice: narration
+  speaker: null
+  pause_after_ms: 2400
+  claims: []
+  gap: null
+  cta: null
+- scene: cta
+  text: 'Si esta historia les interesó, quedan invitados a la siguiente: suscríbanse, y abrimos otro archivo juntos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  claims: []
+  gap: null
+  cta: cta1
+scene_order:
+- hook
+- context
+- escalation
+- reveal
+- turn
+- closure
+- cta
+ctas:
+- id: cta1
+  line: 42
+  placed_by: retention
