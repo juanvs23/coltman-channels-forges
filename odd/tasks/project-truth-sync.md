@@ -142,6 +142,17 @@ Out:
       interpretation in the changelog and narration-engine doc. The
       reading rate (`reading_rate_wpm`) remains a measurement of the
       finished piece, never a quota a chapter must fill.
+- [x] **T9** Retry the narration under the corrected law (operator:
+      «vuelve a intentarlo», 2026-12-12): commission ONE chapter of
+      `pasado-oscuro` — explicitly a chapter, never the complete script —
+      from the rescoped screenwriter craft (door-loaded), same fact spine
+      as cap2/T7. No duration figure is inherited by the chapter; length is
+      the outcome of its content. Segment it under the rescoped segmenter
+      spec (`duration_estimate_s` measured outcome; no per-chapter
+      `duration_target_min`/`shortfall`), check with `narration_lint.py`
+      and dry `guion.py`, and compare density metrics three ways (cap2,
+      T7 specimen, T9 chapter) with the same method. Text only: no voice,
+      no render, no model call.
 
 ## Route declaration (why delegated)
 
@@ -244,6 +255,25 @@ recorded 51-ceiling / 11-breath counts.
   over the T7 specimen 0 violations exit 0, guion.py exit 0 dry.
   `duration_target_min` grep over tools/tests/docs/schemas/guide: sole hit is
   the new guard's own `assertNotIn`; over the 12 door-loaded crafts: 0.
+- T9 (commit `aba8a17`, this closing doc commit is the immediately following
+  commit for the hash record): ONE complete chapter retry at
+  `tests/e2e/reintento-pasado-oscuro/` under the rescoped screenwriter law
+  (door-loaded verbatim in its README), same cap2/T7 fact spine, no
+  complete-script figure inherited, length as outcome; complete shape
+  (hook question → context/escalation → reveal/turn → closure → one CTA
+  after closure). Segmented under the rescoped spec: 42 verbatim lines,
+  `duration_estimate_s` 254.63 s measured (636 words / 198 articulation
+  × 60 = 192.73 s speech + 61.90 s pauses; global 149.9 vs 150), no
+  per-chapter target or gap fields (grep exit 1, no hits). Observed:
+  `narration_lint.py` 0 violations exit 0; `guion.py` exit 0, 42 lines
+  resolved dry to `storyteller-grave`, no voice called; `validate.py
+  pasado-oscuro` OK; `brief.py` `_unresolved_names` `[]`; unittest Ran
+  167 OK, gate 5 ok. Same-method metrics (words / sentences / avg /
+  numbers-per-100 / proper-per-100): cap2 3021 / 167 / 18.09 / 2.88 /
+  0.70 vs T7 626 / 42 / 14.90 / 4.31 / 1.92 vs T9 636 / 42 / 15.14 /
+  4.09 / 1.73 — the chapter held density freed from the total, diluted
+  only slightly by its required hook questions and CTA. Full evidence
+  in the folder README.
 
 ## Decisions log
 
