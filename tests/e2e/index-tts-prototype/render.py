@@ -28,7 +28,12 @@ MODELS = Path("/mnt/1TB/IA/voice-forge/models/IndexTTS-2.5")
 REPO = Path("/mnt/1TB/IA/voice-forge/engines/index-tts/index-tts")
 REF = EVIDENCE / "ref10.wav"
 
-SAD_VECTOR = [0.0, 0.0, 0.8, 0.0, 0.0, 0.0, 0.0, 0.0]  # happy angry sad ...
+EMO_VECTORS = {
+    "sad": [0.0, 0.0, 0.8, 0.0, 0.0, 0.0, 0.0, 0.0],     # happy angry sad ...
+    "angry": [0.0, 0.8, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "happy": [0.8, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+}
+SAD_VECTOR = EMO_VECTORS["sad"]
 SEED = 1986
 
 
@@ -56,7 +61,11 @@ def main():
     ap.add_argument("--line", default=None)
     ap.add_argument("--duration-factor", type=float, default=1.0)
     ap.add_argument("--emo-alpha", type=float, default=None,
-                    help="if set, render with the sad 0.8 vector at this alpha")
+                    help="if set, render with the --emo vector (0.8) at this alpha")
+    ap.add_argument("--emo", default="sad", choices=sorted(EMO_VECTORS),
+                    help="emotion vector for --emo-alpha / --batch-emotions")
+    ap.add_argument("--batch-emotions", action="store_true",
+                    help="angry+happy at alpha {0.3,1.0} x L1,L2, duration 1.0, one load")
     args = ap.parse_args()
 
     # Upstream aux-model download routing: need_proxy() may pick ModelScope,
@@ -87,11 +96,18 @@ def main():
     cells = []  # (out_name, line_id, duration_factor, emo_vector|None, emo_alpha|None)
     if args.smoke:
         cells = [("index-l1-d1", "L1", 1.0, None, None)]
+    elif args.batch_emotions:
+        for emo in ("angry", "happy"):
+            for alpha in (0.3, 1.0):
+                for lid in ("L1", "L2"):
+                    name = f"index-{lid.lower()}-d1-{emo}{alpha:g}"
+                    cells.append((name, lid, 1.0, EMO_VECTORS[emo], alpha))
     elif args.line:
         if args.emo_alpha is not None:
             tag = f"{int(args.emo_alpha * 10) / 10:g}"
-            name = f"index-{args.line.lower()}-d{args.duration_factor:g}-e{tag}"
-            cells = [(name, args.line, args.duration_factor, SAD_VECTOR, args.emo_alpha)]
+            suffix = f"e{tag}" if args.emo == "sad" else f"{args.emo}{tag}"
+            name = f"index-{args.line.lower()}-d{args.duration_factor:g}-{suffix}"
+            cells = [(name, args.line, args.duration_factor, EMO_VECTORS[args.emo], args.emo_alpha)]
         else:
             name = f"index-{args.line.lower()}-d{args.duration_factor:g}"
             cells = [(name, args.line, args.duration_factor, None, None)]
