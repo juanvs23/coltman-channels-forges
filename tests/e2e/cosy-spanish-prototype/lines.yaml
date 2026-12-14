@@ -1,0 +1,13 @@
+# Shared pace-benchmark protocol lines (feature tts-model-prototype-f5, T2).
+# Spanish grave documentary narration, 25-30 words each, no digits,
+# punctuation closed. Same three lines for F5-Spanish and the Chatterbox baseline.
+lines:
+  - id: L1
+    words: 27
+    text: "En el silencio de aquella noche cerrada, el pueblo entero aguardaba una explicación que nunca llegó, mientras el viento movía las ramas secas contra las ventanas rotas."
+  - id: L2
+    words: 28
+    text: "Los testigos declararon después, con la voz baja y las manos temblorosas, que nadie había visto salir al desconocido por la puerta trasera de la casa aquella madrugada."
+  - id: L3
+    words: 29
+    text: "Cuando amaneció sobre los campos mojados, las autoridades encontraron el lugar vacío y ordenaron cerrar todos los accesos, convencidas de que el caso apenas comenzaba a revelar su verdad."
