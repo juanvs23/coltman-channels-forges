@@ -12,8 +12,8 @@ Cue map (all loudness-matched to −18 LUFS pre-duck by their source passes;
 reused read-only, no new ACE generation):
   groups 0-2 (opening hook/context) -> v5 medieval-intrigue matched cues
   group 3 (tension, girls)          -> v1 matched cue3-tension
-  group 4 (neutral, investigation)  -> v1 matched cue5-neutral-bed
-  group 5 (tension, raid)           -> v1 matched cue6-tension
+  group 4 (neutral, investigation)  -> v1 matched cue4-neutral-bed
+  group 5 (tension, raid)           -> v1 matched cue5-tension
   group 6 (suspense-dark, reveal)   -> v1 matched cue7-suspense-dark
   group 7 (calm-resolve, closure)   -> v1 matched cue11-calm-resolve
 
@@ -36,8 +36,8 @@ CUE_MAP = [
     BATHORY / "evidence/v5/cues-matched/cue1-medieval-intrigue.wav",
     BATHORY / "evidence/v5/cues-matched/cue2-medieval-intrigue.wav",
     BATHORY / "evidence/render/cues-matched/cue3-tension.wav",
-    BATHORY / "evidence/render/cues-matched/cue5-neutral-bed.wav",
-    BATHORY / "evidence/render/cues-matched/cue6-tension.wav",
+    BATHORY / "evidence/render/cues-matched/cue4-neutral-bed.wav",
+    BATHORY / "evidence/render/cues-matched/cue5-tension.wav",
     BATHORY / "evidence/render/cues-matched/cue7-suspense-dark.wav",
     BATHORY / "evidence/render/cues-matched/cue11-calm-resolve.wav",
 ]
