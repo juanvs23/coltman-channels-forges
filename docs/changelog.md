@@ -2,6 +2,31 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-15 · Báthory complete chapter script: myth and reality at 30 min (bathory-chapter, script pass only)
+
+Operator `human_choice`: Elizabeth Báthory complete — her border-household
+world and the girls who served in it first, then the case, then myth versus
+record; comprehension, never justification; violence aftermath-not-act. The
+corrected cap2 spine (155 lines, 2,888 words; 17.44 min by today's segmenter
+formula, and failing today's 22-word ceiling 48× as stored) was re-spoken in
+the plain register and woven with three new movements (border household and
+serf jurisdiction; her marriage/widowhood/isolation; the girls arriving and
+not returning), the 29 Dec 1610 raid, Bytča aftermath, and the 1729 Turóczi
+blood-bath climax. **203 lines, 5,507 words**: segmenter estimate
+5,507/198×60 = 1,668.8 s + 164.0 s pauses = **30.55 min binding** (target 30,
+range 28–34; reading-rate back-fill 35.53 min shown alongside). Locator
+upgrades in `tests/e2e/full-chapter-bathory/brief.md`: Bartosiewicz 2018
+(Univ. of Łódź) and the Bledsaw ISU thesis replace Biography/Guinness-class
+locators where claims matter; Craft *Infamous Lady* verified to exist and
+used only as a primary-source translation locator (its conspiracy thesis
+treated as unsupported and asserted nowhere); blood-bath/torture-schooling
+motifs excluded as DESCONOCIDO fact; six gaps declared in-script. Emotion arc
+ramp-valid (max Δ 0.12 ≤ 0.25, peaks escalation 0.40 / reveal 0.30 / closure
+0.26, bridged switches); all lines narration so `guion.py … pasado-oscuro`
+exits 0 uncast; lint 0 violations; `tests/test_bathory_chapter_script.py`
+locks scale/ramp/intent/facts/claims. Authored in act parts, merged, parts
+deleted. **Verdict PENDING OPERATOR**; no renders this pass.
+
 ## 2026-12-15 · chapters are 27 minutes and up, governed by SEO: length decided before drafting + first full chapter script (chapter-scale-seo)
 
 Operator rule (v4 addendum): the 1:43 pieces were test scale, approved
