@@ -295,3 +295,194 @@ much better — time, images and rhythm well. Failure points: (1) the music
 does not seem to fit the moments; (2) at moments the voice seems cut,
 leaving incomplete phrases. Follow-up: `feat/music-voice-fixes-v4`
 (diagnose the cuts first, regenerate cues per scene moment, re-render).**
+
+---
+
+## V4 addendum — music fit + voice cuts (`music-voice-fixes-v4`, 2026-12-15)
+
+Same v3 script/intents/images. Verdict column: **PENDING OPERATOR**.
+
+### T1 — Diagnosis of the cuts (before any fix; `diagnose_v4.py`)
+
+Measured on the actual v3 takes (`evidence/v3/fragments/` + joined
+narration; full rows in `evidence/v4/diagnosis-v3.json`, gitignored).
+The upstream low-VRAM path splits text >40 chars at punctuation into
+≤40-char segments, renders each independently, and joins them with an
+inserted **200 ms** silence (`infer_v2_5.py`, `total VRAM < 10 GB` rule —
+this card is 8 GB, so it was active for every v3 line).
+
+| Line | Chars | Pred. joins | Exact-200 ms runs | Near-silence gaps ≥150 ms (total) | Head onset→−40 dB | Tail offset→−40 dB |
+| --- | --- | --- | --- | --- | --- | --- |
+| L1 | 119 | 2 | 2 | 4 (3200 ms) | 29.5 ms | 9.7 ms |
+| L2 | 120 | 2 | 2 | 2 (2290 ms) | 27.7 ms | 29.8 ms |
+| L3 | 128 | 1 | 1 | 3 (1945 ms) | 23.2 ms | 29.9 ms |
+| L4 | 123 | 2 | 2 | 3 (2980 ms) | 28.2 ms | 28.2 ms |
+| L5 | 118 | 3 | 3 | 6 (3820 ms) | 29.4 ms | 31.6 ms |
+| L6 | 118 | 1 | 1 | 3 (2580 ms) | 25.2 ms | 29.8 ms |
+| L7 | 115 | 2 | 2 | 5 (2095 ms) | 29.7 ms | 444.1 ms |
+| L8 | 138 | 2 | 3 | 4 (3200 ms) | 28.8 ms | 30.1 ms |
+| L9 | 146 | 2 | 1 | 3 (4410 ms) | 29.5 ms | 29.9 ms |
+| L10 | 120 | 2 | 0 | 3 (3305 ms) | 28.9 ms | 29.6 ms |
+| L11 | 125 | 2 | 1 | 3 (3190 ms) | 29.3 ms | 25.5 ms |
+| **Total** | | **21** | **18** | **39 (33 015 ms)** | | |
+
+Attribution, per metric:
+
+- **Owner: IndexTTS host low-VRAM segmentation.** 21 predicted joins
+  (every line); 18 unmerged exact-200.0 ms inserted silences found
+  (the rest merge with each segment's own trailing zeros into longer
+  near-silences). Interior near-silence gaps (5 ms RMS < −55 dBFS)
+  total **33.0 s across the 11 lines** — each ≤40-char chunk ends with
+  the model's own tail pad plus the inserted 200 ms plus the next
+  chunk's head, so mid-sentence commas land as 0.4–1.9 s holes with a
+  prosody reset. That is the operator's "voice seems cut, incomplete
+  phrases".
+- **Not clicks:** max sample step into/out of join runs is 0.0001 /
+  0.0014 (normalised) against a within-speech p99.9 baseline of
+  0.17–0.26 — segments decay before the join, so there is no waveform
+  click to crossfade away; the damage is pause inflation + prosody
+  reset, and the fix must remove the segmentation, not smooth it.
+- **Trimmer exonerated:** head onsets 23.2–29.7 ms to −40 dBFS match
+  the trimmer's design (30 ms margin + 10 ms fade); first-10 ms RMS is
+  ≥36 dB below speech RMS on every line. Two non-cutting notes: L1 tail
+  decays to −40 dBFS 9.7 ms before the end (last-10 ms RMS −53.2 dBFS,
+  35 dB below speech — decayed, not clipped loud), and L7's tail is
+  *under*-trimmed (444 ms to −40 dBFS, `trimmed_ms` 0) — it adds
+  silence, it does not cut.
+- **Fragment joins exonerated:** at every authored-pause boundary on
+  the joined narration the pre-boundary 50 ms RMS has decayed to
+  −43…−51 dBFS and the 600/800 ms authored pause covers the join.
+
+Gate metrics for T2 (v3 baseline): exact-200 runs **18**, interior
+near-silence gaps ≥150 ms **39 totalling 33 015 ms**, predicted joins
+**21**. The fix must drive the first two down on re-rendered takes of
+the same lines, or it does not ship.
+
+### T2 — Fix at the owner (voice-forge host, shipped)
+
+VRAM probe first (runtime-only probe, IndexTTS2 with `low_vram=False`,
+seed 1986 per line as the host does): the longest v3 line (L9, 146
+chars) full-line peaked at **6982 MiB sampled GPU total** (torch peak
+alloc 5923 MiB neutral / 6011 MiB sad .25), and a 285-char synthetic
+line still fit (6982 MiB) — under the ≤7.4 GiB budget for this 8 GB
+card (8188 MiB), with ~1.1 GiB headroom. Full-line L9 measured
+immediately: exact-200 runs 1→0, join-signature runs 4→0, near-silence
+4410→600 ms (neutral take). So the chosen fix is the first candidate,
+not a crossfade cosmetic:
+
+- **voice-forge `fix(indextts): render ordinary lines full-line on
+  low-VRAM cards`** (`ae5497b`, ff-merged to master and pushed;
+  `ls-remote origin master` = `ae5497b…`): lines up to
+  `FULL_LINE_MAX_CHARS` (240 — roughly twice the longest measured
+  episode line, well below upstream's 120-token segment budget, which
+  still guards very long inputs) render in one inference with
+  `low_vram` cleared for the call and restored after; longer texts keep
+  upstream segmentation. `/health` reports `full_line_max_chars`.
+  Unit tests in the existing fake-model style (short line renders
+  full-line + flag restored; long line keeps segmentation):
+  `uv run pytest -q -m "not slow"` → **461 passed**.
+- **Beat-the-baseline gate** (same 11 lines re-rendered through the
+  fixed host: up → warm → fragments+trim → join `--no-master` → down;
+  VRAM 323 → 5584 → peak **6982** → **323 MiB**, nothing killed):
+
+| Metric (same method, `diagnose_v4.py`) | v3 baseline | v4 fixed |
+| --- | --- | --- |
+| Exact-200 ms inserted-silence runs | 18 | **0** |
+| Join-signature runs (150–280 ms interior) | 32 | **0** |
+| Interior exact-zero runs ≥80 ms | 62 | **0** |
+| Near-silence gaps ≥150 ms (count / total) | 39 / 33 015 ms | **21 / 13 780 ms** |
+| Speech (fragments total) | 129.6 s | 94.5 s |
+| Joined narration | 136.424 s | 101.259 s |
+
+The 21 remaining near-silence gaps are the model's own sentence
+pauses inside single-take lines (1–3 per line, one per sentence
+boundary) — no exact-zero runs ≥80 ms survive anywhere. Head/tail
+trimmer behaviour unchanged and healthy (onsets 26.3–29.8 ms).
+
+### T3 — Music regenerated per moment
+
+Fresh ACE cues per scene group (no type-cache reuse), captions derived
+from each group's scene content + writer mood via the
+`workers/music.md` translation table (`gen_cues_v4.py`, pt backend +
+CPU offload, checkpoints env in-repo canonical; GPU 323 → peak 6382 →
+323 MiB). Duration param = ceil(group span) + 2 s margin, so
+`music_mix.py` never loops inside a group. Loudness-matched before
+ducking (`match_cues_v4.py`: constant gain to −18 LUFS, −1.0 dBTP
+limiter guard; ACE cues arrive mastered near −1 dBTP, so gains that
+would breach the ceiling land at −18.1…−18.6 LUFS):
+
+| Group (span) | Type / mood | Caption (abridged) | Seed | File | Dur | LUFS raw→matched (gain) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 · 0–36.411 s | neutral-bed · noche contenida / espera en el archivo | neutral ambient bed, soft pads, quiet night around an old church tower, contained waiting | 7101 | `cue0-neutral-bed.wav` | 39 s | −20.00→−18.24 (+2.00 dB) |
+| 1 · 36.411–63.835 s | tension · presión creciente | pulsing low strings, rising pressure, lamps going out one by one | 7102 | `cue1-tension.wav` | 30 s | −15.07→−18.00 (−2.93 dB) |
+| 2 · 63.835–84.088 s | suspense-dark · la carta aparece / la señal acordada | low string drone, sparse piano, hushed discovery at dawn, sealed letter in old wood | 7103 | `cue2-suspense-dark.wav` | 23 s | −19.34→−18.13 (+1.34 dB) |
+| 3 · 84.088–101.259 s | calm-resolve · residuo quieto | soft piano, warm strings, valley asleep under a quiet sky, residual stillness | 7104 | `cue3-calm-resolve.wav` | 20 s | −20.29→−18.64 (+2.29 dB) |
+
+Full captions/seeds/spans in `evidence/v4/cues.json` (gitignored).
+`mix_groups.py` fixed: per-group cue files (`--group-cues-dir`) and
+1 s `acrossfade` seams — each group except the last renders one
+crossfade into the next span over the *same* narration, so the beds
+crossfade while the voice stays coherent and the total still equals
+the narration exactly (101.259 s). `--crossfade-ms 0` reproduces the
+old hard concat.
+
+### T4 — Episode v4 render + measurements (`measure_v4.py`)
+
+Narration re-rendered (T2 changed the host — same texts/intents as v3,
+guion output reused from v3 evidence). Per-group mixes with duck-db
+12 + profile envelope 15/600 ms from the matched cues → final mix
+**−18.53 LUFS, −1.0 dBTP**, 101.259 s (= narration exactly).
+Composition v2 builder reused unchanged (same v3 stills/segmented;
+`composition-v4/`): HyperFrames check **0 errors** (1 text-floor
+warning + ticker-overflow infos, same class as v3); render
+`evidence/episodio-completo-v4.mp4`, h264 1280×720 + AAC 48 kHz,
+**101.267 s** vs narration 101.259 s (+0.008 s). Thumbnails
+(`evidence/v4/frame-v4-*.png`, visually confirmed): banner-hook t=8 s,
+mid-fade t=36.7 s (context→escalation +0.3 s, both stills ghosted),
+banner-reveal t=66 s, seam frames t=64.1/84.4 s.
+
+| Line | Dur v3→v4 (s) | WPM v3→v4 | Cov v3→v4 |
+| --- | --- | --- | --- |
+| L1 | 11.177→8.623 | 128.8→167.0 | 1.00→1.00 |
+| L2 | 10.613→8.813 | 124.4→149.8 | 1.00→0.95 |
+| L3 | 9.872→7.439 | 145.9→193.6 | 1.00→1.00 |
+| L4 | 11.584→8.736 | 114.0→151.1 | 0.77→0.86 |
+| L5 | 13.008→8.556 | 101.5→154.3 | 1.00→1.00 |
+| L6 | 10.375→7.990 | 133.0→172.7 | 1.00→1.00 |
+| L7 | 14.286→8.878 | 79.8→128.4 | 1.00→1.00 |
+| L8 | 11.889→9.159 | 126.2→163.8 | 1.00→1.00 |
+| L9 | 13.790→9.694 | 117.5→167.1 | 1.00→0.96 |
+| L10 | 11.461→8.967 | 115.2→147.2 | 1.00→1.00 |
+| L11 | 11.570→7.604 | 114.1→173.6 | 1.00→1.00 |
+
+Coverage mean **.979 → .980**, every line tail 1.00 (no lost endings;
+L4 .86 is the same spelled-year ASR class as v3). The pace rise is the
+removed chunk-tail padding, not faster articulation per chunk — and
+L7's v3 strain (79.8 wpm) normalises to 128.4, back in the family
+range, in the single-take render. Seam continuity (whole-window energy RMS
+across each seam; max 10 ms window step inside the seam second —
+same method on the v3 hard-concat mix): level steps stay in the
+content-dominated ±3…10 dB range a line boundary naturally has,
+while the max abrupt step drops at **every** seam (97.26→32.01,
+14.69→9.66, 41.48→32.92 dB) — the bed no longer cuts; it crossfades.
+
+### V4 evidence and files
+
+Committed: `diagnose_v4.py`, `gen_cues_v4.py`, `match_cues_v4.py`,
+`measure_v4.py`, generalized `mix_groups.py` (per-group cues +
+crossfade seams), `composition-v4/{index.html, hyperframes.json,
+package.json, gsap.min.js}`, docs (`locutor-norms.md` §11, changelog).
+Gitignored under `evidence/v4/` + `evidence/episodio-completo-v4.mp4`
+(178 MB, sha256 `d7eb365c…2bb`): guion copy, fragments + manifest
+(sha256 `81eb2245…c2`), joined narration (`eeb2f250…bf`), raw +
+matched cues (`cues.json` carries captions/seeds/gains; matched
+sha256 cue0 `e9871dd9…53`, cue1 `215563e6…70`, cue2 `4ee3ebe8…c0`,
+cue3 `32f41c18…5e`), seg/mix stems, final mix (`c641a059…3`), VRAM
+snapshots, `diagnosis-v3.json` (T1 baseline), `diagnosis-v4.json`,
+`measurements-v4.json`, thumbnails. v1–v3 artifacts untouched.
+Residual risks: line pace is now brisker (mean ~160 wpm with authored
+pauses — the operator's ear scores whether single-take prosody at
+this pace still breathes); the 240-char full-line budget is measured
+on this card only (another GPU re-measures); cue *fit* per moment is
+by construction (fresh caption per group) but only listening scores
+it; F0/ASR remain proxies. **Verdict: PENDING OPERATOR.**
