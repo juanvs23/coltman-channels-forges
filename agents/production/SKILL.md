@@ -42,7 +42,11 @@ the channel did not choose.
   stretched, and the pause after every line belongs to the segmenter, who sizes it
   to `narrator.reading_rate_wpm`.
 - **Sound**: bed per mood, silence as a deliberate instrument, ducking under the
-  voice by construction.
+  voice by construction. The writer's per-scene `music` intent (cue type +
+  mood, `craft/scenes.md` § *Per-scene creative intent*) is the input this
+  honours and bounds —the manifest declares the resolved bed per scene, it
+  does not re-decide the writer's type; likewise a scene's `visual` shot is
+  honoured as the shot to resolve a style against, never replaced here.
 - **Montage**: shot length rhythm, transitions, where the cut accelerates and
   where it holds.
 

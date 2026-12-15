@@ -67,9 +67,18 @@ space. It is an input defect, named and returned to the stage that owns it.
 
 Yours to decide:
 
-- **the execution plan.** Audio comes first, then the scene track, then the
-  montage. Within that order you choose the smallest sequence of capability
-  calls that renders every input line once and leaves a resumable record;
+- **the execution plan.** The video assembly runs in this fixed order:
+  (1) stills —one per writer `visual` intent through the image capability;
+  (2) narration —every line through the voice capability, fragments joined
+  with the authored pauses, line spans measured from the fragments manifest;
+  (3) music —per-scene cue groups mixed under the narration by
+  `tools/music_mix.py` (below); (4) composition —the composition document
+  (`workers/render.md`) with each scene's image timed to its lines' measured
+  spans plus authored pauses and the finished mix as its audio track;
+  (5) render and verify —the render capability's MP4 checked by ffprobe
+  (streams and duration) and by extracted frames at scene boundaries.
+  Within that order you choose the smallest sequence of capability calls
+  that renders every input line once and leaves a resumable record;
 - **the music cues, per scene.** The writer's per-scene intent arrives on the
   lines (`music: {type, mood}`): group consecutive lines by music type, and
   obtain **one cue per (type, channel)** from the music capability
@@ -152,15 +161,25 @@ The execution sequence is fixed:
 4. **Build the scene track.** Use the committed audio measurements and the
    visual sheets to place every scene at its line boundaries. Execute the
    manifest's direction without adding, removing or rewriting scene material.
-5. **Commit the scene-track artifact.** Record it with its SHA-256 and stage
+   The stills for this track are step (1)'s: one per `visual` intent, already
+   requested before the audio render, placed on their spans below.
+5. **Compose and render the video.** Build the composition per *The
+   composition* below —scene image timed by the fragments manifest's exact
+   per-line spans (duration + authored pause, never guessed), finished mix
+   as the audio track —render it through the render capability, and verify:
+   ffprobe streams/duration against the narration total, and extracted
+   frames at scene boundaries confirming the right image on the right span.
+   A refused render is a named gap, never a substituted slideshow.
+6. **Commit the scene-track artifact.** Record it with its SHA-256 and stage
    measurements. If interruption happens before this write, the scene track
    is uncommitted even if a file happens to exist.
-6. **Execute the montage.** Join the committed audio and scene track according
-   to the manifest, keeping each authored silence and CTA placement exact.
+7. **Execute the montage.** The rendered video from step 5 already joins the
+   committed audio and scene track according to the manifest, keeping each
+   authored silence and CTA placement exact.
    Measure the achieved duration and compare it with the segmenter's achieved
    duration. Declare any difference in milliseconds; never conceal it with a
    pad, trim or speed change.
-7. **Commit the montage.** Record the finished video, its SHA-256, the render
+8. **Commit the montage.** Record the finished video, its SHA-256, the render
    manifest and the per-stage measurements. The run is complete only when the
    montage row and every declared gap are durable in the store.
 
@@ -223,6 +242,34 @@ stated values, or the gap is declared. The narration inside the mix is carried
 verbatim —never time-stretched, never retimed to the music—and the music is
 never tempo-stretched to the narration either; the loop absorbs the difference,
 because the voice's timing is the timeline.
+
+## The composition
+
+The finished video is composed, not assembled by concatenation. The
+composition (`workers/render.md` owns the render contract and its input
+fields) takes three inputs, all already committed by earlier stages:
+
+- **the stills** —one per writer `visual` intent, each placed on its scene's
+  span and timed by the **fragments manifest**: a line's span is its measured
+  fragment duration plus its authored `pause_after_ms`, in exact milliseconds
+  as the manifest reports them —never estimated from word counts or a reading
+  rate, and never guessed;
+- **the finished mix** —the per-group `tools/music_mix.py` mixes concatenated
+  in order (or the single mix when one cue group spans the piece), laid as
+  the composition's one audio track at full length;
+- **the timeline** —the manifest's line spans in order, whose total is the
+  composition's duration; the final line's authored pause, when one exists,
+  remains inside the video exactly as authored.
+
+The composition carries no text the inputs do not carry (no subtitles
+duplicating the narration unless production declared them), no clock, no
+random and no network asset —everything visible is a function of timeline
+time. Render it through the render capability, then verify before committing
+the montage: ffprobe reports a video and an audio stream and a duration
+equal to the narration total within the declared tolerance, and frames
+extracted at two or three scene boundaries show the intended image on the
+intended span. A mismatch is a named gap that ends the run; a different
+arrangement quietly substituted for the failed one is a fabrication.
 
 ## Output
 
@@ -290,6 +337,12 @@ Before delivering, every check is answered yes or the run stops with a gap:
 - **duration measured** —the achieved duration equals the segmenter's achieved
   duration, or the signed difference is declared and the run stops rather than
   hiding it; no duration was reached by stretching, trimming or padding;
+- **composition timed by the manifest** —every scene image's start and
+  duration in the composition equal its lines' fragments-manifest spans
+  (measured duration + authored pause, exact milliseconds), the finished mix
+  is the audio track, ffprobe confirms video+audio streams at the narration
+  total (±0.5 s), and boundary frames confirm the right image on the right
+  span; no span was guessed from word counts or a reading rate;
 - **stages durable** —the store has exactly one row per committed stage, each
   with an existing artifact and its observed SHA-256, and no stage is committed
   before its predecessor;

@@ -239,6 +239,16 @@ class TheHandoffCase(unittest.TestCase):
         self.assertIn("never one bed for the whole piece unless the cues themselves say so", flat)
         self.assertIn("single ducking owner", flat)
         self.assertIn("exactly one still through the image capability", flat)
+        # T7: the assembler is a VIDEO assembler — composition timed by the
+        # fragments manifest (exact measured spans, never guessed), rendered
+        # and verified by ffprobe + boundary frames.
+        self.assertIn("composition timed by the manifest", flat)
+        self.assertIn("never estimated from word counts or a reading", flat)
+        self.assertIn("Compose and render the video", flat)
+        self.assertIn("extracted frames at scene boundaries", flat)
+        render = (ROOT / "workers" / "render.md").read_text(encoding="utf-8")
+        self.assertIn("Composition inputs", render)
+        self.assertIn("fragments manifest", render)
         music = (ROOT / "workers" / "music.md").read_text(encoding="utf-8")
         for cue_type in ("suspense-dark", "tension", "calm-resolve", "neutral-bed"):
             self.assertIn(cue_type, music)

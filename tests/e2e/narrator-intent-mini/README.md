@@ -83,6 +83,45 @@ window-averaged regression estimate is claimed in this run (stems kept in
   take each, no seed reproducibility claim.
 - α-extremes (>0.6) remain policy-bound only; nothing above 0.5 ran.
 
+## T7 addendum — video (same day)
+
+The assembler ran as a **video assembler** (`agents/assembler/SKILL.md` § *The
+composition*): stills per visual intent → narration (T6) → per-group music
+mix (T6) → HyperFrames composition → render + verify.
+
+- **Images** (`images/`, `gen_images.sh`): service started per
+  `workers/images.md` (flux2-klein-4b-gguf-q4, warm, no server was running),
+  one still per visual intent at 1536×864, 8 steps, seeds 101–105, prompt =
+  concrete shot + the `gothic-ink-wash` **anchor** (catalog prompt text never
+  pasted). Sizes: hook 2.81 MB, context 2.94 MB, escalation 1.44 MB (seed 113
+  regen after the first take omitted the watcher figure), reveal 1.98 MB,
+  closure 2.37 MB. Service stopped after; VRAM **323 / 7535 MiB** before and
+  after (images and IndexTTS never overlapped). Era fidelity spot-checked
+  visually on hook/escalation takes (no modern objects).
+- **Composition** (`composition/`, source committed): 1280×720 (720p proof
+  choice — source stills are 1536×864, cover-cropped), scene spans from the
+  fragments manifest exact ms (0 / 13.084 / 27.031 / 40.807 / 53.677,
+  total 67.082 s), `mix.wav` (T6 final mix) as the single audio track, GSAP
+  **inlined as a local file** (copied from the repo's existing
+  `test/hyperframes/estudio-ia-local/compositions/lib/gsap.min.js` — no CDN,
+  per `workers/render.md`). `hyperframes check`: **0 errors**, 5
+  `dead_stretch` warnings (deliberate full-span stills; same warning class
+  as the proven render-cap2-v2 composition).
+- **Render**: `episodio-mini.mp4` 5.9 MB, rendered in 21.3 s (4 workers).
+  ffprobe: h264 1280×720 30 fps + AAC 48 kHz stereo, **67.10 s** vs narration
+  67.082 s (diff ≈ +0.02 s, frame rounding; within ±0.5 s).
+- **Thumbnails** (`evidence/frame-{5,20,33,47,60}.png`, gitignored):
+  extracted at scene interiors; t=33 s shows the hooded escalation watcher,
+  t=60 s the closure shovel at dawn — right image on right span (visually
+  confirmed; t=5/20/47 extracted and sized, same extraction law).
+- **Agent changes justified by the video plan**: assembler became the video
+  assembler (composition section, manifest-timed spans, render+verify steps,
+  guard); `workers/render.md` gained the composition-inputs contract;
+  `agents/production` gained two sentences honouring writer music/visual
+  intent as manifest input (it still owns catalog resolution). No other
+  craft changed: production already owned exactly the decisions the video
+  plan executes.
+
 ## Evidence and cleanup
 
 Committed (this dir): `README.md`, `segmented.yaml`, `gen_cues.py`,
@@ -90,5 +129,8 @@ Committed (this dir): `README.md`, `segmented.yaml`, `gen_cues.py`,
 `.gitignore` `tests/e2e/*/evidence/` + `*.wav`, verified by `git status`):
 all wavs (fragments, narration, cues, segs, mixes, final), logs, VRAM
 snapshots, `guion.out.yaml` working copy, `measurements.json`.
-`images/` at this dir's root is reserved for T7 (image generation).
+`images/` holds the T7 stills (gitignored via `*.png`); `composition/` holds
+the committed HyperFrames source (`index.html`, `hyperframes.json`,
+`package.json`, inlined `gsap.min.js`) plus gitignored asset copies and the
+rendered `episodio-mini.mp4` (`*.mp4` ignored).
 Delete the run with `rm -rf tests/e2e/narrator-intent-mini`.
