@@ -86,3 +86,105 @@ thumbnails, `measurements.json`. Operator verdict 2026-12-15 recorded above
 (7/10 functional; emotions exaggerated/abrupt; visual flat). Residual ear
 items for v2: timbre, smoothed emotion ramps, music balance per group and
 group seams at 40.969/76.778/98.181 s, image era fidelity at full size.
+
+---
+
+## V2 addendum — emotion ramps + visual layers (`emotion-visual-v2`, 2026-12-15)
+
+Same 11 script lines as v1 (`segmented-v2.yaml`: texts, pauses, music and
+shots **identical** —verified by diff; only intents changed). Verdict column:
+**PENDING OPERATOR** (target >7/10; the ear re-scores).
+
+### Emotion: the ramp arc (policy caps wired)
+
+`pasado-oscuro` now declares escalation angry ≤ **0.4** (was 0.5) and
+`narrator.emotion_policy.max_step: 0.25`; the segmenter craft validates
+consecutive-line delta ≤ max_step plus the neutral/low (≤0.15) axis-family
+bridge, flagging violations by name, never clamping (`craft/scenes.md`,
+`agents/segmenter/SKILL.md`, schema + `validate.py` hand-checker).
+
+| Line | Scene | V1 emotion | V2 emotion (ramp) | Δ vs prev |
+| --- | --- | --- | --- | --- |
+| L1–L4 | hook/context | — (neutral) | — (neutral 0) | 0 |
+| L5 | escalation | angry .5 | angry **.15** | .15 |
+| L6 | escalation | angry .4 | angry **.30** | .15 |
+| L7 | escalation | angry .5 | angry **.40** (peak = new ceiling) | .10 |
+| L8 | reveal | sad .3 | sad **.15** (low bridge entry) | .25 = max_step |
+| L9 | reveal | sad .3 | sad **.25** | .10 |
+| L10 | closure | sad .3 | sad **.20** | .05 |
+| L11 | closure | sad .3 | sad **.10** (ramped down out) | .10 |
+
+### Visual: banner + ticker intent, composition v2 layers
+
+Every scene now carries `visual.banner {title, date, key_point}` and
+`visual.ticker [{date, text}]` from the script's own dated facts (1610 /
+cincuenta años / segunda noche / al amanecer / invierno), forwarded strictly
+by `tools/guion.py` (verified in `evidence/v2/guion.out.yaml`: banner+ticker
+on all 11 lines, intensities exactly the ramp above). The generalized
+builder (`build_composition.py`, now the assembler's worked v2 pattern —
+see `agents/assembler/SKILL.md` *The composition* and `workers/render.md`)
+renders: ~0.6 s crossfades between stills on distinct tracks, slow Ken
+Burns zoom/pan per still, the lower-third HTML banner (SVG date medallion;
+animated in/out on the scene's manifest span), the top marquee ticker
+(scene items; episode-collected fallback documented in the craft), and an
+inline-SVG overlay (corner marks + timeline rule ticks at the exact scene
+boundaries). HyperFrames check: **0 errors** (12 structural warnings +
+1 text-floor texture warning). Render:
+`evidence/episodio-completo-v2.mp4`, h264 1280×720 + AAC 48 kHz stereo,
+**121.23 s** vs narration 121.207 s (+0.026 s frame rounding, within ±0.5 s).
+Thumbnails (gitignored, visually confirmed): `frame-v2-banner-hook.png`
+(t=8 s), `frame-v2-banner-context.png` (t=30 s, banner + medallion +
+timeline ticks legible), `frame-v2-ticker-escalation.png` (t=50 s, ticker
+mid-scroll + banner), `frame-v2-mid-fade.png` (t=41.27 s = the
+context→escalation boundary +0.3 s: both stills ghosted mid-crossfade).
+
+### Chain and measurements (`measure_v2.py`, same method both versions)
+
+Narration re-rendered on the wired IndexTTS path (up → warm → fragments+trim
+→ join `--no-master` → down; VRAM 323 → 5584 → **323 MiB**, nothing killed):
+114.4 s speech + authored pauses = **121.207 s** joined. Neutral lines
+L1–L4 render bit-identical durations/F0 to v1 (same texts, no emotion,
+deterministic seed). Music: cached cues reused by type from the v1 evidence
+(read-only); per-group mixes 0–40.969 / 40.969–75.841 / 75.841–98.261 /
+98.261–121.207 s (`mix_groups.py`, generalized with evidence-dir args);
+final mix **−17.98 LUFS, −1.49 dBTP** (v1: −17.99 / −1.9).
+
+Per-line F0 (librosa `pyin` voiced median; v1 recomputed from its fragments
+with identical settings):
+
+| Line | F0 v1 (Hz) | F0 v2 (Hz) | WPM v1→v2 | Cov v1→v2 |
+| --- | --- | --- | --- | --- |
+| L1 | 89.61 | 89.61 | 124.8→124.8 | .95→.95 |
+| L2 | 88.07 | 88.07 | 153.1→153.1 | 1.00→1.00 |
+| L3 | 90.65 | 90.65 | 136.0→136.0 | 1.00→1.00 |
+| L4 | 91.70 | 91.70 | 114.3→114.3 | .86→.86 |
+| L5 | 123.83 | 93.03 | 107.0→107.3 | 1.00→1.00 |
+| L6 | 120.30 | 102.34 | 132.1→133.8 | 1.00→1.00 |
+| L7 | 143.89 | 102.93 | 103.4→111.2 | .95→.95 |
+| L8 | 90.13 | 91.70 | 113.8→106.4 | .95→.95 |
+| L9 | 87.56 | 88.07 | 147.9→143.8 | .91→.91 |
+| L10 | 90.13 | 88.58 | 128.9→129.0 | 1.00→.96 |
+| L11 | 89.09 | 89.09 | 106.0→108.2 | 1.00→1.00 |
+
+**Max consecutive-line |ΔF0|: v1 53.76 Hz (L7→L8, angry .5→sad .3) → v2
+11.23 Hz (L7→L8, angry .40→sad .15); mean |ΔF0| 12.44 → 3.23 Hz.** The
+escalation peak itself drops from ~144 Hz to ~103 Hz against a ~90 Hz
+neutral base. Coverage notes inherit v1's (L4 spelled-year ASR token, L9
+"vadajo"); L10 .96 is ASR variance on an otherwise identical line. Full
+rows in `evidence/v2/measurements-v2.json` (gitignored). Audibility of the
+ramped lines and the visual layers at full size: **PENDING OPERATOR**.
+
+### V2 evidence and files
+
+Committed: `segmented-v2.yaml`, `measure_v2.py`, generalized
+`mix_groups.py` (episode evidence-dir args; the T8 output-name bug —
+`episodio-mini-mezcla.wav` —is fixed to `episodio-mezcla.wav`),
+`composition-v2/{index.html, hyperframes.json, package.json, gsap.min.js}`.
+Gitignored under `evidence/v2/` + `composition-v2/` asset copies: guion
+output, fragments, narration, seg/mix stems, final mix, VRAM snapshots,
+`measurements-v2.json`, thumbnails, `episodio-completo-v2.mp4` (193 MB).
+Residual risks: the ramp/bridge thresholds (max_step .25, bridge ≤.15) are
+craft defaults the ear has not yet judged; the medallion ellipse reads wide
+for long dates; ticker speed is one translation per scene span (slowest on
+the 35 s escalation scene); group music seams persist at the v2 spans above;
+F0 is a proxy —only the operator's ear can score "exaggerated/abrupt".

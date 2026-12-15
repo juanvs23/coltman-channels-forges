@@ -1,0 +1,228 @@
+# Full episode proof v2 (emotion-visual-v2 T4), pasado-oscuro.
+# SAME 11 texts / pauses / music / shots as v1 segmented.yaml (comparable);
+# changed only: emotion rewritten as a per-line RAMP (neutral -> angry
+# .15/.30/.40 peak -> sad .15 low bridge -> .25 -> .20 -> .10; adjacent
+# deltas <= max_step 0.25, escalation ceiling now 0.4) and visual enriched
+# with per-scene banner + ticker from the script's own dated facts.
+episode: pasado-oscuro/full-episode-la-campana-v2
+episode: pasado-oscuro/full-episode-la-campana-v2
+lines:
+- scene: hook
+  text: En la torre de la iglesia colgaba una campana sin badajo, y sin embargo sonaba cada noche sobre el valle dormido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: noche contenida
+  visual:
+    shot: Torre de iglesia rural de noche con una campana antigua sin badajo bajo la luna
+    banner: &id001
+      title: La campana sin badajo
+      date: cincuenta años
+      key_point: nadie la había oído sonar en cincuenta años
+    ticker: &id002
+    - date: '1610'
+      text: el archivo registra la campana
+    - date: cincuenta años
+      text: sin que nadie la oyera sonar
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: Nadie la había oído sonar en cincuenta años, pero aquella semana el pueblo entero despertó con su tañido en el oído.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: noche contenida
+  visual:
+    shot: Torre de iglesia rural de noche con una campana antigua sin badajo bajo la luna
+    banner: *id001
+    ticker: *id002
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Cuando llegó el nuevo campanero, encontró la cuerda tensa y el yugo marcado por manos que ya no estaban vivas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: espera en el archivo
+  visual:
+    shot: Campanero mirando la cuerda tensa y el yugo de madera gastado en la torre oscura
+    banner: &id003
+      title: El archivo parroquial
+      date: '1610'
+      key_point: una sola línea tachada junto a su nombre
+    ticker: &id004
+    - date: '1610'
+      text: una línea tachada en el archivo parroquial
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: El archivo parroquial registraba la campana en mil seiscientos diez, y junto a su nombre, una sola línea tachada con cuidado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: espera en el archivo
+  visual:
+    shot: Campanero mirando la cuerda tensa y el yugo de madera gastado en la torre oscura
+    banner: *id003
+    ticker: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: La segunda noche, el tañido llegó antes de la medianoche, y las lámparas del pueblo se apagaron una a una sin viento.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: angry
+    intensity: 0.15
+  music:
+    type: tension
+    mood: presión creciente
+  visual:
+    shot: Pueblo a oscuras con las lámparas apagadas mientras la torre se recorta contra el cielo
+    banner: &id005
+      title: La segunda noche
+      date: antes de la medianoche
+      key_point: las lámparas se apagaron una a una, sin viento
+    ticker: &id006
+    - date: segunda noche
+      text: el tañido llegó antes de la medianoche
+    - date: esa semana
+      text: la cuerda se movía sola
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Los vecinos juraron haber visto la cuerda moverse sola, y el campanero bajó de la torre con la camisa empapada de sudor frío.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: tension
+    mood: presión creciente
+  visual:
+    shot: Pueblo a oscuras con las lámparas apagadas mientras la torre se recorta contra el cielo
+    banner: *id005
+    ticker: *id006
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: El alguacil prohibió subir al campanario, pero cada tañido nuevo encontraba la puerta abierta y la escalera aún temblando.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.4
+  music:
+    type: tension
+    mood: presión creciente
+  visual:
+    shot: Pueblo a oscuras con las lámparas apagadas mientras la torre se recorta contra el cielo
+    banner: *id005
+    ticker: *id006
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  text: Al amanecer, el campanero abrió el yugo y dentro halló una carta sellada, escrita con la misma tinta del archivo tachado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.15
+  music:
+    type: suspense-dark
+    mood: la carta aparece
+  visual:
+    shot: Manos abriendo el hueco de un yugo de campana y hallando una carta sellada a la luz del amanecer
+    banner: &id007
+      title: La carta en el yugo
+      date: al amanecer
+      key_point: escrita con la misma tinta del archivo tachado
+    ticker: &id008
+    - date: al amanecer
+      text: una carta sellada dentro del yugo
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  text: La carta pedía que nadie repicara la campana sin badajo, porque su sonido era la señal acordada para abrir la fosa común.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.25
+  music:
+    type: suspense-dark
+    mood: la señal acordada
+  visual:
+    shot: Manos abriendo el hueco de un yugo de campana y hallando una carta sellada a la luz del amanecer
+    banner: *id007
+    ticker: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Enterraron la carta junto a la torre, sin rezos ni ceremonia, y el valle volvió a dormir bajo un cielo por fin callado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.2
+  music:
+    type: calm-resolve
+    mood: residuo quieto
+  visual:
+    shot: Tierra removida junto a la torre al amanecer, el valle dormido bajo un cielo claro y callado
+    banner: &id009
+      title: Tres golpes en la piedra
+      date: cada noche de invierno
+      key_point: el valle volvió a dormir, pero la piedra no
+    ticker: &id010
+    - date: invierno
+      text: tres golpes medidos contra la piedra fría
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Pero cada noche de invierno, cuando el viento baja del puerto, el pueblo escucha tres golpes medidos contra la piedra fría.
+  voice: narration
+  speaker: null
+  pause_after_ms: 0
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music:
+    type: calm-resolve
+    mood: residuo quieto
+  visual:
+    shot: Tierra removida junto a la torre al amanecer, el valle dormido bajo un cielo claro y callado
+    banner: *id009
+    ticker: *id010
+  claims: []
+  gap: null
+  cta: null
