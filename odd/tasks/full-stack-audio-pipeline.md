@@ -2,7 +2,7 @@
 
 **Feature:** `full-stack-audio-pipeline`
 **Branches:** voice-forge `feat/indextts-host` (from published `master@9536ca4`) · channel-studio `feat/full-stack-audio` (from `feat/index-prototype`, local only)
-**Status:** in progress — points 1–3 done, point 4 next
+**Status:** done — points 1–4 complete; operator ear verdict pending (P4)
 **Route:** delegated direct, one writer per point (sequential; shared GPU + working trees)
 **Delivery strategy:** `ask-on-risk`
 **Receipt-driven development:** off (global)
@@ -108,7 +108,7 @@ clone `engines/index-tts/index-tts`, weights `voice-forge/models/IndexTTS-2.5/`)
 
 ## Point 4 — E2E mini-episode (both repos, evidence only)
 
-- [ ] **P4.1** 60–90 s mini-episode audio: 4–6 lines (opening calm → tension →
+- [x] **P4.1** 60–90 s mini-episode audio: 4–6 lines (opening calm → tension →
   peak → reset) narrated by wired IndexTTS under P3 policy + ACE suspense cue
   (existing `suspenso-v1.wav` or fresh) looped/ducked via P2 tool → final mixed
   wav + measurement (wpm per line, coverage, music-under-voice ducking depth,
@@ -168,7 +168,34 @@ clone `engines/index-tts/index-tts`, weights `voice-forge/models/IndexTTS-2.5/`)
   (unmeasured combination, P4 to judge); intensity→`emo_alpha` extremes
   avoided by policy but schema-legal; ear verdicts on all directions
   operator-pending (P4).
-- Point 4 pending.
+- **Point 4 (done 2026-12-14, channel-studio `4963b68`, local only):**
+  `python3 -m unittest discover -s tests` → **201 OK** (unchanged; no new
+  unit tests needed). E2E proof in `tests/e2e/end-to-end-mini/` (README +
+  lines/segmented/guion.out/measure.py committed; wavs/logs/JSON gitignored
+  under `evidence/`): 5 invented lines × 20 words (hook→context→escalation→
+  reveal→closure, no digits) → `guion.py` exit 0 with emotion on exactly the
+  3 directed lines (`angry 1.0 @0.5`, `sad 1.0 @0.3` ×2; absent neutral) →
+  voice-forge `VOICEFORGE_ADAPTER=indextts VOICEFORGE_SPEECH_ENGINE=indextts`
+  `up|warm|render --fragments --trim|join --no-master|down` all exit 0
+  (VRAM 323 used before and after down; 6982 used resident after render) →
+  narration **67.082 s** = fragments 64.282 s + authored pauses 2.800 s exact
+  → `music_mix --duck-db 12 --duck-attack-ms 15 --duck-release-ms 600`
+  (existing ACE `suspenso-v1.wav`, threshold 0.024481 from narration
+  −18.89 LUFS, applied +0.95 dB) → final mix `episodio-mini-mezcla.wav`
+  **67.082 s** (== narration ±0.000 s), 48 kHz stereo, **−17.99 LUFS**,
+  true peak −1.30 dBTP. Per-line (manifest durations): 89.5–97.8 wpm,
+  ASR coverage 0.90–1.00 (L4 “llave antigua” heard as “chave antiguo”,
+  L5 dropped “y”), tail 1.00 everywhere, all fragments non-silent; L3
+  (angry 0.5) measurably loudest (RMS 0.146 vs ≈0.09–0.10). Ducking depth
+  estimate (L1 window, least-squares voice regression coef 0.789, residual
+  vs rest level from music input × pause-tail gain 1.1156): **7.67 dB
+  window-averaged at nominal 12** (internal pauses/release included; P2
+  synthetic measured 12.65 under sustained reference). Ear column
+  **PENDING OPERATOR** on `evidence/episodio-mini-mezcla.wav`. Residual
+  risks kept: the 60 s cue loops with a hard seam at 60.000 s inside L5
+  (narration 67.082 s); pause stacking unjudged by ear (arithmetic exact);
+  α extremes untested by design (policy ≤0.5); axis-weight 1.0 convention
+  unjudged by ear; single take per line. Audio only — no HyperFrames video.
 
 ## Commits
 
@@ -182,10 +209,14 @@ clone `engines/index-tts/index-tts`, weights `voice-forge/models/IndexTTS-2.5/`)
   `8227d83 docs(music): wire the music bed into assembler craft and worker contract` ·
   `b5caa7a docs(odd): record Point 2 evidence, smoke numbers and hashes` ·
   `cc71cde feat(emotion): wire per-channel emotion policy from segmenter to guion` ·
-  this Point 3 evidence update.
+  `917dcc8 docs(odd): close Point 3 — emotion policy wired, evidence and hashes recorded` ·
+  `4963b68 test(e2e): prove full audio chain segmented to ducked mix (P4.1)` ·
+  this Point 4 evidence update.
 
 ## Next step
 
-Delegate Point 4 (E2E mini-episode) to its own writer, reusing this doc:
-60–90 s of narration under the P3 policy + ACE cue ducked via the P2 tool,
-evidence in `tests/e2e/end-to-end-mini/`, operator ear verdict recorded.
+Operator ear verdict on `tests/e2e/end-to-end-mini/evidence/episodio-mini-mezcla.wav`
+(67.082 s) — timbre, angry/sad audibility, L4's “llave antigua”, duck pumping,
+pause feel, and the 60 s loop seam inside L5 — recorded in that run's README
+ear column. The feature's four points are otherwise complete; channel-studio
+stays local on `feat/full-stack-audio` until the operator says otherwise.
