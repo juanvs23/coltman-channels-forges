@@ -171,8 +171,12 @@ with identical settings):
 escalation peak itself drops from ~144 Hz to ~103 Hz against a ~90 Hz
 neutral base. Coverage notes inherit v1's (L4 spelled-year ASR token, L9
 "vadajo"); L10 .96 is ASR variance on an otherwise identical line. Full
-rows in `evidence/v2/measurements-v2.json` (gitignored). Audibility of the
-ramped lines and the visual layers at full size: **PENDING OPERATOR**.
+rows in `evidence/v2/measurements-v2.json` (gitignored). **Operator verdict
+2026-12-15 on v2: improved without doubt** (emotion ramps + visual layers
+accepted); remaining gap is the PROSE — still too contrived/formal for
+platform/social video, rare words (`badajo`), needs plainer language,
+better-used references, and writing that calls the viewer's imagination
+and expectation. Follow-up: `feat/prose-register-v3`.
 
 ### V2 evidence and files
 
@@ -184,7 +188,8 @@ Gitignored under `evidence/v2/` + `composition-v2/` asset copies: guion
 output, fragments, narration, seg/mix stems, final mix, VRAM snapshots,
 `measurements-v2.json`, thumbnails, `episodio-completo-v2.mp4` (193 MB).
 Residual risks: the ramp/bridge thresholds (max_step .25, bridge ≤.15) are
-craft defaults the ear has not yet judged; the medallion ellipse reads wide
+craft defaults — operator 2026-12-15 judged the result improved without
+doubt; the remaining gap is prose register (see verdict above); the medallion ellipse reads wide
 for long dates; ticker speed is one translation per scene span (slowest on
 the 35 s escalation scene); group music seams persist at the v2 spans above;
 F0 is a proxy —only the operator's ear can score "exaggerated/abrupt".
