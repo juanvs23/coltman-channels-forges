@@ -307,3 +307,12 @@ operator scores density/timbre, not raw level. (4) Inherited v5-builder
 behavior: faint timeline corner labels can ghost at scene starts between
 windows. **Verdict PENDING OPERATOR** (prologue structure + music
 intensity); the dismantle/question completion remains part 2.
+**Operator verdict 2026-12-15 on the prologue v6: narration good. Music
+still does not fit — ask the music model for a high-suspense TERROR song.
+Narrative correction: repeatedly saying "it's a tale/story/myth" kills the
+tension — you pay off what you are selling before selling it. Prologue
+scenes must be terror: a seductive, deadly murderess; treat her as a
+monster through the whole chapter while the truth comes out (`the
+palatine, the conspiracy, the false data` paid at the end), finishing by
+leaving open whether she was a vampire or not — the viewer decides.
+Images still too soft. Follow-up: `feat/myth-sell-first-v7`.**
