@@ -1,0 +1,72 @@
+# Narrator intent chain mini (T6): five narration lines authored WITH writer
+# per-scene intent (craft/scenes.md § Per-scene creative intent), segmented
+# per agents/segmenter (transmit + validate, never invent):
+#   hook       emotion omitted -> neutral (no policy entry for hook)
+#   context    emotion omitted -> neutral (no policy entry for context)
+#   escalation emotion {angry, 0.5}  (within pasado-oscuro ceiling <= 0.5)
+#   reveal     emotion {sad, 0.3}    (within pasado-oscuro ceiling <= 0.3)
+#   closure    emotion {sad, 0.3}    (within pasado-oscuro ceiling <= 0.3)
+# music/visual are writer intent carried unchanged onto each scene's line.
+# Pauses sit in the ordinary 500-800 ms band; the last line is 0.
+episode: pasado-oscuro/narrator-intent-mini
+
+lines:
+  - scene: hook
+    text: "Aquella noche, el pueblo durmió con las puertas atrancadas y las lámparas encendidas, sin saber qué sombra rondaba las calles."
+    voice: narration
+    speaker: null
+    pause_after_ms: 800
+    emotion: null
+    music: {type: neutral-bed, mood: "fondo neutro, noche contenida"}
+    visual: {shot: "Calles de pueblo de noche con puertas atrancadas y lámparas encendidas tras las ventanas"}
+    claims: []
+    gap: null
+    cta: null
+
+  - scene: context
+    text: "Durante semanas, llegaron cartas sin remitente, empapadas por la humedad, y nadie se atrevía a leerlas todas en voz alta."
+    voice: narration
+    speaker: null
+    pause_after_ms: 600
+    emotion: null
+    music: {type: neutral-bed, mood: "fondo neutro, espera"}
+    visual: {shot: "Cartas empapadas sobre una mesa oscura, una mano que no se atreve a abrirlas"}
+    claims: []
+    gap: null
+    cta: null
+
+  - scene: escalation
+    text: "Era mentira, todo era una mentira preparada con paciencia, y alguien vigilaba la casa desde el campanario durante meses enteros."
+    voice: narration
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: angry, intensity: 0.5}
+    music: {type: tension, mood: "presión creciente, vigilancia"}
+    visual: {shot: "Figura inmóvil vigilando una casa desde la oscuridad del campanario"}
+    claims: []
+    gap: null
+    cta: null
+
+  - scene: reveal
+    text: "Cuando abrieron el último sobre, encontraron solo una llave antigua y una nota breve, escrita con tinta corrida de siempre."
+    voice: narration
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: sad, intensity: 0.3}
+    music: {type: suspense-dark, mood: "el sobre se abre"}
+    visual: {shot: "Un sobre abierto con una llave antigua y una nota de tinta corrida"}
+    claims: []
+    gap: null
+    cta: null
+
+  - scene: closure
+    text: "Enterraron la llave al amanecer, sin testigos ni ruido, y el pueblo intentó dormir, aunque nunca volvió a estar tranquilo."
+    voice: narration
+    speaker: null
+    pause_after_ms: 0
+    emotion: {emotion: sad, intensity: 0.3}
+    music: {type: calm-resolve, mood: "residuo quieto tras el entierro"}
+    visual: {shot: "Una pala junto a tierra removida al amanecer, pueblo dormido detrás"}
+    claims: []
+    gap: null
+    cta: null
