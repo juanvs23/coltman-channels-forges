@@ -269,7 +269,7 @@ does not carry.
     "anchors": [{"id": "...", "character": "...", "physical_anchor": "...", "voice_anchor": "...", "embodiment": "..."}],
     "techniques": ["... two or three from the influence repertoire"]
   },
-  "scenes": [{"id": "s1", "function": "hook|context|escalation|reveal|turn|closure", "narration": "...", "claims": ["c1"], "gap": null}],
+  "scenes": [{"id": "s1", "function": "hook|context|escalation|reveal|turn|closure", "narration": "...", "claims": ["c1"], "gap": null, "emotion": {"emotion": "<axis>", "intensity": 0.3}, "music": {"type": "suspense-dark", "mood": "..."}, "visual": {"shot": "..."}}],
   "visual_sheets": {
     "style": "...",
     "characters": [{"name": "...", "fields": {}}],
@@ -303,6 +303,18 @@ The `narration` field carries oral prose with no temporal headings and no
 timecodes. Sober production marks —`NARRATOR (VO)`, `CHARACTER`, `STAGE
 DIRECTION` —appear only when the scene demands them. Nothing is delivered
 outside the planning block, the scenes and the sheets.
+
+**Per-scene creative intent is yours, defined once in `craft/scenes.md` §
+*Per-scene creative intent*.** Each scene may carry `emotion`
+(`{emotion: <closed-eight axis>, intensity: 0..1}`), `music` (`{type:
+<cue-type>, mood: <short phrase>}`) and `visual` (`{shot: <one line>}`) — the
+feeling the voice must carry, the bed that accompanies the scene, and the
+image to be seen. You author intent only, within the channel profile's
+`narrator.emotion_policy` bounds: no music generation prompts, no image
+prompts, no dB/BPM/sample numbers, no voice vector beyond axis + intensity.
+An omitted field is neutral/absent —nothing downstream invents it. The
+visual sheets above remain the production material; `visual.shot` is the
+one-line per-scene intent the segmenter carries forward.
 
 **A spoken line is marked, never embedded with a tag.** A line beginning
 `NARRADOR (VO):` is the narration voice. A line beginning `PERSONAJE (id):` is
@@ -343,7 +355,10 @@ not an annotation:
 - **patterns** —no aphorism close, no "not because X but because Y", no list of
   three, no naming simile, no unexplained close;
 - **intrigue** —one open question per scene, connected to path, character or
-  conflict, and two unanswered at the end.
+  conflict, and two unanswered at the end;
+- **intent authored, not mechanics** —every present `emotion`/`music`/`visual`
+  field is semantic intent within the profile bounds (`craft/scenes.md` §
+  *Per-scene creative intent*), and every absent field is honestly absent.
 
 **Listener's test: if the listener ends believing he knows what happened, the
 script failed.** Close test: the last sentence is seen or touched, never

@@ -37,10 +37,10 @@ You receive, and only receive:
 
 | Input | From | Contains |
 | --- | --- | --- |
-| `narration` | any writer | the complete spoken prose, in the channel's language, with its claims and gaps declared; spoken lines arrive marked `NARRADOR (VO):` / `PERSONAJE (id):`, and `id` is the character whose voice anchor the writer declared in `planning.anchors` |
+| `narration` | any writer | the complete spoken prose, in the channel's language, with its claims and gaps declared; spoken lines arrive marked `NARRADOR (VO):` / `PERSONAJE (id):`, and `id` is the character whose voice anchor the writer declared in `planning.anchors`; the scenes carry the writer's per-scene creative intent (`emotion`/`music`/`visual`, `craft/scenes.md` § *Per-scene creative intent*) when the writer authored it |
 | `retention` | `agents/retention` | each CTA's **text**, its placement (`ctas` in `retention.json`: the scene it follows and the silence around it), and nothing else —the text is retention's, the line it lands on is yours |
 | `planning` | the writer | the declared scene order, the function each scene carries, and its `hooks`, `resolutions` and `peak` |
-| `profile` | the channel manifest | `narrator.reading_rate_wpm` (global, silences included), `narrator.articulation_wpm` (the voice without silences, when measured), `narrator.emotion_policy` (per-scene emotion directions, when declared — read here, from the profile directly, exactly as the rates are; the brief deliberately excludes rates and policy alike), the voice roles, the language, the register |
+| `profile` | the channel manifest | `narrator.reading_rate_wpm` (global, silences included), `narrator.articulation_wpm` (the voice without silences, when measured), `narrator.emotion_policy` (the guardrail bounds and omission defaults for writer emotion intent, when declared — read here, from the profile directly, exactly as the rates are; the brief deliberately excludes rates and policy alike), the voice roles, the language, the register |
 | `regime` | `catalogs/research/` | what is dramatised, and therefore which silences and which voices are admitted |
 
 There is no `scene_sheet` and no `brief`: those belong to the writer, and their
@@ -86,17 +86,48 @@ Yours to decide:
   functions the writer declared in its `planning`, and the placement retention
   named for each CTA. A scene boundary you did not find in that order is
   declared as a deviation, not moved in silence;
-- **which emotion each narration line carries**, assigned —never invented— from
-  the profile's `narrator.emotion_policy`: the line's `scene` override when the
-  policy declares one, else the policy's `base` when it declares one, else
-  nothing. The entry is copied verbatim as the line's `emotion`
-  (`{emotion: <axis>, intensity: <0..1>}`); where the policy declares no entry
-  for the scene the line carries `emotion: null` —neutral, no forced emotion—
-  and you do not invent an axis or an intensity the policy did not declare.
-  A channel with no `emotion_policy` at all directs no line. Dialogue lines
-  carry `emotion: null` always: the policy governs the narrator's voice, and a
-  character's delivery is not the narrator's to direct. You assign the
-  direction; `tools/guion.py` materialises it for the voice socket.
+- **which creative intent each line carries —transmitted, validated, never
+  invented.** The writer is the single source of per-scene intent
+  (`craft/scenes.md` § *Per-scene creative intent*): **writer intent is
+  authoritative within bounds; policy defaults apply only when the writer
+  omitted**. You carry the scene's `emotion`, `music` and `visual` fields
+  **unchanged** onto every narration line of that scene —verbatim axis,
+  intensity, cue type, mood and shot; you do not assign emotion by table
+  lookup, and you never silently rewrite or invent any of the three.
+  - **Emotion validation against the profile bounds.** An authored
+    `emotion` is valid only when its axis is one of the closed eight and its
+    intensity is within `0..1` **and** within the channel's
+    `narrator.emotion_policy` bounds for that scene function (the seven
+    functions of `craft/scenes.md`): where the policy declares a scene entry,
+    that entry's axis is the allowed axis and its intensity is the ceiling
+    for the scene —as `pasado-oscuro` declares today (read from its profile,
+    never hard-coded here): `escalation` angry ≤ 0.5, `reveal` sad ≤ 0.3,
+    `closure` sad ≤ 0.3, and no entry (hence no direction by default) for
+    `hook`/`context`/`turn`/`cta`. Intensities above 0.6 are the
+    alpha-extreme class the profile rationale excludes —out of policy for
+    any scene until the channel's own bounds change. Where no policy entry
+    bounds a scene, the closed axis set and the `0..1` range (and the
+    channel's stated extreme cap, when it declares one) are the bounds.
+  - **Out-of-policy intent is refused, never repaired.** An authored intent
+    outside those bounds —wrong axis for the scene, intensity over the
+    ceiling or over 0.6, a malformed shape —is **flagged and refused back
+    to the writer by name** (scene, field, declared value, bound it broke).
+    You do not clamp it, substitute the policy default for it, or soften it
+    in silence: a rewritten intent would make downstream look directed
+    where nothing was decided.
+  - **Omission is not a defect.** When the writer omitted `emotion`, and
+    only then, the policy default applies: the scene's policy entry when
+    one is declared, else the policy's `base` when one is declared, else
+    `emotion: null` —neutral, no forced emotion. A channel with no
+    `emotion_policy` at all supplies no default. Omitted `music`/`visual`
+    likewise stay absent on the line; channel defaults are the assembler's
+    business at translation time, never invented here.
+  - **Dialogue carries no narration intent.** Dialogue lines carry
+    `emotion: null` always, and no `music`/`visual` intent from the
+    narration policy: the policy and the writer's narration intent govern
+    the narrator's voice and the scene's bed and shot, and a character's
+    delivery is not the narrator's to direct. You transmit; `tools/guion.py`
+    materialises what you transmitted for the downstream sockets.
 
 **You cut at line boundaries and nowhere else.** A line you emit is a whole
 unit of the narration —a sentence or a paragraph the writer already closed, or a
@@ -178,9 +209,17 @@ lines:
     voice: narration            # or: dialogue
     speaker: null               # the character id when voice is dialogue
     pause_after_ms: 600
-    emotion: null               # the emotion_policy entry for this scene, copied
-                                # verbatim ({emotion: sad, intensity: 0.3}); null =
-                                # neutral, no direction invented; dialogue is null
+    emotion: null               # the writer's scene intent, transmitted unchanged
+                                # ({emotion: sad, intensity: 0.3}) after validation
+                                # against narrator.emotion_policy bounds; null =
+                                # neutral (writer omitted and no policy default);
+                                # dialogue is null. Out-of-policy is refused
+                                # back to the writer, never rewritten here
+    music: null                 # the writer's {type: <cue-type>, mood: <phrase>}
+                                # for this scene, unchanged; null = absent
+                                # (channel default bed at assembly); dialogue null
+    visual: null                # the writer's {shot: <one line>} for this scene,
+                                # unchanged; null = absent; dialogue null
     claims: ["c1"]              # the rigid facts this line carries
     gap: null                   # the declared gap this line carries, if any
     cta: null                   # the CTA id when this line IS the CTA, and its
@@ -222,11 +261,17 @@ not an annotation:
   rare reveal, question, scene-boundary or CTA case —never routine;
 - **two voices at most** —a second voice exists only where the writer put a
   mouth, and never opens a scene;
-- **emotion from policy, never invented** —every non-null `emotion` is the
-  profile's `narrator.emotion_policy` entry for that line's scene (or its
-  `base`), copied verbatim; a line whose scene has no entry, every dialogue
-  line, and every line of a channel with no policy carry `emotion: null`, and
-  base narration stays neutral —no axis or intensity entered from your side;
+- **intent transmitted and validated, never invented** —every non-null
+  `emotion`/`music`/`visual` on a narration line is the writer's scene intent
+  carried unchanged, after validation against the profile bounds: closed
+  eight axes, intensity `0..1`, the scene's `narrator.emotion_policy` ceiling
+  and axis where one is declared, and no intensity above 0.6 where the
+  channel excludes the alpha-extreme class. Out-of-policy intent was flagged
+  and refused back to the writer by name —never clamped, substituted or
+  silently rewritten. Policy defaults appear only where the writer omitted
+  `emotion` (scene entry, else `base`, else `emotion: null`); every dialogue
+  line carries `emotion: null` and no narration `music`/`visual` intent; and
+  no axis, intensity, cue type, mood or shot entered from your side;
 - **CTA honoured** —each CTA sits where retention placed it, with at least its
   `gap_ms` of silence on both sides, and never right before a hook; a placement that
   landed inside a claim or before a hook was sent back, not moved;

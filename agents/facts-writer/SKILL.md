@@ -110,7 +110,7 @@ On the material:
     "resolutions": [],
     "peak": null
   },
-  "scenes": [{"id": "s1", "function": "context|closure", "narration": "...", "claims": ["c1"]}],
+  "scenes": [{"id": "s1", "function": "context|closure", "narration": "...", "claims": ["c1"], "emotion": {"emotion": "<axis>", "intensity": 0.3}, "music": {"type": "neutral-bed", "mood": "..."}, "visual": {"shot": "..."}}],
   "gaps": ["..."],
   "measurements": []
 }
@@ -124,6 +124,14 @@ included) and `X = Y / Z`; it is a measurement, never a length to fill. There is
 `visual_sheets` key. The `narration` field
 carries oral prose with no temporal headings and no timecodes. Nothing is
 delivered outside the planning block and the scenes.
+
+**Per-scene creative intent is yours, defined once in `craft/scenes.md` §
+*Per-scene creative intent*.** Each scene may carry `emotion`
+(`{emotion: <closed-eight axis>, intensity: 0..1}`), `music` (`{type:
+<cue-type>, mood: <short phrase>}`) and `visual` (`{shot: <one line>}`),
+authored within the channel profile's `narrator.emotion_policy` bounds.
+Intent only —no music or image generation prompts, no dB/BPM/sample
+numbers. An omitted field is neutral/absent; nothing downstream invents it.
 
 **There is no second voice here.** Every line is `NARRADOR (VO):`. A
 `PERSONAJE (id):` mark would be a dramatised mouth, and this regime admits none;
@@ -141,6 +149,9 @@ not an annotation:
   undeclared;
 - **clarity** —the artefact is named and placed before anything is said about
   it;
+- **intent authored, not mechanics** —every present `emotion`/`music`/`visual`
+  field is semantic intent within the profile bounds (`craft/scenes.md` §
+  *Per-scene creative intent*);
 - **prose** —the oral register of `craft/prose.md` § *The oral register*.
 
 **The facts test: if the listener could check the claim and would fail, the

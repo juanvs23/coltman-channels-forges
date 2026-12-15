@@ -97,6 +97,9 @@ See `craft/scenes.md` rule 9.
   contain — and `craft/rubric.md` for the dimensions the retention agent scores.
 - **Register**: `craft/prose.md` — how the sentence sounds. Read it before every
   writing session; the exemplar is the target, the mechanisms reproduce it.
+- **Intent**: `craft/scenes.md` § *Per-scene creative intent* — the writer
+  authors `emotion`/`music`/`visual` intent within the profile bounds;
+  downstream translates and validates, never decides.
 
 ## Output
 
@@ -117,12 +120,21 @@ an outcome, measured after production (contract 12). Spoken lines are marked
 `NARRADOR (VO):` / `PERSONAJE (id):` so the segmenter can route the voice, and
 an embedded tag is not a speaker.
 
+**Per-scene creative intent is yours, defined once in `craft/scenes.md` §
+*Per-scene creative intent*.** Each scene may carry `emotion`
+(`{emotion: <closed-eight axis>, intensity: 0..1}`), `music` (`{type:
+<cue-type>, mood: <short phrase>}`) and `visual` (`{shot: <one line>}`),
+authored within the channel profile's `narrator.emotion_policy` bounds.
+Intent only —no music or image generation prompts, no dB/BPM/sample
+numbers. An omitted field is neutral/absent; downstream translates and
+validates, it never decides or invents.
+
 ```json
 {
   "agent": "storytelling",
   "stage": "write",
   "language": "<profile.language>",
-  "scenes": [{"id": "s1", "function": "hook|context|escalation|reveal|turn|closure", "narration": "...", "claims": ["c1"], "gap": null}],
+  "scenes": [{"id": "s1", "function": "hook|context|escalation|reveal|turn|closure", "narration": "...", "claims": ["c1"], "gap": null, "emotion": {"emotion": "<axis>", "intensity": 0.3}, "music": {"type": "tension", "mood": "..."}, "visual": {"shot": "..."}}],
   "hooks": [{"id": "h1", "scene": "s1", "role": "prologue", "intensity": "high"}],
   "resolutions": [{"id": "r1", "scene": "s5", "pays": "h1", "intensity": "medium"}],
   "peak": "r1",

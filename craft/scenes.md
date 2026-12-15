@@ -156,6 +156,58 @@ The test is mechanical: read the hook, then read `closure`. If the hook already
 contains the closure's conclusion, the hook is a summary and the episode has
 nothing left to hand over.
 
+## Per-scene creative intent: the writer decides, downstream translates
+
+The **writer is the single source of per-scene creative intent**. Downstream
+stages translate and validate that intent; they never decide it, never invent
+it, and never silently rewrite it. The channel profile's guardrails bound it
+(`narrator.emotion_policy` for emotion; the channel's declared style and mood
+defaults for music and image when intent is absent).
+
+Each writer scene may carry three optional intent fields, defined here once
+and referenced by every writer craft — no writer restates a divergent copy:
+
+```yaml
+emotion: {emotion: <axis>, intensity: <0..1>}   # omit = neutral direction
+music:   {type: <cue-type>, mood: <short phrase>}  # omit = channel default bed
+visual:  {shot: <one-line shot description>}    # omit = no shot intent declared
+```
+
+- **`emotion`** — the feeling the narration voice must carry in this scene.
+  `emotion` is one axis of the closed eight (`happy, angry, sad, afraid,
+  disgusted, melancholic, surprised, calm`); `intensity` is a number in
+  `0..1`. This is semantic intent within the channel policy bounds: the
+  segmenter validates it against `narrator.emotion_policy` (see
+  `agents/segmenter/SKILL.md`) and flags out-of-policy intent back to the
+  writer; it never rewrites the axis or the intensity itself.
+- **`music`** — the kind of bed that accompanies this scene. `type` is one
+  cue-type from the closed vocabulary the music worker translates
+  (`workers/music.md` owns the type → socket translation table):
+  `suspense-dark` (the wrong already present, sustained), `tension` (pressure
+  rising toward a payment), `calm-resolve` (the debt paid, residue settling),
+  `neutral-bed` (resting background under exposition). `mood` is a short
+  phrase in the writer's words. The writer names the type and the mood —
+  never a generation prompt, a tempo, a duration or a level: those numbers
+  belong to the downstream translation, not to intent.
+- **`visual`** — the image to be seen while this scene is spoken, as one line:
+  what is in frame, not how a model is told to draw it. The image stage
+  translates the shot through the brief's named style (the style's anchor
+  travels, its prompt text stays in the catalog) — the writer writes no image
+  prompt.
+
+**Absence is neutral and backward compatible.** A scene with no `emotion`
+carries no directed emotion (the policy default applies only where the
+segmenter validates defaults for an omitted field — see the segmenter craft);
+a scene with no `music` takes the channel's default bed; a scene with no
+`visual` declares no shot. Nothing is invented downstream to fill an absent
+field. Writers write **intent only**: no voice vectors beyond axis +
+intensity, no music prompts, no image prompts, no dB, BPM or sample numbers.
+
+The segmenter carries a scene's intent fields unchanged onto every line of
+that scene (narration lines; dialogue lines carry no narration music/visual
+intent), and `tools/guion.py` forwards them verbatim. The assembler consumes
+them per scene: music cues grouped by type, one image per visual intent.
+
 ## The compression pass
 
 Every revision pass must answer two questions, not one:
