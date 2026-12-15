@@ -58,9 +58,14 @@ You never receive analytics. Without the script you do not write a title:
   the length from the live sources above (the current top-video lengths in
   the niche/topic, platform long-form retention norms, channel analytics if
   available —each checked at production time, each unknown named as unknown,
-  never fabricated): emit a **range**, choose one **`target_duration_min`**,
-  and write the **rationale lines** (topic type, what the live lengths and
-  norms showed, why this choice) into the chapter brief. The profile's
+  never fabricated): emit a **range** and a **recommended `target_duration_min`**
+  with **rationale lines** (topic type, what the live lengths and
+  norms showed, why this recommendation) as feedback into `topic_options`.
+  The DECISION is the operator's at `human_choice` (`docs/contracts.md`:
+  `option:<id>` accepts, `custom:<text>` re-enters with the operator's edited
+  topic/duration) — seo proposes with evidence, the operator decides. Only
+  the operator-confirmed target is recorded into the chapter brief the
+  writer drafts to. The profile's
   `seo.chapter_floor_min`, when declared, is a hard lower bound: a choice
   below it is refused, and the floor is never the target by default —the
   analysis chooses, the floor only forbids. No chapter brief is complete
@@ -107,9 +112,11 @@ there would be exactly the afterthought this rule exists to prevent.
 
 `topic_options.json`: `interest`, `options`, `eligible`, `blocked`,
 `target_duration_range_min` (the range the live evidence supports),
-`target_duration_min` (the chosen target, inside the range and never below
-the profile floor), `duration_rationale` (the lines recorded into the
-chapter brief: topic type, live lengths and norms seen, why this choice).
+`target_duration_min` (the seo-recommended target, inside the range and never
+below the profile floor; it becomes the brief's chosen target only by the
+operator's `human_choice` decision), `duration_rationale` (the proposed
+rationale lines for the chapter brief: topic type, live lengths and norms
+seen, why this recommendation).
 
 `seo_package.json`: `agent`, `stage`, `title_candidates`, `title`,
 `description`, `tags`, `hashtags`, `thumbnail_text`, `intent`, `claims_used`,

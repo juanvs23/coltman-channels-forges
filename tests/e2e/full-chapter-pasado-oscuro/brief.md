@@ -11,6 +11,11 @@ the writer drafted to:
 
 - **Range:** 27–32 min (binding estimate = segmenter formula, below).
 - **Chosen target:** `target_duration_min: 28`.
+- **Decision state:** PROPOSED by seo feedback in this governance pass. Per
+  the `docs/contracts.md` decision flow (operator topic → `topic_options`
+  feedback → `human_choice`), this 28 stands as the seo recommendation
+  pending operator confirmation or custom edit at production time; the
+  script was drafted to it for this proof.
 - **Rationale:**
   - Operator floor (2026-12-15, recorded in `channels/pasado-oscuro/profile.yaml`
     as `seo.chapter_floor_min: 27`): a chapter runs 27 minutes and up,

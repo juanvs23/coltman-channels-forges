@@ -160,9 +160,11 @@ nothing left to hand over.
 
 **A chapter is written to a target, chosen before the first line.** The
 target is not the writer's to invent and not a figure discovered afterwards:
-oficio `seo` derives it in `topic_options` (live niche lengths, platform
-long-form norms, channel analytics when available) and records
-`target_duration_min`, its range and its rationale into the chapter brief
+oficio `seo` proposes it in `topic_options` (live niche lengths, platform
+long-form norms, channel analytics when available; range, recommended
+`target_duration_min`, rationale as feedback) and the **operator decides** at
+`human_choice` (accept or custom — `docs/contracts.md` decision flow); only
+the operator-confirmed target is recorded into the chapter brief
 (`agents/seo/SKILL.md`). The writer refuses to draft a chapter without that
 brief input when the channel declares a floor (`seo.chapter_floor_min` in
 the profile — operator rule 2026-12-15: chapters run 27 minutes and up on

@@ -431,12 +431,14 @@ by the SEO analysis at the moment — that analysis sets the size of the
 videos, and scripts are written to that target.** Wired as contract,
 not as a hope:
 
-- **SEO decides, before drafting.** Oficio `seo`'s chapter-length
-  analysis (`topic_options`: live top-video lengths in the niche/topic,
-  platform long-form retention norms, channel analytics when available —
-  each checked at production time, each unknown named) emits a range,
-  chooses `target_duration_min` and records target + rationale into the
-  chapter brief as the writer's required input. The tail flow's late
+- **SEO proposes, the operator decides, before drafting.** Oficio `seo`'s
+  chapter-length analysis (`topic_options`: live top-video lengths in the
+  niche/topic, platform long-form retention norms, channel analytics when
+  available — each checked at production time, each unknown named) emits a
+  range and a recommended `target_duration_min` with rationale as feedback
+  into `topic_options`; the operator decides at `human_choice`
+  (accept/custom — `docs/contracts.md` decision flow), and only the
+  confirmed target enters the chapter brief as the writer's required input. The tail flow's late
   `seo` stage (`seo_package`) only carries and confirms the recorded
   target against the finished script; setting it there would be the
   afterthought this rule exists to prevent.
@@ -447,7 +449,7 @@ not as a hope:
   travels as a rule) and enforced by the lint below. It is not the dead
   per-script `target_duration_min` read removed 2026-12-12: that figure
   made one chapter inherit a whole script's minutes; this floor bounds
-  each chapter's own SEO-chosen target.
+  each chapter's own operator-confirmed target (seo-proposed).
 - **The estimate that is judged is the segmenter's formula.**
   `speech_s = speech_words / articulation_wpm × 60 + Σ pause_after_ms`
   (§3), with the writer's reading-rate back-fill (`words /
