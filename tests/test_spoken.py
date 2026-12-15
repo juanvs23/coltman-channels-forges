@@ -114,6 +114,22 @@ class TheRefusalsCase(unittest.TestCase):
             spoken("el 25.º")
 
 
+class TheBracketCase(unittest.TestCase):
+    def test_a_pause_marker_passes_verbatim(self) -> None:
+        self.assertEqual(spoken("Llegó [pause 500ms] y se fue."), "Llegó [pause 500ms] y se fue.")
+        self.assertEqual(spoken("Silencio [pause] absoluto"), "Silencio [pause] absoluto")
+
+    def test_digits_outside_brackets_are_still_spelled(self) -> None:
+        self.assertEqual(spoken("Fue en 1610 [pause 1s] ante el notario."),
+                         "Fue en mil seiscientos diez [pause 1s] ante el notario.")
+
+    def test_any_bracket_span_survives_untouched(self) -> None:
+        self.assertEqual(spoken("dijo [nota 3] en voz baja"), "dijo [nota 3] en voz baja")
+
+    def test_a_fraction_inside_brackets_is_not_refused(self) -> None:
+        self.assertEqual(spoken("espera [pause 1/2] y sigue"), "espera [pause 1/2] y sigue")
+
+
 class TheUntouchedCase(unittest.TestCase):
     def test_text_without_numbers_is_returned_as_it_came(self) -> None:
         text = "La silla que había junto a la mesa, estaba vacía… «¿Quién?», preguntó."

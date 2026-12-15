@@ -68,6 +68,13 @@ class TheRealChapterCase(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(yaml.safe_load(result.stdout)["lines"][0]["text"], "Fue en mil seiscientos diez, ante el notario.")
 
+    def test_a_pause_marker_passes_verbatim_and_digits_outside_it_are_spelled(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            result = guion(write(tmp, [line("narration", text="Fue en 1610 [pause 500ms] ante el notario.")]), "pasado-oscuro")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(yaml.safe_load(result.stdout)["lines"][0]["text"],
+                         "Fue en mil seiscientos diez [pause 500ms] ante el notario.")
+
     def test_nothing_the_segmenter_keeps_for_itself_is_forwarded(self) -> None:
         out = yaml.safe_load(guion(REAL, "pasado-oscuro").stdout)
         for item in out["lines"]:

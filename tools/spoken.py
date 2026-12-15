@@ -10,6 +10,11 @@ spelled out here, before the voice, never inside the model.
 anything that is not a number. The original text stays in the segmented file for
 captions and on-screen text; only the voice receives this one.
 
+Bracket spans `[...]` are masked before any spelling and restored verbatim
+afterwards: a voice-forge `[pause 500ms]` marker (or any other bracket note)
+reaches the voice socket exactly as written, digits included, instead of being
+spelled out or refused here.
+
 What it spells: cardinals up to 999 999 999 (years are cardinals), thousands
 separators (1.250), decimals (2,75 -> "dos con setenta y cinco"), percentages,
 times (9:30), ranges (1914-1918), ordinals 1-20 (2.º, 3.ª, 1.er), Roman numerals
@@ -168,7 +173,21 @@ def _time(hh: int, mm: int) -> str:
     return f"{h} y " + {15: "cuarto", 30: "media"}.get(mm, cardinal(mm))
 
 
+_BRACKET = re.compile(r"\[[^\]]*\]")
+_PLACEHOLDER_BASE = 0xE000  # private-use chars: no digit, no letter the passes match
+
+
 def spoken(text: str) -> str:
+    # Mask bracket spans first: their contents are not prose to spell, they are
+    # directions for the voice socket (e.g. voice-forge's [pause 500ms]).
+    bracketed: list[str] = []
+
+    def mask(m: re.Match) -> str:
+        bracketed.append(m.group(0))
+        return chr(_PLACEHOLDER_BASE + len(bracketed) - 1)
+
+    text = _BRACKET.sub(mask, text)
+
     # Roman numerals first: they are words, the digit pass would not see them.
     def siglo(m: re.Match) -> str:
         if not _VALID_ROMAN.match(m.group("r")):
@@ -217,7 +236,11 @@ def spoken(text: str) -> str:
     if re.search(r"\d+\s?[-/]\s?\d+\s?[-/]\s?\d+|\d\s?/\s?\d", text):
         raise Unresolved("a numeric date or a fraction: write it in words")
     result = _TOKEN.sub(one, text)
-    left = re.findall(r"\S*\d\S*", result)
+    for index, span in enumerate(bracketed):
+        result = result.replace(chr(_PLACEHOLDER_BASE + index), span)
+    # The digit check runs on the prose with the restored brackets removed:
+    # digits inside a bracket span are directions, not words to be read.
+    left = re.findall(r"\S*\d\S*", _BRACKET.sub("", result))
     if left:
         raise Unresolved(f"digits left that the voice would misread: {left[:3]}; write them in words")
     return result

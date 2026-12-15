@@ -20,7 +20,10 @@ more. It prints the guion on stdout, in the order it was given:
                  the data can choose it and this tool will not guess
 
 The text each line carries is `spoken(text)` (tools/spoken.py): the digits are written
-as Spanish words, because the voice engine misread them (measured 2026-12-08). The
+as Spanish words, because the voice engine misread them (measured 2026-12-08).
+Bracket spans pass through verbatim (`spoken` masks them), so a voice-forge
+`[pause 500ms]` marker written by the segmenter reaches the voice socket as
+written. The
 segmented file keeps the original for captions and on-screen text. A number the
 normaliser cannot resolve with certainty (3.5, 12-10-2024, A4) REFUSES the guion: write
 it in words.
