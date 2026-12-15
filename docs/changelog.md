@@ -2,6 +2,35 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-15 · plain platform register v3: the shared prose contract learns common words (prose-register-v3)
+
+The operator scored v2 **improved without doubt** and named the remaining
+gap: prose still too contrived/formal for platform/social video, rare words
+(«badajo») must go, writing must call imagination and expectation. Fixed as
+contract, not just as a re-render: `craft/prose.md` gains the
+**platform-native register** under the oral laws (which are unchanged) —
+common-frequency vocabulary (no archaic/rare words; unavoidable historical
+terms glossed in-line in plain words at first use; «badajo» is the canonical
+bad example), short spoken sentences under the 22-word ceiling, a hook fact
+in the first line, open loops at escalation/reveal boundaries that the
+story's own facts pay off, direct address and concrete sensory detail in
+moderation, recognizable everyday references anchored to the ticker dates,
+the read-aloud test, and formal-clear language without obscenity or
+perishable slang. `craft/prose-prompt.md` §7 mirrors it compactly;
+`docs/locutor-norms.md` §10 points to the single normative home without a
+divergent copy (that file owns pace/spacing/emotion, not vocabulary).
+Proven on the pasado-oscuro rewrite (`segmented-v3.yaml`: same arc, facts,
+emotion ramp, music types, pauses and shots as v2 by construction; 252
+words): wired IndexTTS narration 136.424 s (GPU 323→5584→323 MiB), mix
+−17.99 LUFS / −1.79 dBTP from cached cues, 720p render 136.433 s (check
+0 errors); ASR coverage mean .961→.979 (common words heard better);
+**honest regression: max consecutive-line |ΔF0| 11.23→26.69 Hz**, caused by
+the L7 angry-.4 take on the new wording (79.8 wpm, F0 118.92 Hz;
+deterministic re-render identical —flagged for the operator's ear, script
+not retuned to chase the proxy). Verdict remains the operator's —
+**PENDING OPERATOR**, target > v2. Suite: 213 tests OK (one new oficios lock
+for the register contract). Inmaterium untouched until v3 is scored.
+
 ## 2026-12-15 · emotion ramps + visual layers v2: the operator's 7/10 verdict answered (emotion-visual-v2)
 
 The full-episode v1 verdict (functional 7/10; emotions exaggerated and

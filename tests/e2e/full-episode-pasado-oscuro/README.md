@@ -193,3 +193,101 @@ doubt; the remaining gap is prose register (see verdict above); the medallion el
 for long dates; ticker speed is one translation per scene span (slowest on
 the 35 s escalation scene); group music seams persist at the v2 spans above;
 F0 is a proxy —only the operator's ear can score "exaggerated/abrupt".
+
+---
+
+## V3 addendum — plain platform register (`prose-register-v3`, 2026-12-15)
+
+Same 11-scene arc, facts/dates (1610, cincuenta años, segunda noche, al
+amanecer, invierno), scene functions, **emotion ramp values, music cue
+types, pauses and visual shots identical to v2** (verified programmatically
+against `segmented-v2.yaml`); every line's text rewritten in the new
+platform-native register (`craft/prose.md` § *Platform-native register*,
+locked in `tests/test_oficios.py`). 252 words (v2: 234), 19–27 per line.
+Verdict column: **PENDING OPERATOR** (target > v2; the ear re-scores).
+
+### What changed in the prose (before → after)
+
+- L1 hook, «badajo» gone, direct address, plain gloss built into the line:
+  - v2: *"En la torre de la iglesia colgaba una campana sin badajo, y sin
+    embargo sonaba cada noche sobre el valle dormido."*
+  - v3: *"Escuchen bien: en lo alto de la torre colgaba una campana sin la
+    pieza que la hace sonar. Y aun así, sonaba cada noche."*
+- L4 open loop at the archive reveal boundary (paid at L8–L9):
+  - v2: *"…y junto a su nombre, una sola línea tachada con cuidado."*
+  - v3: *"El archivo de la iglesia guardaba su nombre desde mil seiscientos
+    diez. Y una sola línea lo tachaba, con cuidado. ¿Por qué?"*
+- L9 «repicar»/«badajo» out, «fosa común» glossed in-line:
+  - v2: *"La carta pedía que nadie repicara la campana sin badajo, porque
+    su sonido era la señal acordada para abrir la fosa común."*
+  - v3: *"La carta pedía no tocar nunca la campana sin esa pieza. Su
+    sonido era la señal acordada para abrir la fosa común, donde enterraban
+    a todos juntos."*
+- Everywhere: «tañido»→"sonido", «yugo»→"la madera / la viga de madera",
+  «alguacil… campanario»→"Prohibieron subir a la torre", «puerto»→"la
+  montaña", «medidos»→"lentos". Self-audit: no word in v3 needs a lookup;
+  banner/ticker wording simplified to match ("La campana sin su pieza",
+  "La carta en la madera"). Zero rare words file-wide (grep-verified).
+
+### Chain and measurements (`measure_v3.py`, same method as v2)
+
+Guion exit 0 (11 lines, voice `storyteller-grave`, ramp intensities and
+banner/ticker forwarded verbatim). Narration on the wired IndexTTS path
+(up → warm → fragments+trim → join `--no-master` → down; VRAM 323 → 5584 →
+**323 MiB**, nothing killed): 129.6 s speech + 6.8 s authored pauses =
+**136.424 s** joined. Music: cached cues reused by type from the v1/v2
+evidence (read-only; suspense-dark = `suspenso-v1` lineage); per-group mixes
+0–46.046 / 46.046–85.715 / 85.715–112.794 / 112.794–136.425 s; final mix
+**−17.99 LUFS, −1.79 dBTP** (v2: −17.98 / −1.49), duration = narration
+exactly. Composition v3 (same builder, v3 segmented/fragments/mix):
+HyperFrames check **0 errors** (1 medallion text-floor texture warning, same
+class as v2); render `evidence/episodio-completo-v3.mp4`, h264 1280×720 +
+AAC, **136.433 s** vs narration 136.424 s (+0.009 s). Thumbnails
+(`evidence/v3/frame-v3-*.png`, visually confirmed): banner-hook t=8 s (new
+title "La campana sin su pieza" + ticker), banner-context t=30 s,
+ticker-escalation t=55 s, mid-fade t=46.35 s (context→escalation boundary
++0.3 s, both stills ghosted).
+
+| Line | Words v2→v3 | WPM v2→v3 | Cov v2→v3 | F0 v2→v3 (Hz) |
+| --- | --- | --- | --- | --- |
+| L1 | 21→24 | 124.8→128.8 | .95→1.00 | 89.61→92.77 |
+| L2 | 21→22 | 153.1→124.4 | 1.00→1.00 | 88.07→88.07 |
+| L3 | 20→24 | 136.0→145.9 | 1.00→1.00 | 90.65→93.30 |
+| L4 | 21→22 | 114.3→114.0 | .86→.77 | 91.70→90.65 |
+| L5 | 22→22 | 107.3→101.5 | 1.00→1.00 | 93.03→94.39 |
+| L6 | 23→23 | 133.8→133.0 | 1.00→1.00 | 102.34→98.00 |
+| L7 | 19→19 | 111.2→79.8 | .95→1.00 | 102.93→118.92 |
+| L8 | 21→25 | 106.4→126.2 | .95→1.00 | 91.70→92.23 |
+| L9 | 22→27 | 143.8→117.5 | .91→1.00 | 88.07→87.06 |
+| L10 | 23→22 | 129.0→115.2 | .96→1.00 | 88.58→89.09 |
+| L11 | 21→22 | 108.2→114.1 | 1.00→1.00 | 89.09→90.65 |
+
+Coverage mean **.961 → .979** —ASR hears the common words better, as
+expected; the only imperfect line is L4 (.77: ASR writes the numeral "1610"
+for the spelled year and merges "lo tachaba" —the spoken form is correct,
+same class as v2's L4/L9 notes; the "¿Por qué?" tail is heard). **F0 jump,
+honest regression: max consecutive-line |ΔF0| v2 11.23 Hz → v3 26.69 Hz at
+L8 (mean 3.23 → 7.63)** —still half of v1's 53.76 Hz. Root cause, measured:
+L7 (angry .4 peak) renders strained on the new text —14.286 s for 19 words
+(79.8 wpm, every other v3 line 101–146 wpm), F0 median 118.92 Hz against
+v2's 102.93 at the same intensity; a full re-render reproduced every
+fragment duration exactly (deterministic per text+emotion), so this is the
+engine's take on this wording at the .4 peak, not a glitch take. The script
+was **not** retuned to chase the proxy (test evidence is immutable; the
+prose is the operator's to score) —flagged here for the ear: if L7 sounds
+strained, the fix is a wording/intensity decision for the follow-up, with
+the numbers above as its baseline. Full rows in
+`evidence/v3/measurements-v3.json` (gitignored).
+
+### V3 evidence and files
+
+Committed: `segmented-v3.yaml`, `measure_v3.py`,
+`composition-v3/{index.html, hyperframes.json, package.json, gsap.min.js}`
+(builder `build_composition.py` reused unchanged via its args —the v2
+pattern). Gitignored under `evidence/v3/` + `evidence/episodio-completo-v3.mp4`
+(205 MB): guion output, fragments, narration, seg/mix stems, final mix, VRAM
+snapshots (323→5584→323 MiB), `measurements-v3.json`, thumbnails. v1/v2
+artifacts untouched. Residual risks: the L7 F0/pace strain above; L5 also
+renders slower (101.5 wpm) on the new wording; group music seams persist at
+the v3 spans; F0/ASR are proxies —only the operator's ear scores register,
+imagination and expectation. **Verdict PENDING OPERATOR, target > v2.**
