@@ -203,6 +203,29 @@ class TheHandoffCase(unittest.TestCase):
         self.assertNotIn("assigned —never invented— from", flat)
         self.assertNotIn("You assign the direction", flat)
 
+    def test_emotion_intent_is_a_ramped_arc_the_segmenter_validates_by_name(self) -> None:
+        # emotion-visual-v2 T1 (operator verdict 2026-12-15: intent steps heard as
+        # exaggerated/abrupt): the writer authors a per-line intensity ramp into/out
+        # of peaks, axis-family switches pass through a neutral/low bridge, and the
+        # segmenter validates consecutive-line delta <= max_step, flagging violations
+        # by name —never clamping silently.
+        scenes = (ROOT / "craft" / "scenes.md").read_text(encoding="utf-8")
+        flat_scenes = " ".join(scenes.split())
+        self.assertIn("Emotion intent is an ARC, not a scene constant", flat_scenes)
+        self.assertIn("specifies intensity **per line**", flat_scenes)
+        self.assertIn("never step-switches between distant values on adjacent lines", flat_scenes)
+        self.assertIn("`max_step`", flat_scenes)
+        self.assertIn("Axis-family switches pass through neutral/low", flat_scenes)
+        self.assertIn("never clamps an intensity silently", flat_scenes)
+        body = read(ROOT / "agents" / "segmenter")[1]
+        flat = " ".join(body.split())
+        self.assertIn("narrator.emotion_policy.max_step", flat)
+        self.assertIn("default **0.25**", flat)
+        self.assertIn("min(intensity[n−1], intensity[n]) ≤ 0.15", flat)
+        self.assertIn("flagged and refused back to the writer by name", flat)
+        self.assertIn("never clamped in silence", flat)
+        self.assertIn("escalation` angry ≤ 0.4", flat)
+
     def test_every_writer_authors_intent_defined_once_in_the_shared_scene_contract(self) -> None:
         # narrator-intent-chain T1: the three fields are defined once in
         # craft/scenes.md § Per-scene creative intent; each of the five regime
@@ -212,7 +235,10 @@ class TheHandoffCase(unittest.TestCase):
         self.assertIn("Per-scene creative intent: the writer decides, downstream translates", flat_scenes)
         self.assertIn("emotion: {emotion: <axis>, intensity: <0..1>}", flat_scenes)
         self.assertIn("music: {type: <cue-type>, mood: <short phrase>}", flat_scenes)
-        self.assertIn("visual: {shot: <one-line shot description>}", flat_scenes)
+        # emotion-visual-v2 (T2): the visual field grows banner/ticker beside shot.
+        self.assertIn("visual: {shot: <one-line shot description>, banner?: {title, date, key_point}, ticker?: [{date, text}]}", flat_scenes)
+        self.assertIn("banner: {title, date, key_point}", flat_scenes)
+        self.assertIn("ticker: [{date, text}", flat_scenes)
         for cue_type in ("suspense-dark", "tension", "calm-resolve", "neutral-bed"):
             self.assertIn(cue_type, scenes)
         for name in ("screenwriter", "canon-writer", "documentary-writer", "facts-writer", "storytelling"):

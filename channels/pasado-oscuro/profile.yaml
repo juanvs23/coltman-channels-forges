@@ -120,10 +120,25 @@ narrator:
                                       # spiked F0 toward falsetto (recorded at Point-3 intake).
                                       # Mid intensities stay <= 0.6. Rationale and the
                                       # alpha mapping: docs/locutor-norms.md section 8.
-                                      # Ear verdicts on these directions: operator-pending.
+                                      # OPERATOR VERDICT 2026-12-15 (full-episode v1, 7/10):
+                                      # the escalation ceiling was heard as exaggerated and
+                                      # ABRUPT — the defect was the intent STEP (neutral ->
+                                      # angry 0.5 on adjacent lines, then angry -> sad),
+                                      # not only the peak. So the ceiling drops 0.5 -> 0.4 and
+                                      # `max_step` caps the change between consecutive
+                                      # narration lines: the writer authors a RAMP into and
+                                      # out of peaks (craft/scenes.md), the segmenter
+                                      # validates the delta and flags violations by name,
+                                      # never clamping. Ear verdict on the ramped v2 arc:
+                                      # operator-pending.
+    max_step: 0.25                      # [wired] max |delta intensity| between consecutive
+                                      # narration lines (0..1); neutral/omitted counts as 0.
+                                      # Axis-family switches additionally pass through a
+                                      # neutral/low bridge line (<= 0.15 on one side).
     scenes:
-      escalation: { emotion: angry, intensity: 0.5 }  # action/pressure peak: angry at
-                                      # MID intensity, never the alpha-1.0 extreme
+      escalation: { emotion: angry, intensity: 0.4 }  # action/pressure peak: angry at
+                                      # MID-LOW intensity, ramped (never stepped to),
+                                      # never the alpha-1.0 extreme. Was 0.5 pre-verdict.
       reveal: { emotion: sad, intensity: 0.3 }        # revelation: sad at LOW intensity,
                                       # the measured alpha-0.3 cell class
       closure: { emotion: sad, intensity: 0.3 }       # calm/reset: sad at LOW intensity,

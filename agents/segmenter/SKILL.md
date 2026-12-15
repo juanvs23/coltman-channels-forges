@@ -90,10 +90,13 @@ Yours to decide:
   invented.** The writer is the single source of per-scene intent
   (`craft/scenes.md` § *Per-scene creative intent*): **writer intent is
   authoritative within bounds; policy defaults apply only when the writer
-  omitted**. You carry the scene's `emotion`, `music` and `visual` fields
-  **unchanged** onto every narration line of that scene —verbatim axis,
-  intensity, cue type, mood and shot; you do not assign emotion by table
-  lookup, and you never silently rewrite or invent any of the three.
+  omitted**. You carry the scene's `music` and `visual` fields **unchanged**
+  onto every narration line of that scene —verbatim cue type, mood, shot,
+  banner and ticker items; `emotion` you carry **per line**, exactly the
+  writer's arc value for that line —verbatim axis and intensity, line by
+  line, because emotion intent is a ramp across lines, not one scene
+  constant. You do not assign emotion by table lookup, and you never
+  silently rewrite or invent any of the three.
   - **Emotion validation against the profile bounds.** An authored
     `emotion` is valid only when its axis is one of the closed eight and its
     intensity is within `0..1` **and** within the channel's
@@ -101,13 +104,37 @@ Yours to decide:
     functions of `craft/scenes.md`): where the policy declares a scene entry,
     that entry's axis is the allowed axis and its intensity is the ceiling
     for the scene —as `pasado-oscuro` declares today (read from its profile,
-    never hard-coded here): `escalation` angry ≤ 0.5, `reveal` sad ≤ 0.3,
+    never hard-coded here): `escalation` angry ≤ 0.4, `reveal` sad ≤ 0.3,
     `closure` sad ≤ 0.3, and no entry (hence no direction by default) for
     `hook`/`context`/`turn`/`cta`. Intensities above 0.6 are the
     alpha-extreme class the profile rationale excludes —out of policy for
     any scene until the channel's own bounds change. Where no policy entry
     bounds a scene, the closed axis set and the `0..1` range (and the
     channel's stated extreme cap, when it declares one) are the bounds.
+  - **The ramp validation.** Emotion intent is an arc across consecutive
+    narration lines (`craft/scenes.md` § *Per-scene creative intent*), and
+    you validate the arc, not only each line in isolation. Effective
+    intensity per narration line: the writer's authored value, else the
+    omission default (below), else neutral —an omitted/null emotion counts
+    as intensity 0. Consecutive **narration** lines (dialogue lines carry
+    `emotion: null` and are skipped: they neither break nor reset the
+    narrator's arc) must satisfy both checks, or the pair is **flagged and
+    refused back to the writer by name** (both line numbers, both axes and
+    intensities, the delta, the bound broken) —never clamped in silence:
+    1. **the `max_step` cap** —`|intensity[n] − intensity[n−1]|` ≤
+       `narrator.emotion_policy.max_step` (read from the profile; default
+       **0.25** when the profile declares none). A step switch between
+       distant values on adjacent lines is the abrupt-emotion defect (the
+       operator heard neutral → angry 0.5 → sad on 2026-12-15): the writer
+       ramps into and out of peaks with intermediate lines instead.
+    2. **the axis-family bridge** —where the axis changes between
+       consecutive narration lines (a non-null axis to a different non-null
+       axis; neutral/null is its own bridge), at least one side must be
+       neutral/low: `min(intensity[n−1], intensity[n]) ≤ 0.15`, with a null
+       side counting as 0. A direct switch between two higher intensities
+       on different axes (e.g. angry 0.4 → sad 0.3) is refused: the writer
+       descends through a neutral/low transition line first, then enters
+       the new family low and ramps up.
   - **Out-of-policy intent is refused, never repaired.** An authored intent
     outside those bounds —wrong axis for the scene, intensity over the
     ceiling or over 0.6, a malformed shape —is **flagged and refused back
@@ -209,17 +236,20 @@ lines:
     voice: narration            # or: dialogue
     speaker: null               # the character id when voice is dialogue
     pause_after_ms: 600
-    emotion: null               # the writer's scene intent, transmitted unchanged
+    emotion: null               # the writer's per-line arc value, transmitted unchanged
                                 # ({emotion: sad, intensity: 0.3}) after validation
-                                # against narrator.emotion_policy bounds; null =
-                                # neutral (writer omitted and no policy default);
-                                # dialogue is null. Out-of-policy is refused
-                                # back to the writer, never rewritten here
+                                # against narrator.emotion_policy bounds AND the
+                                # consecutive-line ramp (max_step delta cap + the
+                                # neutral/low axis-family bridge); null = neutral
+                                # (writer omitted and no policy default); dialogue
+                                # is null. Out-of-policy is refused back to the
+                                # writer, never rewritten or clamped here
     music: null                 # the writer's {type: <cue-type>, mood: <phrase>}
                                 # for this scene, unchanged; null = absent
                                 # (channel default bed at assembly); dialogue null
-    visual: null                # the writer's {shot: <one line>} for this scene,
-                                # unchanged; null = absent; dialogue null
+    visual: null                # the writer's {shot: <one line>, banner?: {title,
+                                # date, key_point}, ticker?: [{date, text}]} for
+                                # this scene, unchanged; null = absent; dialogue null
     claims: ["c1"]              # the rigid facts this line carries
     gap: null                   # the declared gap this line carries, if any
     cta: null                   # the CTA id when this line IS the CTA, and its
@@ -262,16 +292,23 @@ not an annotation:
 - **two voices at most** —a second voice exists only where the writer put a
   mouth, and never opens a scene;
 - **intent transmitted and validated, never invented** —every non-null
-  `emotion`/`music`/`visual` on a narration line is the writer's scene intent
-  carried unchanged, after validation against the profile bounds: closed
+  `emotion`/`music`/`visual` on a narration line is the writer's intent
+  carried unchanged (`music`/`visual` per scene, `emotion` per line as the
+  writer's arc value), after validation against the profile bounds: closed
   eight axes, intensity `0..1`, the scene's `narrator.emotion_policy` ceiling
-  and axis where one is declared, and no intensity above 0.6 where the
-  channel excludes the alpha-extreme class. Out-of-policy intent was flagged
-  and refused back to the writer by name —never clamped, substituted or
-  silently rewritten. Policy defaults appear only where the writer omitted
-  `emotion` (scene entry, else `base`, else `emotion: null`); every dialogue
-  line carries `emotion: null` and no narration `music`/`visual` intent; and
-  no axis, intensity, cue type, mood or shot entered from your side;
+  and axis where one is declared, no intensity above 0.6 where the channel
+  excludes the alpha-extreme class, **and the ramp across consecutive
+  narration lines**: adjacent effective intensities (omitted/null = 0,
+  dialogue skipped) differ by at most `max_step` (profile
+  `narrator.emotion_policy.max_step`, default 0.25), and every axis-family
+  switch passes through a neutral/low bridge (`min` side ≤ 0.15). Any
+  violation —line-delta, bridge, ceiling, axis or shape— was flagged and
+  refused back to the writer by name (lines, values, bound broken) —never
+  clamped, substituted or silently rewritten. Policy defaults appear only
+  where the writer omitted `emotion` (scene entry, else `base`, else
+  `emotion: null`); every dialogue line carries `emotion: null` and no
+  narration `music`/`visual` intent; and no axis, intensity, cue type, mood,
+  shot, banner or ticker item entered from your side;
 - **CTA honoured** —each CTA sits where retention placed it, with at least its
   `gap_ms` of silence on both sides, and never right before a hook; a placement that
   landed inside a claim or before a hook was sent back, not moved;

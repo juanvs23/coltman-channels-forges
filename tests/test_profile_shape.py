@@ -160,10 +160,14 @@ class TheShapeCase(unittest.TestCase):
     def test_the_emotion_policy_is_declared_by_pasado_and_absent_elsewhere(self) -> None:
         # Point 3 (full-stack-audio-pipeline): pasado-oscuro declares the conservative
         # measured defaults; desde-el-inmaterium is untouched (absent policy = neutral).
+        # emotion-visual-v2 (operator verdict 2026-12-15): the escalation ceiling drops
+        # 0.5 -> 0.4 (heard exaggerated) and `max_step` caps the consecutive-line ramp
+        # (heard abrupt) — the contract values changed, so these assertions follow.
         policy = self.live["pasado-oscuro"]["narrator"]["emotion_policy"]
         self.assertEqual(policy["scenes"]["reveal"], {"emotion": "sad", "intensity": 0.3})
-        self.assertEqual(policy["scenes"]["escalation"], {"emotion": "angry", "intensity": 0.5})
+        self.assertEqual(policy["scenes"]["escalation"], {"emotion": "angry", "intensity": 0.4})
         self.assertEqual(policy["scenes"]["closure"], {"emotion": "sad", "intensity": 0.3})
+        self.assertEqual(policy["max_step"], 0.25)
         self.assertNotIn("base", policy)
         self.assertNotIn("emotion_policy", self.live["desde-el-inmaterium"]["narrator"])
 
@@ -218,6 +222,21 @@ class TheRefusalCase(unittest.TestCase):
         broken["narrator"]["emotion_policy"]["scenes"]["reveal"]["emotion"] = "joyful"
         errors = channel_validate.validate_profile(broken)
         self.assertTrue(any("joyful" in error for error in errors), errors)
+
+    def test_a_max_step_out_of_range_is_refused(self) -> None:
+        # emotion-visual-v2: max_step is a 0..1 number under emotion_policy, enforced
+        # by the same schema hand-checker as the other policy fields.
+        for bad in (1.5, -0.1, "loud", True):
+            broken = copy.deepcopy(self.profile)
+            broken["narrator"]["emotion_policy"]["max_step"] = bad
+            errors = channel_validate.validate_profile(broken)
+            self.assertTrue(any("max_step" in error for error in errors), (bad, errors))
+
+    def test_an_unknown_key_under_the_emotion_policy_is_refused(self) -> None:
+        broken = copy.deepcopy(self.profile)
+        broken["narrator"]["emotion_policy"]["bogus"] = 0.2
+        errors = channel_validate.validate_profile(broken)
+        self.assertTrue(any("bogus" in error for error in errors), errors)
 
     def test_an_invented_scene_key_in_the_policy_is_refused(self) -> None:
         # `peak` is a planning resolution, not a scene function: the policy keys

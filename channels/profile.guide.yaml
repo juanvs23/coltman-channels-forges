@@ -156,8 +156,13 @@ narrator:
                                       # allowed axis and its intensity the ceiling for
                                       # that scene. Illustrative values. Absent entry =
                                       # NEUTRAL default: no emotion emitted, none invented.
+    max_step: 0.25                    # [wired, optional] max intensity change between
+                                      # consecutive narration lines: emotion intent is an
+                                      # ARC the writer ramps into/out of peaks —never a
+                                      # step switch on adjacent lines (0..1; absent =
+                                      # segmenter default 0.25). Neutral/omitted counts 0.
     scenes:
-      escalation: { emotion: angry, intensity: 0.5 }
+      escalation: { emotion: angry, intensity: 0.4 }
       reveal: { emotion: sad, intensity: 0.3 }
       closure: { emotion: sad, intensity: 0.3 }
     # base: { emotion: calm, intensity: 0.0 }   # [wired, optional] default for scenes

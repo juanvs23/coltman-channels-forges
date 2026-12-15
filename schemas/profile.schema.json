@@ -302,7 +302,7 @@
           "type": "object",
           "additionalProperties": false,
           "x-status": "wired",
-          "x-why": "Optional. Per-channel emotion policy for narration lines: an optional `base` direction and optional per-scene-function overrides (`scenes`), keyed by the scene functions of craft/scenes.md (hook, context, escalation, reveal, turn, closure, cta) the segmenter already emits as `scene`. Absence of the whole policy, of `base`, or of a scene entry means NEUTRAL for that line: no emotion is emitted and none is invented. The segmenter reads this block from the profile directly, exactly as it reads reading_rate_wpm/articulation_wpm; brief.py deliberately excludes it, as it excludes the rates. Wiring: segmenter assigns the entry per narration line, tools/guion.py converts it to the voice socket's Emotion shape (one axis at full weight, intensity as given).",
+          "x-why": "Optional. Per-channel emotion policy for narration lines: an optional `base` direction, optional per-scene-function overrides (`scenes`), keyed by the scene functions of craft/scenes.md (hook, context, escalation, reveal, turn, closure, cta) the segmenter already emits as `scene`, and an optional `max_step` cap on the intensity change between consecutive narration lines. Absence of the whole policy, of `base`, or of a scene entry means NEUTRAL for that line: no emotion is emitted and none is invented. Absence of `max_step` means the segmenter applies its craft default (0.25). The segmenter reads this block from the profile directly, exactly as it reads reading_rate_wpm/articulation_wpm; brief.py deliberately excludes it, as it excludes the rates. Wiring: the writer authors a per-line intensity arc within these bounds, the segmenter validates/transmits it (never rewriting), tools/guion.py converts it to the voice socket's Emotion shape (one axis at full weight, intensity as given).",
           "properties": {
             "base": {
               "type": "object",
@@ -324,6 +324,13 @@
                   "x-why": "Global emotion strength 0..1, mapped by the voice socket onto emo_alpha. Measured prototype cells (channel-studio tests/e2e/index-tts-prototype): sad alpha 0.3 barely moved F0 (89-90 Hz vs 87-88 neutral) and mildly slowed pace; alpha 1.0 collapsed sad pace to ~75 wpm and multiplied pauses. Extreme intensities are legal schema values but no channel default uses them (docs/locutor-norms.md section 8)."
                 }
               }
+            },
+            "max_step": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "x-status": "wired",
+              "x-why": "Maximum allowed intensity change between consecutive narration lines (the ramp cap): the writer's emotion intent is an arc, and a step switch between distant values on adjacent lines is the abrupt-emotion defect the operator heard on 2026-12-15 (pasado-oscuro v1: neutral -> angry 0.5 in one line). The segmenter validates consecutive-line delta against this cap (default 0.25 when a profile declares none) and flags violations back to the writer by name —never clamps silently. 0..1, number; booleans and non-numbers are refused by the hand-checker like every other policy field."
             },
             "scenes": {
               "type": "object",

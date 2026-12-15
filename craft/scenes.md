@@ -170,7 +170,7 @@ and referenced by every writer craft — no writer restates a divergent copy:
 ```yaml
 emotion: {emotion: <axis>, intensity: <0..1>}   # omit = neutral direction
 music:   {type: <cue-type>, mood: <short phrase>}  # omit = channel default bed
-visual:  {shot: <one-line shot description>}    # omit = no shot intent declared
+visual:  {shot: <one-line shot description>, banner?: {title, date, key_point}, ticker?: [{date, text}]}    # omit = no shot intent declared
 ```
 
 - **`emotion`** — the feeling the narration voice must carry in this scene.
@@ -180,6 +180,24 @@ visual:  {shot: <one-line shot description>}    # omit = no shot intent declared
   segmenter validates it against `narrator.emotion_policy` (see
   `agents/segmenter/SKILL.md`) and flags out-of-policy intent back to the
   writer; it never rewrites the axis or the intensity itself.
+
+  **Emotion intent is an ARC, not a scene constant.** The writer specifies
+  intensity **per line**: a ramp into a peak (transition lines at intermediate
+  intensities), the peak itself, and a ramp back out. A writer never
+  step-switches between distant values on adjacent lines —that abruptness is
+  exactly what the operator heard on 2026-12-15 (neutral → angry 0.5 in one
+  line, then angry → sad), and it is refused, not rendered. The mechanical
+  bound is the channel policy's `max_step` (`narrator.emotion_policy.max_step`,
+  0..1; segmenter default 0.25 when a profile declares none): consecutive
+  narration lines differ by at most `max_step` in effective intensity, where
+  an omitted/null emotion counts as neutral 0. **Axis-family switches pass
+  through neutral/low**: switching from one axis family to a distant one
+  (e.g. `angry` → `sad`) goes through a neutral or low bridge line —descend
+  toward neutral/low before the switch, enter the new family low and ramp
+  up —never a direct peak-to-peak switch. The segmenter validates both the
+  delta cap and the bridge rule on consecutive narration lines and flags any
+  violation back to the writer **by name** (line pair, axes, intensities,
+  bound broken); it never clamps an intensity silently into compliance.
 - **`music`** — the kind of bed that accompanies this scene. `type` is one
   cue-type from the closed vocabulary the music worker translates
   (`workers/music.md` owns the type → socket translation table):
@@ -193,7 +211,19 @@ visual:  {shot: <one-line shot description>}    # omit = no shot intent declared
   what is in frame, not how a model is told to draw it. The image stage
   translates the shot through the brief's named style (the style's anchor
   travels, its prompt text stays in the catalog) — the writer writes no image
-  prompt.
+  prompt. Two optional overlay fields ride beside `shot`, authored where the
+  story itself carries the fact (historical episodes especially; absence =
+  no banner/ticker, never invented downstream):
+  - `banner: {title, date, key_point}` — the lower-third card for the scene:
+    a short title, the date the scene's facts turn on, and the one key point
+    the scene proves. All three are non-empty strings taken from the
+    script's own facts; the assembler renders it as an HTML banner animated
+    in/out on the scene's span.
+  - `ticker: [{date, text}, …]` — marquee items for the top ticker: each
+    item an object with a non-empty `date` and non-empty `text`, from dated
+    facts across the episode. Absent on a scene, the assembler falls back to
+    the episode-level collected ticker (every scene's items, in order); an
+    episode with no ticker anywhere shows none.
 
 **Absence is neutral and backward compatible.** A scene with no `emotion`
 carries no directed emotion (the policy default applies only where the
@@ -203,10 +233,12 @@ a scene with no `music` takes the channel's default bed; a scene with no
 field. Writers write **intent only**: no voice vectors beyond axis +
 intensity, no music prompts, no image prompts, no dB, BPM or sample numbers.
 
-The segmenter carries a scene's intent fields unchanged onto every line of
-that scene (narration lines; dialogue lines carry no narration music/visual
-intent), and `tools/guion.py` forwards them verbatim. The assembler consumes
-them per scene: music cues grouped by type, one image per visual intent.
+The segmenter carries a scene's `music`/`visual` intent unchanged onto every
+line of that scene, and each line's `emotion` as the writer's per-line arc
+value for that line (narration lines; dialogue lines carry no narration
+music/visual intent), and `tools/guion.py` forwards them verbatim. The
+assembler consumes them per scene: music cues grouped by type, one image per
+visual intent, banner/ticker overlays where the intent carries them.
 
 ## The compression pass
 
