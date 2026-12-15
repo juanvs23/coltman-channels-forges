@@ -94,7 +94,9 @@ marker names the shortcut; the resolution is a step here, not a wish.
   from writer visual intents); (3) anti-slideshow intent discipline
   (`visual_brief` object→action→place→idea sentence + `camera_motive` +
   type budget per beat in `craft/scenes.md`); (4) SRT sidecar export from
-  authoritative fragment timings. Clean-room only; sequenced after the
+  authoritative fragment timings; (5) 9:16 safe-zone layout rules for Shorts
+  derivations (re-authored per scene, never cropped); (6) poster/contact-sheet
+  sampler for review. Clean-room only; sequenced after the
   Báthory prologue short test closes (same builder files).
 
 - [x] **Role to voice** (2026-12-07): `tools/guion.py` writes the voice socket's
