@@ -226,6 +226,50 @@ class TheMusicVisualCase(unittest.TestCase):
             self.assertIn("line 1", message, repr(bad))
             self.assertIn("music", message, repr(bad))
 
+    def test_an_extended_visual_banner_and_ticker_pass_through_verbatim(self) -> None:
+        # emotion-visual-v2 T2: banner {title,date,key_point} and ticker [{date,text}]
+        # ride beside shot; absent fields stay absent on the line.
+        banner = {"title": "La campana sin badajo", "date": "1610", "key_point": "una línea tachada en el archivo"}
+        ticker = [{"date": "1610", "text": "el archivo registra la campana"},
+                  {"date": "hace cincuenta años", "text": "nadie la oyó sonar"}]
+        with tempfile.TemporaryDirectory() as directory:
+            path = write(directory, [
+                self.directed(visual={"shot": "la torre de noche", "banner": banner, "ticker": ticker}),
+                self.directed(visual={"shot": "la torre de noche", "banner": banner}),
+                self.directed(visual={"shot": "la torre de noche", "ticker": ticker}),
+                self.directed(visual={"shot": "la torre de noche"}),
+            ])
+            result = guion(path, "pasado-oscuro")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        out = yaml.safe_load(result.stdout)
+        self.assertEqual(out["lines"][0]["visual"], {"shot": "la torre de noche", "banner": banner, "ticker": ticker})
+        self.assertEqual(out["lines"][1]["visual"], {"shot": "la torre de noche", "banner": banner})
+        self.assertEqual(out["lines"][2]["visual"], {"shot": "la torre de noche", "ticker": ticker})
+        self.assertEqual(out["lines"][3]["visual"], {"shot": "la torre de noche"})
+
+    def test_malformed_extended_visual_is_refused(self) -> None:
+        good_banner = {"title": "T", "date": "1610", "key_point": "K"}
+        for bad in ({"shot": "x", "banner": {"title": "T", "date": "1610"}},
+                    {"shot": "x", "banner": {"title": "T", "date": "1610", "key_point": "K", "extra": "e"}},
+                    {"shot": "x", "banner": {"title": "", "date": "1610", "key_point": "K"}},
+                    {"shot": "x", "banner": {"title": "T", "date": 1610, "key_point": "K"}},
+                    {"shot": "x", "banner": "T 1610"},
+                    {"shot": "x", "banner": None},
+                    {"shot": "x", "ticker": []},
+                    {"shot": "x", "ticker": "1610 el archivo"},
+                    {"shot": "x", "ticker": [{"date": "1610"}]},
+                    {"shot": "x", "ticker": [{"text": "el archivo"}]},
+                    {"shot": "x", "ticker": [{"date": "1610", "text": "el archivo", "extra": "e"}]},
+                    {"shot": "x", "ticker": [{"date": "  ", "text": "el archivo"}]},
+                    {"shot": "x", "ticker": [{"date": "1610", "text": 7}]},
+                    {"shot": "x", "ticker": ["1610 el archivo"]},
+                    {"shot": "x", "ticker": None},
+                    {"banner": good_banner},
+                    {"shot": "x", "caption": "hola"}):
+            message = self.refused([self.directed(visual=bad)])
+            self.assertIn("line 1", message, repr(bad))
+            self.assertIn("visual", message, repr(bad))
+
     def test_malformed_visual_is_refused(self) -> None:
         for bad in ({},
                     {"shot": "x", "prompt": "draw this"},

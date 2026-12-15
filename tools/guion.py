@@ -14,7 +14,7 @@ more. It prints the guion on stdout, in the order it was given:
         pause_after_ms: <int>
         emotion: {<axis>: 1.0, intensity: <0..1>}   # only on lines the segmenter directed
         music: {type: <cue-type>, mood: <short phrase>}  # only on lines carrying writer music intent
-        visual: {shot: <one-line shot>}              # only on lines carrying writer visual intent
+        visual: {shot: <one-line shot>, banner?: {title, date, key_point}, ticker?: [{date, text}]}  # only on lines carrying writer visual intent
 
     narration -> the channel's `narrator.voice` (profile), resolved through
                  workers/voice-slugs.yaml
@@ -61,12 +61,19 @@ segmenter wrote them — the output key set is deliberately extended by exactly
 these two optional keys:
 
     music: {type: suspense-dark, mood: "sustained dread"}
-    visual: {shot: "a candle guttering over unsigned papers"}
+    visual: {shot: "a candle guttering over unsigned papers",
+             banner: {title: "La campana sin badajo", date: "1610", key_point: "una línea tachada en el archivo"},
+             ticker: [{date: "1610", text: "el archivo registra la campana"}]}
 
 `music` must be exactly `{type, mood}` with both values non-empty strings;
-`visual` must be exactly `{shot}` with a non-empty string. Anything else —a
-missing or extra key, a non-string or blank value, a non-mapping —REFUSES the
-guion loudly like emotion does. This tool validates shape only: which cue
+`visual` must carry `shot` (non-empty string) and may additionally carry
+`banner` —exactly `{title, date, key_point}`, all non-empty strings— and/or
+`ticker` —a non-empty list of `{date, text}` objects, both values non-empty
+strings, exact keys per item. Absent `banner`/`ticker` stay absent: nothing
+is invented downstream to fill them. Anything else —a missing or extra key
+at any level, a non-string or blank value, a non-mapping, a ticker that is
+not a list of such objects —REFUSES the guion loudly like emotion does. This
+tool validates shape only: which cue
 `type` means what is the music worker's translation table (`workers/music.md`),
 and this tool decides no taste. Absent or null `music`/`visual` emits no key,
 so a segmented file with no such intent produces exactly the guion it produced
@@ -151,22 +158,56 @@ def _music(raw: object, number: int) -> dict | None:
     return {"type": raw["type"], "mood": raw["mood"]}
 
 
+def _non_empty(raw: object, where: str, number: int) -> str:
+    if not isinstance(raw, str) or not raw.strip():
+        raise Refused(f"line {number}: `{where}` must be a non-empty string, got {raw!r}")
+    return raw
+
+
 def _visual(raw: object, number: int) -> dict | None:
     """The writer's visual intent, forwarded verbatim or refused by name.
 
     `None` (absent or explicit null) is no intent: nothing is emitted. Anything
-    present must be exactly `{shot: <non-empty string>}`.
+    present must be a mapping carrying `shot`, and optionally `banner` —exactly
+    `{title, date, key_point}`, all non-empty strings— and/or `ticker` —a
+    non-empty list of `{date, text}` objects with both values non-empty
+    strings. The key set at every level is exact: a missing or extra key, a
+    blank/non-string value, or a malformed ticker item refuses the guion
+    loudly, mirroring `_emotion`/`_music`. Absent fields stay absent.
     """
     if raw is None:
         return None
     if not isinstance(raw, dict):
-        raise Refused(f"line {number}: `visual` must be a mapping {{shot}} or null, got {raw!r}")
-    if set(raw) != {"shot"}:
-        raise Refused(f"line {number}: `visual` must carry exactly `shot`, got {sorted(raw)}")
-    shot = raw["shot"]
-    if not isinstance(shot, str) or not shot.strip():
-        raise Refused(f"line {number}: `visual.shot` must be a non-empty string, got {shot!r}")
-    return {"shot": shot}
+        raise Refused(f"line {number}: `visual` must be a mapping {{shot[, banner][, ticker]}} or null, got {raw!r}")
+    keys = set(raw)
+    if not keys <= {"shot", "banner", "ticker"}:
+        raise Refused(f"line {number}: `visual` carries unknown key(s) {sorted(keys - {'shot', 'banner', 'ticker'})}; "
+                      "allowed: shot, banner, ticker")
+    if "shot" not in keys:
+        raise Refused(f"line {number}: `visual` must carry `shot`, got {sorted(keys)}")
+    out: dict = {"shot": _non_empty(raw["shot"], "visual.shot", number)}
+    if "banner" in raw:
+        banner = raw["banner"]
+        if not isinstance(banner, dict):
+            raise Refused(f"line {number}: `visual.banner` must be a mapping {{title, date, key_point}}, got {banner!r}")
+        if set(banner) != {"title", "date", "key_point"}:
+            raise Refused(f"line {number}: `visual.banner` must carry exactly `title`, `date` and `key_point`, got {sorted(banner)}")
+        out["banner"] = {key: _non_empty(banner[key], f"visual.banner.{key}", number)
+                         for key in ("title", "date", "key_point")}
+    if "ticker" in raw:
+        ticker = raw["ticker"]
+        if not isinstance(ticker, list) or not ticker:
+            raise Refused(f"line {number}: `visual.ticker` must be a non-empty list of {{date, text}} objects, got {ticker!r}")
+        items = []
+        for position, item in enumerate(ticker):
+            if not isinstance(item, dict):
+                raise Refused(f"line {number}: `visual.ticker[{position}]` must be a mapping {{date, text}}, got {item!r}")
+            if set(item) != {"date", "text"}:
+                raise Refused(f"line {number}: `visual.ticker[{position}]` must carry exactly `date` and `text`, got {sorted(item)}")
+            items.append({"date": _non_empty(item["date"], f"visual.ticker[{position}].date", number),
+                          "text": _non_empty(item["text"], f"visual.ticker[{position}].text", number)})
+        out["ticker"] = items
+    return out
 
 
 def _slug(name: str, slugs: dict) -> str:
