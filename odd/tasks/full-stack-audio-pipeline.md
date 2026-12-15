@@ -2,7 +2,7 @@
 
 **Feature:** `full-stack-audio-pipeline`
 **Branches:** voice-forge `feat/indextts-host` (from published `master@9536ca4`) · channel-studio `feat/full-stack-audio` (from `feat/index-prototype`, local only)
-**Status:** in progress — point 1 delegated first
+**Status:** in progress — points 1–2 done, point 3 next
 **Route:** delegated direct, one writer per point (sequential; shared GPU + working trees)
 **Delivery strategy:** `ask-on-risk`
 **Receipt-driven development:** off (global)
@@ -43,18 +43,30 @@ clone `engines/index-tts/index-tts`, weights `voice-forge/models/IndexTTS-2.5/`)
 
 ## Point 2 — Music inside the episode (channel-studio)
 
-- [ ] **P2.1 Loop/extend tool** `channel-studio/tools/music_mix.py`: given a
-  generated ACE track + target duration + narration wav → loop/crossfade-extend
-  track to length, sidechain-duck under narration (ffmpeg), loudness-normalize
-  to the profile target, output final mix. Deterministic unit tests with
-  synthetic wavs (sine/noise via ffmpeg lavfi): duration exact, ducking gain
-  reduction measurable (music-only regions louder than under-voice regions),
-  no clipping (true-peak ceiling).
-- [ ] **P2.2 Assembler craft wiring**: `agents/assembler/SKILL.md` + `workers/music.md`
+- [x] **P2.1 Loop/extend tool** `channel-studio/tools/music_mix.py`: given a
+  generated ACE track + target duration + narration wav → loop-extend (hard
+  `-stream_loop` seam, no crossfade — documented limitation) to length,
+  sidechain-duck under narration (ffmpeg `sidechaincompress`; `--duck-db`
+  required positive depth, threshold derived from the narration's measured
+  gated loudness at `--duck-ratio` 10), loudness-normalize two-pass
+  measure-then-gain toward −18 LUFS under a −1.0 dBTP ceiling (ceiling wins
+  and is reported when gain would breach it), output final mix (stereo at the
+  narration sample rate; narration never time-stretched). Deterministic unit
+  tests with synthetic wavs (sine via ffmpeg lavfi): duration exact incl.
+  target longer than both inputs, ducking depth measurable at the music
+  frequency (Goertzel; ≥ duck−3 dB asserted, 12.65 dB measured at nominal 12),
+  no clipping (sample peak ≤ ceiling, incl. ceiling-binding case), loud
+  refusals write nothing.
+- [x] **P2.2 Assembler craft wiring**: `agents/assembler/SKILL.md` + `workers/music.md`
   describe: generate cue per scene via ACE-Step socket (ace-step-mcp or CLI),
   run music_mix, place result; music never re-stretched by tempo, narration
-  timings authoritative. Profile audio gains/ducking fields honored if present.
-  Check: channel suite green incl. new tests; craft text asserts single ducking owner.
+  timings authoritative. Profile audio gains/ducking fields honored if present
+  (attack/release pass through as `--duck-attack-ms`/`--duck-release-ms`; the
+  profile declares no depth/music-gain field, so `--duck-db` is stated per call
+  and the absolute threshold is re-derived per narration — documented in
+  `workers/music.md`; cue destination `outputs/music/<scene>.wav` in-project).
+  Check: channel suite green incl. new tests (191 OK); craft text asserts
+  single ducking owner; no mechanism named under `agents/` (sockets law).
 
 ## Point 3 — Emotion policy per channel (channel-studio)
 
@@ -101,7 +113,21 @@ clone `engines/index-tts/index-tts`, weights `voice-forge/models/IndexTTS-2.5/`)
   off. Residual risks kept: low-VRAM 200 ms segment joins on lines
   >40 chars; uniform-stretch `duration_factor`; α=1.0 extremes untested
   through the wired host.
-- Points 2–4 pending.
+- **Point 2 (done 2026-12-14, channel-studio `3fa6d49` + `8227d83`, local only):**
+  `python3 -m unittest discover -s tests` → **191 OK** (179 + 12 new in
+  `tests/test_music_mix.py`). Real-input smoke (read-only inputs, output to
+  `/tmp`, nothing committed): narration
+  `tests/e2e/index-tts-prototype/evidence/index-l1-d1.wav` (14.37 s, 22050 Hz
+  mono) + music `/mnt/1TB/IA/ACE-Step-1.5/outputs/background-tests/suspenso-v1.wav`
+  (60 s, 48 kHz), `--duck-db 12 --duck-attack-ms 15 --duck-release-ms 600` →
+  threshold derived 0.022874 from narration reference −19.48 LUFS, applied
+  +1.74 dB; output 14.37 s stereo 22050 Hz, **−18.00 LUFS**, true peak −3.65
+  dBTP, sample peak −4.0 dB (volumedetect max), mean −20.1 dB. Residual risks
+  kept: loop seam is a hard cut (audibility on programme material unmeasured —
+  generate cues ≥ span or joining ends); profile gain/depth wiring is
+  craft-level (no depth/music-gain fields exist in schema or profile today);
+  achieved duck depth tracks speech dynamics around the measured reference.
+- Points 3–4 pending.
 
 ## Commits
 
@@ -110,7 +136,10 @@ clone `engines/index-tts/index-tts`, weights `voice-forge/models/IndexTTS-2.5/`)
   `69810dd feat(indextts): wire IndexTTS-2.5 HTTP host, adapter and selection` ·
   `7244d46 feat(indextts): report available in doctor on smoke evidence`.
 - channel-studio: local only (this doc update on `feat/full-stack-audio`;
-  remote branch verified absent).
+  remote branch verified absent):
+  `3fa6d49 feat(music): add music_mix loop/duck/loudnorm tool with synthetic tests` ·
+  `8227d83 docs(music): wire the music bed into assembler craft and worker contract` ·
+  this Point 2 evidence update.
 
 ## Next step
 
