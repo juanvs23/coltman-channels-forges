@@ -86,6 +86,16 @@ marker names the shortcut; the resolution is a step here, not a wish.
 - [ ] **The narrator per posture.** Measured: the current throat serves
   witness-of-the-scene and carrier-of-the-rumour; the reader-of-the-file needs
   another throat and it is cloned with a measured reason, not on faith.
+- [ ] **Explainer-video transfers (queued 2026-12-15).** From
+  `doorlessai/explainer-video` (MIT; review in session): (1) readcheck-style
+  visual QA gate for the HyperFrames builder (text bounds/collision/frozen
+  frame at scene midpoints from fragment timings); (2) procedural Foley bank
+  + loudnorm final pass inside `music_mix.py` (summed after ducking, cues
+  from writer visual intents); (3) anti-slideshow intent discipline
+  (`visual_brief` object→action→place→idea sentence + `camera_motive` +
+  type budget per beat in `craft/scenes.md`); (4) SRT sidecar export from
+  authoritative fragment timings. Clean-room only; sequenced after the
+  Báthory prologue short test closes (same builder files).
 
 - [x] **Role to voice** (2026-12-07): `tools/guion.py` writes the voice socket's
   guion from the segmenter's lines; `workers/voice-slugs.yaml` is the adapter
