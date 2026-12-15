@@ -1,0 +1,234 @@
+episode: pasado-oscuro/bathory-short-test
+lines:
+- n: 1
+  orig_line: 1
+  scene: hook
+  text: 'Escuchen el número más grande de este caso: seiscientas cincuenta. Aparece escrito en mil seiscientos diez, pero nadie pudo mostrar el papel que lo sostiene.'
+- n: 2
+  orig_line: 2
+  scene: hook
+  text: 'Y hay otro dato, frío y callado: hasta ese año no consta una sola queja presentada ante ninguna autoridad. El expediente nace por orden, no por una denuncia.'
+- n: 3
+  orig_line: 3
+  scene: hook
+  text: Ese número solo se entiende dentro de una casa. Una casa grande, en una frontera en guerra, donde mandar sobre otros era lo normal.
+- n: 4
+  orig_line: 4
+  scene: hook
+  text: En esa casa, la señora decide quién trabaja, quién come y quién duerme dónde. Y quien sirve no tiene, en la práctica, a quién quejarse.
+- n: 5
+  orig_line: 5
+  scene: hook
+  text: La fila de gente esperando para declarar ya estaba en la puerta, con el frío entrando por debajo de la ropa. El notario calentaba la tinta entre las manos.
+- n: 6
+  orig_line: 6
+  scene: hook
+  text: El banco, la mesa y la vela de sebo se repetían en cada pueblo. Y en cada pueblo la hoja crecía con lo que la gente había oído.
+- n: 7
+  orig_line: 7
+  scene: hook
+  text: 'Detrás de esas voces había un nombre que no estaba en ninguna sala: Elisabeth Báthory. Su nombre llenaba papeles mientras ella seguía lejos, encerrada en su castillo.'
+- n: 8
+  orig_line: 8
+  scene: hook
+  text: El hombre del sombrero esperaba de pie, sin que nadie le dijera que se sentara. Y el frío le entraba por la puerta abierta, igual que a todos los demás.
+- n: 9
+  orig_line: 9
+  scene: hook
+  text: Detrás de él, la fila llegaba hasta el umbral y nadie la apuraba. Declarar, allí, era otro trabajo del invierno, como cargar leña o abrir caminos.
+- n: 10
+  orig_line: 10
+  scene: hook
+  text: ¿De dónde salió entonces seiscientas cincuenta, si ningún registro apareció sobre la mesa? La respuesta empieza antes, en una casa donde obedecer era la ley diaria.
+- n: 11
+  orig_line: 12
+  scene: context
+  text: 'Una guerra larga, de mil quinientos noventa y tres a mil seiscientos seis, llenó los caminos de soldados y de miedo. Y dejó a los pueblos pagando dos veces: en hombres y en comida.'
+- n: 12
+  orig_line: 14
+  scene: context
+  text: Cada mañana alguien encendía el fuego antes de que amaneciera. Alguien traía el agua, amasaba el pan y preparaba la ropa para el día.
+- n: 13
+  orig_line: 15
+  scene: context
+  text: Los que servían venían, en su mayoría, de familias campesinas de los alrededores. Cosían, cargaban agua, cuidaban animales y servían la mesa.
+- n: 14
+  orig_line: 16
+  scene: context
+  text: Y trabajar para la casa grande podía parecer una suerte. Había comida segura, un techo y protección en años en que afuera no sobraba nada.
+- n: 15
+  orig_line: 17
+  scene: context
+  text: Pero esa protección tenía un precio claro. Quien servía debía obediencia, trabajo y silencio cuando la casa lo pedía.
+- n: 16
+  orig_line: 39
+  scene: context
+  text: Cuando él estaba fuera, ella administraba la casa y las propiedades. Firmaba papeles, ordenaba trabajos y cuidaba que el dinero entrara y saliera.
+- n: 17
+  orig_line: 40
+  scene: context
+  text: Entre sus propiedades estaba el castillo de Čachtice, con sus pueblos alrededor. Desde allí se mandaba sobre campesinos, sirvientes y rentas.
+- n: 18
+  orig_line: 41
+  scene: context
+  text: En enero de mil seiscientos cuatro, Ferenc Nádasdy murió. Ella tenía cuarenta y tres años, hijos todavía pequeños y una casa enorme por gobernar.
+- n: 19
+  orig_line: 42
+  scene: context
+  text: El heredero, su hijo Pál, era un niño. Así que la viuda siguió llevando los negocios de la familia, como ya los llevaba con su marido vivo.
+- n: 20
+  orig_line: 43
+  scene: context
+  text: Pero ni siquiera como madre mandaba en todo. La educación del heredero pasó a manos de un tutor, porque la ley ya no la dejaba decidir sola.
+- n: 21
+  orig_line: 56
+  scene: escalation
+  text: A esa casa llegaban muchachas, y no todas llegaban de la misma manera. Unas buscaban trabajo pagado, comida segura y un techo donde pasar el invierno.
+- n: 22
+  orig_line: 57
+  scene: escalation
+  text: Otras eran hijas de familias nobles menores, enviadas para aprender los modales de una gran casa. Sus padres esperaban que volvieran sabiendo servir y comportarse.
+- n: 23
+  orig_line: 58
+  scene: escalation
+  text: Según declararon testigos después, unas llegaban por promesas de trabajo y otras eran enviadas por sus familias. En ambos casos, una muchacha cruzaba la puerta de la casa.
+- n: 24
+  orig_line: 59
+  scene: escalation
+  text: Una familia que entrega a una hija entrega también su confianza. Espera noticias, visitas y, pasado un tiempo, el regreso de la muchacha sana y enseñada.
+- n: 25
+  orig_line: 60
+  scene: escalation
+  text: 'Imaginemos ese momento sin inventar nombres: un hatillo, una despedida breve y la puerta grande cerrándose. Adentro empezaba una vida que la familia ya no veía.'
+- n: 26
+  orig_line: 61
+  scene: escalation
+  text: Algunas de esas muchachas no volvieron a su casa. Y cuando una familia preguntaba, las respuestas que quedaron escritas son pocas, flojas y tardías.
+- n: 27
+  orig_line: 84
+  scene: context
+  text: Ya saben en qué mundo vivía esa casa, y qué costaba quejarse de ella. El número grande sigue sin papel que lo sostenga, y ahora viene la investigación.
+- n: 28
+  orig_line: 85
+  scene: context
+  text: En la primavera de mil seiscientos diez, el rey Matías ordenó investigar a Elisabeth Báthory. György Thurzó, el palatino, la segunda autoridad del reino, recibió el encargo.
+- n: 29
+  orig_line: 86
+  scene: context
+  text: Thurzó no salió a recorrer los pueblos. Mandó a dos notarios, Mózes Cziráky y András Keresztúry, para que tomaran las declaraciones en su nombre.
+- n: 30
+  orig_line: 87
+  scene: context
+  text: 'En cada pueblo montaban la misma escena: una mesa, un banco y una hoja grande donde escribir. La hoja, el papel de las declaraciones, se llenaba a mano.'
+- n: 31
+  orig_line: 88
+  scene: context
+  text: Para octubre de ese mismo año ya había cincuenta y dos declaraciones. Y con el tiempo, la cuenta llegó a casi trescientas.
+- n: 32
+  orig_line: 92
+  scene: context
+  text: Y delante de la primera hoja no hay ninguna denuncia anterior, ninguna. No consta una sola queja presentada ante una autoridad antes de mil seiscientos diez.
+- n: 33
+  orig_line: 93
+  scene: context
+  text: El expediente nace, entonces, de una orden de arriba hacia abajo. No nace de una madre, de un padre ni de una muchacha que hubiera podido quejarse.
+- n: 34
+  orig_line: 103
+  scene: escalation
+  text: El veintinueve de diciembre de mil seiscientos diez, Thurzó entró en el castillo de Čachtice. Venía con hombres armados y con familiares de la propia Elisabeth.
+- n: 35
+  orig_line: 104
+  scene: escalation
+  text: La señora fue puesta bajo arresto dentro de su propia casa. Ella dijo ser inocente, pero la puerta ya no se abría para que saliera a defenderse.
+- n: 36
+  orig_line: 105
+  scene: escalation
+  text: Un día antes, Thurzó la había enfrentado con las acusaciones en persona. Ella proclamó su inocencia, y la conversación no movió ninguna puerta.
+- n: 37
+  orig_line: 106
+  scene: escalation
+  text: Él traía consigo a los yernos de la propia condesa y a otros señores. La familia entera estaba mirando, y nadie allí estaba para defenderla en público.
+- n: 38
+  orig_line: 107
+  scene: escalation
+  text: 'La redada no fue un secreto: entró de día, con testigos armados y con papeles. Thurzó quería que quedara constancia de cada paso que se daba en la casa.'
+- n: 39
+  orig_line: 108
+  scene: escalation
+  text: Desde esa noche, ella quedó guardada en su castillo, sin poder salir ni recibir visitas libres. Sus papeles, sus llaves y sus criados pasaron a otras manos.
+- n: 40
+  orig_line: 109
+  scene: escalation
+  text: Los relatos de esa noche cuentan que aún había una muchacha viva en la casa, según esos relatos. Pudo hablar y dijo que la habían lastimado allí dentro.
+- n: 41
+  orig_line: 110
+  scene: escalation
+  text: 'Esos relatos también hablan de cuerpos sin vida encontrados en la casa. No hace falta adornar esa imagen: basta el hecho frío y la cuenta que después se peleó.'
+- n: 42
+  orig_line: 119
+  scene: escalation
+  text: De esas confesiones salieron números que no coinciden entre sí. Dorottya habló de treinta y seis muertes; János, de treinta y siete.
+- n: 43
+  orig_line: 120
+  scene: escalation
+  text: Otras voces llegaron a cincuenta, y la cuenta del expediente quedó entre treinta y seis y cincuenta y una. Entre treinta y seis y cincuenta y una muertes, como mucho.
+- n: 44
+  orig_line: 121
+  scene: escalation
+  text: 'Escuchen bien esa diferencia: treinta y seis no es cincuenta y una. Y una confesión arrancada bajo tortura no es una cuenta probada ante nadie.'
+- n: 45
+  orig_line: 122
+  scene: escalation
+  text: 'El expediente guardó los números sin poder decir cuál mandaba. Guardó también el modo en que salieron: de bocas de dentro de la casa, bajo presión.'
+- n: 46
+  orig_line: 131
+  scene: reveal
+  text: El juicio de los cuatro criados fue en Bytča, el dos y el siete de enero de mil seiscientos once. Dos días de frío, de tinta y de lectura en voz baja.
+- n: 47
+  orig_line: 132
+  scene: reveal
+  text: 'El tribunal cargó sobre el caso ochenta muertes. Ochenta: más que lo confesado, y sin que ninguna de esas ochenta declarara en la sala.'
+- n: 48
+  orig_line: 133
+  scene: reveal
+  text: Las confesiones habían llegado, como mucho, a cincuenta y una. Entre cincuenta y una y ochenta hay un hueco que el acta no explica.
+- n: 49
+  orig_line: 134
+  scene: reveal
+  text: Tres de los cuatro fueron ejecutados. Una, Katarína, quedó en prisión de por vida, porque contra ella pesaba menos la prueba.
+- n: 50
+  orig_line: 135
+  scene: reveal
+  text: La puerta al patio se abrió tres veces; la puerta de los presos, una. Y la sala se vació recogiendo el acta con su sello.
+- n: 51
+  orig_line: 136
+  scene: reveal
+  text: Elisabeth no compareció jamás ante ese tribunal. Su nombre estaba en el caso; su cuerpo no estuvo en la sala.
+- n: 52
+  orig_line: 188
+  scene: closure
+  text: Elisabeth Báthory murió en agosto de mil seiscientos catorce, encerrada en su castillo. Tenía cincuenta y cuatro años, y llevaba casi cuatro años sin salir de allí.
+- n: 53
+  orig_line: 189
+  scene: closure
+  text: 'Murió sin juicio, como había vivido aquel encierro: sin que nadie le leyera una sentencia a ella. Sus criados fueron juzgados; ella, nunca.'
+- n: 54
+  orig_line: 190
+  scene: closure
+  text: El archivo guarda sus declaraciones, sus números y sus silencios. Guarda ochenta en un acta, cincuenta y una como techo de las confesiones y seiscientas cincuenta sin su libro.
+- n: 55
+  orig_line: 191
+  scene: closure
+  text: Lo que no guarda el archivo es una lista con los nombres de las muchachas. La mayoría quedó sin nombre en los papeles, y esa ausencia también es parte del caso.
+- n: 56
+  orig_line: 192
+  scene: closure
+  text: La casa explica el tamaño de su mando y lo fácil que era callar dentro de ella. No borra a las muchachas, y el expediente no la absuelve ni la condena por completo.
+- n: 57
+  orig_line: 202
+  scene: closure
+  text: La silla que estaba junto a la mesa, aquella mañana, seguía vacía. Y sigue vacía cada vez que alguien repite la cifra mayor como si el libro hubiera existido.
+- n: 58
+  orig_line: 203
+  scene: cta
+  text: 'Si esta historia les interesó, suscríbanse: el expediente de Elisabeth Báthory tiene más páginas, y las seguiremos contando por aquí.'
