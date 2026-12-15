@@ -368,3 +368,57 @@ kitchen test) are unchanged —platform plainness governs vocabulary and
 expectation within them. Proven on the pasado-oscuro rewrite
 (`segmented-v3.yaml`, verdict **PENDING OPERATOR**, target > v2); the
 inmaterium episode is not rewritten until the operator scores v3.
+
+## 11. Joins, segmentation and music per moment (2026-12-15, `music-voice-fixes-v4`)
+
+The operator liked v3 (time, images, rhythm well) and named two defects:
+the music did not fit the moments, and the voice sometimes sounded cut,
+leaving incomplete phrases. Diagnosed before fixing
+(`tests/e2e/full-episode-pasado-oscuro/diagnose_v4.py`, same-line
+before/after gate):
+
+- **The cuts were upstream low-VRAM segmentation, not the trimmer and
+  not a take.** On cards with <10 GB VRAM the IndexTTS host's engine
+  splits every line >40 chars at punctuation into ≤40-char chunks,
+  renders each independently, and joins them with an inserted 200 ms
+  silence. Measured on the v3 takes: 21 predicted joins, 18 unmerged
+  exact-200 ms inserted silences, and 33.0 s of interior near-silence
+  gaps (chunk tail pad +200 ms + next head) — mid-sentence commas
+  landing as 0.4–1.9 s holes with a prosody reset read as "cut
+  phrases". Waveform steps at the joins were ~0 (segments decay before
+  the insert), so there was nothing to crossfade; the fix had to remove
+  the segmentation. The voice-forge trimmer was exonerated (head onsets
+  23–30 ms match its 30 ms margin + 10 ms fade; no loud-clipped ends)
+  and fragment joins were covered by the authored pauses.
+- **Fix at the owner (voice-forge host):** full-line inference of the
+  longest episode line (146 chars) peaked at 6982 MiB sampled total on
+  this 8 GB card, so `engines/index_tts_host.py` now renders lines up
+  to `FULL_LINE_MAX_CHARS` (240) in one inference — `low_vram` is
+  cleared for the call and restored after; longer texts keep upstream
+  segmentation, and `/health` reports `full_line_max_chars` so the
+  behaviour stays observable. Re-rendered same-line results (v4):
+  exact-200 runs 18→**0**, join-signature runs 32→**0**, interior
+  near-silence gaps 39 (33.0 s)→21 (13.8 s, the model's own sentence
+  pauses), speech 129.6→94.5 s, ASR coverage mean .979→.980 with every
+  line tail intact; the previously strained L7 take also normalised
+  (79.8→128.4 wpm). Standing rule for episode work: never render
+  narration lines through the low-VRAM chunk path when the line fits
+  the full-line budget — if a future line exceeds it, segmentation is
+  a known defect to flag, not a silent default.
+- **Music per moment, never per type cache.** V3 reused one cached cue
+  per music *type* across different scene groups; v4 generates a fresh
+  ACE cue **per scene group** (consecutive lines sharing a writer
+  `music.type`), captioned from that group's scene content + writer
+  mood via the `workers/music.md` translation table, at a duration
+  covering the group span (ceil + 2 s, so no in-group loop seam), with
+  a stable recorded seed per group. Cues are loudness-matched to a
+  common integrated target (constant gain; −1 dBTP limiter guard)
+  **before** ducking, so no group sits relatively louder under the
+  voice merely because its cue happened to be mastered hotter.
+  Group mixes are joined with 1 s `acrossfade` crossfades (each group
+  rendered one crossfade long into the next span over the same
+  narration, so the total still equals the narration exactly) —
+  the episode pattern's old hard concat is retired
+  (`mix_groups.py --crossfade-ms`, default 1000; 0 reproduces it).
+  The type cache stays available for minis, but a full episode's cues
+  are generated per moment and saved with the episode evidence.

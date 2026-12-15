@@ -2,6 +2,44 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-15 · music per moment + voice cuts diagnosed at the owner (music-voice-fixes-v4)
+
+Operator verdict on v3 (liked; time/images/rhythm well): (1) the music
+did not fit the moments — cues were cache-reused by type across scene
+groups with hard-concat seams; (2) the voice sometimes sounded cut,
+leaving incomplete phrases. **Diagnosis first** (`diagnose_v4.py` on
+the actual v3 takes): the cuts were upstream IndexTTS low-VRAM
+segmentation — every line >40 chars split at punctuation into
+≤40-char chunks, each rendered independently with its prosody reset,
+joined by an inserted 200 ms silence. Measured: 21 predicted joins,
+18 unmerged exact-200 ms inserts, 33.0 s of interior near-silence
+(chunk tail + 200 ms + next head; mid-sentence commas as 0.4–1.9 s
+holes). No clicks (join steps ~0.0001 vs 0.17–0.26 within-speech
+baseline — segments decay first, so there was nothing to crossfade);
+the voice-forge trimmer (onsets 23–30 ms = its 30 ms margin + fade)
+and fragment joins (authored pauses) were exonerated with numbers.
+**Fix at the owner** (voice-forge, ff-merged + pushed `ae5497b`):
+full-line inference measured at 6982 MiB sampled peak on this 8 GB
+card, so the host now renders lines ≤240 chars in one inference
+(`low_vram` cleared per call, restored after; `/health` reports
+`full_line_max_chars`; longer texts keep segmentation). Same-line
+gate on re-render: exact-200 runs 18→0, join-signature runs 32→0,
+interior near-silence 33.0 s→13.8 s (sentence pauses only), speech
+129.6→94.5 s, coverage .979→.980, tails intact; voice-forge suite
+461 passed (2 new host tests). **Music per moment**: four fresh ACE
+cues, one per scene group, captioned from scene content + mood
+(workers/music.md table), duration = group span (ceil+2 s, no
+in-group loop), constant-gain loudness-matched to −18 LUFS before
+ducking (−18.0…−18.6 after the −1 dBTP guard), joined with 1 s
+acrossfade seams (groups rendered one crossfade long; total still
+equals narration exactly — the pattern's hard concat is retired,
+`mix_groups.py --crossfade-ms` default 1000). Episode v4 renders at
+101.259 s narration / 101.267 s video, mix −18.53 LUFS / −1.0 dBTP,
+seam max-step down at every seam (97.3→32.0, 14.7→9.7, 41.5→32.9 dB).
+Norm landed in `docs/locutor-norms.md` §11 (full-line budget rule +
+cue-per-moment rule). Verdict remains the operator's — **PENDING
+OPERATOR**. Channel-local branch, no push.
+
 ## 2026-12-15 · plain platform register v3: the shared prose contract learns common words (prose-register-v3)
 
 The operator scored v2 **improved without doubt** and named the remaining
