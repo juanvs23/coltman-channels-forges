@@ -136,4 +136,10 @@ so the overview reads 1610-at-start → 1611 → 1614 rather than an even
 reading on the long hook before its 20 s burst ends); music seams are
 1 s acrossfades between groups whose cues were matched in earlier passes;
 opening-music intrigue and overlay transience at full size remain the
-**operator's ear/eyes — verdict PENDING OPERATOR**.
+**operator's ear/eyes — verdict PENDING OPERATOR** at encode time.
+**Operator verdict 2026-12-15 on the short test: v5 improves; background
+music still too soft — must be more intense. Prologue direction: it must
+speak of the legends and show the vampiresa — the story woven about her —
+then dismantle it fragment by fragment, ending on the open question:
+was she or was she not a villain; did she bathe in blood or not.
+Follow-up: `feat/myth-first-v6`.**
