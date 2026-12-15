@@ -83,7 +83,12 @@ running; builder file hash stable). State at the stop:
   disk; groups 0–2 remixed and `evidence/v5/mezcla-v5.wav` assembled with
   1 s acrossfade seams (narration reused read-only). Evidence under
   `evidence/v5/` (gitignored wavs; scripts `gen_cues_v5.py` / `mix_v5.py`
-  committed). Still-review contact sheets under `evidence/v5/still-review/`.
+  committed). Still-review contact sheets under `evidence/v5/still-review/`. The in-flight
+  image script (`gen_images_v5.sh`, committed in the addendum) was allowed
+  to finish as the single running command after the stop: 5 era offenders
+  regenerated (01, 05, 09, 10, 11) into `evidence/v5/images/` —visually
+  verified era-correct— and the 7 kept stills copied alongside. No render
+  or ACE stage was launched after the stop.
 - **Partial.** `evidence/v5/composition/` was built by an earlier iteration
   of the builder; the settled builder was smoke-run only to a temp dir, so
   the on-disk v5 composition does not include the final edits. A
