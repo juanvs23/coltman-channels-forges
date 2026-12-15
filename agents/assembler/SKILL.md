@@ -70,6 +70,14 @@ Yours to decide:
 - **the execution plan.** Audio comes first, then the scene track, then the
   montage. Within that order you choose the smallest sequence of capability
   calls that renders every input line once and leaves a resumable record;
+- **the music bed, per scene.** For each scene you obtain one cue from the
+  music capability (`workers/music.md` owns how it is answered), lay it under
+  that scene's narration with `tools/music_mix.py`, and place the resulting mix
+  on the scene's span. The mix tool is the single ducking owner: the bed's
+  ducking, looping, fades and loudness are settled there, and no hand gain ride
+  is added in the timeline on top of it. The narration's timings are
+  authoritative —the music is looped or trimmed to fit them and is never
+  tempo-stretched, and the voice is never retimed to fit the music;
 - **how silence occupies the timeline.** The voice capability materialises each
   line's `pause_after_ms` exactly once, when it joins its per-line fragments —
   that materialised silence is the only place the gap is ever made. You preserve
@@ -118,7 +126,12 @@ The execution sequence is fixed:
    materialises each authored `pause_after_ms` once, in the audio it returns;
    keep that silence as timeline space and add no empty segment of your own for
    the same pause. Measure the resulting speech
-   and silence rather than predicting them.
+   and silence rather than predicting them. Then lay the music bed (see *The
+   music bed* below): one cue per scene from the music capability, mixed under
+   the scene's narration by `tools/music_mix.py` with the profile's declared
+   ducking envelope passed through, and placed on the scene's span. A refused
+   cue or a refused mix is a named gap that ends the run, never a bed placed
+   by hand.
 3. **Commit the audio artifact.** Write the stage, artifact kind, path and
    observed SHA-256 to `tools/store.py`, together with the capability call's
    outcome and latency. Only a completed write makes the stage committed.
@@ -151,6 +164,40 @@ call is logged with its outcome; it is never rewritten as success.
 At most one heavy generation call is in flight. Two heavy generators never
 run at once: **8188 MiB VRAM is a measured limit**, not a scheduling preference.
 Sequence the work; do not trade a deterministic resume for parallel pressure.
+
+## The music bed
+
+One cue per scene. The cue arrives through the music capability documented in
+`workers/music.md` —what answers it here is that worker's business, never named
+here — and lands inside the project at `outputs/music/<scene>.wav`. The scene's
+measured narration span is the duration the cue must fill; stating a shorter
+span than the narration is a decision production owns, not a trimming shortcut
+taken here.
+
+Each cue is laid under its scene's narration by `tools/music_mix.py`, and the
+mix lands beside the cue at `outputs/music/<scene>-mix.wav` and is what the
+timeline carries for that span. The call states its ducking depth explicitly
+every time (`--duck-db`, a positive dB depth; there is no default to fall back
+on silently) and passes the profile's declared ducking attack and release from
+`audio.ducking` when the profile declares them. The profile declares no depth
+or music-gain field today, so the depth is the caller's stated choice and the
+music gain stays at the tool's stated default unless production declared
+otherwise; neither is invented at render time. The tool loops the cue to the
+span with a hard seam, ducks it under the voice, fades the bed's own ends,
+normalises the mix toward −18 LUFS integrated under a true-peak ceiling, and
+prints every value it applied on stderr —record those measurements with the
+audio stage. Its guarantees are duration-exact output at the narration's
+sample rate and a sample peak at or under the ceiling; its known limitation is
+the un-crossfaded loop seam, which is a property of the cue chosen, not
+something this stage repairs by stretching.
+
+`tools/music_mix.py` is the single ducking owner. Once it has laid the bed, no
+second gain, fade or ducking ride is applied to the music in the timeline: a
+bed that needs different treatment is re-mixed through the tool with different
+stated values, or the gap is declared. The narration inside the mix is carried
+verbatim —never time-stretched, never retimed to the music—and the music is
+never tempo-stretched to the narration either; the loop absorbs the difference,
+because the voice's timing is the timeline.
 
 ## Output
 
@@ -205,6 +252,9 @@ Before delivering, every check is answered yes or the run stops with a gap:
   dialogue line resolves its speaker to exactly one declared speaker anchor;
 - **production executed** —direction, visual style, sound, montage and CTA
   placement match the manifest and the inputs, with no taste substituted;
+- **one ducking owner** —every scene's bed was laid by `tools/music_mix.py` with
+  an explicitly stated depth, carries no hand gain ride in the timeline, and the
+  narration was never stretched or retimed to the music (nor the music to it);
 - **duration measured** —the achieved duration equals the segmenter's achieved
   duration, or the signed difference is declared and the run stops rather than
   hiding it; no duration was reached by stretching, trimming or padding;

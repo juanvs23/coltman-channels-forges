@@ -22,6 +22,59 @@ nobody has listened to (the moods are still `provisional`).
 The wrapper's defaults are for songs (Spanish vocals, −14 LUFS); a bed under
 narration wants instrumental, `lyrics` empty, and loudness left to the mixer.
 
+**In the project:** the cue a scene actually uses is copied into the episode
+project at `outputs/music/<scene>.wav`, so an episode's inputs live with the
+episode and not only in the library the wrapper wrote to. `<scene>` is the
+segmenter's scene name for that span. The mix laid from it lands beside it at
+`outputs/music/<scene>-mix.wav` and is the file the timeline carries.
+
+**The mix:** `tools/music_mix.py` (ffmpeg) is the single ducking owner. It
+takes `--music`, `--narration` and `--out` paths plus a stated
+`--duck-db` (positive dB depth) —required on every call, no default, and positive by
+convention (12 means 12 dB under the voice at the narration's measured active
+level, never −12). The narration is authoritative and is never time-stretched;
+the music adapts: it is looped with `-stream_loop` and trimmed to the target as
+a hard seam, sidechain-ducked by the narration, faded at the bed's own ends
+(0.5 s in / 1.0 s out by default), and summed with the voice. Loudness is a
+deterministic two-pass measure-then-gain: the mix is rendered to float, its
+integrated loudness and true peak measured, then a constant gain is applied
+toward −18 LUFS integrated (the voice-forge convention) under a −1.0 dBTP
+ceiling (`--target-lufs` / `--ceiling-db` restate them when a caller must). If
+the gain would breach the ceiling, the ceiling wins, the loudness undershoots,
+the tool says so on stderr, and a latency-compensated lookahead limiter at the
+same ceiling guards the render. Output is stereo WAV at the narration's sample
+rate (a 22050 Hz voice stays 22050 Hz; a mono voice is duplicated to stereo
+rather than the bed being collapsed). `--target-duration` defaults to the
+narration's duration; stating a shorter one trims the narration to it, stating
+a longer one pads silence after it while the loop carries on. `--music-gain-db`
+defaults to 0.0. The ducking threshold is derived from `--duck-db`, the ratio
+(`--duck-ratio`, default 10) and the narration's measured gated loudness, and
+the derivation is printed on stderr; `--duck-attack-ms` / `--duck-release-ms`
+(default 20 / 250) take a profile's declared `audio.ducking` envelope —e.g.
+pasado-oscuro declares attack 15 / release 600. The profile's absolute
+threshold/ratio are not CLI values: an absolute threshold only means something
+at one narration level, so the depth intent is carried by `--duck-db` and the
+threshold is re-derived per narration. The profile declares no duck depth or
+music-gain field today; the depth is stated per call by the caller.
+
+**Measured guarantees** (`tests/test_music_mix.py`, synthetic lavfi tones):
+output duration equals the target within 0.05 s, including targets longer than
+both inputs; ducking depth at the music's frequency is at least `--duck-db`
+− 3 dB under active voice versus music-only regions (12.65 dB measured for a
+nominal 12); sample peak stays at or under the ceiling, including when the
+ceiling binds against the loudness target; missing files, a missing or signed
+`--duck-db`, an above-zero ceiling and an output path that would overwrite an
+input all refuse nonzero with the reason on stderr and write nothing.
+
+**Limitations, honestly:** the loop join is a hard cut —no crossfade is
+attempted, so a cue whose end does not meet its head will click or jump at each
+join, and generating a cue at least as long as the span avoids the seam
+entirely. The stated depth holds at the narration's measured active level;
+within real speech the instantaneous reduction follows the voice's dynamics
+around it. When the ceiling binds, the mix is quieter than −18 LUFS by design
+and the shortfall is reported, not hidden. Louder-than-target mixes are turned
+down by the same constant gain; nothing is compressed to reach loudness.
+
 **Auth:** none locally — the API listens on port 8001 on this machine; a bearer
 key is optional (`ACESTEP_API_KEY`). The wrapper is **not registered** in any
 harness yet; registering it is the operator's step.
