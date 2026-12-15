@@ -252,7 +252,7 @@ creative intent* and referenced by every regime writer (`screenwriter`,
 ```yaml
 emotion: {emotion: <closed-eight axis>, intensity: <0..1>}
 music:   {type: <cue-type>, mood: <short phrase>}
-visual:  {shot: <one-line shot description>}
+visual:  {shot: <one-line shot description>, banner?: {title, date, key_point}, ticker?: [{date, text}]}
 ```
 
 Writers write **intent only** —no ACE/music prompts, no image prompts, no dB,
@@ -263,16 +263,18 @@ an absent field.
 
 - **Bounds stay with the channel.** `narrator.emotion_policy` is now guardrail +
   omission default, not an assignment table: where a scene entry is declared
-  (`pasado-oscuro`: `escalation` angry ≤ 0.5, `reveal` sad ≤ 0.3, `closure` sad
-  ≤ 0.3), its axis is the allowed axis and its intensity the ceiling for that
-  scene; intensities above 0.6 remain the excluded alpha-extreme class. The
-  segmenter validates authored intent against those bounds and
-  **flags/refuses out-of-policy intent back to the writer by name** —never
+  (`pasado-oscuro`: `escalation` angry ≤ 0.4, `reveal` sad ≤ 0.3, `closure` sad
+  ≤ 0.3 —cap lowered by the 2026-12-15 operator verdict below; §8's table
+  row for escalation is superseded), its axis is the allowed axis and its
+  intensity the ceiling for that scene; intensities above 0.6 remain the
+  excluded alpha-extreme class. The segmenter validates authored intent
+  against those bounds **and** the consecutive-line ramp (next subsection)
+  and **flags/refuses out-of-policy intent back to the writer by name** —never
   clamping or substituting. Policy defaults (scene entry, else `base`, else
   neutral `null`) apply only when the writer omitted `emotion`. Dialogue lines
   carry no narration `music`/`visual` intent.
 - **`tools/guion.py` forwards verbatim.** Optional per-line `music: {type, mood}`
-  and `visual: {shot}` join the deliberate output key set beside `emotion`;
+  and `visual: {shot, banner?, ticker?}` join the deliberate output key set beside `emotion`;
   shape is validated strictly (exact keys, non-empty strings) and malformed
   intent refuses the guion loudly, mirroring emotion. Absent ⇒ keys absent.
   Cue-type *meaning* stays downstream: `workers/music.md` owns the type →
@@ -289,3 +291,54 @@ an absent field.
   image socket (`workers/images.md` owns the shot → service-call translation),
   naming the brief's style so the style's **anchor travels and its prompt text
   stays in the catalog**. Absent visual intent = no still requested.
+
+### Emotion ramps and visual overlays (2026-12-15, `emotion-visual-v2`)
+
+The operator scored the first full pasado-oscuro episode **7/10 functional —
+emotions exaggerated and abrupt, visual level flat**. The responsible
+mechanism was not only the peak values: the writer's intent **stepped**
+between distant values on adjacent lines (neutral → angry 0.5 → angry 0.4 →
+angry 0.5 → sad 0.3), and the frame cut hard from still to still with nothing
+on it. The fixes, wired end to end:
+
+- **Emotion intent is an arc.** The writer specifies intensity per line as a
+  ramp into and out of peaks (`craft/scenes.md`); a step switch between
+  distant values on adjacent lines is refused. The mechanical bound is
+  `narrator.emotion_policy.max_step` (new optional schema field, 0..1,
+  enforced by `tools/validate.py`'s hand-checker like every other policy
+  field; segmenter default 0.25 when a profile declares none): consecutive
+  narration lines —effective intensity, omitted/null counting 0, dialogue
+  skipped— differ by at most `max_step`. **Axis-family switches pass through
+  neutral/low**: where the axis changes, at least one side must be ≤0.15
+  (a null side counts 0), so e.g. angry → sad descends through a low bridge
+  line and enters the new family low. The segmenter validates both checks
+  and flags violations back to the writer **by name** (line pair, axes,
+  intensities, bound) —it never clamps an intensity silently into compliance.
+  `pasado-oscuro`'s caps follow the verdict: escalation ceiling angry
+  0.5 → **0.4**, `max_step: 0.25` declared; reveal/closure sad ≤0.3 unchanged.
+  The §8 defaults table is superseded on the escalation row only.
+- **Visual intent grows banner/ticker.** `visual` now reads
+  `{shot, banner?: {title, date, key_point}, ticker?: [{date, text}]}`:
+  the banner is the scene's lower-third card (from the script's own dated
+  facts), the ticker items are dated episode facts for the top marquee.
+  Absence = no layer, never invented downstream. `tools/guion.py`
+  strict-validates the extended shape at every level (exact keys, non-empty
+  strings, ticker a non-empty list of exact `{date, text}` objects) and
+  forwards it verbatim, refusing malformed intent loudly like emotion.
+- **The composition gains layers.** The assembler's worked builder pattern
+  (`tests/e2e/full-episode-*/build_composition.py`; contract in
+  `agents/assembler/SKILL.md`, inputs in `workers/render.md`) now renders,
+  when intent declares them: ~0.6 s crossfades between stills, slow Ken
+  Burns zoom/pan per still, the HTML banner animated in/out on the scene's
+  fragments-manifest span (SVG date medallion), the top ticker translated
+  deterministically by timeline time (scene items, else the episode-level
+  collected ticker, else none), and inline SVG accents (corner marks,
+  timeline rule with a tick per scene boundary). Stills stay timed by
+  manifest spans, never guessed.
+- **Measured on the re-rendered episode** (same 11 texts; `measure_v2.py`,
+  librosa pyin, same method on v1 and v2 fragments): escalation F0 peak
+  ~144 Hz → ~103 Hz against a ~90 Hz neutral base; **max consecutive-line
+  |ΔF0| 53.76 Hz → 11.23 Hz**, mean 12.44 → 3.23 Hz; mix −17.98 LUFS /
+  −1.49 dBTP; wpm/coverage essentially unchanged. The ramp thresholds
+  (`max_step` 0.25, bridge ≤0.15) are craft defaults awaiting the operator's
+  ear —F0 is a proxy, and only listening scores "exaggerated/abrupt".

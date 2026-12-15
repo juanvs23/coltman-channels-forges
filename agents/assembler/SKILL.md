@@ -106,7 +106,8 @@ Yours to decide:
   segment for a pause that is already materialised in the audio;
 - **how the scene track meets each line.** You align the visual sheets to the
   segmenter's scene and line boundaries without changing either one;
-- **the stills, per visual intent.** For each writer `visual: {shot}` intent
+- **the stills, per visual intent.** For each writer `visual` intent (its
+  `shot` field)
   on the lines you request one still through the image capability
   (`workers/images.md` owns the shot → service-call translation), naming the
   brief's style so the style's anchor travels and its prompt text stays in

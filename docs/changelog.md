@@ -2,6 +2,39 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-15 · emotion ramps + visual layers v2: the operator's 7/10 verdict answered (emotion-visual-v2)
+
+The full-episode v1 verdict (functional 7/10; emotions exaggerated and
+abrupt; visual flat) is fixed as contract, not just as a re-render. **Emotion
+intent is now an arc**: the writer authors per-line intensities ramped into
+and out of peaks (`craft/scenes.md`), axis-family switches pass through a
+neutral/low bridge (≤0.15 on one side), and the segmenter validates
+consecutive narration-line delta ≤ `narrator.emotion_policy.max_step`
+(new optional schema field 0..1, hand-checker-enforced; default 0.25),
+flagging violations by name and never clamping. `pasado-oscuro`'s escalation
+ceiling drops angry 0.5 → 0.4 and declares `max_step: 0.25` with the verdict
+rationale in the profile; the guide aligns. **Visual intent grows**:
+`visual: {shot, banner?: {title, date, key_point}, ticker?: [{date, text}]}`,
+strict-validated and forwarded verbatim by `tools/guion.py` (exact keys,
+non-empty strings; absent stays absent). **Composition v2**: the shared
+episode builder pattern (both `full-episode-*` dirs;
+`agents/assembler` + `workers/render.md` own the contract) renders ~0.6 s
+crossfades, slow Ken Burns per still, the manifest-synced HTML banner with
+SVG date medallion, the top ticker (scene items else the episode-level
+collected ticker), and inline-SVG corner marks/timeline rule. Proven on the
+same 11 pasado lines (`segmented-v2.yaml`, texts identical): narration
+121.207 s on the wired IndexTTS path (GPU 323→5584→323 MiB), mix −17.98 LUFS
+/ −1.49 dBTP from cached v1 cues, 720p render 121.23 s (check 0 errors);
+same-method F0 (librosa pyin) max consecutive-line jump **53.76 Hz → 11.23 Hz**.
+Verdict remains the operator's — **PENDING OPERATOR**, target >7/10.
+Tests changed for the stated contract reasons (not weakened): the
+profile-shape escalation assertion follows the new 0.4 ceiling and adds
+`max_step` valid/out-of-range/unknown-key refusals; the oficios visual lock
+follows the extended `visual` shape and gains ramp/bridge and
+composition-layer locks; `test_guion.py` gains banner/ticker passthrough and
+a refusal matrix. Suite: 212 tests OK. Rationale: `docs/locutor-norms.md` §9
+(2026-12-15 subsection; §8's escalation row superseded).
+
 ## 2026-12-14 · video assembly and full episodes ×2 channels (intent chain T7–T8)
 
 The assembler is now a video assembler: stills per writer visual intent,
