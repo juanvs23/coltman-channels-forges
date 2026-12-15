@@ -84,7 +84,13 @@ banner, a kinetic statement, the SVG timeline, and animated stills.
 Final video: `evidence/episodio-completo.mp4` — **1,175,356,788 bytes,
 h264 1280×720 @30 fps + AAC 48 kHz stereo, duration 2259.2 s (37.65 min)**
 (sha256 `505330a0…04c09f`, see `evidence/render/hashes-render.txt`).
-Verdict on the render: **PENDING OPERATOR** (listen/watch and score).
+Verdict on the render: **PENDING OPERATOR** at encode time —
+**operator verdict 2026-12-15: narration fine; HTML segments are fine but
+must not stay on screen the whole time (show → be seen → disappear);
+music does not fit the moments — it calls to calm from the start when it
+should be intriguing, strong and somewhat medieval; file weight questioned
+(720p / 1.1 GB). Follow-up: `feat/chapter-v5-polish` (transient overlays,
+opening cues regenerated intriguing-medieval, upload encode CRF 21).**
 
 Honest duration note: the segmenter estimate was **30.55 min**
 (1,832.8 s); the delivered narration is **2259.2 s (37.65 min)** — the
