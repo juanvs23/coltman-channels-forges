@@ -288,7 +288,7 @@ def main() -> int:
                 f'<div class="take-dot"></div><div class="take-year">{esc(s["scene"])}</div>'
                 f'<div class="take-cap">{esc(cap)}</div></div>')
         clips.append(
-            f'      <div id="tltake" class="clip takeover" data-start="{tk0:.3f}" '
+            f'      <div id="tltake" class="clip takeover" style="opacity:0" data-start="{tk0:.3f}" '
             f'data-duration="{tk_len:.3f}" data-track-index="85">'
             f'<div class="take-stage">'
             f'<div class="take-kicker" id="tltake-kicker" style="opacity:0">{esc(first_banner["title"])}</div>'

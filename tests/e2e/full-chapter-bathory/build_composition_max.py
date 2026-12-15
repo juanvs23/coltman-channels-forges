@@ -323,7 +323,7 @@ def main() -> int:
     num0 = rs["start"] + NUM_TAKEOVER_OFFSET_S
     num1 = num0 + NUM_TAKEOVER_LEN_S
     clips.append(
-        f'      <div id="numtake" class="clip takeover" data-start="{num0:.3f}" '
+        f'      <div id="numtake" class="clip takeover" style="opacity:0" data-start="{num0:.3f}" '
         f'data-duration="{NUM_TAKEOVER_LEN_S:.3f}" data-track-index="85">'
         f'<div class="take-stage">'
         f'<div class="numtake-title" id="numtake-title" style="opacity:0">LA BRECHA DE LOS NÚMEROS</div>'
@@ -460,7 +460,7 @@ def main() -> int:
                 f'<div class="take-dot"></div><div class="take-year">{esc(year)}</div>'
                 f'<div class="take-cap">{esc(marker_caps.get(year, ""))}</div></div>')
         clips.append(
-            f'      <div id="tltake" class="clip takeover" data-start="{tk0:.3f}" '
+            f'      <div id="tltake" class="clip takeover" style="opacity:0" data-start="{tk0:.3f}" '
             f'data-duration="{TL_TAKEOVER_LEN_S:.3f}" data-track-index="85">'
             f'<div class="take-stage">'
             f'<div class="take-kicker" id="tltake-kicker" style="opacity:0">1610 → 1614</div>'

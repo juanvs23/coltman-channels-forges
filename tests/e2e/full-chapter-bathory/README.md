@@ -265,3 +265,138 @@ inside seven long groups; flux-klein stills are draft grade (one
 gibberish plaque noted); statement text is front-loaded per scene
 while marquee/banner/timeline/progress are permanent; HyperFrames
 render wall ~18 min at 720p workers=4 for a 37.7 min timeline.
+
+---
+
+## V5 POLISH ADDENDUM (2026-12-15, `chapter-v5-polish` T1–T4 + operator addendum)
+
+Operator verdict addressed: narration fine; HTML segments must show →
+be seen → disappear; opening music calm → intriguing/strong/medieval;
+file weight questioned. Addendum folded in: progress bar transient too,
+full-screen timeline/numbers takeovers, stills era/intensity pass.
+**Verdict: PENDING OPERATOR** (listen to the new opening cues, judge
+overlay transience + takeovers, check the regenerated stills).
+
+Deliverables: master `evidence/episodio-completo-v5-master.mp4`
+(**1,017,792,937 B**, 3.604 Mbps avg, sha256 `b27be70f…83aa5`) and
+upload encode `evidence/episodio-completo-v5.mp4` (**531,577,100 B**,
+1.882 Mbps avg, sha256 `47822d9e…e02f`; full hashes in
+`evidence/v5/hashes-v5.txt`). Both h264 1280×720 @30 fps + AAC,
+duration 2259.200 s vs narration 2259.178 s (±0.5 s ✓). Upload is
+**−47.8% vs the v5 master and −54.8% vs the v1 master** (1,175,356,788 B
+/ 4.162 Mbps). HyperFrames check **0 errors** (78 warnings: mostly
+`dead_stretch` on the now-deliberate still-only spans + nested-structure
+notes; the two initial `gsap_fullscreen_overlay_starts_visible` errors
+were fixed with inline `opacity:0` resting states and recheck passed).
+One HyperFrames render (18m03s, workers 4, default looks/CRF16) →
+ffmpeg transcode (libx264 slow, CRF 21, VBV maxrate 2500k / bufsize
+5000k, AAC 160k; 9m04s). The CLI does expose `--crf`/`--max-bitrate`,
+but the transcode path was chosen so exactly one composition render
+produces both the mezzanine master and the upload copy. PSNR spot
+(master vs upload, 10 s each): t=100 still/grain segment avg
+**40.03 dB** (per-frame mean 40.96, min 32.49); t=1455 numbers-takeover
+segment avg **56.22 dB** (mean 56.33) — text edges survive CRF 21.
+
+### T1 — Transient overlays (+ addendum: progress transient, takeovers)
+
+`build_composition_max.py` rewritten to the transient rule (also applied
+to the generalized v2 builder `full-episode-pasado-oscuro/
+build_composition.py`, synced to its inmaterium copy; contract in
+`workers/render.md` *Transient overlay rule* + assembler craft). Windows
+derived from scene spans (full table: `evidence/v5/overlay-audit.md`,
+64 rows; max dwell: banner 7.1 s, statement 5.9 s, ticker 20 s,
+timeline-labels 7.8 s, progress-bar 12 s, takeovers 20 s):
+
+- **banner**: in scene+0.5 s, gone +7.6 s (clip ends with the window);
+- **statement**: in +0.8 s, gone +6.7 s;
+- **marquee ticker bursts only**: opening 0–20 s; act transitions
+  (first scene of a new writer function) 16 s at scenes 2/4/5/6/7/9/12
+  (108.347 / 591.944 / 915.008 / 1125.589 / 1388.565 / 1586.620 /
+  2070.066); reveal 20 s at 1430.927. v1 reading speed preserved inside
+  bursts (90 s per copy-width);
+- **progress bars transient**: top bar opening 0–12 s, act transitions
+  +8 s, closure over the final CTA line (2250.359–2259.168); bottom
+  rule/fill share the labelled-timeline windows (intro + dated scenes
+  5–12, gone +8.1 s). **No element is always on** — between windows the
+  frame is still + narration only (proven by thumbnail t=60);
+- **takeover (a) timeline** 24–44 s: still crossfades out, centered
+  1610 → 1614 overview with markers at narration-time fractions
+  (1610 @0%, 1611 @61%, 1729 @85%, 1614 @92%) pop in as the rule draws,
+  still crossfades back;
+- **takeover (b) numbers** at reveal +20 s (1450.927–1470.927): still
+  yields to centered 36–51 / 80 / 650 count-up bars (textContent tweens,
+  mini-test verified seek-safe in `evidence/v5/minitest/`), still resumes;
+- crossfades/Ken Burns unchanged. Rule written into `workers/render.md`,
+  `agents/assembler/SKILL.md` and `docs/locutor-norms.md`.
+
+### T2 — Opening music intrigue (groups 0–2 regenerated)
+
+Opening groups identified from `segmented.yaml`: group 0 hook +
+groups 1–2 opening context (all v1 neutral-bed). Regenerated via ACE
+(pt backend, offload, checkpoints env; serial; VRAM 323 MiB before/after,
+peak allocated 5.80 GB in log) with medieval-intrigue captions —low
+strings drone, frame drums, hurdy-gurdy edge, ominous pulse, strong from
+the first second, no calm/resolve/soothing language (`gen_cues_v5.py`,
+seeds 7501–7503, D minor, 72/76/80 bpm, duration ceil(span)+2 capped 180).
+Loudness-matched to −18 LUFS pre-duck as v1 (`mix_v5.py`); later groups
+keep v1 cues/stems read-only. Fit verdict is the operator ear; measured
+energy (overall RMS, old → new): g0 −20.91 → −17.17 dB, g1 −19.31 →
+−14.95 dB, g2 −20.13 → −15.08 dB (first-5 s spot: g0 −20.35 → −19.93;
+g1/g2 intros stay quieter in the first 5 s then enter — recorded in
+`evidence/v5/cue-energy-check.txt`, no claim beyond the numbers).
+
+| Group | v1 cue (seed) | v1 LUFS pre | v5 cue (seed) | v5 LUFS pre → post (gain) | RMS pre → post |
+| --- | --- | --- | --- | --- | --- |
+| 0 hook | cue0-neutral-bed (7201) | −18.24 | cue0-medieval-intrigue (7501) | −15.72 → −18.00 (−2.28) | −17.17 → −19.45 |
+| 1 context | cue1-neutral-bed (7202) | −17.12 | cue1-medieval-intrigue (7502) | −14.90 → −18.00 (−3.10) | −14.95 → −18.05 |
+| 2 context | cue2-neutral-bed (7203) | −17.67 | cue2-medieval-intrigue (7503) | −14.09 → −18.00 (−3.91) | −15.08 → −18.99 |
+
+### T3 — Recompose + render (narration/stills reused except addendum stills)
+
+Narration reused read-only via the v1 per-group narration slices.
+Mix: only groups 0–2 re-mixed (`music_mix.py` --duck-db 12 attack 15
+release 600 over the new matched cues); groups 3–11 reuse their v1
+per-group stems read-only; 11 × 1 s acrossfade seams as v1 →
+`evidence/v5/mezcla-v5.wav` (2259.168 s, −18.05 LUFS integrated,
+TP −1.0 dBTP, sha256 `a0db07cd…636d1c`). Stills: v1 set except the five
+regenerated offenders (below), all with the v5 intensity grade.
+Composition v5 in `evidence/v5/composition/` (builder `--audit-out`
+→ `overlay-audit.json`).
+
+### Stills era/intensity pass (addendum 3; flux2-klein test model)
+
+Full review in `evidence/v5/still-review.md` (originals preserved in
+`evidence/v5/images-v1-originals/`). **Regenerated:** 01 (ILO.IA plaque,
+modern coats), 05 (modern suits/ties — take 2 after a rejected take 1
+with one tie figure), 09 (crowned noble = wrong subject), 10 (wall
+clock), 11 (photographic modern window — take 2 is true ink engraving;
+blank page cropped, tiny gibberish caption blurred to faded print).
+**Kept:** 02/03/04/06/08/12; 07 kept with its gibberish bottom caption
+strip cropped. All 12 v5 stills got the uniform intensity grade
+(contrast 1.12, brightness −0.06, saturation 0.92, darker curve,
+vignette) within limits (atmosphere/aftermath only, no gore/torture).
+Production-model redo remains a later operator step, as does any still
+the operator scores weak at watch size.
+
+### T4 — Verification thumbnails (from the UPLOAD encode, looked at each)
+
+In `evidence/v5/thumbnails/` (+ `v5-contact.png`):
+
+- **t004**: statement + banner + ticker + labelled timeline + progress
+  all present inside their windows;
+- **t010**: ticker burst + progress only — banner/statement/labels
+  provably gone after their exits;
+- **t036**: timeline takeover mid-draw (1610/1611 markers in);
+- **t060**: **pure still** — every layer gone, image + narration only;
+- **t1462**: numbers takeover, counts final (51/80/650), bars complete,
+  text legible at CRF 21;
+- **t1478**: still resumed, pure frame;
+- **t2074**: closure scene (banner + statement + ticker + labels);
+- **t2255**: end card only (banner/ticker/labels cleared).
+
+Residual risks: 180 s-capped opening cues (groups 1–2) still loop
+inside their groups via `music_mix` (seam is the cue's property, as v1);
+generic-builder takeover path is dry-run-verified only (the rendered
+instance is this chapter's); scene-11 portrait subject is a test-model
+ceiling item; bar/label legibility at CRF 21 is operator eye/ear at
+watch size (PSNR + thumbnails above are the measured proxy).

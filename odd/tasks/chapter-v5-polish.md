@@ -23,7 +23,7 @@ master stays as mezzanine evidence.
 
 ## Tasks
 
-- [ ] **T1 — Transient overlays (composition v5).** In the generalized builder
+- [x] **T1 — Transient overlays (composition v5).** In the generalized builder
   (`tests/e2e/full-chapter-bathory/evidence/render/composition` pattern +
   assembler contract in `workers/render.md`): banner shows ~6–8 s then
   animates out before scene end (never full-span dwell); statement text
@@ -36,14 +36,14 @@ master stays as mezzanine evidence.
   reveal span. Crossfades + Ken Burns unchanged. Rule written into
   `workers/render.md` + assembler craft: *every HTML text layer has an
   entrance, a readable dwell and an exit; nothing textual dwells a whole scene*.
-- [ ] **T2 — Opening music intrigue.** Regenerate ACE cues for the opening
+- [x] **T2 — Opening music intrigue.** Regenerate ACE cues for the opening
   groups (hook/context) with medieval-intrigue captions (low strings,
   frame drums/hurdy-gurdy edge, ominous drone — strong from second one;
   no calm/calm-resolve language); keep later groups' cues, re-match
   loudness pre-duck as before. Spot-check via loudness/energy stats per cue
   (report RMS/LUFS per cue; fit verdict is operator ear). Save cues under
   episode evidence `v5/cues/` (in-project destinations).
-- [ ] **T3 — Recompose + render v5 (reuse narration/stills).** Narration and
+- [x] **T3 — Recompose + render v5 (reuse narration/stills).** Narration and
   stills from v1 render reused read-only (no TTS/image regen). New mix only
   for regenerated groups (music_mix per group, 1 s=crossfade seams as v4).
   Composition v5 → HyperFrames check 0 errors → render master; then the
@@ -52,7 +52,7 @@ master stays as mezzanine evidence.
   VBV maxrate 2500k bufsize 5000k, AAC 160k → `evidence/episodio-completo-v5.mp4`.
   Report: master vs upload sizes, average bitrates, ffprobe both, PSNR-ish
   spot metric optional (ffmpeg psnr filter on 2 segments if cheap).
-- [ ] **T4 — Verify + close.** Thumbnails: banner mid-dwell, banner AFTER
+- [x] **T4 — Verify + close.** Thumbnails: banner mid-dwell, banner AFTER
   exit window (must be gone), ticker burst on/off moments, reveal bars.
   Overlay dwell audit from composition timings (list per layer start/end vs
   scene spans — max dwell per element class printed). Append v5 addendum to
@@ -107,10 +107,37 @@ running; builder file hash stable). State at the stop:
 
 ## Verification evidence
 
-- Pending.
+Resumed and completed 2026-12-15 on fresh operator go (the STOP snapshot
+above is the halted first attempt; this run supersedes its "Not done"
+items). Full record: `tests/e2e/full-chapter-bathory/README.md` V5 POLISH
+ADDENDUM; audit `evidence/v5/overlay-audit.md` (64 rows); hashes
+`evidence/v5/hashes-v5.txt`.
+
+- HyperFrames check: **0 errors** all sections (`evidence/v5/hyperframes-check-v5.log`).
+- Master: `evidence/episodio-completo-v5-master.mp4` 1,017,792,937 B,
+  2259.200 s, 3.604 Mbps avg, sha256
+  `b27be70f86e7dcc61f2f9a3de392e46a66ad83f9fa4f38a68c45a92ef1383aa5`
+  (one render, 18m03s). Upload: `evidence/episodio-completo-v5.mp4`
+  531,577,100 B, 1.882 Mbps avg, sha256
+  `47822d9e0b3f9605e0cb4645b744bb84156bfe001e702c8e08e4bf0213e4e02f`
+  (−54.8% vs v1 master). Duration vs narration 2259.178 s ✓. PSNR spot
+  40.03 dB (t=100) / 56.22 dB (t=1455 takeover).
+- Overlay dwell maxima: banner 7.1 s, statement 5.9 s, ticker 20 s,
+  timeline-labels 7.8 s, progress-bar 12 s, takeovers 20 s (timeline
+  24–44 s; numbers 1450.927–1470.927 s). No always-on element (t=60
+  thumbnail is pure still).
+- Opening cues groups 0–2 (seeds 7501–7503) matched −18 LUFS pre-duck;
+  final mix −18.05 LUFS (`evidence/v5/mezcla-v5.wav`).
+- Thumbnails `evidence/v5/thumbnails/` (upload encode, each viewed):
+  t004 layers on; t010 ticker only; t036 timeline takeover; t060 pure
+  still; t1462 numbers takeover; t1478 still resumed; t2074 closure;
+  t2255 end card.
+- Stills: regenerated 01/05/09/10/11 (rejected first takes for 05/11
+  kept as evidence), 07 caption cropped, uniform grade on all v5 stills
+  (`evidence/v5/still-review.md`).
 
 ## Next step
 
-Superseded: the deliverable is now the ~10-minute short test with the v5
-fixes applied (`tests/e2e/chapter-short-test/`, verdict PENDING OPERATOR).
-Resume the full-chapter v5 render only on a fresh operator go.
+Operator re-scores v5 (transience + takeovers, opening intrigue, weight,
+regenerated stills) — **PENDING OPERATOR**. The ~10-minute short test
+(`tests/e2e/chapter-short-test/`) remains a separate deliverable.

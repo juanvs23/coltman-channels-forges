@@ -2,6 +2,30 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-15 · Báthory chapter v5 polish: transient overlays, opening intrigue, takeovers, upload encode (chapter-v5-polish)
+
+Operator verdict on the v1 render (narration fine): HTML segments must
+show → be seen → disappear; opening music called to calm instead of
+intrigue; 720p weight questioned. V5: every HTML text layer transient
+(banner gone +7.6 s, statement +6.7 s, marquee bursts at opening/act
+transitions/reveal, labelled timeline at intro/dated scenes) and the
+progress bars transient too (no always-on element — still + narration
+only between windows, proven by thumbnail); full-screen takeovers (early
+1610→1614 timeline overview 24–44 s, reveal numbers count-up sequence
+1450.9–1470.9 s, stills crossfade out/in). Opening music groups 0–2
+regenerated medieval-intrigue via ACE (seeds 7501–7503, −18 LUFS
+pre-duck; RMS up 3.7–5.0 dB vs the v1 beds); later groups keep v1
+stems. Stills: five era offenders regenerated on the flux2-klein test
+model (01 plaque/coats, 05 suits, 09 wrong subject, 10 wall clock, 11
+photographic window — two rejected first takes recorded), one caption
+strip cropped, uniform chiaroscuro grade on all v5 stills. One
+HyperFrames render (master 1,017,792,937 B / 3.604 Mbps, check 0
+errors) + ffmpeg CRF 21 upload encode (531,577,100 B / 1.882 Mbps,
+−54.8% vs v1 master; PSNR spot 40.0 dB stills / 56.2 dB takeover text).
+Narration reused untouched; duration 2259.200 s vs 2259.178 s.
+Contract: `workers/render.md` transient rule + takeovers, assembler
+craft, locutor-norms note. **Verdict PENDING OPERATOR.**
+
 ## 2026-12-15 · Báthory complete chapter script: myth and reality at 30 min (bathory-chapter, script pass only)
 
 Operator `human_choice`: Elizabeth Báthory complete — her border-household
