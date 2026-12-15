@@ -1,0 +1,2698 @@
+episode: pasado-oscuro/full-chapter-bathory
+lines:
+- scene: hook
+  text: 'Escuchen el número más grande de este caso: seiscientas cincuenta. Aparece escrito en mil seiscientos diez, pero nadie pudo mostrar el papel que lo sostiene.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: &id001
+    type: neutral-bed
+    mood: la mesa de invierno, el número sin cuerpo
+  visual: &id002
+    shot: Mesa de notario en una casa de pueblo en invierno, hoja, pluma seca y fila de gente junto a la puerta
+    banner:
+      title: El número sin objeto
+      date: '1610'
+      key_point: seiscientas cincuenta aparece sin un registro producido
+    ticker:
+    - date: '1610'
+      text: seiscientas cincuenta sin registro producido
+    - date: '1610'
+      text: no consta una queja previa
+  claims:
+  - c-650
+  gap: null
+  cta: null
+- scene: hook
+  text: 'Y hay otro dato, frío y callado: hasta ese año no consta una sola queja presentada ante ninguna autoridad. El expediente nace por orden, no por una denuncia.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id001
+  visual: *id002
+  claims:
+  - c-queja
+  gap: gap-queja
+  cta: null
+- scene: hook
+  text: Ese número solo se entiende dentro de una casa. Una casa grande, en una frontera en guerra, donde mandar sobre otros era lo normal.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id001
+  visual: *id002
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: En esa casa, la señora decide quién trabaja, quién come y quién duerme dónde. Y quien sirve no tiene, en la práctica, a quién quejarse.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id001
+  visual: *id002
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: La fila de gente esperando para declarar ya estaba en la puerta, con el frío entrando por debajo de la ropa. El notario calentaba la tinta entre las manos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id001
+  visual: *id002
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: El banco, la mesa y la vela de sebo se repetían en cada pueblo. Y en cada pueblo la hoja crecía con lo que la gente había oído.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id001
+  visual: *id002
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: 'Detrás de esas voces había un nombre que no estaba en ninguna sala: Elisabeth Báthory. Su nombre llenaba papeles mientras ella seguía lejos, encerrada en su castillo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id001
+  visual: *id002
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: El hombre del sombrero esperaba de pie, sin que nadie le dijera que se sentara. Y el frío le entraba por la puerta abierta, igual que a todos los demás.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id001
+  visual: *id002
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: Detrás de él, la fila llegaba hasta el umbral y nadie la apuraba. Declarar, allí, era otro trabajo del invierno, como cargar leña o abrir caminos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id001
+  visual: *id002
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: ¿De dónde salió entonces seiscientas cincuenta, si ningún registro apareció sobre la mesa? La respuesta empieza antes, en una casa donde obedecer era la ley diaria.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id001
+  visual: *id002
+  claims:
+  - c-registro-vacio
+  gap: gap-registro
+  cta: null
+- scene: context
+  text: Hungría llevaba generaciones luchando contra el Imperio otomano en sus fronteras. Los castillos de la zona eran puestos militares, no solo casas grandes.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: &id003
+    type: neutral-bed
+    mood: la casa de la frontera, el trabajo antes del amanecer
+  visual: &id004
+    shot: Castillo de frontera en colina al amanecer, pueblo abajo, caminos de barro y humo de cocina
+    banner:
+      title: Una frontera en guerra
+      date: 1593–1606
+      key_point: castillos armados y caminos inseguros durante la guerra larga
+    ticker:
+    - date: 1593–1606
+      text: guerra larga contra los otomanos
+    - date: '1514'
+      text: los siervos quedan ligados al señor
+  claims:
+  - c-frontera
+  gap: null
+  cta: null
+- scene: context
+  text: 'Una guerra larga, de mil quinientos noventa y tres a mil seiscientos seis, llenó los caminos de soldados y de miedo. Y dejó a los pueblos pagando dos veces: en hombres y en comida.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims:
+  - c-frontera
+  gap: null
+  cta: null
+- scene: context
+  text: Dentro de un castillo vivía casi un pueblo entero. Estaban la cocina, los establos, los talleres y la iglesia, y todos dependían de la familia dueña.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Cada mañana alguien encendía el fuego antes de que amaneciera. Alguien traía el agua, amasaba el pan y preparaba la ropa para el día.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Los que servían venían, en su mayoría, de familias campesinas de los alrededores. Cosían, cargaban agua, cuidaban animales y servían la mesa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Y trabajar para la casa grande podía parecer una suerte. Había comida segura, un techo y protección en años en que afuera no sobraba nada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Pero esa protección tenía un precio claro. Quien servía debía obediencia, trabajo y silencio cuando la casa lo pedía.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Los siervos, los campesinos ligados a la tierra del señor, no eran libres de irse cuando querían. La ley los ataba a esa casa y a ese trabajo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims:
+  - c-siervos
+  gap: null
+  cta: null
+- scene: context
+  text: 'Si había un pleito, lo juzgaba el tribunal del propio señor. Es decir: la queja contra la casa la oía la casa misma.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims:
+  - c-siervos
+  gap: null
+  cta: null
+- scene: context
+  text: El señor, a cambio, debía defender a su gente. Tenía que protegerlos de los soldados, de los robos y de los enemigos de afuera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims:
+  - c-siervos
+  gap: null
+  cta: null
+- scene: context
+  text: Ese trato ordenaba la vida entera del campo. Arriba mandaba una familia, y abajo todos los demás trabajaban, callaban y esperaban.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Los castigos físicos dentro de las casas eran cosa habitual en esta época. Un sirviente castigado no era noticia: era parte del orden de la casa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims:
+  - c-disciplina
+  gap: null
+  cta: null
+- scene: context
+  text: La violencia de afuera también enseñaba su lección. Los hombres de la frontera vivían como soldados, y endurecían su trato dentro y fuera de los muros.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims:
+  - c-frontera
+  gap: null
+  cta: null
+- scene: context
+  text: Para una muchacha que servía, esa orden pesaba el doble. Su palabra valía poco junto a la palabra de un noble, y casi nada junto a la de su señora.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims:
+  - c-disciplina
+  gap: null
+  cta: null
+- scene: context
+  text: 'Comía después de la familia, dormía cerca del trabajo y descansaba cuando la casa descansaba. Su tiempo no era suyo: pertenecía a la casa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Así era el mundo donde Elisabeth Báthory tenía poder. Un mando grande, sin testigos de afuera, dentro de muros gruesos y caminos difíciles.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Los caminos entre aldeas eran barro en otoño y hielo en invierno. Viajar a asuntos de la casa podía llevar un día entero, ido y vuelto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims:
+  - c-frontera
+  gap: null
+  cta: null
+- scene: context
+  text: En el patio del castillo se oían martillos, fuelles y voces de trabajo desde temprano. Herreros, carpinteros y mozos de cuadra compartían el mismo frío de la mañana.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: La cocina mandaba en los horarios de medio pueblo. Cuando salía el pan, salían también los encargos, las noticias y los rumores del día.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Quien tenía un oficio en la casa tenía un lugar reconocido. La cocinera mandaba en su cocina, y el mozo de cuadra respondía por sus caballos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Pero ese lugar solo existía dentro de la casa. Fuera de los muros, un criado era un muchacho más de una aldea pobre, sin voz propia.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Los soldados volvían de la frontera, con historias y con heridas. Y los muchachos del castillo escuchaban esas historias como quien escucha su futuro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims:
+  - c-frontera
+  gap: null
+  cta: null
+- scene: context
+  text: En invierno el trabajo encogía el día y alargaba la noche. La casa se juntaba alrededor del fuego, y las órdenes bajaban con la misma voz de siempre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Nadie escribía cómo se dormía en un cuarto de servicio, ni qué se comía después de la familia. Esas cosas no merecían papel: eran la vida de todos los días.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id003
+  visual: *id004
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: context
+  text: Elisabeth nació en mil quinientos sesenta, en una familia noble muy poderosa de Hungría. Los Báthory mandaban en tierras grandes y en gente.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: &id005
+    type: neutral-bed
+    mood: una señora al frente de las haciendas
+  visual: &id006
+    shot: Castillo de Čachtice sobre la colina al atardecer, con el pueblo y los campos de la propiedad abajo
+    banner:
+      title: Elisabeth y su casa
+      date: '1575'
+      key_point: matrimonio con Ferenc Nádasdy; viuda desde 1604 al frente de las tierras
+    ticker:
+    - date: '1575'
+      text: matrimonio con Ferenc Nádasdy
+    - date: '1604'
+      text: muere su marido; ella queda al frente
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Recibió la educación que se daba a una señora de su rango. Sabía leer y escribir, y eso, en una casa de campo, era un poder raro y costoso.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims:
+  - c-cartas
+  gap: null
+  cta: null
+- scene: context
+  text: Todavía muy joven, la prometieron en matrimonio. En mil quinientos setenta y cinco se casó con el conde Ferenc Nádasdy.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims:
+  - c-matrimonio
+  gap: null
+  cta: null
+- scene: context
+  text: Su marido era un soldado famoso en las guerras contra los otomanos. Pasaba largas temporadas lejos, al frente de castillos y de hombres armados.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims:
+  - c-esposo
+  gap: null
+  cta: null
+- scene: context
+  text: Cuando él estaba fuera, ella administraba la casa y las propiedades. Firmaba papeles, ordenaba trabajos y cuidaba que el dinero entrara y saliera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims:
+  - c-esposo
+  gap: null
+  cta: null
+- scene: context
+  text: Entre sus propiedades estaba el castillo de Čachtice, con sus pueblos alrededor. Desde allí se mandaba sobre campesinos, sirvientes y rentas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: En enero de mil seiscientos cuatro, Ferenc Nádasdy murió. Ella tenía cuarenta y tres años, hijos todavía pequeños y una casa enorme por gobernar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims:
+  - c-esposo
+  gap: null
+  cta: null
+- scene: context
+  text: El heredero, su hijo Pál, era un niño. Así que la viuda siguió llevando los negocios de la familia, como ya los llevaba con su marido vivo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims:
+  - c-viuda
+  gap: null
+  cta: null
+- scene: context
+  text: Pero ni siquiera como madre mandaba en todo. La educación del heredero pasó a manos de un tutor, porque la ley ya no la dejaba decidir sola.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims:
+  - c-viuda
+  gap: null
+  cta: null
+- scene: context
+  text: Al morir su marido, él había dejado a su mujer y a sus herederos al cuidado de György Thurzó. Era el mismo hombre que años después mandaría investigarla.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims:
+  - c-thurzo-encargo
+  gap: null
+  cta: null
+- scene: context
+  text: Quedan cartas escritas de su mano, guardadas y traducidas después. Una señora que escribía así no era una figura ignorante de su propio mundo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims:
+  - c-cartas
+  gap: null
+  cta: null
+- scene: context
+  text: Con los años, el mundo se le fue cerrando alrededor. Viuda, con hijos lejos y pleitos por las tierras, mandaba cada vez más sola en una casa lejana.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: De niña creció entre parientes que mandaban en consejos y en ejércitos. Ver mandar era, para ella, una costumbre tan vieja como su propia casa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Casada muy joven, aprendió pronto a llevar cuentas y a firmar órdenes. Los papeles de la casa pasaban por sus manos, aunque su marido estuviera en campaña.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims:
+  - c-esposo
+  gap: null
+  cta: null
+- scene: context
+  text: Cuando las guerras tocaban sus tierras, la casa se llenaba de refugiados y de enfermos. Dar refugio y comida era también una forma de mandar sobre un territorio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Ella viajaba entre sus castillos y sus pueblos, con séquito y con papeles. Una testigo contó haberla acompañado en viajes durante meses, de casa en casa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims:
+  - c-cartas
+  gap: null
+  cta: null
+- scene: context
+  text: En esos viajes la veían como una gran señora en movimiento. Comitivas, llaves, caballos y recibimientos le recordaban, a cada paso, quién ordenaba allí.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Viuda ya, tuvo que defender tierras y rentas contra vecinos poderosos. Cada pleito la obligaba a defender también su nombre, con abogados y con cartas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: El castillo de Čachtice quedaba apartado, entre colinas y caminos malos. En invierno, estar allí era estar lejos de casi todo el mundo que importaba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Y mientras el mundo se alejaba, el mando quedaba entero en sus manos. Nadie de afuera miraba qué pasaba adentro de aquella casa apartada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Ese aislamiento, con todo, no la absuelve de nada. Solo muestra el tamaño del mando que tenía, y lo poco que la miraba nadie desde afuera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id005
+  visual: *id006
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: A esa casa llegaban muchachas, y no todas llegaban de la misma manera. Unas buscaban trabajo pagado, comida segura y un techo donde pasar el invierno.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.12
+  music: &id007
+    type: tension
+    mood: presión creciente, las muchachas y las casas
+  visual: &id008
+    shot: Muchacha campesina con un hatillo llegando al patio del castillo al amanecer, vista desde lejos
+    banner:
+      title: Las que llegaban a servir
+      date: antes de 1610
+      key_point: muchachas del campo y de familias nobles menores entraban en la casa
+    ticker:
+    - date: antes de 1610
+      text: llegaban por trabajo o por aprendizaje
+    - date: '1610'
+      text: una testigo no supo dar todos los nombres
+  claims:
+  - c-llegada
+  gap: null
+  cta: null
+- scene: escalation
+  text: Otras eran hijas de familias nobles menores, enviadas para aprender los modales de una gran casa. Sus padres esperaban que volvieran sabiendo servir y comportarse.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.13
+  music: *id007
+  visual: *id008
+  claims:
+  - c-llegada
+  gap: null
+  cta: null
+- scene: escalation
+  text: Según declararon testigos después, unas llegaban por promesas de trabajo y otras eran enviadas por sus familias. En ambos casos, una muchacha cruzaba la puerta de la casa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.15
+  music: *id007
+  visual: *id008
+  claims:
+  - c-llegada
+  gap: null
+  cta: null
+- scene: escalation
+  text: Una familia que entrega a una hija entrega también su confianza. Espera noticias, visitas y, pasado un tiempo, el regreso de la muchacha sana y enseñada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.16
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Imaginemos ese momento sin inventar nombres: un hatillo, una despedida breve y la puerta grande cerrándose. Adentro empezaba una vida que la familia ya no veía.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.18
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Algunas de esas muchachas no volvieron a su casa. Y cuando una familia preguntaba, las respuestas que quedaron escritas son pocas, flojas y tardías.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.19
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: escalation
+  text: No eran una cifra antes de ser muchachas. Eran hijas, hermanas y vecinas, con un oficio entre las manos y una casa esperándolas de vuelta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.21
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Una testigo de la casa dijo haber visto con sus propios ojos a muchachas maltratadas allí dentro. Dijo que las había visto, y aun así no supo dar todos sus nombres.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.22
+  music: *id007
+  visual: *id008
+  claims:
+  - c-nombres-olvidados
+  gap: gap-nombres
+  cta: null
+- scene: escalation
+  text: Contó que las muchachas venían de lugares distintos y se mezclaban sin que nadie guardara su lista. Venían de lejos, y sus nombres se perdían en el camino.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.24
+  music: *id007
+  visual: *id008
+  claims:
+  - c-nombres-olvidados
+  gap: gap-nombres
+  cta: null
+- scene: escalation
+  text: Con el tiempo, algunas familias de los alrededores empezaron a esconder a sus hijas. Esconderlas era una manera de decir, sin papeles, que algo olía mal en esa casa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.25
+  music: *id007
+  visual: *id008
+  claims:
+  - c-escondidas
+  gap: null
+  cta: null
+- scene: escalation
+  text: Imaginemos la primera mañana de una muchacha recién llegada, con frío y con vergüenza. Alguien le enseñaba dónde dormía, dónde comía y a quién debía obedecer primero.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.27
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Aprendía rápido, porque no aprender costaba caro. Barrer la sala grande, llevar agua, coser ropa ajena: el trabajo se aprendía mirando las manos de las otras.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.28
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Con el tiempo, las muchachas se hacían compañeras de tarea y de cuarto. Se contaban cosas bajito, se tapaban unas a otras y se repartían el pan de sobra.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Esas amistades llenaban los ratos entre tarea y tarea, junto al fuego de la cocina. Una casa grande se sostiene también con esas conversaciones bajitas de la noche.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.31
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Una muchacha podía llegar con un oficio ya aprendido de su madre. Cocinar, hilar, coser o curar vendajes valían más en la casa que en su propia aldea.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.33
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Otras llegaban sin oficio, solo con manos dispuestas y con miedo. Para ellas, la casa grande era a la vez una escuela y una puerta cerrada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.34
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Sus familias, al entregarlas, les pedían que aguantaran y que aprendieran. Aguantaran qué, nadie lo decía en voz alta en la despedida de la puerta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.32
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Con los años, algunas volvían a ver a los suyos en días de fiesta o de mercado. Otras no volvían nunca, y de ellas solo quedaba el silencio de su casa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: escalation
+  text: Ese silencio pesaba sobre las aldeas enteras, poco a poco. Una muchacha que no volvía era una pregunta que nadie quería hacer en voz alta junto a la puerta del castillo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.29
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: escalation
+  text: Y aun así, las familias seguían entregando hijas a las casas grandes. Porque sin ese trabajo, muchas no habrían tenido comida ni aprendizaje en ningún otro sitio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.27
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: La casa de Elisabeth no era la única casa así, y ese es justamente el punto. Era grande, poderosa y apartada, como eran todas las que importaban en su mundo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.25
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Lo que la hacía distinta no era el mando, que era común. Era lo que, según los testimonios, se hizo con ese mando cuando nadie miraba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.23
+  music: *id007
+  visual: *id008
+  claims:
+  - c-llegada
+  gap: null
+  cta: null
+- scene: escalation
+  text: Adentro también había gente que servía desde hacía años, crecida en la casa. Niños que crecieron en la cocina y muchachas que llegaron igual que las demás.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.21
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Cuatro de esas personas de la casa serían acusadas después de ayudar a su señora. También ellas vivían bajo el mismo mando, sin salida fácil.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.19
+  music: *id007
+  visual: *id008
+  claims:
+  - c-cuatro
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'De una de ellas se dijo después que las demás la habían maltratado. Entender ese dato no la declara inocente: muestra la casa desde adentro, con su cadena de mando.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.17
+  music: *id007
+  visual: *id008
+  claims:
+  - c-cuatro
+  gap: null
+  cta: null
+- scene: escalation
+  text: La casa juntaba a la señora, a los criados viejos y a las muchachas nuevas en un mismo sitio cerrado. Y cerradas, las órdenes no tenían testigos de afuera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.16
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Por eso el silencio de los pueblos pesa tanto en este caso. No porque nadie supiera nunca nada, sino porque quejarse contra esa casa costaba demasiado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.14
+  music: *id007
+  visual: *id008
+  claims:
+  - c-queja
+  gap: gap-queja
+  cta: null
+- scene: escalation
+  text: Y sin embargo, en mil seiscientos diez, una orden bajó desde arriba y rompió ese silencio por la fuerza. La casa iba a ser mirada, al fin, por ojos de afuera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.12
+  music: *id007
+  visual: *id008
+  claims:
+  - c-investigacion
+  gap: null
+  cta: null
+- scene: context
+  text: Ya saben en qué mundo vivía esa casa, y qué costaba quejarse de ella. El número grande sigue sin papel que lo sostenga, y ahora viene la investigación.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: &id009
+    type: neutral-bed
+    mood: la orden baja a los pueblos, la tinta y el banco
+  visual: &id010
+    shot: Notarios recorriendo aldeas de invierno con hojas bajo el brazo y mesa de declaraciones en casa grande
+    banner:
+      title: Thurzó abre la investigación
+      date: '1610'
+      key_point: orden del rey; notarios toman declaraciones pueblo por pueblo
+    ticker:
+    - date: '1610'
+      text: Thurzó ordena recoger declaraciones
+    - date: '1610'
+      text: no consta una queja previa ante autoridad
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: En la primavera de mil seiscientos diez, el rey Matías ordenó investigar a Elisabeth Báthory. György Thurzó, el palatino, la segunda autoridad del reino, recibió el encargo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims:
+  - c-investigacion
+  gap: null
+  cta: null
+- scene: context
+  text: Thurzó no salió a recorrer los pueblos. Mandó a dos notarios, Mózes Cziráky y András Keresztúry, para que tomaran las declaraciones en su nombre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims:
+  - c-investigacion
+  gap: null
+  cta: null
+- scene: context
+  text: 'En cada pueblo montaban la misma escena: una mesa, un banco y una hoja grande donde escribir. La hoja, el papel de las declaraciones, se llenaba a mano.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Para octubre de ese mismo año ya había cincuenta y dos declaraciones. Y con el tiempo, la cuenta llegó a casi trescientas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims:
+  - c-declaraciones
+  gap: null
+  cta: null
+- scene: context
+  text: La mayoría no había visto nada con sus ojos. Repetían lo que les había llegado por los caminos, en las cocinas y en los días de mercado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims:
+  - c-declaraciones
+  gap: null
+  cta: null
+- scene: context
+  text: Solo un puñado dijo haber visto algo por sí mismo. El resto contó rumores, y el notario escribió rumor y vista con la misma tinta tranquila.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims:
+  - c-declaraciones
+  gap: null
+  cta: null
+- scene: context
+  text: La fila se movía despacio, con el sombrero en el puño y el aliento blanco. El notario calentaba la tinta entre las palmas y volvía a escribir.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Y delante de la primera hoja no hay ninguna denuncia anterior, ninguna. No consta una sola queja presentada ante una autoridad antes de mil seiscientos diez.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims:
+  - c-queja
+  gap: gap-queja
+  cta: null
+- scene: context
+  text: El expediente nace, entonces, de una orden de arriba hacia abajo. No nace de una madre, de un padre ni de una muchacha que hubiera podido quejarse.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims:
+  - c-queja
+  gap: gap-queja
+  cta: null
+- scene: context
+  text: Pero los rumores ya no bastaban para mover a un palatino. Hacía falta entrar en la casa, y Thurzó decidió entrar al terminar el año.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Los notarios dormían donde podían, en casas de pueblo o junto al fuego de una cocina. Cada noche de camino les costaba un día entero de declaraciones al día siguiente.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: En Beckov, un hombre declaró haber visto a una muchacha en tratamiento. Estaba curándose de heridas en una mano, y su esposa contó que también la había visto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims:
+  - c-testigo-herida
+  gap: null
+  cta: null
+- scene: context
+  text: Esa muchacha tenía nombre de trabajo y de aldea, pero no de historia. Los papeles guardan que la vieron curándose, y callan casi todo lo demás de su vida.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims:
+  - c-testigo-herida
+  gap: gap-nombres
+  cta: null
+- scene: context
+  text: Otros testigos eran sacerdotes, nobles menores y gente común de los pueblos. También declararon encargados de otros castillos de la señora, que conocían su casa por dentro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims:
+  - c-declaraciones
+  gap: null
+  cta: null
+- scene: context
+  text: Declarar contra una casa así daba miedo, incluso con un notario delante. Por eso muchas respuestas vienen envueltas en lo que se decía, y no en lo que se vio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: El notario lo sabía y seguía escribiendo igual. Su trabajo era juntar voces, no separar las que veían de las que repetían lo oído en los caminos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Pueblo por pueblo, la hoja crecía y el miedo crecía con ella. Ya no era un rumor de cocina: era un expediente con una orden del rey encima.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims:
+  - c-declaraciones
+  gap: null
+  cta: null
+- scene: context
+  text: 'Y todavía faltaba lo principal: entrar en la casa misma, de noche o de día. Thurzó lo entendió así, y preparó la entrada para los últimos días de diciembre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id009
+  visual: *id010
+  claims:
+  - c-investigacion
+  gap: null
+  cta: null
+- scene: escalation
+  text: El veintinueve de diciembre de mil seiscientos diez, Thurzó entró en el castillo de Čachtice. Venía con hombres armados y con familiares de la propia Elisabeth.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.12
+  music: &id011
+    type: tension
+    mood: presión creciente, la noche de la redada y las confesiones
+  visual: &id012
+    shot: Castillo en noche de invierno con hombres armados entrando por el patio, sin violencia en cuadro
+    banner:
+      title: La redada de diciembre
+      date: '1610'
+      key_point: '29 de diciembre: Thurzó entra en Čachtice y ella queda bajo arresto domiciliario'
+    ticker:
+    - date: '1610'
+      text: redada en Čachtice el 29 de diciembre
+    - date: '1614'
+      text: ella moriría encerrada, sin juicio
+  claims:
+  - c-redada
+  gap: null
+  cta: null
+- scene: escalation
+  text: La señora fue puesta bajo arresto dentro de su propia casa. Ella dijo ser inocente, pero la puerta ya no se abría para que saliera a defenderse.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.14
+  music: *id011
+  visual: *id012
+  claims:
+  - c-redada
+  gap: null
+  cta: null
+- scene: escalation
+  text: Un día antes, Thurzó la había enfrentado con las acusaciones en persona. Ella proclamó su inocencia, y la conversación no movió ninguna puerta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.16
+  music: *id011
+  visual: *id012
+  claims:
+  - c-redada
+  gap: null
+  cta: null
+- scene: escalation
+  text: Él traía consigo a los yernos de la propia condesa y a otros señores. La familia entera estaba mirando, y nadie allí estaba para defenderla en público.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.18
+  music: *id011
+  visual: *id012
+  claims:
+  - c-redada
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'La redada no fue un secreto: entró de día, con testigos armados y con papeles. Thurzó quería que quedara constancia de cada paso que se daba en la casa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.21
+  music: *id011
+  visual: *id012
+  claims:
+  - c-redada
+  gap: null
+  cta: null
+- scene: escalation
+  text: Desde esa noche, ella quedó guardada en su castillo, sin poder salir ni recibir visitas libres. Sus papeles, sus llaves y sus criados pasaron a otras manos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.23
+  music: *id011
+  visual: *id012
+  claims:
+  - c-redada
+  gap: null
+  cta: null
+- scene: escalation
+  text: Los relatos de esa noche cuentan que aún había una muchacha viva en la casa, según esos relatos. Pudo hablar y dijo que la habían lastimado allí dentro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.25
+  music: *id011
+  visual: *id012
+  claims:
+  - c-viva
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Esos relatos también hablan de cuerpos sin vida encontrados en la casa. No hace falta adornar esa imagen: basta el hecho frío y la cuenta que después se peleó.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.27
+  music: *id011
+  visual: *id012
+  claims: []
+  gap: gap-cifras
+  cta: null
+- scene: escalation
+  text: Cuatro personas de la casa fueron llevadas a Bytča, la sede de Thurzó. Eran Ilona Jó, Dorottya Szentes, János Újváry y Katarína Benická.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.29
+  music: *id011
+  visual: *id012
+  claims:
+  - c-cuatro
+  gap: null
+  cta: null
+- scene: escalation
+  text: Allí fueron interrogadas bajo tortura, que era la forma habitual de arrancar confesiones en aquel siglo. Los escribanos ni siquiera siempre lo anotaban.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.31
+  music: *id011
+  visual: *id012
+  claims:
+  - c-tortura
+  gap: null
+  cta: null
+- scene: escalation
+  text: Detrás de un muro estaba la mesa donde se escribía. Del otro lado, la pluma sonaba igual que en los pueblos, y la pausa duraba más que la escritura.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.34
+  music: *id011
+  visual: *id012
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: En el banco de la celda había manos quietas sobre las rodillas. Todo lo demás en esa habitación ya se había movido, y esas manos no.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.36
+  music: *id011
+  visual: *id012
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: El tiempo allí dentro se medía en sesiones, no en horas. La pluma escribía, la pausa se alargaba, y después la pluma volvía a sonar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.38
+  music: *id011
+  visual: *id012
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Cuando la sesión terminaba, alguien cerraba el cuaderno con una correa. El chasquido llegaba hasta la celda como llega el sonido de una puerta lejana.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.4
+  music: *id011
+  visual: *id012
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Ninguno de los cuatro podía saber qué número quería oír la sala. Sabían que había que hablar, y que hablar era la única moneda que les quedaba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.37
+  music: *id011
+  visual: *id012
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Entre ellos corrían culpas cruzadas, cada uno señalando a otro o a una sirvienta ya muerta. Las declaraciones se contradecían en los números, en las culpas y en los recuerdos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.34
+  music: *id011
+  visual: *id012
+  claims:
+  - c-confesiones
+  gap: null
+  cta: null
+- scene: escalation
+  text: De esas confesiones salieron números que no coinciden entre sí. Dorottya habló de treinta y seis muertes; János, de treinta y siete.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.32
+  music: *id011
+  visual: *id012
+  claims:
+  - c-confesiones
+  gap: null
+  cta: null
+- scene: escalation
+  text: Otras voces llegaron a cincuenta, y la cuenta del expediente quedó entre treinta y seis y cincuenta y una. Entre treinta y seis y cincuenta y una muertes, como mucho.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.29
+  music: *id011
+  visual: *id012
+  claims:
+  - c-confesiones
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Escuchen bien esa diferencia: treinta y seis no es cincuenta y una. Y una confesión arrancada bajo tortura no es una cuenta probada ante nadie.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.26
+  music: *id011
+  visual: *id012
+  claims:
+  - c-confesiones
+  gap: gap-cifras
+  cta: null
+- scene: escalation
+  text: 'El expediente guardó los números sin poder decir cuál mandaba. Guardó también el modo en que salieron: de bocas de dentro de la casa, bajo presión.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.23
+  music: *id011
+  visual: *id012
+  claims:
+  - c-confesiones
+  gap: null
+  cta: null
+- scene: escalation
+  text: Quién era cada una de esas muertas, y si cada nombre era una persona, el expediente rara vez lo dice. La cuenta creció, y las muchachas quedaron sin lista.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  music: *id011
+  visual: *id012
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: escalation
+  text: Al cerrar el cuaderno con su correa, la celda quedó en silencio. Lo que quedaba era una hoja llena de números que ya no se podían desatar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.18
+  music: *id011
+  visual: *id012
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: La mayor de las cuentas recordadas rondaba las cincuenta muertes, y la dio Ilona, la de más años de los cuatro. Cincuenta, en boca de la sirvienta más vieja de la casa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.15
+  music: *id011
+  visual: *id012
+  claims:
+  - c-confesiones
+  gap: null
+  cta: null
+- scene: escalation
+  text: Y cuando el cuaderno se cerró por última vez, los cuatro quedaron esperando otro papel distinto. Era el papel de un tribunal que todavía no se había reunido en Bytča.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.12
+  music: *id011
+  visual: *id012
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Con esos papeles bajo el brazo, el caso viajó hasta Bytča. Enero apretaba, y la sala esperaba con su frío y su mesa grande.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: &id013
+    type: neutral-bed
+    mood: camino de invierno hacia Bytča, los papeles viajan
+  visual: &id014
+    shot: Sala fría de tribunal en enero con dos puertas, ventana alta y mesa con acta y sello
+    banner:
+      title: Dos días en Bytča
+      date: '1611'
+      key_point: el tribunal sesiona el 2 y el 7 de enero
+    ticker:
+    - date: '1611'
+      text: 2 y 7 de enero en Bytča
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'La sala tenía dos puertas: una daba al patio y la otra a los presos. Por una salían los que escribían, y por la otra entraban los acusados.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id013
+  visual: *id014
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: El camino a Bytča se hizo en invierno, con los papeles guardados contra el pecho. Nadie quería que la tinta se mojara ni que el frío abriera las hojas dobladas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id013
+  visual: *id014
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Bytča era una ciudad de mercado y de tribunales, el asiento de Thurzó. Allí el caso iba a dejar de ser un rumor de aldeas para volverse un acta con sello.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id013
+  visual: *id014
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  text: El juicio de los cuatro criados fue en Bytča, el dos y el siete de enero de mil seiscientos once. Dos días de frío, de tinta y de lectura en voz baja.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music: &id015
+    type: suspense-dark
+    mood: el acta de enero, dos días de tribunal
+  visual: &id016
+    shot: Tribunal de enero en sesión, acta con sello sobre la mesa y luz baja por ventana alta
+    banner:
+      title: El juicio de los cuatro
+      date: '1611'
+      key_point: ochenta muertes cargadas; tres ejecutados, una en prisión; ella nunca compareció
+    ticker:
+    - date: '1611'
+      text: el tribunal cargó ochenta muertes
+    - date: '1611'
+      text: Elisabeth no compareció jamás
+  claims:
+  - c-bytca
+  gap: null
+  cta: null
+- scene: reveal
+  text: 'El tribunal cargó sobre el caso ochenta muertes. Ochenta: más que lo confesado, y sin que ninguna de esas ochenta declarara en la sala.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.12
+  music: *id015
+  visual: *id016
+  claims:
+  - c-80
+  gap: null
+  cta: null
+- scene: reveal
+  text: Las confesiones habían llegado, como mucho, a cincuenta y una. Entre cincuenta y una y ochenta hay un hueco que el acta no explica.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.15
+  music: *id015
+  visual: *id016
+  claims:
+  - c-80
+  gap: gap-cifras
+  cta: null
+- scene: reveal
+  text: Tres de los cuatro fueron ejecutados. Una, Katarína, quedó en prisión de por vida, porque contra ella pesaba menos la prueba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.17
+  music: *id015
+  visual: *id016
+  claims:
+  - c-bytca
+  gap: null
+  cta: null
+- scene: reveal
+  text: La puerta al patio se abrió tres veces; la puerta de los presos, una. Y la sala se vació recogiendo el acta con su sello.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.2
+  music: *id015
+  visual: *id016
+  claims:
+  - c-bytca
+  gap: null
+  cta: null
+- scene: reveal
+  text: Elisabeth no compareció jamás ante ese tribunal. Su nombre estaba en el caso; su cuerpo no estuvo en la sala.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.22
+  music: *id015
+  visual: *id016
+  claims:
+  - c-ausente
+  gap: null
+  cta: null
+- scene: reveal
+  text: Nadie abrió una puerta para que ella entrara en Bytča. Ella quedó encerrada en su castillo, sin juicio propio, mientras juzgaban a su gente.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.25
+  music: *id015
+  visual: *id016
+  claims:
+  - c-encierro
+  gap: null
+  cta: null
+- scene: reveal
+  text: El rey siguió pidiendo que ella fuera juzgada, año tras año. Ese juicio nunca se celebró, y ella nunca pudo hablar ante un tribunal.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music: *id015
+  visual: *id016
+  claims:
+  - c-encierro
+  gap: gap-juicio-ella
+  cta: null
+- scene: reveal
+  text: 'Por qué no hubo juicio para ella, los papeles no lo cierran en una sola razón. Queda el hecho seco: encerrada, viva y sin sentencia.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music: *id015
+  visual: *id016
+  claims: []
+  gap: gap-juicio-ella
+  cta: null
+- scene: reveal
+  text: El acta se escribió despacio, con dos sesiones y un sello al final. Lo que la sala guardó no fueron nombres de muchachas, sino fechas, cargos y firmas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.27
+  music: *id015
+  visual: *id016
+  claims:
+  - c-bytca
+  gap: gap-nombres
+  cta: null
+- scene: reveal
+  text: Afuera, el pueblo supo la sentencia antes de que terminara de leerse. Las noticias bajaron a las aldeas por los mismos caminos que trajeron a los testigos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.23
+  music: *id015
+  visual: *id016
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  text: El expediente siguió creciendo en manos de los notarios, ya sin la sala llena. Papeles nuevos se sumaban a los viejos, y cada papel traía otra voz repetida.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.2
+  music: *id015
+  visual: *id016
+  claims:
+  - c-declaraciones
+  gap: null
+  cta: null
+- scene: reveal
+  text: Entre esas voces volvía a aparecer la casa de Čachtice y su señora encerrada. Su nombre seguía juntando hojas, aunque su cuerpo no apareciera en ninguna sala.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.17
+  music: *id015
+  visual: *id016
+  claims:
+  - c-ausente
+  gap: null
+  cta: null
+- scene: reveal
+  text: La diferencia entre la señora y sus criados era esa, y era enorme. A ellos los juzgaba un tribunal reunido; a ella, solo la encerraba una orden llegada de lejos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.13
+  music: *id015
+  visual: *id016
+  claims:
+  - c-encierro
+  gap: null
+  cta: null
+- scene: reveal
+  text: Y mientras tanto, una muchacha de la casa todavía tenía algo que declarar. Su voz iba a poner sobre la mesa el número más grande de todo el caso.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music: *id015
+  visual: *id016
+  claims:
+  - c-650
+  gap: null
+  cta: null
+- scene: turn
+  text: El número más grande entró por la mesa más humilde. Era la misma mesa de las declaraciones, con la tinta espesa y el frío de siempre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: &id017
+    type: neutral-bed
+    mood: la misma mesa, el número repetido de oídas
+  visual: &id018
+    shot: Testigo sentada en el banco de la mesa de declaraciones, mano levantada junto a una silla vacía
+    banner:
+      title: La cifra de segunda boca
+      date: '1611'
+      key_point: Susannah repite lo que Jakab Szilvásy decía haber visto; él nunca declaró
+    ticker:
+    - date: '1611'
+      text: seiscientas cincuenta, de oídas
+    - date: '1611'
+      text: el registro nunca fue producido
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Una muchacha de servicio, llamada Susannah, llegó a declarar en esa sala. Se sentó en el banco y esperó a que el notario calentara la tinta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-650
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Respondió a las preguntas de siempre: el nombre, el pueblo y lo que le había llegado. Y cuando llegó la cifra, levantó la mano antes de hablar.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Entonces dijo que Elisabeth llevaba un registro con seiscientas cincuenta víctimas. Seiscientas cincuenta, escritas en la hoja con la letra más clara del pliego.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-650
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Pero escuchen de dónde venía esa cifra. Susannah no había visto el registro: contaba lo que un funcionario de la casa decía haber visto.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-650
+  gap: null
+  cta: null
+- scene: turn
+  text: Ese funcionario se llamaba Jakab Szilvásy, y era el encargado de la casa de Čachtice. Según lo declarado, él había visto el libro en manos de la señora.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-650
+  gap: null
+  cta: null
+- scene: turn
+  text: Y ahí se rompe la cadena. Szilvásy nunca fue llamado a declarar, y nunca confirmó esa historia ante nadie. La cifra quedó apoyada en una boca ausente.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-registro-vacio
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: El registro nunca fue producido sobre la mesa. Nadie lo abrió, nadie contó sus hojas y nadie enseñó un solo nombre sacado de ese libro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-registro-vacio
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: Junto a la mesa había una silla que nadie ocupó. La testigo habló mal que bien por ella y por el funcionario que no estaba, y la silla siguió vacía.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims: []
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: La declaración es de Susannah; lo declarado no es de ella. Vio oír, no vio el libro, y el expediente dejó esa diferencia escrita sin subrayarla.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-650
+  gap: null
+  cta: null
+- scene: turn
+  text: Así quedaron tres números con tres apoyos distintos. Hasta cincuenta y una salieron de confesiones bajo tortura, y ochenta salieron del acta del tribunal.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-confesiones
+  gap: null
+  cta: null
+- scene: turn
+  text: Y seiscientas cincuenta salió de una muchacha que repetía lo que otro decía haber visto. De los tres, es el único sin objeto, sin acta y sin testigo presente.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-650
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: Era una muchacha, todavía casi una niña, y eso también pesa en su declaración. Su edad no hace falsa su voz, pero sí obliga a mirarla con cuidado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-650
+  gap: null
+  cta: null
+- scene: turn
+  text: Los notarios no le pidieron que describiera el libro, página por página, con calma. Le bastó con repetir el número, y el número entró en la hoja como cualquier otro dato.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Si Szilvásy había visto algo, pudo contarlo él mismo ante el rey y ante Thurzó. Nunca lo hizo, y esa ausencia deja la cifra colgando de una sola voz prestada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-registro-vacio
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: Quizá el funcionario existiera y hubiera hablado en privado muchas veces, en la casa. Quizá incluso hubiera visto papeles de la señora. El expediente no lo dice, y esta escena tampoco lo afirma.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims: []
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: Lo que sí consta es el hueco bien visible entre los papeles. No hay declaración suya, no hay libro sobre la mesa y no hay una sola hoja del registro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-registro-vacio
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: Y sin embargo, de ese hueco salió la cifra que el mundo repetiría durante siglos. Un hueco bien contado puede viajar más lejos que un documento guardado en un archivo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id017
+  visual: *id018
+  claims:
+  - c-650
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: El número salió del expediente y empezó a circular. Viajó por las cocinas, por los caminos y por las mesas donde alguien amasaba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: &id019
+    type: neutral-bed
+    mood: cocinas y caminos, el número viaja solo
+  visual: &id020
+    shot: Cocina de pueblo con manos amasando junto al fuego, la conversación baja y el camino al fondo
+    banner:
+      title: El número sale del expediente
+      date: '1611'
+      key_point: la cifra mayor viaja de boca en boca sin el registro
+    ticker:
+    - date: '1611'
+      text: el número empezó a circular
+  claims:
+  - c-circula
+  gap: null
+  cta: null
+- scene: turn
+  text: Las manos seguían trabajando la masa mientras la boca contaba. Y quien escuchaba se llevaba la cifra a su casa, y de su casa al camino siguiente.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id019
+  visual: *id020
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: En el papel quedó el ochenta del tribunal, con su sello y su fecha. En las bocas quedó el número grande, que ya no necesitaba ningún papel.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id019
+  visual: *id020
+  claims:
+  - c-circula
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Cada boca que repetía la cifra la repetía un poco más segura. Y cada repetición le quitaba una pregunta: quién lo vio, dónde estaba el libro, quién lo contó.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id019
+  visual: *id020
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Algunos investigadores han discutido si hubo intereses de dinero y de tierras detrás del caso. Otros responden, en cambio, que el procedimiento fue el normal de su tiempo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id019
+  visual: *id020
+  claims:
+  - c-conspiracion
+  gap: gap-conspiracion
+  cta: null
+- scene: turn
+  text: Esa pelea de papeles sigue abierta, y vale nombrarla sin cerrarla. Lo que no está en discusión entre los serios es lo estrecho del apoyo de cada número.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id019
+  visual: *id020
+  claims:
+  - c-conspiracion
+  gap: gap-conspiracion
+  cta: null
+- scene: turn
+  text: En los siglos siguientes, cada escritor recontó el caso a su manera, con libertad. Unos añadieron detalles, otros quitaron nombres, y casi todos prefirieron la versión más grande.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id019
+  visual: *id020
+  claims:
+  - c-circula
+  gap: null
+  cta: null
+- scene: turn
+  text: Los nombres de las muchachas se fueron perdiendo con cada copia nueva. Lo que quedaba era una condesa, un castillo y un número que crecía en la repetición.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id019
+  visual: *id020
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: turn
+  text: 'En las aldeas de alrededor, la historia se guardó de otra manera: como advertencia. Una madre podía señalar el castillo y decir que de allí no se volvía igual.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id019
+  visual: *id020
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Esa advertencia viajó más lejos que los papeles, porque no necesitaba tinta ni sello. Bastaba una voz baja en una cocina para que el castillo entero pareciera más grande.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id019
+  visual: *id020
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Y cuando el número llegó a oídos de reyes y de escritores lejanos, ya venía sin preguntas. Había perdido a la testigo, al funcionario y hasta al pueblo donde se dijo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id019
+  visual: *id020
+  claims:
+  - c-circula
+  gap: null
+  cta: null
+- scene: turn
+  text: Quien lo repetía en ciudades lejanas no conocía a ninguna muchacha de la casa. Conocía solo la cifra, brillante y redonda, como una moneda gastada por muchas manos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id019
+  visual: *id020
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Más de un siglo después de su muerte, la leyenda encontró su forma impresa. En mil setecientos veintinueve, el jesuita László Turóczi publicó una historia trágica de la condesa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: &id021
+    type: suspense-dark
+    mood: más de un siglo después, la leyenda impresa
+  visual: &id022
+    shot: Página impresa antigua de historia moralizante junto a ventana alta, tinta negra sobre papel amarillento
+    banner:
+      title: La leyenda se imprime
+      date: '1729'
+      key_point: Turóczi publica el baño de sangre más de un siglo después de su muerte
+    ticker:
+    - date: '1729'
+      text: primera impresión del baño de sangre
+    - date: '1614'
+      text: ella había muerto más de un siglo antes
+  claims:
+  - c-1729
+  gap: null
+  cta: null
+- scene: turn
+  text: Ese libro cuenta, ya en letra impresa, el famoso baño de sangre para conservar la juventud. Y ese baño no aparece en ningún papel de mil seiscientos diez ni de mil seiscientos once.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id021
+  visual: *id022
+  claims:
+  - c-sin-bano1610
+  gap: null
+  cta: null
+- scene: turn
+  text: Ninguna declaración de la época, ni una sola, habla de baños de sangre. Ni los que acusaron ni los que confesaron bajo tortura dijeron jamás esa palabra en ese sentido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id021
+  visual: *id022
+  claims:
+  - c-sin-bano1610
+  gap: null
+  cta: null
+- scene: turn
+  text: El motivo de la vanidad llegó con esa misma historia tardía. Suena a cuento moral para asustar a las lectoras, más que a un dato sacado del expediente.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id021
+  visual: *id022
+  claims:
+  - c-1729
+  gap: null
+  cta: null
+- scene: turn
+  text: Mucho después, cuando los testimonios viejos se imprimieron por fin, el baño de sangre tampoco estaba en ellos. La leyenda había crecido en un siglo de bocas, no en la sala.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id021
+  visual: *id022
+  claims:
+  - c-sin-bano1610
+  gap: null
+  cta: null
+- scene: turn
+  text: Los libros de récords repitieron durante años la cifra mayor como si fuera un título. Hoy esa cifra se da por discutida, porque nadie pudo mostrar nunca su objeto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id021
+  visual: *id022
+  claims:
+  - c-record
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: En mil setecientos cuarenta y dos, otro historiador citó aquella historia con dudas visibles. La repitió, eso sí, y al repetirla la ayudó a correr por toda Europa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id021
+  visual: *id022
+  claims:
+  - c-1729
+  gap: null
+  cta: null
+- scene: turn
+  text: Las dudas no viajan tan bien como los escándalos, y el baño corrió más que las cautelas. Cada reimpresión quitaba una cautela y dejaba intacta la imagen terrible.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id021
+  visual: *id022
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Por eso hoy conviene separar las capas con cuidado, una por una, sin mezclarlas. Una capa es el expediente de mil seiscientos diez; otra, distinta, es el libro de mil setecientos veintinueve.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id021
+  visual: *id022
+  claims:
+  - c-sin-bano1610
+  gap: null
+  cta: null
+- scene: turn
+  text: En la primera capa hay declaraciones, tortura y números que chocan entre sí, sin cerrar. En la segunda hay moral, miedo y un baño que ningún papel de la época menciona.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id021
+  visual: *id022
+  claims:
+  - c-sin-bano1610
+  gap: null
+  cta: null
+- scene: turn
+  text: Confundir esas dos capas es repetir el error del número sin objeto sobre la mesa. Cada cosa debe quedarse en su siglo, con su papel o con su hueco bien señalado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id021
+  visual: *id022
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Mirado así, el monstruo llega al final y no al principio. Llega después de la casa, de las muchachas, de las confesiones y de un siglo de copias mal leídas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: *id021
+  visual: *id022
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Elisabeth Báthory murió en agosto de mil seiscientos catorce, encerrada en su castillo. Tenía cincuenta y cuatro años, y llevaba casi cuatro años sin salir de allí.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music: &id023
+    type: calm-resolve
+    mood: las cuentas quedan sobre la mesa, la casa en silencio
+  visual: &id024
+    shot: Castillo silencioso al atardecer sobre el pueblo, ventana alta sin luz y puerta cerrada
+    banner:
+      title: Encerrada sin juicio
+      date: '1614'
+      key_point: muere en agosto de 1614, sin haber sido juzgada
+    ticker:
+    - date: '1614'
+      text: muere encerrada en su castillo
+    - date: '1611'
+      text: ochenta en el acta, seiscientas cincuenta sin objeto
+  claims:
+  - c-muerte
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Murió sin juicio, como había vivido aquel encierro: sin que nadie le leyera una sentencia a ella. Sus criados fueron juzgados; ella, nunca.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.12
+  music: *id023
+  visual: *id024
+  claims:
+  - c-encierro
+  gap: gap-juicio-ella
+  cta: null
+- scene: closure
+  text: El archivo guarda sus declaraciones, sus números y sus silencios. Guarda ochenta en un acta, cincuenta y una como techo de las confesiones y seiscientas cincuenta sin su libro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.14
+  music: *id023
+  visual: *id024
+  claims:
+  - c-80
+  gap: null
+  cta: null
+- scene: closure
+  text: Lo que no guarda el archivo es una lista con los nombres de las muchachas. La mayoría quedó sin nombre en los papeles, y esa ausencia también es parte del caso.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.16
+  music: *id023
+  visual: *id024
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: closure
+  text: La casa explica el tamaño de su mando y lo fácil que era callar dentro de ella. No borra a las muchachas, y el expediente no la absuelve ni la condena por completo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.18
+  music: *id023
+  visual: *id024
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Queda una señora poderosa juzgada solo de oídas, con cuatro criados juzgados en su lugar. Y queda un número enorme apoyado en una silla vacía, mientras las muchachas siguen esperando su nombre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.2
+  music: *id023
+  visual: *id024
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: closure
+  text: 'De su entierro y de sus últimos papeles se ha hablado mucho después, con variantes. Lo seguro es más pobre: murió encerrada, y con ella se cerró también el intento de juzgarla.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.22
+  music: *id023
+  visual: *id024
+  claims:
+  - c-muerte
+  gap: null
+  cta: null
+- scene: closure
+  text: El castillo quedó después en manos de otros, y el tiempo fue haciendo su trabajo de ruina. Hoy sus muros siguen mirando al pueblo, como un signo de interrogación de piedra.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.24
+  music: *id023
+  visual: *id024
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: La gente sigue subiendo a ver las ruinas y a escuchar la historia en el lugar mismo. El sitio conserva el frío de la colina, aunque ya no conserve a la señora.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.26
+  music: *id023
+  visual: *id024
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Ese lugar atrae porque allí la leyenda parece tocar tierra con los pies, por fin. Pero las piedras no declaran nada: solo están, altas y mudas, sobre el valle entero.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.23
+  music: *id023
+  visual: *id024
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Lo que sí declara algo es el expediente, con sus voces desiguales y sus huecos visibles. Declarar, en este caso, es decir también lo que falta: nombres, libro y juicio.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.19
+  music: *id023
+  visual: *id024
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: closure
+  text: Faltan los nombres de casi todas las muchachas, y eso no es un detalle menor. Una historia que pierde los nombres de las víctimas termina contando solo a la acusada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.16
+  music: *id023
+  visual: *id024
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: closure
+  text: Por eso este capítulo empezó por la casa y no por el monstruo de la leyenda. Sin la casa, las muchachas vuelven a ser una cifra; con ella, vuelven a ser personas de un mundo real.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.13
+  music: *id023
+  visual: *id024
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Y sin el expediente delante, la cifra mayor vuelve a parecer un hecho cerrado y seguro. Con el expediente delante, se ve lo que es: una voz prestada, repetida hasta volverse certeza.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.09
+  music: *id023
+  visual: *id024
+  claims:
+  - c-650
+  gap: gap-registro
+  cta: null
+- scene: closure
+  text: La silla que estaba junto a la mesa, aquella mañana, seguía vacía. Y sigue vacía cada vez que alguien repite la cifra mayor como si el libro hubiera existido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.06
+  music: *id023
+  visual: *id024
+  claims: []
+  gap: gap-registro
+  cta: null
+- scene: cta
+  text: 'Si esta historia les interesó, suscríbanse: el expediente de Elisabeth Báthory tiene más páginas, y las seguiremos contando por aquí.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 0
+  emotion: null
+  music:
+    type: calm-resolve
+    mood: las cuentas quedan sobre la mesa, la casa en silencio
+  visual:
+    shot: Castillo silencioso al atardecer sobre el pueblo, ventana alta sin luz y puerta cerrada
+    banner:
+      title: Encerrada sin juicio
+      date: '1614'
+      key_point: muere en agosto de 1614, sin haber sido juzgada
+    ticker:
+    - date: '1614'
+      text: muere encerrada en su castillo
+  claims: []
+  gap: null
+  cta: cta1
+scene_order:
+- hook
+- context
+- escalation
+- reveal
+- turn
+- closure
+- cta
+source_index:
+  c-650: ATRIBUIDO - a servant girl, Susannah, declared that Elisabeth kept a register of 650 victims, repeating what the household overseer Jakab Szilvasy said he had seen (Bartosiewicz 2018, Univ. of Lodz journal article, DOI 10.18778/1644-857X.17.03.04, citing Craft; Craft, Infamous Lady, 2009).
+  c-registro-vacio: DESCONOCIDO - Szilvasy was never summoned/confirmed and the register was never produced (Bartosiewicz 2018; Craft 2009).
+  c-queja: DESCONOCIDO - no complaint filed with any authority before 1610 is recorded (cap2 brief lock; scholarly absence noted by Kardoss, via Bledsaw ISU thesis 2024).
+  c-frontera: DOCUMENTADO - Ottoman border wars and frontier castles; Long War 1593-1606 (Academia Hungarica medieval Hungary chapters; Monok 2005 on Ferenc Nadasdy captain-general of Transdanubia 1598-1604).
+  c-siervos: DOCUMENTADO - serfs bound to the lord, judged in the manorial court, lord owed defence (Slavic Review 34.2, 1975, on Tripartitum perpetual serfdom; Academia medieval Hungary).
+  c-disciplina: ATRIBUIDO (era-general) - servants routinely beaten, a serf life counted little against a noble word (National Geographic Historia ES podcast transcript, Feb 2026).
+  c-matrimonio: DOCUMENTADO - married Ferenc Nadasdy in 1575 (Monok 2005; Deutsche Biographie ADB article on Franz II Nadasdy).
+  c-esposo: DOCUMENTADO - Ferenc Nadasdy soldier in the Turkish wars; died 4 January 1604 (Monok 2005; ADB article).
+  c-viuda: DOCUMENTADO/ATRIBUIDO - son Paul a minor, widow managed the family business; sons education passed to a tutor (Monok 2005; Bledsaw thesis citing Fugedi CEU 1998).
+  c-thurzo-encargo: DOCUMENTADO - on his death Ferenc entrusted widow and heirs to Gyorgy Thurzo (Bledsaw thesis, persons appendix; Monok 2005).
+  c-cartas: DOCUMENTADO - her private letters survive and were translated (Craft, The Private Letters of Countess Erzsebet Bathory, 2011).
+  c-llegada: ATRIBUIDO (testimony summaries) - peasant girls lured by work offers; lesser-noble daughters sent to learn courtly manners (Bartosiewicz 2018 summarising trial testimonies).
+  c-nombres-olvidados: ATRIBUIDO (testimony) - a household witness said she did not know all the girls names, brought from many places (testimony via Craft, Infamous Lady).
+  c-escondidas: ATRIBUIDO - local families hid daughters from her service (Thorne, Countess Dracula 1997, via National Geographic 2022).
+  c-investigacion: DOCUMENTADO - spring 1610 Matthias ordered Thurzo investigation; notaries Mozes Czirdky and Andras Keresztury (Bartosiewicz 2018; Bledsaw thesis timeline).
+  c-declaraciones: 'DOCUMENTADO - 52 statements by Oct 1610, over 300 by 1611, mostly hearsay, only a handful eyewitness (Bartosiewicz 2018 via Kord 2009; Craft 2009: 306 witnesses). Script keeps cap2 wording casi trescientas.'
+  c-redada: DOCUMENTADO - raid on Csejte 29 Dec 1610, house arrest (Bledsaw thesis; EBSCO research starter).
+  c-viva: ATRIBUIDO (testimony via Craft, cited Bartosiewicz 2018) - a girl still alive was found and could speak. Narrated aftermath-only, no method detail.
+  c-cuatro: 'DOCUMENTADO - four household defendants: Ilona Jo, Dorottya Szentes, Janos Ujvary, Katarina Benicka (Bartosiewicz 2018; Bledsaw thesis).'
+  c-tortura: DOCUMENTADO - judicial torture was routine and often unrecorded by clerks (Bledsaw thesis).
+  c-confesiones: DOCUMENTADO as confession contents (not proven deaths) - Szentes 36, Ujvary 37, others 50+; cap2 range 36-51 kept (Bartosiewicz 2018; Craft 2009).
+  c-bytca: 'DOCUMENTADO - servants tried at Bytca 2 and 7 Jan 1611; three executed, Katarina imprisoned for life (Bartosiewicz 2018 verdict 7 Jan; Britannica: servants trial 1611, three executed).'
+  c-80: 'DOCUMENTADO - court charged 80 deaths (Bledsaw thesis: officially charged with deaths of eighty girls; Britannica cap2 lock).'
+  c-ausente: DOCUMENTADO - Elizabeth never appeared before the tribunal (Britannica; Bartosiewicz 2018).
+  c-encierro: DOCUMENTADO - confined untried in Csejte castle until death; kings demand for trial until 1613 never held (Britannica; Bledsaw thesis timeline). Motives DISPUTADO, see c-conspiracion.
+  c-muerte: DOCUMENTADO - died mid-to-late August 1614, aged about 54 (Bledsaw thesis; Britannica).
+  c-circula: DOCUMENTADO - the number left the file and circulated by word of mouth (cap2 P5 lock; general transmission in Bartosiewicz 2018).
+  c-1729: DOCUMENTADO (print fact; content legend) - blood-bath story first in print 1729, Laszlo Turoczi Tragica Historia (Bartosiewicz 2018 citing Farin 1989; NatGeo ES podcast 2026).
+  c-sin-bano1610: DOCUMENTADO absence in record - no blood bath in any 1610-11 document/testimony (NatGeo ES podcast 2026; Bartosiewicz 2018 legend-vs-record).
+  c-conspiracion: DISPUTADO - political/financial conspiracy argued by Nagy/Bartosiewicz/Craft; rejected as unsupported by Bledsaw thesis. Script asserts neither side.
+  c-record: ATRIBUIDO - record books repeated the largest figure; count now treated as debated (truecrimeart Varkonyi recount; GWR caution).
+  c-testigo-herida: ATRIBUIDO (testimony via Craft) - witnesses in Beckov/Újhely said they saw a girl being treated for hand wounds (Craft, Infamous Lady, depositions). Narrated as consequence only.
