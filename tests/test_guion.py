@@ -171,6 +171,74 @@ class TheEmotionCase(unittest.TestCase):
             self.assertIn("emotion", self.refused([self.directed(bad)]), repr(bad))
 
 
+class TheMusicVisualCase(unittest.TestCase):
+    """Writer music/visual intent: forwarded verbatim when well-shaped,
+    absent/null emits no key, malformed refuses loudly (intent chain T3)."""
+
+    def directed(self, **extra: object) -> dict:
+        base = line("narration")
+        base.update(extra)
+        return base
+
+    def refused(self, lines: list[dict]) -> str:
+        with tempfile.TemporaryDirectory() as directory:
+            result = guion(write(directory, lines), "pasado-oscuro")
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        self.assertEqual(result.stdout, "", "a refusal prints no guion")
+        return result.stderr
+
+    def test_music_and_visual_pass_through_verbatim(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = write(directory, [
+                self.directed(music={"type": "suspense-dark", "mood": "sustained dread"},
+                              visual={"shot": "una vela sobre papeles sin firmar"}),
+                self.directed(music={"type": "tension", "mood": "presión creciente"}),
+                self.directed(visual={"shot": "la puerta cerrándose al fondo"}),
+            ])
+            result = guion(path, "pasado-oscuro")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        out = yaml.safe_load(result.stdout)
+        self.assertEqual(out["lines"][0]["music"], {"type": "suspense-dark", "mood": "sustained dread"})
+        self.assertEqual(out["lines"][0]["visual"], {"shot": "una vela sobre papeles sin firmar"})
+        self.assertEqual(out["lines"][1]["music"], {"type": "tension", "mood": "presión creciente"})
+        self.assertNotIn("visual", out["lines"][1])
+        self.assertNotIn("music", out["lines"][2])
+        self.assertEqual(out["lines"][2]["visual"], {"shot": "la puerta cerrándose al fondo"})
+
+    def test_a_null_or_absent_music_visual_emits_nothing(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = write(directory, [self.directed(music=None, visual=None), line("narration")])
+            result = guion(path, "pasado-oscuro")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        out = yaml.safe_load(result.stdout)
+        self.assertTrue(all("music" not in item and "visual" not in item for item in out["lines"]))
+
+    def test_malformed_music_is_refused(self) -> None:
+        for bad in ({"type": "tension"},
+                    {"mood": "presión"},
+                    {"type": "tension", "mood": "presión", "bpm": 90},
+                    {"type": "", "mood": "presión"},
+                    {"type": "tension", "mood": "   "},
+                    {"type": 90, "mood": "presión"},
+                    {"type": "tension", "mood": None},
+                    "tension"):
+            message = self.refused([self.directed(music=bad)])
+            self.assertIn("line 1", message, repr(bad))
+            self.assertIn("music", message, repr(bad))
+
+    def test_malformed_visual_is_refused(self) -> None:
+        for bad in ({},
+                    {"shot": "x", "prompt": "draw this"},
+                    {"shot": ""},
+                    {"shot": "   "},
+                    {"shot": 7},
+                    {"camera": "close-up"},
+                    "una vela"):
+            message = self.refused([self.directed(visual=bad)])
+            self.assertIn("line 1", message, repr(bad))
+            self.assertIn("visual", message, repr(bad))
+
+
 class TheDialogueCase(unittest.TestCase):
     def test_a_cast_speaker_gets_the_cast_voice_and_the_narrator_keeps_the_channel_voice(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

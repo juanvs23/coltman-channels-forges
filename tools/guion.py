@@ -13,6 +13,8 @@ more. It prints the guion on stdout, in the order it was given:
         text: "<spoken: digits written as words>"
         pause_after_ms: <int>
         emotion: {<axis>: 1.0, intensity: <0..1>}   # only on lines the segmenter directed
+        music: {type: <cue-type>, mood: <short phrase>}  # only on lines carrying writer music intent
+        visual: {shot: <one-line shot>}              # only on lines carrying writer visual intent
 
     narration -> the channel's `narrator.voice` (profile), resolved through
                  workers/voice-slugs.yaml
@@ -37,10 +39,10 @@ character losing strength, a robot out of energy); the tool warns on stderr when
 Everything the segmenter keeps for its own guards (scene, claims, gap, cta,
 speaker) stays in the segmented file and is not forwarded. Speed is NOT emitted.
 
-Emotion IS forwarded when the segmenter wrote one. The segmenter assigns it per
-narration line from the channel's `narrator.emotion_policy` (read from the
-profile directly, like the rates; dialogue lines carry none), in the policy's
-own shorthand:
+Emotion IS forwarded when the segmenter wrote one. The writer authors the
+per-scene intent (`craft/scenes.md` § *Per-scene creative intent*); the
+segmenter transmits it unchanged after validating it against the channel's
+`narrator.emotion_policy` bounds (dialogue lines carry none), in this shorthand:
 
     emotion: {emotion: sad, intensity: 0.3}
 
@@ -53,6 +55,23 @@ out-of-range intensity, a missing or extra key) REFUSES the guion, loudly, like
 a missing `pause_after_ms`. An absent or null emotion emits nothing, so a
 segmented file with no emotion anywhere produces exactly the guion it produced
 before emotion existed.
+
+Music and visual intent are forwarded the same way, verbatim, when the
+segmenter wrote them — the output key set is deliberately extended by exactly
+these two optional keys:
+
+    music: {type: suspense-dark, mood: "sustained dread"}
+    visual: {shot: "a candle guttering over unsigned papers"}
+
+`music` must be exactly `{type, mood}` with both values non-empty strings;
+`visual` must be exactly `{shot}` with a non-empty string. Anything else —a
+missing or extra key, a non-string or blank value, a non-mapping —REFUSES the
+guion loudly like emotion does. This tool validates shape only: which cue
+`type` means what is the music worker's translation table (`workers/music.md`),
+and this tool decides no taste. Absent or null `music`/`visual` emits no key,
+so a segmented file with no such intent produces exactly the guion it produced
+before these fields existed. Forwarding is role-agnostic (as with `emotion`):
+the segmenter simply never writes narration intent on dialogue lines.
 
 It reads YAML and writes YAML. It calls no model and no tool (AGENTS.md §7).
 
@@ -111,6 +130,45 @@ def _emotion(raw: object, number: int) -> dict | None:
     return {axis: 1.0, "intensity": float(intensity)}
 
 
+def _music(raw: object, number: int) -> dict | None:
+    """The writer's music intent, forwarded verbatim or refused by name.
+
+    `None` (absent or explicit null) is no intent: nothing is emitted. Anything
+    present must be exactly `{type: <non-empty string>, mood: <non-empty
+    string>}`. Shape only —the cue-type vocabulary is the music worker's table
+    (`workers/music.md`), not this tool's to police.
+    """
+    if raw is None:
+        return None
+    if not isinstance(raw, dict):
+        raise Refused(f"line {number}: `music` must be a mapping {{type, mood}} or null, got {raw!r}")
+    if set(raw) != {"type", "mood"}:
+        raise Refused(f"line {number}: `music` must carry exactly `type` and `mood`, got {sorted(raw)}")
+    for key in ("type", "mood"):
+        value = raw[key]
+        if not isinstance(value, str) or not value.strip():
+            raise Refused(f"line {number}: `music.{key}` must be a non-empty string, got {value!r}")
+    return {"type": raw["type"], "mood": raw["mood"]}
+
+
+def _visual(raw: object, number: int) -> dict | None:
+    """The writer's visual intent, forwarded verbatim or refused by name.
+
+    `None` (absent or explicit null) is no intent: nothing is emitted. Anything
+    present must be exactly `{shot: <non-empty string>}`.
+    """
+    if raw is None:
+        return None
+    if not isinstance(raw, dict):
+        raise Refused(f"line {number}: `visual` must be a mapping {{shot}} or null, got {raw!r}")
+    if set(raw) != {"shot"}:
+        raise Refused(f"line {number}: `visual` must carry exactly `shot`, got {sorted(raw)}")
+    shot = raw["shot"]
+    if not isinstance(shot, str) or not shot.strip():
+        raise Refused(f"line {number}: `visual.shot` must be a non-empty string, got {shot!r}")
+    return {"shot": shot}
+
+
 def _slug(name: str, slugs: dict) -> str:
     if not (ROOT / "catalogs" / "voices" / f"{name}.yaml").is_file():
         raise Refused(f"voice {name!r} is in no catalog (catalogs/voices/)")
@@ -156,6 +214,12 @@ def build(segmented: dict, profile: dict, cast: dict[str, str], slugs: dict, tem
         emotion = _emotion(line.get("emotion"), number)
         if emotion is not None:
             item["emotion"] = emotion
+        music = _music(line.get("music"), number)
+        if music is not None:
+            item["music"] = music
+        visual = _visual(line.get("visual"), number)
+        if visual is not None:
+            item["visual"] = visual
         if tempo is not None:
             item["tempo"] = tempo
         out.append(item)
