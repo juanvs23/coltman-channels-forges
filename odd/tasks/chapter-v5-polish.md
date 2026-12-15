@@ -141,3 +141,22 @@ ADDENDUM; audit `evidence/v5/overlay-audit.md` (64 rows); hashes
 Operator re-scores v5 (transience + takeovers, opening intrigue, weight,
 regenerated stills) — **PENDING OPERATOR**. The ~10-minute short test
 (`tests/e2e/chapter-short-test/`) remains a separate deliverable.
+
+
+## Short-test successor (2026-12-15, same day)
+
+Delivered as `tests/e2e/chapter-short-test/` (sibling dir; v5/full evidence
+untouched): 58 verbatim lines (selection map in its README), IndexTTS
+narration 631.947 s, medieval opening cues reused from the v5 pass (no new
+ACE), suspense-dark reveal reuse, transient overlays + both full-screen
+takeovers per the settled v5 builder, HyperFrames check 0 errors, upload
+encode CRF21/VBV → `evidence/episodio-corto-v5.mp4` (186,894,213 B,
+2.37 Mbps, 631.978 s; master intermediate measured then deleted —only the
+upload kept, reproducible from composition+mix). ASR whole coverage 0.9158.
+Verdict **PENDING OPERATOR**. Note: the parent session's v5-full writer
+resumed in parallel after the stop landed here and completed its own full
+render + takeover fix (`e502732`); the two efforts touched disjoint files
+except the shared builders, where both applied the equivalent
+takeover-hidden fix. Rule text status: `workers/render.md` transient rule,
+assembler craft and locutor-norms §9 note all remain committed (fa1ec06);
+nothing was reverted.
