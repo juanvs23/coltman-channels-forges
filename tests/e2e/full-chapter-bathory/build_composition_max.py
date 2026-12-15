@@ -193,6 +193,8 @@ def main() -> int:
             f'      tl.fromTo("#banner{i}", {{opacity:0, y:16}}, '
             f'{{opacity:1, y:0, duration:0.6, ease:"power2.out"}}, {s["start"] + 0.3:.3f});')
         out_at = s["start"] + s["duration"] - 0.9
+        if i == len(scenes):
+            out_at = last_line_start - 1.2  # clear the end card on the final line
         if out_at > s["start"] + 0.9:
             tweens.append(
                 f'      tl.to("#banner{i}", {{opacity:0, y:12, duration:0.6, ease:"power2.in"}}, {out_at:.3f});')
@@ -204,8 +206,8 @@ def main() -> int:
             f'data-duration="{s["duration"]:.3f}" data-track-index="{40 + i}">'
             f'<div class="stmt-text">{esc(statement)}</div></div>')
         tweens.append(
-            f'      tl.fromTo("#stmt{i}", {{opacity:0, y:34, letterSpacing:"6px"}}, '
-            f'{{opacity:1, y:0, letterSpacing:"2px", duration:1.1, ease:"power3.out"}}, {s["start"] + 0.8:.3f});')
+            f'      tl.fromTo("#stmt{i}", {{opacity:0, y:34, scale:0.96}}, '
+            f'{{opacity:1, y:0, scale:1, duration:1.1, ease:"power3.out"}}, {s["start"] + 0.8:.3f});')
         hold_end = min(s["start"] + s["duration"] - 1.6, s["start"] + 22.0)
         if hold_end > s["start"] + 2.2:
             tweens.append(
@@ -246,8 +248,8 @@ def main() -> int:
     for s in scenes:
         date = (s["banner"] or {}).get("date", "")
         year_label = date if date in ("1610", "1611", "1614", "1729") else None
-        if year_label and (year_label, s["start"]) not in seen_years:
-            seen_years.add((year_label, s["start"]))
+        if year_label and year_label not in seen_years:
+            seen_years.add(year_label)
             dated.append((s["start"], year_label))
     ticks = []
     for start, label in dated:
@@ -259,6 +261,7 @@ def main() -> int:
     clips.append(
         f'      <div id="svg-overlay" class="clip" data-start="0" data-duration="{total}" data-track-index="80">'
         f'<svg viewBox="0 0 1280 720" width="1280" height="720">'
+        f'<rect x="0" y="648" width="1280" height="72" fill="rgba(8,6,5,0.82)"/>'
         f'<g fill="none" stroke="#c8a86a" stroke-width="2" opacity="0.85">'
         f'<path d="M28 68 V28 H68"/><path d="M1212 28 H1252 V68"/>'
         f'<path d="M28 652 V692 H68"/><path d="M1212 692 H1252 V652"/></g>'
@@ -312,8 +315,8 @@ def main() -> int:
                       text-transform:uppercase; color:#c8a86a; }}
       .banner-title {{ font-family:Georgia, serif; font-size:31px; line-height:1.15; color:#f0e6d2; margin-top:2px; }}
       .banner-key {{ font-family:Georgia, serif; font-style:italic; font-size:19px; color:#cdbfa4; margin-top:4px; }}
-      .stmt {{ position:absolute; top:120px; left:0; width:1280px; text-align:center; z-index:15;
-               padding:0 120px; }}
+      .stmt {{ position:absolute; top:104px; left:0; width:1280px; text-align:center; z-index:15;
+               padding:22px 120px; background:linear-gradient(to bottom, rgba(8,6,5,0) 0%, rgba(8,6,5,0.62) 38%, rgba(8,6,5,0.62) 62%, rgba(8,6,5,0) 100%); }}
       .stmt-text {{ font-family:Georgia, serif; font-size:44px; letter-spacing:2px; color:#f0e6d2;
                     text-shadow:0 2px 18px rgba(0,0,0,0.9), 0 0 3px rgba(0,0,0,0.9); line-height:1.2; }}
       .numgap {{ position:absolute; right:64px; bottom:210px; width:560px; padding:20px 24px;

@@ -110,3 +110,52 @@ Verdict on the script scale-up: **PENDING OPERATOR**.
 ## Next step
 
 Delegate T1–T4 to one writer (script pass). Renders (IndexTTS ~30 min serialised, ACE cues per group, images per scene, HyperFrames) are the next pass on operator go after he reads/scores the script scale-up.
+
+## Render pass (2026-12-15, operator go: render now, HTML+marquee always)
+
+Executed as one bounded writer pass, R1–R7, evidence in
+`tests/e2e/full-chapter-bathory/evidence/render/` (+ README addendum
+with full tables). Outcome:
+
+- **R1 guion** exit 0 — 203 lines; emotion 82, music 203, visual 203.
+- **R2 narration** — 11 act batches (IndexTTS host held), all exit 0
+  first try, walls 105–309 s (2174 s total), sampled VRAM peak
+  6982 MiB used; joined **2259.2 s (37.65 min)** vs segmenter estimate
+  1832.8 s (30.55 min). Delivered pace ≈158 wpm speech: the render
+  lands **above the 28–34 range** — stated honestly in the README
+  addendum; accept-or-tempo is the operator's call.
+- **R3 music** — 12 fresh ACE cues per consecutive (type,mood) group
+  (no v4 reuse: caption families are the other episode's; no
+  suspenso-v1 reuse: groups exceed its 60 s), seeds 7201–7212,
+  180 s cap on 7 groups, loudness-matched to −18 LUFS, duck 12 /
+  attack 15 / release 600, 1 s seam crossfades → `mezcla.wav`
+  (2259.168 s, exact).
+- **R4 images** — 12 flux2-klein stills (steps 8, ~29 s each, peak
+  sampled 4166 MiB used); scene-08 regenerated once after a radiator
+  anachronism in take 1.
+- **R5 composition MAX** — permanent marquee + per-scene banner +
+  kinetic statement + SVG 1610→1614 timeline + number-gap bars at the
+  reveal + end card; HyperFrames check **0 errors** (after fixing
+  letterSpacing tweens and SVG-label contrast found on first check).
+- **R6 render** — `evidence/episodio-completo.mp4`: h264 1280×720 +
+  AAC, **2259.2 s, 1,175,356,788 bytes**, rendered in 17m35s
+  (workers 4). First render's thumbnails caught an end-card/banner
+  overlap and 1611 label collisions; builder fixed, re-checked,
+  re-rendered. Five thumbnails visually inspected (hook banner,
+  ticker, escalation mid-Ken-Burns, reveal numbers, end card) — all
+  layers present in each.
+- **R7 measure** — ASR whole-file (faster-whisper small, es, CPU int8,
+  394 s): coverage **0.9586 whole / 0.9574 mean / 0.565 min** (min =
+  proper-name line 111); per-act wpm 149.6–164.8; mix **−18.06 LUFS,
+  TP −1.0**; F0 spot-check at the angry-0.40 peak line shows **no
+  pitch lift** (114.9 Hz vs 126.0/112.2 neighbours) — recorded as
+  measured.
+
+Render hashes (sha256): `episodio-completo.mp4`
+`505330a091497fe0108a761cee4dff90fde5ab2f297d33be695d08ed9f04c09f`;
+`narration.wav` `0a1c587cf317caa28c654ba00f877b384490b91c87e9e763def8768d86ec52d6`;
+`mezcla.wav` `2bffd433326eb269de937358de795fd8a9e51958dbf23adfb46af6e5119fbc06`;
+`guion.yaml` `0ed8868a6ee56048b495593d1ed9f356633496be785309086cf0806e3ef98f13`.
+
+Verdict on the render: **PENDING OPERATOR** (watch/listen and score;
+the duration-vs-range question above is part of that verdict).
