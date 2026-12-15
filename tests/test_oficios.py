@@ -182,17 +182,70 @@ class TheHandoffCase(unittest.TestCase):
         self.assertNotIn("pauses that carry weight", read(ROOT / "agents" / "production")[1])
         self.assertIn("articulation_wpm", (ROOT / "schemas" / "profile.schema.json").read_text(encoding="utf-8"))
 
-    def test_the_segmenter_assigns_emotion_from_the_profile_policy_never_invents_it(self) -> None:
-        # Point 3 (full-stack-audio-pipeline): the segmenter copies the profile's
-        # narrator.emotion_policy entry per narration line; absent entry/base/policy
-        # is neutral (emotion: null), dialogue is never directed, and no axis or
-        # intensity is invented from the segmenter's side.
+    def test_the_segmenter_transmits_writer_intent_and_validates_bounds_never_invents_it(self) -> None:
+        # narrator-intent-chain (supersedes Point 3's lookup assignment): the
+        # writer authors per-scene intent; the segmenter transmits it unchanged
+        # after validating emotion against the profile policy bounds, applies
+        # policy defaults only when the writer omitted, and flags/refuses
+        # out-of-policy intent instead of silently rewriting it. Dialogue
+        # carries no narration music/visual intent.
         body = read(ROOT / "agents" / "segmenter")[1]
+        flat = " ".join(body.split())
         self.assertIn("narrator.emotion_policy", body)
         self.assertIn("emotion: null", body)
-        self.assertIn("never invented", body)
-        self.assertIn("base narration stays neutral", body)
         self.assertIn("exactly as the rates are", body)
+        self.assertIn("writer intent is authoritative within bounds", flat)
+        self.assertIn("policy defaults apply only when the writer omitted", flat)
+        self.assertIn("never silently rewrite", flat)
+        self.assertIn("flagged and refused back to the writer by name", flat)
+        self.assertIn("Dialogue carries no narration intent", flat)
+        self.assertIn("no `music`/`visual` intent from the", flat)
+        self.assertNotIn("assigned —never invented— from", flat)
+        self.assertNotIn("You assign the direction", flat)
+
+    def test_every_writer_authors_intent_defined_once_in_the_shared_scene_contract(self) -> None:
+        # narrator-intent-chain T1: the three fields are defined once in
+        # craft/scenes.md § Per-scene creative intent; each of the five regime
+        # writers references that section and authors intent only.
+        scenes = (ROOT / "craft" / "scenes.md").read_text(encoding="utf-8")
+        flat_scenes = " ".join(scenes.split())
+        self.assertIn("Per-scene creative intent: the writer decides, downstream translates", flat_scenes)
+        self.assertIn("emotion: {emotion: <axis>, intensity: <0..1>}", flat_scenes)
+        self.assertIn("music: {type: <cue-type>, mood: <short phrase>}", flat_scenes)
+        self.assertIn("visual: {shot: <one-line shot description>}", flat_scenes)
+        for cue_type in ("suspense-dark", "tension", "calm-resolve", "neutral-bed"):
+            self.assertIn(cue_type, scenes)
+        for name in ("screenwriter", "canon-writer", "documentary-writer", "facts-writer", "storytelling"):
+            with self.subTest(writer=name):
+                body = read(ROOT / "agents" / name)[1]
+                flat = " ".join(body.split())
+                self.assertIn("Per-scene creative intent", flat)
+                self.assertIn("craft/scenes.md", flat)
+                self.assertIn("`emotion`", flat)
+                self.assertIn("`music`", flat)
+                self.assertIn("`visual`", flat)
+                self.assertIn("no music", flat)
+                self.assertIn("prompts", flat)
+
+    def test_the_assembler_consumes_per_scene_cues_with_one_ducking_owner(self) -> None:
+        # narrator-intent-chain T4: group by music type, one cached cue per
+        # (type, channel), mixes in order; tools/music_mix.py stays the single
+        # ducking owner; one still per visual intent via the image worker.
+        body = read(ROOT / "agents" / "assembler")[1]
+        flat = " ".join(body.split())
+        self.assertIn("group consecutive lines by music type", flat)
+        self.assertIn("one cue per (type, channel)", flat)
+        self.assertIn("cached by type", flat)
+        self.assertIn("never one bed for the whole piece unless the cues themselves say so", flat)
+        self.assertIn("single ducking owner", flat)
+        self.assertIn("exactly one still through the image capability", flat)
+        music = (ROOT / "workers" / "music.md").read_text(encoding="utf-8")
+        for cue_type in ("suspense-dark", "tension", "calm-resolve", "neutral-bed"):
+            self.assertIn(cue_type, music)
+        self.assertIn("single ducking owner", music)
+        images = (ROOT / "workers" / "images.md").read_text(encoding="utf-8")
+        self.assertIn("Visual-intent translation", images)
+        self.assertIn("anchor travels", images)
 
     def test_the_segmenters_ordinary_pause_is_the_faithful_band(self) -> None:
         # Reference MP3 measured 2026-12-13: phrase-break gaps median 0.57 s, concentrated

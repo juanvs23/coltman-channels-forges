@@ -202,9 +202,14 @@ for a scene means no emotion is emitted for that line and none is invented.
 **Wiring (verified end to end).** The segmenter reads the policy from the profile
 directly —the same channel as `reading_rate_wpm`/`articulation_wpm`, which
 `tools/brief.py` likewise excludes from the brief (pinned in
-`tests/test_profile_shape.py`)— and copies the scene's entry (else `base`, else
-`null`) onto each narration line as `emotion: {emotion, intensity}`. Dialogue lines
-always carry `null`: the policy governs the narrator's voice. `tools/guion.py`
+`tests/test_profile_shape.py`)— and, since the intent-chain reconfiguration
+(§9 below), validates the *writer's* authored per-scene `emotion` against the
+policy bounds (scene entry's axis and intensity ceiling where declared, closed
+eight axes, no alpha-extreme class) and transmits it unchanged; the policy entry
+(or `base`) is now only the *omission default*, applied when the writer wrote no
+`emotion`, and out-of-policy intent is refused back to the writer, never silently
+rewritten. Dialogue lines always carry `null`: the policy governs the narrator's
+voice. `tools/guion.py`
 validates that shorthand strictly (unknown axis, non-numeric or out-of-range
 intensity, a missing or extra key all refuse the guion loudly, like a missing
 `pause_after_ms`) and converts it to the shape voice-forge's domain accepts
@@ -235,3 +240,52 @@ just pitch. Angry and happy at alpha 1.0 were recorded at Point-3 intake
 happy ~167 Hz): legal schema values, used by no channel default. `desde-el-inmaterium`
 declares no policy and is untouched. Ear verdicts on every direction above are the
 operator's, pending Point 4's mini-episode.
+
+## 9. The intent chain: the writer decides, downstream translates (2026-12-14)
+
+The narration writer is the single source of per-scene creative intent; every
+downstream stage translates and validates, and none decides, invents or silently
+rewrites. The fields are defined **once** in `craft/scenes.md` § *Per-scene
+creative intent* and referenced by every regime writer (`screenwriter`,
+`canon-writer`, `documentary-writer`, `facts-writer`, `storytelling`):
+
+```yaml
+emotion: {emotion: <closed-eight axis>, intensity: <0..1>}
+music:   {type: <cue-type>, mood: <short phrase>}
+visual:  {shot: <one-line shot description>}
+```
+
+Writers write **intent only** —no ACE/music prompts, no image prompts, no dB,
+BPM or sample numbers, no voice vector beyond axis + intensity—and omission is
+neutral/absent everywhere (backward compatible): no emotion directed, the
+channel's default bed, no shot declared. Nothing is invented downstream to fill
+an absent field.
+
+- **Bounds stay with the channel.** `narrator.emotion_policy` is now guardrail +
+  omission default, not an assignment table: where a scene entry is declared
+  (`pasado-oscuro`: `escalation` angry ≤ 0.5, `reveal` sad ≤ 0.3, `closure` sad
+  ≤ 0.3), its axis is the allowed axis and its intensity the ceiling for that
+  scene; intensities above 0.6 remain the excluded alpha-extreme class. The
+  segmenter validates authored intent against those bounds and
+  **flags/refuses out-of-policy intent back to the writer by name** —never
+  clamping or substituting. Policy defaults (scene entry, else `base`, else
+  neutral `null`) apply only when the writer omitted `emotion`. Dialogue lines
+  carry no narration `music`/`visual` intent.
+- **`tools/guion.py` forwards verbatim.** Optional per-line `music: {type, mood}`
+  and `visual: {shot}` join the deliberate output key set beside `emotion`;
+  shape is validated strictly (exact keys, non-empty strings) and malformed
+  intent refuses the guion loudly, mirroring emotion. Absent ⇒ keys absent.
+  Cue-type *meaning* stays downstream: `workers/music.md` owns the type →
+  generation translation table (`suspense-dark`, `tension`, `calm-resolve`,
+  `neutral-bed` → caption style/BPM/key/duration defaults; only
+  `suspense-dark` is a measured cell so far, the rest provisional until
+  listened to).
+- **The assembler translates per scene.** Consecutive lines are grouped by
+  `music.type`; one cue per (type, channel) is obtained through the music
+  socket and cached by type; each group is mixed under its narration span by
+  `tools/music_mix.py` —still the single ducking owner, no hand gain ride in
+  the timeline—and the mixes are placed in order. One bed for the whole piece
+  only when the cues say so. Images: one still per `visual` intent through the
+  image socket (`workers/images.md` owns the shot → service-call translation),
+  naming the brief's style so the style's **anchor travels and its prompt text
+  stays in the catalog**. Absent visual intent = no still requested.

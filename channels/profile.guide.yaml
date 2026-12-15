@@ -146,10 +146,16 @@ narrator:
   articulation_wpm: 198               # [planned, optional] how fast THIS voice speaks without silences,
                                       # measured; the gap to reading_rate_wpm is closed by spacing
                                       # between lines, never by `tempo` (it sounds robotic)
-  emotion_policy:                     # [wired, optional] per-scene-function emotion directions
-                                      # for narration lines (segmenter assigns, guion.py
-                                      # forwards). Illustrative values. Absent entry =
-                                      # NEUTRAL: no emotion emitted, none invented.
+  emotion_policy:                     # [wired, optional] guardrail BOUNDS and omission
+                                      # defaults for writer-authored emotion intent: the
+                                      # writer decides per scene (craft/scenes.md §
+                                      # Per-scene creative intent); the segmenter validates
+                                      # against these bounds and transmits unchanged
+                                      # (refusing out-of-policy intent, never rewriting),
+                                      # guion.py forwards. A scene entry's axis is the
+                                      # allowed axis and its intensity the ceiling for
+                                      # that scene. Illustrative values. Absent entry =
+                                      # NEUTRAL default: no emotion emitted, none invented.
     scenes:
       escalation: { emotion: angry, intensity: 0.5 }
       reveal: { emotion: sad, intensity: 0.3 }

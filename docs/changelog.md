@@ -2,6 +2,36 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-14 · narrator intent chain: the writer authors emotion/music/visual intent, downstream translates
+
+The narration writer is now the single source of per-scene creative intent.
+The three fields —`emotion: {emotion, intensity}`, `music: {type, mood}`,
+`visual: {shot}`— are defined once in `craft/scenes.md` § *Per-scene creative
+intent* and referenced by all five regime writers; writers write intent only
+(no music/image prompts, no dB/BPM/sample numbers), and omission is
+neutral/absent (backward compatible). The segmenter no longer assigns emotion
+by lookup: it transmits writer intent unchanged after validating emotion
+against `narrator.emotion_policy` **bounds** (closed eight axes; per-scene
+axis/intensity ceilings where declared —`pasado-oscuro`: escalation angry
+≤0.5, reveal/closure sad ≤0.3; alpha-extremes >0.6 excluded), applies policy
+defaults (scene entry, else `base`, else neutral) only when the writer
+omitted, and flags/refuses out-of-policy intent back to the writer instead
+of silently rewriting it; dialogue lines carry no narration music/visual
+intent. `tools/guion.py` forwards optional `music`/`visual` verbatim beside
+`emotion` (strict shape validation, loud refusal, absent ⇒ keys absent;
+existing emotion conversion unchanged). The assembler consumes per-scene
+cues —consecutive lines grouped by music type, one cue per (type, channel)
+cached by type via `workers/music.md`'s new cue-type translation table
+(`suspense-dark` measured; `tension`/`calm-resolve`/`neutral-bed`
+provisional), each group mixed by `tools/music_mix.py` (single ducking owner
+unchanged), one still per visual intent via `workers/images.md`'s new
+shot-translation note (brief's style anchor travels, prompt text stays in
+the catalog). Rationale and absence semantics: `docs/locutor-norms.md` §9.
+Guarded in `tests/test_guion.py` (`TheMusicVisualCase`) and
+`tests/test_oficios.py` (writer/segmenter/assembler intent locks; the Point-3
+segmenter-assignment lock was replaced because the contract changed —writer
+authoritative within bounds, not segmenter lookup).
+
 ## 2026-12-14 · emotion policy per channel: segmenter assigns from the profile, guion.py forwards to the voice socket
 
 `narrator.emotion_policy` joins the profile schema (optional; `[wired]`): a `base`
