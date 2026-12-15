@@ -2,7 +2,7 @@
 
 **Feature:** `full-stack-audio-pipeline`
 **Branches:** voice-forge `feat/indextts-host` (from published `master@9536ca4`) · channel-studio `feat/full-stack-audio` (from `feat/index-prototype`, local only)
-**Status:** in progress — points 1–2 done, point 3 next
+**Status:** in progress — points 1–3 done, point 4 next
 **Route:** delegated direct, one writer per point (sequential; shared GPU + working trees)
 **Delivery strategy:** `ask-on-risk`
 **Receipt-driven development:** off (global)
@@ -70,19 +70,41 @@ clone `engines/index-tts/index-tts`, weights `voice-forge/models/IndexTTS-2.5/`)
 
 ## Point 3 — Emotion policy per channel (channel-studio)
 
-- [ ] **P3.1 Schema + profile.** Extend `schemas/profile.schema.json` narrator block
+- [x] **P3.1 Schema + profile.** Extend `schemas/profile.schema.json` narrator block
   with an optional emotion policy (base emotion+intensity; per-scene-type
   overrides using the 8 axis names). Conservative defaults from measurements:
   neutral base (no forced emotion), revelation = sad low α, peak/action =
   happy/angry mid α (avoid α1.0 extremes measured: sad length explosion,
   angry F0 ~250Hz falsetto risk), calm reset = sad α0.3-style low energy.
   Apply to `pasado-oscuro` only; `desde-el-inmaterium` untouched.
-- [ ] **P3.2 Wiring.** Segmenter craft assigns emotion per line from policy;
+  Shape chosen: `narrator.emotion_policy {base?, scenes?}`; entries
+  `{emotion: <closed-8 axis>, intensity: 0..1}`; `scenes` keyed by the seven
+  existing scene functions (`craft/scenes.md`: hook, context, escalation,
+  reveal, turn, closure, cta) as explicit properties so `validate.py`'s
+  hand-checker enforces enum+range. Absence of policy/base/entry = neutral.
+  Pasado defaults: reveal sad 0.3, closure sad 0.3, escalation angry 0.5
+  (mid ≤0.6); hook/context/turn/cta undeclared = neutral base. Happy axis
+  available but unassigned (grave register). `x-status: wired` (P3.2 wires it
+  in the same work unit); guide shows the block (remaining scenes commented,
+  pinned via `OPTIONAL_COMMENTED`).
+- [x] **P3.2 Wiring.** Segmenter craft assigns emotion per line from policy;
   `tools/guion.py` forwards optional per-line emotion (today it emits none);
   voice-forge domain already accepts axes. Tests: guion passthrough, profile
   validation, policy present in brief (`tools/brief.py` carries it if narrator
   block is forwarded — verify).
   Check: channel suite green; one segmented fixture line carries emotion end-to-end.
+  Wiring verified: segmenter copies the policy entry verbatim per narration
+  line (`emotion: {emotion, intensity}`, null = neutral, dialogue always
+  null) → `guion.py` refuses malformed emotion loudly (unknown axis,
+  non-numeric/out-of-range intensity, missing/extra keys) and converts to
+  voice-forge's `_emotion` shape `{<axis>: 1.0, intensity}` (verified against
+  voice-forge `parse_dialogue` read-only). Brief deliberately EXCLUDES the
+  policy, exactly as it excludes `reading_rate_wpm`/`articulation_wpm`
+  (verified in `tools/brief.py`); the segmenter reads the profile directly,
+  mirroring the rates channel —pinned by test. Residual: axis weight 1.0 is
+  a convention (prototype cell was sad vector 0.8 @α0.3); α mapping to
+  IndexTTS is intensity→`emo_alpha` via voice-forge, extremes avoided by
+  policy; ear verdicts operator-pending (P4).
 
 ## Point 4 — E2E mini-episode (both repos, evidence only)
 
@@ -127,7 +149,26 @@ clone `engines/index-tts/index-tts`, weights `voice-forge/models/IndexTTS-2.5/`)
   generate cues ≥ span or joining ends); profile gain/depth wiring is
   craft-level (no depth/music-gain fields exist in schema or profile today);
   achieved duck depth tracks speech dynamics around the measured reference.
-- Points 3–4 pending.
+- **Point 3 (done 2026-12-14, channel-studio `cc71cde`, local only):**
+  `python3 -m unittest discover -s tests` → **201 OK** (191 + 10 new:
+  guion emotion passthrough/refusals, profile-shape policy presence/refusals/
+  brief-exclusion pin, segmenter craft assertion). `tools/validate.py
+  pasado-oscuro` + `desde-el-inmaterium` → OK (inmaterium untouched, no
+  policy). Fixture proof (recorded CLI run + unit tests): segmented lines
+  with `emotion: {emotion: sad, intensity: 0.3}` / `{angry, 0.5}` →
+  guion.yaml `emotion: {sad: 1.0, intensity: 0.3}` / `{angry: 1.0,
+  intensity: 0.5}`; null/absent emits nothing (pre-emotion fixtures
+  byte-identical key sets). Emitted shape verified against voice-forge
+  `domain/script.parse_dialogue` (read-only): sad/angry cells →
+  `Emotion(axes={axis: 1.0}, intensity=α)`, absent → neutral. Brief-policy
+  decision: excluded like the rates (segmenter reads profile direct) —
+  traced in `tools/brief.py` narrator block, pinned by test, documented in
+  segmenter craft + `docs/locutor-norms.md` §8 + changelog. Residual risks
+  kept: axis weight 1.0 convention vs prototype's measured 0.8 vector
+  (unmeasured combination, P4 to judge); intensity→`emo_alpha` extremes
+  avoided by policy but schema-legal; ear verdicts on all directions
+  operator-pending (P4).
+- Point 4 pending.
 
 ## Commits
 
@@ -139,9 +180,12 @@ clone `engines/index-tts/index-tts`, weights `voice-forge/models/IndexTTS-2.5/`)
   remote branch verified absent):
   `3fa6d49 feat(music): add music_mix loop/duck/loudnorm tool with synthetic tests` ·
   `8227d83 docs(music): wire the music bed into assembler craft and worker contract` ·
-  this Point 2 evidence update.
+  `b5caa7a docs(odd): record Point 2 evidence, smoke numbers and hashes` ·
+  `cc71cde feat(emotion): wire per-channel emotion policy from segmenter to guion` ·
+  this Point 3 evidence update.
 
 ## Next step
 
-Delegate Point 2 (music inside the episode) to its own writer. Points 3–4
-follow sequentially, each its own writer pass, reusing this doc.
+Delegate Point 4 (E2E mini-episode) to its own writer, reusing this doc:
+60–90 s of narration under the P3 policy + ACE cue ducked via the P2 tool,
+evidence in `tests/e2e/end-to-end-mini/`, operator ear verdict recorded.
