@@ -18,6 +18,31 @@ not make two pieces match.
 them into a prompt, a `bpm` and a `key_scale`; that mapping is a proposal that
 nobody has listened to (the moods are still `provisional`).
 
+**Cue-type translation (writer intent → socket call).** The writer authors a
+cue `type` and a short `mood` phrase (`craft/scenes.md` § *Per-scene creative
+intent*); this worker translates the type into the generation call. The mood
+phrase rides into the caption as colour, never as a level or a tempo number
+the writer did not write. One cue per `(type, channel)` —the assembler caches
+by type and reuses the cue wherever the type recurs; a type absent from a
+scene takes the channel default (neutral-bed unless the profile's mood
+seeding says otherwise). Defaults below are starting values: suspense-dark
+is the measured cell (the suspenso-v1 smoke caption/BPM below); the other
+three rows are **provisional until listened to**, in the same honesty class
+as the moods above. Generate at least the span the cue must fill (the loop
+seam is the known limitation below); 60 s is the floor default, raised when
+the span needs more.
+
+| Cue type | Caption style (ACE prompt, instrumental) | BPM | Key/scale | Duration default |
+| --- | --- | --- | --- | --- |
+| suspense-dark | dark cinematic suspense underscore, low string drone, sparse piano notes, slow ominous pulse, tense atmosphere, instrumental background music, no vocals, minimal, slow build | 70 | D minor | 60 s (≥ span) |
+| tension | cinematic tension underscore, pulsing low strings and muted percussion, rising pressure, sparse and urgent, instrumental, no vocals | 84 | D minor | 60 s (≥ span) |
+| calm-resolve | calm reflective cinematic underscore, soft piano and warm sustained strings, resolved and quiet, instrumental, no vocals, slow settling decay | 66 | D major | 60 s (≥ span) |
+| neutral-bed | neutral ambient background bed, soft sustained pads, low activity, unobtrusive under narration, instrumental, no vocals | 72 | C major | 60 s (≥ span) |
+
+A cue type outside this table is refused by name here (add the row —with its
+measured or provisional status stated— before a writer may use it), never
+guessed into the nearest row.
+
 **Output:** an audio file and `meta.json` under `/mnt/1TB/IA/music-library/`.
 The wrapper's defaults are for songs (Spanish vocals, −14 LUFS); a bed under
 narration wants instrumental, `lyrics` empty, and loudness left to the mixer.

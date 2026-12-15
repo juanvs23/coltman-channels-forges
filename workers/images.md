@@ -23,6 +23,22 @@ negative prompt and no guidance field**, so a style cannot rely on either.
 
 **Steps:** 8, not 4, for klein: four steps produce a measured occlusion defect.
 
+**Visual-intent translation (writer shot → service call).** This file owns the
+image socket contract, so the translation lives here. The writer authors one
+line per scene —`visual: {shot: <one line shot description>}` (`craft/scenes.md`
+§ *Per-scene creative intent*)— and the assembler requests **one still per
+visual intent**, placed on that scene's timeline span. The adapter builds the
+service `prompt` from the shot plus the brief's named style: **the style's
+anchor travels, the style's prompt text stays in the catalog** (above) —a
+brief or a guion line never carries catalog prompt text. Call fields:
+`prompt` = shot rendered concrete (subjects, era-correct objects, light named
+in the shot or the scene sheet) in the named style's anchor register;
+`width`/`height` from the delivery format (the manifest's declared ratio);
+`steps` 8 for klein; `out` an absolute path in the episode project. Absent
+visual intent = no still requested for that scene —nothing is invented here
+to fill the frame. The shot may not introduce a fact the scene's narration
+does not carry (the writer's sheets law already binds it).
+
 **Auth:** none — the service runs on this machine; no key, and no endpoint
 outside it. No per-request timeout: only `stop` aborts.
 

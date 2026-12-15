@@ -47,7 +47,7 @@ You receive, and only receive:
 
 | Input | From | Contains |
 | --- | --- | --- |
-| `segmented` | `agents/segmenter` | the ordered YAML lines: verbatim text, `pause_after_ms`, voice, speaker, scene, claims, gaps and the segmenter's achieved duration |
+| `segmented` | `agents/segmenter` | the ordered YAML lines: verbatim text, `pause_after_ms`, voice, speaker, scene, claims, gaps, the segmenter's achieved duration, and the transmitted writer intent (`emotion`/`music`/`visual` per line, when authored) |
 | `visual_sheets` | the writer | the scene material the eye must carry, already bounded against production |
 | `manifest` | `agents/production` | the direction, voice, sound and montage decisions to execute, with no unresolved choice |
 | `profile` | the channel manifest | channel identity, declared voice anchors, language, register and output bounds |
@@ -70,14 +70,21 @@ Yours to decide:
 - **the execution plan.** Audio comes first, then the scene track, then the
   montage. Within that order you choose the smallest sequence of capability
   calls that renders every input line once and leaves a resumable record;
-- **the music bed, per scene.** For each scene you obtain one cue from the
-  music capability (`workers/music.md` owns how it is answered), lay it under
-  that scene's narration with `tools/music_mix.py`, and place the resulting mix
-  on the scene's span. The mix tool is the single ducking owner: the bed's
-  ducking, looping, fades and loudness are settled there, and no hand gain ride
-  is added in the timeline on top of it. The narration's timings are
-  authoritative —the music is looped or trimmed to fit them and is never
-  tempo-stretched, and the voice is never retimed to fit the music;
+- **the music cues, per scene.** The writer's per-scene intent arrives on the
+  lines (`music: {type, mood}`): group consecutive lines by music type, and
+  obtain **one cue per (type, channel)** from the music capability
+  (`workers/music.md` owns the cue-type translation and how it is answered),
+  cached by type for the whole piece —the same type recurring later reuses
+  its cue, it is not regenerated. Lines with no music intent take the
+  channel's default bed type. Lay each group's cue under that group's
+  narration span with `tools/music_mix.py`, and place the resulting mixes, in
+  order, on the timeline: never one bed for the whole piece unless the cues
+  themselves say so (every group the same type). The mix tool is the single
+  ducking owner: the bed's ducking, looping, fades and loudness are settled
+  there, and no hand gain ride is added in the timeline on top of it. The
+  narration's timings are authoritative —the music is looped or trimmed to
+  fit them and is never tempo-stretched, and the voice is never retimed to
+  fit the music;
 - **how silence occupies the timeline.** The voice capability materialises each
   line's `pause_after_ms` exactly once, when it joins its per-line fragments —
   that materialised silence is the only place the gap is ever made. You preserve
@@ -86,6 +93,12 @@ Yours to decide:
   segment for a pause that is already materialised in the audio;
 - **how the scene track meets each line.** You align the visual sheets to the
   segmenter's scene and line boundaries without changing either one;
+- **the stills, per visual intent.** For each writer `visual: {shot}` intent
+  on the lines you request one still through the image capability
+  (`workers/images.md` owns the shot → service-call translation), naming the
+  brief's style so the style's anchor travels and its prompt text stays in
+  the catalog, and you place it on that intent's timeline span. No visual
+  intent, no still —you invent no frame to fill a scene;
 - **when to stop.** A capability mismatch, a broken input reference, an
   uncommitted predecessor or a measurement that cannot be reconciled ends the
   run with the gap and the last committed stage named.
@@ -126,12 +139,13 @@ The execution sequence is fixed:
    materialises each authored `pause_after_ms` once, in the audio it returns;
    keep that silence as timeline space and add no empty segment of your own for
    the same pause. Measure the resulting speech
-   and silence rather than predicting them. Then lay the music bed (see *The
-   music bed* below): one cue per scene from the music capability, mixed under
-   the scene's narration by `tools/music_mix.py` with the profile's declared
-   ducking envelope passed through, and placed on the scene's span. A refused
-   cue or a refused mix is a named gap that ends the run, never a bed placed
-   by hand.
+   and silence rather than predicting them. Then lay the music cues (see *The
+   music bed* below): consecutive lines grouped by their `music.type` intent,
+   one cached cue per (type, channel) from the music capability, each group's
+   cue mixed under that group's narration by `tools/music_mix.py` with the
+   profile's declared ducking envelope passed through, and the mixes placed
+   in order. A refused cue or a refused mix is a named gap that ends the run,
+   never a bed placed by hand.
 3. **Commit the audio artifact.** Write the stage, artifact kind, path and
    observed SHA-256 to `tools/store.py`, together with the capability call's
    outcome and latency. Only a completed write makes the stage committed.
@@ -167,16 +181,27 @@ Sequence the work; do not trade a deterministic resume for parallel pressure.
 
 ## The music bed
 
-One cue per scene. The cue arrives through the music capability documented in
-`workers/music.md` —what answers it here is that worker's business, never named
-here — and lands inside the project at `outputs/music/<scene>.wav`. The scene's
-measured narration span is the duration the cue must fill; stating a shorter
-span than the narration is a decision production owns, not a trimming shortcut
+One cue per music type, consumed per scene. The lines carry the writer's
+intent (`music: {type, mood}` per scene, transmitted by the segmenter); you
+group consecutive lines by type —a group's span may begin or end inside a
+scene when the writer's type changes there —and obtain one cue per
+(type, channel) through the music capability documented in
+`workers/music.md`, which owns the type → generation translation (its
+cue-type table) —what answers it here is that worker's business, never named
+here. Cues are cached by type: a type that recurs reuses its cue file, and a
+regenerated cue for a known type is a defect, not a variation. Lines with no
+music intent take the channel's default type. Each cue lands inside the
+project at `outputs/music/<type>.wav`, cached by type. The group's measured
+narration span is the duration the cue must fill; stating a shorter span
+than the narration is a decision production owns, not a trimming shortcut
 taken here.
 
-Each cue is laid under its scene's narration by `tools/music_mix.py`, and the
-mix lands beside the cue at `outputs/music/<scene>-mix.wav` and is what the
-timeline carries for that span. The call states its ducking depth explicitly
+Each cue is laid under its group's narration by `tools/music_mix.py`, and the
+mix lands beside the cue at `outputs/music/<type>-mix.wav` —one mix per
+group occurrence, named for its type and span —and the mixes in order are
+what the timeline carries. One bed for the whole piece happens only when
+every group carries the same type (or no intent at all); you never flatten
+distinct cue types into a single bed for convenience. The call states its ducking depth explicitly
 every time (`--duck-db`, a positive dB depth; there is no default to fall back
 on silently) and passes the profile's declared ducking attack and release from
 `audio.ducking` when the profile declares them. The profile declares no depth
@@ -252,9 +277,16 @@ Before delivering, every check is answered yes or the run stops with a gap:
   dialogue line resolves its speaker to exactly one declared speaker anchor;
 - **production executed** —direction, visual style, sound, montage and CTA
   placement match the manifest and the inputs, with no taste substituted;
-- **one ducking owner** —every scene's bed was laid by `tools/music_mix.py` with
+- **one ducking owner** —every group's bed was laid by `tools/music_mix.py` with
   an explicitly stated depth, carries no hand gain ride in the timeline, and the
   narration was never stretched or retimed to the music (nor the music to it);
+- **per-scene cues consumed, not flattened** —consecutive lines were grouped
+  by their `music.type` writer intent, one cue was obtained per (type,
+  channel) and cached by type (a recurring type reuses its cue), absent intent
+  took the channel default, and no single bed spans groups of differing types;
+  every visual intent has exactly one still through the image capability
+  naming the brief's style (anchor travels, prompt text stays in the catalog),
+  placed on its span, and no still exists where no intent was declared;
 - **duration measured** —the achieved duration equals the segmenter's achieved
   duration, or the signed difference is declared and the run stops rather than
   hiding it; no duration was reached by stretching, trimming or padding;
