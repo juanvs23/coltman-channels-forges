@@ -125,12 +125,12 @@ def main() -> int:
 
     ep = Path(args.episode_dir).resolve()
     render = ep / "evidence"  # short-test evidence layout (no render/ subdir)
-    comp = Path(args.out_dir).resolve() if args.out_dir else render / "composition"
+    comp = Path(args.out_dir).resolve() if args.out_dir else ep / "composition"
     comp.mkdir(parents=True, exist_ok=True)
     segmented_path = Path(args.segmented) if args.segmented else ep / "segmented-short.yaml"
     manifest_path = Path(args.manifest) if args.manifest else render / "fragments" / "manifest.json"
     mix_path = Path(args.mix) if args.mix else render / "mezcla-corto.wav"
-    images_dir = Path(args.images_dir) if args.images_dir else render / "images"
+    images_dir = Path(args.images_dir) if args.images_dir else ep / "images"
     gsap_path = Path(args.gsap) if args.gsap else (
         ep.parents[0] / "full-episode-pasado-oscuro" / "composition-v2" / "gsap.min.js")
 
