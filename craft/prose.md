@@ -96,6 +96,48 @@ the speculation on the void— stays with the writer that owns them.
   restated in synonymic variants —«sin separar la vista del oído», «lo visto de
   lo oído»— is a defect, not style.
 
+**Platform-native register (2026-12-15).** The sentence is written for a
+listener who can leave at any second: narration for platform/social video
+is plain, spoken and forward-pulling. This does not cancel the oral laws
+above —subordination, oral connectors, the 22-word ceiling, say it once,
+the kitchen test— it governs vocabulary and expectation within them.
+
+- **Common-frequency vocabulary.** Write with the words a listener already
+  owns. No archaic or rare words: any word the listener would have to look
+  up is replaced with the plain word —the canonical bad example is
+  «badajo» for the piece inside a bell that strikes it; say "la pieza que
+  la hace sonar". An unavoidable historical term is glossed **in-line, in
+  plain words, at first use** ("la fosa común, donde enterraban a todos
+  juntos"), never left bare and never explained in a footnote's voice.
+- **Short spoken sentences.** Prefer the sentence a person says in one
+  breath. The ceiling is still 22 words, but the platform norm sits well
+  under it; cut at the connector rather than stacking subordination.
+- **Hook in the first line.** The first line carries a fact that defies
+  expectation —a bell with no striker that still sounds— stated plainly,
+  not teased. The hook is never atmosphere alone.
+- **Open loops, paid by the story.** At escalation and reveal boundaries,
+  leave an unanswered question or a promised payoff ("¿Por qué?", "what
+  the letter said"); the loop must be one the facts themselves pay off
+  within the piece. Manufactured cliffhangers that next line's facts do
+  not answer are forbidden —expectation is a debt the story owes, not a
+  trick.
+- **Direct address and the senses, in moderation.** The narrator may turn
+  to the listener ("escuchen", "imaginen") and put one concrete sensory
+  detail per movement —a sound in the head, a cold shirt, three knocks on
+  stone— so imagination has something to hold. One turn per scene is
+  enough; chained sensory description stays forbidden (see below).
+- **Recognizable references, anchored to the ticker's dates.** Analogies
+  come from everyday life the listener already knows, and dated facts are
+  carried on the banner/ticker already in the segment —1610, cincuenta
+  años, segunda noche, al amanecer, invierno— so the reference and the
+  record arrive together, in plain wording, on screen and in voice.
+- **Read-aloud test.** Read the line aloud before it ships: if you stumble
+  saying it, rewrite it. A stumble is the audience leaving.
+- **Formal-clear, never slangy.** Plain ≠ colloquial: no obscenity, no
+  perishable generational slang, no meme register. The voice stays
+  grave and clear; only the vocabulary gets commoner and the sentences
+  shorter.
+
 **Anti-AI prose.** The patterns below are the ones a reader recognises
 instantly, each with the repair that replaces it.
 

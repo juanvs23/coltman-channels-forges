@@ -141,6 +141,45 @@ class TheHandoffCase(unittest.TestCase):
         prompt = (ROOT / "craft" / "prose-prompt.md").read_text(encoding="utf-8")
         self.assertIn("restated in synonymic variants", prompt)
 
+    def test_platform_native_register_is_the_shared_prose_law(self) -> None:
+        # prose-register-v3 T1 (operator verdict 2026-12-15 on v2: improved
+        # without doubt; prose still too contrived/formal, rare words like
+        # «badajo» must go): the register is defined once in craft/prose.md
+        # § Platform-native register, mirrored compactly in the prose
+        # prompt, and pointed to —never divergently copied— by
+        # docs/locutor-norms.md §10. Every writer already references
+        # craft/prose.md § The oral register (the section above it).
+        prose = (ROOT / "craft" / "prose.md").read_text(encoding="utf-8")
+        flat = " ".join(prose.split())
+        self.assertIn("Platform-native register (2026-12-15)", flat)
+        self.assertIn("Common-frequency vocabulary", flat)
+        self.assertIn("canonical bad example is «badajo»", flat)
+        self.assertIn("la pieza que la hace sonar", flat)
+        self.assertIn("in-line, in plain words, at first use", flat)
+        self.assertIn("Short spoken sentences", flat)
+        self.assertIn("Hook in the first line", flat)
+        self.assertIn("Open loops, paid by the story", flat)
+        self.assertIn("unanswered question or a promised payoff", flat)
+        self.assertIn("Direct address and the senses, in moderation", flat)
+        self.assertIn("anchored to the ticker's dates", flat)
+        self.assertIn("Read-aloud test", flat)
+        self.assertIn("if you stumble saying it, rewrite it", flat)
+        self.assertIn("no obscenity, no perishable generational slang", flat)
+        prompt = (ROOT / "craft" / "prose-prompt.md").read_text(encoding="utf-8")
+        flat_prompt = " ".join(prompt.split())
+        self.assertIn("Platform-native register (2026-12-15", flat_prompt)
+        self.assertIn("«badajo» is the canonical bad example", flat_prompt)
+        self.assertIn("open loop", flat_prompt)
+        self.assertIn("Read-aloud test: if you stumble saying it, rewrite it", flat_prompt)
+        norms = (ROOT / "docs" / "locutor-norms.md").read_text(encoding="utf-8")
+        flat_norms = " ".join(norms.split())
+        self.assertIn("## 10. Prose register: plain platform language", flat_norms)
+        self.assertIn("craft/prose.md", flat_norms)
+        self.assertIn("does not carry a divergent copy", flat_norms)
+        for name in ("screenwriter", "canon-writer", "documentary-writer", "facts-writer", "storytelling"):
+            with self.subTest(writer=name):
+                self.assertIn("craft/prose.md", read(ROOT / "agents" / name)[1])
+
     def test_the_segmenter_reports_a_measured_estimate_never_a_chapter_target(self) -> None:
         # Same 2026-12-12 contract change: the segmenter emits no per-chapter
         # duration target and no shortfall field. A chapter carries a measured

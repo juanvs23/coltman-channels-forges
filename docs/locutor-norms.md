@@ -342,3 +342,29 @@ on it. The fixes, wired end to end:
   −1.49 dBTP; wpm/coverage essentially unchanged. The ramp thresholds
   (`max_step` 0.25, bridge ≤0.15) are craft defaults awaiting the operator's
   ear —F0 is a proxy, and only listening scores "exaggerated/abrupt".
+
+## 10. Prose register: plain platform language (2026-12-15, `prose-register-v3`)
+
+The operator scored v2 **improved without doubt** (emotion ramps and visual
+layers accepted) and named the remaining gap: the **prose** is still too
+contrived/formal for platform/social video —rare words («badajo»), language
+that does not call the viewer's imagination or expectation.
+
+The normative register text lives **once**, in `craft/prose.md` §
+*Platform-native register* (referenced by every writer's SKILL.md, mirrored
+compactly in `craft/prose-prompt.md` § *Write for the ear*); this report
+does not carry a divergent copy, because this file owns pace, spacing and
+emotion policy (§§1–9), not vocabulary. The contract, in one line each:
+common-frequency vocabulary (no archaic/rare words; unavoidable historical
+terms glossed in-line in plain words at first use —«badajo» is the
+canonical bad example); short spoken sentences under the existing 22-word
+ceiling; a hook fact in the first line; open loops at escalation/reveal
+boundaries that the story's own facts pay off; direct address and concrete
+sensory detail in moderation; recognizable everyday references anchored to
+the dated facts already carried on the banner/ticker; the read-aloud test
+(if you stumble saying it, rewrite it); formal-clear without obscenity or
+perishable slang. The oral laws (subordination, connectors, say-it-once,
+kitchen test) are unchanged —platform plainness governs vocabulary and
+expectation within them. Proven on the pasado-oscuro rewrite
+(`segmented-v3.yaml`, verdict **PENDING OPERATOR**, target > v2); the
+inmaterium episode is not rewritten until the operator scores v3.

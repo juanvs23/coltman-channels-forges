@@ -279,6 +279,23 @@ sentences, so breathing is never a reason to write a telegram. The longer
 silences between lines belong to the next pass, written there as explicit silence.
 No sentence of more than 22 words.
 
+**Platform-native register (2026-12-15; canonical text in `craft/prose.md`
+§ *Platform-native register*).** Write for a listener who can leave at any
+second, without cancelling any law above: common-frequency words only —
+no archaic or rare words; «badajo» is the canonical bad example, replaced
+by the plain word ("la pieza que la hace sonar"); an unavoidable historical
+term gets an instant plain gloss in-line at first use. Short spoken
+sentences, well under the ceiling. The first line hooks with a fact that
+defies expectation. At escalation and reveal boundaries, leave an open
+loop —an unanswered question, a promised payoff— that the story's own facts
+pay off; never a manufactured cliffhanger the next facts do not answer.
+Direct address and one concrete sensory detail per movement, in
+moderation, so imagination has something to hold. Recognizable everyday
+references, anchored to the dated facts already carried on the banner and
+ticker. Read-aloud test: if you stumble saying it, rewrite it. Plain is
+not slangy: no obscenity, no perishable generational slang — formal-clear
+language with a common vocabulary.
+
 Read the prose internally as a performance. Where the cadence goes flat,
 reconsider the construction. Where the listener would lose the thread, restore
 clarity. Where it becomes theatrical without purpose, reduce the performance.
