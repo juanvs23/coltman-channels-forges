@@ -556,7 +556,7 @@ def main() -> int:
                padding:22px 120px; background:linear-gradient(to bottom, rgba(8,6,5,0) 0%, rgba(8,6,5,0.62) 38%, rgba(8,6,5,0.62) 62%, rgba(8,6,5,0) 100%); }}
       .stmt-text {{ font-family:Georgia, serif; font-size:44px; letter-spacing:2px; color:#f0e6d2;
                     text-shadow:0 2px 18px rgba(0,0,0,0.9), 0 0 3px rgba(0,0,0,0.9); line-height:1.2; }}
-      .takeover {{ position:absolute; inset:0; background:#0b0908; z-index:85;
+      .takeover {{ position:absolute; inset:0; background:#0b0908; z-index:85; opacity:0;
                    display:flex; align-items:center; justify-content:center; }}
       .take-stage {{ width:1120px; text-align:center; }}
       .take-kicker {{ font-family:Georgia, serif; font-size:56px; letter-spacing:6px; color:#f0e6d2; }}
