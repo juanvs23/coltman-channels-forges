@@ -1,0 +1,1196 @@
+episode: pasado-oscuro/bathory-prologo-v6
+note: 'prologue-only short test (operator scope 2026-12-15): original legend-prologue writing, every myth item framed AS legend/cuento, never asserted as record; dismantle/closure parts NOT included (part 2). Claims (where present) resolve to full-chapter source_index locators copied below; legend narrative lines carry no record claim.'
+source_index:
+  c-1729: DOCUMENTADO (print fact; content legend) - blood-bath story first in print 1729, Laszlo Turoczi Tragica Historia (Bartosiewicz 2018 citing Farin 1989; NatGeo ES podcast 2026).
+  c-sin-bano1610: DOCUMENTADO absence in record - no blood bath in any 1610-11 document/testimony (NatGeo ES podcast 2026; Bartosiewicz 2018 legend-vs-record).
+  c-650: ATRIBUIDO - a servant girl, Susannah, declared that Elisabeth kept a register of 650 victims, repeating what the household overseer Jakab Szilvasy said he had seen (Bartosiewicz 2018, DOI 10.18778/1644-857X.17.03.04, citing Craft; Craft, Infamous Lady, 2009).
+  c-registro-vacio: DESCONOCIDO - Szilvasy was never summoned/confirmed and the register was never produced (Bartosiewicz 2018; Craft 2009).
+  c-confesiones: DOCUMENTADO as confession contents (not proven deaths) - Szentes 36, Ujvary 37, others 50+; cap2 range 36-51 kept (Bartosiewicz 2018; Craft 2009).
+  c-ausente: DOCUMENTADO - Elizabeth never appeared before the tribunal (Britannica; Bartosiewicz 2018).
+  c-record: ATRIBUIDO - record books repeated the largest figure; count now treated as debated (truecrimeart Varkonyi recount; GWR caution).
+lines:
+- scene: hook
+  text: Esta es la historia que se tejió sobre una condesa. Se contó y creció durante siglos, de cocina en cocina.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: &id001
+    type: suspense-dark
+    mood: la historia que se tejió sobre ella
+  visual:
+    shot: Silueta de condesa en ventana alta de castillo de piedra, luna llena tras nubes, cortina roja oscura, noche cerrada
+    banner:
+      title: La historia que se tejió
+      date: '1610'
+      key_point: la leyenda tal como se contó durante siglos
+    ticker:
+    - date: '1610'
+      text: el cuento sitúa la acción en Čachtice
+    - date: SIGLOS
+      text: la vampiresa crece en cada recontado
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: 'La protagonista tiene nombre y castillo: Elisabeth Báthory y Čachtice. Pero lo que sigue es el cuento, no el expediente.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: *id001
+  visual:
+    shot: Silueta de condesa en ventana alta de castillo de piedra, luna llena tras nubes, cortina roja oscura, noche cerrada
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: En el cuento, la casa se alza sola sobre una colina. De noche, una sola ventana brilla y nadie pasa cerca.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: *id001
+  visual:
+    shot: Silueta de condesa en ventana alta de castillo de piedra, luna llena tras nubes, cortina roja oscura, noche cerrada
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: En el cuento, ella recibe a muchachas de lejos. Llegan con un hatillo y cruzan la gran puerta buscando trabajo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: *id001
+  visual:
+    shot: Silueta de condesa en ventana alta de castillo de piedra, luna llena tras nubes, cortina roja oscura, noche cerrada
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: En el cuento, algunas no vuelven a su casa. Y el pueblo baja la voz al nombrar el castillo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: *id001
+  visual:
+    shot: Silueta de condesa en ventana alta de castillo de piedra, luna llena tras nubes, cortina roja oscura, noche cerrada
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: Así nació la leyenda, la que hoy todos conocen. Una vampiresa con título de condesa y casa temida.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: *id001
+  visual:
+    shot: Silueta de condesa en ventana alta de castillo de piedra, luna llena tras nubes, cortina roja oscura, noche cerrada
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: Escuchen, tal como se contó, la leyenda de siglos. Porque esta primera parte es solo la historia tejida.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: *id001
+  visual:
+    shot: Silueta de condesa en ventana alta de castillo de piedra, luna llena tras nubes, cortina roja oscura, noche cerrada
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: Y al final quedará una pregunta abierta en el aire. Una pregunta que el cuento ya respondió, y que los papeles todavía no.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: *id001
+  visual:
+    shot: Silueta de condesa en ventana alta de castillo de piedra, luna llena tras nubes, cortina roja oscura, noche cerrada
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: En la leyenda era joven para siempre. Su belleza no se apagaba, y su puerta guardaba ese secreto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.1
+  music: &id002
+    type: suspense-dark
+    mood: el castillo de noche y la condesa de la leyenda
+  visual:
+    shot: Castillo de Čachtice de noche bajo luna llena sobre colina, pueblo con humo de cocina abajo, camino oscuro entrepinares
+    banner:
+      title: Čachtice en la leyenda
+      date: LA LEYENDA
+      key_point: un castillo de noche que el pueblo temía nombrar
+    ticker:
+    - date: '1610'
+      text: en el cuento, la condesa nunca envejece
+    - date: SIGLOS
+      text: cada generación añadió un detalle al retrato
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Cuenta el cuento que temía el paso del tiempo. Temía perder la juventud, y buscaba lo que el espejo ya no le daba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.12
+  music: *id002
+  visual:
+    shot: Castillo de Čachtice de noche bajo luna llena sobre colina, pueblo con humo de cocina abajo, camino oscuro entrepinares
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: La casa del cuento tenía salas grandes y pasillos fríos, y una señora sola mandaba sobre todos sin contradicción.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.14
+  music: *id002
+  visual:
+    shot: Castillo de Čachtice de noche bajo luna llena sobre colina, pueblo con humo de cocina abajo, camino oscuro entrepinares
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: En la versión más repetida, las velas ardían hasta tarde. Y quien veía luz en la torre bajaba la cabeza.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.16
+  music: *id002
+  visual:
+    shot: Castillo de Čachtice de noche bajo luna llena sobre colina, pueblo con humo de cocina abajo, camino oscuro entrepinares
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: La condesa del cuento vestía de rojo y negro. Su silueta se recortaba en la ventana alta, mirando el valle dormido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.18
+  music: *id002
+  visual:
+    shot: Castillo de Čachtice de noche bajo luna llena sobre colina, pueblo con humo de cocina abajo, camino oscuro entrepinares
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Nadie entraba sin anuncio en esa versión. Bastaba una orden suya, y la casa se movía en silencio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.2
+  music: *id002
+  visual:
+    shot: Castillo de Čachtice de noche bajo luna llena sobre colina, pueblo con humo de cocina abajo, camino oscuro entrepinares
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Las criadas del cuento la temían y la servían a la vez, pagando el techo con obediencia diaria.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.22
+  music: *id002
+  visual:
+    shot: Castillo de Čachtice de noche bajo luna llena sobre colina, pueblo con humo de cocina abajo, camino oscuro entrepinares
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: En la leyenda, el castillo parecía más grande de noche. Sus muros guardaban voces que agrandaban, noche a noche, el miedo del pueblo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.24
+  music: *id002
+  visual:
+    shot: Castillo de Čachtice de noche bajo luna llena sobre colina, pueblo con humo de cocina abajo, camino oscuro entrepinares
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Por eso el pueblo la llamaba de mil maneras. Condesa sangrienta, vampiresa, señora del castillo: cada nombre sumaba un escalón más.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.26
+  music: &id003
+    type: suspense-dark
+    mood: el retrato que creció en el pueblo
+  visual:
+    shot: Gran salón a la luz de velas en castillo de piedra de 1610, silueta de señora al fondo junto a cortina roja, criadas con cofia sirviendo en silencio
+    banner:
+      title: El retrato que se tejió
+      date: SIGLOS
+      key_point: cada generación añadió un detalle al cuento
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Cada generación añadió, sin notarlo, un detalle nuevo al retrato. Lo que empezó como rumor terminó, en voz baja, como imagen fija y terrible.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.24
+  music: *id003
+  visual:
+    shot: Gran salón a la luz de velas en castillo de piedra de 1610, silueta de señora al fondo junto a cortina roja, criadas con cofia sirviendo en silencio
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Y la imagen se volvió tan fuerte que nadie la discutía. Se contaba como el clima: como algo de siempre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.22
+  music: *id003
+  visual:
+    shot: Gran salón a la luz de velas en castillo de piedra de 1610, silueta de señora al fondo junto a cortina roja, criadas con cofia sirviendo en silencio
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: En esa imagen nunca envejece ni se cansa. Siempre está despierta, siempre mira, siempre espera a la próxima muchacha.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.2
+  music: *id003
+  visual:
+    shot: Gran salón a la luz de velas en castillo de piedra de 1610, silueta de señora al fondo junto a cortina roja, criadas con cofia sirviendo en silencio
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: La leyenda no necesitaba papeles para caminar. Le bastaba una boca, una cocina y una noche de invierno para crecer.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.17
+  music: *id003
+  visual:
+    shot: Gran salón a la luz de velas en castillo de piedra de 1610, silueta de señora al fondo junto a cortina roja, criadas con cofia sirviendo en silencio
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Así se tejió, hilo a hilo, la vampiresa de Čachtice. Una historia hermosa de contar y terrible de creer.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.14
+  music: *id003
+  visual:
+    shot: Gran salón a la luz de velas en castillo de piedra de 1610, silueta de señora al fondo junto a cortina roja, criadas con cofia sirviendo en silencio
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Pero el cuento también necesitaba muchachas que llegaran. Porque sin llegadas, no hay desapariciones que el pueblo pueda contar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: *id003
+  visual:
+    shot: Gran salón a la luz de velas en castillo de piedra de 1610, silueta de señora al fondo junto a cortina roja, criadas con cofia sirviendo en silencio
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: En el cuento, las muchachas llegaban de aldeas lejanas. Unas buscaban trabajo pagado; otras, modales de señora.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.12
+  music: &id004
+    type: tension
+    mood: las muchachas llegan en la versión del cuento
+  visual:
+    shot: Muchachas de aldea vistas desde atrás cruzando patio de castillo al amanecer con hatillos al hombro, puerta grande de piedra, sin rostros visibles
+    banner:
+      title: Las que llegaban al castillo
+      date: LA LEYENDA
+      key_point: en el cuento, algunas muchachas no volvieron a su casa
+    ticker:
+    - date: '1610'
+      text: en el cuento, las muchachas llegaban de aldeas lejanas
+    - date: SIGLOS
+      text: el rumor prefería siempre la versión más grande
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Sus familias las entregaban con confianza y con miedo. Esperaban noticias y, pasado un tiempo, su regreso sano.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.14
+  music: *id004
+  visual:
+    shot: Muchachas de aldea vistas desde atrás cruzando patio de castillo al amanecer con hatillos al hombro, puerta grande de piedra, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Imaginemos la despedida del pueblo: un hatillo, un abrazo breve y la puerta grande cerrándose detrás.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.16
+  music: *id004
+  visual:
+    shot: Muchachas de aldea vistas desde atrás cruzando patio de castillo al amanecer con hatillos al hombro, puerta grande de piedra, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Adentro empezaba una vida que la familia ya no veía. Y el silencio de la casa se tragaba, noche tras noche, cada pregunta de la colina.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.18
+  music: *id004
+  visual:
+    shot: Muchachas de aldea vistas desde atrás cruzando patio de castillo al amanecer con hatillos al hombro, puerta grande de piedra, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Algunas de esas muchachas, dice la leyenda, no volvieron jamás. Y cuando una madre preguntaba, recibía respuestas flojas, tardías y cortantes.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  music: *id004
+  visual:
+    shot: Muchachas de aldea vistas desde atrás cruzando patio de castillo al amanecer con hatillos al hombro, puerta grande de piedra, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: El pueblo empezó a atar cabos en voz baja. Una que no vuelve, otra que no escribe, otra de la que nadie sabe nada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.22
+  music: *id004
+  visual:
+    shot: Muchachas de aldea vistas desde atrás cruzando patio de castillo al amanecer con hatillos al hombro, puerta grande de piedra, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Cada ausencia sumaba un escalón al rumor. Y el rumor prefería, como siempre, la versión más grande.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.24
+  music: *id004
+  visual:
+    shot: Muchachas de aldea vistas desde atrás cruzando patio de castillo al amanecer con hatillos al hombro, puerta grande de piedra, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: En las cocinas se decía que la casa escondía algo terrible. Nadie decía qué, pero todos bajaban la voz.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.26
+  music: *id004
+  visual:
+    shot: Muchachas de aldea vistas desde atrás cruzando patio de castillo al amanecer con hatillos al hombro, puerta grande de piedra, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Una madre escondía a su hija cuando el castillo pedía criadas. Otra la enviaba igual, porque la casa ofrecía comida segura y techo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.28
+  music: *id004
+  visual:
+    shot: Muchachas de aldea vistas desde atrás cruzando patio de castillo al amanecer con hatillos al hombro, puerta grande de piedra, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Así convivían el miedo y la necesidad bajo el mismo techo. El castillo daba trabajo, y el castillo quitaba el sueño.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music: *id004
+  visual:
+    shot: Muchachas de aldea vistas desde atrás cruzando patio de castillo al amanecer con hatillos al hombro, puerta grande de piedra, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: En el cuento, la señora nunca salía a dar explicaciones. Su orden bajaba por la escalera sin que nadie la discutiera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.31
+  music: &id005
+    type: tension
+    mood: rumores que crecen y un número que se infla
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja leyendas del castillo
+    banner:
+      title: El número que se infla
+      date: EL RUMOR
+      key_point: en el cuento, la cifra mayor crecía con cada boca
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Por eso la leyenda le atribuye, sin dudarlo, una lista sin fin. Dice que llevaba cuenta, muchacha por muchacha, de las que entraban y no salían.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.33
+  music: *id005
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja leyendas del castillo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Los libros de récords la llamarían después la primera asesina serial. Ese título nació del cuento, no de un papel sobre una mesa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.34
+  music: *id005
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja leyendas del castillo
+  claims:
+  - c-record
+  gap: null
+  cta: null
+- scene: escalation
+  text: Y el número creció con cada boca que lo repetía. Primero fueron decenas, después cientos, y al final nadie sabía dónde parar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.36
+  music: *id005
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja leyendas del castillo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: En la versión más famosa, se habla de cientos de muchachas. El cuento repite, con orgullo terrible, la cifra mayor como si fuera un título.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.37
+  music: *id005
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja leyendas del castillo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Nadie preguntaba entonces de dónde salía el número grande. La cifra brillaba redonda, y cada repetición le quitaba una pregunta más.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.38
+  music: *id005
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja leyendas del castillo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: La leyenda convertía a la condesa en una cazadora paciente. Esperaba, con las velas encendidas, a que llegara la próxima.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.39
+  music: *id005
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja leyendas del castillo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Y las muchachas del cuento llegaban solas, de noche o de día. Cruzaban el patio con su hatillo, y el pueblo ya las contaba entre las perdidas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.4
+  music: *id005
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja leyendas del castillo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Así se armó el retrato completo de la vampiresa. Castillo, noche, muchachas que no vuelven y un número que no deja de crecer.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.4
+  music: *id005
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja leyendas del castillo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Cada detalle nuevo hacía la historia más redonda y más creíble. Por eso nadie la revisaba: ya parecía verdad de tanto repetirse.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.38
+  music: *id005
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja leyendas del castillo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'El pueblo guardó la historia como advertencia para las hijas. Señalaba la colina y decía: de ese castillo no se vuelve igual.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.36
+  music: *id005
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja leyendas del castillo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y la advertencia viajó de cocina en cocina, de valle en valle. No necesitaba tinta ni sello: bastaba una voz baja junto al fuego.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.34
+  music: *id005
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja leyendas del castillo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: En la cúspide del cuento aparece la imagen más famosa. La condesa, dicen los relatos tardíos, se bañaba en sangre para seguir joven.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.36
+  music: &id006
+    type: suspense-dark
+    mood: el baño famoso, contado solo como cuento impreso
+  visual:
+    shot: Manuscrito antiguo abierto sobre mesa de madera junto a vela, letra ilegible de tinta ferrosa, ventana alta de piedra con luz de luna
+    banner:
+      title: El baño del cuento
+      date: '1729'
+      key_point: el relato tardío entra en letra impresa, más de un siglo después
+    ticker:
+    - date: '1729'
+      text: un libro impreso cuenta por primera vez el baño de sangre
+    - date: SIGLOS
+      text: la imagen del baño corre más que cualquier cautela
+  claims:
+  - c-sin-bano1610
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Esa imagen no nació en la casa: nació en los libros. Mucho después, la letra impresa le dio al cuento su forma más terrible.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.34
+  music: *id006
+  visual:
+    shot: Manuscrito antiguo abierto sobre mesa de madera junto a vela, letra ilegible de tinta ferrosa, ventana alta de piedra con luz de luna
+  claims:
+  - c-1729
+  gap: null
+  cta: null
+- scene: escalation
+  text: El cuento explica el baño como un secreto de vanidad. Ella temía perder la juventud, y buscaba en ese baño lo que el tiempo le quitaba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.32
+  music: *id006
+  visual:
+    shot: Manuscrito antiguo abierto sobre mesa de madera junto a vela, letra ilegible de tinta ferrosa, ventana alta de piedra con luz de luna
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Por eso la vampiresa del relato nunca envejece en la memoria. Cada generación la imagina igual: joven, despierta y peligrosa, mirando desde la ventana.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music: *id006
+  visual:
+    shot: Manuscrito antiguo abierto sobre mesa de madera junto a vela, letra ilegible de tinta ferrosa, ventana alta de piedra con luz de luna
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: La imagen corrió, de libro en libro, más rápido que cualquier desmentido. Cada reimpresión quitaba una cautela, una duda, y dejaba intacta la escena.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.27
+  music: *id006
+  visual:
+    shot: Manuscrito antiguo abierto sobre mesa de madera junto a vela, letra ilegible de tinta ferrosa, ventana alta de piedra con luz de luna
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Así quedó fijada la condesa de la leyenda para siempre. Un castillo, un número enorme y un baño que todos creían conocer.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.24
+  music: *id006
+  visual:
+    shot: Manuscrito antiguo abierto sobre mesa de madera junto a vela, letra ilegible de tinta ferrosa, ventana alta de piedra con luz de luna
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Esa es la vampiresa heredada del cuento. Guárdenla en la imagen, porque ahora viene la otra capa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.21
+  music: *id006
+  visual:
+    shot: Manuscrito antiguo abierto sobre mesa de madera junto a vela, letra ilegible de tinta ferrosa, ventana alta de piedra con luz de luna
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Pero la leyenda no se detuvo en los valles de su casa. Salió en libros, en grabados y en bocas de otros países.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: &id007
+    type: neutral-bed
+    mood: siglos de recontado, del libro a la pantalla
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: En mil setecientos veintinueve, un libro impreso fijó el cuento. Por primera vez, la letra de imprenta contó el baño de sangre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.1
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+    banner:
+      title: Siglos de recontado
+      date: HOY
+      key_point: 'del libro impreso a la pantalla: la vampiresa se vuelve icono'
+    ticker:
+    - date: '1729'
+      text: Turóczi imprime la historia trágica de la condesa
+    - date: HOY
+      text: la vampiresa de Báthory es un icono de la cultura popular
+  claims:
+  - c-1729
+  gap: null
+  cta: null
+- scene: turn
+  text: Ese libro no guardaba, en sus páginas, un papel de la época de ella. Era una historia escrita mucho después, más de un siglo tras su muerte.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.13
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims:
+  - c-1729
+  gap: null
+  cta: null
+- scene: turn
+  text: Otros escritores repitieron el relato con dudas visibles. Pero al repetirlo ayudaron, igual, a que corriera por Europa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.16
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Cada siglo le cambió el vestido. Unos la pintaron en grabados; otros la llevaron al teatro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.19
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Los nombres de las muchachas se fueron perdiendo con cada copia. Lo que quedaba era una condesa, un castillo y un número que crecía.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.22
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Los libros de récords coronaron, año tras año, la cifra mayor como título. La presentaron como si un registro la sostuviera sobre la mesa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.25
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims:
+  - c-record
+  gap: null
+  cta: null
+- scene: turn
+  text: Y el cine heredó a la condesa tal como el cuento la dejó. Silueta en la ventana, castillo en la colina y una sombra que nunca envejece.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.27
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: La vampiresa de pantalla ya no necesitaba, para asustar, explicación alguna. Bastaba el nombre de Báthory, dicho en voz baja, para que el público sintiera el frío.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.25
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Así, de boca en boca y de página en página, el cuento se volvió icono. y hoy se la reconoce sin saber de dónde salió.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.22
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Hoy cualquiera dibuja a la condesa del cuento: señora de noche, castillo oscuro, miedo de siglos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.19
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Pero esa imagen, tan nítida hoy, tardó siglos en formarse: se tejió despacio, no cayó en mil seiscientos diez.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.16
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Cada generación creyó contar la historia tal como era. Y cada generación, sin notarlo, añadió un hilo nuevo a la trama.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.13
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Por eso la leyenda se siente verdadera al escucharla. Lleva siglos de voces, y esas voces pesan como hechos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.1
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: Deténganse un momento en esa imagen completa. Castillo, noche, llegadas sin regreso y un baño del que todos hablan.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: *id007
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Esta primera parte fue solo el cuento, contado como cuento. La historia tejida sobre Elisabeth Báthory, tal como viajó.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.08
+  music: &id008
+    type: suspense-dark
+    mood: la pregunta queda abierta ante los papeles
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+    banner:
+      title: La pregunta queda abierta
+      date: PARTE 2
+      key_point: los papeles de la época cuentan otra capa, distinta del cuento
+    ticker:
+    - date: '1610'
+      text: los documentos de la época no cuentan este cuento
+    - date: PARTE 2
+      text: ¿se bañaba en sangre o no?
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Faltan todavía los papeles de la época: declaraciones, actas y silencios. Cuentan otra capa, distinta de esta leyenda.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.11
+  music: *id008
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: En esa otra capa hay números que chocan, unos con otros, sin cerrar. Y hay un número grande que nadie pudo mostrar, en ninguna mesa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.14
+  music: *id008
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims:
+  - c-650
+  gap: gap-registro
+  cta: null
+- scene: closure
+  text: Hay también confesiones bajo tortura, con cuentas que no coinciden. Y una señora que nunca entró en la sala de su juicio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.17
+  music: *id008
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims:
+  - c-confesiones
+  - c-ausente
+  gap: gap-cifras
+  cta: null
+- scene: closure
+  text: Esos papeles no niegan, con todo, el miedo que la casa dejaba en el pueblo. Solo piden separar, con cuidado, lo contado durante siglos de lo escrito entonces.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.2
+  music: *id008
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Y piden una cosa más, sencilla y honesta: no mezclar las capas. Una cosa es el expediente; otra, distinta, es el libro de mil setecientos veintinueve.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.23
+  music: *id008
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims:
+  - c-1729
+  - c-sin-bano1610
+  gap: null
+  cta: null
+- scene: closure
+  text: La siguiente parte pondrá el cuento frente a esos papeles, fragmento por fragmento, sin prisa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.24
+  music: *id008
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Allí se verá qué parte del retrato resiste la tinta. Y qué parte creció en cocinas, libros y pantalla.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.22
+  music: *id008
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Porque la pregunta de fondo sigue abierta, y es grande: no se cierra con un título.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.19
+  music: *id008
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: La pregunta es si ella fue, en verdad, o no una villana. Y si el baño de sangre fue un hecho, documentado, o solo un cuento tardío.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.16
+  music: *id008
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Por eso la dejamos abierta, colgando de esta primera parte. ¿Era o no una villana? ¿Se bañaba en sangre o no?
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: sad
+    intensity: 0.13
+  music: *id008
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Ustedes ya conocen la vampiresa del cuento, hilo a hilo. La próxima parte les mostrará los papeles para que juzguen ustedes.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music: *id008
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
+- scene: cta
+  text: 'Si la leyenda les dejó la pregunta abierta, suscríbanse: la próxima parte abre los papeles, fragmento por fragmento.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: *id008
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
