@@ -485,4 +485,8 @@ pauses — the operator's ear scores whether single-take prosody at
 this pace still breathes); the 240-char full-line budget is measured
 on this card only (another GPU re-measures); cue *fit* per moment is
 by construction (fresh caption per group) but only listening scores
-it; F0/ASR remain proxies. **Verdict: PENDING OPERATOR.**
+it; F0/ASR remain proxies. **Operator verdict 2026-12-15 on v4: PERFECT —
+approved as-is for quality. Length correction: at 1:43 this was a test
+scale; chapters run 27 min and up, governed by the SEO analysis at the
+moment, and that analysis sets the size of the videos. Follow-up:
+`feat/chapter-scale` (SEO-governed chapter length + first full chapter).**
