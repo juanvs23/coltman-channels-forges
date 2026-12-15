@@ -290,4 +290,8 @@ snapshots (323→5584→323 MiB), `measurements-v3.json`, thumbnails. v1/v2
 artifacts untouched. Residual risks: the L7 F0/pace strain above; L5 also
 renders slower (101.5 wpm) on the new wording; group music seams persist at
 the v3 spans; F0/ASR are proxies —only the operator's ear scores register,
-imagination and expectation. **Verdict PENDING OPERATOR, target > v2.**
+imagination and expectation. **Operator verdict 2026-12-15 on v3: liked,
+much better — time, images and rhythm well. Failure points: (1) the music
+does not seem to fit the moments; (2) at moments the voice seems cut,
+leaving incomplete phrases. Follow-up: `feat/music-voice-fixes-v4`
+(diagnose the cuts first, regenerate cues per scene moment, re-render).**
