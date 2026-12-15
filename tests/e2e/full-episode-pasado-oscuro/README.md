@@ -68,7 +68,11 @@ Coverage notes: L4's 0.86 is ASR writing "1610" for the spelled
 "mil seiscientos diez" (3 tokens) — the spoken form is correct; L9 ASR
 heard "repicar a / vadajo" for "repicar la / badajo" (ear's call). Mix:
 121.376 s, 48 kHz stereo, −17.99 LUFS, TP −1.9 dBTP. Audibility of every
-line/cue/image: **PENDING OPERATOR**.
+line/cue/image: **PENDING OPERATOR** at encode time — **operator verdict
+2026-12-15: functional test 7/10; emotions exaggerated and abrupt (responsible:
+narrator intent steps); visual level flat — needs HTML work (marquees with
+dates/key points at indicated spots, banners), fades and SVG for a more
+striking visualisation. Follow-up: `feat/emotion-visual-v2`.**
 
 ## Evidence
 
@@ -78,6 +82,7 @@ hyperframes.json, package.json, gsap.min.js}`. Gitignored (`*.wav`, `*.png`,
 `*.mp4`, `tests/e2e/*/evidence/`, verified by `git status`): all wavs
 (fragments, narration, cue copies, seg/mix stems, final mix), `images/`
 stills, `composition/` asset copies + `episodio-completo.mp4`, logs,
-thumbnails, `measurements.json`. Ear verdicts owed on: timbre, angry/sad
-read, music balance per group and group seams at 40.969/76.778/98.181 s,
-image era fidelity at full size.
+thumbnails, `measurements.json`. Operator verdict 2026-12-15 recorded above
+(7/10 functional; emotions exaggerated/abrupt; visual flat). Residual ear
+items for v2: timbre, smoothed emotion ramps, music balance per group and
+group seams at 40.969/76.778/98.181 s, image era fidelity at full size.
