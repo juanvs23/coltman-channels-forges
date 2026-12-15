@@ -3,6 +3,7 @@
 Usage:
     python3 tools/narration_lint.py <segmented.yaml> [--ceiling 22] [--long-line 12]
                                     [--plan <planning.json|writer-output.json>]
+                                    [--channel <id>]
                                     [--ctas <retention.json> --script <script.json> --channel <id>]
 
 Four checks on the segmenter's lines, each of which the crafts state and none of
@@ -28,6 +29,16 @@ With `--plan` it also checks the hooks and resolutions the writer declares in it
 resolution pays a hook that exists; exactly one `peak`, and never the first hook's. A
 writer that owes no hook declares `"hooks": []` and is not asked for one. Whether there
 is a hook per chapter is not checked: the plan carries no chapters.
+
+With `--channel <id>` it also checks the chapter-length floor the channel
+declares (`seo.chapter_floor_min`, operator rule 2026-12-15): the estimated
+duration —the segmenter's own formula, speech words over
+`narrator.articulation_wpm` plus the sum of `pause_after_ms`, or, where the
+voice was never measured, words over the global `narrator.reading_rate_wpm`
+silences included— must not land below the floor. An under-floor chapter is
+refused with the estimate shown; a channel that declares no floor is not
+checked and no figure is invented. Test-scale proof pieces therefore fail
+this check on a floor-declaring channel by design: they are not chapters.
 
 With `--ctas` (which needs `--plan`, `--script` and `--channel`) it checks the CTAs
 `retention` wrote against the plan, the script and the channel's `retention.cta` policy:
@@ -187,7 +198,53 @@ def _repetition_violations(lines: list) -> list[str]:
     return found
 
 
-def lint(segmented: dict, ceiling: int = 22, long_line: int = 12) -> list[str]:
+def estimate_duration_s(lines: list, articulation_wpm: int | None = None,
+                        reading_rate_wpm: int | None = None) -> tuple[float, str]:
+    """A chapter's estimated duration in seconds, and the basis it was figured on.
+
+    The segmenter's formula first (agents/segmenter): speech words —speaker
+    marks excluded, exactly as everywhere here— at the voice's measured
+    articulation rate, plus the sum of the authored `pause_after_ms`
+    silences. Only a voice never measured falls back to the global reading
+    rate (silences already inside it, so the pauses are not added a second
+    time). With neither rate there is no honest estimate and this raises.
+    """
+    words = sum(spoken_words(str(line.get("text", ""))) for line in lines)
+    if articulation_wpm:
+        pauses_ms = sum(line.get("pause_after_ms") or 0 for line in lines
+                        if isinstance(line.get("pause_after_ms"), int)
+                        and not isinstance(line.get("pause_after_ms"), bool))
+        speech_s = words / articulation_wpm * 60
+        return speech_s + pauses_ms / 1000, (
+            f"{words} speech words at {articulation_wpm} wpm articulation "
+            f"({speech_s:.1f} s) + {pauses_ms / 1000:.1f} s of authored pauses")
+    if reading_rate_wpm:
+        return words / reading_rate_wpm * 60, (
+            f"{words} speech words at the {reading_rate_wpm} wpm global reading rate, silences included")
+    raise ValueError("no articulation or reading rate to estimate a duration from")
+
+
+def lint_floor(lines: list, floor_min, articulation_wpm: int | None = None,
+               reading_rate_wpm: int | None = None) -> list[str]:
+    """The chapter-length floor (`seo.chapter_floor_min`): under it is refused."""
+    try:
+        floor_s = float(floor_min) * 60
+    except (TypeError, ValueError):
+        return [f"floor: `chapter_floor_min` {floor_min!r} is not a number of minutes"]
+    try:
+        estimated_s, basis = estimate_duration_s(lines, articulation_wpm, reading_rate_wpm)
+    except ValueError:
+        return [f"floor: the chapter floor is {floor_min:g} min but no rate is declared to estimate against it"]
+    if estimated_s < floor_s:
+        return [f"floor: estimated duration {estimated_s / 60:.1f} min is below the chapter floor "
+                f"{floor_min:g} min ({basis}) — a chapter this channel declares "
+                "must be written to the SEO target, not delivered at test scale"]
+    return []
+
+
+def lint(segmented: dict, ceiling: int = 22, long_line: int = 12,
+         floor_min=None, articulation_wpm: int | None = None,
+         reading_rate_wpm: int | None = None) -> list[str]:
     lines = segmented.get("lines")
     if not isinstance(lines, list) or not lines:
         raise ValueError("the file has no `lines`")
@@ -202,6 +259,8 @@ def lint(segmented: dict, ceiling: int = 22, long_line: int = 12) -> list[str]:
         if words > long_line and not INNER_MARK.search(text.rstrip(".!?… ")):
             found.append(f"line {number}: breath — {words} words and no mark inside: {text[:60]}…")
     found += _repetition_violations(lines)
+    if floor_min is not None:
+        found += lint_floor(lines, floor_min, articulation_wpm, reading_rate_wpm)
     hook = [line for line in lines if line.get("scene") == "hook"][:2]
     if hook and not any(line.get("claims") for line in hook):
         found.append("hook: none of the first two lines carries a claim")
@@ -380,6 +439,16 @@ def main(argv: list[str]) -> int:
         if not isinstance(data, dict):
             raise ValueError("the root is not a mapping")
         found = lint(data, ceiling, long_line)
+        if channel is not None:
+            profile = yaml.safe_load((Path(__file__).resolve().parents[1] / "channels" / channel / "profile.yaml").read_text(encoding="utf-8"))
+            if not isinstance(profile, dict):
+                raise ValueError(f"channel {channel!r} has no readable profile")
+            seo = profile.get("seo") if isinstance(profile.get("seo"), dict) else {}
+            narrator = profile.get("narrator") if isinstance(profile.get("narrator"), dict) else {}
+            if seo.get("chapter_floor_min") is not None:
+                found += lint_floor(data["lines"], seo["chapter_floor_min"],
+                                    narrator.get("articulation_wpm"),
+                                    narrator.get("reading_rate_wpm"))
         if plan_path is not None:
             found += lint_plan(json.loads(Path(plan_path).read_text(encoding="utf-8")))
         if ctas_path is not None:
@@ -407,8 +476,8 @@ def main(argv: list[str]) -> int:
         return 2
     for item in found:
         print(item)
-    by = {kind: sum(1 for f in found if f" {kind} " in f or f.startswith(kind)) for kind in ("ceiling", "breath", "hook", "plan", "ctas", "repetition")}
-    print(f"{len(found)} violation(s): ceiling {by['ceiling']}, breath {by['breath']}, hook {by['hook']}, plan {by['plan']}, ctas {by['ctas']}, repetition {by['repetition']}")
+    by = {kind: sum(1 for f in found if f" {kind} " in f or f.startswith(kind)) for kind in ("ceiling", "breath", "hook", "plan", "ctas", "repetition", "floor")}
+    print(f"{len(found)} violation(s): ceiling {by['ceiling']}, breath {by['breath']}, hook {by['hook']}, plan {by['plan']}, ctas {by['ctas']}, repetition {by['repetition']}, floor {by['floor']}")
     return 1 if found else 0
 
 

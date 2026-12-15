@@ -46,16 +46,23 @@ You receive, and only receive:
 There is no `scene_sheet` and no `brief`: those belong to the writer, and their
 work is already inside the narration.
 
-**No duration target arrives with a chapter.** A duration figure belongs to
-the COMPLETE script —the sum of all its chapters— when analysis declares one
-for the script as a whole, and it lives at script level, never copied into a
-chapter as its target. You cut the narration you were given and report its
+**The chapter target arrives with the planning; you still invent no
+length.** When the channel declares `seo.chapter_floor_min`, oficio `seo`
+has chosen this chapter's `target_duration_min` before the writer drafted
+(`craft/scenes.md` § *Chapter scale*), and the writer's `planning` carries
+it to you. You cut the narration you were given and report its
 **measured estimate** (`duration_estimate_s`: speech plus the silences you
-wrote) as an outcome, never as a shortfall against a target —you do not slow
-the reading, you do not breath-pad, and you do not ask a model for filler. A
-short chapter is declared at its measured length, not padded, and the fix for
+wrote) as an outcome, checked against that context —and when the profile
+declares a floor and your measured estimate lands below it, you flag it by
+name back to the writer (the same refusal `tools/narration_lint.py
+--channel` computes). You do not slow
+the reading, you do not breath-pad, and you do not ask a model for filler
+to reach either the target or the floor: spacing is sized by words and the
+channel's rate (below), never by a figure you are trying to hit. A short
+chapter is declared at its measured length, not padded, and the fix for
 a script that comes up short belongs to the brief and its material, not to
-the cut.
+the cut. A complete script's declared total remains the sum of its
+chapters' estimates, stated at script level.
 
 ## Craft
 

@@ -786,6 +786,13 @@
           "maximum": 3,
           "x-status": "wired"
         },
+        "chapter_floor_min": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 120,
+          "x-status": "wired",
+          "x-why": "Optional. The channel's chapter-length floor in minutes (operator rule, 2026-12-15: a chapter runs 27 minutes and up, governed by the SEO analysis at the moment; test-scale pieces are proofs, not chapters). The floor is a bound, never the target: the chosen `target_duration_min` is derived per chapter by oficio seo (agents/seo/SKILL.md, chapter-length analysis in topic_options) from live niche lengths, platform long-form norms and channel analytics when available, recorded into the chapter brief before the writer drafts, and must never sit below this floor. Readers: tools/brief.py carries it in the seo block (a rule travels), and tools/narration_lint.py --channel refuses a segmented chapter whose segmenter-formula estimate (words / narrator.articulation_wpm + the sum of pause_after_ms) lands below it, showing the estimate. Absence declares no floor: no check runs and no figure is invented. This is not the dead structure.target_duration_min read removed 2026-12-12: that was a per-script figure a single chapter inherited; this is a per-channel floor each chapter's own SEO-chosen target must respect."
+        },
         "brand_limits": {
           "type": "string",
           "minLength": 1,

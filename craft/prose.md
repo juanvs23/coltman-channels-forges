@@ -131,6 +131,12 @@ the kitchen test— it governs vocabulary and expectation within them.
   carried on the banner/ticker already in the segment —1610, cincuenta
   años, segunda noche, al amanecer, invierno— so the reference and the
   record arrive together, in plain wording, on screen and in voice.
+- **Chapter scale.** A chapter written to an SEO-chosen
+  `target_duration_min` (27+ minutes where the channel declares that floor)
+  sustains this register across acts, open loops and recap beats —length
+  is bought with story mass, never with rarer words or longer sentences.
+  The structural rules live in `craft/scenes.md` § *Chapter scale*; the
+  vocabulary and sentence laws above do not change with length.
 - **Read-aloud test.** Read the line aloud before it ships: if you stumble
   saying it, rewrite it. A stumble is the audience leaving.
 - **Formal-clear, never slangy.** Plain ≠ colloquial: no obscenity, no

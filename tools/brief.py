@@ -178,6 +178,10 @@ def brief(channel_id: str) -> dict:
         "intents": (p.get("seo") or {}).get("intents"),
         "brand_limits": (p.get("seo") or {}).get("brand_limits"),
         "max_hashtags": (p.get("seo") or {}).get("max_hashtags"),
+        # the chapter-length floor travels as a rule: seo derives the
+        # per-chapter targetDuration at production time (never below this
+        # floor) and records it in the chapter brief before drafting
+        "chapter_floor_min": (p.get("seo") or {}).get("chapter_floor_min"),
     }
     out["publication"] = p.get("publication")
 

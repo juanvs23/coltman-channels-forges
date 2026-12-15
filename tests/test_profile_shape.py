@@ -47,6 +47,8 @@ OPTIONAL_COMMENTED = {
     "structure.delivery.ratio.long",
     "structure.delivery.ratio.short",
     "structure.delivery.shorts_are",
+    "seo.chapter_floor_min",  # [wired, optional] floor-declaring channels only;
+    # shown commented in the guide; pasado-oscuro declares it, inmaterium does not
     "narrator.emotion_policy.base",  # [wired, optional] shown commented in the guide
     "narrator.emotion_policy.base.emotion",
     "narrator.emotion_policy.base.intensity",
@@ -181,6 +183,20 @@ class TheShapeCase(unittest.TestCase):
         self.assertNotIn("reading_rate_wpm", narrator)
         self.assertNotIn("articulation_wpm", narrator)
 
+    def test_pasado_declares_the_chapter_floor_27_and_the_brief_carries_it(self) -> None:
+        # chapter-scale-seo (operator rule 2026-12-15): pasado-oscuro's
+        # chapters run 27 minutes and up, the floor declared under seo where
+        # the length decision lives. Inmaterium declares none and none is
+        # invented. The brief carries the floor as a rule (like the rates it
+        # deliberately does NOT carry — this one travels); the dead
+        # per-script target_duration_min read stays gone (pinned above).
+        self.assertEqual(self.live["pasado-oscuro"]["seo"]["chapter_floor_min"], 27)
+        self.assertNotIn("chapter_floor_min", self.live["desde-el-inmaterium"]["seo"])
+        seo = channel_brief.brief("pasado-oscuro")["seo"]
+        self.assertEqual(seo["chapter_floor_min"], 27)
+        guide = (ROOT / "channels/profile.guide.yaml").read_text(encoding="utf-8")
+        self.assertIn("chapter_floor_min", guide)
+
     def test_the_guide_names_no_phantom_test(self) -> None:
         guide = (ROOT / "channels/profile.guide.yaml").read_text(encoding="utf-8")
         self.assertNotIn("test_profile_readers", guide)
@@ -237,6 +253,16 @@ class TheRefusalCase(unittest.TestCase):
         broken["narrator"]["emotion_policy"]["bogus"] = 0.2
         errors = channel_validate.validate_profile(broken)
         self.assertTrue(any("bogus" in error for error in errors), errors)
+
+    def test_a_chapter_floor_out_of_bounds_is_refused(self) -> None:
+        # seo.chapter_floor_min is an integer count of minutes (1..120),
+        # hand-checked like every other schema bound: zero, negative, a
+        # word, a float and a boolean all refuse by name.
+        for bad in (0, -5, "veintisiete", 27.5, True):
+            broken = copy.deepcopy(self.profile)
+            broken["seo"]["chapter_floor_min"] = bad
+            errors = channel_validate.validate_profile(broken)
+            self.assertTrue(any("chapter_floor_min" in error for error in errors), (bad, errors))
 
     def test_an_invented_scene_key_in_the_policy_is_refused(self) -> None:
         # `peak` is a planning resolution, not a scene function: the policy keys

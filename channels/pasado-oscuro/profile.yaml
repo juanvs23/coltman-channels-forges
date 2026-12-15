@@ -39,7 +39,11 @@ language: es                          # [wired]  ISO 639-1
 #             number of minutes.
 # Philosophy: duration is an outcome measured after production (contract 12).
 #             Declaring minutes here would cap every story at a number nobody
-#             can know before the material exists.
+#             can know before the material exists. The one minutes figure
+#             this channel declares lives under `seo` (chapter_floor_min):
+#             an operator-set floor the per-chapter SEO analysis must
+#             respect when it derives target_duration_min — a bound on the
+#             decision, not a quota a chapter is padded to fill.
 # -----------------------------------------------------------------------------
 structure:
   kind: actos                         # [planned] a name from the structures catalog
@@ -215,6 +219,22 @@ audio:
 #             does not carry.
 # -----------------------------------------------------------------------------
 seo:
+  # Chapter length (operator rule, 2026-12-15): a chapter runs 27 minutes and
+  # up, governed by the SEO analysis at the moment — that analysis sets the
+  # size of the videos. Test-scale pieces (67 s–2 min) were proofs, not
+  # chapters. The floor below is recorded here, under seo, because oficio seo
+  # owns the length decision (agents/seo/SKILL.md: chapter-length analysis in
+  # topic_options derives the per-chapter target_duration_min from live
+  # sources and records it in the chapter brief BEFORE the writer drafts);
+  # the floor is only its lower bound, never the target itself.
+  chapter_floor_min: 27                 # [wired] floor in minutes, provenance:
+                                        # operator decision 2026-12-15 (v4
+                                        # addendum, tests/e2e/
+                                        # full-episode-pasado-oscuro/README.md).
+                                        # Read by tools/brief.py (seo block)
+                                        # and tools/narration_lint.py --channel
+                                        # (segmenter-formula estimate refused
+                                        # below the floor, estimate shown).
   intents: [storytelling, mystery]    # [planned] closed list (schema enum)
   keyword_lexicon: ["historia contada", "drama historico", "personajes reales", "hechos oscuros"]
                                       # language: channel

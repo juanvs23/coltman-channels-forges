@@ -156,6 +156,69 @@ The test is mechanical: read the hook, then read `closure`. If the hook already
 contains the closure's conclusion, the hook is a summary and the episode has
 nothing left to hand over.
 
+## Chapter scale: the length decision comes before drafting
+
+**A chapter is written to a target, chosen before the first line.** The
+target is not the writer's to invent and not a figure discovered afterwards:
+oficio `seo` derives it in `topic_options` (live niche lengths, platform
+long-form norms, channel analytics when available) and records
+`target_duration_min`, its range and its rationale into the chapter brief
+(`agents/seo/SKILL.md`). The writer refuses to draft a chapter without that
+brief input when the channel declares a floor (`seo.chapter_floor_min` in
+the profile — operator rule 2026-12-15: chapters run 27 minutes and up on
+`pasado-oscuro`; test-scale pieces of a minute or two are proofs, never
+chapters). The target is read from the brief into `planning`, and the
+finished chapter's estimate must land on it: `tools/narration_lint.py
+--channel <id>` refuses an under-floor estimate with the number shown, and
+the segmenter reports the chapter's measured estimate against the same
+formula. Padding to reach the number is forbidden by the same rule that
+forbids delivering under it: if the material cannot honestly fill the
+target, the chapter brief is wrong and goes back to `seo` —the prose is
+never stretched or thinned to fit a figure.
+
+**Structure at chapter scale (27+ minutes).** A chapter is not a mini
+episode stretched. The act map scales the seven functions across the full
+target, in the channel's declared arc (prologue, acts, epilogue):
+
+- **Prologue hook** —the first moment, carrying its fact (see *The hook,
+  specifically*), opening the premise's central loop. At chapter scale the
+  hook is extended only by scene time: more of the first moment witnessed,
+  never a synopsis of what the chapter will pay.
+- **Acts with open-loop chains** —each act opens at least one loop
+  (a question a later act pays), escalates a loop an earlier act opened,
+  and pays its debts where the craft's seven functions say payment belongs.
+  At least one hook per chapter is the old floor; at chapter scale each act
+  boundary carries a hook of its own, so a listener joining mid-chapter
+  still owes the story something. Loops are paid by the story's own facts,
+  never by manufactured cliffhangers (craft/prose.md § *Platform-native
+  register*).
+- **Recap beats** —at each act boundary after the first, one short plain
+  restatement of where the story stands (what is known, what is still
+  owed), in scene time and in common words. A recap is a beat, not a
+  summary paragraph: it re-grounds the listener, then the next act opens.
+  Restating a distinction the chapter already stated is still the
+  say-it-once defect —recap the *state of the debts*, never re-argue.
+- **Closure** —the last debt paid and the residue declared (see *The
+  premise, not the question*), at the length the target bought: the
+  chapter earns its ending by paying across the whole span, not by
+  reserving every payment for the final minutes.
+
+**Register at chapter scale** is the platform-native register sustained,
+not relaxed for length: common-frequency vocabulary, short spoken
+sentences under the 22-word ceiling, direct address and concrete sensory
+detail in moderation, the read-aloud test on every line (craft/prose.md).
+Length is bought with acts, loops and recaps —never with slower words,
+rarer words, or the same distinction said a fourth way.
+
+**The estimate, honestly computed.** The writer back-fills
+`planning.estimated_duration` after the prose (`X` min — `Y` narration
+words at `Z` wpm, `Z` copied from `narrator.reading_rate_wpm`). The binding
+chapter-scale check is the segmenter's formula on the segmented lines:
+`speech_s = speech_words / articulation_wpm × 60`, plus `Σ pause_after_ms`
+(`agents/segmenter/SKILL.md`). Both numbers are shown in the chapter brief;
+the segmenter-formula estimate is the one the floor is judged on, because
+it is the estimate the silences the segmenter actually wrote produce.
+
 ## Per-scene creative intent: the writer decides, downstream translates
 
 The **writer is the single source of per-scene creative intent**. Downstream

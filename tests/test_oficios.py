@@ -111,18 +111,42 @@ class TheHandoffCase(unittest.TestCase):
             self.assertIn("22 words", (ROOT / "craft" / name).read_text(encoding="utf-8"), name)
         self.assertIn("22 words", read(ROOT / "agents" / "segmenter")[1])
 
-    def test_a_duration_figure_belongs_to_the_complete_script(self) -> None:
-        # Operator rule, 2026-12-12 (contract change; replaces the unscoped identity
-        # band): a duration belongs to the complete script, the sum of all its
-        # chapters. A single chapter never inherits that total, and a short
-        # chapter is declared, not padded. The old identity line made one chapter
-        # carry the whole script's minutes — exactly what produces prose padding.
+    def test_chapter_length_is_an_seo_decision_made_before_drafting(self) -> None:
+        # Operator rule, 2026-12-15 (chapter-scale-seo; supersedes the
+        # 2026-12-12 complete-script doctrine for chapters): a chapter runs
+        # 27 minutes and up, governed by the SEO analysis at the moment.
+        # Oficio seo derives target_duration_min from live sources and
+        # records it into the chapter brief BEFORE the writer drafts; the
+        # profile floor (seo.chapter_floor_min) bounds it from below. What
+        # survives of the old doctrine: a script total is still the sum of
+        # its chapters, no chapter inherits another's figure, and a short
+        # chapter is a defect to declare —never padded to reach the number.
         body = read(ROOT / "agents" / "screenwriter")[1]
-        self.assertIn("belongs to the COMPLETE script", body)
+        flat = " ".join(body.split())
         self.assertIn("sum of all its chapters", body)
-        self.assertIn("never inherits that total", body)
-        self.assertIn("a short chapter is declared, not padded", body)
+        self.assertIn("no chapter inherits another chapter's figure", flat)
+        self.assertIn("required brief input", flat)
+        self.assertIn("`target_duration_min` arrives in the chapter brief", flat)
+        self.assertIn("seo.chapter_floor_min", flat)
+        self.assertIn("target_duration_min", body)
         self.assertNotIn("a spoken narration of twenty to twenty-seven minutes", body)
+        seo = read(ROOT / "agents" / "seo")[1]
+        flat_seo = " ".join(seo.split())
+        self.assertIn("chapter-length analysis", flat_seo)
+        self.assertIn("current top-video lengths in the niche/topic", flat_seo)
+        self.assertIn("platform long-form retention norms", flat_seo)
+        self.assertIn("channel analytics if available", flat_seo)
+        self.assertIn("target_duration_range_min", flat_seo)
+        self.assertIn("target_duration_min", flat_seo)
+        self.assertIn("duration_rationale", flat_seo)
+        self.assertIn("hard lower bound", flat_seo)
+        self.assertIn("a choice below it is refused", flat_seo)
+        scenes = (ROOT / "craft" / "scenes.md").read_text(encoding="utf-8")
+        flat_scenes = " ".join(scenes.split())
+        self.assertIn("Chapter scale: the length decision comes before drafting", flat_scenes)
+        self.assertIn("open-loop chains", flat_scenes)
+        self.assertIn("Recap beats", flat_scenes)
+        self.assertIn("narration_lint.py", flat_scenes)
 
     def test_a_distinction_is_stated_once_not_restated_in_variants(self) -> None:
         # Operator rule, 2026-12-12 (T10): a conceptual distinction is stated
@@ -180,17 +204,23 @@ class TheHandoffCase(unittest.TestCase):
             with self.subTest(writer=name):
                 self.assertIn("craft/prose.md", read(ROOT / "agents" / name)[1])
 
-    def test_the_segmenter_reports_a_measured_estimate_never_a_chapter_target(self) -> None:
-        # Same 2026-12-12 contract change: the segmenter emits no per-chapter
-        # duration target and no shortfall field. A chapter carries a measured
-        # estimate as an outcome; a script-level total is the sum of the chapter
-        # estimates and lives at script level. Prohibition prose may still name
-        # "target"/"shortfall"; the emitted fields and the old reporting verbs
-        # may not return.
+    def test_the_segmenter_reports_a_measured_estimate_against_the_seo_target(self) -> None:
+        # chapter-scale-seo (2026-12-15) revises the 2026-12-12 position: the
+        # chapter target now arrives with the writer's planning (seo chose
+        # it before drafting), so the segmenter reports its measured
+        # estimate against that context and flags under-floor deliveries by
+        # name — while still inventing no length, emitting no target field
+        # of its own, and never stretching the cut to reach a figure. A
+        # script-level total is still the sum of the chapter estimates.
         body = read(ROOT / "agents" / "segmenter")[1]
+        flat = " ".join(body.split())
         self.assertIn("measured estimate", body)
         self.assertIn("sum of its", body)
         self.assertIn("`duration_estimate_s`", body)
+        self.assertIn("target_duration_min", body)
+        self.assertIn("flag it by name back to the writer", flat)
+        self.assertIn("lands below it", flat)
+        self.assertIn("seo.chapter_floor_min", flat)
         self.assertNotIn("duration_target_min", body)
         self.assertNotIn("shortfall:", body)
         self.assertNotIn("duration against the declared target", body)

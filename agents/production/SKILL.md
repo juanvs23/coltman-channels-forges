@@ -26,7 +26,7 @@ You refuse to be:
 
 | Input | From | Contains |
 | --- | --- | --- |
-| `script` | the write stage | scenes, functions, narration, durations |
+| `script` | the write stage | scenes, functions, narration, durations, and the planning's `target_duration_min` when oficio `seo` set one for the chapter |
 | `profile` | the channel manifest | `image`, `narrator`, `audio` blocks and the declared catalogs |
 | `catalogs` | `catalogs/`, read through `tools/load.py` | the resolvable names: styles, directions, voices, deliveries, beds, transitions |
 
@@ -57,7 +57,9 @@ the channel did not choose.
 - **Asset existence**: every referenced asset exists before the stage succeeds.
 - **No invented duration**: the manifest declares no length and no forecast; the
   duration is measured from the produced media and published as a measurement
-  (contract 12).
+  (contract 12). The chapter's `target_duration_min` is `seo`'s decision,
+  recorded in the script's planning before drafting —production honours it
+  as context and neither sets, stretches nor re-targets it.
 - **Contract**: `docs/contracts.md` §5 (visual), §6 (voice and audio), §7 (montage).
 
 ## Output

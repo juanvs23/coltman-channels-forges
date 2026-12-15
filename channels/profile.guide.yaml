@@ -237,6 +237,17 @@ audio:
 # Philosophy: one owner per rule. The profile owns the vocabulary and the bounds.
 # -----------------------------------------------------------------------------
 seo:
+  # chapter_floor_min: 27                 # [wired, optional] the channel's
+                                        # chapter-length floor in minutes
+                                        # (operator rule 2026-12-15: chapters
+                                        # run long-form, governed by the SEO
+                                        # analysis at the moment). A bound,
+                                        # never the target: oficio seo derives
+                                        # the per-chapter target_duration_min
+                                        # (>= this floor) into the chapter
+                                        # brief before the writer drafts;
+                                        # narration_lint --channel refuses
+                                        # estimates below it. Absent = no floor.
   intents: [documentary, educational] # [planned] closed list (schema enum)
   keyword_lexicon: ["forgotten history", "unsolved past", "archive evidence"]
                                       # language: channel

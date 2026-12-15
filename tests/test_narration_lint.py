@@ -380,6 +380,86 @@ class TheSpokenWordsCase(unittest.TestCase):
         self.assertEqual(sum(narration_lint.spoken_words(s["narration"]) for s in script["scenes"]), 2868)
 
 
+class TheFloorCase(unittest.TestCase):
+    """seo.chapter_floor_min (chapter-scale-seo, 2026-12-15): the estimate
+    path narration_lint already had —words over a rate, plus authored
+    pauses at articulation— extended with the floor refusal. Under-floor
+    chapters are refused with the estimate shown; at-floor passes; a
+    channel with no declared floor is never checked."""
+
+    def words_line(self, words: int, pause: int = 600, scene: str = "context") -> dict:
+        # one comma-bearing sentence of `words` words, split so no sentence
+        # breaks the 22-word ceiling
+        text = " ".join(["palabra,"] * (words - 1) + ["palabra."])
+        return line(text, scene, ["c1"] if scene == "hook" else [], )
+        # (line() signature: text, scene, claims)
+
+    def chapter(self, total_words: int, per_line: int = 20, pause: int = 600) -> list:
+        made, remaining = [], total_words
+        while remaining > 0:
+            take = min(per_line, remaining)
+            made.append(self.words_line(take, pause))
+            remaining -= take
+        return made
+
+    def test_an_under_floor_chapter_is_refused_with_the_estimate_shown(self) -> None:
+        # 40 words at 198 wpm articulation + two 600 ms pauses = 13.3 s;
+        # a 1-minute floor refuses it and shows the basis
+        found = narration_lint.lint_floor(self.chapter(40), 1, articulation_wpm=198)
+        self.assertEqual(len(found), 1, found)
+        self.assertIn("below the chapter floor 1 min", found[0])
+        self.assertIn("0.2 min", found[0])
+        self.assertIn("198 wpm articulation", found[0])
+        self.assertIn("1.2 s of authored pauses", found[0])
+
+    def test_an_at_floor_chapter_passes(self) -> None:
+        # 200 words at 198 wpm = 60.6 s speech, plus ten 600 ms pauses:
+        # 66.6 s against a 1-minute floor
+        self.assertEqual(narration_lint.lint_floor(self.chapter(200), 1, articulation_wpm=198), [])
+
+    def test_the_reading_rate_fallback_figures_the_estimate_without_double_counting(self) -> None:
+        # no measured articulation: the global rate already contains the
+        # silences, so pauses are not added again (200 words at 100 wpm = 2.0 min)
+        found = narration_lint.lint_floor(self.chapter(200), 3, reading_rate_wpm=100)
+        self.assertTrue(any("2.0 min is below the chapter floor 3 min" in f for f in found), found)
+        self.assertIn("silences included", found[0])
+
+    def test_no_rate_to_estimate_against_refuses_by_name(self) -> None:
+        found = narration_lint.lint_floor(self.chapter(20), 27)
+        self.assertTrue(any("no rate is declared" in f for f in found), found)
+
+    def test_lint_carries_the_floor_when_asked_and_skips_it_otherwise(self) -> None:
+        data = {"lines": [line("En 1610, el palatino abre la investigación, por orden del rey.", "hook", ["c1"])]}
+        self.assertFalse(any("floor" in f for f in narration_lint.lint(data)))
+        found = narration_lint.lint(data, floor_min=27, articulation_wpm=198)
+        self.assertTrue(any("floor:" in f and "27 min" in f for f in found), found)
+
+    def test_the_command_refuses_an_under_floor_file_on_a_floor_channel(self) -> None:
+        # pasado-oscuro declares the 27-minute floor: a two-line proof piece
+        # fails this check by design —test scale is not a chapter
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "proof.yaml"
+            path.write_text(yaml.safe_dump({"lines": [
+                line("En lo alto de la torre, colgaba una campana sin sonido, y aun así sonaba.", "hook", ["c1"]),
+                line("Nadie la había oído en cincuenta años, pero sonaba cada noche.")]}), encoding="utf-8")
+            result = subprocess.run([sys.executable, str(ROOT / "tools" / "narration_lint.py"), str(path),
+                                     "--channel", "pasado-oscuro"], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        self.assertIn("floor: estimated duration", result.stdout)
+        self.assertIn("27 min", result.stdout)
+        self.assertIn("floor 1", result.stdout)
+
+    def test_the_command_asks_no_floor_of_a_channel_that_declares_none(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "proof.yaml"
+            path.write_text(yaml.safe_dump({"lines": [
+                line("En lo alto de la torre, colgaba una campana sin sonido, y aun así sonaba.", "hook", ["c1"])]}), encoding="utf-8")
+            result = subprocess.run([sys.executable, str(ROOT / "tools" / "narration_lint.py"), str(path),
+                                     "--channel", "desde-el-inmaterium"], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("floor 0", result.stdout)
+
+
 class TheFlagsCase(unittest.TestCase):
     def test_the_ceiling_is_a_flag_not_a_constant(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
