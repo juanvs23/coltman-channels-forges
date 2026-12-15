@@ -334,7 +334,15 @@ on it. The fixes, wired end to end:
   deterministically by timeline time (scene items, else the episode-level
   collected ticker, else none), and inline SVG accents (corner marks,
   timeline rule with a tick per scene boundary). Stills stay timed by
-  manifest spans, never guessed.
+  manifest spans, never guessed. **2026-12-15 (v5 polish): every HTML text
+  layer is transient** —entrance, readable dwell, exit; nothing textual
+  dwells a whole scene (banner gone within ~8 s of its scene start, ticker
+  in bursts at the opening/act transitions/reveal moments, labelled
+  timeline only at intro/dated scenes/closure; progress bars transient
+  too —brief windows only, no always-on element; full-screen timeline and
+  reveal-numbers takeovers replace the still for their spans in the
+  worked chapter builder). Contract: `workers/render.md` *Transient
+  overlay rule*; craft: assembler *Every HTML text layer is transient*.
 - **Measured on the re-rendered episode** (same 11 texts; `measure_v2.py`,
   librosa pyin, same method on v1 and v2 fragments): escalation F0 peak
   ~144 Hz → ~103 Hz against a ~90 Hz neutral base; **max consecutive-line

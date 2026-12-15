@@ -55,23 +55,54 @@ segmented lines). The composition then carries:
   slowly (zoom in/out, pan) across its full extended span, direction chosen
   deterministically per scene index;
 - **banner clips** —one HTML clip per scene that declares a banner, timed
-  exactly to the scene span, animated in (~0.3 s after the scene start) and
-  out (before the scene end) on the GSAP timeline; the card carries an
+  to its transient window on the GSAP timeline: in (~0.5 s after the scene
+  start), readable dwell, out and gone within ~8 s —never the whole scene
+  span (stills spans run tens of seconds to minutes); the card carries an
   inline-SVG date medallion beside the title/date/key point text;
-- **ticker clips** —one top-bar HTML clip per scene, its inner track
-  (the item set duplicated once) translated by GSAP from 0% to −50% across
-  the scene span, linear —a seamless, seek-deterministic marquee. Items:
+- **ticker clips** —top-bar HTML clips in BURSTS only (opening ~20 s, act
+  transitions, reveal/number moments —windows derived from the scene spans
+  and documented per episode, e.g. in an overlay dwell audit), each burst's
+  inner track (the item set duplicated once) translated by GSAP at the
+  episode's reading speed inside its window, linear
+  —seek-deterministic; no ticker clip exists outside its windows. Items:
   the scene's own `ticker` when declared, else the episode-level collected
   ticker (all scenes' items, first-appearance order, deduplicated), else
   no ticker clips at all;
-- **an SVG overlay clip** spanning the composition: corner marks and a
-  timeline rule whose ticks/dots sit at the exact scene-boundary fractions
-  of the total —grave register, no clip-art.
+- **an SVG overlay clip** spanning the composition: corner marks and a thin
+  timeline progress rule whose ticks/dots sit at the exact scene-boundary
+  fractions of the total —the LABELLED timeline (tick labels/dates on
+  their band) shows only at the intro, dated scenes and closure; the thin
+  progress sense may persist between windows (it carries no text).
+  Grave register, no clip-art.
+
+**Transient overlay rule (v5, operator verdict 2026-12-15).** Every HTML
+text layer has an entrance, a readable dwell and an exit; nothing textual
+dwells a whole scene. Worked windows on the Báthory chapter
+(`tests/e2e/full-chapter-bathory/build_composition_max.py`): banner in
++0.5 s, gone +7.6 s; kinetic statement front-loaded, gone +6.7 s; marquee
+bursts as above (max 20 s); labelled timeline gone +8.1 s after each dated
+scene start. **The progress bars are transient too (addendum):** the top
+progress bar and the bottom timeline rule/fill show only in brief windows
+(opening seconds, act transitions, closure; the bottom rule shares the
+labelled windows) —their fill values tween underneath the whole timeline
+so any window reads exact, but no bar is ever permanently visible. No
+element is always on: when no layer is scheduled, the frame is the still
+(+ its crossfade/Ken Burns movement) and the narration only.
+**Takeover segments** where the script calls for them: for a documented
+span the still yields (crossfade out/in) to a full-screen centered HTML/SVG
+sequence —e.g. an early timeline overview (markers at their
+narration-time fractions) and a reveal numbers sequence (centered
+count-up bars replacing the still) —then the still resumes; takeover
+windows are listed in the overlay dwell audit like every other layer.
+Verify after render with an overlay dwell audit (per layer: window vs
+scene span, max dwell per element class, takeover windows) plus
+thumbnails inside and after each window type, takeover moments included.
 
 Absent intent ⇒ absent layer: a v1 composition (shot only) still builds and
 renders, with crossfade/Ken Burns/SVG execution over the stills and no
 banner or ticker invented. Verify after render, in addition to the v1
-checks: extracted thumbnails at a banner moment, a ticker moment and a
+checks: extracted thumbnails at a banner moment (inside its dwell), the
+same layer AFTER its exit window (gone), a ticker burst on and off, and a
 mid-fade moment (scene boundary + ~0.3 s) show the layers on the right span.
 
 **The port.** Any renderer takes one composition directory and answers an MP4

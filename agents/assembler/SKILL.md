@@ -295,6 +295,25 @@ carries, on top of the timed stills:
   medallion in the banner. Minimal and tasteful; no clip-art, no text the
   inputs do not carry.
 
+**Every HTML text layer is transient (operator verdict 2026-12-15).** Each
+text layer —banner, kinetic statement, marquee ticker, labelled timeline,
+number graphics— has an entrance, a readable dwell and an exit; nothing
+textual dwells a whole scene, however long the still's span runs. Worked
+shape: banner in at scene start +~0.5 s and gone within ~8 s; statement
+front-loaded and gone within ~8 s; the marquee only in bursts (opening,
+act transitions, reveal/number moments —windows derived from the scene
+spans and recorded in an overlay dwell audit); the labelled timeline only
+at the intro, dated scenes and closure; number bars only during the
+reveal moment. The progress bars are transient too: top bar and bottom
+rule show only briefly (opening seconds, act transitions, closure), and
+no element is always on —between windows the frame is the still (with its
+crossfade/Ken Burns) and the narration only. Where the script calls for
+it, a takeover segment replaces the still for its span (crossfade out/in):
+a full-screen centered timeline overview early, and a centered
+numbers/bars sequence at the reveal, each documented in the audit.
+Verification extracts frames inside a window and after its exit: the
+layer must be present in the first and provably gone in the second.
+
 Absent intent fields stay absent: no banner is authored, no ticker item
 invented, no still requested, because a layer is missing. The layers are
 execution of declared intent, not a second directing pass.
@@ -389,6 +408,18 @@ Before delivering, every check is answered yes or the run stops with a gap:
   minimal inline SVG accents; where intent is absent, no such layer was
   authored; extracted frames include a banner moment, a ticker moment and a
   mid-fade moment when those layers exist;
+- **text overlays transient** —every HTML text layer (banner, statement,
+  ticker, labelled timeline, number graphics) has an entrance, a readable
+  dwell and an exit inside its scene span, with the ticker confined to
+  documented bursts (opening, act transitions, reveal moments) and the
+  labelled timeline to intro/dated/closure windows; nothing textual
+  dwells a whole scene, and the progress bars are transient too (brief
+  windows only —no always-on element; between windows, still + narration
+  only); takeover segments (early timeline overview, reveal numbers
+  sequence) replace the still for their documented spans and yield back
+  with crossfades; the overlay dwell audit lists each window (progress
+  and takeovers included) against its scene span and the max dwell per
+  element class, and after-exit frames prove the exit;
 - **stages durable** —the store has exactly one row per committed stage, each
   with an existing artifact and its observed SHA-256, and no stage is committed
   before its predecessor;
