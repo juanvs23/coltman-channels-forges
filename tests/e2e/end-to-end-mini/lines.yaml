@@ -1,0 +1,34 @@
+# P4.1 end-to-end mini-episode lines (feature full-stack-audio-pipeline).
+# Five invented grave-documentary Spanish lines, 12-20 words each, no digits.
+# Arc: hook (neutral) -> context (neutral) -> escalation (angry 0.5) ->
+# reveal (sad 0.3) -> closure (sad 0.3), per pasado-oscuro
+# narrator.emotion_policy (channels/pasado-oscuro/profile.yaml): absent/null =
+# neutral; escalation angry/0.5; reveal sad/0.3; closure sad/0.3.
+# segmented.yaml carries the same texts in the segmenter shape; texts are
+# identical in both files (verified in the run log).
+lines:
+  - id: L1
+    scene: hook
+    words: 20
+    emotion: null
+    text: "Aquella noche, el pueblo durmió con las puertas atrancadas y las lámparas encendidas, sin saber qué sombra rondaba las calles."
+  - id: L2
+    scene: context
+    words: 20
+    emotion: null
+    text: "Durante semanas, llegaron cartas sin remitente, empapadas por la humedad, y nadie se atrevía a leerlas todas en voz alta."
+  - id: L3
+    scene: escalation
+    words: 20
+    emotion: {emotion: angry, intensity: 0.5}
+    text: "Era mentira, todo era una mentira preparada con paciencia, y alguien vigilaba la casa desde el campanario durante meses enteros."
+  - id: L4
+    scene: reveal
+    words: 20
+    emotion: {emotion: sad, intensity: 0.3}
+    text: "Cuando abrieron el último sobre, encontraron solo una llave antigua y una nota breve, escrita con tinta corrida de siempre."
+  - id: L5
+    scene: closure
+    words: 20
+    emotion: {emotion: sad, intensity: 0.3}
+    text: "Enterraron la llave al amanecer, sin testigos ni ruido, y el pueblo intentó dormir, aunque nunca volvió a estar tranquilo."

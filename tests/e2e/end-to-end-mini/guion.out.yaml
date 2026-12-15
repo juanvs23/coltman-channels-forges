@@ -1,0 +1,26 @@
+title: pasado-oscuro/end-to-end-mini
+lines:
+- voice: storyteller-grave
+  text: Aquella noche, el pueblo durmió con las puertas atrancadas y las lámparas encendidas, sin saber qué sombra rondaba las calles.
+  pause_after_ms: 800
+- voice: storyteller-grave
+  text: Durante semanas, llegaron cartas sin remitente, empapadas por la humedad, y nadie se atrevía a leerlas todas en voz alta.
+  pause_after_ms: 600
+- voice: storyteller-grave
+  text: Era mentira, todo era una mentira preparada con paciencia, y alguien vigilaba la casa desde el campanario durante meses enteros.
+  pause_after_ms: 800
+  emotion:
+    angry: 1.0
+    intensity: 0.5
+- voice: storyteller-grave
+  text: Cuando abrieron el último sobre, encontraron solo una llave antigua y una nota breve, escrita con tinta corrida de siempre.
+  pause_after_ms: 600
+  emotion:
+    sad: 1.0
+    intensity: 0.3
+- voice: storyteller-grave
+  text: Enterraron la llave al amanecer, sin testigos ni ruido, y el pueblo intentó dormir, aunque nunca volvió a estar tranquilo.
+  pause_after_ms: 0
+  emotion:
+    sad: 1.0
+    intensity: 0.3

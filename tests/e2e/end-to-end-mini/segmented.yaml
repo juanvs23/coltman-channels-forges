@@ -1,0 +1,62 @@
+# P4.1 segmented mini-episode (feature full-stack-audio-pipeline).
+# Segmenter shape exactly as tools/guion.py accepts it (tests/test_guion.py
+# fixtures; tests/e2e/segmenter-cap2/evidence/segmented-cap2.yaml): every line
+# carries scene/text/voice/speaker/pause_after_ms/claims/gap/cta, and emotion
+# in the policy shorthand copied verbatim from pasado-oscuro
+# narrator.emotion_policy -- null on the neutral hook/context lines (base
+# narration carries no forced emotion), {angry, 0.5} on escalation,
+# {sad, 0.3} on reveal and closure. pause_after_ms sits in the ordinary
+# 500-800 ms band (profile.md spacing target ~600 ms); the last line is 0.
+# Texts are identical to lines.yaml.
+episode: pasado-oscuro/end-to-end-mini
+
+lines:
+  - scene: hook
+    text: "Aquella noche, el pueblo durmió con las puertas atrancadas y las lámparas encendidas, sin saber qué sombra rondaba las calles."
+    voice: narration
+    speaker: null
+    pause_after_ms: 800
+    emotion: null
+    claims: []
+    gap: null
+    cta: null
+
+  - scene: context
+    text: "Durante semanas, llegaron cartas sin remitente, empapadas por la humedad, y nadie se atrevía a leerlas todas en voz alta."
+    voice: narration
+    speaker: null
+    pause_after_ms: 600
+    emotion: null
+    claims: []
+    gap: null
+    cta: null
+
+  - scene: escalation
+    text: "Era mentira, todo era una mentira preparada con paciencia, y alguien vigilaba la casa desde el campanario durante meses enteros."
+    voice: narration
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: angry, intensity: 0.5}
+    claims: []
+    gap: null
+    cta: null
+
+  - scene: reveal
+    text: "Cuando abrieron el último sobre, encontraron solo una llave antigua y una nota breve, escrita con tinta corrida de siempre."
+    voice: narration
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: sad, intensity: 0.3}
+    claims: []
+    gap: null
+    cta: null
+
+  - scene: closure
+    text: "Enterraron la llave al amanecer, sin testigos ni ruido, y el pueblo intentó dormir, aunque nunca volvió a estar tranquilo."
+    voice: narration
+    speaker: null
+    pause_after_ms: 0
+    emotion: {emotion: sad, intensity: 0.3}
+    claims: []
+    gap: null
+    cta: null
