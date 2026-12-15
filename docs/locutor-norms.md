@@ -422,3 +422,58 @@ before/after gate):
   (`mix_groups.py --crossfade-ms`, default 1000; 0 reproduces it).
   The type cache stays available for minis, but a full episode's cues
   are generated per moment and saved with the episode evidence.
+
+## 12. Chapter length: the SEO decision comes before drafting (2026-12-15, `chapter-scale-seo`)
+
+Operator rule (2026-12-15, v4 addendum): test pieces of a minute or two
+were proofs, not chapters. **A chapter runs 27 minutes and up, governed
+by the SEO analysis at the moment — that analysis sets the size of the
+videos, and scripts are written to that target.** Wired as contract,
+not as a hope:
+
+- **SEO decides, before drafting.** Oficio `seo`'s chapter-length
+  analysis (`topic_options`: live top-video lengths in the niche/topic,
+  platform long-form retention norms, channel analytics when available —
+  each checked at production time, each unknown named) emits a range,
+  chooses `target_duration_min` and records target + rationale into the
+  chapter brief as the writer's required input. The tail flow's late
+  `seo` stage (`seo_package`) only carries and confirms the recorded
+  target against the finished script; setting it there would be the
+  afterthought this rule exists to prevent.
+- **The profile carries the floor, not the target.**
+  `seo.chapter_floor_min` (`pasado-oscuro`: 27, provenance dated in the
+  profile; optional everywhere, integer minutes) is a hard lower bound
+  the per-chapter choice must respect —read by `tools/brief.py` (it
+  travels as a rule) and enforced by the lint below. It is not the dead
+  per-script `target_duration_min` read removed 2026-12-12: that figure
+  made one chapter inherit a whole script's minutes; this floor bounds
+  each chapter's own SEO-chosen target.
+- **The estimate that is judged is the segmenter's formula.**
+  `speech_s = speech_words / articulation_wpm × 60 + Σ pause_after_ms`
+  (§3), with the writer's reading-rate back-fill (`words /
+  reading_rate_wpm`) shown alongside. The two diverge whenever authored
+  spacing does not fully close the articulation→global gap (the first
+  full chapter: 27.44 min binding vs 32.09 min reading-rate, global
+  achieved 181.3 wpm against the declared 155) —so both are shown in the
+  chapter brief and the floor is judged on the binding, lower figure.
+  A corollary for planning sizes: at 198 wpm articulation with in-band
+  pauses, a 27-minute chapter needs ~4,970 words, not the ~4,300 the
+  reading-rate approximation sketches; the precise formula governs.
+- **The lint refuses under-floor chapters, with the estimate shown.**
+  `tools/narration_lint.py <segmented> --channel <id>` extends the
+  existing estimate path: under the declared floor it exits 1 naming
+  the estimate and its basis (the approved 1:43 v3 proof piece measures
+  1.4 min against pasado-oscuro's 27 floor —by design, it is not a
+  chapter). A channel declaring no floor is not checked.
+- **Length is bought with story mass.** Chapter-scale structure (act
+  map, open-loop chains, recap beats, sustained plain register) is
+  `craft/scenes.md` § *Chapter scale*; padding, slower words and rarer
+  vocabulary to reach a number are defects in the same breath. A target
+  the material cannot honestly fill goes back to `seo`, not into the
+  prose.
+- **Proven on the first full chapter script**
+  (`tests/e2e/full-chapter-pasado-oscuro/`: 182 lines, 4,974 words,
+  27.44 min binding estimate, lint clean, guion exit 0 —script pass
+  only; renders and the delivered-duration measurement are the
+  follow-up pass, and the estimate-vs-render gap above is the known
+  risk carried into it).

@@ -2,6 +2,44 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-15 · chapters are 27 minutes and up, governed by SEO: length decided before drafting + first full chapter script (chapter-scale-seo)
+
+Operator rule (v4 addendum): the 1:43 pieces were test scale, approved
+for quality and corrected for length —**a chapter runs 27 minutes and
+up, governed by the SEO analysis at the moment, and scripts are written
+to that target**. Wired end to end this pass (script + governance only;
+no renders): oficio `seo` gains the chapter-length analysis in
+`topic_options` (live top-video lengths, long-form retention norms,
+channel analytics when available; range + chosen `target_duration_min`
++ rationale into the chapter brief before drafting, hard floor bound;
+the tail flow's late `seo_package` carries/confirms the recorded
+target —stated honestly, the flow YAML is unchanged). The floor lives
+at `seo.chapter_floor_min` (schema `[wired]`, hand-checked 1..120;
+`pasado-oscuro` declares 27 with dated provenance; guide shows it
+optional; `brief.py` carries it in the seo block). Writer contract:
+`craft/scenes.md` § *Chapter scale* (act map, open-loop chains, recap
+beats, sustained plain register, estimate honesty), screenwriter
+requires the brief's target before drafting and checks the back-filled
+estimate against it, segmenter reports the measured estimate against
+the target and flags under-floor by name, production honours the
+recorded target as context only. `narration_lint --channel` refuses
+under-floor chapters with the estimate and basis shown (the v3 proof
+piece measures 1.4 min against the 27 floor). The two 2026-12-12
+doctrine locks were replaced for this stated contract change (what
+survives: script total = sum of chapters, no chapter inherits another's
+figure, shortfall is declared/confessed, never padded).
+**First full chapter script** (`tests/e2e/full-chapter-pasado-oscuro/`):
+182 lines, 4,974 words continuing the v3 universe without contradiction,
+authored in act parts and merged (parts deleted; merged files are the
+source). Estimate math in its brief: speech 4,974/198×60 = 1,507.3 s +
+pauses 138.9 s = **27.44 min binding** (inside the 27–32 target range;
+reading-rate figure 32.09 min shown alongside —the gap is authored
+spacing vs the 155 global rate, and renders next pass measure it).
+Lint 0 violations, guion exit 0, `tests/test_chapter_script.py` locks
+scale/ramp/intent/continuity. Suite: 213 → 227 tests OK. Rationale: `docs/locutor-norms.md` §12.
+Next pass (operator-approved scale): full render chain serialised on GPU
++ delivered-duration measurement.
+
 ## 2026-12-15 · music per moment + voice cuts diagnosed at the owner (music-voice-fixes-v4)
 
 Operator verdict on v3 (liked; time/images/rhythm well): (1) the music
