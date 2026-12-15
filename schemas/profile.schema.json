@@ -297,6 +297,190 @@
           "maximum": 260,
           "x-status": "planned",
           "x-why": "How fast the chosen voice speaks WITHOUT silences, measured with that voice (not a taste). The segmenter needs it to size the silence: duration = speech words / articulation_wpm + the sum of the pauses, and the pauses are sized so the piece lands on reading_rate_wpm. Optional because it exists only once the voice has been measured; without it the segmenter reports the global rate it achieved and refuses to claim it met the target."
+        },
+        "emotion_policy": {
+          "type": "object",
+          "additionalProperties": false,
+          "x-status": "wired",
+          "x-why": "Optional. Per-channel emotion policy for narration lines: an optional `base` direction and optional per-scene-function overrides (`scenes`), keyed by the scene functions of craft/scenes.md (hook, context, escalation, reveal, turn, closure, cta) the segmenter already emits as `scene`. Absence of the whole policy, of `base`, or of a scene entry means NEUTRAL for that line: no emotion is emitted and none is invented. The segmenter reads this block from the profile directly, exactly as it reads reading_rate_wpm/articulation_wpm; brief.py deliberately excludes it, as it excludes the rates. Wiring: segmenter assigns the entry per narration line, tools/guion.py converts it to the voice socket's Emotion shape (one axis at full weight, intensity as given).",
+          "properties": {
+            "base": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["emotion", "intensity"],
+              "x-status": "wired",
+              "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
+              "properties": {
+                "emotion": {
+                  "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                  "x-status": "wired",
+                  "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
+                },
+                "intensity": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1,
+                  "x-status": "wired",
+                  "x-why": "Global emotion strength 0..1, mapped by the voice socket onto emo_alpha. Measured prototype cells (channel-studio tests/e2e/index-tts-prototype): sad alpha 0.3 barely moved F0 (89-90 Hz vs 87-88 neutral) and mildly slowed pace; alpha 1.0 collapsed sad pace to ~75 wpm and multiplied pauses. Extreme intensities are legal schema values but no channel default uses them (docs/locutor-norms.md section 8)."
+                }
+              }
+            },
+            "scenes": {
+              "type": "object",
+              "additionalProperties": false,
+              "x-status": "wired",
+              "x-why": "Overrides keyed by existing scene-function names only (craft/scenes.md section The seven functions; the segmenter's emitted `scene` values). A key outside the seven is refused: an invented scene type has no writer and no reader.",
+              "properties": {
+                "hook": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["emotion", "intensity"],
+                  "x-status": "wired",
+                  "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
+                  "properties": {
+                    "emotion": {
+                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "x-status": "wired",
+                      "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
+                    },
+                    "intensity": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "x-status": "wired",
+                      "x-why": "Global emotion strength 0..1, mapped by the voice socket onto emo_alpha. Measured prototype cells (channel-studio tests/e2e/index-tts-prototype): sad alpha 0.3 barely moved F0 (89-90 Hz vs 87-88 neutral) and mildly slowed pace; alpha 1.0 collapsed sad pace to ~75 wpm and multiplied pauses. Extreme intensities are legal schema values but no channel default uses them (docs/locutor-norms.md section 8)."
+                    }
+                  }
+                },
+                "context": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["emotion", "intensity"],
+                  "x-status": "wired",
+                  "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
+                  "properties": {
+                    "emotion": {
+                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "x-status": "wired",
+                      "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
+                    },
+                    "intensity": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "x-status": "wired",
+                      "x-why": "Global emotion strength 0..1, mapped by the voice socket onto emo_alpha. Measured prototype cells (channel-studio tests/e2e/index-tts-prototype): sad alpha 0.3 barely moved F0 (89-90 Hz vs 87-88 neutral) and mildly slowed pace; alpha 1.0 collapsed sad pace to ~75 wpm and multiplied pauses. Extreme intensities are legal schema values but no channel default uses them (docs/locutor-norms.md section 8)."
+                    }
+                  }
+                },
+                "escalation": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["emotion", "intensity"],
+                  "x-status": "wired",
+                  "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
+                  "properties": {
+                    "emotion": {
+                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "x-status": "wired",
+                      "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
+                    },
+                    "intensity": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "x-status": "wired",
+                      "x-why": "Global emotion strength 0..1, mapped by the voice socket onto emo_alpha. Measured prototype cells (channel-studio tests/e2e/index-tts-prototype): sad alpha 0.3 barely moved F0 (89-90 Hz vs 87-88 neutral) and mildly slowed pace; alpha 1.0 collapsed sad pace to ~75 wpm and multiplied pauses. Extreme intensities are legal schema values but no channel default uses them (docs/locutor-norms.md section 8)."
+                    }
+                  }
+                },
+                "reveal": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["emotion", "intensity"],
+                  "x-status": "wired",
+                  "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
+                  "properties": {
+                    "emotion": {
+                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "x-status": "wired",
+                      "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
+                    },
+                    "intensity": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "x-status": "wired",
+                      "x-why": "Global emotion strength 0..1, mapped by the voice socket onto emo_alpha. Measured prototype cells (channel-studio tests/e2e/index-tts-prototype): sad alpha 0.3 barely moved F0 (89-90 Hz vs 87-88 neutral) and mildly slowed pace; alpha 1.0 collapsed sad pace to ~75 wpm and multiplied pauses. Extreme intensities are legal schema values but no channel default uses them (docs/locutor-norms.md section 8)."
+                    }
+                  }
+                },
+                "turn": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["emotion", "intensity"],
+                  "x-status": "wired",
+                  "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
+                  "properties": {
+                    "emotion": {
+                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "x-status": "wired",
+                      "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
+                    },
+                    "intensity": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "x-status": "wired",
+                      "x-why": "Global emotion strength 0..1, mapped by the voice socket onto emo_alpha. Measured prototype cells (channel-studio tests/e2e/index-tts-prototype): sad alpha 0.3 barely moved F0 (89-90 Hz vs 87-88 neutral) and mildly slowed pace; alpha 1.0 collapsed sad pace to ~75 wpm and multiplied pauses. Extreme intensities are legal schema values but no channel default uses them (docs/locutor-norms.md section 8)."
+                    }
+                  }
+                },
+                "closure": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["emotion", "intensity"],
+                  "x-status": "wired",
+                  "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
+                  "properties": {
+                    "emotion": {
+                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "x-status": "wired",
+                      "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
+                    },
+                    "intensity": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "x-status": "wired",
+                      "x-why": "Global emotion strength 0..1, mapped by the voice socket onto emo_alpha. Measured prototype cells (channel-studio tests/e2e/index-tts-prototype): sad alpha 0.3 barely moved F0 (89-90 Hz vs 87-88 neutral) and mildly slowed pace; alpha 1.0 collapsed sad pace to ~75 wpm and multiplied pauses. Extreme intensities are legal schema values but no channel default uses them (docs/locutor-norms.md section 8)."
+                    }
+                  }
+                },
+                "cta": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["emotion", "intensity"],
+                  "x-status": "wired",
+                  "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
+                  "properties": {
+                    "emotion": {
+                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "x-status": "wired",
+                      "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
+                    },
+                    "intensity": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "x-status": "wired",
+                      "x-why": "Global emotion strength 0..1, mapped by the voice socket onto emo_alpha. Measured prototype cells (channel-studio tests/e2e/index-tts-prototype): sad alpha 0.3 barely moved F0 (89-90 Hz vs 87-88 neutral) and mildly slowed pace; alpha 1.0 collapsed sad pace to ~75 wpm and multiplied pauses. Extreme intensities are legal schema values but no channel default uses them (docs/locutor-norms.md section 8)."
+                    }
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },

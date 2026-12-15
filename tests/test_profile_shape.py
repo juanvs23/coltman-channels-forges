@@ -25,6 +25,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
+import brief as channel_brief  # noqa: E402
 import validate as channel_validate  # noqa: E402
 
 LIVE = ("pasado-oscuro", "desde-el-inmaterium")
@@ -46,6 +47,21 @@ OPTIONAL_COMMENTED = {
     "structure.delivery.ratio.long",
     "structure.delivery.ratio.short",
     "structure.delivery.shorts_are",
+    "narrator.emotion_policy.base",  # [wired, optional] shown commented in the guide
+    "narrator.emotion_policy.base.emotion",
+    "narrator.emotion_policy.base.intensity",
+    "narrator.emotion_policy.scenes.hook",  # [wired, optional] scenes the guide shows
+    "narrator.emotion_policy.scenes.hook.emotion",  # commented (absent = neutral)
+    "narrator.emotion_policy.scenes.hook.intensity",
+    "narrator.emotion_policy.scenes.context",
+    "narrator.emotion_policy.scenes.context.emotion",
+    "narrator.emotion_policy.scenes.context.intensity",
+    "narrator.emotion_policy.scenes.turn",
+    "narrator.emotion_policy.scenes.turn.emotion",
+    "narrator.emotion_policy.scenes.turn.intensity",
+    "narrator.emotion_policy.scenes.cta",
+    "narrator.emotion_policy.scenes.cta.emotion",
+    "narrator.emotion_policy.scenes.cta.intensity",
 }
 
 # Dotted literals that are not profile paths.
@@ -141,6 +157,26 @@ class TheShapeCase(unittest.TestCase):
         for name, profile in self.live.items():
             self.assertNotIn("target_duration_min", profile_paths(profile), name)
 
+    def test_the_emotion_policy_is_declared_by_pasado_and_absent_elsewhere(self) -> None:
+        # Point 3 (full-stack-audio-pipeline): pasado-oscuro declares the conservative
+        # measured defaults; desde-el-inmaterium is untouched (absent policy = neutral).
+        policy = self.live["pasado-oscuro"]["narrator"]["emotion_policy"]
+        self.assertEqual(policy["scenes"]["reveal"], {"emotion": "sad", "intensity": 0.3})
+        self.assertEqual(policy["scenes"]["escalation"], {"emotion": "angry", "intensity": 0.5})
+        self.assertEqual(policy["scenes"]["closure"], {"emotion": "sad", "intensity": 0.3})
+        self.assertNotIn("base", policy)
+        self.assertNotIn("emotion_policy", self.live["desde-el-inmaterium"]["narrator"])
+
+    def test_the_brief_excludes_the_policy_exactly_as_it_excludes_the_rates(self) -> None:
+        # The segmenter reads reading_rate_wpm/articulation_wpm from the profile
+        # directly; brief.py's narrator block has never carried them. The emotion
+        # policy travels the same channel (agents/segmenter World table), so the
+        # brief excludes it too — pinned here so the exclusion stays deliberate.
+        narrator = channel_brief.brief("pasado-oscuro")["narrator"]
+        self.assertNotIn("emotion_policy", narrator)
+        self.assertNotIn("reading_rate_wpm", narrator)
+        self.assertNotIn("articulation_wpm", narrator)
+
     def test_the_guide_names_no_phantom_test(self) -> None:
         guide = (ROOT / "channels/profile.guide.yaml").read_text(encoding="utf-8")
         self.assertNotIn("test_profile_readers", guide)
@@ -170,6 +206,26 @@ class TheRefusalCase(unittest.TestCase):
         broken["retention"]["cta"]["gap_ms"] = 99999
         errors = channel_validate.validate_profile(broken)
         self.assertTrue(any("gap_ms" in error for error in errors), errors)
+
+    def test_an_emotion_intensity_out_of_range_is_refused(self) -> None:
+        broken = copy.deepcopy(self.profile)
+        broken["narrator"]["emotion_policy"]["scenes"]["reveal"]["intensity"] = 1.5
+        errors = channel_validate.validate_profile(broken)
+        self.assertTrue(any("intensity" in error for error in errors), errors)
+
+    def test_an_unknown_emotion_axis_is_refused(self) -> None:
+        broken = copy.deepcopy(self.profile)
+        broken["narrator"]["emotion_policy"]["scenes"]["reveal"]["emotion"] = "joyful"
+        errors = channel_validate.validate_profile(broken)
+        self.assertTrue(any("joyful" in error for error in errors), errors)
+
+    def test_an_invented_scene_key_in_the_policy_is_refused(self) -> None:
+        # `peak` is a planning resolution, not a scene function: the policy keys
+        # are the seven functions of craft/scenes.md and nothing else.
+        broken = copy.deepcopy(self.profile)
+        broken["narrator"]["emotion_policy"]["scenes"]["peak"] = {"emotion": "angry", "intensity": 0.5}
+        errors = channel_validate.validate_profile(broken)
+        self.assertTrue(any("peak" in error for error in errors), errors)
 
 
 if __name__ == "__main__":

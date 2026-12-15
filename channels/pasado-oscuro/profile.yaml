@@ -108,6 +108,27 @@ narrator:
   articulation_wpm: 198               # [planned] this voice's measured rate in this engine (no silences,
                                       # measured 2026-12-08, reconfirmed fixed 2026-12-13); kept at 198
                                       # because the reference's 179 wpm cannot be rendered here
+  emotion_policy:                     # [wired, optional] contract 6 — per-scene emotion directions.
+                                      # Absent entry = NEUTRAL: base narration carries no forced
+                                      # emotion and none is invented. Defaults are conservative
+                                      # and measured (IndexTTS-2.5 prototype, 2026-12-13,
+                                      # tests/e2e/index-tts-prototype/README.md): sad at
+                                      # alpha 0.3 barely moved F0 (89-90 Hz vs 87-88 neutral)
+                                      # and slowed pace only mildly; alpha-1.0 extremes are
+                                      # NOT defaults — sad at alpha 1.0 collapsed pace to
+                                      # ~75 wpm with multiplied pauses, and angry at alpha 1.0
+                                      # spiked F0 toward falsetto (recorded at Point-3 intake).
+                                      # Mid intensities stay <= 0.6. Rationale and the
+                                      # alpha mapping: docs/locutor-norms.md section 8.
+                                      # Ear verdicts on these directions: operator-pending.
+    scenes:
+      escalation: { emotion: angry, intensity: 0.5 }  # action/pressure peak: angry at
+                                      # MID intensity, never the alpha-1.0 extreme
+      reveal: { emotion: sad, intensity: 0.3 }        # revelation: sad at LOW intensity,
+                                      # the measured alpha-0.3 cell class
+      closure: { emotion: sad, intensity: 0.3 }       # calm/reset: sad at LOW intensity,
+                                      # the measured alpha-0.3 cell class
+    # hook / context / turn / cta carry no entry on purpose: base narration is neutral.
 
 # -----------------------------------------------------------------------------
 # CONTRACT 3 — RETENTION

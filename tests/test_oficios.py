@@ -182,6 +182,18 @@ class TheHandoffCase(unittest.TestCase):
         self.assertNotIn("pauses that carry weight", read(ROOT / "agents" / "production")[1])
         self.assertIn("articulation_wpm", (ROOT / "schemas" / "profile.schema.json").read_text(encoding="utf-8"))
 
+    def test_the_segmenter_assigns_emotion_from_the_profile_policy_never_invents_it(self) -> None:
+        # Point 3 (full-stack-audio-pipeline): the segmenter copies the profile's
+        # narrator.emotion_policy entry per narration line; absent entry/base/policy
+        # is neutral (emotion: null), dialogue is never directed, and no axis or
+        # intensity is invented from the segmenter's side.
+        body = read(ROOT / "agents" / "segmenter")[1]
+        self.assertIn("narrator.emotion_policy", body)
+        self.assertIn("emotion: null", body)
+        self.assertIn("never invented", body)
+        self.assertIn("base narration stays neutral", body)
+        self.assertIn("exactly as the rates are", body)
+
     def test_the_segmenters_ordinary_pause_is_the_faithful_band(self) -> None:
         # Reference MP3 measured 2026-12-13: phrase-break gaps median 0.57 s, concentrated
         # in 0.5-0.8 s. Ordinary pauses target that band; routine 1200-1800 ms guidance

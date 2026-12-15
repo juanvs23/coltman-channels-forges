@@ -178,3 +178,60 @@ figures per mode in Spanish (the scale is a global rate); whether a lighter stre
 0.95) is still audible. The operator's ear is the only judge of voice quality here: Claude
 has no audio input, and the local audio model (Qwen2.5-Omni-3B) called every sample
 "natural", so it is not a valid judge.
+
+## 8. Emotion policy per channel (2026-12-14, full-stack-audio-pipeline Point 3)
+
+`narrator.emotion_policy` (optional in `schemas/profile.schema.json`) declares, per
+channel, which emotion narration lines carry:
+
+```yaml
+emotion_policy:
+  base:    {emotion: <axis>, intensity: <0..1>}        # optional default
+  scenes:                                            # optional overrides
+    reveal: {emotion: sad, intensity: 0.3}
+```
+
+An entry is one axis from the closed eight voice-forge `EmotionAxis` names (`happy,
+angry, sad, afraid, disgusted, melancholic, surprised, calm`) at one intensity.
+`scenes` keys are the seven existing scene functions of `craft/scenes.md` (`hook,
+context, escalation, reveal, turn, closure, cta`) —the values the segmenter already
+emits as `scene`; no new scene taxonomy was invented, and a key outside the seven is
+refused by `validate.py`. **Absence is neutral**: no policy, no `base`, or no entry
+for a scene means no emotion is emitted for that line and none is invented.
+
+**Wiring (verified end to end).** The segmenter reads the policy from the profile
+directly —the same channel as `reading_rate_wpm`/`articulation_wpm`, which
+`tools/brief.py` likewise excludes from the brief (pinned in
+`tests/test_profile_shape.py`)— and copies the scene's entry (else `base`, else
+`null`) onto each narration line as `emotion: {emotion, intensity}`. Dialogue lines
+always carry `null`: the policy governs the narrator's voice. `tools/guion.py`
+validates that shorthand strictly (unknown axis, non-numeric or out-of-range
+intensity, a missing or extra key all refuse the guion loudly, like a missing
+`pause_after_ms`) and converts it to the shape voice-forge's domain accepts
+(`domain/script.py` `_emotion`: a mapping of axis -> 0..1 plus `intensity`): the one
+axis at full vector weight (1.0), `intensity` carried as given. Downstream
+voice-forge maps axes -> `emo_vector` and intensity -> `emo_alpha`, so **intensity
+is the only dial**; there is no second, hidden weight. The emitted shape was
+verified against voice-forge's own `parse_dialogue` (sad/angry cells parse to the
+expected `Emotion`; absent parses neutral). One honest gap: the prototype's measured
+cell used a sad vector of 0.8 at alpha 0.3, so 1.0-at-alpha is a convention, not a
+measured combination —the ear verdict is operator-pending (Point 4).
+
+**`pasado-oscuro` defaults (conservative, from the measured prototype,
+`tests/e2e/index-tts-prototype/README.md`, 2026-12-13):**
+
+| Scene | Emotion | Intensity | Why |
+| --- | --- | --- | --- |
+| (base: hook, context, turn, cta) | neutral —no entry | — | Base narration carries no forced emotion |
+| `reveal` | sad | 0.3 | Revelation at LOW intensity: the measured alpha-0.3 sad cell barely moved F0 (89–90 Hz vs 87–88 neutral) and slowed pace only mildly (110–117 vs 122 wpm at duration 1.0) |
+| `closure` | sad | 0.3 | Calm/reset at the same measured low cell |
+| `escalation` | angry | 0.5 | Action/pressure peak at MID intensity, capped ≤0.6 (`happy` is available but unassigned: this channel's grave register does not claim it) |
+
+**Alpha-1.0 extremes are avoided as defaults.** Measured sad at alpha 1.0 collapsed
+pace to ~75 wpm, tripled pause count and raised voiced-fraction cost (21–22 s speech
+for lines that take ~14 s neutral) —the conditioning changes the sampling path, not
+just pitch. Angry and happy at alpha 1.0 were recorded at Point-3 intake
+(`odd/tasks/full-stack-audio-pipeline.md`) as F0 spikes (angry ~250 Hz, falsetto risk;
+happy ~167 Hz): legal schema values, used by no channel default. `desde-el-inmaterium`
+declares no policy and is untouched. Ear verdicts on every direction above are the
+operator's, pending Point 4's mini-episode.

@@ -118,6 +118,59 @@ class TheRefusalCase(unittest.TestCase):
         self.assertIn("names no speaker", self.refused([line("dialogue", None)]))
 
 
+class TheEmotionCase(unittest.TestCase):
+    """Per-line emotion: the segmenter's policy shorthand becomes the voice
+    socket's Emotion mapping (one axis at full weight, intensity as given);
+    absent/null emits nothing; malformed refuses loudly."""
+
+    def directed(self, emotion: object) -> dict:
+        base = line("narration")
+        base["emotion"] = emotion
+        return base
+
+    def refused(self, lines: list[dict]) -> str:
+        with tempfile.TemporaryDirectory() as directory:
+            result = guion(write(directory, lines), "pasado-oscuro")
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        self.assertEqual(result.stdout, "", "a refusal prints no guion")
+        return result.stderr
+
+    def test_a_directed_line_carries_the_converted_emotion(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = write(directory, [self.directed({"emotion": "sad", "intensity": 0.3}),
+                                     self.directed({"emotion": "angry", "intensity": 0.5})])
+            result = guion(path, "pasado-oscuro")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        out = yaml.safe_load(result.stdout)
+        self.assertEqual(out["lines"][0]["emotion"], {"sad": 1.0, "intensity": 0.3})
+        self.assertEqual(out["lines"][1]["emotion"], {"angry": 1.0, "intensity": 0.5})
+
+    def test_a_null_or_absent_emotion_emits_nothing(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = write(directory, [self.directed(None), line("narration")])
+            result = guion(path, "pasado-oscuro")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        out = yaml.safe_load(result.stdout)
+        self.assertTrue(all("emotion" not in item for item in out["lines"]))
+
+    def test_an_unknown_axis_is_refused(self) -> None:
+        self.assertIn("unknown emotion axis 'joyful'",
+                      self.refused([self.directed({"emotion": "joyful", "intensity": 0.3})]))
+
+    def test_a_malformed_emotion_is_refused(self) -> None:
+        for bad in ({"emotion": "sad", "intensity": 1.5},
+                    {"emotion": "sad", "intensity": -0.1},
+                    {"emotion": "sad", "intensity": "loud"},
+                    {"emotion": "sad", "intensity": True},
+                    {"emotion": "sad"},
+                    {"intensity": 0.3},
+                    {"emotion": "sad", "intensity": 0.3, "hint": "grimm"},
+                    "sad",
+                    0.3):
+            self.assertIn("line 1", self.refused([self.directed(bad)]), repr(bad))
+            self.assertIn("emotion", self.refused([self.directed(bad)]), repr(bad))
+
+
 class TheDialogueCase(unittest.TestCase):
     def test_a_cast_speaker_gets_the_cast_voice_and_the_narrator_keeps_the_channel_voice(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

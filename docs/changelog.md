@@ -2,6 +2,26 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-14 · emotion policy per channel: segmenter assigns from the profile, guion.py forwards to the voice socket
+
+`narrator.emotion_policy` joins the profile schema (optional; `[wired]`): a `base`
+direction and per-scene overrides keyed by the seven existing scene functions
+(`craft/scenes.md`), each entry one axis from the closed eight at one intensity
+0..1. Absence —of the policy, the base, or a scene entry— is neutral: nothing is
+emitted and nothing invented. `pasado-oscuro` declares the conservative measured
+defaults (reveal/closure = sad 0.3, the prototype's barely-moving alpha-0.3 cell;
+escalation = angry 0.5, mid and capped ≤0.6; everything else neutral; alpha-1.0
+extremes avoided —sad's measured ~75 wpm collapse, angry's ~250 Hz F0 spike);
+`desde-el-inmaterium` is untouched. The segmenter craft assigns the entry per
+narration line, read from the profile directly like the rates (`brief.py` excludes
+policy exactly as it excludes rates, pinned in `test_profile_shape.py`);
+`tools/guion.py` validates the shorthand strictly and converts it to voice-forge's
+`Emotion` mapping shape (`{<axis>: 1.0, intensity}` —intensity is the only dial,
+downstream `emo_alpha`), verified against voice-forge's own `parse_dialogue`.
+Absent/null emotion emits nothing, so pre-emotion segmented files produce
+byte-identical guiones. Rationale: `docs/locutor-norms.md` §8. Ear verdicts on the
+directions remain operator-pending (Point 4).
+
 ## 2026-12-13 · narration pacing rebased on the reference MP3: faithful pauses, one pause owner
 
 The reference narration (3351 s) was measured: articulation ~179 wpm, global pace ~140 wpm,

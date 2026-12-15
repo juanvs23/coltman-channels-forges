@@ -146,6 +146,18 @@ narrator:
   articulation_wpm: 198               # [planned, optional] how fast THIS voice speaks without silences,
                                       # measured; the gap to reading_rate_wpm is closed by spacing
                                       # between lines, never by `tempo` (it sounds robotic)
+  emotion_policy:                     # [wired, optional] per-scene-function emotion directions
+                                      # for narration lines (segmenter assigns, guion.py
+                                      # forwards). Illustrative values. Absent entry =
+                                      # NEUTRAL: no emotion emitted, none invented.
+    scenes:
+      escalation: { emotion: angry, intensity: 0.5 }
+      reveal: { emotion: sad, intensity: 0.3 }
+      closure: { emotion: sad, intensity: 0.3 }
+    # base: { emotion: calm, intensity: 0.0 }   # [wired, optional] default for scenes
+                                      # without an override; absent base = neutral
+    # hook / context / turn / cta entries: same {emotion, intensity} shape, optional;
+                                      # a scene with no entry stays neutral
 
 # -----------------------------------------------------------------------------
 # CONTRACT 3 — RETENTION

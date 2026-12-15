@@ -12,6 +12,7 @@ more. It prints the guion on stdout, in the order it was given:
       - voice: <slug>
         text: "<spoken: digits written as words>"
         pause_after_ms: <int>
+        emotion: {<axis>: 1.0, intensity: <0..1>}   # only on lines the segmenter directed
 
     narration -> the channel's `narrator.voice` (profile), resolved through
                  workers/voice-slugs.yaml
@@ -34,9 +35,24 @@ rendered line, pitch kept). It is NOT for narration: heard 2026-12-08, both stre
 character losing strength, a robot out of energy); the tool warns on stderr when used.
 
 Everything the segmenter keeps for its own guards (scene, claims, gap, cta,
-speaker) stays in the segmented file and is not forwarded. Emotion and speed are
-NOT emitted: mapping a delivery to them is a listening decision, not a rule, and
-it is recorded as open in the roadmap (SOCKET-GAPS).
+speaker) stays in the segmented file and is not forwarded. Speed is NOT emitted.
+
+Emotion IS forwarded when the segmenter wrote one. The segmenter assigns it per
+narration line from the channel's `narrator.emotion_policy` (read from the
+profile directly, like the rates; dialogue lines carry none), in the policy's
+own shorthand:
+
+    emotion: {emotion: sad, intensity: 0.3}
+
+This tool converts that shorthand to the shape the voice socket's domain accepts
+(voice-forge `domain/script.py` `_emotion`: a mapping of axis -> 0..1 plus
+`intensity`): the one axis at full vector weight, `intensity` carried as given —
+downstream it becomes `emo_alpha`, so intensity is the strength dial and there
+is no second one. A malformed emotion (unknown axis, a non-numeric or
+out-of-range intensity, a missing or extra key) REFUSES the guion, loudly, like
+a missing `pause_after_ms`. An absent or null emotion emits nothing, so a
+segmented file with no emotion anywhere produces exactly the guion it produced
+before emotion existed.
 
 It reads YAML and writes YAML. It calls no model and no tool (AGENTS.md §7).
 
@@ -57,6 +73,9 @@ from spoken import Unresolved, spoken  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 SLUGS = ROOT / "workers" / "voice-slugs.yaml"
 ROLES = ("narration", "dialogue")
+# The eight voice-forge `EmotionAxis` names, verbatim (domain/models.py).
+# Closed: an axis outside this list has no reader downstream.
+AXES = ("happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm")
 
 
 class Refused(Exception):
@@ -68,6 +87,28 @@ def _read(path: Path, what: str) -> object:
         return yaml.safe_load(path.read_text(encoding="utf-8"))
     except (OSError, yaml.YAMLError) as error:
         raise OSError(f"{what} {path}: {error}") from error
+
+
+def _emotion(raw: object, number: int) -> dict | None:
+    """The segmenter's policy shorthand -> the voice socket's Emotion mapping.
+
+    `None` (absent or explicit null) is neutral: nothing is emitted. Anything
+    present must be exactly `{emotion: <one of AXES>, intensity: <0..1>}` —
+    the policy entry copied verbatim — or the guion is refused by name.
+    """
+    if raw is None:
+        return None
+    if not isinstance(raw, dict):
+        raise Refused(f"line {number}: `emotion` must be a mapping {{emotion, intensity}} or null, got {raw!r}")
+    if set(raw) != {"emotion", "intensity"}:
+        raise Refused(f"line {number}: `emotion` must carry exactly `emotion` and `intensity`, got {sorted(raw)}")
+    axis = raw["emotion"]
+    if axis not in AXES:
+        raise Refused(f"line {number}: unknown emotion axis {axis!r}; allowed: {', '.join(AXES)}")
+    intensity = raw["intensity"]
+    if not isinstance(intensity, (int, float)) or isinstance(intensity, bool) or not 0.0 <= float(intensity) <= 1.0:
+        raise Refused(f"line {number}: `emotion.intensity` must be a number within 0..1, got {intensity!r}")
+    return {axis: 1.0, "intensity": float(intensity)}
 
 
 def _slug(name: str, slugs: dict) -> str:
@@ -112,6 +153,9 @@ def build(segmented: dict, profile: dict, cast: dict[str, str], slugs: dict, tem
         except Unresolved as error:
             raise Refused(f"line {number}: {error}") from error
         item = {"voice": voice, "text": said, "pause_after_ms": pause}
+        emotion = _emotion(line.get("emotion"), number)
+        if emotion is not None:
+            item["emotion"] = emotion
         if tempo is not None:
             item["tempo"] = tempo
         out.append(item)
