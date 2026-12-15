@@ -74,7 +74,11 @@ Yours to decide:
   (3) music —per-scene cue groups mixed under the narration by
   `tools/music_mix.py` (below); (4) composition —the composition document
   (`workers/render.md`) with each scene's image timed to its lines' measured
-  spans plus authored pauses and the finished mix as its audio track;
+  spans plus authored pauses and the finished mix as its audio track,
+  carrying the visual-overlay layers the scene intent declares (crossfades
+  between stills, slow Ken Burns movement, the scene's HTML banner and top
+  ticker where `visual.banner`/`visual.ticker` are present, inline SVG
+  accents —see *The composition* below);
   (5) render and verify —the render capability's MP4 checked by ffprobe
   (streams and duration) and by extracted frames at scene boundaries.
   Within that order you choose the smallest sequence of capability calls
@@ -107,7 +111,12 @@ Yours to decide:
   (`workers/images.md` owns the shot → service-call translation), naming the
   brief's style so the style's anchor travels and its prompt text stays in
   the catalog, and you place it on that intent's timeline span. No visual
-  intent, no still —you invent no frame to fill a scene;
+  intent, no still —you invent no frame to fill a scene. The rest of the
+  `visual` intent —`banner` (title/date/key point) and `ticker` items when
+  the writer declared them— you render as composition layers, never as
+  invented copy: absent banner/ticker means no such layer for that scene,
+  and a scene with no ticker of its own takes the episode-level collected
+  ticker (all scenes' items in order) or none when the episode has none;
 - **when to stop.** A capability mismatch, a broken input reference, an
   uncommitted predecessor or a measurement that cannot be reconciled ends the
   run with the gap and the last committed stage named.
@@ -261,6 +270,34 @@ fields) takes three inputs, all already committed by earlier stages:
   composition's duration; the final line's authored pause, when one exists,
   remains inside the video exactly as authored.
 
+**The visual layers (v2, required when the intent carries them).** The worked
+pattern is the episode builders (`tests/e2e/full-episode-*/build_composition.py`);
+this craft owns what they must produce, `workers/render.md` owns the input
+contract. When the writer's `visual` intent is present, the composition
+carries, on top of the timed stills:
+
+- **crossfade transitions** between stills —an opacity overlap of ~0.6 s:
+  each still (except the last) extends past its scene end onto its own
+  track while the next still fades in over it;
+- **slow Ken Burns zoom/pan** per still across its whole span —movement is
+  the assembler's execution of a still image, never a new frame or a
+  re-framing decision about the shot's content;
+- **a lower-third HTML banner per scene** when the intent carries
+  `visual.banner {title, date, key_point}` —animated in and out synced to
+  the scene's span from the fragments manifest, carrying exactly the
+  writer's words;
+- **a top marquee ticker** when items exist —translated as a function of
+  timeline time, items from the current scene's
+  `visual.ticker`, else the episode-level collected ticker, else no bar;
+- **inline SVG accents** in the channel's register —for a grave register:
+  corner marks, a timeline rule with a tick per scene boundary, a date
+  medallion in the banner. Minimal and tasteful; no clip-art, no text the
+  inputs do not carry.
+
+Absent intent fields stay absent: no banner is authored, no ticker item
+invented, no still requested, because a layer is missing. The layers are
+execution of declared intent, not a second directing pass.
+
 The composition carries no text the inputs do not carry (no subtitles
 duplicating the narration unless production declared them), no clock, no
 random and no network asset —everything visible is a function of timeline
@@ -343,6 +380,14 @@ Before delivering, every check is answered yes or the run stops with a gap:
   is the audio track, ffprobe confirms video+audio streams at the narration
   total (±0.5 s), and boundary frames confirm the right image on the right
   span; no span was guessed from word counts or a reading rate;
+- **visual layers executed, not invented** —where the writer's `visual`
+  intent carries them, the composition shows the ~0.6 s crossfade between
+  stills, slow Ken Burns movement per still, the scene's lower-third banner
+  (title/date/key point) animated on its manifest span, the top ticker
+  (scene items, else the episode-level collected ticker, else none), and
+  minimal inline SVG accents; where intent is absent, no such layer was
+  authored; extracted frames include a banner moment, a ticker moment and a
+  mid-fade moment when those layers exist;
 - **stages durable** —the store has exactly one row per committed stage, each
   with an existing artifact and its observed SHA-256, and no stage is committed
   before its predecessor;

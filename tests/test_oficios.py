@@ -272,9 +272,28 @@ class TheHandoffCase(unittest.TestCase):
         self.assertIn("never estimated from word counts or a reading", flat)
         self.assertIn("Compose and render the video", flat)
         self.assertIn("extracted frames at scene boundaries", flat)
+        # emotion-visual-v2 T3: the composition carries crossfades, Ken Burns,
+        # a synced lower-third banner, a top ticker (scene items else the
+        # episode-level collected ticker) and inline SVG accents when the
+        # writer's visual intent declares them —absent intent, absent layer.
+        self.assertIn("crossfade transitions", flat)
+        self.assertIn("Ken Burns zoom/pan", flat)
+        self.assertIn("lower-third HTML banner per scene", flat)
+        self.assertIn("top marquee ticker", flat)
+        self.assertIn("episode-level collected", flat)
+        self.assertIn("inline SVG accents", flat)
+        self.assertIn("visual layers executed, not invented", flat)
         render = (ROOT / "workers" / "render.md").read_text(encoding="utf-8")
         self.assertIn("Composition inputs", render)
         self.assertIn("fragments manifest", render)
+        self.assertIn("Composition v2 layers", render)
+        self.assertIn("crossfades", render)
+        self.assertIn("Ken Burns", render)
+        self.assertIn("banner clips", render)
+        self.assertIn("ticker clips", render)
+        self.assertIn("episode-level collected", render)
+        self.assertIn("SVG overlay clip", render)
+        self.assertIn("mid-fade moment", render)
         music = (ROOT / "workers" / "music.md").read_text(encoding="utf-8")
         for cue_type in ("suspense-dark", "tension", "calm-resolve", "neutral-bed"):
             self.assertIn(cue_type, music)

@@ -34,11 +34,45 @@ bed the composition must guess at—), and an `index.html` whose clips are
 timed by the voice fragments manifest: each line's span is its measured
 `duration_s` plus its authored `pause_after_ms`, summed in order —exact
 milliseconds from the manifest, never estimated. The root element declares
-that total as its data-duration attribute; image clips sit on track 0
-with start/duration attributes per scene span, the audio clip spans the whole
+that total as its data-duration attribute; the audio clip spans the whole
 composition. Libraries (GSAP) are local files in the composition directory,
 inlined —no CDN, per Determinism above. Verify after render: ffprobe
 streams + duration against the mix, frames extracted at scene boundaries.
+
+**Composition v2 layers (when writer `visual` intent carries them).** The
+worked pattern is the episode builders
+(`tests/e2e/full-episode-*/build_composition.py`); the inputs they consume
+beyond the stills and the mix are the scene spans plus, per scene, the
+writer's extended visual intent (`banner {title, date, key_point}`,
+`ticker [{date, text}]` —forwarded by `tools/guion.py`, carried on the
+segmented lines). The composition then carries:
+
+- **crossfades** —image clips sit one per scene on distinct tracks; each
+  still except the last extends ~0.6 s past its scene span, and the GSAP
+  timeline (paused, seeked —a function of timeline time, never wall-clock
+  CSS) fades the next still in over the overlap and the outgoing still out;
+- **Ken Burns** —the GSAP timeline animates each still's scale/translate
+  slowly (zoom in/out, pan) across its full extended span, direction chosen
+  deterministically per scene index;
+- **banner clips** —one HTML clip per scene that declares a banner, timed
+  exactly to the scene span, animated in (~0.3 s after the scene start) and
+  out (before the scene end) on the GSAP timeline; the card carries an
+  inline-SVG date medallion beside the title/date/key point text;
+- **ticker clips** —one top-bar HTML clip per scene, its inner track
+  (the item set duplicated once) translated by GSAP from 0% to −50% across
+  the scene span, linear —a seamless, seek-deterministic marquee. Items:
+  the scene's own `ticker` when declared, else the episode-level collected
+  ticker (all scenes' items, first-appearance order, deduplicated), else
+  no ticker clips at all;
+- **an SVG overlay clip** spanning the composition: corner marks and a
+  timeline rule whose ticks/dots sit at the exact scene-boundary fractions
+  of the total —grave register, no clip-art.
+
+Absent intent ⇒ absent layer: a v1 composition (shot only) still builds and
+renders, with crossfade/Ken Burns/SVG execution over the stills and no
+banner or ticker invented. Verify after render, in addition to the v1
+checks: extracted thumbnails at a banner moment, a ticker moment and a
+mid-fade moment (scene boundary + ~0.3 s) show the layers on the right span.
 
 **The port.** Any renderer takes one composition directory and answers an MP4
 plus a checks report; `tools/gate.sh` refuses a composition that fails the
