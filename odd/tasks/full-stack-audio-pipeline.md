@@ -2,7 +2,7 @@
 
 **Feature:** `full-stack-audio-pipeline`
 **Branches:** voice-forge `feat/indextts-host` (from published `master@9536ca4`) · channel-studio `feat/full-stack-audio` (from `feat/index-prototype`, local only)
-**Status:** done — points 1–4 complete; operator ear verdict pending (P4)
+**Status:** done — points 1–4 complete; operator verdict 2026-12-14: narration perfect, music acceptable (P4 ear column closed at that granularity)
 **Route:** delegated direct, one writer per point (sequential; shared GPU + working trees)
 **Delivery strategy:** `ask-on-risk`
 **Receipt-driven development:** off (global)
@@ -215,8 +215,9 @@ clone `engines/index-tts/index-tts`, weights `voice-forge/models/IndexTTS-2.5/`)
 
 ## Next step
 
-Operator ear verdict on `tests/e2e/end-to-end-mini/evidence/episodio-mini-mezcla.wav`
-(67.082 s) — timbre, angry/sad audibility, L4's “llave antigua”, duck pumping,
-pause feel, and the 60 s loop seam inside L5 — recorded in that run's README
-ear column. The feature's four points are otherwise complete; channel-studio
-stays local on `feat/full-stack-audio` until the operator says otherwise.
+Operator ear verdict (2026-12-14) on `tests/e2e/end-to-end-mini/evidence/episodio-mini-mezcla.wav`:
+**narration perfect, music acceptable.** Remaining gaps named by the operator:
+image/video layer, and a stronger narrator role — it should not only write the
+story but also indicate the emotion the model must feel and the type of
+background music per scene. The feature's four points are otherwise complete;
+channel-studio stays local on `feat/full-stack-audio` until the operator says otherwise.
