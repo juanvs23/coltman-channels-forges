@@ -2,6 +2,26 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-14 · video assembly and full episodes ×2 channels (intent chain T7–T8)
+
+The assembler is now a video assembler: stills per writer visual intent,
+narration fragments, per-group music mixes, then a HyperFrames composition
+timed by the fragments manifest's exact per-line spans (never guessed),
+rendered and verified (ffprobe streams/duration, boundary thumbnails).
+`workers/render.md` gained the composition-inputs contract (stills, finished
+mix as the single audio track, manifest spans, inlined libraries);
+`agents/production` honours writer music/visual intent as manifest input
+without re-deciding it. Proven on the T6 mini (5 scenes, 67.1 s, 720p) and on
+one complete 11-line episode per channel — `pasado-oscuro` (121.4 s,
+storyteller-grave) and `desde-el-inmaterium` (103.3 s, lucia-grave: its
+voice-forge ref clip exists, so the expected missing-ref blocker did not
+materialise; it declares no `emotion_policy`, and none was invented —
+defaults stay a pending operator decision). Evidence:
+`tests/e2e/narrator-intent-mini/` (audio T6 + video T7) and
+`tests/e2e/full-episode-{pasado-oscuro,desde-el-inmaterium}/` (T8); wavs,
+stills and mp4s gitignored, scripts/compositions committed. Ear verdicts
+remain the operator's.
+
 ## 2026-12-14 · narrator intent chain: the writer authors emotion/music/visual intent, downstream translates
 
 The narration writer is now the single source of per-scene creative intent.

@@ -1,0 +1,179 @@
+# Full episode proof (T8), desde-el-inmaterium: lore-canon/canon-writer path.
+# 11 narration lines, arc hook->context->escalation->reveal->closure, writer
+# intents per scene. This channel declares NO emotion_policy (pending
+# operator decision); intents are within the schema axes/range only and no
+# profile policy was invented for this task. Pauses 500-800 ms; last line 0.
+episode: desde-el-inmaterium/full-episode-la-nota
+lines:
+- scene: hook
+  text: La nave llevaba cuarenta días en la inmensidad, y su campo de protección cantaba una nota que nadie había enseñado a la tripulación.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.2
+  music:
+    type: neutral-bed
+    mood: travesía larga
+  visual:
+    shot: Nave de guerra gótica navegando en el vacío junto a la luz corruptora del Inmaterium
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: El astrópata de a bordo despertó con las manos quemadas por el éter, repitiendo un nombre que no figuraba en ningún registro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: melancholic
+    intensity: 0.2
+  music:
+    type: neutral-bed
+    mood: travesía larga
+  visual:
+    shot: Nave de guerra gótica navegando en el vacío junto a la luz corruptora del Inmaterium
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: El Inmaterium no premia la esperanza; registra cada miedo, cada deuda, cada promesa hecha junto a una escotilla cerrada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: silencio en los pasillos
+  visual:
+    shot: Pasillos de nave oscura con tripulantes callados junto a escotillas selladas
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Por eso el capitán había ordenado silencio en los pasillos, y cada oficial obedecía como quien reza sin saber a qué dios.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: silencio en los pasillos
+  visual:
+    shot: Pasillos de nave oscura con tripulantes callados junto a escotillas selladas
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: A la tercera vigilia, los instrumentos marcaron un rumbo que no existía, y el timón giró hacia una luz con forma de ojo abierto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: afraid
+    intensity: 0.5
+  music:
+    type: tension
+    mood: presión creciente
+  visual:
+    shot: Puente de mando donde los instrumentos apuntan a una luz con forma de ojo en el vacío
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Los motores gemían sin obedecer la orden de parada, y las sombras de la tripulación se alargaron contra la cubierta contraria a toda lámpara.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: afraid
+    intensity: 0.5
+  music:
+    type: tension
+    mood: presión creciente
+  visual:
+    shot: Puente de mando donde los instrumentos apuntan a una luz con forma de ojo en el vacío
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: El capellán exigió cerrar las capillas y quemar los iconos, pero la luz del Inmaterium ya latía dentro de la propia nave.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.4
+  music:
+    type: tension
+    mood: presión creciente
+  visual:
+    shot: Puente de mando donde los instrumentos apuntan a una luz con forma de ojo en el vacío
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  text: Cuando el astrópata abrió los ojos vendados, vio el campo de protección tendido como una red, y algo la estaba royendo desde fuera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: melancholic
+    intensity: 0.4
+  music:
+    type: suspense-dark
+    mood: la red roída
+  visual:
+    shot: Campo de protección como una red luminosa alrededor de la nave, roído desde fuera por sombras
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  text: 'La señal que seguía a la nave no era un enemigo: era la misma nota, ahora cantada por miles de voces que la tripulación conocía demasiado.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.4
+  music:
+    type: suspense-dark
+    mood: la red roída
+  visual:
+    shot: Campo de protección como una red luminosa alrededor de la nave, roído desde fuera por sombras
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: El capitán ordenó apagar la luz principal y navegar a oscuras, fiándose solo del pulso que el campo emitía al ser mordido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: calm-resolve
+    mood: navegar a oscuras
+  visual:
+    shot: Nave a oscuras navegando en silencio, solo el pulso débil del campo de protección
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Y desde entonces, cada travesía larga deja un asiento vacío en el puente, por si la nota decide volver a cantar con compañía.
+  voice: narration
+  speaker: null
+  pause_after_ms: 0
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: calm-resolve
+    mood: navegar a oscuras
+  visual:
+    shot: Nave a oscuras navegando en silencio, solo el pulso débil del campo de protección
+  claims: []
+  gap: null
+  cta: null

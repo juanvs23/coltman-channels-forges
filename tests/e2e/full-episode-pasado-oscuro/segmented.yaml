@@ -1,0 +1,176 @@
+# Full episode proof (T8), pasado-oscuro: dramatic-history/screenwriter path.
+# 11 narration lines, arc hook->context->escalation->reveal->closure, writer
+# intents per scene (emotion within pasado-oscuro emotion_policy ceilings:
+# escalation angry <=0.5, reveal/closure sad <=0.3; hook/context omitted =
+# neutral). Pauses in the ordinary 500-800 ms band; last line 0. Invented
+# mini-episode text in grave register (proof script, not a documented claim).
+episode: pasado-oscuro/full-episode-la-campana
+lines:
+- scene: hook
+  text: En la torre de la iglesia colgaba una campana sin badajo, y sin embargo sonaba cada noche sobre el valle dormido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: noche contenida
+  visual:
+    shot: Torre de iglesia rural de noche con una campana antigua sin badajo bajo la luna
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: Nadie la había oído sonar en cincuenta años, pero aquella semana el pueblo entero despertó con su tañido en el oído.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: noche contenida
+  visual:
+    shot: Torre de iglesia rural de noche con una campana antigua sin badajo bajo la luna
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Cuando llegó el nuevo campanero, encontró la cuerda tensa y el yugo marcado por manos que ya no estaban vivas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: espera en el archivo
+  visual:
+    shot: Campanero mirando la cuerda tensa y el yugo de madera gastado en la torre oscura
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: El archivo parroquial registraba la campana en mil seiscientos diez, y junto a su nombre, una sola línea tachada con cuidado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: espera en el archivo
+  visual:
+    shot: Campanero mirando la cuerda tensa y el yugo de madera gastado en la torre oscura
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: La segunda noche, el tañido llegó antes de la medianoche, y las lámparas del pueblo se apagaron una a una sin viento.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: angry
+    intensity: 0.5
+  music:
+    type: tension
+    mood: presión creciente
+  visual:
+    shot: Pueblo a oscuras con las lámparas apagadas mientras la torre se recorta contra el cielo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Los vecinos juraron haber visto la cuerda moverse sola, y el campanero bajó de la torre con la camisa empapada de sudor frío.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: angry
+    intensity: 0.4
+  music:
+    type: tension
+    mood: presión creciente
+  visual:
+    shot: Pueblo a oscuras con las lámparas apagadas mientras la torre se recorta contra el cielo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: El alguacil prohibió subir al campanario, pero cada tañido nuevo encontraba la puerta abierta y la escalera aún temblando.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.5
+  music:
+    type: tension
+    mood: presión creciente
+  visual:
+    shot: Pueblo a oscuras con las lámparas apagadas mientras la torre se recorta contra el cielo
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  text: Al amanecer, el campanero abrió el yugo y dentro halló una carta sellada, escrita con la misma tinta del archivo tachado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: suspense-dark
+    mood: la carta aparece
+  visual:
+    shot: Manos abriendo el hueco de un yugo de campana y hallando una carta sellada a la luz del amanecer
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  text: La carta pedía que nadie repicara la campana sin badajo, porque su sonido era la señal acordada para abrir la fosa común.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: suspense-dark
+    mood: la señal acordada
+  visual:
+    shot: Manos abriendo el hueco de un yugo de campana y hallando una carta sellada a la luz del amanecer
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Enterraron la carta junto a la torre, sin rezos ni ceremonia, y el valle volvió a dormir bajo un cielo por fin callado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: calm-resolve
+    mood: residuo quieto
+  visual:
+    shot: Tierra removida junto a la torre al amanecer, el valle dormido bajo un cielo claro y callado
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: Pero cada noche de invierno, cuando el viento baja del puerto, el pueblo escucha tres golpes medidos contra la piedra fría.
+  voice: narration
+  speaker: null
+  pause_after_ms: 0
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: calm-resolve
+    mood: residuo quieto
+  visual:
+    shot: Tierra removida junto a la torre al amanecer, el valle dormido bajo un cielo claro y callado
+  claims: []
+  gap: null
+  cta: null
