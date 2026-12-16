@@ -92,3 +92,19 @@ the end), finishing on the open possibility — vampire or not — viewer decide
 ## Next step
 
 Delegate T1–T5 to one writer. If operator approves v7 short, the full chapter gets the same restructure (script pass) as the following task.
+
+## v8 follow-up (2026-12-15, operator specs)
+
+Supersedes the v7 composition/music layer (script + narration reused
+read-only, no TTS re-render): timeline entirely removed (takeover,
+labelled layer/windows, SVG rule — grep proof in README addendum;
+only GSAP's `gsap.timeline` API name remains); numbers infographic at
+the register beat + date-highlight cards (1610/300/1611/1729/1614) +
+key-question cards (prologue/bridge/hypothesis/closing) as transient
+text layers; 12 regenerated tension-mechanics ACE cues (seeds
+8801–8812; raw first-5s RMS Δ +3.66 dB vs v7 baseline, matched +1.44 dB);
+basin still take1 (seed 8741, empty basin + dark red liquid, operator
+overruled the no-bathing limit for the legend tableau) as scene-05.
+Deliverable `evidence/prologo-v8.mp4` 129,911,482 B, 821.205 s, sha256
+8e95a3dcdcf56e981d097fba5658c64515691697f2d848c4f779fa08f3d07b9b;
+check 0 errors; v7 upload untouched. Verdict PENDING OPERATOR.

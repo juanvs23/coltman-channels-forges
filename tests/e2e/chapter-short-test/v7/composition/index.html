@@ -33,7 +33,6 @@
       .take-stage { width:1120px; text-align:center; }
       .take-kicker { font-family:Georgia, serif; font-size:56px; letter-spacing:6px; color:#f0e6d2; }
       .take-rulewrap { position:relative; height:210px; margin-top:56px; }
-      #tltake-rule { position:absolute; left:0; right:0; top:62px; height:3px; background:#c8a86a; transform-origin:left center; }
       .take-marker { position:absolute; top:0; width:220px; margin-left:-110px; text-align:center; }
       .take-dot { width:16px; height:16px; border-radius:50%; background:#c8a86a; margin:54px auto 16px; }
       .take-year { font-family:Georgia, serif; font-size:32px; letter-spacing:2px; color:#e8ddc9; }
@@ -48,6 +47,17 @@
       .numlab { font-family:Georgia, serif; font-size:21px; color:#ddd0b8; }
       .numlab b { color:#f0e6d2; margin-right:8px; }
       #svg-overlay { position:absolute; inset:0; pointer-events:none; z-index:30; }
+      .datecard { position:absolute; inset:0; display:flex; flex-direction:column;
+                   align-items:center; justify-content:center; z-index:93; pointer-events:none; }
+      .date-main { font-family:Georgia, serif; font-size:150px; letter-spacing:8px; color:#f0e6d2;
+                    text-shadow:0 4px 34px rgba(0,0,0,0.95), 0 0 6px rgba(0,0,0,0.95); line-height:1; }
+      .date-sub { font-family:Georgia, serif; font-size:26px; letter-spacing:5px; color:#c8a86a;
+                   margin-top:14px; text-shadow:0 2px 14px rgba(0,0,0,0.95), 0 0 4px rgba(0,0,0,0.95); }
+      .qcard { position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+                z-index:110; pointer-events:none; }
+      .qcard-panel { padding:34px 54px; background:rgba(10,8,6,0.88); border-top:2px solid #c8a86a;
+                      border-bottom:2px solid #c8a86a; text-align:center; }
+      .qcard-text { font-family:Georgia, serif; font-size:52px; letter-spacing:2px; color:#f0e6d2; line-height:1.25; }
       .endcard { position:absolute; left:190px; right:190px; bottom:120px; text-align:center;
                   padding:34px 40px; background:rgba(10,8,6,0.90); border-top:2px solid #c8a86a; z-index:90; }
       .endcard-line { font-family:Georgia, serif; font-size:34px; line-height:1.3; color:#f0e6d2; }
@@ -133,9 +143,18 @@
       </div>
       <div id="stmt11" class="clip stmt" data-start="750.925" data-duration="6.900" data-track-index="51"><div class="stmt-text">¿UNA VAMPIRESA… O NO?</div></div>
       <div id="numtake" class="clip takeover" data-start="641.880" data-duration="20.000" data-track-index="85"><div class="take-stage"><div class="numtake-title" id="numtake-title" style="opacity:0">LA BRECHA DE LOS NÚMEROS</div><div class="numrow" id="numrow1" style="opacity:0"><div class="numnum" id="cnt1">51</div><div class="numbarwrap"><div class="numbar" id="nbar1"></div></div><div class="numlab"><b>36–51</b> confesado bajo tortura</div></div><div class="numrow" id="numrow2" style="opacity:0"><div class="numnum" id="cnt2">80</div><div class="numbarwrap"><div class="numbar" id="nbar2"></div></div><div class="numlab"><b>80</b> cargado en el acta</div></div><div class="numrow" id="numrow3" style="opacity:0"><div class="numnum" id="cnt3">650</div><div class="numbarwrap"><div class="numbar numbar-hatch" id="nbar3"></div></div><div class="numlab"><b>650</b> de oídas · registro nunca producido</div></div></div></div>
-      <div id="svg-overlay" class="clip" data-start="0" data-duration="821.191" data-track-index="80"><svg viewBox="0 0 1280 720" width="1280" height="720"><g id="tl-rule" opacity="0"><line x1="80" y1="680" x2="1200" y2="680" stroke="#c8a86a" stroke-width="1" opacity="0.45"/><rect id="tl-progress" x="80" y="678" width="1120" height="4" fill="#c8a86a" opacity="0.9"/></g><g id="tl-labels" opacity="0"><g fill="none" stroke="#c8a86a" stroke-width="2" opacity="0.85"><path d="M28 68 V28 H68"/><path d="M1212 28 H1252 V68"/><path d="M28 652 V692 H68"/><path d="M1212 692 H1252 V652"/></g><rect x="0" y="648" width="1280" height="72" fill="rgba(8,6,5,0.82)"/><text x="80" y="706" font-size="12" fill="#c8a86a">1610</text><text x="1200" y="706" text-anchor="end" font-size="12" fill="#c8a86a">1614</text><line x1="80.0" y1="672" x2="80.0" y2="688" stroke="#c8a86a" stroke-width="1.5"/><circle cx="80.0" cy="680" r="3.5" fill="#c8a86a"/><text x="80.0" y="666" text-anchor="middle" font-size="11" fill="#e8ddc9">1610</text><line x1="767.3" y1="672" x2="767.3" y2="688" stroke="#c8a86a" stroke-width="1.5"/><circle cx="767.3" cy="680" r="3.5" fill="#c8a86a"/><text x="767.3" y="666" text-anchor="middle" font-size="11" fill="#e8ddc9">1611</text><line x1="838.1" y1="672" x2="838.1" y2="688" stroke="#c8a86a" stroke-width="1.5"/><circle cx="838.1" cy="680" r="3.5" fill="#c8a86a"/><text x="838.1" y="666" text-anchor="middle" font-size="11" fill="#e8ddc9">1729</text><line x1="1104.2" y1="672" x2="1104.2" y2="688" stroke="#c8a86a" stroke-width="1.5"/><circle cx="1104.2" cy="680" r="3.5" fill="#c8a86a"/><text x="1104.2" y="666" text-anchor="middle" font-size="11" fill="#e8ddc9">HOY</text></g></svg></div>
-      <div id="tltake" class="clip takeover" data-start="24.000" data-duration="20.000" data-track-index="85"><div class="take-stage"><div class="take-kicker" id="tltake-kicker" style="opacity:0">1610 → 1611 → 1729 → HOY</div><div class="take-rulewrap"><div id="tltake-rule"></div><div class="take-marker" id="tltake-m0" style="left:4.00%;opacity:0"><div class="take-dot"></div><div class="take-year">1610</div><div class="take-cap">LA LEYENDA</div></div><div class="take-marker" id="tltake-m1" style="left:61.37%;opacity:0"><div class="take-dot"></div><div class="take-year">1611</div><div class="take-cap">Dos días en Bytča</div></div><div class="take-marker" id="tltake-m2" style="left:67.69%;opacity:0"><div class="take-dot"></div><div class="take-year">1729</div><div class="take-cap">El baño ausente</div></div><div class="take-marker" id="tltake-m3" style="left:91.44%;opacity:0"><div class="take-dot"></div><div class="take-year">HOY</div><div class="take-cap">La pregunta abierta</div></div></div></div></div>
-      <div id="endcard" class="clip endcard" data-start="786.700" data-duration="6.000" data-track-index="90"><div class="endcard-line">¿Una vampiresa… o no?</div><div class="endcard-sub">El monstruo de los cuentos · Un producto de su mundo · Algo en medio — ustedes deciden.</div><div class="endcard-cta">PASADO OSCURO · PRÓXIMO EXPEDIENTE</div></div>
+      <div id="datecard0" class="clip datecard" data-start="9.000" data-duration="4.900" data-track-index="93"><div class="date-main">1610</div><div class="date-sub">ČACHTICE</div></div>
+      <div id="datecard1" class="clip datecard" data-start="338.645" data-duration="4.900" data-track-index="94"><div class="date-main">1610</div><div class="date-sub">LA ORDEN DEL PALATINO</div></div>
+      <div id="datecard2" class="clip datecard" data-start="361.268" data-duration="4.900" data-track-index="95"><div class="date-main">300</div><div class="date-sub">DECLARACIONES RECOGIDAS · CASI TODAS DE OÍDAS</div></div>
+      <div id="datecard3" class="clip datecard" data-start="423.531" data-duration="4.900" data-track-index="96"><div class="date-main">1610</div><div class="date-sub">29 DE DICIEMBRE · LA REDADA</div></div>
+      <div id="datecard4" class="clip datecard" data-start="512.949" data-duration="4.900" data-track-index="97"><div class="date-main">1611</div><div class="date-sub">BYTČA · 2 Y 7 DE ENERO</div></div>
+      <div id="datecard5" class="clip datecard" data-start="576.592" data-duration="4.900" data-track-index="98"><div class="date-main">1729</div><div class="date-sub">UN SIGLO DESPUÉS · EL BAÑO ENTRA EN LETRA IMPRESA</div></div>
+      <div id="datecard6" class="clip datecard" data-start="739.815" data-duration="4.900" data-track-index="99"><div class="date-main">1614</div><div class="date-sub">MUERE ENCERRADA, SIN JUICIO</div></div>
+      <div id="qcard0" class="clip qcard" data-start="26.662" data-duration="6.400" data-track-index="110"><div class="qcard-panel"><div class="qcard-text">¿QUIÉN ERA ELLA DE VERDAD?</div></div></div>
+      <div id="qcard1" class="clip qcard" data-start="319.139" data-duration="6.400" data-track-index="111"><div class="qcard-panel"><div class="qcard-text">¿QUÉ DICEN LOS PAPELES?</div></div></div>
+      <div id="qcard2" class="clip qcard" data-start="607.189" data-duration="6.400" data-track-index="112"><div class="qcard-panel"><div class="qcard-text">¿QUIÉN MOVÍA LA MANO DEL PALATINO?</div></div></div>
+      <div id="qcard3" class="clip qcard" data-start="775.482" data-duration="6.900" data-track-index="113"><div class="qcard-panel"><div class="qcard-text">¿ERA O NO UNA VILLANA?</div></div></div>
+      <div id="endcard" class="clip endcard" data-start="786.700" data-duration="6.000" data-track-index="90"><div class="endcard-line">¿Se bañaba en sangre o no?</div><div class="endcard-sub">El monstruo de los cuentos · Un producto de su mundo · Algo en medio — ustedes deciden.</div><div class="endcard-cta">PASADO OSCURO · PRÓXIMO EXPEDIENTE</div></div>
       <audio id="a-roll-audio" src="mix.wav" data-start="0" data-duration="821.191" data-track-index="100" data-volume="1"></audio>
     </div>
     <script>
@@ -257,57 +276,28 @@
       tl.fromTo("#numrow3", {opacity:0, y:14}, {opacity:1, y:0, duration:0.7, ease:"power2.out"}, 649.080);
       tl.fromTo("#cnt3", {textContent:"0"}, {textContent:"650", duration:2.6, ease:"none", snap:{textContent:1}}, 649.280);
       tl.fromTo("#nbar3", {scaleX:0}, {scaleX:1, duration:2.6, ease:"power3.out"}, 649.280);
-      tl.fromTo("#tl-progress", {scaleX:0, transformOrigin:"80px 680px"}, {scaleX:1, duration:821.191, ease:"none"}, 0);
-      tl.fromTo("#tl-labels", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 0.300);
-      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 7.500);
-      tl.fromTo("#tl-rule", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 0.300);
-      tl.to("#tl-rule", {opacity:0, duration:0.6, ease:"none"}, 7.500);
-      tl.fromTo("#tl-labels", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 57.749);
-      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 64.949);
-      tl.fromTo("#tl-rule", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 57.749);
-      tl.to("#tl-rule", {opacity:0, duration:0.6, ease:"none"}, 64.949);
-      tl.fromTo("#tl-labels", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 123.148);
-      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 130.348);
-      tl.fromTo("#tl-rule", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 123.148);
-      tl.to("#tl-rule", {opacity:0, duration:0.6, ease:"none"}, 130.348);
-      tl.fromTo("#tl-labels", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 253.428);
-      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 260.628);
-      tl.fromTo("#tl-rule", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 253.428);
-      tl.to("#tl-rule", {opacity:0, duration:0.6, ease:"none"}, 260.628);
-      tl.fromTo("#tl-labels", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 311.439);
-      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 318.639);
-      tl.fromTo("#tl-rule", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 311.439);
-      tl.to("#tl-rule", {opacity:0, duration:0.6, ease:"none"}, 318.639);
-      tl.fromTo("#tl-labels", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 414.831);
-      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 422.031);
-      tl.fromTo("#tl-rule", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 414.831);
-      tl.to("#tl-rule", {opacity:0, duration:0.6, ease:"none"}, 422.031);
-      tl.fromTo("#tl-labels", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 504.249);
-      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 511.449);
-      tl.fromTo("#tl-rule", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 504.249);
-      tl.to("#tl-rule", {opacity:0, duration:0.6, ease:"none"}, 511.449);
-      tl.fromTo("#tl-labels", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 556.177);
-      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 563.377);
-      tl.fromTo("#tl-rule", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 556.177);
-      tl.to("#tl-rule", {opacity:0, duration:0.6, ease:"none"}, 563.377);
-      tl.fromTo("#tl-labels", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 599.489);
-      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 606.689);
-      tl.fromTo("#tl-rule", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 599.489);
-      tl.to("#tl-rule", {opacity:0, duration:0.6, ease:"none"}, 606.689);
-      tl.fromTo("#tl-labels", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 751.225);
-      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 758.425);
-      tl.fromTo("#tl-rule", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 751.225);
-      tl.to("#tl-rule", {opacity:0, duration:0.6, ease:"none"}, 758.425);
-      tl.fromTo("#tltake", {opacity:0}, {opacity:1, duration:1.0, ease:"none"}, 24.000);
-      tl.to("#tltake", {opacity:0, duration:1.0, ease:"none"}, 43.000);
-      tl.to("#esc1", {opacity:0, duration:1.0, ease:"none"}, 24.000);
-      tl.to("#esc1", {opacity:1, duration:1.0, ease:"none"}, 43.000);
-      tl.fromTo("#tltake-kicker", {opacity:0, y:16}, {opacity:1, y:0, duration:0.8, ease:"power2.out"}, 24.300);
-      tl.fromTo("#tltake-rule", {scaleX:0}, {scaleX:1, duration:15.0, ease:"none"}, 25.000);
-      tl.fromTo("#tltake-m0", {opacity:0, y:12}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 25.000);
-      tl.fromTo("#tltake-m1", {opacity:0, y:12}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 34.205);
-      tl.fromTo("#tltake-m2", {opacity:0, y:12}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 35.154);
-      tl.fromTo("#tltake-m3", {opacity:0, y:12}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 38.717);
+      tl.fromTo("#datecard0", {opacity:0, scale:1.08}, {opacity:1, scale:1, duration:0.6, ease:"power2.out"}, 9.000);
+      tl.to("#datecard0", {opacity:0, duration:0.7, ease:"power2.in"}, 12.500);
+      tl.fromTo("#datecard1", {opacity:0, scale:1.08}, {opacity:1, scale:1, duration:0.6, ease:"power2.out"}, 338.645);
+      tl.to("#datecard1", {opacity:0, duration:0.7, ease:"power2.in"}, 342.145);
+      tl.fromTo("#datecard2", {opacity:0, scale:1.08}, {opacity:1, scale:1, duration:0.6, ease:"power2.out"}, 361.268);
+      tl.to("#datecard2", {opacity:0, duration:0.7, ease:"power2.in"}, 364.768);
+      tl.fromTo("#datecard3", {opacity:0, scale:1.08}, {opacity:1, scale:1, duration:0.6, ease:"power2.out"}, 423.531);
+      tl.to("#datecard3", {opacity:0, duration:0.7, ease:"power2.in"}, 427.031);
+      tl.fromTo("#datecard4", {opacity:0, scale:1.08}, {opacity:1, scale:1, duration:0.6, ease:"power2.out"}, 512.949);
+      tl.to("#datecard4", {opacity:0, duration:0.7, ease:"power2.in"}, 516.449);
+      tl.fromTo("#datecard5", {opacity:0, scale:1.08}, {opacity:1, scale:1, duration:0.6, ease:"power2.out"}, 576.592);
+      tl.to("#datecard5", {opacity:0, duration:0.7, ease:"power2.in"}, 580.092);
+      tl.fromTo("#datecard6", {opacity:0, scale:1.08}, {opacity:1, scale:1, duration:0.6, ease:"power2.out"}, 739.815);
+      tl.to("#datecard6", {opacity:0, duration:0.7, ease:"power2.in"}, 743.315);
+      tl.fromTo("#qcard0", {opacity:0, y:26}, {opacity:1, y:0, duration:0.8, ease:"power3.out"}, 26.662);
+      tl.to("#qcard0", {opacity:0, duration:0.7, ease:"power2.in"}, 31.662);
+      tl.fromTo("#qcard1", {opacity:0, y:26}, {opacity:1, y:0, duration:0.8, ease:"power3.out"}, 319.139);
+      tl.to("#qcard1", {opacity:0, duration:0.7, ease:"power2.in"}, 324.139);
+      tl.fromTo("#qcard2", {opacity:0, y:26}, {opacity:1, y:0, duration:0.8, ease:"power3.out"}, 607.189);
+      tl.to("#qcard2", {opacity:0, duration:0.7, ease:"power2.in"}, 612.189);
+      tl.fromTo("#qcard3", {opacity:0, y:26}, {opacity:1, y:0, duration:0.8, ease:"power3.out"}, 775.482);
+      tl.to("#qcard3", {opacity:0, duration:0.7, ease:"power2.in"}, 780.982);
       tl.fromTo("#endcard", {opacity:0, y:24}, {opacity:1, y:0, duration:0.9, ease:"power2.out"}, 787.000);
       window.__timelines = window.__timelines || {};
       window.__timelines["main"] = tl;

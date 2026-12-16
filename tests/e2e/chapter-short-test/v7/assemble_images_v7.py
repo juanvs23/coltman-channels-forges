@@ -27,7 +27,11 @@ V5 = ROOT / "tests/e2e/full-chapter-bathory/evidence/v5/images"
 V6 = ROOT / "tests/e2e/chapter-short-test/prologo/images"
 SOURCES = {
     1: RAW / "scene-01.png", 2: RAW / "scene-02.png", 3: RAW / "scene-03.png",
-    4: RAW / "scene-04.png", 5: RAW / "scene-05.png", 6: RAW / "scene-06.png",
+    4: RAW / "scene-04.png",
+    # v7.1 (operator correction): scene-05 basin tableau take1 (seed 8741,
+    # empty stone basin + dark red liquid, silhouette at drape) supersedes
+    # the v7 take-3 plain sealed book. See gen_images_v71.sh.
+    5: RAW / "v71-takes" / "take1.png", 6: RAW / "scene-06.png",
     7: V5 / "scene-06.png", 8: V5 / "scene-08.png", 9: V6 / "scene-07.png",
     10: V5 / "scene-09.png", 11: V6 / "scene-08.png",
 }

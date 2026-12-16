@@ -507,3 +507,152 @@ under `dark-fantasy-animated` is a regen pass, not done here.
 **Verdict PENDING OPERATOR** (sell-first structure, terror music,
 intense images). If approved, the full chapter gets the same
 restructure as the following task.
+
+---
+
+# Addendum 2026-12-15 · v8 prologue refresh (`myth-sell-first-v7` follow-up)
+
+Operator specs: remove the timeline entirely; explanatory infographics
+(numbers + date highlights) and key questions as text; tension-and-drama
+music (not generic horror pad); basin still take 1 as scene-05 final
+(operator overruled the no-bathing-depiction limit for the legend
+tableau — empty basin as prop allowed). Same v7 script, narration
+(reused read-only, no TTS re-render), other stills, transient
+banner/ticker law, crossfades/Ken Burns, CRF21 encode.
+
+**Final file:** `evidence/prologo-v8.mp4` — **129,911,482 bytes, h264
+1280×720 + AAC 48 kHz stereo, 821.205 s** (matches v7 narration exactly),
+sha256 `8e95a3dc…03d07b9b`. Master: `evidence/prologo-v8/prologo-v8-master.mp4`,
+sha256 `27b04c32…457d21`. v7 upload untouched (`3b4bb09f…`).
+**Verdict: PENDING OPERATOR.** Composition rebuilt in `v7/composition/`
+same path; builder `v7/build_composition_v8.py` (v7 builder kept as
+history); evidence in `evidence/prologo-v8/` (gitignored).
+
+## Timeline removed (proof)
+
+Operator: no intro timeline takeover, no labelled timeline layer or
+windows, no SVG timeline rule anywhere. The builder's timeline takeover
+block, the labelled-timeline SVG overlay clip, its windows/tweens and
+audit class are deleted. The transient top progress bar remains only in
+its v5 short windows (opening 12 s, act transitions 8 s, closure) — it
+is not the timeline.
+
+Grep proof on the built composition source (`v7/composition/index.html`):
+`grep -ci timeline` = 3 lines, all the GSAP library API
+(`const tl = gsap.timeline(...)`, `window.__timelines[...]`) — zero
+timeline artefacts: no `tltake`, no `tl-rule`, no `tl-labels` in HTML,
+CSS or JS. Audit classes in `evidence/prologo-v8/overlay-audit-v8.json`:
+banner, date-highlight, progress-bar, question-card, statement,
+takeover-numbers, ticker — **timeline rows: []** (zero).
+
+## Infographic / question system (new text layers, transient law kept)
+
+- **Numbers infographic** at the register beat (first c-650 line,
+  641.9–661.9 s): centered animated count/bars 36–51 / 80 / 650, big
+  numerals, hatched 650 «de oídas · registro nunca producido», still
+  yields — same beat as v7, infographic framing.
+- **Date highlight cards** (big centered numerals, ~3.5 s holds,
+  entrance/dwell/exit): 1610 «ČACHTICE» (line 1, +9 s), 1610 «LA ORDEN
+  DEL PALATINO» (line 38), **300** «DECLARACIONES RECOGIDAS · CASI TODAS
+  DE OÍDAS» (line 40 — the other numeric claim, same treatment),
+  1610 «29 DE DICIEMBRE · LA REDADA» (line 45), 1611 «BYTČA · 2 Y 7 DE
+  ENERO» (line 53), 1729 «UN SIGLO DESPUÉS» (line 60), 1614 «MUERE
+  ENCERRADA» (line 74). Audit dwell 4.8 s each incl. fades.
+- **Key question cards** (centered, transient): «¿QUIÉN ERA ELLA DE
+  VERDAD?» (line 3), «¿QUÉ DICEN LOS PAPELES?» (bridge line 35),
+  «¿QUIÉN MOVÍA LA MANO DEL PALATINO?» (hypothesis line 62), «¿ERA O NO
+  UNA VILLANA?» (line 77, held ~5.5 s), then the closing end card
+  «¿Se bañaba en sangre o no?» with the three invitational options held
+  ~6 s. Dwell audit max: banner 7.1 s, statement 5.9 s, ticker 20 s,
+  progress-bar 12 s, numbers 20 s, date-highlight 4.8 s, question-card
+  7.0 s.
+
+## Basin still (v7.1 correction carried into v8)
+
+Operator overruled the no-bathing-depiction limit for the legend
+tableau. Scene-05 regenerated on moss-dmd-int8 (`gen_images_v71.sh`):
+final prompt = empty oval stone basin with still dark-red liquid
+surface reflecting candlelight, nobody in/touching it, vampiresa
+silhouette at the red drape far right, candle + moon window, gothic
+engraving treatment, era 1610, no readable text. Three takes
+(8741/8742/8743) all compliant; **take 1 (8741) selected** and swapped
+into the scene-05 slot with the same v7 grade (1.22/−0.08/1.00,
+PI/3.9). Why v7 rejected basins originally: takes 1–2 of v7 invented
+engraved bath scenes under the then-standing no-bathing limit; take 3
+(8735, plain sealed book) was kept. Under the correction those
+depictions are allowed as legend props, but the new take is cleaner
+(empty basin prop, presence implied) and was kept. Original v7 takes
+preserved in evidence.
+
+## Music — tension mechanics, regenerated per group
+
+Fresh ACE cues per consecutive (type,mood) group (`gen_cues_v8.py`,
+pt backend + offload, checkpoints env, duration ceil+2 cap 180, seeds
+8801–8812 in `evidence/prologo-v8/cues-v8.json`): captions built on
+accelerating heartbeat/ostinato pulse, dissonant string swells,
+detuned music-box over low drone, choir hits at peaks — strong from
+the first second, final tail tense with the ending held open.
+Loudness-matched pre-duck −18 LUFS; mix duck 8 / attack 15 /
+release 600, 1 s seams (`mix_v8.py`) → **−18.01 LUFS, −1.79 dBTP**.
+
+Objective energy vs the exact v7 cue set (`measure_v8.py`):
+
+| Measure (12 cues, mean) | v8 tension | v7 horror | Δ |
+| --- | --- | --- | --- |
+| LUFS raw (pre-match) | −14.45 | −16.79 | **+2.34 dB** |
+| RMS raw | −15.61 dB | −17.59 dB | **+1.98 dB** |
+| RMS first-5s raw | −20.69 dB | −24.35 dB | **+3.66 dB** |
+| RMS after −18 match | −19.21 dB | −18.96 dB | −0.25 dB |
+| RMS first-5s after match | −24.29 dB | −25.73 dB | +1.44 dB |
+
+Per-cue (seed, BPM, LUFS raw→matched, first-5s raw→matched):
+8801/88 −13.5→−18.0, −19.3→−23.8 · 8802/92 −15.2→−18.0, −20.8→−23.6 ·
+8803/96 −13.1→−18.0, −16.6→−21.5 · 8804/100 −13.5→−18.0, −20.9→−25.4 ·
+8805/104 −18.4→−18.6, −20.2→−20.4 · 8806/92 −14.9→−18.0, −15.1→−18.2 ·
+8807/96 −12.5→−18.0, −27.0→−32.4 · 8808/100 −13.1→−18.0, −18.2→−23.1 ·
+8809/104 −16.6→−18.0, −20.1→−21.5 · 8810/98 −14.3→−18.0, −17.7→−21.5 ·
+8811/94 −13.2→−18.0, −28.9→−33.7 · 8812/88 −15.1→−18.0, −23.4→−26.3.
+Reading: the tension generations arrive objectively hotter and open
+much stronger (first-5s raw +3.66 dB mean); after loudness matching
+the beds sit at parity RMS with first-5s still +1.44 dB — the step is
+in the opening attack/ostinato density, scored by the operator's ear.
+Honest residue: groups 6 and 10 still open quiet first-5s.
+
+## Measurements / thumbnails
+
+- Duration upload ffprobe **821.205 s** = v7 narration (821.19 s) ✓
+- ASR (narration reused; same file, re-measured): whole coverage
+  0.9349 / mean 0.938 — unchanged by construction (new mix is not ASR'd;
+  intelligibility under the new bed is the ear's call)
+- F0 spot identical narration: max Δ 14.58 Hz (peak 110.3 → bridge 92.4 Hz)
+- Mix: −18.01 LUFS, −1.79 dBTP, LRA 3.9
+- HyperFrames check: **0 errors** (46 warnings — new card dwell classes)
+- Thumbnails (`evidence/prologo-v8/frame-v8-*.png`, viewed):
+  `date-highlight` (t=515: huge 1611 over Bytča tribunal table),
+  `numbers-infographic` (t=655: 51/80/650 final bars),
+  `question-card` (t=30: «¿QUIÉN ERA ELLA DE VERDAD?» over vampiresa
+  profile), `basin-scene05` (t=275: empty stone basin centre-frame,
+  dark red liquid reflecting candlelight, red drape over rim,
+  silhouette at right edge — basin present, no person in it, no text),
+  `closing-question` (t=789: «¿Se bañaba en sangre o no?» + three
+  options over silent castle)
+
+## Evidence and risks
+
+Committed: this addendum, `v7/{build_composition_v8.py, gen_cues_v8.py,
+mix_v8.py, measure_v8.py, gen_images_v71.sh}`, modified
+`v7/assemble_images_v7.py` (v7.1 basin source), rebuilt
+`v7/composition/{index.html, hyperframes.json, package.json, gsap.min.js}`
+(still/mix copies gitignored), odd doc v8 section. Gitignored:
+`evidence/prologo-v8*` (cues raw/matched, stems, mezcla, audit,
+measurements, thumbnails, masters + upload mp4s).
+
+Risks: (1) **card density** — date+question cards stack near scene
+starts (offsets chosen after banner/statement exit, but the opening
+second-half is busy); operator eyes at full size. (2) **Music opening
+attack vs masking** — tension cues open +3.66 dB hotter first-5s raw;
+ASR of the mix not measured (narration ASR unchanged by construction),
+ear verdict pending; groups 6/10 still open quiet. (3) **Basin tableau**
+now shows the legend prop the payoff debunks — sell-first discipline
+holds (biography of the image is the payoff's job), taste call is the
+operator's. **Verdict PENDING OPERATOR.**
