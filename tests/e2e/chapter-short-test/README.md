@@ -658,4 +658,8 @@ holds (biography of the image is the payoff's job), taste call is the
 operator's. **Operator verdict 2026-12-15 on v8: duration 13 min on a
 summarized version is too long; images came out photorealistic; the top
 timeline/progress bar must go — ticker text and the indicator with
-background must never show together, one element or the other.**
+background must never show together, one element or the other.
+**Style clarification (2026-12-15): the last versions' images are nearly
+photorealistic — wrong; the intended look is dark-age ANIMATED illustration
+(the inmaterium former default style now on pasado-oscuro's profile), not
+photo.**
