@@ -1,0 +1,115 @@
+episode: pasado-oscuro/prueba-prologo
+channel: pasado-oscuro
+note: Plain line index of segmented.yaml for review (same texts, same order). Source of truth for narration is segmented.yaml.
+lines:
+- n: 1
+  scene: hook
+  text: En Csejte, en mil seiscientos diez, la condesa recibe a una joven que no saldrá.
+  claims:
+  - c-redada
+- n: 2
+  scene: hook
+  text: ¿Cuántas jóvenes entraron por esa puerta, y cuántas salieron vivas de su castillo?
+  claims: []
+- n: 3
+  scene: hook
+  text: El pueblo lo pregunta en voz baja, cuando cree que nadie escucha desde el castillo.
+  claims: []
+- n: 4
+  scene: context
+  text: Detrás de esa puerta había una casa entera, y una sola mujer mandaba sobre cada cocina y cada cama.
+  claims: []
+- n: 5
+  scene: context
+  text: Era un castillo de frontera, en una tierra que llevaba años peleando contra el Imperio otomano que empujaba desde el sur.
+  claims:
+  - c-frontera
+- n: 6
+  scene: context
+  text: Los caminos estaban llenos de soldados, y cada pueblo pagaba esa guerra larga con hombres y con comida.
+  claims:
+  - c-frontera
+- n: 7
+  scene: escalation
+  text: Y hasta ese año no había llegado ni una sola queja a ninguna autoridad, ni un pedido de ayuda.
+  claims:
+  - c-queja
+- n: 8
+  scene: escalation
+  text: Los que servían eran siervos, gente atada a la tierra del señor, y el señor juzgaba en su propia casa.
+  claims:
+  - c-siervos
+- n: 9
+  scene: context
+  text: De joven se casó con un soldado famoso por pelear contra los turcos en la frontera, lejos de casa.
+  claims:
+  - c-matrimonio
+  - c-esposo
+- n: 10
+  scene: escalation
+  text: Él murió en mil seiscientos cuatro, y ella quedó viuda y dueña de todo, sin nadie por encima.
+  claims:
+  - c-esposo
+  - c-viuda
+- n: 11
+  scene: escalation
+  text: Viuda, manejaba los negocios de la familia, porque su hijo aún era un niño y no podía mandar en su lugar.
+  claims:
+  - c-viuda
+- n: 12
+  scene: context
+  text: Su esposo, al morir, la dejó al cuidado del palatino, el hombre del rey con poder sobre los nobles.
+  claims:
+  - c-thurzo-encargo
+- n: 13
+  scene: escalation
+  text: Y ella aprendió pronto que, en su casa, nadie le diría que no, ni siquiera de noche, ni siquiera a gritos.
+  claims: []
+- n: 14
+  scene: escalation
+  text: Por eso seguían llegando muchachas de los pueblos vecinos, porque la casa grande prometía trabajo y comida.
+  claims:
+  - c-llegada
+- n: 15
+  scene: escalation
+  text: También iban allí hijas de familias nobles pobres, para aprender a comportarse como una dama en una casa grande.
+  claims:
+  - c-llegada
+- n: 16
+  scene: escalation
+  text: Algunas familias escondían a sus hijas, cuando el camino al castillo se hacía demasiado conocido y peligroso.
+  claims:
+  - c-escondidas
+- n: 17
+  scene: escalation
+  text: Por los caminos corría su nombre, y la gente la llamaba la vampiresa de Csejte, en voz baja.
+  claims: []
+- n: 18
+  scene: escalation
+  text: De noche bajaba por el pasillo, hermosa y tranquila, mientras las puertas del castillo se cerraban a su paso.
+  claims: []
+- n: 19
+  scene: escalation
+  text: Y quienes servían dentro vivían con miedo de una respuesta violenta, por un plato roto o una palabra mal dicha.
+  claims:
+  - c-disciplina
+- n: 20
+  scene: escalation
+  text: En la primavera de mil seiscientos diez, el rey ordenó investigar el castillo, y los papeles empezaron a viajar.
+  claims:
+  - c-investigacion
+- n: 21
+  scene: escalation
+  text: Dos notarios iban pueblo por pueblo, con la tinta fría y la hoja ya abierta sobre la mesa.
+  claims:
+  - c-investigacion
+- n: 22
+  scene: escalation
+  text: Entre esos papeles quedan cartas suyas, escritas por su propia mano, que guardan todavía su voz intacta.
+  claims:
+  - c-cartas
+- n: 23
+  scene: hook
+  text: ¿Qué se atrevía a escribir, en secreto, quien nunca tuvo que pedir permiso a nadie?
+  claims:
+  - c-cartas
