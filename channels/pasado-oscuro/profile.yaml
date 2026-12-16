@@ -197,7 +197,7 @@ retention:
 # -----------------------------------------------------------------------------
 image:
   direction: dramatic                 # [wired]  read into the manifest; catalog P1
-  default_style: gothic-ink-wash      # [wired]  read into the manifest
+  default_style: dark-fantasy-animated  # [wired]  read into the manifest; operator 2026-12-15: adopt the Inmaterium's former default style (renders to date used gothic-ink-wash)
   styles_available: [gothic-ink-wash, dark-fantasy-animated, noir-photo]
                                       # [planned] roster the visual pass may draw from
   style_palette: default              # [wired]  read into the manifest

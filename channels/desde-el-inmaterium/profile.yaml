@@ -127,7 +127,7 @@ retention:
 # -----------------------------------------------------------------------------
 image:
   direction: dramatic                 # [wired]  read into the manifest; catalog P1
-  default_style: gothic-ink-wash      # [wired]  read into the manifest; operator 2026-12-15: same image type as pasado-oscuro currently uses
+  default_style: dark-fantasy-animated  # [wired]  read into the manifest
   styles_available: [dark-fantasy-animated, gothic-ink-wash, hard-shadows]
                                       # [planned] roster the visual pass may draw from
   style_palette: default              # [wired]  read into the manifest
