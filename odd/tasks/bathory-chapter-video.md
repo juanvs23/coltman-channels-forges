@@ -51,7 +51,20 @@ must be written fresh following the same rules, then produced.
   pauses + the exact 2000 ms prologue→act 1 gap →
   `tests/e2e/prueba-capitulo/evidence/narration-capitulo.wav` (26.637 min,
   −18 LUFS). Full record: `tests/e2e/prueba-capitulo/README.md` § S3.
-- [ ] **S4 — Music per scene group** (ACE, direction G, −4 dB bed, duck 8).
+- [x] **S4 — Music per scene group** (ACE, direction G, −4 dB bed, duck 8).
+  **Delivered 2026-12-16:** 88 groups (consecutive same-`music.type` runs;
+  suspense-dark 37 / tension 23 / neutral-bed 18 / calm-resolve 10) → 88
+  fresh direction-G cues (seeds 7901–7988, bpm 96 / D minor, instrumental,
+  per-type emphasis: driving 60 / restrained 18 / act-reflective 6 /
+  epilogue-soft 4 — the task's "calm-resolve (epilogue only)" note does not
+  match the merged YAML's six act 1–3 calm-resolve groups, which stay
+  intense-present per the soft-only-in-epilogue rule); −18 LUFS pre-duck
+  match; `music_mix --duck-db 8 --music-gain-db -4 --duck-attack-ms 15
+  --duck-release-ms 600` per group; 87×1 s acrossfade seams →
+  `evidence/musica-capitulo.wav` 1598.191000 s (narration −0.000208 s),
+  −18.09 LUFS / −2.34 dBTP; ASR spots (CPU int8, stated) 95.1% (act 3
+  tension, lines 160–169) + 97.2% (epilogue, lines 193–205) ≥ 0.90. Full
+  record: `tests/e2e/prueba-capitulo/README.md` § S4.
 - [ ] **S5 — Images per scene** (production image model, era-1610, intense,
   policy-edge-safe).
 - [ ] **S6 — Composition** (HyperFrames, transient rules, infographics,
@@ -71,11 +84,26 @@ must be written fresh following the same rules, then produced.
   all misses documented ASR artefacts, no TTS drops; per-act wpm 150.9–164.1;
   GPU restored to pre-run (325 MiB used), no unrelated process touched;
   suite 223 OK unchanged.
-- S1/S2: as committed (`b1c6626`, `f2bd027`, `de90402`) — see `brief.md`.
+- **S4 (music, 2026-12-16):** full record in
+  `tests/e2e/prueba-capitulo/README.md` § S4. Headlines: 88 groups → 88
+  fresh ACE direction-G cues (seeds 7901–7988, 96 bpm / D minor,
+  instrumental; emphasis driving 60 / restrained 18 / act-reflective 6 /
+  epilogue-soft 4); cues loudness-matched to −18 LUFS pre-duck (gains
+  −4.75…−0.64 dB); per-group `music_mix --duck-db 8 --music-gain-db -4
+  --duck-attack-ms 15 --duck-release-ms 600`; 87×1 s acrossfade seams →
+  `evidence/musica-capitulo.wav` 1598.191000 s = narration −0.000208 s,
+  stereo pcm_s16le 48 kHz, −18.09 LUFS / TP −2.34 dBTP; ASR spots
+  (faster-whisper small es, CPU int8, stated) 95.1% + 97.2% ≥ 0.90, all
+  misses documented ASR artefacts (digit forms, proper names), no TTS
+  drops; GPU serial, restored to pre-run 325 MiB, nothing killed; ACE-Step
+  read-only. Bed sha256 `c1065ba0…4ae4`.
+- S1/S2/S3: as committed (`b1c6626`, `f2bd027`, `de90402`, `fc778d7`) —
+  see `brief.md` + READMEs.
 
 ## Next step
 
-Operator listening pass on `narration-capitulo.wav` (prologue reused —
-the acts 1–3 + epilogue voice is the new material to hear; proper-name
-pronunciation worth an ear check). On confirmation, delegate S4 (music per
-scene group, direction G, −4 dB bed, duck 8). Then S5–S7 sequentially.
+Operator listening pass on `musica-capitulo.wav` (direction-G bed under
+the chapter at −4 dB; check the four act-boundary seams and the six
+act 1–3 calm-resolve groups kept intense by the soft-only-in-epilogue
+rule). On confirmation, delegate S5 (images per scene, era-1610, intense,
+policy-edge-safe). Then S6–S7 sequentially.

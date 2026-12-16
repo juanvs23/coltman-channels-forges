@@ -208,3 +208,277 @@ voice-forge join evidence/s3/manifest-capitulo-nuevos.json \
 ffmpeg -f concat -safe 0 -i <list: prologo-limpio.wav, s3/silence-2000ms.wav,
        narracion-actus.wav> -c copy evidence/narration-capitulo.wav
 ```
+
+## S4 — Full-chapter music bed, one cue per scene group (2026-12-16)
+
+**What it tests:** that the 226-line chapter gets ONE fresh ACE cue per
+music group (consecutive lines sharing a writer `music.type`), all in the
+operator-approved **direction G** (epic-strident-emotional, NON-medieval —
+the `prueba-prologo` example G lineage, seed 7707), laid under the chapter
+narration at the operator's bed settings (**−4 dB bed gain, duck-db 8**),
+joined with 1 s acrossfade seams into a bed whose duration equals the
+narration exactly. Music only: no images, no composition, no render.
+
+### Group detection (`s4_groups.py` → `evidence/s4/groups.json`)
+
+**88 groups** over the 226 lines: suspense-dark 37, tension 23,
+neutral-bed 18, calm-resolve 10. Grouping rule: consecutive lines sharing
+the same `music.type` (the cue-per-moment rule, `docs/locutor-norms.md`
+§11). Moods ride into each group's caption as colour, never as a group
+split — every line here carries a unique mood phrase, so a (type,mood) key
+would explode the chapter into ~220 one-line groups.
+
+Spans are computed, never guessed: lines 1–23 from the prologue fragments
+manifest (region end anchored to the measured `prologo-limpio.wav`
+177.694292 s, then the authored 2000 ms prologue→act 1 gap, which rides
+with group 11); lines 24–226 from `evidence/s3/manifest-capitulo-nuevos.json`
+(duration + authored pauses incl. the three internal 2000 ms boundary
+pauses), anchored at 179.694292 s; the last span re-anchored to the measured
+narration end (the join placed no trailing pause after line 226). Groups
+are contiguous by construction (each ends where the next starts), so the
+bed covers the narration with no holes.
+
+| Grp | Lines | Start s | End s | Span s | Type |
+|---|---|---|---|---|---|
+| 0 | 1–4 | 0.000 | 26.765 | 26.8 | suspense-dark |
+| 1 | 5–6 | 26.765 | 43.170 | 16.4 | tension |
+| 2 | 7–7 | 43.170 | 50.668 | 7.5 | suspense-dark |
+| 3 | 8–8 | 50.668 | 59.133 | 8.5 | tension |
+| 4 | 9–10 | 59.133 | 73.518 | 14.4 | suspense-dark |
+| 5 | 11–11 | 73.518 | 81.293 | 7.8 | tension |
+| 6 | 12–12 | 81.293 | 89.393 | 8.1 | suspense-dark |
+| 7 | 13–14 | 89.393 | 105.136 | 15.7 | tension |
+| 8 | 15–18 | 105.136 | 137.665 | 32.5 | suspense-dark |
+| 9 | 19–20 | 137.665 | 156.185 | 18.5 | tension |
+| 10 | 21–22 | 156.185 | 171.737 | 15.6 | suspense-dark |
+| 11 | 23–23 | 171.737 | 179.694 | 8.0 | tension |
+| 12 | 24–25 | 179.694 | 193.961 | 14.3 | neutral-bed |
+| 13 | 26–26 | 193.961 | 200.792 | 6.8 | suspense-dark |
+| 14 | 27–28 | 200.792 | 215.399 | 14.6 | neutral-bed |
+| 15 | 29–29 | 215.399 | 222.370 | 7.0 | suspense-dark |
+| 16 | 30–30 | 222.370 | 229.646 | 7.3 | neutral-bed |
+| 17 | 31–32 | 229.646 | 244.629 | 15.0 | tension |
+| 18 | 33–33 | 244.629 | 251.414 | 6.8 | neutral-bed |
+| 19 | 34–34 | 251.414 | 258.313 | 6.9 | suspense-dark |
+| 20 | 35–41 | 258.313 | 304.903 | 46.6 | tension |
+| 21 | 42–43 | 304.903 | 316.469 | 11.6 | suspense-dark |
+| 22 | 44–46 | 316.469 | 337.604 | 21.1 | calm-resolve |
+| 23 | 47–47 | 337.604 | 344.424 | 6.8 | tension |
+| 24 | 48–48 | 344.424 | 351.222 | 6.8 | neutral-bed |
+| 25 | 49–49 | 351.222 | 358.302 | 7.1 | tension |
+| 26 | 50–53 | 358.302 | 385.369 | 27.1 | neutral-bed |
+| 27 | 54–54 | 385.369 | 392.210 | 6.8 | suspense-dark |
+| 28 | 55–58 | 392.210 | 421.364 | 29.2 | neutral-bed |
+| 29 | 59–61 | 421.364 | 440.660 | 19.3 | suspense-dark |
+| 30 | 62–66 | 440.660 | 473.293 | 32.6 | tension |
+| 31 | 67–68 | 473.293 | 486.751 | 13.5 | suspense-dark |
+| 32 | 69–70 | 486.751 | 499.328 | 12.6 | neutral-bed |
+| 33 | 71–71 | 499.328 | 505.232 | 5.9 | suspense-dark |
+| 34 | 72–72 | 505.232 | 513.019 | 7.8 | tension |
+| 35 | 73–74 | 513.019 | 527.034 | 14.0 | suspense-dark |
+| 36 | 75–75 | 527.034 | 533.936 | 6.9 | neutral-bed |
+| 37 | 76–76 | 533.936 | 539.825 | 5.9 | suspense-dark |
+| 38 | 77–78 | 539.825 | 553.053 | 13.2 | calm-resolve |
+| 39 | 79–85 | 553.053 | 599.227 | 46.2 | neutral-bed |
+| 40 | 86–86 | 599.227 | 606.866 | 7.6 | suspense-dark |
+| 41 | 87–91 | 606.866 | 643.808 | 36.9 | neutral-bed |
+| 42 | 92–93 | 643.808 | 655.978 | 12.2 | suspense-dark |
+| 43 | 94–99 | 655.978 | 696.336 | 40.4 | neutral-bed |
+| 44 | 100–100 | 696.336 | 702.618 | 6.3 | suspense-dark |
+| 45 | 101–108 | 702.618 | 762.264 | 59.6 | tension |
+| 46 | 109–110 | 762.264 | 776.129 | 13.9 | suspense-dark |
+| 47 | 111–113 | 776.129 | 799.228 | 23.1 | calm-resolve |
+| 48 | 114–115 | 799.228 | 813.134 | 13.9 | neutral-bed |
+| 49 | 116–116 | 813.134 | 818.863 | 5.7 | suspense-dark |
+| 50 | 117–117 | 818.863 | 824.947 | 6.1 | neutral-bed |
+| 51 | 118–118 | 824.947 | 832.097 | 7.1 | suspense-dark |
+| 52 | 119–122 | 832.097 | 859.522 | 27.4 | tension |
+| 53 | 123–125 | 859.522 | 881.152 | 21.6 | suspense-dark |
+| 54 | 126–126 | 881.152 | 889.692 | 8.5 | neutral-bed |
+| 55 | 127–132 | 889.692 | 935.845 | 46.2 | tension |
+| 56 | 133–133 | 935.845 | 943.073 | 7.2 | suspense-dark |
+| 57 | 134–137 | 943.073 | 973.892 | 30.8 | tension |
+| 58 | 138–138 | 973.892 | 980.510 | 6.6 | suspense-dark |
+| 59 | 139–140 | 980.510 | 993.752 | 13.2 | tension |
+| 60 | 141–142 | 993.752 | 1005.842 | 12.1 | suspense-dark |
+| 61 | 143–144 | 1005.842 | 1020.269 | 14.4 | tension |
+| 62 | 145–145 | 1020.269 | 1028.481 | 8.2 | suspense-dark |
+| 63 | 146–146 | 1028.481 | 1035.118 | 6.6 | tension |
+| 64 | 147–147 | 1035.118 | 1041.339 | 6.2 | suspense-dark |
+| 65 | 148–150 | 1041.339 | 1060.922 | 19.6 | calm-resolve |
+| 66 | 151–152 | 1060.922 | 1075.185 | 14.3 | suspense-dark |
+| 67 | 153–153 | 1075.185 | 1081.694 | 6.5 | calm-resolve |
+| 68 | 154–154 | 1081.694 | 1088.191 | 6.5 | suspense-dark |
+| 69 | 155–156 | 1088.191 | 1101.387 | 13.2 | tension |
+| 70 | 157–159 | 1101.387 | 1119.494 | 18.1 | suspense-dark |
+| 71 | 160–169 | 1119.494 | 1189.751 | 70.3 | tension |
+| 72 | 170–170 | 1189.751 | 1197.316 | 7.6 | suspense-dark |
+| 73 | 171–173 | 1197.316 | 1219.205 | 21.9 | tension |
+| 74 | 174–174 | 1219.205 | 1226.748 | 7.5 | suspense-dark |
+| 75 | 175–175 | 1226.748 | 1234.472 | 7.7 | calm-resolve |
+| 76 | 176–177 | 1234.472 | 1250.326 | 15.9 | neutral-bed |
+| 77 | 178–178 | 1250.326 | 1257.274 | 6.9 | suspense-dark |
+| 78 | 179–187 | 1257.274 | 1323.952 | 66.7 | calm-resolve |
+| 79 | 188–189 | 1323.952 | 1338.651 | 14.7 | neutral-bed |
+| 80 | 190–192 | 1338.651 | 1362.595 | 23.9 | suspense-dark |
+| 81 | 193–205 | 1362.595 | 1457.560 | 95.0 | tension |
+| 82 | 206–206 | 1457.560 | 1464.772 | 7.2 | suspense-dark |
+| 83 | 207–211 | 1464.772 | 1497.739 | 33.0 | calm-resolve |
+| 84 | 212–217 | 1497.739 | 1540.164 | 42.4 | neutral-bed |
+| 85 | 218–220 | 1540.164 | 1559.732 | 19.6 | calm-resolve |
+| 86 | 221–222 | 1559.732 | 1572.831 | 13.1 | suspense-dark |
+| 87 | 223–226 | 1572.831 | 1598.191 | 25.4 | calm-resolve |
+
+### Cue generation (`s4_gen_cues.py` → `evidence/cues/`, 88 raw wavs, gitignored)
+
+Every cue is **direction G** — the approved caption verbatim (piercing high
+strings, crying solo cello/violin lead, whisper→fortissimo swings, brass
+fanfare stabs, cinematic percussion, rising dissonant tension; explicit
+no-medieval/no-hurdy-gurdy/no-folk negatives) with two clauses inserted per
+group: the **emphasis** and an English **scene colour** rendered from the
+group's writer moods. bpm 96 / D minor for all 88 (direction G's own
+identity — one chapter score, coherent seams). Seeds 7901–7988 (one per
+group, recorded in `evidence/s4/cues.json`). Instrumental
+(`lyrics=[Instrumental]`), no vocals.
+
+Emphasis per group type (task rule 2026-12-16):
+
+| Emphasis | Groups | Count |
+|---|---|---|
+| driving accelerating pressure (INTENSE) | suspense-dark + tension | 60 |
+| restrained epic underscore (still epic G) | neutral-bed | 18 |
+| reflective colour, still strong and present, NO soft resolution | calm-resolve acts 1–3 (grps 22, 38, 47, 65, 67, 75) | 6 |
+| softer epic resolution but still present | calm-resolve epilogue (grps 78, 83, 85, 87) | 4 |
+
+**Operator-rule note:** the task's "(epilogue only)" note on calm-resolve
+does not match the merged YAML — six calm-resolve groups sit in acts 1–3
+(the "names behind the numbers" memorial beats and the trial-days beat).
+The operator rule ("soft moments only in the epilogue") wins: those six
+stay intense-present (reflective colour, no soft resolution); only the four
+epilogue calm-resolve groups are softened.
+
+Duration = ceil(span) + 2 s, clamped to ACE's 10–600 s range: 19 groups
+whose span+2 falls under 10 s were generated at the 10 s floor (their
+spans are 5.7–7.0 s; no loop seam in any group — every cue is ≥ its
+span+1 s seam extension). Generation: one ACE-Step process, one cue on the
+GPU at a time, 593 s total wall (5.4–11.3 s per cue), exit 0, 0 failures,
+all 88 files at their requested duration. GPU snapshots serial
+(`evidence/s4/gpu-00-before-gen.txt` 325 MiB used / 7533 free →
+`gpu-01-after-gen.txt` 325/7533 — fully restored; only kwin + plasmashell
+on the card throughout, **nothing killed**; ACE-Step used read-only, no
+write under `/mnt/1TB/IA/ACE-Step-1.5`).
+
+### Match + mix + join (`s4_match_mix.py` → `evidence/musica-capitulo.wav`)
+
+1. **Match (pre-duck):** each raw cue loudness-matched to −18 LUFS by
+   constant gain under a −1 dBTP lookahead limiter (raw LUFS spread
+   −17.36…−13.25 → matched −18.04…−17.91; applied gains −4.75…−0.64 dB),
+   so no group sits relatively louder merely because its cue happened to be
+   mastered hotter (`docs/locutor-norms.md` §11). Before/after recorded in
+   `evidence/s4/cues.json`.
+2. **Mix (per group):** each matched cue laid under ITS narration span with
+   `tools/music_mix.py --duck-db 8 --music-gain-db -4 --duck-attack-ms 15
+   --duck-release-ms 600` (the operator's bed settings — bed ~30% lower so
+   the narration dominates; the pasado-oscuro duck envelope). Each group
+   mix except the last is rendered 1 s long (running 1 s into the next
+   group's span over the same narration), per the v4 seam pattern.
+3. **Join:** the 88 group mixes chained with `acrossfade=d=1.000:c1=tri:
+   c2=tri` (87 seams) → **`evidence/musica-capitulo.wav`** (stereo
+   pcm_s16le 48 kHz). The overlaps shorten the total by exactly the
+   extensions: the bed equals the narration to **−0.000208 s**.
+
+### Measurements (`s4_measure.py`, `s4_asr_spot.py`)
+
+- **ffprobe:** bed 1598.191000 s vs narration 1598.191208 s
+  (delta −0.000208 s, well inside ±0.5 s); `pcm_s16le`, 48000 Hz, 2 ch,
+  306,852,750 bytes. Per-cue seed/type/span/RMS/LUFS table in
+  `evidence/s4/measure.json` (raw −17.36…−13.25 LUFS → matched
+  −18.04…−17.91; matched RMS −23.52…−19.07 dBFS).
+- **Bed loudness:** **−18.09 LUFS integrated, true peak −2.34 dBTP** (the
+  voice+bed mix normalised per group to −18 LUFS under the −1 dBTP ceiling,
+  then seam-crossfaded; the ceiling never bound — TP −2.34 leaves 1.34 dB
+  of headroom).
+- **ASR intelligibility spots** (faster-whisper `small`, `es`, beam 5,
+  IndexTTS venv; CUDA attempted first and failed — `libcublas.so.12`
+  missing for ctranslate2 — **device stated honestly as CPU int8**, the
+  S3/prologue precedent; same token-alignment metric as the S3 spots;
+  scored on the delivered bed, where the −4 dB bed is already under the
+  voice):
+  - Spot 1 — **act 3 tension span**, group 71, lines 160–169
+    (1119.494–1189.751 s, 70.3 s, the 650-register debunk):
+    **136/143 = 95.1%** ≥ 0.90. All 10 lines heard verbatim in order;
+    misses are documented ASR-side artefacts — «seiscientas cincuenta» →
+    «650» ×2 (digit forms prove the number words were spoken), Szilvásy →
+    «Silbasi» ×2 (proper-noun approximation), one word-boundary slip.
+  - Spot 2 — **epilogue span**, group 81, lines 193–205
+    (1362.595–1457.560 s, 95.0 s, the legend-growth run):
+    **211/217 = 97.2%** ≥ 0.90. All 13 lines heard verbatim in order;
+    misses — «mil seiscientos diez» → «1610» (digit form), «la caza de una
+    vampiresa» → «la casa de una vampireza» (the prologue-documented
+    vampireza artefact), one word-boundary slip.
+  - The −4 dB bed costs no intelligibility at these spans: 95.1% / 97.2%
+    against a 90% floor, the same miss classes the narration-only S3 spots
+    documented.
+
+### Files (evidence, gitignored)
+
+| Artifact | Where |
+|---|---|
+| **Delivered chapter bed** | `evidence/musica-capitulo.wav` |
+| Group table (spans, types, moods) | `evidence/s4/groups.json` |
+| 88 raw ACE cues + captions/seeds/durations | `evidence/cues/`, `evidence/s4/cues.json` |
+| 88 matched cues (−18 LUFS pre-duck) | `evidence/cues-matched/` |
+| 88 group narration slices + group mixes | `evidence/s4/seg*.wav`, `evidence/s4/mix*.wav` |
+| Cue measurement table | `evidence/s4/measure.json` |
+| ASR spots + transcripts | `evidence/s4/asr-spot-{1,2}.txt`, `asr-spots.json` |
+| GPU snapshots, gen/mix logs | `evidence/s4/` |
+
+### Hashes (sha256)
+
+- `evidence/musica-capitulo.wav` —
+  `c1065ba00c545b8b9eac6d43175e6f1ca1a6a99088a5299a6d5d26f2d9484ae4`
+- `evidence/narration-capitulo.wav` (input, unchanged) —
+  `f60c0a2285f619a0370a6d4243c53926acd96aded0195c998fb65a277e04ce0a`
+- `segmented-capitulo.yaml` (input, unchanged) —
+  `3efdd13c76df4cd457bba98a5b6572becf33c33c6d2d73346844d6c0cd7a682d`
+
+### Risks / operator notes
+
+- **Epilogue softening is the only softness in the chapter** (operator
+  rule): groups 78/83/85/87 carry «softer epic resolution … still present»;
+  the six act 1–3 calm-resolve groups stay intense-present by rule, which
+  may read busier under the memorial beats than the writer's calm intent —
+  the ear decides whether those six want a gentler emphasis on a re-run
+  (that would be an operator-rule amendment, not a defect).
+- **Proper-name pronunciation under the bed**: Spot 1's Szilvásy →
+  «Silbasi» is an ASR-side approximation of the spoken name; the voice
+  itself is untouched by S4 (the bed only ducks under it). The S3 ear-check
+  note on Thurzó/Bytča/Katarina Benická/Csejte still stands.
+- **Seam feel**: 87 one-second crossfades at 96 bpm / D minor throughout —
+  coherent by construction, but the operator's listening pass should check
+  the act-boundary seams (groups 11→12, 35→36, 53→54, 75→76) where the bed
+  changes type across a 2000 ms authored pause.
+- **Duration is the narration's, exactly** (−0.0002 s): S6/S7 must not add
+  a trailing silence for line 226's unmaterialised 1200 ms (the S3
+  double-silence rule still applies to the bed).
+
+### Verdict
+
+**S4 delivered and mechanically verified** (88 groups → 88 direction-G
+cues, all seeds recorded; −18 LUFS pre-duck match; −4 dB bed / duck 8 /
+15-600 envelope; bed duration = narration to −0.0002 s; −18.09 LUFS /
+−2.34 dBTP; ASR 95.1% + 97.2% ≥ 0.90 on the two representative spans; GPU
+restored; ACE-Step read-only). Operator listening pass pending before S5
+(images).
+
+### Regenerate
+
+```bash
+cd tests/e2e/prueba-capitulo
+python3 s4_groups.py                     # groups.json (spans from both manifests)
+ACESTEP_CHECKPOINTS_DIR=/mnt/1TB/IA/ACE-Step-1.5/checkpoints \
+  /mnt/1TB/IA/ACE-Step-1.5/.venv/bin/python s4_gen_cues.py   # 88 cues, resume-safe
+python3 s4_match_mix.py                  # match + 88 mixes + acrossfade join
+python3 s4_measure.py                    # per-cue + bed measurement
+/mnt/1TB/IA/voice-forge/engines/index-tts/venv/bin/python s4_asr_spot.py  # ASR spots
+```
