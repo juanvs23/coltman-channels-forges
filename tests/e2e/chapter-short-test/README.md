@@ -1024,4 +1024,11 @@ dated scenes. (2) **Air vs pace** — 13.68 min at mean pause 1523 ms is the
 test-scoped feel the operator asked for; ASR coverage actually rose
 (0.9329 vs v9 0.9168) with the restored lines back. (3) The v9.1 composition
 exists on disk unrendered; only v9.2 is the deliverable. **Verdict PENDING
-OPERATOR** (exclusivity + restored/airier cut).
+OPERATOR** (exclusivity + restored/airier cut). **Operator verdict
+2026-12-16 on v9.2: rhythm better; background music acceptable; script
+improves but must move faster — bombard the viewer with intrigue, the
+prologue has 15 seconds to capture him or he leaves, and this prologue
+fails there. Marquee and floating text still appear together: remove the
+floating text, keep only the marquee entering from the lower left; the
+top cintilla makes no sense — use HTML only when marquees are needed.
+Add more images. NO new video until the operator says so.**
