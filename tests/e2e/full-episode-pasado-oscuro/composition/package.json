@@ -1,9 +1,0 @@
-{
-  "name": "full-episode-pasado-oscuro",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "check": "npx --yes hyperframes@0.9.104 check",
-    "render": "npx --yes hyperframes@0.9.104 render"
-  }
-}
