@@ -1,0 +1,233 @@
+episode: pasado-oscuro/prueba-capitulo-acto2
+channel: pasado-oscuro
+note: Plain line index of the segmented file for review (same texts, same order). Source of truth for narration is the segmented file.
+lines:
+- n: 1
+  scene: context
+  text: 'Ya sabéis el mundo: la niña, la casa noble, la guerra del sur que no terminaba.'
+  claims: []
+- n: 2
+  scene: context
+  text: Esa guerra terminó, pero se llevó a la mitad de esa casa antes de terminar.
+  claims: []
+- n: 3
+  scene: context
+  text: En mil seiscientos cuatro cayó muerto Ferenc Nádasdy, el soldado de la frontera.
+  claims:
+  - c-esposo
+- n: 4
+  scene: context
+  text: Ella quedó viuda, con las tierras, con los niños, y con un mando enorme.
+  claims:
+  - c-viuda
+- n: 5
+  scene: context
+  text: Sostener una casa así era un oficio entero, y no daba tiempo a mirarse alrededor.
+  claims: []
+- n: 6
+  scene: context
+  text: Nadie le había enseñado a mandar, y el poder entero cayó sobre una sola pareja de manos.
+  claims: []
+- n: 7
+  scene: context
+  text: Su hijo mayor era un niño todavía, y la ley no la dejaba mandar del todo en su lugar.
+  claims:
+  - c-viuda
+- n: 8
+  scene: context
+  text: La educación del heredero pasó a un tutor; los papeles de la casa, no salieron de sus manos.
+  claims:
+  - c-viuda
+- n: 9
+  scene: context
+  text: Manejaba los negocios de la familia, porque no había otra mano que supiera sostenerlos.
+  claims:
+  - c-viuda
+- n: 10
+  scene: context
+  text: Su mando llegaba a varios castillos y a varios pueblos, con gente que la obedecía porque no conocía otra manera.
+  claims: []
+- n: 11
+  scene: context
+  text: Esa gente no conocía más cielo que el de la casa, ni más afuera que el camino de la colina.
+  claims: []
+- n: 12
+  scene: context
+  text: Dentro de sus muros mandaba sola; fuera, el rey y su palatino tenían la última palabra.
+  claims: []
+- n: 13
+  scene: context
+  text: Ante la corte, ella era la viuda del que había defendido la frontera; ese nombre aún la hacía alguien.
+  claims:
+  - c-esposo
+  - c-frontera
+- n: 14
+  scene: context
+  text: 'Con los años, el mundo se le fue cerrando alrededor: viuda, con pleitos, y cada vez más sola.'
+  claims: []
+- n: 15
+  scene: context
+  text: Tuvo que defender sus tierras y sus rentas contra vecinos poderosos, una tras otra.
+  claims: []
+- n: 16
+  scene: context
+  text: Su castillo quedaba apartado, entre colinas y caminos, lejos del bullicio de la corte.
+  claims: []
+- n: 17
+  scene: context
+  text: El hombre del rey que más pesaba sobre los nobles era György Thurzó, el palatino.
+  claims:
+  - c-thurzo-encargo
+- n: 18
+  scene: context
+  text: Al morir su marido, Thurzó recibió el encargo de cuidar de la viuda y de los hijos.
+  claims:
+  - c-thurzo-encargo
+- n: 19
+  scene: context
+  text: Ese encargo le daba sobre la casa un ojo que no parpadeaba, y derecho a entrar.
+  claims:
+  - c-thurzo-encargo
+- n: 20
+  scene: context
+  text: 'Thurzó cumplía su cargo; la viuda cumplía el suyo: mandar en casa, y aguante.'
+  claims: []
+- n: 21
+  scene: context
+  text: La guerra larga con el otomano terminó en mil seiscientos seis, y la frontera se calmo.
+  claims:
+  - c-frontera
+- n: 22
+  scene: context
+  text: Con la paz, los soldados volvían a sus pueblos, y la frontera se quedaba solo con su viento.
+  claims:
+  - c-frontera
+- n: 23
+  scene: context
+  text: Sin guerra que los consumiera, los ojos de los nobles se volvían cada vez más hacia la corte.
+  claims: []
+- n: 24
+  scene: context
+  text: Era señora en su casa y vasalla de la corona; las dos pieles pesaban sobre la misma espalda.
+  claims: []
+- n: 25
+  scene: context
+  text: El rey quería orden, y para el orden de los nobles estaba el palatino.
+  claims: []
+- n: 26
+  scene: context
+  text: 'En la casa, la llegada de la viuda no cambió la regla: seguía siendo suya.'
+  claims: []
+- n: 27
+  scene: escalation
+  text: Los que servían seguían atados a la tierra, y ahora la casa tenía una sola cabeza que decidir.
+  claims:
+  - c-siervos
+- n: 28
+  scene: escalation
+  text: 'El trabajo no paraba: cocinas, campos, hilos, y la misma lista de quehaceres cada día.'
+  claims: []
+- n: 29
+  scene: escalation
+  text: Después los testigos contaron que muchas habían llegado por ofertas de trabajo, y otras por educación.
+  claims:
+  - c-llegada
+- n: 30
+  scene: escalation
+  text: Y otras llegaban con familias nobles caídas, que las enviaban a aprender el modo de los grandes.
+  claims:
+  - c-llegada
+- n: 31
+  scene: escalation
+  text: Algunas familias, sin embargo, empezaban a esconder a sus hijas, cuando el nombre de la casa pesaba demasiado.
+  claims:
+  - c-escondidas
+- n: 32
+  scene: escalation
+  text: Después, un testigo de la casa dijo que no conocía el nombre de todas las muchachas.
+  claims:
+  - c-nombres-olvidados
+- n: 33
+  scene: escalation
+  text: En otros pueblos, testigos declararon haber visto a una muchacha en tratamiento de sus manos, después.
+  claims:
+  - c-testigo-herida
+- n: 34
+  scene: escalation
+  text: 'El castigo no hacía falta que anunciara: todos en la cocina sabían su nombre.'
+  claims:
+  - c-disciplina
+- n: 35
+  scene: escalation
+  text: Y ninguna de esas voces llegaba afuera, porque afuera nadie recogía esa clase de voces.
+  claims: []
+- n: 36
+  scene: escalation
+  text: La casa seguía girando en su regla, lejos de los ojos que pudieran pararla.
+  claims: []
+- n: 37
+  scene: context
+  text: Esas muchachas sin nombre en los papeles también tuvieron madre, y trabajo, y un nombre en su pueblo.
+  claims:
+  - c-nombres-olvidados
+- n: 38
+  scene: context
+  text: 'Merecen algo que el expediente les negó: que alguien las nombrara como personas, y no como número.'
+  claims: []
+- n: 39
+  scene: context
+  text: 'Eso es todo lo que pide su memoria: un nombre, y una persona, sin más.'
+  claims: []
+- n: 40
+  scene: context
+  text: 'Mientras tanto, ella seguía escribiendo: cartas de su mano, con la letra de quien manda.'
+  claims:
+  - c-cartas
+- n: 41
+  scene: context
+  text: Esas cartas sobreviven, traducidas, y muestran a una señora que administraba y que decidía.
+  claims:
+  - c-cartas
+- n: 42
+  scene: context
+  text: En el papel, ella era la dueña; en el papel, nadie le decía que no.
+  claims:
+  - c-cartas
+- n: 43
+  scene: context
+  text: Pero el papel no manda en el mundo, y el mundo se movía alrededor de su casa.
+  claims: []
+- n: 44
+  scene: context
+  text: La máquina de la casa giraba como siempre, tras unos muros que el mundo miraba de lejos.
+  claims: []
+- n: 45
+  scene: escalation
+  text: Pero ese mundo ya tenía a su palatino, y su cargo, y su paciencia, y sus hombres.
+  claims:
+  - c-thurzo-encargo
+- n: 46
+  scene: escalation
+  text: Un hombre con ese cargo, y con un rey por encima, podía empezar a hacer preguntas.
+  claims: []
+- n: 47
+  scene: escalation
+  text: Las preguntas, cuando llegan a un palatino, dejan de ser preguntas y se vuelven papeles.
+  claims: []
+- n: 48
+  scene: escalation
+  text: Y los papeles, cuando los firma un palatino, viajan derecho a la casa de quien nombran.
+  claims: []
+- n: 49
+  scene: escalation
+  text: Thurzó seguía siendo el guardián de la familia; el cargo, todavía, no decía otra cosa.
+  claims:
+  - c-thurzo-encargo
+- n: 50
+  scene: context
+  text: Y la casa, que no daba cuentas a nadie adentro, no daba cuentas a nadie fuera tampoco.
+  claims: []
+- n: 51
+  scene: escalation
+  text: ¿Qué pasaría el día en que ese guardián decidiera entrar en la casa, y mirar dentro?
+  claims: []

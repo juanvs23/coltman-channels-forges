@@ -1,0 +1,251 @@
+episode: pasado-oscuro/prueba-capitulo-acto3
+channel: pasado-oscuro
+note: Plain line index of the segmented file for review (same texts, same order). Source of truth for narration is the segmented file.
+lines:
+- n: 1
+  scene: context
+  text: 'El mundo y el camino ya están: la casa, la viuda, el guardián con su cargo. Ahora entran los papeles.'
+  claims: []
+- n: 2
+  scene: context
+  text: 'La orden ya la conocéis: el rey, en primavera, mandó investigar; Thurzó la recibió y puso manos en la obra.'
+  claims:
+  - c-investigacion
+- n: 3
+  scene: context
+  text: Thurzó no salió a recorrer los pueblos; mandó a dos notarios a tomar las declaraciones en su nombre.
+  claims:
+  - c-investigacion
+- n: 4
+  scene: escalation
+  text: Los notarios iban de aldea en aldea, con la hoja abierta y la tinta espesa que hay que calentar.
+  claims:
+  - c-investigacion
+- n: 5
+  scene: escalation
+  text: Cada palabra dicha quedaba escrita, y el notario la pasaba en limpio, sin juzgarla.
+  claims:
+  - c-investigacion
+- n: 6
+  scene: escalation
+  text: 'Las declaraciones empezaron a llegar: unas cincuenta y dos en octubre, y más de trescientas al año siguiente.'
+  claims:
+  - c-declaraciones
+- n: 7
+  scene: escalation
+  text: 'Pero la mayoría no había visto nada: repetía lo que le había llegado, de boca en boca, sin mirarlo.'
+  claims:
+  - c-declaraciones
+- n: 8
+  scene: escalation
+  text: 'Y aquí está el hueco que lo es todo: no constaba ni una queja presentada antes de ese año.'
+  claims:
+  - c-queja
+- n: 9
+  scene: escalation
+  text: Los rumores ya no bastaban para mover a un palatino; hacía falta entrar en la casa misma.
+  claims:
+  - c-redada
+- n: 10
+  scene: escalation
+  text: El veintinueve de diciembre de mil seiscientos diez, Thurzó entró en el castillo con hombres armados.
+  claims:
+  - c-redada
+- n: 11
+  scene: escalation
+  text: 'No fue una entrada secreta: entró de día, con testigos, para que quedara constancia de cada paso.'
+  claims:
+  - c-redada
+- n: 12
+  scene: escalation
+  text: Allí encontró a una joven que aún vivía y pudo hablar; de toda la casa, esa fue una certeza.
+  claims:
+  - c-viva
+- n: 13
+  scene: escalation
+  text: Y a ella la pusieron bajo arresto en su propio castillo, a la espera de algo que no llegó pronto.
+  claims:
+  - c-redada
+- n: 14
+  scene: escalation
+  text: La casa, que no daba cuentas a nadie, empezó a dar cuentas a un palatino y a un rey.
+  claims: []
+- n: 15
+  scene: escalation
+  text: 'Con la redada hecha, el caso no se detuvo: los papeles siguieron su camino.'
+  claims:
+  - c-redada
+- n: 16
+  scene: context
+  text: De la casa salieron cuatro personas llevadas a juicio; sus nombres quedan en el acta.
+  claims:
+  - c-cuatro
+- n: 17
+  scene: context
+  text: Eran la gente del castillo, los que servían y obedecían siempre.
+  claims:
+  - c-cuatro
+- n: 18
+  scene: escalation
+  text: Ellos fueron interrogados bajo tortura, la forma habitual de arrancar una confesión en aquel siglo.
+  claims:
+  - c-tortura
+- n: 19
+  scene: escalation
+  text: 'De esas confesiones salieron números: desde treinta y seis muertes, hasta cincuenta y una.'
+  claims:
+  - c-confesiones
+- n: 20
+  scene: escalation
+  text: 'Pero oigan esto con cuidado: una confesión arrancada bajo tortura no es una muerte probada.'
+  claims:
+  - c-confesiones
+- n: 21
+  scene: escalation
+  text: Es un número que salió de la presión, y el caso tuvo que vivir con esos números un rato.
+  claims:
+  - c-confesiones
+- n: 22
+  scene: context
+  text: El caso se mudó a Bytča, la ciudad de mercado donde estaba la corte del palatino.
+  claims:
+  - c-bytca
+- n: 23
+  scene: reveal
+  text: El dos y el siete de enero de mil seiscientos once, los criados fueron juzgados allí.
+  claims:
+  - c-bytca
+- n: 24
+  scene: reveal
+  text: Los jueces cargaron sobre el caso ochenta muertes, y eso quedó escrito en un acta con sello.
+  claims:
+  - c-80
+- n: 25
+  scene: reveal
+  text: Tres fueron ejecutados, y a Katarina Benická la encerraron de por vida.
+  claims:
+  - c-bytca
+- n: 26
+  scene: reveal
+  text: 'Y falta lo principal: ella, la gran acusada, no compareció jamás ante ese tribunal.'
+  claims:
+  - c-ausente
+- n: 27
+  scene: reveal
+  text: La sentencia se dijo sin oírla a ella; la acusada más grande no estuvo allí.
+  claims:
+  - c-ausente
+- n: 28
+  scene: reveal
+  text: Y las muchachas, cuyos nombres casi nadie anotó, ni siquiera caben en el acta.
+  claims:
+  - c-nombres-olvidados
+- n: 29
+  scene: context
+  text: 'Queda una pregunta que los papeles no cierran: por qué Thurzó actuó como actuó.'
+  claims:
+  - c-conspiracion
+- n: 30
+  scene: turn
+  text: Algunos investigadores hablan de intereses ocultos, de dinero y de tierras, detrás del caso.
+  claims:
+  - c-conspiracion
+- n: 31
+  scene: turn
+  text: Otros responden, en cambio, que el procedimiento fue el normal de su tiempo.
+  claims:
+  - c-conspiracion
+- n: 32
+  scene: turn
+  text: Esa pelea de papeles sigue abierta, y vale nombrarla sin cerrarla.
+  claims:
+  - c-conspiracion
+- n: 33
+  scene: turn
+  text: Nadie puede probarlo del todo; ni quienes lo acusan ni quienes lo niegan.
+  claims:
+  - c-conspiracion
+- n: 34
+  scene: context
+  text: 'Ahora viene la parte que lo cambia todo: mirar de dónde vinieron los números grandes.'
+  claims: []
+- n: 35
+  scene: turn
+  text: El número más grande del caso no salió de las confesiones, ni del acta del tribunal.
+  claims:
+  - c-650
+- n: 36
+  scene: turn
+  text: Salió de una muchacha de servicio, Susana, que declaró en esa misma sala de declaraciones.
+  claims:
+  - c-650
+- n: 37
+  scene: turn
+  text: Y era una muchacha, todavía casi una niña; eso también pesa sobre su declaración.
+  claims:
+  - c-650
+- n: 38
+  scene: turn
+  text: Ella dijo que la señora llevaba un registro con seiscientas cincuenta víctimas.
+  claims:
+  - c-650
+- n: 39
+  scene: turn
+  text: 'Pero escuchen de dónde venía ese número: Susana no había visto ningún registro.'
+  claims:
+  - c-650
+- n: 40
+  scene: turn
+  text: Contaba lo que un funcionario de la casa, Jakab Szilvásy, decía haber visto.
+  claims:
+  - c-650
+- n: 41
+  scene: turn
+  text: 'Y ahí se rompe la cadena: Szilvásy nunca fue llamado a declarar, y nunca confirmó nada.'
+  claims:
+  - c-registro-vacio
+- n: 42
+  scene: turn
+  text: El registro nunca fue puesto sobre la mesa; nadie lo abrió, nadie contó una sola hoja.
+  claims:
+  - c-registro-vacio
+- n: 43
+  scene: turn
+  text: 'Dicho sin rodeos: el registro de las seiscientas cincuenta no está en el expediente.'
+  claims:
+  - c-registro-vacio
+- n: 44
+  scene: turn
+  text: Es un dato falso viajando como verdad, sin objeto, sin acta, sin testigo presente.
+  claims:
+  - c-registro-vacio
+- n: 45
+  scene: turn
+  text: Y lo mismo cabe con el baño de sangre, el gesto más terrible de la leyenda.
+  claims:
+  - c-sin-bano1610
+- n: 46
+  scene: turn
+  text: Ese baño no aparece en ningún papel, ni de mil seiscientos diez ni de mil seiscientos once.
+  claims:
+  - c-sin-bano1610
+- n: 47
+  scene: turn
+  text: Ninguna declaración de la época, ni una sola, habla de baños de sangre.
+  claims:
+  - c-sin-bano1610
+- n: 48
+  scene: turn
+  text: La primera vez que se imprimió fue en mil setecientos veintinueve, más de un siglo después.
+  claims:
+  - c-1729
+- n: 49
+  scene: turn
+  text: El motivo de la vanidad llegó con esa historia tardía, ya impresa, ya sin testigos.
+  claims:
+  - c-1729
+- n: 50
+  scene: turn
+  text: El baño nació en la imprenta, no en el castillo; eso es un hecho, no una opinión.
+  claims:
+  - c-1729

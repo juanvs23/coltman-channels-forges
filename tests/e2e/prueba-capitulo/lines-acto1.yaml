@@ -1,0 +1,239 @@
+episode: pasado-oscuro/prueba-capitulo-acto1
+channel: pasado-oscuro
+note: Plain line index of the segmented file for review (same texts, same order). Source of truth for narration is the segmented file.
+lines:
+- n: 1
+  scene: context
+  text: Esa mujer de los papeles no nació con el nombre que, con el tiempo, todos le pusieron.
+  claims:
+  - c-muerte
+- n: 2
+  scene: context
+  text: Antes de la vampiresa hubo una niña, y antes de la niña, un mundo que no le preguntó nada.
+  claims: []
+- n: 3
+  scene: context
+  text: Para entender lo que vino, hay que volver a ese mundo, antes de que las puertas se cerraran.
+  claims: []
+- n: 4
+  scene: context
+  text: Nació hacia mil quinientos sesenta, en una casa noble de Hungría, de las que mandaban en tierras y en gente.
+  claims:
+  - c-muerte
+- n: 5
+  scene: context
+  text: De niña vio mandar de cerca, entre parientes que hablaban en consejos y en ejércitos.
+  claims: []
+- n: 6
+  scene: context
+  text: Aprendió que hay voces que ordenan y otras que solo obedecen, y que casi todos obedecen.
+  claims: []
+- n: 7
+  scene: context
+  text: Se casó muy joven, en mil quinientos setenta y cinco, con un soldado de la guerra del sur.
+  claims:
+  - c-matrimonio
+  - c-esposo
+- n: 8
+  scene: context
+  text: Su marido mandaba las fortalezas del oeste, en una tierra que llevaba años peleando contra el imperio otomano.
+  claims:
+  - c-frontera
+- n: 9
+  scene: context
+  text: La guerra no terminaba nunca, y se comía a los hombres del camino, aldea por aldea.
+  claims:
+  - c-frontera
+- n: 10
+  scene: context
+  text: Él estaba siempre del lado que pelea; ella se quedaba atrás, llevando la casa y las cuentas.
+  claims:
+  - c-esposo
+- n: 11
+  scene: context
+  text: Porque el mundo de entonces tenía su ley, y esa ley tenía una sola balanza.
+  claims: []
+- n: 12
+  scene: escalation
+  text: Los siervos eran gente atada a la tierra del señor, y no podían irse por su cuenta.
+  claims:
+  - c-siervos
+- n: 13
+  scene: escalation
+  text: El señor juzgaba a sus siervos en su propia casa, y esa casa era su tribunal.
+  claims:
+  - c-siervos
+- n: 14
+  scene: escalation
+  text: Un siervo no tenía dónde pedir justicia, porque la justicia tenía la dirección del señor.
+  claims:
+  - c-siervos
+- n: 15
+  scene: escalation
+  text: El mismo señor que los juzgaba debía también defenderlos; esa era la soga con dos vueltas.
+  claims:
+  - c-siervos
+- n: 16
+  scene: escalation
+  text: La vida de un siervo valía poco, al lado de la palabra de un noble.
+  claims:
+  - c-disciplina
+- n: 17
+  scene: escalation
+  text: 'No era una rareza de un castillo: era la costumbre de todo un tiempo.'
+  claims:
+  - c-disciplina
+- n: 18
+  scene: escalation
+  text: 'Los de arriba vivían de la labor de los de abajo, y no lo negaban: lo ordenaban.'
+  claims: []
+- n: 19
+  scene: escalation
+  text: Y el siervo que se quejaba subía las escaleras, hacia el que lo podía castigar.
+  claims:
+  - c-siervos
+- n: 20
+  scene: escalation
+  text: Nadie, desde su casa de fuera, gritaba tan fuerte que lo oyera el rey.
+  claims:
+  - c-queja
+- n: 21
+  scene: context
+  text: Detrás de cada nombre que falta hay una persona que trabajó, y que obedeció, y que quiso volver a casa.
+  claims: []
+- n: 22
+  scene: context
+  text: A esos de abajo la leyenda nunca les dio nombre, y merecen al menos uno de los que quedan.
+  claims: []
+- n: 23
+  scene: context
+  text: No los vas a conocer por el nombre, pero conoces el peso de lo que cargaron.
+  claims: []
+- n: 24
+  scene: context
+  text: Los caminos estaban llenos de soldados, y cada pueblo pagaba la guerra con hombres y con comida.
+  claims:
+  - c-frontera
+- n: 25
+  scene: context
+  text: 'La guerra y el siervo se parecían: ambos pagaban una cuenta que no habían hecho.'
+  claims: []
+- n: 26
+  scene: context
+  text: Las fortalezas miraban el sur, listas, porque el imperio otomano no descansaba nunca.
+  claims:
+  - c-frontera
+- n: 27
+  scene: context
+  text: Esa guerra fue la casa de su matrimonio, y el campo donde su marido ganaría su lugar.
+  claims:
+  - c-frontera
+  - c-esposo
+- n: 28
+  scene: context
+  text: Su casa tenía nombre en las cortes, porque el marido de ella defendía la frontera del sur.
+  claims:
+  - c-frontera
+  - c-esposo
+- n: 29
+  scene: context
+  text: Ella era la señora de esa casa de frontera, la mujer que administraba y que firmaba.
+  claims:
+  - c-cartas
+- n: 30
+  scene: context
+  text: Escribía cartas de su propia mano, y esas cartas sobreviven, traducidas, todavía con su voz.
+  claims:
+  - c-cartas
+- n: 31
+  scene: context
+  text: 'Quien escribía así no era una pieza del decorado: mandaba sobre el papel y sobre la casa.'
+  claims:
+  - c-cartas
+- n: 32
+  scene: context
+  text: 'Su mundo era grande y estaba lejos: colinas, aldeas, molinos, y gente que la veía pasar.'
+  claims: []
+- n: 33
+  scene: context
+  text: Ese mundo bastaba por sí mismo, con su comida y su gente, y no necesitaba casi a nadie de fuera.
+  claims: []
+- n: 34
+  scene: context
+  text: La veían llegar con llaves y caballos, y cada recibimiento le recordaba quién ordenaba allí.
+  claims: []
+- n: 35
+  scene: context
+  text: Dentro de esos muros vivía otro mundo entero, donde la gente tenía su labor y su miedo.
+  claims: []
+- n: 36
+  scene: escalation
+  text: No había afuera donde ir, ni un juez distinto al que ya conocían.
+  claims:
+  - c-siervos
+- n: 37
+  scene: context
+  text: Pero ese mando de verdad no se veía en los recibimientos; vivía dentro, donde nadie miraba.
+  claims: []
+- n: 38
+  scene: escalation
+  text: 'Pero la casa grande tenía su regla secreta: dentro de sus muros, nadie dice que no.'
+  claims: []
+- n: 39
+  scene: escalation
+  text: Los que servían dentro eran siervos también, con el mismo miedo de siempre.
+  claims:
+  - c-siervos
+  - c-disciplina
+- n: 40
+  scene: escalation
+  text: Vivían con miedo al castigo, por un plato roto o por una palabra fuera de lugar.
+  claims:
+  - c-disciplina
+- n: 41
+  scene: escalation
+  text: Nadie podía quejarse afuera, porque el que juzgaba era el mismo de quien hay que quejarse.
+  claims:
+  - c-siervos
+- n: 42
+  scene: escalation
+  text: La casa era su propio mundo, con su propia ley, y su ley no miraba hacia afuera.
+  claims: []
+- n: 43
+  scene: escalation
+  text: 'En su casa, la obediencia no se negocia: se da, o se paga.'
+  claims: []
+- n: 44
+  scene: escalation
+  text: 'Y ella lo supo muy pronto: en su casa nadie alzaría la voz contra ella.'
+  claims: []
+- n: 45
+  scene: escalation
+  text: Nadie le decía que no, ni de noche, ni a gritos, ni con la razón de su lado.
+  claims: []
+- n: 46
+  scene: context
+  text: 'Ella no inventó esa máquina: la encontró funcionando, y le aprendió el uso.'
+  claims: []
+- n: 47
+  scene: context
+  text: El mundo le dio el mando antes de que ella pidiera nada, y no le enseñó dónde está el límite.
+  claims: []
+- n: 48
+  scene: context
+  text: Cuando una casa obedece a una sola voz, se queda sin freno y sin espejo.
+  claims: []
+- n: 49
+  scene: context
+  text: Y la guerra del sur seguía viva, y él seguía cabalgando hacia ella cada vez que la frontera lo llamaba.
+  claims:
+  - c-esposo
+  - c-frontera
+- n: 50
+  scene: context
+  text: Porque una casa que obedece a una sola voz guarda una pregunta dentro, callada.
+  claims: []
+- n: 51
+  scene: escalation
+  text: ¿Qué se vuelve una persona que lo puede todo, y no tiene por encima a nadie que la frene?
+  claims: []

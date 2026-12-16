@@ -1,0 +1,231 @@
+episode: pasado-oscuro/prueba-capitulo-epilogo
+channel: pasado-oscuro
+note: Plain line index of the segmented file for review (same texts, same order). Source of truth for narration is the segmented file.
+lines:
+- n: 1
+  scene: context
+  text: El juicio terminó, el acta se selló, y el caso parecía cerrado. Pero la historia no acaba en la sala.
+  claims: []
+- n: 2
+  scene: context
+  text: 'Queda lo que dejaron atrás los papeles: una mujer, una casa, y un número que ya no cabe en el expediente.'
+  claims: []
+- n: 3
+  scene: context
+  text: Porque lo último de esta historia no ocurrió en el tribunal; ocurrió después, y le afectó a ella.
+  claims: []
+- n: 4
+  scene: context
+  text: Los criados fueron juzgados; ella, nunca. Nadie le leyó jamás una sentencia a ella.
+  claims:
+  - c-ausente
+- n: 5
+  scene: context
+  text: La dejaron encerrada en Csejte, sin juicio; el rey pidió juicio hasta mil seiscientos trece, y nunca se hizo.
+  claims:
+  - c-encierro
+- n: 6
+  scene: context
+  text: Así pasó sus últimos años encerrada, lejos de todo el que la buscaba en los pueblos de abajo.
+  claims:
+  - c-encierro
+- n: 7
+  scene: context
+  text: Los años pasaban como pasan los años en una casa cerrada, un día copia del día anterior.
+  claims: []
+- n: 8
+  scene: context
+  text: Nadie subía de los pueblos a verla. La noticia de ella bajaba, solo como cuento de chimenea.
+  claims: []
+- n: 9
+  scene: context
+  text: Murió a mitad de agosto de mil seiscientos catorce, a los cincuenta y cuatro años de edad.
+  claims:
+  - c-muerte
+- n: 10
+  scene: context
+  text: Murió encerrada y sin juicio, después de cuatro años sin salir de su propio castillo.
+  claims:
+  - c-encierro
+  - c-muerte
+- n: 11
+  scene: context
+  text: Y con ella se cerró también la posibilidad de juzgarla; el caso terminó en una puerta que no se abrió.
+  claims:
+  - c-encierro
+- n: 12
+  scene: context
+  text: 'Eso es lo firme de su final: no hubo sentencia para ella, y el archivo lo guarda así.'
+  claims:
+  - c-encierro
+- n: 13
+  scene: context
+  text: Las piedras se quedaron solas, y el tiempo fue haciendo su trabajo de ruina, despacio, sobre el castillo.
+  claims: []
+- n: 14
+  scene: context
+  text: El expediente no dice quién heredó las tierras; el castillo pasó, con el tiempo, a otras manos.
+  claims: []
+- n: 15
+  scene: context
+  text: 'Quién ganó con aquellas tierras y con aquel caso: eso es una pregunta que los papeles no cierran.'
+  claims:
+  - c-conspiracion
+- n: 16
+  scene: context
+  text: El expediente nombra a los muertos, y a los que ganaron; pero no a quién heredó las tierras. Eso es silencio.
+  claims: []
+- n: 17
+  scene: context
+  text: Si hubo intereses de tierra y dinero detrás, el expediente los deja sin probar, de un lado o de otro.
+  claims:
+  - c-conspiracion
+- n: 18
+  scene: context
+  text: 'Lo que sí viajó fue el número: salió del expediente y se puso a vivir en las bocas.'
+  claims:
+  - c-circula
+- n: 19
+  scene: escalation
+  text: Viajó de cocina en cocina, y de camino en camino, sin ningún papel que lo sujetara.
+  claims:
+  - c-circula
+- n: 20
+  scene: escalation
+  text: Cada boca que lo repetía lo repetía un poco más grande, y un poco más seguro.
+  claims:
+  - c-circula
+- n: 21
+  scene: escalation
+  text: Y en los pueblos de alrededor, la historia se guardó ya no como caso, sino como aviso.
+  claims: []
+- n: 22
+  scene: escalation
+  text: Una madre podía señalar el castillo, y decirle a la niña que de allí no se vuelve igual.
+  claims: []
+- n: 23
+  scene: escalation
+  text: Ese aviso viajó más lejos que los papeles, porque no necesitaba tinta, ni sello.
+  claims: []
+- n: 24
+  scene: escalation
+  text: El número, tanto viaje, perdió la boca que lo dijo primero, y el pueblo que lo oyó.
+  claims: []
+- n: 25
+  scene: escalation
+  text: Los libros de récords repitieron durante años la cifra mayor; hoy hasta ellos la dudan.
+  claims:
+  - c-record
+- n: 26
+  scene: escalation
+  text: Y la leyenda encontró su forma impresa más de un siglo después, con el baño de sangre dentro.
+  claims:
+  - c-1729
+- n: 27
+  scene: escalation
+  text: Ese baño no estaba en los papeles de mil seiscientos diez; estaba en el miedo de un siglo entero.
+  claims:
+  - c-sin-bano1610
+- n: 28
+  scene: escalation
+  text: Así lo que empezó como un caso y unas tierras se volvió, con los siglos, otra cosa distinta.
+  claims:
+  - c-circula
+- n: 29
+  scene: escalation
+  text: Un procedimiento con tierras y papeles se volvió, en la memoria, la caza de una vampiresa.
+  claims:
+  - c-circula
+- n: 30
+  scene: escalation
+  text: Y la leyenda fue creciendo, comiéndose el miedo, y dejando los papeles aparte, donde estaban.
+  claims: []
+- n: 31
+  scene: escalation
+  text: Lo que la gente recordaba ya no era la señora de los papeles; era la vampiresa de los caminos.
+  claims: []
+- n: 32
+  scene: context
+  text: Antes de cerrar todo, hay que decir una cosa que el ruido dejó fuera.
+  claims: []
+- n: 33
+  scene: context
+  text: Las muchachas del caso no fueron un número, ni una advertencia para las lectoras de luego.
+  claims:
+  - c-nombres-olvidados
+- n: 34
+  scene: context
+  text: Fueron personas con nombre en su pueblo, y una casa que las esperó de vuelta.
+  claims:
+  - c-nombres-olvidados
+- n: 35
+  scene: context
+  text: Sus nombres merecían ser leídos, y no lo fueron; ese peso se queda con la historia.
+  claims:
+  - c-nombres-olvidados
+- n: 36
+  scene: context
+  text: Eso es lo único que les debe el papel, y aquí queda dicho, sin una palabra de más.
+  claims: []
+- n: 37
+  scene: closure
+  text: Quedan, entonces, dos cosas firmes que el papel sí sostiene, y una que no.
+  claims: []
+- n: 38
+  scene: closure
+  text: 'Queda firme esto: el baño de sangre no está en ningún papel de mil seiscientos diez u once.'
+  claims:
+  - c-sin-bano1610
+- n: 39
+  scene: closure
+  text: 'Y también queda claro: el registro de las seiscientas cincuenta nunca apareció ante nadie.'
+  claims:
+  - c-registro-vacio
+- n: 40
+  scene: closure
+  text: 'Las dos cosas se dicen como son: una es una ausencia en el papel, la otra un silencio.'
+  claims: []
+- n: 41
+  scene: closure
+  text: Esas dos cosas están cerradas con sello; sobre eso, el papel no duda ni un momento.
+  claims: []
+- n: 42
+  scene: closure
+  text: Lo firme se dice sin temblar; lo abierto se deja sin forzar la mano.
+  claims: []
+- n: 43
+  scene: closure
+  text: 'Lo que no está cerrado es otra cosa: lo que ella fue, y hasta dónde llegó de verdad.'
+  claims: []
+- n: 44
+  scene: closure
+  text: Eso no lo resuelven ni el acta ni la leyenda; eso queda, abierto, para quien la mire.
+  claims: []
+- n: 45
+  scene: closure
+  text: Dejarlo abierto no es un empujón; es la forma honesta de terminar esto.
+  claims: []
+- n: 46
+  scene: closure
+  text: Así que la pregunta vuelve a ti, con las piezas puestas sobre la mesa.
+  claims: []
+- n: 47
+  scene: closure
+  text: ¿Vampira de las historias, o mujer de su mundo y de sus papeles? O algo entre las dos.
+  claims: []
+- n: 48
+  scene: closure
+  text: El papel no lo decide; el papel dio lo suyo, y justo en eso le faltó algo.
+  claims: []
+- n: 49
+  scene: closure
+  text: Decidir te toca a ti. El papel fue claro en lo suyo, y calló en esto.
+  claims: []
+- n: 50
+  scene: closure
+  text: Esa respuesta la dejas tú; no es una duda barata, es lo único que el archivo no cerró.
+  claims: []
+- n: 51
+  scene: closure
+  text: Los papeles ya hablaron; ahora sigue el resto, y ese resto lo pones tú.
+  claims: []
