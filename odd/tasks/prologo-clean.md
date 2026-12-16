@@ -2,7 +2,7 @@
 
 **Feature:** `prologo-clean`
 **Branch:** `feat/prologo-clean` (channel-studio local only)
-**Status:** T1–T4 delivered — prologue script + narration + music examples (no composition/video); verdict PENDING OPERATOR
+**Status:** T1–T4 delivered — prologue script + narration + music examples A–D + hybrid E (no composition/video); verdict PENDING OPERATOR (operator picked hybrid E, listening pass pending)
 **Route:** delegated direct, FRESH agent (no inherited session context; do not copy-edit any prior test scripts)
 **Delivery strategy:** `ask-on-risk`
 
@@ -61,6 +61,12 @@ lines to reuse.
   --duck-attack-ms 15 --duck-release-ms 600`; per-example integrated/TP +
   first-5 s RMS + duration; ASR spot on B; README addendum; verdict
   PENDING OPERATOR (A/B/C/D or hybrid).
+- [x] **T4-E — Example E (operator hybrid follow-up).** Operator picked a
+  HYBRID of B (epic medieval strong) + C (tension ostinato); one FRESH 90 s
+  ACE cue (seed 5505) whose caption fuses both mechanisms (no amix of the
+  B/C wavs — different structures produce mud). Same −18 LUFS pre-duck +
+  `music_mix.py --duck-db 8` pipeline; ASR intelligibility spot on E; README
+  addendum + cues.json.
 
 ## Verification evidence
 
@@ -88,10 +94,12 @@ lines to reuse.
 
 ## Next step
 
-Operator reviews prologue script+voice and the four music-bed directions
-(`tests/e2e/prueba-prologo/`; music examples in `evidence/ejemplos/`,
-verdict PENDING OPERATOR: A/B/C/D or hybrid); acts and any full
-composition follow only on approval.
+Operator reviews prologue script+voice and the five music-bed directions
+(`tests/e2e/prueba-prologo/`; music examples in `evidence/ejemplos/`, the
+operator-chosen HYBRID delivered as example E — seed 5505, fusing B+C
+mechanisms). Verdict PENDING OPERATOR: confirm E on the listening pass (or
+send it back for a tweak); acts and any full composition follow only on that
+confirmation.
 
 ## Music examples pass (2026-12-16, follow-up)
 
@@ -131,3 +139,40 @@ operator-specified ≥90 s (= 90 s) — seamless, one pass.
   hybrid); acts and any full composition follow only on that choice.
 - Suite: `python3 -m unittest discover -s tests` → Ran 223 tests, OK —
   unchanged with this pass (no unit changes).
+
+### Example E — operator hybrid B+C (2026-12-16, follow-up)
+
+Operator chose a HYBRID of example B (epic medieval strong) + C (tension
+ostinato) as the prologue's background-music direction. E is ONE fresh ACE
+cue, not an amix of the B/C wavs (different structures → mud): the fused
+mechanisms are baked into a single generation via a combined caption.
+
+- Generator: `tests/e2e/prueba-prologo/genera_ejemplo_e.py` — same pipeline
+  as A–D (pt backend + CPU offload, ACESTEP_CHECKPOINTS_DIR set, single cue
+  generated serially). Gen 10.4 s; peak VRAM max 5.62 GB (offload held it
+  under the 8 GB card); GPU back to the pre-run 424 MiB after the process
+  exited; no unrelated process touched (kwin/plasmashell/mpv unchanged).
+  Caption logged verbatim; cues.json updated (A–E), seed recorded 5505.
+- Seed 5505 / 96 bpm / E minor / 90 s (ACE duration range 10–600 s, seamless —
+  one `-stream_loop` pass, no seam).
+- Raw cue `evidence/ejemplos/cues/E-hibrido-bc-raw.wav` (90.000 s, 17,280,078 B):
+  integrated −13.44 LUFS / TP −0.95 dBTP; loudness-matched −4.56 dB to −18
+  LUFS pre-duck; first-5 s RMS raw→after-gain −26.98→−31.54 dBFS (opens on
+  the accelerating ostinato, drums/choir build on top — "building pressure").
+- Mix `evidence/ejemplos/E-hibrido-bc.wav` (`tools/music_mix.py --duck-db 8
+  --duck-attack-ms 15 --duck-release-ms 600`): mix exit 0, was −18.00 LUFS /
+  TP −3.71 dBTP; final **−18.00 LUFS / −3.71 dBTP**, 90.000 s, stereo 48 kHz,
+  17,280,078 B.
+- Intelligibility spot (E, 8 dB duck): faster-whisper `small` `es` via the
+  IndexTTS venv — CUDA attempted first, failed (`libcublas.so.12` missing),
+  stated honestly as **CPU int8**. Whole 90 s excerpt scored vs lines 1–12
+  (217 words): **214/217 = 98.6%** ≥ B's 95.4%, ≥ 90% floor. Misses are ASR
+  artefacts (Csejte, «no saldrá»→«nos saldrá», Él→El), not masked speech —
+  the ostinato+choir density under duck 8 does not cost intelligibility.
+  Transcript `evidence/ejemplos/asr-E.txt`; measurements
+  `evidence/ejemplos/measure_E.json`.
+- Verdict: E = operator-selected HYBRID direction; **PENDING OPERATOR** on
+  the listening pass (confirm E or send back for a tweak); no
+  composition/video this pass.
+- Suite: `python3 -m unittest discover -s tests` → Ran 223 tests, OK —
+  unchanged (no unit changes).

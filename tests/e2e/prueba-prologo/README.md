@@ -3,9 +3,10 @@
 **Verdict: PENDING OPERATOR.** The script + narration pass (T1–T3) generated
 no music, no images and no render; the `music`/`visual` fields in
 `segmented.yaml` there are intent for continuity only. A follow-up pass added
-four background-music example cues under the opening excerpt for the direction
+background-music example cues under the opening excerpt for the direction
 choice (see "Music examples (operator choice)" below) — still no full
-composition, no images and no video this pass.
+composition, no images and no video this pass. A later follow-up delivered a
+fifth cue (E) that is the operator-selected B+C hybrid direction.
 
 | Artifact | Where |
 |---|---|
@@ -84,21 +85,33 @@ Line ranges from the fragments manifest (fragment durations + the
 
 ## Music examples (operator choice)
 
-Four fresh ACE-Step 1.5 cues — **90 s each**, instrumental
+Five fresh ACE-Step 1.5 cues — **90 s each**, instrumental
 (`[Instrumental]` lyrics tag; pt backend + CPU offload, one process
-generating serially — DiT ready on cuda + LLM ready; cues in
-10.7/9.2/9.2/9.2 s; peak VRAM max 5.78 GB, offload held it under the 8 GB
-card; GPU back to the pre-run 424 MiB after the process exited; no
-unrelated process touched). Generator script: `genera_ejemplos.py` (this
-directory); captions + seeds also in `evidence/ejemplos/cues.json`. Raw
+generating serially — DiT ready on cuda + LLM ready; A–D in
+10.7/9.2/9.2/9.2 s, E in 10.4 s; peak VRAM max 5.78 GB (E 5.62 GB), offload
+held it under the 8 GB card; GPU back to the pre-run 424 MiB after each
+process exited; no unrelated process touched). Generator scripts:
+`genera_ejemplos.py` (A–D) and `genera_ejemplo_e.py` (E) in this directory;
+captions + seeds also in `evidence/ejemplos/cues.json`. Raw
 cues kept in `evidence/ejemplos/cues/`.
+
+**Example E is the operator-selected hybrid.** After hearing B (epic
+medieval strong) and C (tension ostinato), the operator chose a HYBRID of
+the two as the prologue's background-music direction. E fuses both
+mechanisms in ONE fresh ACE generation — a caption that carries B's frame
+drums + deep taiko low hits + hurdy-gurdy drone edge + low wordless male
+choir drone together with C's accelerating low-string heartbeat ostinato,
+sparse piano stabs and rising dissonance underneath. It is deliberately
+**not an amix of the B and C wavs**: the two beds have different structures,
+so summing them produces mud; the fused mechanisms are baked into a single
+new cue (seed 5505) instead.
 
 Cues are rendered at 90 s so a single generation spans the whole excerpt —
 no loop seam (this supersedes an earlier 60 s pass whose `-stream_loop`
 seam at 60 s degraded a third of the excerpt). ACE's duration range is
 10–600 s, so 90 s is the operator-specified ≥90 s with margin.
 
-**Narration excerpt (same for all four):** `evidence/ejemplos/narracion-90s.wav`
+**Narration excerpt (same for all examples):** `evidence/ejemplos/narracion-90s.wav`
 = first **90.000 s** of `evidence/prologo-limpio.wav` (span 0.000–90.000 s,
 `ffmpeg -t 90`; 8,640,078 bytes). Note: line 13 starts at 89.4 s delivered,
 so the excerpt tail carries only its first ~0.6 s — identical across
@@ -119,10 +132,11 @@ under a −1 dBTP ceiling.
 | B | Epic medieval strong | 2202 / 100 / E minor | −13.64 LUFS / −0.61 dBTP | −4.36 dB | −18.49 → −22.85 dBFS | `B-epica-medieval.wav` (17,280,078 B) | **−18.01 LUFS / −3.90 dBTP** |
 | C | Tension ostinato | 3303 / 90 / D minor | −15.98 LUFS / −1.00 dBTP | −2.02 dB | −28.91 → −30.93 dBFS | `C-tension-ostinato.wav` (17,280,078 B) | **−18.01 LUFS / −3.52 dBTP** |
 | D | Dark ambient minimal (control) | 4404 / 60 / C minor | −17.03 LUFS / −0.99 dBTP | −0.97 dB | −50.04 → −51.02 dBFS | `D-ambient-oscuro.wav` (17,280,078 B) | **−17.99 LUFS / −1.85 dBTP** |
+| E | **Hybrid B+C (operator choice)** | 5505 / 96 / E minor | −13.44 LUFS / −0.95 dBTP | −4.56 dB | −26.98 → −31.54 dBFS | `E-hibrido-bc.wav` (17,280,078 B) | **−18.00 LUFS / −3.71 dBTP** |
 
 Raw cues (90.000 s each, 17,280,078 bytes): `cues/A-terror-raw.wav`,
 `cues/B-epica-medieval-raw.wav`, `cues/C-tension-ostinato-raw.wav`,
-`cues/D-ambient-oscuro-raw.wav`.
+`cues/D-ambient-oscuro-raw.wav`, `cues/E-hibrido-bc-raw.wav`.
 
 Captions (verbatim; also in `cues.json`):
 
@@ -140,13 +154,23 @@ Captions (verbatim; also in `cues.json`):
 - **D:** "dark ambient underscore, low root drone, sparse detuned piano
   notes, cold wind texture, quiet menace, minimal instrumental background
   music, no lyrics, no vocals"
+- **E:** "dark epic medieval-ostinato film underscore, frame drums and
+  deep taiko low hits, hurdy-gurdy drone edge, low wordless male choir
+  drone, a repeating low-string heartbeat ostinato pulse that accelerates as
+  it goes, sparse piano stabs, rising dissonance underneath, dark epic
+  building pressure, strong from the first second, instrumental background
+  music, no lyrics, no sung vocals"
 
 First-5 s RMS read (pre-duck, after the −18 LUFS gain): A attacks hardest
 from second 1 (−21.84 dBFS); B now opens strong (−22.85), matching its
 "strong from second 1" intent (the earlier 60 s B opened quieter, after
 the drums entered); C starts sparse (−30.93) by design; D is near-silent
 at the head (−51.02) — that is the control doing its job, but flag it for
-the ear if the head feels empty under the voice. The music also carries
+the ear if the head feels empty under the voice; **E opens on the
+accelerating ostinato and drone bed rather than a hard hit (−31.54 dBFS,
+close to C's sparse head), with the frame drums, taiko and male choir
+piling on as pressure builds — deliberate "building pressure" intent, not a
+second-one attack.** The music also carries
 `music_mix.py`'s own 0.5 s fade-in and 1.0 s fade-out at the outer ends
 only.
 
@@ -167,8 +191,23 @@ siervos→«ciervos», «Él»→`El`, and «no saldrá»→«nos saldrá». Eve
 1–12 is heard; the exit line 13 begins inside the tail ("Y ella…"). Full
 transcript in `evidence/ejemplos/asr-B.txt`.
 
-**Verdict: PENDING OPERATOR — choose A / B / C / D, or a hybrid direction
-(e.g. A's attack under B's body).** D is the control. All four beds land
-at ~−18 LUFS (D −17.99 at −1.85 dBTP; on this generation D's quieter bed
-no longer trips the −1 dBTP ceiling the way the 60 s pass did). Any full
-composition/video follows only on the direction choice.
+**Intelligibility spot (E, the B+C hybrid, 8 dB duck):** same setup as B
+(faster-whisper `small`, `es`, CPU int8 via the IndexTTS venv; CUDA
+unavailable there — `libcublas.so.12` missing — stated honestly as CPU).
+Whole 90 s excerpt of `E-hibrido-bc.wav` scored against lines 1–12 script
+words (217) with the same token-alignment metric that reproduces B's 95.4%:
+**214/217 = 98.6%**. The three misses are ASR-side artefacts, not masked
+speech — Csejte→«sette», «no saldrá»→«nos saldrá», «Él»→`El`. This matters
+because E is the densest bed (frame drums + taiko + hurdy-gurdy + male choir
++ accelerating ostinato under the voice); the duck-8 masking spot confirms
+the ostinato+choir density does **not** cost intelligibility (98.6% ≥ B's
+95.4%, ≥ 90% floor). Full transcript in `evidence/ejemplos/asr-E.txt`.
+
+**Verdict: PENDING OPERATOR — the operator has picked the HYBRID direction
+and E is its realization (epic medieval strong B + tension ostinato C, fused
+in one fresh cue).** Awaiting the operator's listening pass to confirm E as
+the final bed, or to send it back for a tweak; D is the control. All five
+beds land at ~−18 LUFS (D −17.99 at −1.85 dBTP; E −18.00 at −3.71 dBTP — on
+these generations D and E no longer trip the −1 dBTP ceiling the way the
+60 s pass did). Any full composition/video follows only on that
+confirmation.
