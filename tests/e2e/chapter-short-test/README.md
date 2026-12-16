@@ -877,5 +877,9 @@ margin** 0.9168 whole-file at duck 8 — intelligible, number lines weakest, as
 in every pass. (5) The chapter-scale estimate ceilings in the two chapter
 script tests now lock at the recalibrated estimates (36/40 min) as sanity
 locks; the SEO target range remains a per-chapter brief decision, not a
-forever lock. **Verdict PENDING OPERATOR** (true-10-min duration, animated
-look, ticker-only top).
+forever lock. **Verdict PENDING OPERATOR** at encode time —
+**operator verdict 2026-12-15 on v9: visual level fine, story fine, music
+fine. One fault: when the flyer/banner indicating the moment shows, BOTH
+texts keep showing at once — text elements must be exclusive: one text
+on screen at a time (show → read → disappear → next). Follow-up:
+`feat/text-exclusivity-v91`.**
