@@ -88,6 +88,20 @@ labelled windows) —their fill values tween underneath the whole timeline
 so any window reads exact, but no bar is ever permanently visible. No
 element is always on: when no layer is scheduled, the frame is the still
 (+ its crossfade/Ken Burns movement) and the narration only.
+**Text-exclusivity invariant (v9.1/v9.2, operator verdict on short v9,
+2026-12-15):** at most ONE text element is on screen at any time among
+{statement, banner, date-highlight, question-card, takeover text} — show →
+read → disappear → next. Per scene the order is kinetic statement first
+(front-loaded), THEN the banner (entering the instant the statement is
+gone, ~7 s window); date/question cards sit at their narration beat only
+if the slot is free, else defer to the next free slot within the same
+scene (shift recorded in the audit), and a date card with no in-scene slot
+drops (card only — the date remains in banner/ticker data). Takeover and
+closing-question windows are fixed and registered before deferrable cards
+are placed around them. The **ticker top strip is a separate zone** (sole
+element there) and is exempt. Builders must emit a per-scene text-window
+audit and assert pairwise overlaps == 0, failing the build otherwise.
+
 **Takeover segments** where the script calls for them: for a documented
 span the still yields (crossfade out/in) to a full-screen centered HTML/SVG
 sequence —e.g. an early timeline overview (markers at their
