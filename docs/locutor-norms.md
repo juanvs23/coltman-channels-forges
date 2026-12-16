@@ -351,6 +351,37 @@ on it. The fixes, wired end to end:
   (`max_step` 0.25, bridge ≤0.15) are craft defaults awaiting the operator's
   ear —F0 is a proxy, and only listening scores "exaggerated/abrupt".
 
+### Sell-first legend structure (2026-12-15, `myth-sell-first-v7`)
+
+Operator verdict on the prologue-only v6 (`tests/e2e/chapter-short-test/`):
+narration good; music still soft; and a structural correction —repeatedly
+saying «it's a tale/story/myth» kills the tension, because it pays off
+what should be sold first and paid later. The normative rule lives once
+in `craft/scenes.md` § *Sell first, pay off later* (referenced by the
+screenwriter's inherited-law list); this report does not carry a divergent
+copy, because this file owns pace, spacing and emotion policy (§§1–9),
+not narrative framing. The contract, in one line each: the prologue
+(LA LEYENDA banner) narrates the legend straight with no per-line
+«es un cuento» hedges; framing is carried by the section banners
+LA LEYENDA → LOS DOCUMENTOS → LA HIPÓTESIS and by payoff placement;
+the monster framing is held in the narration voice through the chapter
+while the truth emerges; the payoff (palatine, conspiracy attributed and
+disputed both ways, false data named as false) is paid in LA HIPÓTESIS,
+which does the debunking the prologue does not; the episode ends on the
+open question («¿una vampira o no?» —viewer decides) with the record
+residue stated plainly. The turn back on the viewer is invitational,
+never contemptuous —a grave question («¿seguro que era así?») that
+respects the audience, with two-three honest options left standing for
+the viewer to pick from, never mockery and never a shrug. Settled facts
+(the bath first printed 1729, absent from the 1610–11 papers) are stated
+straight at the payoff with no fake ambiguity; only genuinely open
+territory (guilt/motive, the supernatural possibility, what she «really
+was») is left open. Record discipline is unchanged: legend claims
+are never asserted as documented fact inside LOS DOCUMENTOS/HIPÓTESIS,
+and every record claim there still resolves to a locator. The emotion
+ramp (§9 above: Δ ≤ 0.25, axis switches through a neutral/low bridge,
+angry ≤ 0.4, sad ≤ 0.3) is unchanged by the restructure.
+
 ## 10. Prose register: plain platform language (2026-12-15, `prose-register-v3`)
 
 The operator scored v2 **improved without doubt** (emotion ramps and visual

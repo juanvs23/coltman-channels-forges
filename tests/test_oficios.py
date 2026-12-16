@@ -204,6 +204,42 @@ class TheHandoffCase(unittest.TestCase):
             with self.subTest(writer=name):
                 self.assertIn("craft/prose.md", read(ROOT / "agents" / name)[1])
 
+    def test_legend_is_sold_first_and_paid_later_not_hedged_per_line(self) -> None:
+        # myth-sell-first-v7 (operator verdict 2026-12-15 on prologue v6:
+        # narration good; repeatedly saying "it's a tale/myth" kills the
+        # tension — it pays off what should be sold first and paid later):
+        # the v6 per-line «es un cuento» framing is replaced by structural
+        # framing — prologue sells the monster straight under LA LEYENDA,
+        # banners LA LEYENDA -> LOS DOCUMENTOS -> LA HIPÓTESIS carry the
+        # layers, the PAYOFF section debunks (palatine, conspiracy
+        # attributed+disputed, false data named), open-question ending.
+        # Record discipline unchanged: legend never asserted as fact
+        # inside DOCUMENTOS/HIPÓTESIS. Defined once in craft/scenes.md,
+        # synced in docs/locutor-norms.md §9, pointed to by screenwriter.
+        scenes = (ROOT / "craft" / "scenes.md").read_text(encoding="utf-8")
+        flat_scenes = " ".join(scenes.split())
+        self.assertIn("Sell first, pay off later: monster framing and section banners", flat_scenes)
+        self.assertIn("no per-line «es un cuento» hedges", flat_scenes)
+        self.assertIn("LA LEYENDA", flat_scenes)
+        self.assertIn("LOS DOCUMENTOS", flat_scenes)
+        self.assertIn("LA HIPÓTESIS", flat_scenes)
+        self.assertIn("The PAYOFF section does the debunking; the prologue does not hedge", flat_scenes)
+        self.assertIn("open-question ending", flat_scenes)
+        self.assertIn("never becomes a documented fact inside LOS DOCUMENTOS or LA HIPÓTESIS", flat_scenes)
+        # Operator refinement 2026-12-15 (same run): invitational turn,
+        # settled-vs-open discipline — settled facts stated straight, the
+        # open ending reserved for genuinely open territory.
+        self.assertIn("invitational, never contemptuous", flat_scenes)
+        self.assertIn("Settled vs open is not blurred", flat_scenes)
+        self.assertIn("two or three honest options left standing", flat_scenes)
+        self.assertIn("no fake ambiguity", flat_scenes)
+        norms = (ROOT / "docs" / "locutor-norms.md").read_text(encoding="utf-8")
+        flat_norms = " ".join(norms.split())
+        self.assertIn("Sell-first legend structure (2026-12-15, `myth-sell-first-v7`)", flat_norms)
+        self.assertIn("craft/scenes.md", flat_norms)
+        self.assertIn("does not carry a divergent copy", flat_norms)
+        self.assertIn("Sell first, pay off later", read(ROOT / "agents" / "screenwriter")[1])
+
     def test_the_segmenter_reports_a_measured_estimate_against_the_seo_target(self) -> None:
         # chapter-scale-seo (2026-12-15) revises the 2026-12-12 position: the
         # chapter target now arrives with the writer's planning (seo chose

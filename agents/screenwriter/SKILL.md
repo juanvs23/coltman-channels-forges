@@ -202,7 +202,10 @@ not say it" —without the narrator confirming it. A revelation fills the void a
 is a failed script.
 
 **Inherited law.** The laws below are the project's own and are not repeated
-here: the seven scene functions and the hook's unit —read `craft/scenes.md`;
+here: the seven scene functions and the hook's unit —read `craft/scenes.md`,
+including § *Sell first, pay off later* (legend sold straight under its
+section banner, payoff at the end, open-question ending; no per-line
+«es un cuento» hedges);
 the register and the exemplar the prose reproduces —read `craft/prose.md`; the
 scene sheet that stands between brief and prose, one block per movement —read
 `craft/dramatisation.md`; and the dramatisation-versus-record law, what may be

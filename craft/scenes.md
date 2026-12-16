@@ -25,12 +25,19 @@ episode earns the right to spend it.
 2. **Every clause pays rent.** If removing a clause changes nothing, it goes.
    Prose improves by subtraction. A pass that can only add is a pass that makes
    the script worse, one clarification at a time.
-3. **A legend is voiced, never judged.** Attribution — `la llaman…`,
-   `se dice que…` — keeps the legend at full power and stays truthful.
-   A verdict — `convencida de que…`, `supuestamente`, `en teoría`,
-   `lo que ella creía` — hands the listener the answer the scene was meant to
-   withhold. Test: if the clause can be replaced by `aunque no era verdad`,
-   it is a verdict.
+3. **A legend is voiced, never judged — and sold before it is paid.**
+   Attribution — `la llaman…`, `se dice que…` — keeps the legend at full
+   power and stays truthful where the record is being weighed. But the
+   legend is **sold first and paid later** (see § *Sell first, pay off
+   later*): the prologue narrates the legend straight, with **no per-line
+   «es un cuento» hedges** —repeating «it's a tale/story/myth» on every line
+   pays off what the episode is selling before it sells it, and kills the
+   tension (operator verdict 2026-12-15). Framing is carried by structure
+   (the section banners), not by verbal disclaimers. A verdict —
+   `convencida de que…`, `supuestamente`, `en teoría`, `lo que ella creía`,
+   and the per-line tale-hedge alike — hands the listener the answer the
+   scene was meant to withhold. Test: if the clause can be replaced by
+   `aunque no era verdad`, it is a verdict.
 4. **An image is not explained.** A negation-reveal — `no es agua, es sangre` —
    confesses that the image failed. The same holds for presence: `no pasaba
    desapercibido` describes an absence, not a person. Deliver it whole and keep
@@ -115,6 +122,72 @@ What is never legitimate is a loose thread.
 - **The closing test.** After `closure`, name every thread the episode opened.
   Each one is closed or deliberately declared. Anything else is a defect, and
   the comments will find it within the hour.
+
+## Sell first, pay off later: monster framing and section banners
+
+*(Operator verdict 2026-12-15, `myth-sell-first-v7`, superseding the v6
+per-line legend framing: the prologue narration was good, but repeatedly
+announcing «it's a tale/story/myth» killed the tension — it pays off what
+should be sold first and paid later.)*
+
+When an episode opens on a legend it will later weigh against the record,
+the structure sells first and pays off later:
+
+- **LA LEYENDA (the prologue) sells straight.** The prologue narrates the
+  legend in its own voice —the seductive, deadly monster, the castle
+  nights, the swelling numbers as the legend grows them, the bath tale as
+  the legend's climax, the immurement as the legend tells it— with **no
+  per-line «es un cuento» hedges** and no verdicts. The monster framing is
+  held in the narration voice through the chapter while the truth emerges;
+  the prologue does not hedge, because hedging is the payoff's job.
+- **Framing is structural, not verbal.** The section banners carry what
+  the narration no longer repeats line by line, in order:
+  `LA LEYENDA` → `LOS DOCUMENTOS` → `LA HIPÓTESIS`. Each section opens
+  under its banner (`visual.banner.title` at the section's first line);
+  the viewer always knows which layer is speaking without being told
+  «this is a tale» on every line.
+- **LOS DOCUMENTOS weighs, attributed.** Inside the documents the legend
+  is never asserted as documented fact: claims travel with their
+  locators, testimony is testimony («declaró», «según los relatos»),
+  confessions are contents under torture, counts are charged or
+  confessed —never proven deaths by assertion—and absences are stated
+  as located absences.
+- **LA HIPÓTESIS pays off, at the end.** The debunking lives here and
+  only here: the palatine's move, the conspiracy hypothesis
+  (attributed and disputed both ways, asserted on neither side), and the
+  false data named as false (the second-hand 650 register that was
+  never produced; the bath absent from the 1610–11 papers and first in
+  print in 1729). **The PAYOFF section does the debunking; the prologue
+  does not hedge.**
+- **The open-question ending.** The episode closes on the premise left
+  open —*¿una vampira o no?*— with the viewer deciding (question card +
+  CTA to the next chapter), and the record residue stated plainly:
+  cruelty documented, the bath not. An open premise is legitimate (§ *The
+  premise, not the question*); a loose thread is not.
+- **The turn back is invitational, never contemptuous.** The channel
+  formula being generalized is: open strong, no apologies; end by turning
+  the belief back on the viewer —*esto es lo que creías… ¿no es cierto? o
+  tal vez sí…* Provocation is an invitation, never mockery: challenge the
+  belief with a question («¿seguro que era así?») and respect the
+  audience's intelligence; the grave register never insults the viewer
+  for having believed. The closing question card is an invitation to
+  decide, not a shrug —two or three honest options left standing (the
+  monster of the tales / a product of her world / something in between)—
+  and the viewer picks.
+- **Settled vs open is not blurred.** What the record settles is stated
+  firmly at the payoff, straight, with no fake ambiguity wrapped around
+  it (the bath first printed in 1729 and absent from the 1610–11 papers
+  is settled; say so). The open ending is reserved only for genuinely
+  open territory —inner guilt or motive, the supernatural possibility,
+  what she «really was». Settled facts get no shrug; open territory gets
+  no false verdict.
+
+Record discipline is unchanged by the sell: a legend claim told straight
+under LA LEYENDA never becomes a documented fact inside LOS DOCUMENTOS or
+LA HIPÓTESIS, and every record claim there still resolves to a locator
+(`source_index`). The sell changes *where* the framing is said —section
+banners and payoff placement, once, structurally— never *whether* the
+record is honoured.
 
 ## Hooks and resolutions: what the writer declares
 
