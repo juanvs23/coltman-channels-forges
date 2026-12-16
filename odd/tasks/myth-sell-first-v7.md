@@ -108,3 +108,18 @@ overruled the no-bathing limit for the legend tableau) as scene-05.
 Deliverable `evidence/prologo-v8.mp4` 129,911,482 B, 821.205 s, sha256
 8e95a3dcdcf56e981d097fba5658c64515691697f2d848c4f779fa08f3d07b9b;
 check 0 errors; v7 upload untouched. Verdict PENDING OPERATOR.
+
+## v8 narration-test scope (2026-12-16, operator scope change)
+
+Video deliverable superseded for this pass: NEW DELIVERABLE = script +
+narration test ONLY (no music/images/composition/render; prior v8/v9
+video stages on disk untouched, not continued). Script
+`segmented-v8.yaml` (75 lines / 1,661 words; estimate@152 = 719.3 s =
+11.99 min; delivered narration 717.5 s). Narration
+`evidence/guion-v8.wav` sha256
+04b8f327936e2c19eead74ee02aa3e9d6cc9aae55d355fc197ec869df0d9e076
+(41 v7 fragments + 2 v9 tone fragments reused by identical text, 32
+lines re-rendered). ASR whole 0.9284; F0 max Δ 14.15 Hz. Tone: raw/
+strong, surface irony (powerful/liars/myth, never victims), just
+punishment plain at Bytča, victims one clean pity stroke, epic close.
+Verdict PENDING OPERATOR on script+voice only.

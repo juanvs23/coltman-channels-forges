@@ -1032,3 +1032,61 @@ fails there. Marquee and floating text still appear together: remove the
 floating text, keep only the marquee entering from the lower left; the
 top cintilla makes no sense — use HTML only when marquees are needed.
 Add more images. NO new video until the operator says so.**
+
+---
+
+# Addendum 2026-12-16 · v8 narration test — script + voice ONLY (`myth-sell-first-v7` scope change)
+
+Operator scope change superseding the video deliverable for this pass:
+**script + narration test only — no music, no images, no composition,
+no video render.** (The v8/v9 music, stills, compositions and videos
+already rendered stay on disk untouched in `evidence/prologo-v8*` /
+`evidence/prologo-v9*`; they are simply not continued.)
+
+**Script:** `segmented-v8.yaml` / `lines-v8.yaml` (v7 files untouched) —
+75 lines, 1,661 words. Base = the v9 tone script trimmed for the
+recalibrated articulation: 5 redundant lines deleted (v9 L11/L22/L31/L36/L61),
+~31 lines shortened to plain short sentences; every beat, claim and
+intent field kept. Estimate by the segmenter formula at 152 wpm:
+1,661/152×60 = 655.7 s speech + 63.6 s authored pauses = **719.3 s =
+11.99 min**. Music/visual intent fields remain in the segmented file
+for continuity but are **not rendered this pass**.
+
+**Structure map:** PROLOGUE (new v8 lines 1–31: legend/monster sold
+straight, captures in the first 15 s — L1 castle/window, L2 name) →
+BRIDGE (32–34, first document crack) → DOCUMENTOS (35–55: order,
+declarations, raid, confessions, Bytča, bath-absent/1729) → PAYOFF
+LA HIPÓTESIS (56–68: palatine, conspiracy both ways, 650 false register,
+documented residue) → CLOSE (69–75: invitational open question +
+CTA; viewer decides).
+
+**Tone applied (before → after):**
+
+| Beat | v7 (informative/flat) | v8 (raw, ironic, epic) |
+| --- | --- | --- |
+| Irony at the myth | «Ese título recorre Europa con su nombre pegado a la frente.» | «Título de imprenta y de feria, para una condesa sin juicio que la oyera.» (irony targets the myth-makers, never victims) |
+| Just punishment plainly | «Tres de los cuatro fueron ejecutados.» | «Tres de los cuatro fueron ejecutados por sentencia del tribunal. Castigo claro, dicho sin vueltas.» |
+| Victims, one clean stroke | (numbers only) | «Fueron hijas antes que números: respeto, ni una más de lástima.» — then narrative moves |
+| Epic, not tragic (close) | «La leyenda ya dio su respuesta… Y eso, en este caso, es lo honesto.» (laments, informative) | «La leyenda ya cerró su puerta de un portazo. La suya queda abierta, de par en par: crúcenla ustedes, con los papeles en la mano.» |
+
+**Narration:** `evidence/guion-v8.wav` (joined, authored pauses) —
+**717.5 s (11.96 min)**, sha256 `04b8f327…df0d9e076`. Wired IndexTTS
+(up → warm → render changed lines → down; GPU 323→5,584→323 MiB in
+`evidence/prologo-v8test/voice-stage.log`; nothing killed). Fragment
+reuse by identical text+emotion: **41 lines reuse v7 fragments, 2 reuse
+v9 tone fragments** (immurement irony, pity stroke), **32 lines newly
+rendered** (shortened/tone lines). Splice/assemble script:
+`v7/assemble_narration_v8.py`; script builder `v7/write_script_v8.py`.
+
+**Measurements** (`v7/measure_narration_v8.py`, IndexTTS venv):
+delivered 717.5 s vs estimate 11.99 min (recalibration validated);
+speech pace mean **153.5 wpm** (range 113.5–199.2); pauses 63.6 s total
+(mean 848 ms); ASR (faster-whisper `small`, es, CPU int8, whole file)
+coverage **0.9284** whole / 0.9321 per-line mean / min 0.565; F0 spot
+max adjacent Δ **14.15 Hz**, angry-peak lines (24–28) median 115.8 Hz
+vs bridge (33–35) 93.7 Hz. `guion.py` exit 0.
+
+Risks: ASR min line (0.565) is number-heavy confession text as before;
+the 199 wpm outlier is a short hook line; irony density in the prologue
+is the operator's ear call — script+voice only this pass. **Verdict
+PENDING OPERATOR (script + voice).**
