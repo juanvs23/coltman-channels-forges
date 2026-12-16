@@ -655,4 +655,7 @@ ASR of the mix not measured (narration ASR unchanged by construction),
 ear verdict pending; groups 6/10 still open quiet. (3) **Basin tableau**
 now shows the legend prop the payoff debunks — sell-first discipline
 holds (biography of the image is the payoff's job), taste call is the
-operator's. **Verdict PENDING OPERATOR.**
+operator's. **Operator verdict 2026-12-15 on v8: duration 13 min on a
+summarized version is too long; images came out photorealistic; the top
+timeline/progress bar must go — ticker text and the indicator with
+background must never show together, one element or the other.**
