@@ -2,7 +2,7 @@
 
 **Feature:** `prologo-clean`
 **Branch:** `feat/prologo-clean` (channel-studio local only)
-**Status:** T1–T4F delivered — prologue script + narration + music examples A–D + hybrid E + epic-tense non-medieval F (no composition/video); verdict PENDING OPERATOR (operator's new direction after E = F, listening pass pending)
+**Status:** T1–T4G delivered — prologue script + narration + music examples A–D + hybrid E + epic-tense non-medieval F + epic-strident-emotional G (no composition/video); verdict PENDING OPERATOR (operator's refined direction after F = G, listening pass pending)
 **Route:** delegated direct, FRESH agent (no inherited session context; do not copy-edit any prior test scripts)
 **Delivery strategy:** `ask-on-risk`
 
@@ -76,6 +76,19 @@ lines to reuse.
   no-medieval/no-folk negative in the caption. Same pipeline as A–E; ASR
   intelligibility spot on F must stay ≥90% at duck 8; README addendum +
   cues.json (A–F). Supersedes medieval E/B per operator.
+- [x] **T4-G — Example G (operator refined epic-strident-emotional
+  follow-up).** After listening to F, the operator's refined direction: the
+  songs must be **EPIC, STRIDENT, STRIKING — and must influence emotions**,
+  not just tense background — music that pierces, grabs attention and moves
+  the chest. Still non-medieval, building on F's orchestral-tension base.
+  One FRESH 90 s ACE cue (seed 7707) whose caption adds piercing high-string
+  accents + staccato swells, a crying solo cello/violin melodic motif that
+  leads and soars (emotional lead), whisper-to-fortissimo dynamic swings,
+  bold brass fanfare stabs, cinematic percussion and rising dissonant
+  emotional tension, with F's no-medieval/no-folk negative. Same pipeline as
+  A–F; ASR intelligibility spot on G must stay ≥90% at duck 8 (note if the
+  louder/more present bed costs intelligibility vs F's 97.7%); README
+  addendum + cues.json (A–G).
 
 ## Verification evidence
 
@@ -103,14 +116,15 @@ lines to reuse.
 
 ## Next step
 
-Operator reviews prologue script+voice and the six music-bed directions
+Operator reviews prologue script+voice and the seven music-bed directions
 (`tests/e2e/prueba-prologo/`; music examples in `evidence/ejemplos/`, the
 operator-chosen HYBRID delivered as example E — seed 5505, fusing B+C
-mechanisms — and the operator's NEW epic-tense non-medieval direction
-delivered as example F — seed 6606, superseding the medieval beds E/B per
-operator). Verdict PENDING OPERATOR: confirm F on the listening pass (or
-send it back for a tweak); acts and any full composition follow only on that
-confirmation.
+mechanisms — the operator's epic-tense non-medieval direction as example F —
+seed 6606, superseding the medieval beds E/B per operator — and the
+operator's refined EPIC-STRIDENT-STRIKING-EMOTIONAL direction as example G —
+seed 7707, building on F's base). Verdict PENDING OPERATOR: confirm G on the
+listening pass (or send it back for a tweak); acts and any full composition
+follow only on that confirmation.
 
 ## Music examples pass (2026-12-16, follow-up)
 
@@ -233,5 +247,63 @@ extension). F is ONE fresh ACE cue, not a re-edit of E.
 - Verdict: F = operator's NEW epic-tense non-medieval direction (supersedes
   medieval E/B per operator); **PENDING OPERATOR** on the listening pass
   (confirm F or send back for a tweak); no composition/video this pass.
+- Suite: `python3 -m unittest discover -s tests` → Ran 223 tests, OK —
+  unchanged (no unit changes).
+
+### Example G — operator refined epic-strident-emotional direction (2026-12-16, follow-up)
+
+After listening to F, the operator's refined direction: the songs must be
+**EPIC, STRIDENT, STRIKING — and must influence EMOTIONS**, not just tense
+background — music that pierces, grabs attention and moves the chest. Still
+non-medieval, building on F's orchestral-tension base. G is ONE fresh ACE
+cue, not a re-edit of F.
+
+- Generator: `tests/e2e/prueba-prologo/genera_ejemplo_g.py` — same pipeline
+  as A–F (pt backend + CPU offload, ACESTEP_CHECKPOINTS_DIR set, single cue
+  generated serially). Gen 12.6 s; peak VRAM max 5.62 GB (offload held it
+  under the 8 GB card); GPU back to the pre-run 424 MiB after the process
+  exited (only kwin/plasmashell/mpv on the card, untouched); no unrelated
+  process touched. Caption logged verbatim in
+  `evidence/ejemplos/gen-G.log`; cues.json updated (A–G), seed recorded
+  7707.
+- Caption (verbatim, also in cues.json + README): "epic strident striking
+  emotional cinematic underscore, piercing high string accents and staccato
+  swells, a crying solo cello and violin melodic motif that leads and soars
+  with raw emotion, dramatic dynamic swings from whisper quiet to huge
+  fortissimo peaks, bold brass fanfare stabs, cinematic percussion hits,
+  rising dissonant emotional tension, strong from the first second,
+  instrumental background music, no lyrics, no vocals, no medieval
+  instruments, no hurdy-gurdy, no folk instruments".
+- Seed 7707 / 96 bpm / D minor / 90 s (ACE duration range 10–600 s,
+  seamless — one `-stream_loop` pass, no seam).
+- Raw cue `evidence/ejemplos/cues/G-epica-estridente-raw.wav` (90.000 s,
+  17,280,078 B): integrated −12.78 LUFS / TP −1.00 dBTP (the loudest raw
+  bed of the seven); loudness-matched −5.22 dB to −18 LUFS pre-duck;
+  first-5 s RMS raw→after-gain −20.05→−25.27 dBFS (opens strong from second
+  one — third-strongest head of the seven after A/B, ahead of F; the raw
+  head is the second-loudest after A, matching "strong from the first
+  second" + epic-strident intent).
+- Mix `evidence/ejemplos/G-epica-estridente.wav` (`tools/music_mix.py
+  --duck-db 8 --duck-attack-ms 15 --duck-release-ms 600`): mix exit 0, was
+  −17.96 LUFS / TP −3.95 dBTP; final **−18.00 LUFS / −3.99 dBTP**, 90.000 s,
+  stereo 48 kHz pcm_s16le, 17,280,078 B.
+- Intelligibility spot (G, 8 dB duck): faster-whisper `small` `es` via the
+  IndexTTS venv — CUDA attempted first, failed (`libcublas.so.12` missing),
+  stated honestly as **CPU int8**. Whole 90 s excerpt scored vs lines 1–12
+  (217 words): **207/217 = 95.4%** ≥ 90% floor (B 95.4%, E 98.6%, F 97.7%).
+  The ten misses are ASR-side artefacts, not masked speech — six are the
+  date digit-normalisation B also shows ("mil seiscientos diez"→«1610», "mil
+  seiscientos cuatro"→«1604»), plus Csejte→«7», Él→`El`, «no saldrá»→«nos
+  saldrá», and «Viuda»→«Vuda» at line 11's head (the word IS heard at line
+  10: «quedó viuda»). G is the loudest/most present bed so far and lands 2.3
+  points under F's 97.7% — at B's 95.4%, above the floor — so the strident
+  peaks do not measurably cost intelligibility at duck 8; the delta vs F is
+  noted for the ear (the whisper-to-fortissimo swings are what the listening
+  pass must judge). Transcript `evidence/ejemplos/asr-G.txt`; measurements
+  `evidence/ejemplos/measure_G.json`.
+- Verdict: G = operator's refined EPIC-STRIDENT-STRIKING-EMOTIONAL direction
+  (building on F, still non-medieval); **PENDING OPERATOR** on the listening
+  pass (confirm G or send back for a tweak); the emotional-lead motif is
+  caption intent — the ear verifies it; no composition/video this pass.
 - Suite: `python3 -m unittest discover -s tests` → Ran 223 tests, OK —
   unchanged (no unit changes).

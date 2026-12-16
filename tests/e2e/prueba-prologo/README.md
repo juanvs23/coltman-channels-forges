@@ -8,7 +8,9 @@ choice (see "Music examples (operator choice)" below) — still no full
 composition, no images and no video this pass. A later follow-up delivered a
 fifth cue (E), the operator-selected B+C hybrid; a still later one delivered
 a sixth cue (F), the operator's new epic-tense NON-medieval direction that
-supersedes the medieval beds (E/B).
+supersedes the medieval beds (E/B); and a seventh cue (G), the operator's
+refined EPIC-STRIDENT-STRIKING-EMOTIONAL direction built on F's
+orchestral-tension base (still non-medieval).
 
 | Artifact | Where |
 |---|---|
@@ -87,15 +89,16 @@ Line ranges from the fragments manifest (fragment durations + the
 
 ## Music examples (operator choice)
 
-Six fresh ACE-Step 1.5 cues — **90 s each**, instrumental
+Seven fresh ACE-Step 1.5 cues — **90 s each**, instrumental
 (`[Instrumental]` lyrics tag; pt backend + CPU offload, one process
 generating serially — DiT ready on cuda + LLM ready; A–D in
-10.7/9.2/9.2/9.2 s, E in 10.4 s, F in 12.0 s; peak VRAM max 5.78 GB
-(E/F 5.62 GB), offload held it under the 8 GB card; GPU back to its pre-run
-used-memory after each process exited; no unrelated process touched).
-Generator scripts: `genera_ejemplos.py` (A–D), `genera_ejemplo_e.py` (E) and
-`genera_ejemplo_f.py` (F) in this directory; captions + seeds also in
-`evidence/ejemplos/cues.json`. Raw cues kept in `evidence/ejemplos/cues/`.
+10.7/9.2/9.2/9.2 s, E in 10.4 s, F in 12.0 s, G in 12.6 s; peak VRAM max
+5.78 GB (E/F/G 5.62 GB), offload held it under the 8 GB card; GPU back to its
+pre-run used-memory after each process exited; no unrelated process touched).
+Generator scripts: `genera_ejemplos.py` (A–D), `genera_ejemplo_e.py` (E),
+`genera_ejemplo_f.py` (F) and `genera_ejemplo_g.py` (G) in this directory;
+captions + seeds also in `evidence/ejemplos/cues.json`. Raw cues kept in
+`evidence/ejemplos/cues/`.
 
 **Example E is the operator-selected hybrid.** After hearing B (epic
 medieval strong) and C (tension ostinato), the operator chose a HYBRID of
@@ -117,8 +120,20 @@ caption carries a low-string heartbeat ostinato that builds and accelerates,
 deep brass swells, cinematic percussion hits, rising dissonant tension and
 sparse low piano — with an explicit negative against medieval/folk
 instrumentation. Per the operator this direction **supersedes the medieval
-beds (E, and B by extension)**; verdict PENDING OPERATOR on the listening
-pass.
+beds (E, and B by extension)**.
+
+**Example G is the operator's REFINED direction after F: epic, strident,
+striking — and it must influence EMOTIONS.** After listening to F, the
+operator asked to push past tense background into music that pierces, grabs
+attention and moves the chest, while staying non-medieval and building on
+F's orchestral-tension base. G is one fresh ACE cue (seed 7707) whose caption
+keeps F's base (cinematic percussion hits, rising dissonant tension, strong
+from the first second, explicit no-medieval/no-folk negative) and adds the
+emotional-strident mechanisms: **piercing high-string accents and staccato
+swells**, a **crying solo cello/violin melodic motif that leads and soars**
+(the emotional lead), **dramatic dynamic swings from whisper quiet to huge
+fortissimo peaks**, and **bold brass fanfare stabs**. The emotional-lead
+motif is caption intent — the ear verifies it on the listening pass.
 
 Cues are rendered at 90 s so a single generation spans the whole excerpt —
 no loop seam (this supersedes an earlier 60 s pass whose `-stream_loop`
@@ -148,11 +163,12 @@ under a −1 dBTP ceiling.
 | D | Dark ambient minimal (control) | 4404 / 60 / C minor | −17.03 LUFS / −0.99 dBTP | −0.97 dB | −50.04 → −51.02 dBFS | `D-ambient-oscuro.wav` (17,280,078 B) | **−17.99 LUFS / −1.85 dBTP** |
 | E | Hybrid B+C (superseded by F per operator) | 5505 / 96 / E minor | −13.44 LUFS / −0.95 dBTP | −4.56 dB | −26.98 → −31.54 dBFS | `E-hibrido-bc.wav` (17,280,078 B) | **−18.00 LUFS / −3.71 dBTP** |
 | F | **Epic orchestral tension, NOT medieval (operator's new direction)** | 6606 / 92 / D minor | −15.67 LUFS / −1.00 dBTP | −2.33 dB | −23.98 → −26.31 dBFS | `F-epica-tensa.wav` (17,280,078 B) | **−18.00 LUFS / −4.09 dBTP** |
+| G | **Epic strident striking emotional, NOT medieval (operator's refined direction after F)** | 7707 / 96 / D minor | −12.78 LUFS / −1.00 dBTP | −5.22 dB | −20.05 → −25.27 dBFS | `G-epica-estridente.wav` (17,280,078 B) | **−18.00 LUFS / −3.99 dBTP** |
 
 Raw cues (90.000 s each, 17,280,078 bytes): `cues/A-terror-raw.wav`,
 `cues/B-epica-medieval-raw.wav`, `cues/C-tension-ostinato-raw.wav`,
 `cues/D-ambient-oscuro-raw.wav`, `cues/E-hibrido-bc-raw.wav`,
-`cues/F-epica-tensa-raw.wav`.
+`cues/F-epica-tensa-raw.wav`, `cues/G-epica-estridente-raw.wav`.
 
 Captions (verbatim; also in `cues.json`):
 
@@ -182,6 +198,13 @@ Captions (verbatim; also in `cues.json`):
   piano notes, dark epic pressure, strong from the first second,
   instrumental background music, no lyrics, no vocals, no medieval
   instruments, no hurdy-gurdy, no folk instruments"
+- **G:** "epic strident striking emotional cinematic underscore, piercing
+  high string accents and staccato swells, a crying solo cello and violin
+  melodic motif that leads and soars with raw emotion, dramatic dynamic
+  swings from whisper quiet to huge fortissimo peaks, bold brass fanfare
+  stabs, cinematic percussion hits, rising dissonant emotional tension,
+  strong from the first second, instrumental background music, no lyrics,
+  no vocals, no medieval instruments, no hurdy-gurdy, no folk instruments"
 
 First-5 s RMS read (pre-duck, after the −18 LUFS gain): A attacks hardest
 from second 1 (−21.84 dBFS); B now opens strong (−22.85), matching its
@@ -193,9 +216,13 @@ accelerating ostinato and drone bed rather than a hard hit (−31.54 dBFS,
 close to C's sparse head), with the frame drums, taiko and male choir
 piling on as pressure builds — deliberate "building pressure" intent, not a
 second-one attack**; **F opens strong from second one (−26.31 dBFS, closest
-to A/B's attack of the six), matching its "strong from the first second"
+to A/B's attack), matching its "strong from the first second"
 intent — the ostinato is already driving under the brass/percussion from the
-head, no quiet entry.** The music also carries
+head, no quiet entry**; **G opens with the strident high strings already
+piercing from second one (−25.27 dBFS after gain, the third-strongest head
+of the seven behind A/B and ahead of F; its raw head −20.05 dBFS is the
+second-loudest of the seven after A), matching its "strong from the first
+second" + epic-strident intent — no quiet entry.** The music also carries
 `music_mix.py`'s own 0.5 s fade-in and 1.0 s fade-out at the outer ends
 only.
 
@@ -242,13 +269,34 @@ density under duck 8 does not cost intelligibility. Full transcript in
 `evidence/ejemplos/asr-F.txt`; measurements
 `evidence/ejemplos/measure_F.json`.
 
-**Verdict: PENDING OPERATOR — the operator's LATEST direction is F, epic
-but tense and explicitly NOT medieval (supersedes the medieval beds E and
-B per the operator after his listening pass on E).** F is its realization:
-accelerating heartbeat ostinato + brass swells + cinematic percussion +
-rising dissonance + sparse low piano, no medieval instrumentation. Awaiting
-the operator's listening pass to confirm F as the final bed, or to send it
-back for a tweak; D remains the control. All six beds land at ~−18 LUFS
-(D −17.99 at −1.85 dBTP; E −18.00 at −3.71 dBTP; F −18.00 at −4.09 dBTP —
-none of these generations trips the −1 dBTP ceiling). Any full
-composition/video follows only on that confirmation.
+**Intelligibility spot (G, the epic-strident-emotional cue, 8 dB duck):**
+same setup as B/E/F (faster-whisper `small`, `es`, CPU int8 via the IndexTTS
+venv; CUDA unavailable there — `libcublas.so.12` missing — stated honestly
+as CPU). Whole 90 s excerpt of `G-epica-estridente.wav` scored against lines
+1–12 script words (217) with the same token-alignment metric:
+**207/217 = 95.4%** ≥ 90% floor (B 95.4%, E 98.6%, F 97.7%). The ten misses
+are ASR-side artefacts, not masked speech — six are the date
+digit-normalisation B also shows ("mil seiscientos diez"→«1610», "mil
+seiscientos cuatro"→«1604»), plus Csejte→«7», Él→`El`, «no saldrá»→«nos
+saldrá», and «Viuda»→«Vuda» at line 11's head (the word IS heard in the
+transcript at line 10: «quedó viuda»). G is the loudest/most present bed so
+far (raw −12.78 LUFS, first-5 s RMS −25.27 dBFS after gain) and its coverage
+lands 2.3 points under F's 97.7% — at B's 95.4% and above the 90% floor — so
+the strident peaks and the louder bed do not measurably cost intelligibility
+at duck 8; the delta vs F is nonetheless noted for the ear, since the
+whisper-to-fortissimo swings are exactly what the listening pass must judge.
+Full transcript in `evidence/ejemplos/asr-G.txt`; measurements
+`evidence/ejemplos/measure_G.json`.
+
+**Verdict: PENDING OPERATOR — the operator's LATEST direction is G, epic,
+strident, striking and emotional, still explicitly NOT medieval (refined
+after his listening pass on F; F had superseded the medieval beds E and B
+per the operator).** G is its realization: piercing high-string accents +
+crying solo-cello/violin emotional lead + whisper-to-fortissimo dynamic
+swings + brass fanfare stabs over F's orchestral-tension base, no medieval
+instrumentation. Awaiting the operator's listening pass to confirm G as the
+final bed, or to send it back for a tweak; D remains the control. All seven
+beds land at ~−18 LUFS (D −17.99 at −1.85 dBTP; E −18.00 at −3.71 dBTP;
+F −18.00 at −4.09 dBTP; G −18.00 at −3.99 dBTP — none of these generations
+trips the −1 dBTP ceiling). Any full composition/video follows only on that
+confirmation.
