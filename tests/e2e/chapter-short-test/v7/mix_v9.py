@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Per-group mix for the true-10-min short v9 (short-v9-style T5).
+"""Per-group mix for the sell-first short (myth-sell-first-v7).
 
 Groups consecutive lines by (music.type, music.mood) on the prologue
 narration timeline (fragments manifest spans, never guessed), lays each
-group's fresh tension cue (evidence/prologo-v8/cues-matched/, loudness-
+group's fresh tension cue (evidence/prologo-v9/cues-matched/, loudness-
 matched to -18 LUFS pre-duck by gen_cues_prologo.py) under its slice with
 tools/music_mix.py (--duck-db 8 —the operator's stronger bed; attack 15 /
 release 600, the single ducking owner), and concatenates the group mixes
@@ -21,7 +21,6 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 EV = HERE.parent / "evidence" / "prologo-v9"
-V8_EV = HERE.parent / "evidence" / "prologo-v8"
 
 
 def run(cmd):
@@ -59,10 +58,10 @@ def rms_db(path):
 def main() -> int:
     import yaml
 
-    manifest = json.loads((EV / "fragments" / "manifest.json").read_text(encoding="utf-8"))
-    lines = yaml.safe_load((HERE.parent / "segmented-v9.yaml").read_text(encoding="utf-8"))["lines"]
+    manifest = json.loads((HERE.parent / "evidence" / "prologo-v9" / "fragments" / "manifest.json").read_text(encoding="utf-8"))
+    lines = yaml.safe_load((HERE.parent / "segmented-v7.yaml").read_text(encoding="utf-8"))["lines"]
     assert len(manifest["fragments"]) == len(lines), "manifest/segmented line count mismatch"
-    narration = EV / "narration.wav"  # fresh IndexTTS render of the v9 line set
+    narration = HERE.parent / "evidence" / "prologo-v9" / "narration.wav"  # v9 spliced narration
 
     spans, t = [], 0.0
     for frag, line in zip(manifest["fragments"], lines):
@@ -78,9 +77,7 @@ def main() -> int:
         else:
             groups.append({"start": start, "end": end, "type": ctype, "mood": mood})
 
-    v8_report = json.loads((V8_EV / "mix-report.json").read_text(encoding="utf-8"))
-    assert [(g["type"], g["mood"]) for g in groups] == [(c["type"], c["mood"]) for c in v8_report["cue_table"]], "v9 (type,mood) group sequence diverges from v8 — cue reuse by group is invalid"
-    cue_map = [V8_EV / "cues-matched" / f"cue{i}-tension.wav" for i in range(len(groups))]  # v8 cues reused read-only by type+mood group
+    cue_map = [EV / "cues-matched" / f"cue{i}-tension.wav" for i in range(len(groups))]
     assert len(groups) == 12, (len(groups), groups)
     for cue in cue_map:
         if not cue.is_file():
