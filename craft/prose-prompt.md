@@ -296,6 +296,16 @@ ticker. Read-aloud test: if you stumble saying it, rewrite it. Plain is
 not slangy: no obscenity, no perishable generational slang — formal-clear
 language with a common vocabulary.
 
+**Direct register (2026-12-16; canonical text in `craft/prose.md`
+§ *Platform-native register*).** Vocabulary is common; syntax is direct
+too: short subject-verb-complement sentences with staccato for emphasis,
+chronological telling, concrete nouns, plain signposting («la razón es
+simple»), spoken connectors («y entonces», «mientras tanto»), at most one
+instant metaphor per movement, and no chiasmus, inversion, aphorism or
+literary recap. The test: «¿lo diría Guerra Brutal o suena escrito?» —if
+it sounds written, simplify. Direct is not bland: the reference is direct
+and dramatic at once; keep the impact, drop only the ornament.
+
 Read the prose internally as a performance. Where the cadence goes flat,
 reconsider the construction. Where the listener would lose the thread, restore
 clarity. Where it becomes theatrical without purpose, reduce the performance.

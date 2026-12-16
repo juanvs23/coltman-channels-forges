@@ -204,6 +204,48 @@ class TheHandoffCase(unittest.TestCase):
             with self.subTest(writer=name):
                 self.assertIn("craft/prose.md", read(ROOT / "agents" / name)[1])
 
+    def test_the_platform_register_is_direct_not_written(self) -> None:
+        # prose-register-v4 (operator verdict 2026-12-16 on v3 prose: still
+        # too "culta" for YouTube narration; reference = Guerra Brutal
+        # channel, real YouTube historical narration, transcribed and
+        # analyzed by the operator): the platform register now governs
+        # syntax too — short subject-verb-complement sentences with
+        # staccato emphasis, chronological telling, concrete nouns, plain
+        # signposting, spoken connectors, at most one instant metaphor, no
+        # chiasmus/inversion/aphorism/literary recap, and the
+        # «¿lo diría Guerra Brutal o suena escrito?» test. Direct is not
+        # bland: the reference is direct AND dramatic. The 2026-12-15
+        # vocabulary locks above stay: those rules are kept, not replaced.
+        prose = (ROOT / "craft" / "prose.md").read_text(encoding="utf-8")
+        flat = " ".join(prose.split())
+        self.assertIn("Direct register (2026-12-16)", flat)
+        self.assertIn("Short, punchy, subject-verb-complement", flat)
+        self.assertIn("«Los mayas obedecen.»", flat)
+        self.assertIn("«Se odian. Se derrocan. Se vuelven a levantar.»", flat)
+        self.assertIn("paragraph average, not a per-couplet rule", flat)
+        self.assertIn("Chronological, direct telling", flat)
+        self.assertIn("«En 1847 estalla la Guerra de Castas.»", flat)
+        self.assertIn("Concrete nouns, not abstractions", flat)
+        self.assertIn("Machetes, fusiles, sombrero, carta", flat)
+        self.assertIn("Plain signposting", flat)
+        self.assertIn("«La razón es simple.»", flat)
+        self.assertIn("Spoken connectors", flat)
+        self.assertIn("«y entonces», «mientras tanto», «para entenderlo»", flat)
+        self.assertIn("At most one metaphor, concrete and instant", flat)
+        self.assertIn("No chiasmus, no inversion, no aphorism", flat)
+        self.assertIn("no literary recap", flat)
+        self.assertIn("¿lo diría Guerra Brutal o suena escrito?", flat)
+        self.assertIn("Direct is not bland", flat)
+        self.assertIn("«Y esa obediencia se rompe con machetes y fusiles.»", flat)
+        prompt = (ROOT / "craft" / "prose-prompt.md").read_text(encoding="utf-8")
+        flat_prompt = " ".join(prompt.split())
+        self.assertIn("Direct register (2026-12-16", flat_prompt)
+        self.assertIn("¿lo diría Guerra Brutal o suena escrito?", flat_prompt)
+        norms = (ROOT / "docs" / "locutor-norms.md").read_text(encoding="utf-8")
+        flat_norms = " ".join(norms.split())
+        self.assertIn("Direct register (2026-12-16", flat_norms)
+        self.assertIn("prose-register-v4", flat_norms)
+
     def test_legend_is_sold_first_and_paid_later_not_hedged_per_line(self) -> None:
         # myth-sell-first-v7 (operator verdict 2026-12-15 on prologue v6:
         # narration good; repeatedly saying "it's a tale/myth" kills the

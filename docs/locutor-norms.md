@@ -419,6 +419,20 @@ expectation within them. Proven on the pasado-oscuro rewrite
 (`segmented-v3.yaml`, verdict **PENDING OPERATOR**, target > v2); the
 inmaterium episode is not rewritten until the operator scores v3.
 
+**Direct register (2026-12-16, `prose-register-v4`).** The operator heard
+the v3 prose against a real YouTube historical-narration reference
+(Guerra Brutal channel, transcribed and analyzed) and named the remaining
+gap: still too "culta" —too literary— for YouTube narration. The register
+is now direct in syntax as well as vocabulary: short subject-verb-complement
+sentences with staccato for emphasis, chronological telling, concrete
+nouns, plain signposting, spoken connectors, at most one instant metaphor,
+and no chiasmus, inversion, aphorism or literary recap. The test is
+«¿lo diría Guerra Brutal o suena escrito?»; direct is not bland —the
+reference is direct and dramatic at once. The canonical text remains once,
+in `craft/prose.md` § *Platform-native register*; this file still carries
+no divergent copy. Proven on the prueba-prologo direct-register rewrite
+(`tests/e2e/prueba-prologo/`, verdict **PENDING OPERATOR**).
+
 ## 11. Joins, segmentation and music per moment (2026-12-15, `music-voice-fixes-v4`)
 
 The operator liked v3 (time, images, rhythm well) and named two defects:

@@ -99,8 +99,64 @@ the speculation on the void— stays with the writer that owns them.
 **Platform-native register (2026-12-15).** The sentence is written for a
 listener who can leave at any second: narration for platform/social video
 is plain, spoken and forward-pulling. This does not cancel the oral laws
-above —subordination, oral connectors, the 22-word ceiling, say it once,
-the kitchen test— it governs vocabulary and expectation within them.
+above —oral connectors, the 22-word ceiling, say it once, the kitchen test—
+it governs vocabulary and expectation within them; and since 2026-12-16 it
+governs the syntax of the sentence as well (Direct register below), which
+folds the subordination quota into a paragraph average while every other
+oral law stands.
+
+**Direct register (2026-12-16).** The rule above governs vocabulary; this
+governs syntax. The operator's ear, on a reference from real YouTube
+historical narration —the Guerra Brutal channel— set it: the story is told
+straight, in the order it happened, in the words a narrator actually says.
+Every trait below is quoted from that reference or from this project's own
+before/after of the 2026-12-16 rewrite pass.
+
+- **Short, punchy, subject-verb-complement.** The default sentence is the
+  one a person tells a fact in. Staccato is the emphasis: «Los mayas
+  obedecen.» «Se odian. Se derrocan. Se vuelven a levantar.» These are the
+  deliberate beats the oral register reserves —only here the beat is the
+  norm, and the subordination quota («at least one subordinate clause every
+  three sentences») is a paragraph average, not a per-couplet rule:
+  subordination arrives where a fact needs cause, contrast or condition,
+  never as decoration.
+- **Chronological, direct telling.** «En 1847 estalla la Guerra de Castas.»
+  «El 29 de abril envía un mensaje especial.» Facts arrive in the order
+  they happened, date and all, when the date matters.
+- **Concrete nouns, not abstractions.** Machetes, fusiles, sombrero, carta,
+  pólvora, pueblos. Mechanism 2 above still holds —the abstraction gets a
+  body— but the body is a plain one, the kind a listener can pick up.
+- **Plain signposting.** «Para entenderlo, hay que mirar Yucatán por
+  dentro.» «La razón es simple.» «El momento es extraño.» The listener is
+  told where the story stands, in words they already own.
+- **Spoken connectors.** «y entonces», «mientras tanto», «para entenderlo»,
+  «y ahora», «y resulta que». The oral connectors of the section above, in
+  the forms a narrator actually says.
+- **At most one metaphor, concrete and instant.** «una cruz de madera que
+  les habla.» One per movement; it lands or it goes. And the oral
+  register's punctuation law stands: cutting a sentence for impact is a
+  rhetorical choice, cutting it for breath is still the telegram defect —
+  a line over the breath length keeps its comma at the phrase boundary.
+- **Forbidden: the written move.** No chiasmus, no inversion, no aphorism
+  or wisdom sentence, no literary recap, no "written" sensory detail.
+  They are the tells of prose that was composed, not told.
+- **The test.** «¿lo diría Guerra Brutal o suena escrito?» If it sounds
+  written, simplify it. The kitchen test and the read-aloud test stand;
+  this one asks the same question of a working narrator's ear.
+- **Direct is not bland.** The reference is direct AND dramatic: «Y esa
+  obediencia se rompe con machetes y fusiles.» Impact stays; only the
+  ornament goes.
+
+Before/after, from this project's own agent prose (2026-12-16):
+
+- «Antes de la vampiresa hubo una niña, y antes de la niña, un mundo que
+  no le preguntó nada» → «Antes de la vampiresa hubo una niña. Nació en
+  una casa noble de Hungría.»
+- «Aprendió que hay voces que ordenan y otras que solo obedecen, y que
+  casi todos obedecen» → «Aprendió quién mandaba y quién obedecía. Y casi
+  todos obedecían.»
+- «con la hoja abierta y la tinta espesa que hay que calentar» → «iban de
+  aldea en aldea a tomar declaraciones. Palabra por palabra.»
 
 - **Common-frequency vocabulary.** Write with the words a listener already
   owns. No archaic or rare words: any word the listener would have to look
