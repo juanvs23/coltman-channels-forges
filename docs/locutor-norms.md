@@ -527,9 +527,34 @@ not as a hope:
   vocabulary to reach a number are defects in the same breath. A target
   the material cannot honestly fill goes back to `seo`, not into the
   prose.
-- **Proven on the first full chapter script**
-  (`tests/e2e/full-chapter-pasado-oscuro/`: 182 lines, 4,974 words,
-  27.44 min binding estimate, lint clean, guion exit 0 —script pass
-  only; renders and the delivered-duration measurement are the
-  follow-up pass, and the estimate-vs-render gap above is the known
-  risk carried into it).
+- **Act architecture (operator rule, 2026-12-16).** Every chapter opens
+  strong, without apologies: the **prologue sells the myth undiluted**
+  (the monster shown at full strength in the first ~15 seconds; roughly
+  the first tenth of the chapter, never near half of it, and never paying
+  the core mystery), **Act 1** gives the characters' prior history and
+  historical context, **Act 2** runs the prior events toward the
+  conflict, **Act 3** pays everything before it (the acts themselves,
+  with their trauma and their real why), and the **epilogue** settles
+  the results (death, lands, expropriation become vampire hunt) leaving
+  only the genuinely unresolved open for the viewer to decide. Same
+  treatment for any subject — a person, a war, an epoch like the Black
+  Death: raw hook prologue, Act 1 context, Act 2 the road into the
+  conflict, Act 3 the conflict, epilogue consequences (the Báthory
+  bullets in `craft/scenes.md` are the worked example, not the template).
+  Hedging every line («es un cuento») is forbidden: it pays the sale
+  before selling it. Full text in `craft/scenes.md` § *Chapter scale*.
+- **Superseded proof (2026-12-16).** The first full-chapter script proof
+  (`tests/e2e/full-chapter-pasado-oscuro/`, 27.44 min estimate) was deleted
+  by the operator as a failed long proof, along with its locks; the live
+  proof chain is the short-test series under `tests/e2e/chapter-short-test/`.
+  The estimate-vs-delivered pace gap above remains the known risk: scripts
+  are now sized at the recalibrated measured rates (see §3).
+- **Tone: raw, ironic, epic — never soft, never tragic** (operator rule,
+  2026-12-16). This is drama, not an informative channel: irony stays on
+  the surface throughout (aimed at the powerful, the liars and the myth —
+  never at victims, who are owed pity and respect in one clean stroke);
+  when someone receives their just punishment, the narration says so
+  plainly. Music is strong and intense with soft moments reserved for the
+  epilogue; at the peaks it drives constantly toward the energetic, and a
+  character's marked word or phrase may return as a motif. Tragic
+  lamentation is a defect here; epic is the register.

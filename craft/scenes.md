@@ -253,30 +253,51 @@ never stretched or thinned to fit a figure.
 
 **Structure at chapter scale (27+ minutes).** A chapter is not a mini
 episode stretched. The act map scales the seven functions across the full
-target, in the channel's declared arc (prologue, acts, epilogue):
+target, in the channel's declared arc (prologue, acts, epilogue). **The
+treatment is the same whatever the subject is — a person, a war, an epoch
+(the Black Death): raw hook prologue, Act 1 context, Act 2 the road into
+the conflict, Act 3 the conflict itself, epilogue consequences. The
+Báthory bullets below are the worked example, not the template:**
 
-- **Prologue hook** —the first moment, carrying its fact (see *The hook,
-  specifically*), opening the premise's central loop. At chapter scale the
-  hook is extended only by scene time: more of the first moment witnessed,
-  never a synopsis of what the chapter will pay.
-- **Acts with open-loop chains** —each act opens at least one loop
-  (a question a later act pays), escalates a loop an earlier act opened,
-  and pays its debts where the craft's seven functions say payment belongs.
-  At least one hook per chapter is the old floor; at chapter scale each act
-  boundary carries a hook of its own, so a listener joining mid-chapter
-  still owes the story something. Loops are paid by the story's own facts,
-  never by manufactured cliffhangers (craft/prose.md § *Platform-native
+- **Prologue — strong myth, no hedging** (operator rule, 2026-12-15). The
+  prologue SELLS the legend straight: the monster shown without pity and
+  without timidity, the strongest image first (the Cid who wins a war
+  already dead is the pattern — open on the mythic peak, not on setup).
+  Capture happens in the first ~15 seconds or the viewer leaves; the
+  prologue is an entrance, roughly the first tenth of the chapter, never
+  near half of it, and it never pays the core mystery — that debt belongs
+  to Act 3. No per-line «es un cuento» disclaimers (they kill the tension
+  being sold), no victim-lament dilution in the prologue: murders and
+  sinister facts of the legend are shouted, not insinuated. Framing is
+  structural (section banners), payoff is delayed by design.
+- **Act 1 — context** —the prior history of the characters and their
+  historical world: who she was as a girl, how servants were treated
+  inside those walls, where she stood politically. Empathy is built here
+  (comprehension, never justification) so later acts judge a person inside
+  her machine, not a cartoon.
+- **Act 2 — runway** —the prior events that carry the characters toward
+  the conflict: the husband's death, how she treated her servants, the
+  situation of Europe, the palatine's position. Acts run as open-loop
+  chains — each act opens at least one loop a later act pays and
+  escalates one an earlier act opened; each act boundary carries a
+  hook of its own. Loops are paid by the story's
+  own facts, never manufactured (craft/prose.md § *Platform-native
   register*).
+- **Act 3 — conflict / payoff** —the acts themselves happen here: the
+  battle, the imprisonment, the trauma and the real why. Everything the
+  prologue sold and Acts 1–2 built is paid here, at full strength.
 - **Recap beats** —at each act boundary after the first, one short plain
   restatement of where the story stands (what is known, what is still
   owed), in scene time and in common words. A recap is a beat, not a
   summary paragraph: it re-grounds the listener, then the next act opens.
   Restating a distinction the chapter already stated is still the
   say-it-once defect —recap the *state of the debts*, never re-argue.
-- **Closure** —the last debt paid and the residue declared (see *The
-  premise, not the question*), at the length the target bought: the
-  chapter earns its ending by paying across the whole span, not by
-  reserving every payment for the final minutes.
+- **Epilogue — results and the open door** —what the acts left behind:
+  the death, who ended with the lands, how an act of expropriation became
+  the hunt for a cruel vampira. The last debt is paid and the residue
+  declared (see *The premise, not the question*), and where the record
+  genuinely does not close, the chapter ends on the open question for
+  the viewer to decide — never manufactured ambiguity over settled fact.
 
 **Register at chapter scale** is the platform-native register sustained,
 not relaxed for length: common-frequency vocabulary, short spoken
