@@ -1,0 +1,236 @@
+episode: pasado-oscuro/prueba-actos
+lines:
+- n: 1
+  scene: hook
+  text: De noche, en un castillo negro, una mujer hermosa y mortal cruza el salón con la copa en la mano.
+- n: 2
+  scene: hook
+  text: 'Es la vampiresa que todos imaginan: seduce con una sonrisa y mata sin temblarle la mano.'
+- n: 3
+  scene: hook
+  text: Esta noche elige a una muchacha del pueblo, la llama por su nombre y cierra la puerta del torreón.
+- n: 4
+  scene: hook
+  text: En la leyenda, la bañera espera arriba, con el agua oscura preparada, y nadie baja a desayunar.
+- n: 5
+  scene: hook
+  text: Cada muchacha que sube esas escaleras, entra sonriendo y no vuelve a bajar igual.
+- n: 6
+  scene: hook
+  text: Y el castillo guarda ese secreto noche tras noche, sin que ningún vecino se atreva a preguntar.
+- n: 7
+  scene: hook
+  text: 'Pero espera: ¿quién contó esta historia por primera vez, y en qué año se atrevió a contarla?'
+- n: 8
+  scene: hook
+  text: Atrás, mucho antes de que nadie escribiera una línea, hay un mundo frío que sí dejó papeles.
+- n: 9
+  scene: context
+  text: Estamos en Hungría, en la frontera con los turcos, donde los castillos eran fuertes antes que casas.
+- n: 10
+  scene: context
+  text: 'La guerra larga duró de mil quinientos noventa y tres a mil seiscientos seis: trece años de soldados por los caminos.'
+- n: 11
+  scene: context
+  text: 'Dentro de un castillo vivía casi un pueblo entero: cocina, establos, talleres y una capilla pequeña.'
+- n: 12
+  scene: context
+  text: Cada mañana alguien encendía el fuego antes del amanecer, traía el agua y amasaba el pan para todos.
+- n: 13
+  scene: context
+  text: 'Quien servía en una casa grande quedaba atado a ella: comía allí, dormía allí y no se iba sin permiso.'
+- n: 14
+  scene: context
+  text: El señor juzgaba a su gente en su propia casa, y su palabra pesaba más que cualquier queja.
+- n: 15
+  scene: context
+  text: Unas llegaban con una oferta de trabajo y se quedaban a coser, cargar agua y servir la mesa.
+- n: 16
+  scene: context
+  text: Otras, hijas de familias nobles menores, llegaban a aprender cómo se comportaba una corte.
+- n: 17
+  scene: context
+  text: En mil quinientos setenta y cinco, Elisabeth Báthory se casó con Ferenc Nádasdy, un soldado de esa frontera.
+- n: 18
+  scene: context
+  text: 'Él mandaba tropas contra los turcos y ella aprendió el oficio grande: tierras, cuentas y llaves.'
+- n: 19
+  scene: context
+  text: Ferenc murió en enero de mil seiscientos cuatro, y ella quedó viuda con hijos pequeños y castillos que atender.
+- n: 20
+  scene: context
+  text: Las cartas que ella misma escribió aún se conservan, y muestran a una señora que firma cuentas cada mañana.
+- n: 21
+  scene: context
+  text: Al morir, Ferenc dejó a su mujer y a sus hijos en manos de György Thurzó, el hombre de su confianza.
+- n: 22
+  scene: context
+  text: Su castillo principal, el de Čachtice, quedaba lejos de las ciudades, entre caminos malos y pueblos fríos.
+- n: 23
+  scene: context
+  text: En esas casas, el golpe era parte del trabajo diario, y la vida de una sirvienta pesaba poco.
+- n: 24
+  scene: context
+  text: 'Una muchacha golpeada no tenía a quién quejarse: el señor juzgaba en su casa, y la casa era su ley.'
+- n: 25
+  scene: context
+  text: 'Para una familia campesina, enviar a una hija a servir podía parecer suerte: comida segura y un techo.'
+- n: 26
+  scene: context
+  text: 'Todo eso era normal, en mil seiscientos. Nadie vio nada raro: justamente ahí empieza lo raro.'
+- n: 27
+  scene: escalation
+  text: Con los años, en los pueblos empezaron a correr historias sobre la casa de Čachtice, contadas bajito, de puerta en puerta.
+- n: 28
+  scene: escalation
+  text: Algunas familias escondían a sus hijas, cuando el nombre Báthory sonaba cerca del camino.
+- n: 29
+  scene: escalation
+  text: Y en la propia casa había testigos, que declararían después que ni siquiera conocían los nombres de las muchachas.
+- n: 30
+  scene: escalation
+  text: Venían de muchos pueblos, entraban por la puerta de servicio y desaparecían de la vista de los vecinos.
+- n: 31
+  scene: escalation
+  text: Detrás de cada historia había una muchacha con nombre, con madre y con un hatillo a la espalda.
+- n: 32
+  scene: escalation
+  text: En Beckov y en Újhely, testigos dijeron haber visto a una muchacha con las manos heridas, atendida como enferma.
+- n: 33
+  scene: escalation
+  text: 'Y sin embargo, nadie denunciaba nada. Escúchenlo bien: no consta una sola queja ante ninguna autoridad.'
+- n: 34
+  scene: escalation
+  text: El expediente no nació de una denuncia, sino de una orden. En la primavera de mil seiscientos diez, el rey Matías ordenó investigarla.
+- n: 35
+  scene: escalation
+  text: 'A investigar mandó al palatino, el hombre más poderoso del reino tras el rey: György Thurzó.'
+- n: 36
+  scene: escalation
+  text: Dos notarios, Mózes Czirdky y András Keresztury, salieron pueblo por pueblo a recoger declaraciones con la pluma helada.
+- n: 37
+  scene: escalation
+  text: Para octubre ya había cincuenta y dos declaraciones sobre la mesa, y el papel no dejaba de crecer.
+- n: 38
+  scene: escalation
+  text: 'La mayoría no había visto nada: repetía lo oído. Solo un puñado decía haber visto algo con sus propios ojos.'
+- n: 39
+  scene: escalation
+  text: 'Pero el papel manda: cada declaración nueva empujaba la siguiente, y los pueblos enteros declaraban en fila.'
+- n: 40
+  scene: escalation
+  text: En mil seiscientos once ya se contaban más de trescientas declaraciones, guardadas en legajos que hoy todavía existen.
+- n: 41
+  scene: escalation
+  text: Y mientras el papel crecía, la señora de Čachtice seguía firmando cartas y administrando como siempre.
+- n: 42
+  scene: escalation
+  text: En diciembre, Thurzó reunió a sus hombres y cabalgó hacia el castillo en pleno invierno, con la nieve cortándole la cara.
+- n: 43
+  scene: escalation
+  text: 'Lo que buscaba no era un rumor: buscaba una puerta concreta, en una noche concreta, en el castillo de Čachtice.'
+- n: 44
+  scene: escalation
+  text: La cabalgada llegó a su fin en la noche del veintinueve de diciembre de mil seiscientos diez, ante la puerta del castillo.
+- n: 45
+  scene: reveal
+  text: Thurzó entró y encontró, en una habitación, a una muchacha todavía viva, que pudo hablar y contar lo que había pasado.
+- n: 46
+  scene: reveal
+  text: Esa muchacha, sola y asustada, es el centro de esta historia. Todo lo demás es papel, poder y tinta.
+- n: 47
+  scene: reveal
+  text: Y cuatro personas de la casa, fueron detenidas como cabezas visibles de todo aquello frente a la ley.
+- n: 48
+  scene: reveal
+  text: Se llamaban Ilona Jó, Dorottya Szentes, János Újváry y Katarina Benická, y su suerte quedó atada a la de su señora.
+- n: 49
+  scene: reveal
+  text: 'Aquí el papel se pone oscuro: en ese tiempo, la tortura era un trámite legal y corriente, y ni siempre se anotaba.'
+- n: 50
+  scene: reveal
+  text: Las confesiones, arrancadas con tortura, sumaron entre treinta y seis y cincuenta y una muertes, según la boca que hablara.
+- n: 51
+  scene: reveal
+  text: Esas cifras son el contenido de una confesión bajo tortura; no son muertes contadas con calma ante un juez sereno.
+- n: 52
+  scene: reveal
+  text: Con esos papeles en la mano, el caso salió del castillo y subió a los tribunales del reino, en Bytča.
+- n: 53
+  scene: reveal
+  text: Y lo que sigue ya no pertenece a la señora del castillo; pertenece a los hombres que escribieron y sentenciaron.
+- n: 54
+  scene: turn
+  text: En enero de mil seiscientos once, el tribunal de Bytča juzgó primero a la casa, no a la señora.
+- n: 55
+  scene: turn
+  text: 'El tribunal acusó a la casa de ochenta muertes: ochenta, ni una más, y con ese número se trabajó en la sala.'
+- n: 56
+  scene: turn
+  text: Tres personas fueron ejecutadas. A Katarina Benická la encerraron de por vida. Castigo claro, dicho en una línea y cumplido.
+- n: 57
+  scene: turn
+  text: Y la señora, la gran acusada de todos los papeles, no compareció jamás. Ni una vez. Ni un día.
+- n: 58
+  scene: turn
+  text: Nunca fue juzgada. Quedó encerrada en su propio castillo hasta morir, en agosto de mil seiscientos catorce, sin ver jamás un tribunal.
+- n: 59
+  scene: turn
+  text: 'El palatino que la investigó nunca la llevó ante un juez. Pregunta honesta: ¿por qué frenó justo ahí el más poderoso?'
+- n: 60
+  scene: turn
+  text: Unos dicen que hubo una conspiración, para quitarle tierras y poder. Otros responden que no hay prueba sólida de nada.
+- n: 61
+  scene: turn
+  text: 'Las dos versiones existen, se discuten todavía y el papel no las resuelve: aquí no elegimos ninguna de las dos.'
+- n: 62
+  scene: turn
+  text: 'Ahora, el número más grande de toda esta historia: seiscientas cincuenta víctimas en un supuesto registro de la casa.'
+- n: 63
+  scene: turn
+  text: Ese registro jamás apareció, sobre ninguna mesa. Y el mayordomo que juró haberlo visto nunca fue llamado a confirmarlo.
+- n: 64
+  scene: turn
+  text: 'Dicho sin rodeos: el registro de las seiscientas cincuenta no está en el expediente. Es un dato falso viajando como verdad.'
+- n: 65
+  scene: turn
+  text: 'Y ahora, la imagen más famosa de todas: el baño de sangre. En los documentos de mil seiscientos diez y once no aparece ni una vez.'
+- n: 66
+  scene: turn
+  text: La primera vez que se imprimió fue en mil setecientos veintinueve, ciento diecinueve años después. El baño nació en la imprenta, no en el castillo.
+- n: 67
+  scene: closure
+  text: El castillo quedó vacío, el número siguió viajando de boca en boca y la leyenda ganó la partida de la tinta.
+- n: 68
+  scene: closure
+  text: Los pueblos guardaron el miedo en la memoria, y las familias escondieron a sus hijas cada vez que sonaba aquel nombre.
+- n: 69
+  scene: closure
+  text: 'Y las muchachas cuyos nombres nadie anotó merecen lo único que el papel no les dio: respeto, sin una palabra de más.'
+- n: 70
+  scene: closure
+  text: Ellas no son un adorno de la leyenda. Fueron personas, y su historia no necesita baños ni vampiresas para pesar.
+- n: 71
+  scene: closure
+  text: Por eso este caso sigue abierto en una sola pregunta, la única que el papel deja de verdad sin respuesta.
+- n: 72
+  scene: closure
+  text: ¿Vampira o no? El papel no lo dice. Esa respuesta la dejas tú, que has escuchado cada dato de esta historia.
+- n: 73
+  scene: closure
+  text: Nosotros te dimos los documentos, los números y las ausencias. El veredicto sobre el monstruo queda en tu mano.
+- n: 74
+  scene: cta
+  text: 'Si esta historia te dejó pensando, cuéntala en los comentarios: ¿vampira o no vampira?'
+- n: 75
+  scene: cta
+  text: 'Y si quieres seguir caminando por estos castillos oscuros, suscríbete: cada semana abrimos un caso nuevo.'
+- n: 76
+  scene: cta
+  text: 'La próxima semana: otra puerta cerrada, otro papel olvidado y otra pregunta sin cerrar del todo.'
+- n: 77
+  scene: cta
+  text: Hasta entonces, guarda la llave de esta historia y elige tu veredicto con calma.
+- n: 78
+  scene: cta
+  text: 'Los papeles ya hablaron. Ahora habla tú: ¿vampira o no?'
