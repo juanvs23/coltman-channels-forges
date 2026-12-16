@@ -2,6 +2,33 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-16 · Short v9.2: texts exclusive, content restored, airy pauses (text-exclusivity-v91, amended)
+
+Operator verdict on v9: visual/story/music fine; one fault — banner and
+statement showing at once. Texts must be exclusive (one at a time). Mid-pass
+amendment: the 10-min cut feels cramped («dale algo más de espacios entre
+los segmentos») — restore content and air. Deliverable v9.2 (v9.1 built,
+never rendered): 17 of the 22 v9-cut lines restored at original
+positions/intents (orig 11, 13, 16, 21, 26, 31, 32, 37, 41, 46, 47, 57, 59,
+65, 71, 72, 79; only {12, 25, 36, 61, 73} stay cut) → 75 lines / 1,788
+words; pauses raised **test-scoped** to 1400/1600/2000 ms bands (mean
+1523 ms; global craft band and profile policy unchanged). Estimate at
+articulation 152: 705.8 s speech + 114.2 s pauses = 820.0 s (13.67 min);
+delivered upload 820.672 s (13.68 min). Audio: 58 v9 fragments reused,
+17 restored lines rendered fresh (IndexTTS), joined with new pauses;
+music reuses the 12 (type,mood) v8 tension cues, duck 8 (−17.96 LUFS).
+Composition: text-exclusivity scheduler in the builder lineage
+(statement → banner chained to its exit → date/question cards at beat if
+free, else deferred in-scene, date dropped only if no slot; takeover/
+endcard fixed windows registered first; ticker top strip exempt):
+former fault measured 5.90 s banner×statement overlap in all 11 scenes,
+now **pairwise overlaps = 0 asserted in the builder and re-verified from
+audit rows** (5 card shifts, 0 dropped); invariant codified in
+`workers/render.md`. HyperFrames check 0 errors; CRF21 upload
+`evidence/prologo-v9.2.mp4` (111,208,208 B, 1.08 Mbps, sha256
+`07d55aac…1de`); ASR whole 0.9329; F0 max Δ 14.58 Hz. `prologo-v9.mp4`
+untouched. **Verdict PENDING OPERATOR.**
+
 ## 2026-12-15 · Short v9: true 10 min at measured pace, dark-age animated stills, top bar gone (short-v9-style)
 
 Operator verdict on short v8 (13.7 min delivered on a summarized ~10-min

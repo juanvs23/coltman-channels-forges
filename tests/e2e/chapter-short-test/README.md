@@ -883,3 +883,145 @@ fine. One fault: when the flyer/banner indicating the moment shows, BOTH
 texts keep showing at once — text elements must be exclusive: one text
 on screen at a time (show → read → disappear → next). Follow-up:
 `feat/text-exclusivity-v91`.**
+
+---
+
+# Addendum 2026-12-16 · Short v9.2 (`text-exclusivity-v91` branch, amended scope)
+
+Operator amendment folded in before any v9.1 render (the v9.1 composition was
+built and audited, never rendered — no `prologo-v9.1.mp4` exists): on v9,
+«el tiempo muy corto y el contenido se siente contenido, dale algo más de
+espacios entre los segmentos» — the 10-min cut feels cramped. Amended
+deliverable is **v9.2**: text exclusivity (the v9 fault) **plus** restored
+content and airy pauses. Everything else from v9 stands (animated stills,
+ticker sole top element, tension cues, CRF21 encode). `prologo-v9.mp4`
+untouched (sha256 `9dae6c85…29c4` re-verified).
+
+**Final file:** `evidence/prologo-v9.2.mp4` — **111,208,208 bytes, h264
+1280×720 + AAC 48 kHz stereo, 820.672 s (13.68 min delivered)**,
+sha256 `07d55aac6d9426ef478509346c4336a616f47715e7a970034039a8893863c1de`.
+Master alongside (gitignored): `evidence/prologo-v92/prologo-v92-master.mp4`,
+sha256 `53c5533f…abab`. **Verdict: PENDING OPERATOR.** Scripts in `v7/`
+(`write_script_v92.py`, `assemble_fragments_v92.py`, `run_voice_v92.sh`,
+`mix_v92.py`, `build_composition_v92.py`, `measure_v92.py`; the v9.1 builder
+`build_composition_v91.py` kept as the scheduler's first form);
+`segmented-v92.yaml` + `lines-v92.yaml` at top level; composition in
+`v7/composition-v92/`; evidence in `evidence/prologo-v92/` (gitignored).
+
+## Restoration map + airy pauses (estimate math)
+
+17 of the 22 lines cut in v9 restored at original positions/intents from
+`segmented-v7.yaml`, verbatim except pauses (`orig_line` recorded; verified
+programmatically: 0 non-pause mismatches over 75 lines): orig **11, 13, 16,
+21, 26, 31, 32, 37, 41, 46, 47, 57, 59, 65, 71, 72, 79**. Five stay cut
+{12, 25, 36, 61, 73} — the most redundant restatements. Ramp revalidated:
+max adjacent Δ **0.25** (orig 34→35 null bridge), no intensity changes; all
+11 shot groups preserved (v9 stills reused by shot, no missing stills).
+
+Pause band **raised for this piece only** (operator-directed exception —
+global segmenter craft band and profile policy unchanged): ordinary **1400
+ms** (51 lines), beat lines (v7 pause ≥ 1000 ms) **1600 ms** (13),
+shot-group boundaries **2000 ms** (11). Mean pause **1523 ms** (manifest).
+
+Estimate at articulation 152: 1,788 words → 705.8 s speech + 114.2 s pauses
+= **820.0 s = 13.67 min**. Delivered: narration joined 818.6 s (join drops
+only the trailing pause), composition span 820.639 s, upload ffprobe
+**820.672 s (13.68 min)** — estimate and delivered agree to 0.1%, inside the
+13–15 min target. Audio chain: 58 kept lines **reuse v9 fragments read-only**
+(mapped by orig_line); only the 17 restored lines rendered (wired IndexTTS,
+GPU free 7535 → 2274 → 876 → 7535 MiB across up/warm/render/join/down,
+nothing killed; restored render 156.8 s speech); one manifest assembled with
+new pauses (`assemble_fragments_v92.py`) and joined. Music: 12 v8 tension
+cues reused by (type,mood) group (sequence asserted in `mix_v92.py`; all
+restored lines fall inside existing groups, no new ACE), duck 8, 1 s seams →
+**−17.96 LUFS, −2.53 dBTP**, 820.639 s.
+
+## Text-exclusivity scheduler (design + audit proof)
+
+Former fault measured on the v9 audit: banner×statement overlap **5.90 s in
+all 11 scenes** + question×date 3.24 s in scene 6. The v9.1/v9.2 scheduler
+(`build_composition_v92.py`, from `build_composition_v91.py`) registers every
+text window per scene and sequences them with zero overlap among
+{statement, banner, date-highlight, question-card, takeover-numbers}:
+
+- **Fixed windows first:** statement (in +0.8 s, gone +6.7 s, unchanged),
+  banner chained to the instant the statement is gone (exit +6.5 s, gone
+  +7.1 s from entrance — a 7.1 s audit window, inside the 6–8 s dwell band),
+  numbers takeover (register beat, 20 s, still yields), closing endcard.
+- **Deferrable cards:** date highlights at their line beat only if free,
+  else next free slot in the same scene (recorded); a date card with no
+  in-scene slot drops (date remains in banner/ticker data). Question cards
+  same rule (dates placed before questions). **Result: 5 shifts, 0 dropped**
+  — datecard0 (1610 Čachtice) +4.8 s → 13.8; datecard3 (raid) +4.8 → 427.8;
+  datecard4 (Bytča) +4.8 → 522.6; qcard1 («¿Qué dicen los papeles?»)
+  +16.0 → 338.1 (after banner + the 1610-order date card); qcard2
+  («¿Quién movía la mano del palatino?») +5.8 → 612.7. One scene-lookup
+  epsilon bug (float boundary at a scene-first line) was caught by the drop
+  firing at build time and fixed before render.
+- **Ticker = separate zone** (top strip, sole element there) — exempt,
+  stated in the audit JSON (`text_exclusivity.ticker_zone`).
+- **Assertion:** builder fails the build on any pairwise overlap; output
+  `text-exclusivity ASSERTED: pairwise overlaps=0 across 11 scenes`.
+  Independent re-check from the audit rows (not the scheduler registry):
+  **0 overlaps**.
+
+Text-window table (visible windows, seconds; from
+`evidence/prologo-v92/overlay-audit-v92.json`, `text_exclusivity`):
+
+| Scene | Windows in/out |
+| --- | --- |
+| 1 | statement[0.8–6.7]; banner[6.7–13.8]; date-highlight[13.8–18.6]; question-card[27.9–34.4] |
+| 2 | statement[62.2–68.1]; banner[68.1–75.2] |
+| 3 | statement[124.8–130.7]; banner[130.7–137.8] |
+| 4 | statement[202.8–208.7]; banner[208.7–215.8] |
+| 5 | statement[252.7–258.6]; banner[258.6–265.7] |
+| 6 | statement[314.9–320.8]; banner[320.8–327.9]; date-highlight[333.3–338.1]; question-card[338.1–344.6]; date-highlight[357.1–361.9] |
+| 7 | statement[414.8–420.7]; banner[420.7–427.8]; date-highlight[427.8–432.6] |
+| 8 | statement[509.6–515.5]; banner[515.5–522.6]; date-highlight[522.6–527.4] |
+| 9 | statement[565.1–571.0]; banner[571.0–578.1]; date-highlight[586.3–591.1] |
+| 10 | statement[599.7–605.6]; banner[605.6–612.7]; question-card[612.7–619.2]; takeover[644.0–664.0]; date-highlight[734.3–739.1] |
+| 11 | statement[747.4–753.3]; banner[753.3–760.4]; question-card[772.3–779.3]; question-card[784.1–790.1] |
+
+Rule codified in `workers/render.md` (text-exclusivity invariant; ticker
+zone separate). HyperFrames check: **0 errors** (44 warnings, inherited
+classes). Grep proof: `grep -ci progress` = **0** on built HTML.
+
+## Measurements / thumbnails
+
+- Duration: narration 818.639 s, mix/composition 820.639 s, upload
+  **820.672 s** (13.68 min; v9 was 599.317 s). Size 111,208,208 B,
+  **1.08 Mbps** (v9: 90,488,102 B, 1.21 Mbps — longer film, calmer encode).
+- ASR (whole narration): **0.9329 whole / 0.9369 mean / min 0.609** (restored
+  lines included; lowest is a number-heavy confession line, same class).
+- Speech pace overall **151.9 wpm** (groups 141.0–165.1) — 152 holds.
+- F0 spot: max adjacent Δ **14.58 Hz**; peak (orig 27–28) 112.32 Hz →
+  bridge (orig 35) 92.5 Hz. Mix −17.96 LUFS, −2.53 dBTP, LRA 4.3.
+- Thumbnails (`evidence/prologo-v92/frame-v92-*.png`, viewed; ticker strip
+  at top in the first three is the exempt separate zone):
+  `statement-only` (t=3: «LA VAMPIRESA DE ČACHTICE» alone — in v9 the banner
+  was already up over it), `banner-only` (t=9.5: LA LEYENDA banner alone,
+  statement gone, date card deferred), `date-only` (t=15: big 1610
+  ČACHTICE alone, banner gone), `question-only` (t=340: «¿QUÉ DICEN LOS
+  PAPELES?» alone over the notary still).
+
+## Evidence and risks
+
+Committed: this addendum, `segmented-v92.yaml`, `lines-v92.yaml`,
+`v7/{write_script_v92.py, assemble_fragments_v92.py, run_voice_v92.sh,
+mix_v92.py, build_composition_v92.py, measure_v92.py, build_composition_v91.py}`,
+`v7/composition-v92/{index.html, hyperframes.json, package.json, gsap.min.js}`
+(still/mix copies gitignored; `composition-v91/` built but never rendered —
+superseded before render by this amendment), `workers/render.md` invariant,
+changelog, odd-doc note. Gitignored: `evidence/prologo-v92*` (restored
+guion/fragments, combined manifest, narration, stems, mezcla, audit,
+measurements, thumbnails, master + upload mp4).
+
+Risks: (1) **deferred cards land late** — qcard1 shifted +16.0 s (into the
+order line's span; still documents-apt), three date cards +4.8 s; none
+dropped. Dense scene starts therefore read statement→banner→date in
+sequence, which is the operator's rule but stretches the first ~20 s of
+dated scenes. (2) **Air vs pace** — 13.68 min at mean pause 1523 ms is the
+test-scoped feel the operator asked for; ASR coverage actually rose
+(0.9329 vs v9 0.9168) with the restored lines back. (3) The v9.1 composition
+exists on disk unrendered; only v9.2 is the deliverable. **Verdict PENDING
+OPERATOR** (exclusivity + restored/airier cut).

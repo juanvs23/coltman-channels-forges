@@ -103,3 +103,19 @@ with background must never coexist; one element or the other.
   thumbnails viewed (ticker-top, vampiresa, basin, castle, numbers, closing).
   Constitution check: **delivered 9.99 min inside 9.5–10.5 — the estimate
   (599.9 s) told the truth (Δ −0.1%).** Verdict PENDING OPERATOR.
+
+## Amendment 2026-12-16 — v9.1 superseded by v9.2 (feat/text-exclusivity-v91)
+
+Operator verdict on v9: visual/story/music fine; ONE fault — banner and
+statement texts showing at once. Texts must be exclusive (one at a time).
+Mid-pass amendment (before any v9.1 render; the v9.1 composition was built
+and audited but never rendered, no `prologo-v9.1.mp4` exists): the 10-min
+cut feels cramped — restore ~15–20 cut lines and raise inter-line pauses
+(test-scoped 1400/1600/2000 ms; global craft band untouched). Amended
+deliverable: `evidence/prologo-v9.2.mp4`, 820.672 s (13.68 min), 75 lines /
+1,788 words (17 restored), estimate 820.0 s at articulation 152, delivered
+within 0.1%. Text-exclusivity scheduler in the builder (statement → banner
+→ deferred date/question cards; ticker exempt separate zone): pairwise
+text overlaps asserted 0 (former fault: 5.90 s banner×statement in all 11
+scenes), 5 card shifts, 0 dropped. Invariant codified in `workers/render.md`.
+Full evidence in the short-test README v9.2 addendum. Verdict PENDING OPERATOR.
