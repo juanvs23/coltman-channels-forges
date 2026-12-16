@@ -118,17 +118,19 @@ narrator:
     Peso grave y cercano al micrófono. Baja antes de cada revelación y deja que
     el silencio la sostenga. Declara el momento; nunca lo comentes, nunca lo
     apures.
-  reading_rate_wpm: 155               # [planned] the GLOBAL pace of the finished piece, silences included:
-                                      # forecast under the reference-MP3 pause policy (measured 2026-12-13:
-                                      # articulation ~179 wpm, global ~140 wpm, phrase-break gaps median
-                                      # 0.57 s concentrated in 0.5-0.8 s). The reference articulation is
-                                      # NOT renderable here — this engine voices at a fixed ~198 wpm with
-                                      # no articulation lever (`tempo`/`speed` must not pace narration) —
-                                      # so the gap to 155 is SPACING only: ordinary 500-800 ms pauses
-                                      # (target ~600) between sense-group lines, never `tempo`.
-  articulation_wpm: 198               # [planned] this voice's measured rate in this engine (no silences,
-                                      # measured 2026-12-08, reconfirmed fixed 2026-12-13); kept at 198
-                                      # because the reference's 179 wpm cannot be rendered here
+  reading_rate_wpm: 140               # [planned] the GLOBAL pace of the finished piece, silences included:
+                                      # recalibrated 2026-12-15 (operator verdict on short v8:
+                                      # delivered 13.7 min against a ~10 min estimate at the stale
+                                      # rates). Measured delivered globals on IndexTTS-2.5:
+                                      # full chapter ~132 wpm, prologue-short ~139 wpm; 140 also
+                                      # matches the original reference-MP3 global (~140 wpm,
+                                      # measured 2026-12-13). The gap to articulation below is
+                                      # SPACING (`pause_after_ms` between lines), never `tempo`.
+  articulation_wpm: 152               # [planned] this voice's measured rate in this engine (no silences):
+                                      # IndexTTS-2.5 measured 2026-12-15 — full-chapter groups
+                                      # 149-165 wpm, prologue groups 146-160 wpm, declared 152.
+                                      # Replaces 198, the Chatterbox-era measurement, which
+                                      # understated every IndexTTS estimate by ~30%.
   emotion_policy:                     # [wired, optional] contract 6 — per-scene emotion directions.
                                       # Absent entry = NEUTRAL: base narration carries no forced
                                       # emotion and none is invented. Defaults are conservative

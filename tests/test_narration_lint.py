@@ -330,10 +330,13 @@ class TheCtaCase(unittest.TestCase):
                                 capture_output=True, text=True)
         self.assertEqual(result.returncode, 2)
         self.assertIn("--ctas needs --plan, --script and --channel", result.stderr)
-        # pasado-oscuro rebased 150 -> 155 on 2026-12-13 (reference-MP3 pause policy,
-        # T1 of narration-pacing-mp3-rebase); desde-el-inmaterium is untouched at 150
-        # with no declared articulation. Both values are locked, neither is loosened.
-        expected_rates = {"pasado-oscuro": (155, 198), "desde-el-inmaterium": (150, None)}
+        # pasado-oscuro recalibrated 155/198 -> 140/152 on 2026-12-15 (short-v9-style
+        # T1: operator verdict on short v8 + measured IndexTTS-2.5 pace — chapter
+        # groups 149-165 wpm articulation, delivered globals ~132 chapter / ~139
+        # prologue-short; 198 was the Chatterbox voice). desde-el-inmaterium is
+        # untouched at 150 with no declared articulation (its IndexTTS pace is
+        # unmeasured — do not invent). Both values are locked, neither is loosened.
+        expected_rates = {"pasado-oscuro": (140, 152), "desde-el-inmaterium": (150, None)}
         for channel, (reading_rate, articulation) in expected_rates.items():
             profile = yaml.safe_load((ROOT / "channels" / channel / "profile.yaml").read_text(encoding="utf-8"))
             cta_policy = profile["retention"]["cta"]

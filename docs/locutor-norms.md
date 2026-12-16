@@ -56,7 +56,7 @@ which is *best* for narrating. Rodero (pilot, radio news; secondary) prefers a m
 varied pace and dislikes abuse of pauses. Blog and vendor figures (130-160 words/min,
 ACX about 155 for English audiobooks) agree with each other and carry no method: rumor,
 used only as a sanity check on `narrator.reading_rate_wpm` (150 at the time of writing;
-`pasado-oscuro` rebased to 155 on 2026-12-13, §3 below) —the GLOBAL pace of the
+`pasado-oscuro` rebased to 155 on 2026-12-13, then to 140 on 2026-12-15, §3 below) —the GLOBAL pace of the
 finished piece, the complete script (all its chapters with their silences), never a
 per-chapter quota a chapter must fill.
 
@@ -96,6 +96,17 @@ already closed, which at the fixed 198 wpm forecasts a global pace of ~152–160
 true articulation lever, which belongs to voice-forge upstream (§6). Longer pauses stay
 explicit and rare (reveal, question, scene boundary, the CTA's own `gap_ms`); music
 carries transitions.
+
+**Recalibrated on the routed engine (2026-12-15, short-v9-style T1).** The paragraph
+above is the Chatterbox-era record: its `198` wpm articulation and `155` global rate
+are superseded for `pasado-oscuro`. The voice actually routed is IndexTTS-2.5
+(`storyteller-grave`), measured on delivered renders: articulation 149–165 wpm across
+full-chapter groups and 146–160 wpm across prologue groups (declared `152`), and
+delivered globals of ~132 wpm (full chapter) / ~139 wpm (prologue-short) (declared
+`reading_rate_wpm: 140`, which also matches the reference MP3's ~140 global above).
+The profile was recalibrated 155/198 → 140/152 on the operator's v8 verdict (a
+summarized short estimated ~10 min at 198 delivered 13.7 min); `desde-el-inmaterium`
+is untouched — its IndexTTS pace is unmeasured and not invented.
 
 ## 4. The silence around a CTA
 
@@ -500,6 +511,10 @@ not as a hope:
   A corollary for planning sizes: at 198 wpm articulation with in-band
   pauses, a 27-minute chapter needs ~4,970 words, not the ~4,300 the
   reading-rate approximation sketches; the precise formula governs.
+  (Recalibrated 2026-12-15, §3: at the measured IndexTTS articulation
+  152 the same 4,974-word script estimates 35.0 min — planning sizes
+  must use 152, and a 27-minute chapter needs roughly 3,800 words
+  at this profile's pause density.)
 - **The lint refuses under-floor chapters, with the estimate shown.**
   `tools/narration_lint.py <segmented> --channel <id>` extends the
   existing estimate path: under the declared floor it exits 1 naming
