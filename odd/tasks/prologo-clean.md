@@ -2,7 +2,7 @@
 
 **Feature:** `prologo-clean`
 **Branch:** `feat/prologo-clean` (channel-studio local only)
-**Status:** T1–T4 delivered — prologue script + narration + music examples A–D + hybrid E (no composition/video); verdict PENDING OPERATOR (operator picked hybrid E, listening pass pending)
+**Status:** T1–T4F delivered — prologue script + narration + music examples A–D + hybrid E + epic-tense non-medieval F (no composition/video); verdict PENDING OPERATOR (operator's new direction after E = F, listening pass pending)
 **Route:** delegated direct, FRESH agent (no inherited session context; do not copy-edit any prior test scripts)
 **Delivery strategy:** `ask-on-risk`
 
@@ -67,6 +67,15 @@ lines to reuse.
   B/C wavs — different structures produce mud). Same −18 LUFS pre-duck +
   `music_mix.py --duck-db 8` pipeline; ASR intelligibility spot on E; README
   addendum + cues.json.
+- [x] **T4-F — Example F (operator epic-tense non-medieval follow-up).**
+  After listening to E, the operator's new direction: EPIC but TENSE,
+  explicitly NOT medieval — strip all medieval instrumentation (no
+  hurdy-gurdy, no frame drums/taiko medieval, no wordless male-choir
+  drone), keep the accelerating-pressure idea fused with epic orchestral
+  tension. One FRESH 90 s ACE cue (seed 6606) with an explicit
+  no-medieval/no-folk negative in the caption. Same pipeline as A–E; ASR
+  intelligibility spot on F must stay ≥90% at duck 8; README addendum +
+  cues.json (A–F). Supersedes medieval E/B per operator.
 
 ## Verification evidence
 
@@ -94,10 +103,12 @@ lines to reuse.
 
 ## Next step
 
-Operator reviews prologue script+voice and the five music-bed directions
+Operator reviews prologue script+voice and the six music-bed directions
 (`tests/e2e/prueba-prologo/`; music examples in `evidence/ejemplos/`, the
 operator-chosen HYBRID delivered as example E — seed 5505, fusing B+C
-mechanisms). Verdict PENDING OPERATOR: confirm E on the listening pass (or
+mechanisms — and the operator's NEW epic-tense non-medieval direction
+delivered as example F — seed 6606, superseding the medieval beds E/B per
+operator). Verdict PENDING OPERATOR: confirm F on the listening pass (or
 send it back for a tweak); acts and any full composition follow only on that
 confirmation.
 
@@ -174,5 +185,53 @@ mechanisms are baked into a single generation via a combined caption.
 - Verdict: E = operator-selected HYBRID direction; **PENDING OPERATOR** on
   the listening pass (confirm E or send back for a tweak); no
   composition/video this pass.
+
+### Example F — operator epic-tense NON-medieval direction (2026-12-16, follow-up)
+
+After listening to E, the operator's new direction: **epic but tense, NOT
+medieval** — strip ALL medieval instrumentation (no hurdy-gurdy, no frame
+drums/taiko medieval, no wordless male-choir drone) and keep the
+accelerating-pressure idea fused with epic orchestral tension. Per the
+operator this direction supersedes the medieval beds (E, and B by
+extension). F is ONE fresh ACE cue, not a re-edit of E.
+
+- Generator: `tests/e2e/prueba-prologo/genera_ejemplo_f.py` — same pipeline
+  as A–E (pt backend + CPU offload, ACESTEP_CHECKPOINTS_DIR set, single cue
+  generated serially). Gen 12.0 s; peak VRAM max 5.62 GB (offload held it
+  under the 8 GB card); GPU back to the pre-run 440 MiB after the process
+  exited; no unrelated process touched (kwin/plasmashell/chrome/mpv
+  unchanged). Caption logged verbatim in `evidence/ejemplos/gen-F.log`;
+  cues.json updated (A–F), seed recorded 6606.
+- Caption (verbatim, also in cues.json + README): "epic cinematic
+  orchestral tension underscore, low string ostinato building and
+  accelerating like a heartbeat pulse, deep brass swells, cinematic
+  percussion hits, rising dissonant tension, sparse low piano notes, dark
+  epic pressure, strong from the first second, instrumental background
+  music, no lyrics, no vocals, no medieval instruments, no hurdy-gurdy, no
+  folk instruments".
+- Seed 6606 / 92 bpm / D minor / 90 s (ACE duration range 10–600 s,
+  seamless — one `-stream_loop` pass, no seam).
+- Raw cue `evidence/ejemplos/cues/F-epica-tensa-raw.wav` (90.000 s,
+  17,280,078 B): integrated −15.67 LUFS / TP −1.00 dBTP; loudness-matched
+  −2.33 dB to −18 LUFS pre-duck; first-5 s RMS raw→after-gain −23.98→−26.31
+  dBFS (opens strong from second one — closest attack of the six after
+  A/B; the ostinato is already driving under brass/percussion from the
+  head, matching the "strong from the first second" intent).
+- Mix `evidence/ejemplos/F-epica-tensa.wav` (`tools/music_mix.py --duck-db 8
+  --duck-attack-ms 15 --duck-release-ms 600`): mix exit 0, was −17.87 LUFS /
+  TP −3.96 dBTP; final **−18.00 LUFS / −4.09 dBTP**, 90.000 s, stereo
+  48 kHz pcm_s16le, 17,280,078 B.
+- Intelligibility spot (F, 8 dB duck): faster-whisper `small` `es` via the
+  IndexTTS venv — CUDA attempted first, failed (`libcublas.so.12` missing),
+  stated honestly as **CPU int8**. Whole 90 s excerpt scored vs lines 1–12
+  (217 words): **212/217 = 97.7%** ≥ 90% floor (B 95.4%, E 98.6%). Misses
+  are ASR artefacts (Csejte, «no saldrá»→«nos saldrá», Él→El, murió→murio,
+  viuda lost to an alignment gap though it IS heard in the transcript), not
+  masked speech — the orchestral-tension density under duck 8 does not cost
+  intelligibility. Transcript `evidence/ejemplos/asr-F.txt`; measurements
+  `evidence/ejemplos/measure_F.json`.
+- Verdict: F = operator's NEW epic-tense non-medieval direction (supersedes
+  medieval E/B per operator); **PENDING OPERATOR** on the listening pass
+  (confirm F or send back for a tweak); no composition/video this pass.
 - Suite: `python3 -m unittest discover -s tests` → Ran 223 tests, OK —
   unchanged (no unit changes).
