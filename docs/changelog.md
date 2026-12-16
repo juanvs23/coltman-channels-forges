@@ -2,6 +2,38 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-15 · Short v9: true 10 min at measured pace, dark-age animated stills, top bar gone (short-v9-style)
+
+Operator verdict on short v8 (13.7 min delivered on a summarized ~10-min
+script; stills near-photorealistic; top progress indicator coexisting with
+the ticker). T1: pasado-oscuro rates recalibrated from the stale Chatterbox
+measurement to measured IndexTTS-2.5 pace — `articulation_wpm` 198 → 152
+(chapter groups 149–165, prologue groups 146–160), `reading_rate_wpm`
+155 → 140 (delivered globals ~132/~139; also the reference-MP3 global);
+per-channel test lock + two chapter-scale estimate ceilings updated with
+the contract reason stated in-code; inmaterium untouched (unmeasured,
+not invented); locutor-norms §3/§9 synced. T2: v7 script (= v8 source)
+trimmed by 22 whole lines / 511 words to 58 lines / 1,394 words
+(`segmented-v9.yaml`, `orig_line` per kept line, no intensity changes —
+max seam Δ 0.25); estimate 599.9 s at 152, delivered narration 598.3 s
+(speech 152.2 wpm), upload **599.317 s (9.99 min)** — the estimate finally
+tells the truth. T3: style diagnosis — v7/v8 scripts passed no style name
+(prompt-only service) in the old ink-wash register and moss rendered
+near-photo; a one-still test proved moss honors the explicit
+dark-fantasy-animated register (cel-shading, ink outlines, hand-painted
+animation still), so all 11 stills were regenerated on moss (seeds
+8911–8921), same v8 compositions incl. the empty-basin tableau; the v8
+eq grade was measured crushing cel flats (scene-05 mean luma 14.2 → 1.9,
+subjects vanish) and replaced with contrast 1.05/saturation 1.05
+(documented deviation). T4: top indicator element/windows/CSS/JS/audit
+deleted completely (`build_composition_v9.py`); grep `progress` = 0 in
+built HTML and builder; ticker is the sole top-strip element (audit
+progress rows []). T5: IndexTTS fragments (GPU 7535 → 2274 → 876 free →
+7535 MiB, nothing killed), mix reuses the 12 v8 tension cues by (type,mood)
+group (no new ACE; −17.99 LUFS), HyperFrames check 0 errors, CRF21 upload
+`evidence/prologo-v9.mp4` (90,488,102 B, 1.21 Mbps, sha256 `9dae6c85…29c4`);
+ASR whole 0.9168, F0 max Δ 16.78 Hz. **Verdict PENDING OPERATOR.**
+
 ## 2026-12-15 · Báthory sell-first short v7: legend sold straight, terror music, production-model stills (myth-sell-first-v7)
 
 Operator verdict on prologue v6 (narration good; music still soft;

@@ -663,3 +663,219 @@ background must never show together, one element or the other.
 photorealistic — wrong; the intended look is dark-age ANIMATED illustration
 (the inmaterium former default style now on pasado-oscuro's profile), not
 photo.**
+
+---
+
+# Addendum 2026-12-15 · Short v9 (`short-v9-style`): true 10 min, dark-age animated stills, top bar gone
+
+Operator verdict on v8 addressed in full (contract `odd/tasks/short-v9-style.md`
+T1–T5): (1) the summarized test delivered 13.7 min, not ~10 — estimates used the
+stale Chatterbox articulation 198 while IndexTTS-2.5 measures ~152; (2) stills
+came out nearly photorealistic — intended look is dark-age ANIMATED
+illustration (`dark-fantasy-animated`, now pasado-oscuro's profile default);
+(3) the top timeline/progress bar is deleted entirely — ticker text and an
+indicator with background never coexist; one element or the other.
+
+**Final file:** `evidence/prologo-v9.mp4` — **90,488,102 bytes, h264 1280×720 +
+AAC 48 kHz stereo, 599.317 s (9.99 min delivered — inside the 9.5–10.5 min
+target)**, sha256 `9dae6c85…29c4` (full: `9dae6c852efea2cb2ed347283c3b6937193b7df11d7766d9bc579adc4a0029c4`).
+Master alongside (gitignored): `evidence/prologo-v9/prologo-v9-master.mp4`,
+166 MB, sha256 `fdd2e914…e5c9910a`. **Verdict: PENDING OPERATOR.** Script/stage
+scripts in `v7/` (`write_script_v9.py`, `gen_images_v9.sh`,
+`assemble_images_v9.py`, `run_voice_v9.sh`, `mix_v9.py`,
+`build_composition_v9.py`, `measure_v9.py`); `segmented-v9.yaml` +
+`lines-v9.yaml` at this directory's top level; composition rebuilt in
+`v7/composition-v9/` (v8 composition in `v7/composition/` preserved as
+history); evidence in `evidence/prologo-v9/` (gitignored).
+
+## T1 — Rate recalibration (pasado-oscuro only; inmaterium untouched)
+
+| Rate | Old (Chatterbox-era) | New (measured IndexTTS-2.5) | Measured evidence |
+| --- | --- | --- | --- |
+| `articulation_wpm` | 198 | **152** | full-chapter groups 149–165 wpm; prologue groups 146–160 wpm |
+| `reading_rate_wpm` (global) | 155 | **140** | delivered globals ~132 (chapter) / ~139 (prologue-short); 140 also = original reference-MP3 global |
+
+The stale profile comment ("fixed ~198 wpm … the gap is SPACING (~170 with
+1.2 s)") is replaced by dated provenance naming both measurements. Validation:
+`python3 tools/validate.py pasado-oscuro` OK. The v9 render itself closes the
+loop: 1,394 words delivered in 549.7 s speech = **152.2 wpm**, speech estimate
+550.3 s at the declared 152. Test locks updated with the contract reason stated
+in-code before the edit (operator verdict + measured pace): the per-channel
+rate lock in `tests/test_narration_lint.py` (155/198 → 140/152), plus two
+chapter-scale estimate ceilings that were computed at 198 (`test_chapter_script`
+32 → 36 min at the script's true 35.04 min estimate; `test_bathory_chapter_script`
+34 → 40 min at 38.96 min, delivered chapter measured 37.6 min) — the locked
+scripts themselves are unchanged. `docs/locutor-norms.md` §3/§9 synced with the
+dated supersession. `desde-el-inmaterium` profile untouched (its IndexTTS
+articulation is unmeasured — not invented).
+
+## T2 — True-10-min script (58 lines, 1,394 words)
+
+Source verified: `segmented-v7.yaml` is the v8 source (v8 reused the v7 script
+and narration read-only). `write_script_v9.py` cuts **22 whole lines (511
+words)** — kept lines verbatim (text, emotion ramp, music, visual, pause,
+claims), each recording `orig_line` (its v7 index); no new prose, **no
+intensity adjustments needed** (max adjacent seam Δ = 0.25 at the orig 34→35
+null bridge, ≤ profile `max_step`; every axis switch keeps its v7 bridge).
+
+Cut map (orig v7 lines): 11–13 redundant castle-fear restatements; 16, 21
+arrival-mechanism details; 25–26 rumor-mechanism restatements; 31–32
+bath-reception restatements; 36–37 meta bridge lines; 41 hearsay-majority
+restatement; 46–47 raid-mechanism details (living-girl account 48 and
+torture-routine 50 kept); 57 enclosed-untried restatement; 59, 61 bath-absence
+restatements; 65 hypothesis restatement; 71 record-books, 72 bath-motif
+repeat, 73 documented-residue restatement; 79 closing-loop restatement.
+Arc preserved: hook legend (orig 1–6) → vampiresa peak (23–28) → bath legend
+(29–30, basin still) → documents/numbers (38–44, 45–52) → register/numbers
+moment (66–70, c-650 + numbers infographic) → open-question close (75–78) + CTA.
+
+Estimate (segmenter formula at the recalibrated 152): 1,394/152×60 = 550.3 s
+speech + 49.6 s authored pauses = **599.9 s = 10.00 min**. Delivered narration
+598.3 s (549.7 s speech + 48.6 s materialised pauses as joined); upload ffprobe
+**599.317 s**. The estimate finally tells the truth (Δ −0.1%). `guion.py` exit 0
+(58 lines, `storyteller-grave`, music+visual on all 58, 43 directed emotions);
+`narration_lint` shows only the pre-existing test-scale classes (breath/ceiling
+lines carried over from v7, hook/floor artifacts of a chapter-scale lint on a
+10-min piece — v7 showed the same classes, 14 violations vs v9's 9 after cuts).
+
+## T3 — Stills in dark-age ANIMATED style (diagnosis + fix)
+
+**Why v8 went photoreal:** the generation scripts never passed a style name —
+the image service request vocabulary is prompt-only (no style field exists,
+`workers/images.md`) — and their prompt suffix was the old ink-wash register
+(“dark gothic ink wash illustration”, `gen_images_v7.sh`; “gothic engraving
+style illustration”, `gen_images_v71.sh`), written before the operator's switch
+to the `dark-fantasy-animated` default, with scenes 07–11 reused from earlier
+ink-wash/photo-era passes. Moss at those weak qualifiers rendered near-photo.
+**Fix (verified before committing to all 11):** one test still on moss-dmd-int8
+with the explicit animated register (2D animated series, painterly cel-shading,
+bold angular ink outlines, hand-painted animation still — the profile default
+style's register, loaded through the door) came back unmistakably animated
+(`evidence/prologo-v9/images-raw-test/scene-01-moss.png`, viewed). Moss honors
+the animated look when asked in that register, so production model stays
+(flux2-klein fallback not needed). All **11 stills regenerated** on moss
+(1280×720, steps 8, seeds 8911–8921), same subjects/compositions as the v8
+approved set — vampiresa profile at the window (01), moonlit castle courtyard
+(02), corridor of empty beds with bundles (03), hearth kitchen (04), **empty
+oval basin with dark-red liquid, red drape, silhouette at the drape** (05, the
+v8 basin composition), notary table + red wax seal (06), torchlit raid gate
+(07), Bytča tribunal table/sealed act/empty chair (08), library shelves with
+scribe (09), witness with hand raised (10), silent castle over the village
+(11). Era 1610 + hard limits unchanged in every prompt (no gore, no bathing
+act — empty basin prop only, nobody in/touching it; no minors in danger;
+manuscript ink is illegible pseudo-script texture only, verified at full size
+on scene-06; no modern objects).
+
+**Grade deviation (measured):** the v8 grade (eq 1.22/−0.08/1.00, vignette
+PI/3.9) was tuned for photographic stills and crushes cel flats — on the
+scene-05 raw it drops mean luma 14.2 → 1.9 (98.0% of pixels < 25) and the
+silhouette, red liquid and wall texture vanish (raw vs graded both viewed).
+v9 therefore grades eq contrast=1.05 / saturation=1.05 only (scene-05 mean
+luma 14.2 → 10.5; every subject verified visible). Deviation documented in
+`assemble_images_v9.py`, not silent.
+
+Contact sheet (`evidence/prologo-v9/stills-contact-v9.png`, viewed frame by
+frame): 01 vampiresa profile/red drape/moon window; 02 moonlit courtyard,
+cobbles, one lit tower window; 03 candlelit corridor, empty beds + bundles,
+two distant figures; 04 hearth kitchen, women kneading/listening; 05 basin
+centre-frame, dark-red liquid reflecting candlelight, red drape over rim,
+silhouette at right drape; 06 parchment/quill/inkwell/red seal/candle;
+07 torchlit gate entry, silhouettes from behind; 08 tribunal table, sealed
+act, empty chair, tall window; 09 bookshelves + scribe at candlelit desk;
+10 witness hand raised at declaration table; 11 silent castle above sleeping
+village at dusk. **Every still reads painted/animated; zero photoreal frames.**
+
+## T4 — Top bar gone (ticker is the only top element)
+
+`build_composition_v9.py` (v8 builder lineage) deletes the top indicator
+element, its windows, tweens, CSS and audit class completely — the token does
+not occur in the builder. Date/question card anchors remapped to v9 line
+numbers (orig 1/38/40/45/53/60/74 → v9 1/27/29/33/39/44/53; orig 3/35/62/77 →
+v9 3/26/45/56); all 11 shot-group scenes preserved. Grep proof on the built
+composition: `grep -ci progress v7/composition-v9/index.html` = **0** (and 0 in
+the builder). Audit (`evidence/prologo-v9/overlay-audit-v9.json`): classes
+ticker/banner/statement/takeover-numbers/date-highlight/question-card —
+**progress-bar rows: []**; ticker windows 0–20 s (opening), 16 s at each act
+transition/reveal (57.4, 98.3, 230.7, 307.8, 374.4–394.4 reveal 20 s, 437.9,
+540.6) are the only elements occupying the top strip (y < 43 px) at any time —
+no frame carries two top elements. HyperFrames check: **0 errors** (7 warnings,
+inherited classes: medallion type floor, ticker dwell, dead stretches).
+
+## T5 — Chain, measurements, thumbnails
+
+1. **Guion** exit 0 → `evidence/prologo-v9/guion.yaml` (58 lines verified above).
+2. **Narration** (wired IndexTTS, env tokens as v7/v8): up → warm →
+   `render --fragments --trim` → `join --no-master` → down. GPU free/used:
+   7535/323 → 2274/5584 (warm) → 876/6982 (render peak) → 7535/323 MiB
+   (down); nothing killed. 58 fragments, 549.7 s speech + pauses = 598.3 s.
+3. **Music — v8 cues reused, no new ACE:** the kept lines preserve all 12 v8
+   (type, mood) groups in the same order (asserted in `mix_v9.py` against the
+   v8 mix report), so `evidence/prologo-v8/cues-matched/cue0–11-tension.wav`
+   are reused read-only by group (cue energy delta 0.0 dB by construction).
+   Mixed duck 8 / attack 15 / release 600, 1 s seams (`mix_v9.py`) →
+   **−17.99 LUFS, −1.34 dBTP**, 599.280 s. Group spans: 0.0–57.4, 57.4–98.3,
+   98.3–153.2, 153.2–190.5, 190.5–230.7, 230.7–241.4 (single bridge line),
+   241.4–307.8, 307.8–374.4, 374.4–414.8, 414.8–438.0, 438.0–540.6, 540.6–599.3.
+4. **Images:** §T3 above (moss, animated register, seeds 8911–8921).
+5. **Composition/render/encode:** §T4 above; HyperFrames master (rendered
+   3m25s) → ffmpeg libx264 **CRF 21, VBV maxrate 2500k/bufsize 5000k, preset
+   slow, AAC 160k** → upload **90,488,102 B, 1.21 Mbps**.
+
+Measurements (`measure_v9.py`, IndexTTS venv, `evidence/prologo-v9/measurements-v9.json`):
+
+- Duration: narration 598.28 s, mix/composition 599.28 s, upload ffprobe
+  **599.317 s (9.99 min)** — estimate 599.9 s, delivered within 0.1%.
+- ASR (faster-whisper `small`, es, CPU int8, whole narration): whole coverage
+  **0.9168**, per-line mean 0.9204, min 0.609 (lowest: the number-heavy
+  confession lines 35/37/33/38 — spelled figures ASR hears as digits, same
+  class as v8's notes; v8 whole-file was 0.9349 on its longer line set).
+- Per-group speech pace: 144.3–167.1 wpm (overall 152.2 wpm — the declared
+  articulation validated on the delivered render).
+- F0 spot (librosa pyin, per-fragment median): max adjacent |ΔF0| **16.78 Hz**
+  (pair 23→24); prologue peak (orig 27–28) median **112.32 Hz** → bridge
+  (orig 35) **92.5 Hz** — clean descent into the documents, no spike.
+- Mix: −17.99 LUFS integrated, −1.34 dBTP, LRA 3.6.
+
+Thumbnails (`evidence/prologo-v9/frame-v9-*.png`, from the upload file, viewed):
+
+- `ticker-top` (t=5: ticker strip scrolling at the very top — **no indicator
+  element beneath it**, still + statement + banner only below);
+- `vampiresa-clean` (t=30: animated vampiresa profile, red drape, moonlit
+  castle at the window, question card over the still, no top strip);
+- `basin-scene05` (t=205: animated empty stone basin centre-frame, dark-red
+  liquid reflecting candlelight, red drape over rim, silhouette at right
+  drape, no text layer);
+- `castle-clean` (t=75: animated moonlit courtyard, cobbles/mist/one lit
+  window, no text layer);
+- `numbers-infographic` (t=482: 51/80/650 bars at final count-up states,
+  650 hatched «de oídas · registro nunca producido»);
+- `closing-question` (t=580: «¿Se bañaba en sangre o no?» + three options
+  over the animated silent castle/village).
+
+## Evidence and risks
+
+Committed: this addendum, `segmented-v9.yaml`, `lines-v9.yaml`,
+`v7/{write_script_v9.py, gen_images_v9.sh, assemble_images_v9.py,
+run_voice_v9.sh, mix_v9.py, build_composition_v9.py, measure_v9.py}`,
+`v7/composition-v9/{index.html, hyperframes.json, package.json, gsap.min.js}`
+(still/mix copies gitignored), profile + test-lock recalibration, locutor-norms
+sync, changelog entry, odd doc. Gitignored: `evidence/prologo-v9*` (guion,
+fragments, narration, stems, mezcla, audit, measurements, thumbnails, contact
+sheets, test still, masters + upload mp4) and `v7/images-v9/`,
+`v7/images-raw-v9/` still copies.
+
+Risks: (1) **Grade deviation** — the v8 eq grade is measurably destructive on
+cel stills (§T3 numbers); if the operator wants the darker photographic grade
+back over animated raws, that is a one-filter change, but frames will crush
+as measured. (2) **Scene-09 subject drift** — the library still centres a
+scribe at a desk with bookshelves at the left edge (animated, era-clean) rather
+than the v8 shelves-only composition. (3) **Cut seams** — whole-line cuts are
+bridged and ramp-valid, but three narrative joints are tighter than v7 (bath
+peak → arrest at orig 30→33; declarations → handful-saw at 40→42; 650-haystack
+→ death at 70→74); the operator's ear at full size scores them. (4) **ASR
+margin** 0.9168 whole-file at duck 8 — intelligible, number lines weakest, as
+in every pass. (5) The chapter-scale estimate ceilings in the two chapter
+script tests now lock at the recalibrated estimates (36/40 min) as sanity
+locks; the SEO target range remains a per-chapter brief decision, not a
+forever lock. **Verdict PENDING OPERATOR** (true-10-min duration, animated
+look, ticker-only top).

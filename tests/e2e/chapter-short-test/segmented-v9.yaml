@@ -1,0 +1,1108 @@
+episode: pasado-oscuro/bathory-sell-first-v9
+note: 'true-10-min trim of segmented-v7.yaml (the v8 source; v8 reused v7 script+narration read-only). 22 whole lines cut (511 words), kept lines verbatim (text/intent/pause/claims) with orig_line recording the v7 index; no intensity adjustments needed (max seam delta 0.25 at the null bridge orig 34->35). Estimate at recalibrated articulation 152: 1394 words / 152 x 60 = 550.3 s speech + 49.6 s authored pauses = 599.9 s = 10.00 min. Arc kept: hook legend -> vampiresa peak -> bath legend -> documents/numbers -> register moment (c-650) -> open-question close.'
+source_index:
+  c-650: ATRIBUIDO - a servant girl, Susannah, declared that Elisabeth kept a register of 650 victims, repeating what the household overseer Jakab Szilvasy said he had seen (Bartosiewicz 2018, Univ. of Lodz journal article, DOI 10.18778/1644-857X.17.03.04, citing Craft; Craft, Infamous Lady, 2009).
+  c-registro-vacio: DESCONOCIDO - Szilvasy was never summoned/confirmed and the register was never produced (Bartosiewicz 2018; Craft 2009).
+  c-queja: DESCONOCIDO - no complaint filed with any authority before 1610 is recorded (cap2 brief lock; scholarly absence noted by Kardoss, via Bledsaw ISU thesis 2024).
+  c-investigacion: DOCUMENTADO - spring 1610 Matthias ordered Thurzo investigation; notaries Mozes Czirdky and Andras Keresztury (Bartosiewicz 2018; Bledsaw thesis timeline).
+  c-declaraciones: 'DOCUMENTADO - 52 statements by Oct 1610, over 300 by 1611, mostly hearsay, only a handful eyewitness (Bartosiewicz 2018 via Kord 2009; Craft 2009: 306 witnesses). Script keeps cap2 wording casi trescientas.'
+  c-redada: DOCUMENTADO - raid on Csejte 29 Dec 1610, house arrest (Bledsaw thesis; EBSCO research starter).
+  c-viva: ATRIBUIDO (testimony via Craft, cited Bartosiewicz 2018) - a girl still alive was found and could speak. Narrated aftermath-only, no method detail.
+  c-cuatro: 'DOCUMENTADO - four household defendants: Ilona Jo, Dorottya Szentes, Janos Ujvary, Katarina Benicka (Bartosiewicz 2018; Bledsaw thesis).'
+  c-tortura: DOCUMENTADO - judicial torture was routine and often unrecorded by clerks (Bledsaw thesis).
+  c-confesiones: DOCUMENTADO as confession contents (not proven deaths) - Szentes 36, Ujvary 37, others 50+; cap2 range 36-51 kept (Bartosiewicz 2018; Craft 2009).
+  c-bytca: 'DOCUMENTADO - servants tried at Bytca 2 and 7 Jan 1611; three executed, Katarina imprisoned for life (Bartosiewicz 2018 verdict 7 Jan; Britannica: servants trial 1611, three executed).'
+  c-80: 'DOCUMENTADO - court charged 80 deaths (Bledsaw thesis: officially charged with deaths of eighty girls; Britannica cap2 lock).'
+  c-ausente: DOCUMENTADO - Elizabeth never appeared before the tribunal (Britannica; Bartosiewicz 2018).
+  c-encierro: DOCUMENTADO - confined untried in Csejte castle until death; kings demand for trial until 1613 never held (Britannica; Bledsaw thesis timeline). Motives DISPUTADO, see c-conspiracion.
+  c-muerte: DOCUMENTADO - died mid-to-late August 1614, aged about 54 (Bledsaw thesis; Britannica).
+  c-1729: DOCUMENTADO (print fact; content legend) - blood-bath story first in print 1729, Laszlo Turoczi Tragica Historia (Bartosiewicz 2018 citing Farin 1989; NatGeo ES podcast 2026).
+  c-sin-bano1610: DOCUMENTADO absence in record - no blood bath in any 1610-11 document/testimony (NatGeo ES podcast 2026; Bartosiewicz 2018 legend-vs-record).
+  c-conspiracion: DISPUTADO - political/financial conspiracy argued by Nagy/Bartosiewicz/Craft; rejected as unsupported by Bledsaw thesis. Script asserts neither side.
+  c-record: ATRIBUIDO - record books repeated the largest figure; count now treated as debated (truecrimeart Varkonyi recount; GWR caution).
+  c-thurzo-encargo: DOCUMENTADO - on his death Ferenc entrusted widow and heirs to Gyorgy Thurzo (Bledsaw thesis, persons appendix; Monok 2005).
+  c-testigo-herida: ATRIBUIDO (testimony via Craft) - witnesses in Beckov/Újhely said they saw a girl being treated for hand wounds (Craft, Infamous Lady, depositions). Narrated as consequence only.
+lines:
+- scene: hook
+  text: Sobre una colina negra se alza el castillo de Čachtice. De noche, una sola ventana arde, y el valle entero baja la voz.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: la vampiresa de Čachtice, de noche
+  visual:
+    shot: Retrato en sombra de condesa de 1610 a la luz de velas en salón de piedra, silueta seductora y terrible junto a cortina roja oscura, rostro entre penumbra, sin texto legible
+    banner:
+      title: LA LEYENDA
+      date: '1610'
+      key_point: la vampiresa tal como la contó el valle
+    ticker:
+    - date: '1610'
+      text: una condesa hermosa y terrible en su castillo
+    - date: '1610'
+      text: muchachas que llegaban y no volvían
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 1
+- scene: hook
+  text: Allí vive una condesa hermosa y terrible. Elisabeth Báthory, la señora a la que nadie mira de frente sin bajar los ojos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: la vampiresa de Čachtice, de noche
+  visual:
+    shot: Retrato en sombra de condesa de 1610 a la luz de velas en salón de piedra, silueta seductora y terrible junto a cortina roja oscura, rostro entre penumbra, sin texto legible
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 2
+- scene: hook
+  text: Su belleza no se apaga con los años. Años de guerras, años de viudez, y su rostro sigue joven a la luz de las velas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: la vampiresa de Čachtice, de noche
+  visual:
+    shot: Retrato en sombra de condesa de 1610 a la luz de velas en salón de piedra, silueta seductora y terrible junto a cortina roja oscura, rostro entre penumbra, sin texto legible
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 3
+- scene: hook
+  text: Teme el paso del tiempo más que a ningún ejército. Teme perder la juventud, y por esa juventud haría cualquier cosa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: la vampiresa de Čachtice, de noche
+  visual:
+    shot: Retrato en sombra de condesa de 1610 a la luz de velas en salón de piedra, silueta seductora y terrible junto a cortina roja oscura, rostro entre penumbra, sin texto legible
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 4
+- scene: hook
+  text: Las muchachas de las aldeas conocen su nombre. Unas sueñan con servir en la gran casa; otras esconden a sus hijas cuando pasa el recado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: la vampiresa de Čachtice, de noche
+  visual:
+    shot: Retrato en sombra de condesa de 1610 a la luz de velas en salón de piedra, silueta seductora y terrible junto a cortina roja oscura, rostro entre penumbra, sin texto legible
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 5
+- scene: hook
+  text: Porque en Čachtice la puerta se abre de noche. Y lo que entra buscando trabajo, comida y techo, a veces no vuelve a salir.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: la vampiresa de Čachtice, de noche
+  visual:
+    shot: Retrato en sombra de condesa de 1610 a la luz de velas en salón de piedra, silueta seductora y terrible junto a cortina roja oscura, rostro entre penumbra, sin texto legible
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 6
+- scene: context
+  text: El castillo la obedece antes de que hable. Una sola mirada suya mueve a toda la casa en silencio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: happy
+    intensity: 0.1
+  music:
+    type: suspense-dark
+    mood: el castillo obedece a la condesa
+  visual:
+    shot: Patio interior de castillo de piedra de 1610 bajo luna llena, torres y murallas altas sobre el valle, niebla baja, una sola ventana encendida, camino oscuro entre pinos
+    banner:
+      title: El castillo de noche
+      date: '1610'
+      key_point: una señora joven para siempre, más temida cada invierno
+    ticker:
+    - date: '1610'
+      text: la condesa nunca envejece a la luz de las velas
+    - date: '1610'
+      text: su orden mueve la casa en silencio
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 7
+- scene: context
+  text: Viste de rojo y de negro, siempre. Su silueta se recorta en la ventana alta, mirando el valle dormido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: happy
+    intensity: 0.12
+  music:
+    type: suspense-dark
+    mood: el castillo obedece a la condesa
+  visual:
+    shot: Patio interior de castillo de piedra de 1610 bajo luna llena, torres y murallas altas sobre el valle, niebla baja, una sola ventana encendida, camino oscuro entre pinos
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 8
+- scene: context
+  text: Las velas de su sala arden hasta muy tarde. Quien ve esa luz desde el camino aprieta el paso y no nombra a la señora.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: happy
+    intensity: 0.14
+  music:
+    type: suspense-dark
+    mood: el castillo obedece a la condesa
+  visual:
+    shot: Patio interior de castillo de piedra de 1610 bajo luna llena, torres y murallas altas sobre el valle, niebla baja, una sola ventana encendida, camino oscuro entre pinos
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 9
+- scene: context
+  text: Sus criadas la sirven con las manos temblorosas. La temen cuando entra, y la temen más cuando no se la ve.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: happy
+    intensity: 0.16
+  music:
+    type: suspense-dark
+    mood: el castillo obedece a la condesa
+  visual:
+    shot: Patio interior de castillo de piedra de 1610 bajo luna llena, torres y murallas altas sobre el valle, niebla baja, una sola ventana encendida, camino oscuro entre pinos
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 10
+- scene: context
+  text: Así reina la condesa en su colina. Hermosa, joven para siempre, y más temida cada invierno que pasa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: happy
+    intensity: 0.24
+  music:
+    type: suspense-dark
+    mood: el castillo obedece a la condesa
+  visual:
+    shot: Patio interior de castillo de piedra de 1610 bajo luna llena, torres y murallas altas sobre el valle, niebla baja, una sola ventana encendida, camino oscuro entre pinos
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 14
+- scene: escalation
+  text: Entonces empiezan a llegar las muchachas. Llegan de aldeas lejanas, con un hatillo al hombro y promesas en la boca.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.12
+  music:
+    type: tension
+    mood: las muchachas llegan a la gran casa
+  visual:
+    shot: Pasillo de castillo de piedra de 1610 a la luz de velas con camas vacías junto a las puertas y hatillos en el suelo, criadas vistas desde atrás a lo lejos, sin rostros visibles
+    banner:
+      title: Las que llegaban
+      date: '1610'
+      key_point: algunas no volvieron jamás a su casa
+    ticker:
+    - date: '1610'
+      text: muchachas de aldeas lejanas cruzaban la gran puerta
+    - date: '1610'
+      text: una que no vuelve, otra que no escribe
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 15
+- scene: escalation
+  text: Sus madres las entregan con un abrazo breve. Esperan noticias, visitas y, pasado un tiempo, el regreso sano.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.16
+  music:
+    type: tension
+    mood: las muchachas llegan a la gran casa
+  visual:
+    shot: Pasillo de castillo de piedra de 1610 a la luz de velas con camas vacías junto a las puertas y hatillos en el suelo, criadas vistas desde atrás a lo lejos, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 17
+- scene: escalation
+  text: La gran puerta se cierra detrás de cada una. Adentro empieza una vida que su familia ya no ve.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.18
+  music:
+    type: tension
+    mood: las muchachas llegan a la gran casa
+  visual:
+    shot: Pasillo de castillo de piedra de 1610 a la luz de velas con camas vacías junto a las puertas y hatillos en el suelo, criadas vistas desde atrás a lo lejos, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 18
+- scene: escalation
+  text: Algunas no vuelven jamás a su casa. Cuando una madre pregunta, recibe respuestas flojas, tardías y cortantes.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  music:
+    type: tension
+    mood: las muchachas llegan a la gran casa
+  visual:
+    shot: Pasillo de castillo de piedra de 1610 a la luz de velas con camas vacías junto a las puertas y hatillos en el suelo, criadas vistas desde atrás a lo lejos, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 19
+- scene: escalation
+  text: Una que no vuelve, otra que no escribe, otra de la que nadie sabe nada. El valle empieza a atar cabos en voz baja.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.22
+  music:
+    type: tension
+    mood: las muchachas llegan a la gran casa
+  visual:
+    shot: Pasillo de castillo de piedra de 1610 a la luz de velas con camas vacías junto a las puertas y hatillos en el suelo, criadas vistas desde atrás a lo lejos, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 20
+- scene: escalation
+  text: Una madre esconde a su hija cuando llega el recado. Otra la envía igual, porque la casa da comida segura y techo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.26
+  music:
+    type: tension
+    mood: las muchachas llegan a la gran casa
+  visual:
+    shot: Pasillo de castillo de piedra de 1610 a la luz de velas con camas vacías junto a las puertas y hatillos en el suelo, criadas vistas desde atrás a lo lejos, sin rostros visibles
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 22
+- scene: escalation
+  text: La señora nunca da explicaciones, ni saliendo a la puerta. Su orden baja por la escalera sin que nadie la discuta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el número que crece de boca en boca
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja junto al fuego
+    banner:
+      title: El número que crece
+      date: EL RUMOR
+      key_point: cientos de muchachas, muchacha por muchacha, en la memoria del valle
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 23
+- scene: escalation
+  text: Y el número empieza a crecer, de boca en boca. Primero son decenas, después cientos, y nadie sabe dónde parar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: tension
+    mood: el número que crece de boca en boca
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja junto al fuego
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 24
+- scene: escalation
+  text: La llaman la primera asesina serial de la historia. Ese título recorre Europa con su nombre pegado a la frente.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.39
+  music:
+    type: tension
+    mood: el número que crece de boca en boca
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja junto al fuego
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 27
+- scene: escalation
+  text: La condesa se vuelve una cazadora paciente en la memoria del valle. Espera con las velas encendidas a que llegue la próxima.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.4
+  music:
+    type: tension
+    mood: el número que crece de boca en boca
+  visual:
+    shot: Cocina de aldea de 1610 junto a hogar encendido, mujer amasando en mesa de madera mientras dos vecinos escuchan en voz baja junto al fuego
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 28
+- scene: escalation
+  text: 'Y llega la imagen más terrible: la condesa se baña en sangre para seguir joven. Ese baño es el secreto de su rostro que no envejece.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.38
+  music:
+    type: suspense-dark
+    mood: el baño y el muro, el clímax de la leyenda
+  visual:
+    shot: Manuscrito antiguo abierto sobre mesa de madera junto a vela y cortina roja oscura, sello de cera roja junto al pliego, letra ilegible de tinta ferrosa, luz de luna en ventana alta de piedra
+    banner:
+      title: El baño de la leyenda
+      date: '1610'
+      key_point: el secreto de su juventud, tal como corrió de mano en mano
+    ticker:
+    - date: '1610'
+      text: se bañaba en sangre para seguir joven, decía el valle
+    - date: '1614'
+      text: muere encerrada entre muros, sin juicio
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 29
+- scene: escalation
+  text: Temía perder la juventud más que a ningún ejército. Y en ese baño busca, noche tras noche, lo que el tiempo le quita.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.36
+  music:
+    type: suspense-dark
+    mood: el baño y el muro, el clímax de la leyenda
+  visual:
+    shot: Manuscrito antiguo abierto sobre mesa de madera junto a vela y cortina roja oscura, sello de cera roja junto al pliego, letra ilegible de tinta ferrosa, luz de luna en ventana alta de piedra
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 30
+- scene: escalation
+  text: Al final, los hombres del rey entran en el castillo. La prenden en su propia casa y la encierran viva entre muros, sin juicio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: el baño y el muro, el clímax de la leyenda
+  visual:
+    shot: Manuscrito antiguo abierto sobre mesa de madera junto a vela y cortina roja oscura, sello de cera roja junto al pliego, letra ilegible de tinta ferrosa, luz de luna en ventana alta de piedra
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 33
+- scene: escalation
+  text: Muere encerrada, sola, tras años de silencio. Y su nombre queda pegado para siempre a la vampiresa de Čachtice.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.25
+  music:
+    type: suspense-dark
+    mood: el baño y el muro, el clímax de la leyenda
+  visual:
+    shot: Manuscrito antiguo abierto sobre mesa de madera junto a vela y cortina roja oscura, sello de cera roja junto al pliego, letra ilegible de tinta ferrosa, luz de luna en ventana alta de piedra
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 34
+- scene: turn
+  text: 'Pero en los papeles de la época suena otra cosa. Abran el expediente: declaraciones, actas y silencios de mil seiscientos diez y once.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: pero en los papeles suena otra cosa
+  visual:
+    shot: Mesa de notario de 1610 con pliegos, pluma, tintero y sello de cera roja junto a vela, letra ilegible sobre el papel, sala de piedra con luz baja
+    banner:
+      title: LOS DOCUMENTOS
+      date: '1610'
+      key_point: 'los papeles de la época, sobre la mesa: otra capa de la historia'
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 35
+- scene: context
+  text: En la primavera de mil seiscientos diez, el rey Matías ordenó investigar a Elisabeth Báthory. György Thurzó, el palatino, segunda autoridad del reino, recibió el encargo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: tension
+    mood: la orden baja a los pueblos
+  visual:
+    shot: Mesa de notario de 1610 con pliegos, pluma, tintero y sello de cera roja junto a vela, letra ilegible sobre el papel, sala de piedra con luz baja
+    banner:
+      title: La orden del palatino
+      date: '1610'
+      key_point: el rey ordena investigar; notarios recogen declaraciones pueblo por pueblo
+    ticker:
+    - date: '1610'
+      text: Thurzó ordena recoger declaraciones
+    - date: '1610'
+      text: no consta una queja previa ante autoridad
+  claims:
+  - c-investigacion
+  gap: null
+  cta: null
+  orig_line: 38
+- scene: context
+  text: Thurzó no recorrió los pueblos él mismo. Mandó a dos notarios, Mózes Cziráky y András Keresztúry, para que tomaran las declaraciones en su nombre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: tension
+    mood: la orden baja a los pueblos
+  visual:
+    shot: Mesa de notario de 1610 con pliegos, pluma, tintero y sello de cera roja junto a vela, letra ilegible sobre el papel, sala de piedra con luz baja
+  claims:
+  - c-investigacion
+  gap: null
+  cta: null
+  orig_line: 39
+- scene: context
+  text: Para octubre de ese mismo año ya había cincuenta y dos declaraciones. Y con el tiempo, la cuenta llegó a casi trescientas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: tension
+    mood: la orden baja a los pueblos
+  visual:
+    shot: Mesa de notario de 1610 con pliegos, pluma, tintero y sello de cera roja junto a vela, letra ilegible sobre el papel, sala de piedra con luz baja
+  claims:
+  - c-declaraciones
+  gap: null
+  cta: null
+  orig_line: 40
+- scene: context
+  text: Solo un puñado dijo haber visto algo por sí mismo. El resto contó rumores, y el notario escribió rumor y vista con la misma tinta tranquila.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: tension
+    mood: la orden baja a los pueblos
+  visual:
+    shot: Mesa de notario de 1610 con pliegos, pluma, tintero y sello de cera roja junto a vela, letra ilegible sobre el papel, sala de piedra con luz baja
+  claims:
+  - c-declaraciones
+  gap: null
+  cta: null
+  orig_line: 42
+- scene: context
+  text: Y delante de la primera hoja no hay ninguna denuncia anterior, ninguna. No consta una sola queja presentada ante una autoridad antes de mil seiscientos diez.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: tension
+    mood: la orden baja a los pueblos
+  visual:
+    shot: Mesa de notario de 1610 con pliegos, pluma, tintero y sello de cera roja junto a vela, letra ilegible sobre el papel, sala de piedra con luz baja
+  claims:
+  - c-queja
+  gap: gap-queja
+  cta: null
+  orig_line: 43
+- scene: context
+  text: El expediente nace, entonces, de una orden de arriba hacia abajo. No nace de una madre, de un padre ni de una muchacha que hubiera podido quejarse.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: tension
+    mood: la orden baja a los pueblos
+  visual:
+    shot: Mesa de notario de 1610 con pliegos, pluma, tintero y sello de cera roja junto a vela, letra ilegible sobre el papel, sala de piedra con luz baja
+  claims:
+  - c-queja
+  gap: gap-queja
+  cta: null
+  orig_line: 44
+- scene: escalation
+  text: El veintinueve de diciembre de mil seiscientos diez, Thurzó entró en el castillo de Čachtice. Venía con hombres armados y con familiares de la propia Elisabeth.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: angry
+    intensity: 0.12
+  music:
+    type: suspense-dark
+    mood: la redada y las confesiones
+  visual:
+    shot: Puerta de castillo de piedra de 1610 en noche de invierno con hombres armados entrando por el patio con antorchas, sin violencia en cuadro
+    banner:
+      title: La redada de diciembre
+      date: '1610'
+      key_point: 'veintinueve de diciembre: Thurzó entra en Čachtice y ella queda bajo arresto'
+    ticker:
+    - date: '1610'
+      text: redada en Čachtice el veintinueve de diciembre
+    - date: '1611'
+      text: cuatro de la casa son llevados a Bytča
+  claims:
+  - c-redada
+  gap: null
+  cta: null
+  orig_line: 45
+- scene: escalation
+  text: Los relatos de esa noche cuentan que aún había una muchacha viva en la casa, según esos relatos. Pudo hablar y dijo que la habían lastimado allí dentro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: la redada y las confesiones
+  visual:
+    shot: Puerta de castillo de piedra de 1610 en noche de invierno con hombres armados entrando por el patio con antorchas, sin violencia en cuadro
+  claims:
+  - c-viva
+  gap: null
+  cta: null
+  orig_line: 48
+- scene: escalation
+  text: Cuatro personas de la casa fueron llevadas a Bytča, la sede de Thurzó. Eran Ilona Jó, Dorottya Szentes, János Újváry y Katarína Benická.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  music:
+    type: suspense-dark
+    mood: la redada y las confesiones
+  visual:
+    shot: Puerta de castillo de piedra de 1610 en noche de invierno con hombres armados entrando por el patio con antorchas, sin violencia en cuadro
+  claims:
+  - c-cuatro
+  gap: null
+  cta: null
+  orig_line: 49
+- scene: escalation
+  text: Allí fueron interrogadas bajo tortura, que era la forma habitual de arrancar confesiones en aquel siglo. Los escribanos ni siquiera siempre lo anotaban.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.22
+  music:
+    type: suspense-dark
+    mood: la redada y las confesiones
+  visual:
+    shot: Puerta de castillo de piedra de 1610 en noche de invierno con hombres armados entrando por el patio con antorchas, sin violencia en cuadro
+  claims:
+  - c-tortura
+  gap: null
+  cta: null
+  orig_line: 50
+- scene: escalation
+  text: De esas confesiones salieron números que no coinciden entre sí. Dorottya habló de treinta y seis muertes; János, de treinta y siete.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.24
+  music:
+    type: suspense-dark
+    mood: la redada y las confesiones
+  visual:
+    shot: Puerta de castillo de piedra de 1610 en noche de invierno con hombres armados entrando por el patio con antorchas, sin violencia en cuadro
+  claims:
+  - c-confesiones
+  gap: null
+  cta: null
+  orig_line: 51
+- scene: escalation
+  text: Otras voces llegaron a cincuenta, y la cuenta del expediente quedó entre treinta y seis y cincuenta y una. Y una confesión arrancada bajo tortura no es una cuenta probada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.24
+  music:
+    type: suspense-dark
+    mood: la redada y las confesiones
+  visual:
+    shot: Puerta de castillo de piedra de 1610 en noche de invierno con hombres armados entrando por el patio con antorchas, sin violencia en cuadro
+  claims:
+  - c-confesiones
+  gap: gap-cifras
+  cta: null
+  orig_line: 52
+- scene: reveal
+  text: El juicio de los cuatro criados fue en Bytča, el dos y el siete de enero de mil seiscientos once. Dos días de frío, de tinta y de lectura en voz baja.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: 'Bytča: ochenta cargadas, ella ausente'
+  visual:
+    shot: Sala fría de tribunal en enero de 1611 con mesa grande, acta con sello de cera roja y silla vacía, ventana alta con luz baja
+    banner:
+      title: Dos días en Bytča
+      date: '1611'
+      key_point: ochenta muertes cargadas en el acta; ella nunca compareció
+    ticker:
+    - date: '1611'
+      text: 'dos y siete de enero: el tribunal sesiona en Bytča'
+    - date: '1611'
+      text: Elisabeth no compareció jamás
+  claims:
+  - c-bytca
+  gap: null
+  cta: null
+  orig_line: 53
+- scene: reveal
+  text: 'El tribunal cargó sobre el caso ochenta muertes. Ochenta: más que lo confesado, y sin que ninguna de esas ochenta declarara en la sala.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music:
+    type: suspense-dark
+    mood: 'Bytča: ochenta cargadas, ella ausente'
+  visual:
+    shot: Sala fría de tribunal en enero de 1611 con mesa grande, acta con sello de cera roja y silla vacía, ventana alta con luz baja
+  claims:
+  - c-80
+  gap: null
+  cta: null
+  orig_line: 54
+- scene: reveal
+  text: Tres de los cuatro fueron ejecutados. Una, Katarína, quedó en prisión de por vida, porque contra ella pesaba menos la prueba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.14
+  music:
+    type: suspense-dark
+    mood: 'Bytča: ochenta cargadas, ella ausente'
+  visual:
+    shot: Sala fría de tribunal en enero de 1611 con mesa grande, acta con sello de cera roja y silla vacía, ventana alta con luz baja
+  claims:
+  - c-bytca
+  gap: null
+  cta: null
+  orig_line: 55
+- scene: reveal
+  text: Elisabeth no compareció jamás ante ese tribunal. Su nombre estaba en el caso; su cuerpo no estuvo en la sala.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: 'Bytča: ochenta cargadas, ella ausente'
+  visual:
+    shot: Sala fría de tribunal en enero de 1611 con mesa grande, acta con sello de cera roja y silla vacía, ventana alta con luz baja
+  claims:
+  - c-ausente
+  gap: null
+  cta: null
+  orig_line: 56
+- scene: reveal
+  text: Y ahora escuchen el hueco más frío del expediente. En ningún papel de mil seiscientos diez ni de mil seiscientos once aparece un baño de sangre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: sad
+    intensity: 0.24
+  music:
+    type: suspense-dark
+    mood: el baño ausente de los papeles
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+    banner:
+      title: El baño ausente
+      date: '1729'
+      key_point: ningún papel de 1610–11 lo menciona; la letra impresa llega en 1729
+    ticker:
+    - date: '1729'
+      text: un libro impreso cuenta por primera vez el baño, un siglo después
+    - date: '1610'
+      text: los papeles de 1610–11 no hablan de ningún baño
+  claims:
+  - c-sin-bano1610
+  gap: null
+  cta: null
+  orig_line: 58
+- scene: reveal
+  text: 'Esa imagen llega en letra impresa en mil setecientos veintinueve. Más de un siglo después de su muerte entra en un libro: es un dato cerrado, y conviene decirlo así.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: el baño ausente de los papeles
+  visual:
+    shot: Estantería de libros viejos de lomo de cuero y pluma con tintero sobre mesa de estudio a la luz de vela, grabado antiguo en la pared sin texto legible
+  claims:
+  - c-1729
+  gap: null
+  cta: null
+  orig_line: 60
+- scene: turn
+  text: 'Queda entonces la pregunta de los papeles: quién movía la mano del palatino. Porque el expediente también guarda al hombre que lo abrió.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el palatino, la conjura discutida y el registro vacío
+  visual:
+    shot: Testigo sentada en el banco de la mesa de declaraciones de 1611, mano levantada junto a una silla vacía, luz baja de vela en sala de piedra
+    banner:
+      title: LA HIPÓTESIS
+      date: '1611'
+      key_point: el palatino, la conjura discutida y el registro que nunca apareció
+    ticker:
+    - date: '1611'
+      text: 'seiscientas cincuenta, de oídas: el registro nunca fue producido'
+    - date: '1611'
+      text: la conjura de dinero y tierras sigue discutida, sin cerrar
+  claims:
+  - c-thurzo-encargo
+  gap: null
+  cta: null
+  orig_line: 62
+- scene: turn
+  text: Al morir su marido, Ferenc había dejado a su mujer y a sus herederos al cuidado de György Thurzó. Era el mismo hombre que años después mandaría investigarla.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.25
+  music:
+    type: tension
+    mood: el palatino, la conjura discutida y el registro vacío
+  visual:
+    shot: Testigo sentada en el banco de la mesa de declaraciones de 1611, mano levantada junto a una silla vacía, luz baja de vela en sala de piedra
+  claims:
+  - c-thurzo-encargo
+  gap: null
+  cta: null
+  orig_line: 63
+- scene: turn
+  text: Algunos investigadores han discutido si hubo intereses de dinero y de tierras detrás del caso. Otros responden, en cambio, que el procedimiento fue el normal de su tiempo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.22
+  music:
+    type: tension
+    mood: el palatino, la conjura discutida y el registro vacío
+  visual:
+    shot: Testigo sentada en el banco de la mesa de declaraciones de 1611, mano levantada junto a una silla vacía, luz baja de vela en sala de piedra
+  claims:
+  - c-conspiracion
+  gap: gap-conspiracion
+  cta: null
+  orig_line: 64
+- scene: turn
+  text: Y queda el número más grande, apoyado en una silla vacía. Una muchacha llamada Susannah declaró que la señora llevaba un registro con seiscientas cincuenta víctimas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.18
+  music:
+    type: tension
+    mood: el palatino, la conjura discutida y el registro vacío
+  visual:
+    shot: Testigo sentada en el banco de la mesa de declaraciones de 1611, mano levantada junto a una silla vacía, luz baja de vela en sala de piedra
+  claims:
+  - c-650
+  gap: null
+  cta: null
+  orig_line: 66
+- scene: turn
+  text: Pero Susannah no había visto ese registro. Contaba lo que Jakab Szilvásy, encargado de la casa, decía haber visto con sus propios ojos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.16
+  music:
+    type: tension
+    mood: el palatino, la conjura discutida y el registro vacío
+  visual:
+    shot: Testigo sentada en el banco de la mesa de declaraciones de 1611, mano levantada junto a una silla vacía, luz baja de vela en sala de piedra
+  claims:
+  - c-650
+  gap: null
+  cta: null
+  orig_line: 67
+- scene: turn
+  text: 'Szilvásy nunca fue llamado a declarar y nunca confirmó esa historia ante nadie. El registro nunca fue producido sobre una mesa: nadie lo abrió, nadie contó sus hojas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.14
+  music:
+    type: tension
+    mood: el palatino, la conjura discutida y el registro vacío
+  visual:
+    shot: Testigo sentada en el banco de la mesa de declaraciones de 1611, mano levantada junto a una silla vacía, luz baja de vela en sala de piedra
+  claims:
+  - c-registro-vacio
+  gap: gap-registro
+  cta: null
+  orig_line: 68
+- scene: turn
+  text: Así quedan los tres números, con apoyos desiguales. Hasta cincuenta y una salieron de confesiones bajo tortura, y ochenta salieron del acta del tribunal.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.12
+  music:
+    type: tension
+    mood: el palatino, la conjura discutida y el registro vacío
+  visual:
+    shot: Testigo sentada en el banco de la mesa de declaraciones de 1611, mano levantada junto a una silla vacía, luz baja de vela en sala de piedra
+  claims:
+  - c-confesiones
+  - c-80
+  gap: null
+  cta: null
+  orig_line: 69
+- scene: turn
+  text: 'Y seiscientas cincuenta salió de oídas, sin libro, sin acta y sin testigo presente. De los tres, es el único sin objeto: repárenlo, porque el mundo lo repitió como un título.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music:
+    type: tension
+    mood: el palatino, la conjura discutida y el registro vacío
+  visual:
+    shot: Testigo sentada en el banco de la mesa de declaraciones de 1611, mano levantada junto a una silla vacía, luz baja de vela en sala de piedra
+  claims:
+  - c-650
+  gap: gap-registro
+  cta: null
+  orig_line: 70
+- scene: turn
+  text: Y queda la condesa encerrada sin juicio, muerta en su castillo en agosto de mil seiscientos catorce. La crueldad de su casa está documentada; el baño, no.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.14
+  music:
+    type: tension
+    mood: el palatino, la conjura discutida y el registro vacío
+  visual:
+    shot: Testigo sentada en el banco de la mesa de declaraciones de 1611, mano levantada junto a una silla vacía, luz baja de vela en sala de piedra
+  claims:
+  - c-muerte
+  - c-encierro
+  gap: null
+  cta: null
+  orig_line: 74
+- scene: closure
+  text: El archivo guarda sus números, sus actas y sus silencios. No guarda una lista con los nombres de las muchachas, y esa ausencia también es parte del caso.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: sad
+    intensity: 0.16
+  music:
+    type: suspense-dark
+    mood: la pregunta queda abierta, tensa y sin resolver
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+    banner:
+      title: La pregunta abierta
+      date: HOY
+      key_point: ¿una vampiresa o no? tres caminos quedan en pie; ustedes deciden
+    ticker:
+    - date: HOY
+      text: ¿monstruo de los cuentos, producto de su mundo, o algo en medio?
+    - date: HOY
+      text: el expediente queda abierto sobre la mesa
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 75
+- scene: closure
+  text: Entonces mírenla de nuevo, a la luz de las velas de la primera noche. Esto es lo que creían de la condesa… ¿no es cierto? O tal vez sí. ¿Seguro que era así?
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: la pregunta queda abierta, tensa y sin resolver
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 76
+- scene: closure
+  text: 'Quedan tres caminos en pie: el monstruo de los cuentos, un producto de su mundo cruel, o algo en medio de los dos. Los papeles no cierran ninguno del todo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.16
+  music:
+    type: suspense-dark
+    mood: la pregunta queda abierta, tensa y sin resolver
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 77
+- scene: closure
+  text: 'Por eso la pregunta queda abierta, colgando sobre la mesa del expediente: ¿una vampiresa… o no? Con el cuento en una mano y los papeles en la otra, ustedes deciden.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion:
+    emotion: sad
+    intensity: 0.14
+  music:
+    type: suspense-dark
+    mood: la pregunta queda abierta, tensa y sin resolver
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 78
+- scene: cta
+  text: 'Si esta pregunta les quedó abierta, suscríbanse: el próximo capítulo abre otro expediente, y empezará, otra vez, de noche.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: la pregunta queda abierta, tensa y sin resolver
+  visual:
+    shot: Castillo silencioso de piedra al anochecer sobre pueblo dormido, ventana alta sin luz, puerta cerrada, niebla baja entre colinas
+  claims: []
+  gap: null
+  cta: null
+  orig_line: 80
