@@ -1,6 +1,8 @@
 # Prueba-prologo — fresh prologue, script + narration only
 
-**Verdict: PENDING OPERATOR.** The script + narration pass (T1–T3) generated
+**Verdict: PENDING OPERATOR.** The 2026-12-16 direct-register rewrite below
+is the current script + narration; the T1–T3 pass it rewrites is kept as the
+record. The script + narration pass (T1–T3) generated
 no music, no images and no render; the `music`/`visual` fields in
 `segmented.yaml` there are intent for continuity only. A follow-up pass added
 background-music example cues under the opening excerpt for the direction
@@ -14,12 +16,102 @@ orchestral-tension base (still non-medieval).
 
 | Artifact | Where |
 |---|---|
-| Segmented script (source of truth) | `segmented.yaml` |
+| Segmented script (source of truth, v2 direct register) | `segmented.yaml` |
 | Plain line index | `lines.yaml` |
-| T1 brief (size math, locators, ramp) | `brief.md` |
-| Delivered narration (evidence, gitignored) | `evidence/prologo-limpio.wav` |
-| Per-line fragments + manifest (evidence) | `evidence/fragments/` |
-| Guion fed to the voice socket (evidence) | `evidence/guion.yaml` |
+| T1 brief (size math, locators, ramp — v1 pass) | `brief.md` |
+| Delivered narration v2 (evidence, gitignored) | `evidence/prologo-limpio-v2.wav` |
+| Per-line fragments v2 + manifest (evidence) | `evidence/fragments-v2/` |
+| Guion v2 fed to the voice socket (evidence) | `evidence/guion-v2.yaml` |
+| v1 narration record (kept untouched) | `evidence/prologo-limpio.wav` |
+| v1 fragments + guion (kept untouched) | `evidence/fragments/`, `evidence/guion.yaml` |
+
+## Direct-register rewrite (2026-12-16) — `prologo-limpio-v2.wav`
+
+Operator verdict 2026-12-16: the prose was too "culta" (literary) for
+YouTube narration; reference = Guerra Brutal channel (real YouTube
+historical narration, transcribed and analyzed by the operator). The
+direct register is codified in `craft/prose.md` § *Platform-native
+register* § *Direct register* (commit `363d7b6`; tests 223 → 224). This
+pass rewrote the 23 prologue lines in that register and re-narrated
+them; everything else is kept from the pass above.
+
+**Kept from the previous pass:** beats and scenes; claims and
+`source_index` (13 ids, unchanged); the emotion ramp (same per-line
+values — max Δ 0.15 ≤ 0.25, angry max 0.38 ≤ 0.4, sad max 0.28 ≤ 0.3,
+axis switches only through the neutral bridges at lines 9 and 15);
+every `music {type, mood}` and `visual {shot, banner?, ticker?}` intent
+verbatim; every `pause_after_ms` (Σ 18.4 s); the hook structure (image
++ fact line 1, question lock line 2, promise, local payoff line 7,
+unresolved exit button line 23); the myth sold straight (no per-line
+hedges); no digits in narration text.
+
+**Changed:** sentence construction only — short subject-verb-complement,
+staccato emphasis, chronological telling, concrete nouns, plain
+signposting, spoken connectors, at most one instant metaphor, no
+chiasmus/inversion/aphorism/literary recap. The literary details the
+operator named are gone: «con la tinta fría y la hoja ya abierta sobre
+la mesa» → «van de pueblo en pueblo a tomar declaraciones, palabra por
+palabra»; «hermosa y tranquila» cut; «ni siquiera de noche, ni siquiera
+a gritos» → «Nadie se lo grita, ni de noche».
+
+**Measurements (v2):**
+
+- Lines 23, narration words **395** (v1: 417). Estimate (segmenter
+  formula at articulation 152): 395/152×60 = 155.9 s speech + 18.4 s
+  pauses = **174.3 s (2.91 min)** — inside the 2.7–3.2 min window.
+  Delivered `evidence/prologo-limpio-v2.wav` = **171.54 s (2.86
+  min)**: fragments sum 153.7 s speech (≈154 wpm delivered articulation
+  vs 152 assumed); the joined file carries no trailing pause after line
+  23.
+- Hook capture holds: line 1 (image + fact) 0.0–8.9 s, line 2 (question
+  lock) 9.5–14.0 s — both questions delivered by the 14.0 s mark, inside
+  the 15 s capture window; line 3 closes the beat at 15.2–20.2 s. (Line
+  1 is ~3.4 s longer than v1's 5.5 s: the staccato full stops each carry
+  their measured ~280 ms pause. The hook still lands inside 15 s.)
+- Anatomy (v2 spans from `fragments-v2/manifest.json`): hook lines 1–3
+  0.0–20.2 s; context lines 4–6 21.0–44.8 s; first local payoff +
+  escalation lines 7–8 45.6–59.8 s; body lines 9–22 60.6–165.6 s; exit
+  button line 23 166.4–171.5 s. Pause stats unchanged: min 600, max
+  1200, Σ 18,400 ms.
+- `narration_lint`: **0 violations** (ceiling 0, breath 0, hook 0,
+  repetition 0). `guion.py`: exit 0, `storyteller-grave` on all 23
+  lines (`evidence/guion-v2.yaml`).
+- ffprobe: `pcm_s16le`, 48000 Hz, 1 channel, duration 171.541625 s,
+  size 16,468,074 bytes. Join mastered at the default −18 LUFS, as the
+  v1 record was (measured I: −18.0 LUFS on both files).
+- ASR whole-file coverage: faster-whisper `small`, language `es`, CPU
+  int8 via the IndexTTS venv (CUDA failed as before — host lacks
+  `libcublas.so.12`; stated honestly as CPU). Word overlap 386/395 =
+  **97.7%** ≥ 90%. The 9 misses are ASR-side artefacts, not dropped
+  speech: Csejte → «execte» (proper name), the line-1 date read as
+  «1610» (digit normalisation), «muere» → «muera», «vampiresa» →
+  «vampireza», «mal dicha» → «maldicha». Full transcript
+  `evidence/asr-v2.txt`.
+- GPU (voice-forge, IndexTTS via `VOICEFORGE_ADAPTER=indextts` +
+  `VOICEFORGE_SPEECH_ENGINE=indextts`, doctor-verified): before up
+  7533 MiB free → after up 7436 → after warm 2272 free (host pid
+  422565) → during render 874 free → after down 7533 free, used back
+  to the pre-run 325 MiB. No unrelated process touched (kwin,
+  plasmashell unchanged throughout).
+- Hashes (sha256): `evidence/prologo-limpio-v2.wav` —
+  `5d44d79c58934e4fac678e0756be9be05b81fedef493661f763224d60628fc14`.
+  The v1 record `evidence/prologo-limpio.wav` (`2e626684…`) is kept
+  untouched.
+
+**Notes for the chapter cascade (AFTER operator approval of this
+prologue):**
+
+- The music-example excerpts under "Music examples" were cut from the v1
+  narration (`narracion-90s.wav`); they remain valid for the music
+  direction choice (G), but any final mix must use the v2 audio.
+- Two `music.mood` labels still quote the old imagery («nadie decía que
+  no», line 13; «tinta fría, hoja abierta», line 21). Kept verbatim per
+  the keep-intents instruction; they are worker-facing hints, not heard
+  text — tune them when the chapter cascade re-cues the music.
+- The acts 1–3 + epilogue rewrite and the chapter cascade are NOT part
+  of this pass; they follow operator approval of this prologue.
+
+## Second-by-second anatomy map (v1 delivered audio — record)
 
 ## Second-by-second anatomy map (delivered audio)
 
@@ -35,7 +127,7 @@ Line ranges from the fragments manifest (fragment durations + the
 | 60 s → exit sell-straight escalation | 9–22 | 59.1–170.9 s | Widowhood and sole rule (1575/1604), the palatino gloss, girls arriving, families hiding daughters, the vampiresa name, the night corridor, fear inside (`c-disciplina`), then the documents begin: spring-1610 order, notaries pueblo por pueblo, her surviving letters. Core mystery untouched: no numbers truth, no bath debunk, no conspiracy |
 | Exit button into Act 1 | 23 | 171.7–177.7 s | Unresolved question over the sealed letters (`c-cartas`): teases the documents, pays nothing core |
 
-## Measurements
+## Measurements (v1 record — superseded by the v2 section above)
 
 - **Estimate vs delivered:** segmenter formula 417 words / 152 wpm =
   164.6 s speech + Σ pauses 18.4 s = **183.0 s (3.05 min)**. Delivered

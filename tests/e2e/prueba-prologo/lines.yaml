@@ -1,115 +1,115 @@
 episode: pasado-oscuro/prueba-prologo
 channel: pasado-oscuro
-note: Plain line index of segmented.yaml for review (same texts, same order). Source of truth for narration is segmented.yaml.
+note: Plain line index of segmented.yaml for review (same texts, same order). Source of truth for narration is segmented.yaml. 2026-12-16 direct-register rewrite; see the segmented.yaml header and craft/prose.md § Platform-native register § Direct register.
 lines:
 - n: 1
   scene: hook
-  text: En Csejte, en mil seiscientos diez, la condesa recibe a una joven que no saldrá.
+  text: 'Castillo de Csejte. Mil seiscientos diez. La condesa recibe a una joven, y esa joven no sale nunca.'
   claims:
   - c-redada
 - n: 2
   scene: hook
-  text: ¿Cuántas jóvenes entraron por esa puerta, y cuántas salieron vivas de su castillo?
+  text: '¿Cuántas jóvenes entraron por esa puerta? ¿Y cuántas salieron vivas?'
   claims: []
 - n: 3
   scene: hook
-  text: El pueblo lo pregunta en voz baja, cuando cree que nadie escucha desde el castillo.
+  text: 'El pueblo lo pregunta en voz baja: cree que el castillo no escucha.'
   claims: []
 - n: 4
   scene: context
-  text: Detrás de esa puerta había una casa entera, y una sola mujer mandaba sobre cada cocina y cada cama.
+  text: 'Detrás de esa puerta, hay una casa entera. Una sola mujer manda en cada cocina y en cada cama.'
   claims: []
 - n: 5
   scene: context
-  text: Era un castillo de frontera, en una tierra que llevaba años peleando contra el Imperio otomano que empujaba desde el sur.
+  text: 'Es un castillo de frontera. La tierra lleva años en guerra con el Imperio otomano: los turcos empujan desde el sur.'
   claims:
   - c-frontera
 - n: 6
   scene: context
-  text: Los caminos estaban llenos de soldados, y cada pueblo pagaba esa guerra larga con hombres y con comida.
+  text: 'Los caminos están llenos de soldados, y cada pueblo paga la guerra con hombres y con comida.'
   claims:
   - c-frontera
 - n: 7
   scene: escalation
-  text: Y hasta ese año no había llegado ni una sola queja a ninguna autoridad, ni un pedido de ayuda.
+  text: 'Y hasta ese año no hay una sola queja: ninguna autoridad la recibe, ni un pedido de ayuda.'
   claims:
   - c-queja
 - n: 8
   scene: escalation
-  text: Los que servían eran siervos, gente atada a la tierra del señor, y el señor juzgaba en su propia casa.
+  text: 'Los que servían son siervos: gente atada a la tierra del señor. Y el señor juzga en su propia casa.'
   claims:
   - c-siervos
 - n: 9
   scene: context
-  text: De joven se casó con un soldado famoso por pelear contra los turcos en la frontera, lejos de casa.
+  text: 'De joven se casa con un soldado famoso. Ese soldado pelea contra los turcos en la frontera, lejos de casa.'
   claims:
   - c-matrimonio
   - c-esposo
 - n: 10
   scene: escalation
-  text: Él murió en mil seiscientos cuatro, y ella quedó viuda y dueña de todo, sin nadie por encima.
+  text: 'Él muere en mil seiscientos cuatro. Ella queda viuda, y queda dueña de todo, sin nadie por encima.'
   claims:
   - c-esposo
   - c-viuda
 - n: 11
   scene: escalation
-  text: Viuda, manejaba los negocios de la familia, porque su hijo aún era un niño y no podía mandar en su lugar.
+  text: 'Ella maneja los negocios de la familia. Su hijo aún es un niño: no puede mandar en su lugar.'
   claims:
   - c-viuda
 - n: 12
   scene: context
-  text: Su esposo, al morir, la dejó al cuidado del palatino, el hombre del rey con poder sobre los nobles.
+  text: 'Al morir, su esposo la deja en manos del palatino. Es el hombre del rey, con poder sobre los nobles.'
   claims:
   - c-thurzo-encargo
 - n: 13
   scene: escalation
-  text: Y ella aprendió pronto que, en su casa, nadie le diría que no, ni siquiera de noche, ni siquiera a gritos.
+  text: 'Y ella lo aprende pronto: en su casa nadie le dice que no. Nadie se lo grita, ni de noche.'
   claims: []
 - n: 14
   scene: escalation
-  text: Por eso seguían llegando muchachas de los pueblos vecinos, porque la casa grande prometía trabajo y comida.
+  text: 'Por eso siguen llegando muchachas de los pueblos vecinos: la casa grande promete trabajo y comida.'
   claims:
   - c-llegada
 - n: 15
   scene: escalation
-  text: También iban allí hijas de familias nobles pobres, para aprender a comportarse como una dama en una casa grande.
+  text: 'También llegan hijas de familias nobles pobres, para aprender a comportarse como una dama en una casa grande.'
   claims:
   - c-llegada
 - n: 16
   scene: escalation
-  text: Algunas familias escondían a sus hijas, cuando el camino al castillo se hacía demasiado conocido y peligroso.
+  text: 'Algunas familias esconden a sus hijas: el camino al castillo ya se conoce, y da miedo.'
   claims:
   - c-escondidas
 - n: 17
   scene: escalation
-  text: Por los caminos corría su nombre, y la gente la llamaba la vampiresa de Csejte, en voz baja.
+  text: 'Su nombre corre por los caminos. La gente la llama la vampiresa de Csejte, en voz baja.'
   claims: []
 - n: 18
   scene: escalation
-  text: De noche bajaba por el pasillo, hermosa y tranquila, mientras las puertas del castillo se cerraban a su paso.
+  text: 'De noche baja por el pasillo, y las puertas se cierran a su paso.'
   claims: []
 - n: 19
   scene: escalation
-  text: Y quienes servían dentro vivían con miedo de una respuesta violenta, por un plato roto o una palabra mal dicha.
+  text: 'Y los que sirven dentro viven con miedo. Temen una respuesta violenta: un plato roto, una palabra mal dicha.'
   claims:
   - c-disciplina
 - n: 20
   scene: escalation
-  text: En la primavera de mil seiscientos diez, el rey ordenó investigar el castillo, y los papeles empezaron a viajar.
+  text: 'Primavera de mil seiscientos diez. El rey ordena investigar el castillo, y los papeles empiezan a viajar.'
   claims:
   - c-investigacion
 - n: 21
   scene: escalation
-  text: Dos notarios iban pueblo por pueblo, con la tinta fría y la hoja ya abierta sobre la mesa.
+  text: 'Dos notarios van de pueblo en pueblo a tomar declaraciones, palabra por palabra.'
   claims:
   - c-investigacion
 - n: 22
   scene: escalation
-  text: Entre esos papeles quedan cartas suyas, escritas por su propia mano, que guardan todavía su voz intacta.
+  text: 'Entre esos papeles hay cartas suyas: las escribió su propia mano, y su voz se puede leer todavía.'
   claims:
   - c-cartas
 - n: 23
   scene: hook
-  text: ¿Qué se atrevía a escribir, en secreto, quien nunca tuvo que pedir permiso a nadie?
+  text: '¿Qué escribía en secreto, esa mujer que nunca tuvo que pedir permiso a nadie?'
   claims:
   - c-cartas
