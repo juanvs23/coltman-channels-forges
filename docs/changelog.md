@@ -2,6 +2,38 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-15 · Báthory sell-first short v7: legend sold straight, terror music, production-model stills (myth-sell-first-v7)
+
+Operator verdict on prologue v6 (narration good; music still soft;
+repeatedly announcing «it's a tale/myth» kills tension —paying off before
+selling) + mid-run refinement (invitational turn; settled facts stated
+straight, open ending only for genuinely open territory). Craft contract
+changed: `craft/scenes.md` § *Sell first, pay off later* replaces the v6
+per-line legend framing (prologue narrates straight under LA LEYENDA;
+structural banners LA LEYENDA → LOS DOCUMENTOS → LA HIPÓTESIS; payoff —
+palatine, conspiracy attributed+disputed, false data named — in
+LA HIPÓTESIS; invitational open-question ending with three options
+standing); locutor-norms §9 synced; screenwriter points to it; test lock
+updated with the contract reason. Short v7 (`tests/e2e/chapter-short-test/
+segmented-v7.yaml`, 80 lines / 1,905 words; estimate 10.75 min, delivered
+13.69 min at the documented pace gap; ramp-valid, no digits): legend
+prologue straight → bridge → documents (Thurzó order, ~300 declarations/
+no prior complaint, raid, confessions 36–51 as testimony, Bytča 80/she
+absent, bath absent 1610–11 + 1729 settled) → hypothesis payoff (650
+second-hand register named false) → invitational close + CTA. Music:
+12 fresh ACE HORROR cues (seeds 8701–8712, −18 LUFS pre-duck, duck 8;
+objective delta vs v6 after matching +0.36 dB RMS / +0.66 dB first-5s —
+timbral step, ear-scored). Images: new stills 01–06 on the production
+model `moss-dmd-int8` (scene-05 took three takes — two rejected for an
+engraved bath basin), reused era-clean 07–11, stronger grade (contrast
+1.22/−0.08/1.00, vignette PI/3.9 vs v5 1.12/−0.06/0.92); all stills are
+gothic-ink-wash era (generated before the mid-run default-style switch
+to `dark-fantasy-animated` — regen to unify noted, not done). Render:
+HyperFrames check 0 errors, CRF21 upload `evidence/prologo-v7.mp4`
+(130,682,698 B, 821.205 s, sha256 `3b4bb09f…c866563`); ASR whole coverage
+0.9349 at duck 8; F0 spot max Δ 14.58 Hz (prologue peak median 110.3 Hz
+→ bridge 92.4 Hz). **Verdict PENDING OPERATOR.**
+
 ## 2026-12-15 · Báthory chapter v5 polish: transient overlays, opening intrigue, takeovers, upload encode (chapter-v5-polish)
 
 Operator verdict on the v1 render (narration fine): HTML segments must

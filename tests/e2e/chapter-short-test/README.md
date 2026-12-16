@@ -316,3 +316,194 @@ monster through the whole chapter while the truth comes out (`the
 palatine, the conspiracy, the false data` paid at the end), finishing by
 leaving open whether she was a vampire or not — the viewer decides.
 Images still too soft. Follow-up: `feat/myth-sell-first-v7`.**
+
+---
+
+# Addendum 2026-12-15 · Sell-first short v7 (`myth-sell-first-v7`)
+
+Operator verdict on v6 prologue (narration good; music still soft; saying
+«it's a tale/myth» on every line kills tension —paying off before selling)
+plus the mid-run refinement (invitational turn, settled-vs-open
+discipline). New structure: prologue sells the seductive deadly vampiresa
+straight, monster framing held through the chapter, payoff at the end,
+final question left to the viewer. Script/stage scripts in `v7/`
+(`segmented-v7.yaml`/`lines-v7.yaml` at this directory's top level; v6
+`prologo/` files untouched); evidence in `evidence/prologo-v7/`
+(gitignored); final file `evidence/prologo-v7.mp4`.
+
+**Final file:** `evidence/prologo-v7.mp4` — **130,682,698 bytes, h264
+1280×720 + AAC 48 kHz stereo, 821.205 s (13.69 min delivered)**, sha256
+`3b4bb09f…c866563`. Master alongside:
+`evidence/prologo-v7/prologo-v7-master.mp4`, 278,282,591 B, sha256
+`40415d4d…231b22a`. **Verdict: PENDING OPERATOR.**
+
+## Script (80 lines, 1,905 words, no digits in texts)
+
+Segmenter-formula estimate: 1,905/198×60 = 577.3 s speech + 67.6 s
+authored pauses = **644.9 s = 10.75 min** (target 9.5–11 met). Delivered:
+753.6 s speech (~152 wpm measured articulation) + 67.6 s pauses =
+**821.2 s** — the same delivery-pace gap as v6 (estimate 9.90 → delivered
+12.54). Both numbers stated.
+
+| Lines | Section (banner) | Scene function | Content |
+| --- | --- | --- | --- |
+| 1–6 | **LA LEYENDA** (line 1) | hook | vampiresa sold straight: castle, burning window, beauty that does not age |
+| 7–14 | | context (happy 0.10→0.24) | castle nights, red/black silhouette, servants' fear |
+| 15–22 | | escalation (angry 0.12→0.26) | girls arrive in the legend version; some never return |
+| 23–28 | | escalation (angry →0.40) | swelling numbers as the legend grows them; «primera asesina serial» |
+| 29–34 | | escalation peak | bath tale as legend climax; immurement as the legend tells it |
+| 35–37 | **LOS DOCUMENTOS** (line 35) | turn (null bridge) | first document crack: «pero en los papeles…» |
+| 38–44 | | context | Thurzó order (spring 1610), notaries, ~300 declarations, mostly hearsay, no prior complaint |
+| 45–52 | | escalation (angry 0.12→0.24) | raid 29 Dec 1610, house arrest, living girl account, four to Bytča, confessions 36–51 as testimony contents under torture |
+| 53–57 | | reveal (sad 0.10→0.22) | Bytča 2 & 7 Jan 1611: 80 charged, three executed, Katarína imprisoned, she absent/untried |
+| 58–61 | | reveal (sad →0.30) | bath absent from all 1610–11 papers; first print 1729 — stated straight as settled |
+| 62–74 | **LA HIPÓTESIS** (line 62) | turn (sad descending) | payoff: palatine (husband's trustee becomes investigator), conspiracy attributed + disputed both ways, 650 second-hand register named false (Szilvásy never summoned, register never produced), records trope, bath motif from 1729 print, documented residue |
+| 75–79 | | closure (sad 0.16→0.11) | invitational turn: «esto es lo que creían… ¿no es cierto? o tal vez sí… ¿seguro que era así?» — three options standing (monster of the tales / product of her world / something in between); viewer decides |
+| 80 | | cta | subscribe; next chapter opens another expediente, at night |
+
+Document/Hypothesis lines adapt `full-chapter-bathory/segmented.yaml`
+(claims resolve to its `source_index`, copied into `segmented-v7.yaml`);
+prologue lines are new straight-legend writing with no record claim.
+«Cuento» appears only in the closing invitational lines (77–78) — the
+prologue carries zero per-line hedges; framing is the section banners
+plus payoff placement. Ramp verified max Δ ≤ 0.25 with null/low bridges
+at every axis switch; angry ≤ 0.40, sad ≤ 0.30. `guion.py` exit 0.
+
+## Chain
+
+1. **Guion** exit 0 → `evidence/prologo-v7/guion.yaml` (80 lines,
+   `storyteller-grave`, music/visual on all 80, section banners verified).
+2. **Narration** (wired IndexTTS): up → warm → `render --fragments --trim`
+   → `join --no-master` → down. GPU 323 → 5,584 (warm/render; 6,982 in
+   render) → 323 MiB; nothing killed. 80 fragments, 753.6 s speech +
+   67.6 s pauses = 821.2 s.
+3. **Music — fresh HORROR cues** (`gen_cues_v7.py`, ACE pt backend +
+   offload, checkpoints env set, duration ceil(span)+2 cap 180, seeds
+   8701–8712 recorded in `evidence/prologo-v7/cues-v7.json`): captions
+   demand dissonant string-cluster glissandi, frame drums/taiko low
+   hits, detuned music-box figure, male-choir drone, sub-bass pulse,
+   strong from the first second — zero soft/calm language; the final
+   question cue ends tense with the ending held open. Loudness-matched
+   pre-duck to −18 LUFS; mixed (duck-db **8**, attack 15 / release 600,
+   1 s acrossfade seams) → **−18.10 LUFS, −1.0 dBTP**, 821.191 s.
+
+   | Group | Type (lines) | Seed/BPM | LUFS raw→matched | RMS before→after (first-5s before) |
+   | --- | --- | --- | --- | --- |
+   | 0 | suspense-dark (1–6) | 8701/84 | −16.5→−18.0 | −20.1→−21.6 (−20.1) |
+   | 1 | suspense-dark (7–14) | 8702/88 | −16.7→−18.0 | −31.8 (first5 −30.5) |
+   | 2 | tension (15–22) | 8703/92 | −17.1→−18.0 | first5 −33.2→−34.2 |
+   | 3 | tension (23–28) | 8704/96 | −19.1→−19.1 | first5 −18.4 |
+   | 4 | suspense-dark (29–34) | 8705/100 | −15.2→−18.0 | first5 −20.6→−23.5 |
+   | 5 | suspense-dark (35–37 bridge) | 8706/90 | −16.4→−18.0 | first5 −34.1→−35.7 |
+   | 6 | tension (38–44) | 8707/94 | −18.2→−18.5 | first5 −25.8→−26.0 |
+   | 7 | suspense-dark (45–52) | 8708/98 | −14.5→−18.0 | first5 −18.5→−22.0 |
+   | 8 | suspense-dark (53–57) | 8709/102 | −15.8→−18.0 | first5 −20.4→−22.6 |
+   | 9 | suspense-dark (58–61) | 8710/96 | −17.7→−18.0 | first5 −24.0→−24.2 |
+   | 10 | tension (62–74) | 8711/92 | −16.2→−18.0 | first5 −23.9→−25.7 |
+   | 11 | suspense-dark (75–80) | 8712/84 | −18.1→−18.5 | first5 −22.7→−23.0 |
+
+   **Intensity delta vs v6 (objective):** after −18 LUFS matching, mean
+   RMS new **−18.96 dB** vs v6 cues **−19.33 dB** (**Δ +0.36 dB**);
+   first-5s RMS **−25.73 vs −26.38 dB (Δ +0.66 dB)**. Parity is largely
+   by design of the loudness match; the step claimed is timbral
+   (explicit horror captioning) at the same duck-8 bed — scored by the
+   operator's ear. Honest residue: cues 1, 2 and 5 open quiet in their
+   first 5 s raw (slow ACE entrances) despite the caption.
+4. **Images — production model used.** `workers/images.md` roster:
+   `moss-dmd-int8` is production, `flux2-klein-4b-gguf-q4` the test
+   model. New stills 01–06 generated on **moss-dmd-int8** (1280×720,
+   steps 8, ~41–46 s each, seeds 8711–8716; scene-05 took three takes —
+   two rejected for an engraved bath basin the model kept inventing,
+   kept in evidence as `scene-05-take{1,2}-rejected-*.png`; take 3 seed
+   8735 is a plain sealed book, no bath depiction): 01 vampiresa
+   silhouette/portrait in candlelit hall, red drape, moonlit castle at
+   the window; 02 moonlit castle courtyard; 03 corridor of empty beds
+   with bundles, servants from behind; 04 hearth kitchen rumor; 05
+   closed manuscript + red wax seal (bath-legend beat, manuscript only);
+   06 notary table + red wax seal (documents beat). **Style era note:**
+   these were generated under the gothic-ink-wash prompt register just
+   before the operator's mid-run style switch to `dark-fantasy-animated`
+   (pasado-oscuro default; commits dc03a1e/a2a0f8b) — kept as instructed;
+   scenes 01–06 (and reused 07–11, also ink-wash era) would need regen
+   to unify under the new default. Reused era-clean, content-matched:
+   07 raid gate ← v5 scene-06; 08 tribunal ← v5 scene-08; 09 library ←
+   v6 prologo scene-07; 10 witness/empty chair ← v5 scene-09; 11 silent
+   castle ← v6 prologo scene-08. All 11 got the stronger v7 grade (eq
+   contrast **1.22** / brightness −0.08 / saturation **1.00**, vignette
+   PI/3.9 — up from v5's 1.12/−0.06/0.92, PI/4.2). Visually verified:
+   no gore, no bathing depiction, no torture, no minors in danger
+   (backs only), no modern objects, manuscript ink is illegible texture.
+5. **Composition** (`build_composition_v7.py`, v5-short builder adapted):
+   crossfades + Ken Burns; all text transient (banner gone +7.6 s,
+   statement +6.7 s; ticker bursts at opening/act transitions/reveal;
+   labelled timeline at intro/dated scenes); **section banners as
+   structural framing** (LA LEYENDA scene 1, LOS DOCUMENTOS scene 6,
+   LA HIPÓTESIS scene 10 — statement + banner both name the section);
+   full-screen timeline takeover 24–44 s (1610 → 1611 → 1729 → HOY);
+   **numbers takeover at the register beat** (first c-650 line,
+   641.9–661.9 s: 36–51 / 80 / 650 count-ups, still yields); **closing
+   question card** over the open-question line held ~6 s with the three
+   invitational options. HyperFrames check: **0 errors** (6 inherited
+   warnings). Dwell audit max: banner 7.1 s, statement 5.9 s, ticker
+   20 s, takeovers 20 s, question card 6.0 s.
+6. **Render + encode**: HyperFrames master (278,282,591 B, rendered
+   4m49s) → ffmpeg libx264 **CRF 21, VBV maxrate 2500k/bufsize 5000k,
+   preset slow, AAC 160k** → upload 130,682,698 B, **1.27 Mbps**.
+
+## Measurements (`measure_v7.py`, IndexTTS venv)
+
+- Duration: narration/mix/composition **821.19 s**, upload ffprobe
+  **821.205 s**. Estimate 10.75 min vs delivered 13.69 min (pace gap).
+- ASR (faster-whisper `small`, es, CPU int8, whole narration): whole
+  coverage **0.9349**, per-line mean 0.938, min 0.609 — intelligible at
+  duck 8 (v6 measured 0.9771 whole; the denser horror bed costs some
+  ASR margin, ear verdict pending).
+- Per-group speech pace: 139–165 wpm.
+- F0 spot (librosa pyin, per-fragment median): max adjacent |ΔF0|
+  **14.58 Hz** overall; prologue peak lines 26–28 median **110.3 Hz**
+  vs bridge lines 35–37 median **92.4 Hz** — a clean descent into the
+  documents, no spike at the section turn.
+- Cue energy: see table above (Δ +0.36 dB RMS / +0.66 dB first-5s vs
+  the exact v6 cue set, post-match).
+- Mix: −18.10 LUFS integrated, −1.0 dBTP.
+
+## Thumbnails (gitignored `evidence/prologo-v7/frame-v7-*.png`)
+
+Visually confirmed: `banner-leyenda` (t=5: LA LEYENDA banner + vampiresa
+statement over the portrait still), `vampiresa-clean` (t=52: profile
+silhouette, red drape, moonlit castle at window, no text layer),
+`banner-documentos` (t=316: LOS DOCUMENTOS banner + statement over the
+seal-wax notary still, ticker burst above), `banner-hipotesis` (t=604:
+LA HIPÓTESIS over the witness/empty-chair still), `numbers-takeover`
+(t=655: 51/80/650 bars final states, 650 hatched «de oídas»),
+`question-card` (t=790: «¿Una vampiresa… o no?» + three options over
+the silent castle).
+
+## Evidence and risks
+
+Committed: this README addendum, `segmented-v7.yaml`, `lines-v7.yaml`,
+`v7/{write_script_v7.py, run_voice_v7.sh, gen_cues_v7.py, mix_v7.py,
+gen_images_v7.sh, assemble_images_v7.py, build_composition_v7.py,
+measure_v7.py}`, `v7/composition/{index.html, hyperframes.json,
+package.json, gsap.min.js}`, docs (locutor-norms §9 sync, changelog),
+craft (`craft/scenes.md` sell-first + screenwriter pointer), test lock
+(`tests/test_oficios.py`, contract reason stated). Gitignored:
+`evidence/prologo-v7*` (guion, fragments, narration, cues raw/matched,
+mix stems, stills raw/graded copies, rejected takes, audit,
+measurements, thumbnails, master + upload mp4).
+
+Risks: (1) **Legend bleed** — the prologue now asserts the bath/count
+straight as legend voice; record discipline holds inside
+DOCUMENTOS/HIPÓTESIS (locators + attribution), but a viewer who skips
+the payoff could carry legend as fact — the structural banner framing
+is the operator's call at full size. (2) **Intensity vs intelligibility
+at duck 8** — ASR whole coverage dropped from v6's 0.9771 to 0.9349;
+masking is an ear judgment and several cues open quietly. (3) **α caps
+held** (angry ≤0.40 peak lines 27–28, sad ≤0.30) — F0 spot shows no
+falsetto-class spike, but the ear scores expressiveness. (4) **Delivered
+length** 13.69 min vs 10.75 estimate (pace gap, documented precedent).
+(5) **Style era** — all stills are gothic-ink-wash register; unifying
+under `dark-fantasy-animated` is a regen pass, not done here.
+**Verdict PENDING OPERATOR** (sell-first structure, terror music,
+intense images). If approved, the full chapter gets the same
+restructure as the following task.
