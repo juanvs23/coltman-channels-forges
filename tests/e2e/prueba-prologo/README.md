@@ -1,8 +1,11 @@
 # Prueba-prologo — fresh prologue, script + narration only
 
-**Verdict: PENDING OPERATOR.** No music was generated, no images were made
-and nothing was composed or rendered in this pass; the `music`/`visual`
-fields in `segmented.yaml` are intent for continuity only.
+**Verdict: PENDING OPERATOR.** The script + narration pass (T1–T3) generated
+no music, no images and no render; the `music`/`visual` fields in
+`segmented.yaml` there are intent for continuity only. A follow-up pass added
+four background-music example cues under the opening excerpt for the direction
+choice (see "Music examples (operator choice)" below) — still no full
+composition, no images and no video this pass.
 
 | Artifact | Where |
 |---|---|
@@ -78,3 +81,94 @@ Line ranges from the fragments manifest (fragment durations + the
 - Line 19's era-general attributed claim (`c-disciplina`) is the one
   record line phrased as daily fear inside the house; it is cited, but
   the operator may prefer it softer.
+
+## Music examples (operator choice)
+
+Four fresh ACE-Step 1.5 cues — **90 s each**, instrumental
+(`[Instrumental]` lyrics tag; pt backend + CPU offload, one process
+generating serially — DiT ready on cuda + LLM ready; cues in
+10.7/9.2/9.2/9.2 s; peak VRAM max 5.78 GB, offload held it under the 8 GB
+card; GPU back to the pre-run 424 MiB after the process exited; no
+unrelated process touched). Generator script: `genera_ejemplos.py` (this
+directory); captions + seeds also in `evidence/ejemplos/cues.json`. Raw
+cues kept in `evidence/ejemplos/cues/`.
+
+Cues are rendered at 90 s so a single generation spans the whole excerpt —
+no loop seam (this supersedes an earlier 60 s pass whose `-stream_loop`
+seam at 60 s degraded a third of the excerpt). ACE's duration range is
+10–600 s, so 90 s is the operator-specified ≥90 s with margin.
+
+**Narration excerpt (same for all four):** `evidence/ejemplos/narracion-90s.wav`
+= first **90.000 s** of `evidence/prologo-limpio.wav` (span 0.000–90.000 s,
+`ffmpeg -t 90`; 8,640,078 bytes). Note: line 13 starts at 89.4 s delivered,
+so the excerpt tail carries only its first ~0.6 s — identical across
+examples, so the A/B comparison is unaffected.
+
+**Mixing (identical settings):** each raw cue loudness-matched pre-duck to
+−18 LUFS by constant gain (v4 pattern: measure with `loudnorm`, gain =
+−18 − input_i, passed as `--music-gain-db`), then `tools/music_mix.py
+--duck-db 8 --duck-attack-ms 15 --duck-release-ms 600` (narration reference
+−18.27 LUFS; duck threshold 0.043859 for every example). Because each cue
+is exactly 90 s = the excerpt, `music_mix.py`'s `-stream_loop` takes a
+single pass with **no seam**; final mixes are normalised to ~−18 LUFS
+under a −1 dBTP ceiling.
+
+| Ex. | Direction | Seed / BPM / key | Raw cue: integrated / TP | Gain to −18 | First-5 s RMS raw → after gain | Mix file (90.000 s, stereo 48 kHz) | Mix integrated / TP |
+|---|---|---|---|---|---|---|---|
+| A | Terror high-suspense | 1101 / 80 / D minor | −14.07 LUFS / −1.00 dBTP | −3.93 dB | −17.91 → −21.84 dBFS | `A-terror.wav` (17,280,078 B) | **−18.00 LUFS / −4.08 dBTP** |
+| B | Epic medieval strong | 2202 / 100 / E minor | −13.64 LUFS / −0.61 dBTP | −4.36 dB | −18.49 → −22.85 dBFS | `B-epica-medieval.wav` (17,280,078 B) | **−18.01 LUFS / −3.90 dBTP** |
+| C | Tension ostinato | 3303 / 90 / D minor | −15.98 LUFS / −1.00 dBTP | −2.02 dB | −28.91 → −30.93 dBFS | `C-tension-ostinato.wav` (17,280,078 B) | **−18.01 LUFS / −3.52 dBTP** |
+| D | Dark ambient minimal (control) | 4404 / 60 / C minor | −17.03 LUFS / −0.99 dBTP | −0.97 dB | −50.04 → −51.02 dBFS | `D-ambient-oscuro.wav` (17,280,078 B) | **−17.99 LUFS / −1.85 dBTP** |
+
+Raw cues (90.000 s each, 17,280,078 bytes): `cues/A-terror-raw.wav`,
+`cues/B-epica-medieval-raw.wav`, `cues/C-tension-ostinato-raw.wav`,
+`cues/D-ambient-oscuro-raw.wav`.
+
+Captions (verbatim; also in `cues.json`):
+
+- **A:** "high-suspense horror film underscore, dissonant string glissandi,
+  detuned music-box figure, deep sub-bass pulse, swelling wordless choir
+  shrieks, dark and strong from the first second, instrumental background
+  music, no lyrics, no sung vocals, no melody"
+- **B:** "epic medieval film underscore, frame drums and deep taiko low
+  hits, hurdy-gurdy drone edge, low wordless male choir drone, driving
+  string ostinato, powerful warlike pulse from the first second,
+  instrumental background music, no lyrics, no sung vocals"
+- **C:** "tense ostinato underscore, repeating low-string heartbeat pulse
+  slowly accelerating, sparse piano stabs, rising dissonance, pressure
+  without melody, instrumental background music, no lyrics, no vocals"
+- **D:** "dark ambient underscore, low root drone, sparse detuned piano
+  notes, cold wind texture, quiet menace, minimal instrumental background
+  music, no lyrics, no vocals"
+
+First-5 s RMS read (pre-duck, after the −18 LUFS gain): A attacks hardest
+from second 1 (−21.84 dBFS); B now opens strong (−22.85), matching its
+"strong from second 1" intent (the earlier 60 s B opened quieter, after
+the drums entered); C starts sparse (−30.93) by design; D is near-silent
+at the head (−51.02) — that is the control doing its job, but flag it for
+the ear if the head feels empty under the voice. The music also carries
+`music_mix.py`'s own 0.5 s fade-in and 1.0 s fade-out at the outer ends
+only.
+
+**No loop seam:** every cue is rendered at exactly 90 s = the excerpt
+length, so `tools/music_mix.py`'s `-stream_loop` takes a single pass with
+hard seam never triggered. (An earlier 60 s pass left a seam at 60 s; this
+pass removes it.)
+
+**Intelligibility spot (B):** faster-whisper `small`, `es`, CPU int8 via
+the IndexTTS venv (CUDA unavailable there: `libcublas.so.12` missing —
+device stated honestly as CPU int8), whole 90 s excerpt of
+`B-epica-medieval.wav` at **8 dB duck**, scored against lines 1–12 script
+words (217 words; line 13's first 0.6 s inside the excerpt excluded):
+**207/217 = 95.4%**. The misses are ASR-side artefacts, not masked
+speech — the dates read as digits ("1610", "1604") where the script
+spells them (mil/seiscientos/diez/cuatro), Csejte→«sette»,
+siervos→«ciervos», «Él»→`El`, and «no saldrá»→«nos saldrá». Every line
+1–12 is heard; the exit line 13 begins inside the tail ("Y ella…"). Full
+transcript in `evidence/ejemplos/asr-B.txt`.
+
+**Verdict: PENDING OPERATOR — choose A / B / C / D, or a hybrid direction
+(e.g. A's attack under B's body).** D is the control. All four beds land
+at ~−18 LUFS (D −17.99 at −1.85 dBTP; on this generation D's quieter bed
+no longer trips the −1 dBTP ceiling the way the 60 s pass did). Any full
+composition/video follows only on the direction choice.

@@ -2,7 +2,7 @@
 
 **Feature:** `prologo-clean`
 **Branch:** `feat/prologo-clean` (channel-studio local only)
-**Status:** T1–T3 delivered — prologue script + narration only (no music/images/render); verdict PENDING OPERATOR
+**Status:** T1–T4 delivered — prologue script + narration + music examples (no composition/video); verdict PENDING OPERATOR
 **Route:** delegated direct, FRESH agent (no inherited session context; do not copy-edit any prior test scripts)
 **Delivery strategy:** `ask-on-risk`
 
@@ -53,6 +53,14 @@ lines to reuse.
   pause stats. README in evidence dir: second-by-second anatomy map
   (which line sits in 0–5/5–15/15–30/30–60/exit), verdict PENDING OPERATOR.
   Suite green (no unit changes expected), validate OK, local commits only.
+- [x] **T4 — Music examples (follow-up).** Regenerate 4 ACE cues at 90 s
+  (operator spec ≥90 s; ACE duration range 10–600 s) under the same 90 s
+  narration excerpt (`evidence/ejemplos/`); seamless (cue length =
+  excerpt — one `-stream_loop` pass, no seam). Loudness-match each to
+  −18 LUFS pre-duck, mix via `tools/music_mix.py --duck-db 8
+  --duck-attack-ms 15 --duck-release-ms 600`; per-example integrated/TP +
+  first-5 s RMS + duration; ASR spot on B; README addendum; verdict
+  PENDING OPERATOR (A/B/C/D or hybrid).
 
 ## Verification evidence
 
@@ -80,5 +88,46 @@ lines to reuse.
 
 ## Next step
 
-Operator reviews prologue script+voice (`tests/e2e/prueba-prologo/`,
-verdict PENDING OPERATOR); acts follow only on approval.
+Operator reviews prologue script+voice and the four music-bed directions
+(`tests/e2e/prueba-prologo/`; music examples in `evidence/ejemplos/`,
+verdict PENDING OPERATOR: A/B/C/D or hybrid); acts and any full
+composition follow only on approval.
+
+## Music examples pass (2026-12-16, follow-up)
+
+Operator verdict on T1–T3: narration improved and usable; missing piece
+was background music. This pass delivers music examples only — no
+composition/video.
+
+Regeneration note: a parallel writer had left four cues at 60 s (the
+reference pattern's default), which `tools/music_mix.py` hard-loops
+(`-stream_loop`) so a third of the 90 s excerpt repeated with a seam at
+60 s. ACE's duration range is 10–600 s, so this pass regenerates at the
+operator-specified ≥90 s (= 90 s) — seamless, one pass.
+
+- Excerpt: `evidence/ejemplos/narracion-90s.wav` = prologo-limpio.wav
+  span 0.000–90.000 s (`ffmpeg -t 90`; 8,640,078 B; line 13 starts at
+  89.4 s so its first ~0.6 s is the excerpt tail). Also re-derived
+  byte-exact (90.000 s / 8,640,078 B) here after a cleanup glob caught it.
+- Cues: 4 fresh ACE-Step 1.5 cues, 90 s each, instrumental
+  (`[Instrumental]`; pt backend + offload, serial, seeds A 1101 / B 2202 /
+  C 3303 / D 4404) via `tests/e2e/prueba-prologo/genera_ejemplos.py`
+  (`duration=90`) — gen 10.7/9.2/9.2/9.2 s, peak VRAM 5.78 GB, GPU
+  restored to the pre-run 424 MiB. Captions + seeds in
+  `evidence/ejemplos/cues.json` and the README addendum. Raw cues kept in
+  `evidence/ejemplos/cues/*-raw.wav`.
+- Mixes: cues loudness-matched pre-duck to −18 LUFS (constant gain:
+  A −3.93, B −4.36, C −2.02, D −0.97 dB), then `tools/music_mix.py
+  --duck-db 8 --duck-attack-ms 15 --duck-release-ms 600` under the same
+  90 s excerpt → `evidence/ejemplos/{A-terror,B-epica-medieval,
+  C-tension-ostinato,D-ambient-oscuro}.wav`, all 90.000 s stereo, no
+  seam. Integrated/TP: A −18.00/−4.08, B −18.01/−3.90, C −18.01/−3.52,
+  D −17.99/−1.85.
+- Intelligibility spot (B, 8 dB duck): faster-whisper `small` `es` CPU
+  int8 ASR coverage 207/217 = 95.4% vs lines 1–12 (misses are ASR
+  date-normalisation / proper-name artefacts, not masked words).
+- Full stats table: `tests/e2e/prueba-prologo/README.md` § "Music
+  examples (operator choice)". Verdict PENDING OPERATOR (A/B/C/D or
+  hybrid); acts and any full composition follow only on that choice.
+- Suite: `python3 -m unittest discover -s tests` → Ran 223 tests, OK —
+  unchanged with this pass (no unit changes).
