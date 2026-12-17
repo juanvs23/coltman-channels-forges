@@ -1,6 +1,6 @@
 episode: pasado-oscuro/prueba-prologo
 channel: pasado-oscuro
-note: Plain line index of segmented.yaml for review (same texts, same order). Source of truth for narration is segmented.yaml. 2026-12-16 direct-register rewrite; see the segmented.yaml header and craft/prose.md § Platform-native register § Direct register.
+note: Plain line index of segmented.yaml for review (same texts, same order). Source of truth for narration is segmented.yaml. 2026-12-16 PURE-MYTH rewrite (the myth that shines, lucido) — the legend is the hook; the historical context and the investigation start moved out to Act 1; see the segmented.yaml header and craft/prose.md § Direct register.
 lines:
 - n: 1
   scene: hook
@@ -20,96 +20,82 @@ lines:
   text: 'Detrás de esa puerta, hay una casa entera. Una sola mujer manda en cada cocina y en cada cama.'
   claims: []
 - n: 5
-  scene: context
-  text: 'Es un castillo de frontera. La tierra lleva años en guerra con el Imperio otomano: los turcos empujan desde el sur.'
-  claims:
-  - c-frontera
+  scene: escalation
+  text: 'Y siguen llegando muchachas de los pueblos vecinos: la casa grande promete trabajo y comida.'
+  claims: []
 - n: 6
   scene: context
-  text: 'Los caminos están llenos de soldados, y cada pueblo paga la guerra con hombres y con comida.'
-  claims:
-  - c-frontera
+  text: 'También llegan hijas de familias nobles pobres, para aprender a comportarse como una dama en una casa grande.'
+  claims: []
 - n: 7
   scene: escalation
-  text: 'Y hasta ese año no hay una sola queja: ninguna autoridad la recibe, ni un pedido de ayuda.'
-  claims:
-  - c-queja
+  text: 'Algunas familias esconden a sus hijas: el camino al castillo ya se conoce, y da miedo.'
+  claims: []
 - n: 8
   scene: escalation
-  text: 'Los que servían son siervos: gente atada a la tierra del señor. Y el señor juzga en su propia casa.'
-  claims:
-  - c-siervos
+  text: 'Y aun así hay quien llega: el hambre de sus casas pesa más que el miedo.'
+  claims: []
 - n: 9
-  scene: context
-  text: 'De joven se casa con un soldado famoso. Ese soldado pelea contra los turcos en la frontera, lejos de casa.'
-  claims:
-  - c-matrimonio
-  - c-esposo
+  scene: escalation
+  text: 'Su nombre corre por los caminos. La gente la llama la vampiresa de Csejte, y lo dice en voz baja.'
+  claims: []
 - n: 10
   scene: escalation
-  text: 'Él muere en mil seiscientos cuatro. Ella queda viuda, y queda dueña de todo, sin nadie por encima.'
-  claims:
-  - c-esposo
-  - c-viuda
+  text: 'Y hay un rumor que la sigue. Va con ella a todas partes, a cualquier hora, y nadie lo para.'
+  claims: []
 - n: 11
   scene: escalation
-  text: 'Ella maneja los negocios de la familia. Su hijo aún es un niño: no puede mandar en su lugar.'
-  claims:
-  - c-viuda
+  text: 'De noche baja sola por el pasillo, y las puertas se cierran una tras otra a su paso.'
+  claims: []
 - n: 12
-  scene: context
-  text: 'Al morir, su esposo la deja en manos del palatino. Es el hombre del rey, con poder sobre los nobles.'
-  claims:
-  - c-thurzo-encargo
+  scene: escalation
+  text: 'Y los que sirven dentro viven con miedo. Temen una respuesta violenta: un plato roto, una palabra mal dicha.'
+  claims: []
 - n: 13
   scene: escalation
-  text: 'Y ella lo aprende pronto: en su casa nadie le dice que no. Nadie se lo grita, ni de noche.'
+  text: 'Dicen que se baña en la sangre de las muchachas, para no envejecer. Eso lo cuenta el pueblo.'
   claims: []
 - n: 14
   scene: escalation
-  text: 'Por eso siguen llegando muchachas de los pueblos vecinos: la casa grande promete trabajo y comida.'
-  claims:
-  - c-llegada
+  text: 'Y el pueblo no lo olvida. Cada invierno lo vuelve a contarlo junto al fuego, y tiembla.'
+  claims: []
 - n: 15
-  scene: escalation
-  text: 'También llegan hijas de familias nobles pobres, para aprender a comportarse como una dama en una casa grande.'
-  claims:
-  - c-llegada
+  scene: context
+  text: 'Pero no todo eso es rumor. Debajo hay un silencio hondo, y ese pesa.'
+  claims: []
 - n: 16
   scene: escalation
-  text: 'Algunas familias esconden a sus hijas: el camino al castillo ya se conoce, y da miedo.'
-  claims:
-  - c-escondidas
+  text: 'Fueron buscando pan y techo, y muchas de ellas no volvieron nunca a sus casas.'
+  claims: []
 - n: 17
   scene: escalation
-  text: 'Su nombre corre por los caminos. La gente la llama la vampiresa de Csejte, en voz baja.'
+  text: 'Algunas familias aún esperan a las suyas. Miran el camino cada día, y no llega nadie.'
   claims: []
 - n: 18
   scene: escalation
-  text: 'De noche baja por el pasillo, y las puertas se cierran a su paso.'
+  text: 'El castillo todavía está en pie, firme, como entonces. Ellas ya no volvieron.'
   claims: []
 - n: 19
-  scene: escalation
-  text: 'Y los que sirven dentro viven con miedo. Temen una respuesta violenta: un plato roto, una palabra mal dicha.'
-  claims:
-  - c-disciplina
+  scene: context
+  text: 'Y aun queda una pregunta, y esa no se va de ahí.'
+  claims: []
 - n: 20
-  scene: escalation
-  text: 'Primavera de mil seiscientos diez. El rey ordena investigar el castillo, y los papeles empiezan a viajar.'
-  claims:
-  - c-investigacion
+  scene: hook
+  text: '¿Qué fue esa mujer de verdad? ¿La condesa de Csejte, o la vampiresa?'
+  claims: []
 - n: 21
-  scene: escalation
-  text: 'Dos notarios van de pueblo en pueblo a tomar declaraciones, palabra por palabra.'
-  claims:
-  - c-investigacion
+  scene: hook
+  text: 'Cuenta el pueblo que no era una mujer de este mundo, y eso no lo suelta.'
+  claims: []
 - n: 22
-  scene: escalation
-  text: 'Entre esos papeles hay cartas suyas: las escribió su propia mano, y su voz se puede leer todavía.'
-  claims:
-  - c-cartas
+  scene: hook
+  text: 'Lo que fue, lo fue dentro de ese castillo, y allí se quedó para siempre.'
+  claims: []
 - n: 23
   scene: hook
-  text: '¿Qué escribía en secreto, esa mujer que nunca tuvo que pedir permiso a nadie?'
-  claims:
-  - c-cartas
+  text: 'Las puertas se cerraron entonces, y ya no hubo forma de abrirlas del todo.'
+  claims: []
+- n: 24
+  scene: hook
+  text: 'Y la respuesta sigue ahí dentro, en la oscuridad, esperando que alguien se atreva.'
+  claims: []

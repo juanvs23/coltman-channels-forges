@@ -1,10 +1,15 @@
 # Prueba-prologo — fresh prologue, script + narration only
 
-**Verdict: PENDING OPERATOR.** The 2026-12-16 direct-register rewrite below
-is the current script + narration; the T1–T3 pass it rewrites is kept as the
-record. The script + narration pass (T1–T3) generated
-no music, no images and no render; the `music`/`visual` fields in
-`segmented.yaml` there are intent for continuity only. A follow-up pass added
+**Verdict: PENDING OPERATOR — script v3 (pure myth) complete + validated;
+re-narration BLOCKED on GPU VRAM (see below).** The 2026-12-16 PURE-MYTH
+rewrite is the current script (`segmented.yaml` + `lines.yaml`); the
+direct-register v2 it supersedes is kept as the record (script in git history
+`3b26afe`, audio `evidence/prologo-limpio-v2.wav`). The v3 script generated
+no music, no images and no render — the `music`/`visual` fields in
+`segmented.yaml` are intent for continuity only. The v3 narration
+(`prologo-limpio-v3.wav`) could NOT be produced this pass: the GPU is pinned
+by the session's own model host (see "Pure-myth rewrite" below). An earlier
+pass added
 background-music example cues under the opening excerpt for the direction
 choice (see "Music examples (operator choice)" below) — still no full
 composition, no images and no video this pass. A later follow-up delivered a
@@ -16,16 +21,111 @@ orchestral-tension base (still non-medieval).
 
 | Artifact | Where |
 |---|---|
-| Segmented script (source of truth, v2 direct register) | `segmented.yaml` |
+| Segmented script (source of truth, v3 PURE MYTH) | `segmented.yaml` |
 | Plain line index | `lines.yaml` |
 | T1 brief (size math, locators, ramp — v1 pass) | `brief.md` |
-| Delivered narration v2 (evidence, gitignored) | `evidence/prologo-limpio-v2.wav` |
+| Guion v3 fed to the voice socket (evidence, gitignored) | `evidence/guion-v3.yaml` |
+| v3 narration (BLOCKED — not produced; GPU VRAM) | `evidence/prologo-limpio-v3.wav` (absent) |
+| Delivered narration v2 record (evidence, gitignored) | `evidence/prologo-limpio-v2.wav` |
 | Per-line fragments v2 + manifest (evidence) | `evidence/fragments-v2/` |
 | Guion v2 fed to the voice socket (evidence) | `evidence/guion-v2.yaml` |
 | v1 narration record (kept untouched) | `evidence/prologo-limpio.wav` |
 | v1 fragments + guion (kept untouched) | `evidence/fragments/`, `evidence/guion.yaml` |
 
-## Direct-register rewrite (2026-12-16) — `prologo-limpio-v2.wav`
+## Pure-myth rewrite (2026-12-16) — `segmented.yaml` v3; narration BLOCKED
+
+Operator decision 2026-12-16 (confirmed): the prologue becomes **PURE MYTH,
+the myth that shines (lucido)**. The v2 pass spent its time on historical
+context + the investigation start, which sold the pescado (the real-story
+payoff) and left the myth in only seconds. Wrong. The myth (la vampiresa /
+the legend) is the star and the hook.
+
+**Removed (MOVED to Act 1, re-homed when Act 1 is rewritten — separate task
+after operator approval):** the historical context — war with the Ottomans
+(`c-frontera`), serfs/la tierra (`c-siervos`), her marriage/widowhood
+(`c-matrimonio`, `c-esposo`, `c-viuda`), the palatino/rey's man
+(`c-thurzo-encargo`) — AND the investigation start (`c-queja`,
+`c-investigacion`, `c-cartas`: el rey ordena investigar, los notarios, las
+cartas). Those locators live in git history (`3b26afe`) for Act 1's re-homing.
+
+**Kept / amplified (the legend told dramatically as the hook):** Csejte 1610,
+the young woman who enters and never leaves (line 1, `c-redada` anchor); the
+questions «¿cuántas entraron? ¿cuántas salieron vivas?» (line 2); the house
+one woman commands (line 4); the girls still arriving (lines 5, 6, 8);
+families hiding their daughters (line 7); the name «la vampiresa de Csejte»
+said in a low voice (line 9); the whisper that follows her (line 10); the
+night corridor / doors closing (line 11, 23); the fear of the servants
+(line 12); the blood-bath legend told AS LEGEND — «dicen que…», the scary
+tale, NOT debunked, NOT depicted, verbal only (line 13); the village that
+trembles retelling it (line 14). The sad human cost (lines 16–18) and the
+open-mystery exit (lines 19–24) close it.
+
+**Register:** the DIRECT register of `craft/prose.md` § Platform-native
+register § Direct register — short punchy SVO, staccato, concrete nouns, plain
+signposting, spoken connectors, ≤1 instant metaphor, no
+chiasmus/inversion/aphorism/literary recap — but DIRECT AND DRAMATIC (impact
+stays). The myth is sold STRONG: zero «es un cuento» hedges; the bath is told
+as the legend people tell.
+
+**Structure/rules kept unchanged:** hook capture in the first ~15 s (image +
+fact line 1 `c-redada`, question lock line 2 by ~12 s); open-loop ending on
+an unresolved button (now the myth's mystery — «¿la condesa de Csejte, o la
+vampiresa?», the answer waiting inside, lines 20–24), NOT on the
+investigation; emotion ramp max Δ 0.24 ≤ 0.25, angry max 0.38 ≤ 0.4, sad max
+0.24 ≤ 0.3, axis switches only through the neutral bridges at lines 15 and
+19; `music {type, mood}` (`suspense-dark`/`tension`) + `visual {shot,
+banner?, ticker?}` intents per line (era-1610, policy-safe — the blood line's
+visual is a candle/shadow, never the act); no digits in narration text (dates
+spelled «mil seiscientos diez» or on banner/ticker). Locators: legend /
+atmosphere lines carry `claims: []`; only the anchor fact (Csejte, 1610) keeps
+`c-redada`; no record claims invented.
+
+**Measurements (v3 script):**
+
+- Lines **24** (target ~20–24), narration words **379**. Estimate (segmenter
+  formula at articulation 152): 379/152×60 = 149.6 s speech + 18.4 s pauses =
+  **168.0 s (2.80 min)** — inside the 2.7–3.2 min window.
+- Hook capture holds: line 1 (image + fact) ≈ 7.1 s + 0.6 s pause, line 2
+  (question lock) ≈ 3.9 s — both questions delivered by the ~11.6 s mark,
+  inside the 15 s capture window.
+- Ramp validation (scripted): max |Δintensity| = **0.24** (≤ 0.25); angry max
+  **0.38** (≤ 0.4); sad max **0.24** (≤ 0.3); axis switches only through the
+  neutral bridges at lines 15 and 19. Violations: **[]**.
+- `narration_lint`: **0 violations** (ceiling 0, breath 0, hook 0, repetition
+  0). `guion.py` (`pasado-oscuro`): exit **0**, `storyteller-grave` on all 24
+  lines, emotion forwarded on the 20 directed lines (`evidence/guion-v3.yaml`).
+- `python3 -m unittest discover -s tests`: **224 pass**.
+- Forbidden-context grep over the narration/visual text (guerra, siervo,
+  notario, palatino, rey, otomano, turco, matrimonio, viuda, esposo, carta,
+  investig, nadasdy, thurzó, báthory, hijo): **0 hits**. No digits in any
+  narration text.
+
+**Re-narration BLOCKED — GPU VRAM (not produced this pass).** The cycle is
+`up`/`warm`/`render --fragments --trim`/`join`/`down` with the wired IndexTTS
+(`VOICEFORGE_ADAPTER=indextts VOICEFORGE_SPEECH_ENGINE=indextts`). Before
+`up`, the GPU held only **670–722 MiB free** of 8188 MiB: the session's OWN
+model host occupies it — `strata-host` (pid 436306, ~5.5 GB,
+`strata_control.runtime --host launch-qwen4-balanced-128k`) + `strata-vision`
+(pid 436286, ~1.15 GB). That is this assistant's qwen4 inference host; it is
+persistent and may NOT be killed (task rule: never kill; killing it would end
+the runtime). IndexTTS-2.5 needs ≈5–6 GB (doctor advisory floor ≥6 GB; v2 used
+~5.26 GB). Polled the GPU for the full ≤15 min window (60 s cadence, early
+exit at ≥2.5 G free): free stayed **670–722 MiB throughout** — stable, not a
+transient spike. `prologo-limpio-v3.wav` therefore does NOT exist; no
+fragments, no ASR, no hash this pass. **Resume:** re-run the render cycle once
+the GPU frees (≥~6 G free) — the script and `evidence/guion-v3.yaml` are ready.
+
+**Records kept untouched:** v1 `evidence/prologo-limpio.wav` and v2
+`evidence/prologo-limpio-v2.wav` (and their fragments/guions) are untouched.
+
+**Notes for the chapter cascade (AFTER operator approval of this prologue):**
+
+- The dropped context (war, serfs, marriage/widowhood, palatino, the
+  investigation start) is re-homed when Act 1 is rewritten — separate task.
+- The acts 1–3 + epilogue rewrite and the chapter cascade are NOT part of this
+  pass; they follow operator approval of this prologue.
+
+## Direct-register rewrite (2026-12-16) — `prologo-limpio-v2.wav` (superseded by the pure-myth v3 above; kept as record)
 
 Operator verdict 2026-12-16: the prose was too "culta" (literary) for
 YouTube narration; reference = Guerra Brutal channel (real YouTube

@@ -2,17 +2,43 @@
 # for this pass; record locators recovered from the deleted full-chapter
 # source_index (git history) and cited per line. Legend lines carry no claim.
 #
-# 2026-12-16 — DIRECT-REGISTER REWRITE (operator verdict: the previous prose
-# was too "culta" for YouTube narration; reference: Guerra Brutal channel,
-# real YouTube historical narration). The register is codified in
-# craft/prose.md § Platform-native register § Direct register. Kept from the
-# previous pass: beats, scenes, claims and source_index, emotion ramp,
-# music/visual intents, pauses, hook structure (image+fact, question lock,
-# promise, local payoff, unresolved exit button), myth sold straight with no
-# per-line hedges, no digits in narration. Changed: sentence construction —
-# short subject-verb-complement, staccato emphasis, chronological telling,
-# concrete nouns, plain signposting, spoken connectors, at most one instant
-# metaphor, no chiasmus/inversion/aphorism/literary recap.
+# 2026-12-16 — PURE-MYTH REWRITE (operator decision, confirmed: the myth that
+# shines, lucido). The previous pass (direct register, v2) spent its time on
+# historical context + the investigation start, which sold the pescado (the
+# real-story payoff) and left the myth in only seconds. Wrong. The myth (la
+# vampiresa / the legend) is the star and the hook. This pass drops the
+# historical context (war with the Ottomans, serfs/la tierra, her
+# marriage/widowhood, the palatino/rey's man) AND the investigation start (el
+# rey ordena investigar, los notarios, las cartas) — those MOVE to Act 1 and
+# will be re-homed when Act 1 is rewritten (separate task, after the operator
+# approves this prologue). What stays is the legend told dramatically as the
+# hook: Csejte 1610, the young woman who enters and never leaves, the
+# questions, the house one woman commands, the girls still arriving, families
+# hiding their daughters, the name «la vampiresa de Csejte» in a low voice,
+# the night corridor, the servants' fear, the blood-bath legend told AS LEGEND
+# («dicen que…», the scary tale, NOT debunked, NOT depicted), the whisper that
+# follows her. It ends on the myth's open mystery, NOT on the investigation;
+# the truth/records/payoff is earned in the later acts. The myth is sold
+# STRONG: zero «es un cuento» hedges.
+#
+# Register: the DIRECT register codified in craft/prose.md § Platform-native
+# register § Direct register (2026-12-16) — short punchy SVO, staccato,
+# concrete nouns, plain signposting, spoken connectors, <=1 instant metaphor,
+# no chiasmus/inversion/aphorism/literary recap — but DIRECT AND DRAMATIC
+# (impact stays; only the ornament goes). Kept structure/rules unchanged: hook
+# capture in the first ~15 s (image+fact line 1, question lock by ~15 s),
+# open-loop ending on an unresolved button, emotion ramp max delta 0.25 with
+# angry <= 0.4 / sad <= 0.3 and axis switches through neutral/low bridges,
+# music {type, mood} + visual {shot, banner?, ticker?} intents per line, no
+# digits in narration text (dates spelled or on banner/ticker).
+#
+# Locators: legend/atmosphere lines carry claims: [] (they are the legend, not
+# record claims). Only the genuine anchor fact — Csejte, 1610 — keeps a
+# source_index claim (c-redada, line 1). No record claims are invented. The
+# locators for the dropped context (c-frontera, c-queja, c-siervos,
+# c-matrimonio, c-esposo, c-viuda, c-thurzo-encargo, c-disciplina, c-llegada,
+# c-escondidas, c-investigacion, c-cartas) live in git history (commit
+# 3b26afe) for Act 1's re-homing.
 episode: pasado-oscuro/prueba-prologo
 lines:
 - scene: hook
@@ -47,7 +73,7 @@ lines:
   voice: narration
   speaker: null
   pause_after_ms: 800
-  emotion: {emotion: angry, intensity: 0.12}
+  emotion: {emotion: angry, intensity: 0.1}
   music: {type: suspense-dark, mood: 'el pueblo en voz baja'}
   visual:
     shot: 'Plaza del pueblo al anochecer, gente hablando en voz baja junto a una pared'
@@ -59,160 +85,35 @@ lines:
   voice: narration
   speaker: null
   pause_after_ms: 800
-  emotion: {emotion: angry, intensity: 0.22}
+  emotion: {emotion: angry, intensity: 0.2}
   music: {type: suspense-dark, mood: 'una sola dueña de la casa'}
   visual:
     shot: 'Interior oscuro del castillo, cocina y pasillos obedeciendo en silencio'
   claims: []
   gap: null
   cta: null
-- scene: context
-  text: 'Es un castillo de frontera. La tierra lleva años en guerra con el Imperio otomano: los turcos empujan desde el sur.'
+- scene: escalation
+  text: 'Y siguen llegando muchachas de los pueblos vecinos: la casa grande promete trabajo y comida.'
   voice: narration
   speaker: null
   pause_after_ms: 800
   emotion: {emotion: angry, intensity: 0.3}
-  music: {type: tension, mood: 'la frontera en guerra'}
-  visual:
-    shot: 'Castillo de frontera sobre una colina, soldados en el camino, humo de cocina abajo'
-    banner: {title: 'Una frontera en guerra', date: '1593–1606', key_point: 'castillos armados contra el Imperio otomano'}
-    ticker:
-    - {date: '1593–1606', text: 'guerra larga en la frontera'}
-  claims: [c-frontera]
-  gap: null
-  cta: null
-- scene: context
-  text: 'Los caminos están llenos de soldados, y cada pueblo paga la guerra con hombres y con comida.'
-  voice: narration
-  speaker: null
-  pause_after_ms: 800
-  emotion: {emotion: angry, intensity: 0.35}
-  music: {type: tension, mood: 'caminos llenos de soldados'}
-  visual:
-    shot: 'Camino de tierra con soldados y carros de comida, un pueblo pagando al paso'
-    ticker:
-    - {date: '1593–1606', text: 'pueblos pagan la guerra con hombres y comida'}
-  claims: [c-frontera]
-  gap: null
-  cta: null
-- scene: escalation
-  text: 'Y hasta ese año no hay una sola queja: ninguna autoridad la recibe, ni un pedido de ayuda.'
-  voice: narration
-  speaker: null
-  pause_after_ms: 1000
-  emotion: {emotion: angry, intensity: 0.25}
-  music: {type: suspense-dark, mood: 'el papel que nunca llegó'}
-  visual:
-    shot: 'Mesa vacía en una casa de pueblo, ninguna carta sobre la madera'
-    banner: {title: 'Sin queja previa', date: '1610', key_point: 'ninguna queja consta antes de ese año'}
-    ticker:
-    - {date: '1610', text: 'sin queja previa ante la autoridad'}
-  claims: [c-queja]
-  gap: null
-  cta: null
-- scene: escalation
-  text: 'Los que servían son siervos: gente atada a la tierra del señor. Y el señor juzga en su propia casa.'
-  voice: narration
-  speaker: null
-  pause_after_ms: 800
-  emotion: {emotion: angry, intensity: 0.15}
-  music: {type: tension, mood: 'la casa como tribunal'}
-  visual:
-    shot: 'Sirvientes en un patio interior, el señor mirando desde un corredor alto'
-  claims: [c-siervos]
-  gap: null
-  cta: null
-- scene: context
-  text: 'De joven se casa con un soldado famoso. Ese soldado pelea contra los turcos en la frontera, lejos de casa.'
-  voice: narration
-  speaker: null
-  pause_after_ms: 800
-  emotion: null
-  music: {type: suspense-dark, mood: 'la joven y el soldado'}
-  visual:
-    shot: 'Joven noble con un soldado de la frontera saliendo de una iglesia de pueblo'
-    banner: {title: 'El matrimonio', date: '1575', key_point: 'se casa con Ferenc Nadasdy, soldado de la frontera'}
-    ticker:
-    - {date: '1575', text: 'matrimonio con Ferenc Nadasdy'}
-  claims: [c-matrimonio, c-esposo]
-  gap: null
-  cta: null
-- scene: escalation
-  text: 'Él muere en mil seiscientos cuatro. Ella queda viuda, y queda dueña de todo, sin nadie por encima.'
-  voice: narration
-  speaker: null
-  pause_after_ms: 900
-  emotion: {emotion: sad, intensity: 0.1}
-  music: {type: suspense-dark, mood: 'la viuda al mando'}
-  visual:
-    shot: 'Castillo de luto sobrio, viuda joven de pie ante la puerta principal'
-    banner: {title: 'La viuda', date: '1604', key_point: 'Ferenc Nadasdy muere y ella queda al mando'}
-    ticker:
-    - {date: '1604', text: 'muere Ferenc Nadasdy'}
-  claims: [c-esposo, c-viuda]
-  gap: null
-  cta: null
-- scene: escalation
-  text: 'Ella maneja los negocios de la familia. Su hijo aún es un niño: no puede mandar en su lugar.'
-  voice: narration
-  speaker: null
-  pause_after_ms: 700
-  emotion: {emotion: sad, intensity: 0.2}
-  music: {type: tension, mood: 'cuentas y mando en sus manos'}
-  visual:
-    shot: 'Viuda revisando cuentas en una mesa larga, un niño lejos, en el patio'
-  claims: [c-viuda]
-  gap: null
-  cta: null
-- scene: context
-  text: 'Al morir, su esposo la deja en manos del palatino. Es el hombre del rey, con poder sobre los nobles.'
-  voice: narration
-  speaker: null
-  pause_after_ms: 900
-  emotion: {emotion: sad, intensity: 0.28}
-  music: {type: suspense-dark, mood: 'el encargo sellado'}
-  visual:
-    shot: 'Escritura sobre una mesa oscura, sello lacrado, mano de un noble entregándola'
-    banner: {title: 'El encargo', date: '1604', key_point: 'Thurzó recibe a la viuda y a los herederos'}
-    ticker:
-    - {date: '1604', text: 'encargo a György Thurzó'}
-  claims: [c-thurzo-encargo]
-  gap: null
-  cta: null
-- scene: escalation
-  text: 'Y ella lo aprende pronto: en su casa nadie le dice que no. Nadie se lo grita, ni de noche.'
-  voice: narration
-  speaker: null
-  pause_after_ms: 600
-  emotion: {emotion: sad, intensity: 0.18}
-  music: {type: tension, mood: 'nadie decía que no'}
-  visual:
-    shot: 'Criados apartándose en silencio en un corredor, la condesa avanza sin mirar a nadie'
-  claims: []
-  gap: null
-  cta: null
-- scene: escalation
-  text: 'Por eso siguen llegando muchachas de los pueblos vecinos: la casa grande promete trabajo y comida.'
-  voice: narration
-  speaker: null
-  pause_after_ms: 700
-  emotion: {emotion: sad, intensity: 0.08}
   music: {type: tension, mood: 'muchachas en el camino'}
   visual:
     shot: 'Muchachas de pueblo con fardos pequeños entrando por la puerta de servicio'
-  claims: [c-llegada]
+  claims: []
   gap: null
   cta: null
-- scene: escalation
+- scene: context
   text: 'También llegan hijas de familias nobles pobres, para aprender a comportarse como una dama en una casa grande.'
   voice: narration
   speaker: null
   pause_after_ms: 700
-  emotion: null
+  emotion: {emotion: angry, intensity: 0.24}
   music: {type: suspense-dark, mood: 'hijas enviadas a aprender'}
   visual:
     shot: 'Jóvenes nobles pobres llegando en un carruaje sencillo a la entrada del castillo'
-  claims: [c-llegada]
+  claims: []
   gap: null
   cta: null
 - scene: escalation
@@ -220,31 +121,56 @@ lines:
   voice: narration
   speaker: null
   pause_after_ms: 800
-  emotion: {emotion: angry, intensity: 0.12}
+  emotion: {emotion: angry, intensity: 0.16}
   music: {type: suspense-dark, mood: 'familias que escondían a sus hijas'}
   visual:
     shot: 'Familia campesina escondiendo a una hija tras una cortina, camino al castillo al fondo'
-  claims: [c-escondidas]
-  gap: null
-  cta: null
-- scene: escalation
-  text: 'Su nombre corre por los caminos. La gente la llama la vampiresa de Csejte, en voz baja.'
-  voice: narration
-  speaker: null
-  pause_after_ms: 800
-  emotion: {emotion: angry, intensity: 0.22}
-  music: {type: suspense-dark, mood: 'el nombre en los caminos'}
-  visual:
-    shot: 'Grupo de campesinos en un camino, nombres susurrados de boca en boca'
   claims: []
   gap: null
   cta: null
 - scene: escalation
-  text: 'De noche baja por el pasillo, y las puertas se cierran a su paso.'
+  text: 'Y aun así hay quien llega: el hambre de sus casas pesa más que el miedo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'el hambre que manda'}
+  visual:
+    shot: 'Casa campesina vacía de comida, una muchacha que mira la puerta y sale'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Su nombre corre por los caminos. La gente la llama la vampiresa de Csejte, y lo dice en voz baja.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: suspense-dark, mood: 'el nombre en los caminos'}
+  visual:
+    shot: 'Grupo de campesinos en un camino, nombres susurrados de boca en boca'
+    banner: {title: 'La vampiresa de Csejte', date: '1610', key_point: 'el nombre que corre por los caminos'}
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y hay un rumor que la sigue. Va con ella a todas partes, a cualquier hora, y nadie lo para.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: suspense-dark, mood: 'el rumor que no se para'}
+  visual:
+    shot: 'Sombra de una mujer cruzando un muro a la luz de una vela'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'De noche baja sola por el pasillo, y las puertas se cierran una tras otra a su paso.'
   voice: narration
   speaker: null
   pause_after_ms: 600
-  emotion: {emotion: angry, intensity: 0.32}
+  emotion: {emotion: angry, intensity: 0.3}
   music: {type: suspense-dark, mood: 'el pasillo de noche'}
   visual:
     shot: 'Corredor de noche iluminado por velas, puertas cerrándose una tras otra'
@@ -260,74 +186,152 @@ lines:
   music: {type: tension, mood: 'miedo en la cocina'}
   visual:
     shot: 'Cocina del castillo en silencio, sirvientes trabajando con la mirada baja'
-  claims: [c-disciplina]
+  claims: []
   gap: null
   cta: null
 - scene: escalation
-  text: 'Primavera de mil seiscientos diez. El rey ordena investigar el castillo, y los papeles empiezan a viajar.'
+  text: 'Dicen que se baña en la sangre de las muchachas, para no envejecer. Eso lo cuenta el pueblo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'lo que se cuenta de noche'}
+  visual:
+    shot: 'Vela encendida en una habitación oscura, una sombra grande en la pared'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y el pueblo no lo olvida. Cada invierno lo vuelve a contarlo junto al fuego, y tiembla.'
   voice: narration
   speaker: null
   pause_after_ms: 900
-  emotion: {emotion: angry, intensity: 0.3}
-  music: {type: tension, mood: 'la orden llega al castillo'}
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'el pueblo que tiembla'}
   visual:
-    shot: 'Mesa de gobierno con un sello real, un mensajero saliendo al amanecer'
-    banner: {title: 'La orden de investigar', date: '1610', key_point: 'el rey ordena investigar el castillo en primavera'}
-    ticker:
-    - {date: '1610', text: 'primavera de 1610: orden de investigar'}
-  claims: [c-investigacion]
+    shot: 'Vecinos alrededor de un fuego, acercándose, mitad de la cara en la luz'
+  claims: []
   gap: null
   cta: null
-- scene: escalation
-  text: 'Dos notarios van de pueblo en pueblo a tomar declaraciones, palabra por palabra.'
-  voice: narration
-  speaker: null
-  pause_after_ms: 800
-  emotion: {emotion: angry, intensity: 0.2}
-  music: {type: suspense-dark, mood: 'tinta fría, hoja abierta'}
-  visual:
-    shot: 'Notarios escribiendo en una casa de pueblo, vecinos esperando junto a la puerta'
-    banner: {title: 'Los notarios', date: '1610', key_point: 'Mozes Czirdky y Andras Keresztury recogen declaraciones'}
-    ticker:
-    - {date: '1610', text: 'notarios en los pueblos'}
-  claims: [c-investigacion]
-  gap: null
-  cta: null
-- scene: escalation
-  text: 'Entre esos papeles hay cartas suyas: las escribió su propia mano, y su voz se puede leer todavía.'
-  voice: narration
-  speaker: null
-  pause_after_ms: 800
-  emotion: {emotion: angry, intensity: 0.12}
-  music: {type: suspense-dark, mood: 'la voz en el papel'}
-  visual:
-    shot: 'Cartas antiguas atadas con hilo sobre una mesa de madera oscura'
-  claims: [c-cartas]
-  gap: null
-  cta: null
-- scene: hook
-  text: '¿Qué escribía en secreto, esa mujer que nunca tuvo que pedir permiso a nadie?'
+- scene: context
+  text: 'Pero no todo eso es rumor. Debajo hay un silencio hondo, y ese pesa.'
   voice: narration
   speaker: null
   pause_after_ms: 600
-  emotion: {emotion: angry, intensity: 0.22}
-  music: {type: tension, mood: 'la carta sin abrir'}
+  emotion: null
+  music: {type: suspense-dark, mood: 'el silencio que pesa'}
   visual:
-    shot: 'Una carta cerrada sobre la mesa, bajo la luz baja de una vela'
-  claims: [c-cartas]
+    shot: 'Salón vacío del castillo, polvo flotando en la luz de una vela'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Fueron buscando pan y techo, y muchas de ellas no volvieron nunca a sus casas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.12}
+  music: {type: suspense-dark, mood: 'las que no volvieron'}
+  visual:
+    shot: 'Camino vacío subiendo al castillo al amanecer, sin nadie'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Algunas familias aún esperan a las suyas. Miran el camino cada día, y no llega nadie.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.22}
+  music: {type: suspense-dark, mood: 'lo que esperan'}
+  visual:
+    shot: 'Familia desde la puerta de su casa, mirando el camino hacia el castillo'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'El castillo todavía está en pie, firme, como entonces. Ellas ya no volvieron.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.24}
+  music: {type: suspense-dark, mood: 'el castillo en pie'}
+  visual:
+    shot: 'Castillo sobre la colina con luz fría, las ventanas oscuras'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Y aun queda una pregunta, y esa no se va de ahí.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: null
+  music: {type: suspense-dark, mood: 'la pregunta que se queda'}
+  visual:
+    shot: 'Puerta grande del castillo cerrada, sin luz por ninguna parte'
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: '¿Qué fue esa mujer de verdad? ¿La condesa de Csejte, o la vampiresa?'
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: {emotion: angry, intensity: 0.12}
+  music: {type: tension, mood: 'la condesa o la vampiresa'}
+  visual:
+    shot: 'Silueta de una mujer junto a un ventana, sin distinguir el rostro'
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: 'Cuenta el pueblo que no era una mujer de este mundo, y eso no lo suelta.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: tension, mood: 'lo que no suelta'}
+  visual:
+    shot: 'Vecinos de noche, uno señalando hacia el castillo en la distancia'
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: 'Lo que fue, lo fue dentro de ese castillo, y allí se quedó para siempre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: suspense-dark, mood: 'lo que se quedó dentro'}
+  visual:
+    shot: 'Pasillo interior del castillo, una puerta cerrada al final'
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: 'Las puertas se cerraron entonces, y ya no hubo forma de abrirlas del todo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: suspense-dark, mood: 'las puertas cerradas'}
+  visual:
+    shot: 'Puertas de madera cerrándose, una tras otra, en la penumbra'
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: 'Y la respuesta sigue ahí dentro, en la oscuridad, esperando que alguien se atreva.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'la respuesta que espera'}
+  visual:
+    shot: 'Castillo bajo el cielo de noche, la puerta grande cerrada, fundido'
+  claims: []
   gap: null
   cta: null
 source_index:
   c-redada: 'DOCUMENTADO - raid on Csejte 29 Dec 1610, house arrest (Bledsaw thesis; EBSCO research starter). Used here only as place/date anchor for the opening image, not as a narrated outcome.'
-  c-frontera: 'DOCUMENTADO - Ottoman border wars and frontier castles; Long War 1593-1606 (Academia Hungarica medieval Hungary chapters; Monok 2005 on Ferenc Nadasdy captain-general of Transdanubia 1598-1604).'
-  c-queja: 'DESCONOCIDO - no complaint filed with any authority before 1610 is recorded (cap2 brief lock; scholarly absence noted by Kardoss, via Bledsaw ISU thesis 2024).'
-  c-siervos: 'DOCUMENTADO - serfs bound to the lord, judged in the manorial court, lord owed defence (Slavic Review 34.2, 1975, on Tripartitum perpetual serfdom; Academia medieval Hungary).'
-  c-matrimonio: 'DOCUMENTADO - married Ferenc Nadasdy in 1575 (Monok 2005; Deutsche Biographie ADB article on Franz II Nadasdy).'
-  c-esposo: 'DOCUMENTADO - Ferenc Nadasdy soldier in the Turkish wars; died 4 January 1604 (Monok 2005; ADB article).'
-  c-viuda: 'DOCUMENTADO/ATRIBUIDO - son Paul a minor, widow managed the family business; sons education passed to a tutor (Monok 2005; Bledsaw thesis citing Fugedi CEU 1998).'
-  c-thurzo-encargo: 'DOCUMENTADO - on his death Ferenc entrusted widow and heirs to Gyorgy Thurzo (Bledsaw thesis, persons appendix; Monok 2005).'
-  c-disciplina: 'ATRIBUIDO (era-general) - servants routinely beaten, a serf life counted little against a noble word (National Geographic Historia ES podcast transcript, Feb 2026).'
-  c-llegada: 'ATRIBUIDO (testimony summaries) - peasant girls lured by work offers; lesser-noble daughters sent to learn courtly manners (Bartosiewicz 2018 summarising trial testimonies).'
-  c-escondidas: 'ATRIBUIDO - local families hid daughters from her service (Thorne, Countess Dracula 1997, via National Geographic 2022).'
-  c-investigacion: 'DOCUMENTADO - spring 1610 Matthias ordered Thurzo investigation; notaries Mozes Czirdky and Andras Keresztury (Bartosiewicz 2018; Bledsaw thesis timeline).'
-  c-cartas: 'DOCUMENTADO - her private letters survive and were translated (Craft, The Private Letters of Countess Erzsebet Bathory, 2011).'
