@@ -1,0 +1,109 @@
+episode: pasado-oscuro/prueba-prologo-tema-c-palatino
+channel: pasado-oscuro
+note: Plain line index of segmented.yaml for review (same texts, same order). Source of truth is segmented.yaml.
+lines:
+- n: 1
+  scene: hook
+  text: En mil seiscientos diez, una orden sale de la corte. Nadie avisa a la dueña de esa casa.
+  claims:
+  - c-investigacion
+- n: 2
+  scene: hook
+  text: '¿Quién manda ahí adentro: ella, tras sus muros, o el hombre del rey, afuera?'
+  claims: []
+- n: 3
+  scene: hook
+  text: Adentro nadie le dice que no a la señora. Afuera, un solo nombre ya se mueve, sin ruido.
+  claims: []
+- n: 4
+  scene: context
+  text: El palatino, el hombre más alto junto al rey, es Gyorgy Thurzó. Su nombre ya se escucha, en voz baja.
+  claims:
+  - c-thurzo-encargo
+  - c-investigacion
+- n: 5
+  scene: context
+  text: Ferenc murió en mil seiscientos cuatro. Al morir, dejó a su viuda y a sus herederos al cuidado de Thurzó.
+  claims:
+  - c-esposo
+  - c-thurzo-encargo
+- n: 6
+  scene: escalation
+  text: Y hasta ese año, no consta una queja contra la casa ante ninguna autoridad. El silencio es el primer papel de este caso.
+  claims:
+  - c-queja
+- n: 7
+  scene: context
+  text: Ella se casó con Ferenc Nádasdy, en mil quinientos setenta y cinco. Él mandaba en la frontera.
+  claims:
+  - c-matrimonio
+  - c-esposo
+- n: 8
+  scene: escalation
+  text: Viuda, con un hijo menor, ella manejó la casa y los negocios. Adentro, su palabra cerró la discusión y el reparto.
+  claims:
+  - c-viuda
+- n: 9
+  scene: context
+  text: Durante años, ninguna puerta frenó a esa casa. La orden de afuera todavía no había llegado.
+  claims: []
+- n: 10
+  scene: escalation
+  text: Quien servía ahí no tenía a dónde ir con una queja. Su casa era el trabajo, la comida y el techo.
+  claims:
+  - c-siervos
+- n: 11
+  scene: escalation
+  text: Y el tribunal de esa casa juzgaba a la misma casa. Para una muchacha, pedir justicia afuera sonaba imposible.
+  claims:
+  - c-siervos
+- n: 12
+  scene: escalation
+  text: 'Esas muchachas merecen respeto en una sola línea: llegaron a trabajar, y su palabra valía poco junto a la de su señora.'
+  claims:
+  - c-llegada
+- n: 13
+  scene: context
+  text: Algunas llegaron engañadas con ofertas de trabajo. Otras vinieron de familias nobles pobres, a aprender modales de corte.
+  claims:
+  - c-llegada
+- n: 14
+  scene: context
+  text: Algunas familias ya escondían a sus hijas de esa casa. El rumor ya caminaba, aunque ningún papel lo hubiera firmado todavía.
+  claims:
+  - c-escondidas
+- n: 15
+  scene: context
+  text: Y en la primavera de mil seiscientos diez, el rey Matías ordenó investigar. La orden tenía un nombre, y ese nombre era Thurzó.
+  claims:
+  - c-investigacion
+- n: 16
+  scene: escalation
+  text: Dos notarios recorren los pueblos, tomando declaraciones palabra por palabra, puerta por puerta.
+  claims:
+  - c-investigacion
+- n: 17
+  scene: escalation
+  text: Adentro, la condesa seguía recibiendo visitas, obediencia y silencio. Afuera, cada declaración cerraba el círculo sobre su nombre.
+  claims: []
+- n: 18
+  scene: escalation
+  text: 'El poder que nadie discutía adentro empezó a tener un techo afuera: un hombre, una orden, un plazo.'
+  claims: []
+- n: 19
+  scene: escalation
+  text: Ya no bastaba ser la señora de Csejte. Había otra palabra, más alta, que podía llegar a su puerta.
+  claims: []
+- n: 20
+  scene: context
+  text: La palabra de afuera todavía no cruzó el umbral. La puerta de Csejte todavía sigue cerrada, con su señora adentro.
+  claims: []
+- n: 21
+  scene: escalation
+  text: Y quedan sus cartas privadas, guardadas y traducidas. Esas páginas hablan de otra mujer, lejos del rumor.
+  claims:
+  - c-cartas
+- n: 22
+  scene: hook
+  text: '¿Quién tendrá la última palabra cuando el hombre del rey llegue a su puerta: la señora de Csejte, o el palatino?'
+  claims: []

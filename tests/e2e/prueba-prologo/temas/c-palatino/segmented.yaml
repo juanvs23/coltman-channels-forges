@@ -1,0 +1,429 @@
+# Fresh prologue variant c-palatino for pasado-oscuro. Prose written from zero for this pass; record locators reused from git history 09ca857 source_index only. Legend lines carry claims: []. No core payoff.
+episode: pasado-oscuro/prueba-prologo-tema-c-palatino
+lines:
+- scene: hook
+  text: En mil seiscientos diez, una orden sale de la corte. Nadie avisa a la dueña de esa casa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: null
+  music:
+    type: tension
+    mood: la orden sale de la corte
+  visual:
+    shot: Mesa de corte con un sello y una hoja, una mano retirando la carta
+    banner:
+      title: La orden de la corte
+      date: '1610'
+      key_point: 'primavera de 1610: el rey ordena investigar'
+    ticker:
+    - date: '1610'
+      text: orden de investigar en la corte
+  claims:
+  - c-investigacion
+  gap: null
+  cta: null
+- scene: hook
+  text: '¿Quién manda ahí adentro: ella, tras sus muros, o el hombre del rey, afuera?'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: ella o el hombre del rey
+  visual:
+    shot: Muro alto del castillo visto desde afuera, sin nadie en la puerta
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: Adentro nadie le dice que no a la señora. Afuera, un solo nombre ya se mueve, sin ruido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.1
+  music:
+    type: tension
+    mood: nadie le dice que no
+  visual:
+    shot: Salón del castillo en silencio, una señora sentada y sirvientes esperando de pie
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: El palatino, el hombre más alto junto al rey, es Gyorgy Thurzó. Su nombre ya se escucha, en voz baja.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.18
+  music:
+    type: tension
+    mood: el palatino se mueve
+  visual:
+    shot: Sombra de un hombre alto junto a una mesa de mapas, nombre en una hoja
+    banner:
+      title: Gyorgy Thurzó, palatino
+      date: '1610'
+      key_point: el hombre del rey encargado de mirar la casa
+    ticker:
+    - date: '1610'
+      text: Thurzó recibe la orden
+  claims:
+  - c-thurzo-encargo
+  - c-investigacion
+  gap: null
+  cta: null
+- scene: context
+  text: Ferenc murió en mil seiscientos cuatro. Al morir, dejó a su viuda y a sus herederos al cuidado de Thurzó.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.26
+  music:
+    type: suspense-dark
+    mood: la deuda de 1604
+  visual:
+    shot: Escritura sobre una mesa oscura, una viuda y dos niños a lo lejos
+    banner:
+      title: El cuidado de Thurzó
+      date: '1604'
+      key_point: viuda y herederos confiados a Gyorgy Thurzó
+  claims:
+  - c-esposo
+  - c-thurzo-encargo
+  gap: null
+  cta: null
+- scene: escalation
+  text: Y hasta ese año, no consta una queja contra la casa ante ninguna autoridad. El silencio es el primer papel de este caso.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.32
+  music:
+    type: suspense-dark
+    mood: el silencio como papel
+  visual:
+    shot: Puerta de una oficina vacía en el pueblo, sin ninguna fila esperando
+    banner:
+      title: Sin queja registrada
+      date: '1610'
+      key_point: no consta queja ante ninguna autoridad antes de 1610
+    ticker:
+    - date: '1610'
+      text: sin queja registrada antes de ese año
+  claims:
+  - c-queja
+  gap: null
+  cta: null
+- scene: context
+  text: Ella se casó con Ferenc Nádasdy, en mil quinientos setenta y cinco. Él mandaba en la frontera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: angry
+    intensity: 0.24
+  music:
+    type: tension
+    mood: el origen del mando
+  visual:
+    shot: Retrato de un señor soldado junto a un mapa de frontera
+    banner:
+      title: Ferenc Nádasdy
+      date: '1575'
+      key_point: matrimonio en 1575
+  claims:
+  - c-matrimonio
+  - c-esposo
+  gap: null
+  cta: null
+- scene: escalation
+  text: Viuda, con un hijo menor, ella manejó la casa y los negocios. Adentro, su palabra cerró la discusión y el reparto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.16
+  music:
+    type: suspense-dark
+    mood: viuda al mando
+  visual:
+    shot: Mesa de trabajo de una viuda con papeles de familia, sirvientes esperando
+  claims:
+  - c-viuda
+  gap: null
+  cta: null
+- scene: context
+  text: Durante años, ninguna puerta frenó a esa casa. La orden de afuera todavía no había llegado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.08
+  music:
+    type: suspense-dark
+    mood: sin freno adentro
+  visual:
+    shot: Puerta grande del castillo abierta de día, camino vacío hacia el pueblo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Quien servía ahí no tenía a dónde ir con una queja. Su casa era el trabajo, la comida y el techo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: sin a dónde ir
+  visual:
+    shot: Sirvienta sentada junto a un fardo en la cocina, mirando la puerta cerrada
+  claims:
+  - c-siervos
+  gap: null
+  cta: null
+- scene: escalation
+  text: Y el tribunal de esa casa juzgaba a la misma casa. Para una muchacha, pedir justicia afuera sonaba imposible.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music:
+    type: suspense-dark
+    mood: la casa se juzga sola
+  visual:
+    shot: Mesa alta de un tribunal de casa, una muchacha esperando abajo
+  claims:
+  - c-siervos
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Esas muchachas merecen respeto en una sola línea: llegaron a trabajar, y su palabra valía poco junto a la de su señora.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: respeto por las muchachas
+  visual:
+    shot: Muchachas jóvenes junto a una mesa de servicio, con la mirada baja
+  claims:
+  - c-llegada
+  gap: null
+  cta: null
+- scene: context
+  text: Algunas llegaron engañadas con ofertas de trabajo. Otras vinieron de familias nobles pobres, a aprender modales de corte.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.26
+  music:
+    type: suspense-dark
+    mood: llegaron con ofertas
+  visual:
+    shot: Muchachas llegando en un carruaje sencillo y a pie, con fardos pequeños
+  claims:
+  - c-llegada
+  gap: null
+  cta: null
+- scene: context
+  text: Algunas familias ya escondían a sus hijas de esa casa. El rumor ya caminaba, aunque ningún papel lo hubiera firmado todavía.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music:
+    type: suspense-dark
+    mood: el rumor caminaba
+  visual:
+    shot: Familia campesina cerrando una cortina, camino al castillo al fondo
+  claims:
+  - c-escondidas
+  gap: null
+  cta: null
+- scene: context
+  text: Y en la primavera de mil seiscientos diez, el rey Matías ordenó investigar. La orden tenía un nombre, y ese nombre era Thurzó.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: tension
+    mood: la orden del rey
+  visual:
+    shot: Sello real sobre una hoja, un hombre alto recibe la orden en la corte
+    banner:
+      title: La orden de Matías
+      date: '1610'
+      key_point: 'primavera de 1610: investigar a la casa'
+    ticker:
+    - date: '1610'
+      text: el rey ordena investigar en primavera
+  claims:
+  - c-investigacion
+  gap: null
+  cta: null
+- scene: escalation
+  text: Dos notarios recorren los pueblos, tomando declaraciones palabra por palabra, puerta por puerta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.12
+  music:
+    type: tension
+    mood: notarios en los pueblos
+  visual:
+    shot: Notarios en una mesa de pueblo, gente en fila junto a la puerta
+    banner:
+      title: Los notarios
+      date: '1610'
+      key_point: Mozes Czirdky y Andras Keresztury toman declaraciones
+    ticker:
+    - date: '1610'
+      text: declaraciones pueblo por pueblo
+  claims:
+  - c-investigacion
+  gap: null
+  cta: null
+- scene: escalation
+  text: Adentro, la condesa seguía recibiendo visitas, obediencia y silencio. Afuera, cada declaración cerraba el círculo sobre su nombre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  music:
+    type: suspense-dark
+    mood: el círculo se cierra
+  visual:
+    shot: Salón del castillo con visitas bajando la vista, pueblo a lo lejos
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'El poder que nadie discutía adentro empezó a tener un techo afuera: un hombre, una orden, un plazo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.28
+  music:
+    type: tension
+    mood: un techo sobre su poder
+  visual:
+    shot: Muro del castillo bajo un cielo oscuro, un jinete lejano en el camino
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Ya no bastaba ser la señora de Csejte. Había otra palabra, más alta, que podía llegar a su puerta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.36
+  music:
+    type: tension
+    mood: otra palabra más alta
+  visual:
+    shot: Puerta del castillo vista desde el camino, un jinete acercándose a lo lejos
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: La palabra de afuera todavía no cruzó el umbral. La puerta de Csejte todavía sigue cerrada, con su señora adentro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: la puerta sigue cerrada
+  visual:
+    shot: Puerta cerrada del castillo, sin luz por ninguna parte
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Y quedan sus cartas privadas, guardadas y traducidas. Esas páginas hablan de otra mujer, lejos del rumor.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  music:
+    type: suspense-dark
+    mood: las cartas privadas
+  visual:
+    shot: Cartas atadas sobre una mesa, una vela baja y polvo en la luz
+    banner:
+      title: Las cartas privadas
+      date: '1611'
+      key_point: cartas conservadas y traducidas
+    ticker:
+    - date: '1611'
+      text: cartas privadas conservadas
+  claims:
+  - c-cartas
+  gap: null
+  cta: null
+- scene: hook
+  text: '¿Quién tendrá la última palabra cuando el hombre del rey llegue a su puerta: la señora de Csejte, o el palatino?'
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: angry
+    intensity: 0.28
+  music:
+    type: tension
+    mood: la última palabra
+  visual:
+    shot: Silueta de una mujer junto a una ventana, camino vacío hacia la corte
+    banner:
+      title: La última palabra
+      date: '1610'
+      key_point: ella adentro, el palatino afuera
+  claims: []
+  gap: null
+  cta: null
+source_index:
+  c-cartas: DOCUMENTADO - her private letters survive and were translated (Craft, The Private Letters of Countess Erzsebet Bathory, 2011).
+  c-escondidas: ATRIBUIDO - local families hid daughters from her service (Thorne, Countess Dracula 1997, via National Geographic 2022).
+  c-esposo: DOCUMENTADO - Ferenc Nadasdy soldier in the Turkish wars; died 4 January 1604 (Monok 2005; ADB article).
+  c-investigacion: DOCUMENTADO - spring 1610 Matthias ordered Thurzo investigation; notaries Mozes Czirdky and Andras Keresztury (Bartosiewicz 2018; Bledsaw thesis timeline).
+  c-llegada: ATRIBUIDO (testimony summaries) - peasant girls lured by work offers; lesser-noble daughters sent to learn courtly manners (Bartosiewicz 2018 summarising trial testimonies).
+  c-matrimonio: DOCUMENTADO - married Ferenc Nadasdy in 1575 (Monok 2005; Deutsche Biographie ADB article on Franz II Nadasdy).
+  c-queja: DESCONOCIDO - no complaint filed with any authority before 1610 is recorded (cap2 brief lock; scholarly absence noted by Kardoss, via Bledsaw ISU thesis 2024).
+  c-siervos: DOCUMENTADO - serfs bound to the lord, judged in the manorial court, lord owed defence (Slavic Review 34.2, 1975, on Tripartitum perpetual serfdom; Academia medieval Hungary).
+  c-thurzo-encargo: DOCUMENTADO - on his death Ferenc entrusted widow and heirs to Gyorgy Thurzo (Bledsaw thesis, persons appendix; Monok 2005).
+  c-viuda: DOCUMENTADO/ATRIBUIDO - son Paul a minor, widow managed the family business; sons education passed to a tutor (Monok 2005; Bledsaw thesis citing Fugedi CEU 1998).

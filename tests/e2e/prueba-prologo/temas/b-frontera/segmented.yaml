@@ -1,0 +1,386 @@
+# Fresh prologue variant b-frontera for pasado-oscuro. Prose written from zero for this pass; record locators reused from git history 09ca857 source_index only. Legend lines carry claims: []. No core payoff.
+episode: pasado-oscuro/prueba-prologo-tema-b-frontera
+lines:
+- scene: hook
+  text: Csejte se alza en una frontera en guerra. Sus caminos, en mil seiscientos diez, ya conocen soldados.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: null
+  music:
+    type: tension
+    mood: frontera en guerra
+  visual:
+    shot: Castillo de frontera sobre una colina, caminos de barro con soldados a lo lejos
+    banner:
+      title: Una frontera en guerra
+      date: 1593–1606
+      key_point: guerra larga contra los otomanos en los caminos
+    ticker:
+    - date: 1593–1606
+      text: guerra larga en la frontera
+    - date: '1610'
+      text: Csejte, invierno de 1610
+  claims:
+  - c-frontera
+  - c-redada
+  gap: null
+  cta: null
+- scene: hook
+  text: ¿Quién manda ahí, con la guerra fuera? ¿Y quién la frena, si nadie entra?
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: quién la frena
+  visual:
+    shot: Puerta del castillo vista desde el camino, soldados pasando al fondo
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: La promesa está en esa puerta. Adentro manda una mujer. Fuera pasa la guerra, sin pausa. Y nadie mira bien lo que ocurre entre ambos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.1
+  music:
+    type: tension
+    mood: adentro y afuera
+  visual:
+    shot: Muro del castillo, una puerta cerrada y un camino con soldados
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Los castillos de esta frontera no son solo casas grandes. Son puestos de armas, con cocina, establos y gente armada adentro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.18
+  music:
+    type: tension
+    mood: castillo y puesto de armas
+  visual:
+    shot: Castillo de frontera al amanecer, pueblo abajo y humo de cocina
+    banner:
+      title: Castillos de frontera
+      date: 1593–1606
+      key_point: puestos militares, no solo casas grandes
+  claims:
+  - c-frontera
+  gap: null
+  cta: null
+- scene: context
+  text: La guerra, de mil quinientos noventa y tres a mil seiscientos seis, llenó los caminos de soldados, miedo y hambre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.26
+  music:
+    type: tension
+    mood: la guerra larga
+  visual:
+    shot: Soldados marchando por un camino de barro junto al castillo
+    banner:
+      title: La guerra larga
+      date: 1593–1606
+      key_point: soldados, miedo y hambre en los caminos
+    ticker:
+    - date: 1593–1606
+      text: soldados y miedo en los caminos
+  claims:
+  - c-frontera
+  gap: null
+  cta: null
+- scene: escalation
+  text: Los siervos, campesinos atados a la tierra del señor, no pueden irse cuando quieren, aunque tengan miedo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.32
+  music:
+    type: suspense-dark
+    mood: atados a la tierra
+  visual:
+    shot: Campesinos ligados a la tierra junto a las casas del pueblo
+    banner:
+      title: Atados a la tierra
+      date: '1514'
+      key_point: los siervos quedan ligados al señor
+  claims:
+  - c-siervos
+  gap: null
+  cta: null
+- scene: escalation
+  text: Si hay una queja, la oye el tribunal de la misma casa. La casa juzga su propia puerta, con su propia gente adentro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.24
+  music:
+    type: suspense-dark
+    mood: la casa se juzga sola
+  visual:
+    shot: Sala del tribunal de la casa, mesa alta y gente esperando abajo
+  claims:
+  - c-siervos
+  gap: null
+  cta: null
+- scene: context
+  text: Ella se casó con Ferenc Nádasdy, en mil quinientos setenta y cinco. Él era un soldado, de esa misma guerra.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: angry
+    intensity: 0.16
+  music:
+    type: tension
+    mood: el matrimonio y la guerra
+  visual:
+    shot: Retrato oscuro de un señor soldado junto a una ventana del castillo
+    banner:
+      title: Ferenc Nádasdy
+      date: '1575'
+      key_point: matrimonio en 1575; soldado en las guerras turcas
+  claims:
+  - c-matrimonio
+  - c-esposo
+  gap: null
+  cta: null
+- scene: context
+  text: Ferenc murió el cuatro de enero de mil seiscientos cuatro. Desde ese día, la casa quedó sin su señor soldado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.08
+  music:
+    type: suspense-dark
+    mood: la casa sin señor
+  visual:
+    shot: Puerta principal del castillo con una bandera baja, sin soldados en el patio
+    banner:
+      title: Muerte de Ferenc
+      date: '1604'
+      key_point: cuatro de enero de 1604
+  claims:
+  - c-esposo
+  gap: null
+  cta: null
+- scene: context
+  text: Sin un señor en la casa, la protección quedó en su mano. Ella empezó a manejar los negocios de la familia, sola.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: sola al mando
+  visual:
+    shot: Mesa de trabajo de una viuda con papeles, una silla vacía al lado
+  claims:
+  - c-viuda
+  gap: null
+  cta: null
+- scene: escalation
+  text: Su hijo Pablo era menor de edad, con tutores para su educación. El mando diario, en cambio, quedó en manos de ella.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music:
+    type: suspense-dark
+    mood: un hijo menor
+  visual:
+    shot: Un niño noble con un tutor en una sala fría del castillo
+  claims:
+  - c-viuda
+  gap: null
+  cta: null
+- scene: escalation
+  text: Para quien servía, esa orden pesaba el doble. Su palabra valía poco junto a la de un noble, y casi nada junto a la de su señora.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: palabra que vale poco
+  visual:
+    shot: Sirvienta con la mirada baja junto a la mesa de la señora
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Merecen respeto quienes trabajaban ahí, en una sola frase: sostenían la casa cada día, con comida, agua y silencio.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.26
+  music:
+    type: suspense-dark
+    mood: respeto por quien trabaja
+  visual:
+    shot: Cocina del castillo antes del amanecer, fuego encendido y manos trabajando
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Cada mañana alguien encendía el fuego antes del amanecer. Alguien traía el agua, amasaba el pan y preparaba la ropa del día.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music:
+    type: suspense-dark
+    mood: el trabajo antes del amanecer
+  visual:
+    shot: Cocina de madrugada, pan sobre la mesa y agua junto al fuego
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Y mientras tanto, afuera, los caminos seguían llenos de soldados, robos y cargas. La guerra no pedía permiso para pasar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: tension
+    mood: la guerra en el camino
+  visual:
+    shot: Camino de frontera con soldados y carros de carga pasando junto al pueblo
+  claims:
+  - c-frontera
+  gap: null
+  cta: null
+- scene: escalation
+  text: Las muchachas seguían llegando a esa casa, de pueblo en pueblo. Buscaban pan, techo y trabajo seguro, como siempre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.12
+  music:
+    type: suspense-dark
+    mood: muchachas en la frontera
+  visual:
+    shot: Muchachas con fardos pequeños entrando por la puerta de servicio
+  claims:
+  - c-llegada
+  gap: null
+  cta: null
+- scene: escalation
+  text: Algunas familias ya escondían a sus hijas de ese servicio. Conocían el camino, conocían la casa y temían por las suyas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  music:
+    type: suspense-dark
+    mood: familias que esconden
+  visual:
+    shot: Familia campesina cerrando su puerta al ver pasar el carruaje de la casa
+  claims:
+  - c-escondidas
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Adentro, el miedo tenía otra forma, más callada: bajar la vista, hablar poco y no quedarse sola en el pasillo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.28
+  music:
+    type: tension
+    mood: miedo en el pasillo
+  visual:
+    shot: Pasillo oscuro del castillo, una sirvienta pegada a la pared al pasar una sombra
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Fuera mandaba la guerra. Adentro mandaba una sola palabra. Entre esas dos presiones, la casa se volvió una trampa para quien vivía ahí.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.36
+  music:
+    type: tension
+    mood: la casa como trampa
+  visual:
+    shot: Castillo cerrado entre dos caminos de soldados, puertas y ventanas oscuras
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: La fortaleza que debía proteger a los de adentro empezó a cerrarlos. Cada puerta que defendía, también encerraba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: defender y encerrar
+  visual:
+    shot: Puerta de piedra cerrándose desde adentro, pueblo abajo en la distancia
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: Cuando la guerra afuera dejó de proteger la casa, ¿qué quedó adentro, con ella, detrás de esa puerta?
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.36
+  music:
+    type: suspense-dark
+    mood: qué quedó adentro
+  visual:
+    shot: Interior del castillo a oscuras, una puerta cerrada al fondo del pasillo
+  claims: []
+  gap: null
+  cta: null
+source_index:
+  c-escondidas: ATRIBUIDO - local families hid daughters from her service (Thorne, Countess Dracula 1997, via National Geographic 2022).
+  c-esposo: DOCUMENTADO - Ferenc Nadasdy soldier in the Turkish wars; died 4 January 1604 (Monok 2005; ADB article).
+  c-frontera: DOCUMENTADO - Ottoman border wars and frontier castles; Long War 1593-1606 (Academia Hungarica medieval Hungary chapters; Monok 2005 on Ferenc Nadasdy captain-general of Transdanubia 1598-1604).
+  c-llegada: ATRIBUIDO (testimony summaries) - peasant girls lured by work offers; lesser-noble daughters sent to learn courtly manners (Bartosiewicz 2018 summarising trial testimonies).
+  c-matrimonio: DOCUMENTADO - married Ferenc Nadasdy in 1575 (Monok 2005; Deutsche Biographie ADB article on Franz II Nadasdy).
+  c-redada: DOCUMENTADO - raid on Csejte 29 Dec 1610, house arrest (Bledsaw thesis; EBSCO research starter).
+  c-siervos: DOCUMENTADO - serfs bound to the lord, judged in the manorial court, lord owed defence (Slavic Review 34.2, 1975, on Tripartitum perpetual serfdom; Academia medieval Hungary).
+  c-viuda: DOCUMENTADO/ATRIBUIDO - son Paul a minor, widow managed the family business; sons education passed to a tutor (Monok 2005; Bledsaw thesis citing Fugedi CEU 1998).

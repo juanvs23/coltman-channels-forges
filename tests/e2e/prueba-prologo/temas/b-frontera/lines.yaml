@@ -1,0 +1,102 @@
+episode: pasado-oscuro/prueba-prologo-tema-b-frontera
+channel: pasado-oscuro
+note: Plain line index of segmented.yaml for review (same texts, same order). Source of truth is segmented.yaml.
+lines:
+- n: 1
+  scene: hook
+  text: Csejte se alza en una frontera en guerra. Sus caminos, en mil seiscientos diez, ya conocen soldados.
+  claims:
+  - c-frontera
+  - c-redada
+- n: 2
+  scene: hook
+  text: ¿Quién manda ahí, con la guerra fuera? ¿Y quién la frena, si nadie entra?
+  claims: []
+- n: 3
+  scene: hook
+  text: La promesa está en esa puerta. Adentro manda una mujer. Fuera pasa la guerra, sin pausa. Y nadie mira bien lo que ocurre entre ambos.
+  claims: []
+- n: 4
+  scene: context
+  text: Los castillos de esta frontera no son solo casas grandes. Son puestos de armas, con cocina, establos y gente armada adentro.
+  claims:
+  - c-frontera
+- n: 5
+  scene: context
+  text: La guerra, de mil quinientos noventa y tres a mil seiscientos seis, llenó los caminos de soldados, miedo y hambre.
+  claims:
+  - c-frontera
+- n: 6
+  scene: escalation
+  text: Los siervos, campesinos atados a la tierra del señor, no pueden irse cuando quieren, aunque tengan miedo.
+  claims:
+  - c-siervos
+- n: 7
+  scene: escalation
+  text: Si hay una queja, la oye el tribunal de la misma casa. La casa juzga su propia puerta, con su propia gente adentro.
+  claims:
+  - c-siervos
+- n: 8
+  scene: context
+  text: Ella se casó con Ferenc Nádasdy, en mil quinientos setenta y cinco. Él era un soldado, de esa misma guerra.
+  claims:
+  - c-matrimonio
+  - c-esposo
+- n: 9
+  scene: context
+  text: Ferenc murió el cuatro de enero de mil seiscientos cuatro. Desde ese día, la casa quedó sin su señor soldado.
+  claims:
+  - c-esposo
+- n: 10
+  scene: context
+  text: Sin un señor en la casa, la protección quedó en su mano. Ella empezó a manejar los negocios de la familia, sola.
+  claims:
+  - c-viuda
+- n: 11
+  scene: escalation
+  text: Su hijo Pablo era menor de edad, con tutores para su educación. El mando diario, en cambio, quedó en manos de ella.
+  claims:
+  - c-viuda
+- n: 12
+  scene: escalation
+  text: Para quien servía, esa orden pesaba el doble. Su palabra valía poco junto a la de un noble, y casi nada junto a la de su señora.
+  claims: []
+- n: 13
+  scene: escalation
+  text: 'Merecen respeto quienes trabajaban ahí, en una sola frase: sostenían la casa cada día, con comida, agua y silencio.'
+  claims: []
+- n: 14
+  scene: context
+  text: Cada mañana alguien encendía el fuego antes del amanecer. Alguien traía el agua, amasaba el pan y preparaba la ropa del día.
+  claims: []
+- n: 15
+  scene: context
+  text: Y mientras tanto, afuera, los caminos seguían llenos de soldados, robos y cargas. La guerra no pedía permiso para pasar.
+  claims:
+  - c-frontera
+- n: 16
+  scene: escalation
+  text: Las muchachas seguían llegando a esa casa, de pueblo en pueblo. Buscaban pan, techo y trabajo seguro, como siempre.
+  claims:
+  - c-llegada
+- n: 17
+  scene: escalation
+  text: Algunas familias ya escondían a sus hijas de ese servicio. Conocían el camino, conocían la casa y temían por las suyas.
+  claims:
+  - c-escondidas
+- n: 18
+  scene: escalation
+  text: 'Adentro, el miedo tenía otra forma, más callada: bajar la vista, hablar poco y no quedarse sola en el pasillo.'
+  claims: []
+- n: 19
+  scene: escalation
+  text: Fuera mandaba la guerra. Adentro mandaba una sola palabra. Entre esas dos presiones, la casa se volvió una trampa para quien vivía ahí.
+  claims: []
+- n: 20
+  scene: escalation
+  text: La fortaleza que debía proteger a los de adentro empezó a cerrarlos. Cada puerta que defendía, también encerraba.
+  claims: []
+- n: 21
+  scene: hook
+  text: Cuando la guerra afuera dejó de proteger la casa, ¿qué quedó adentro, con ella, detrás de esa puerta?
+  claims: []

@@ -1,0 +1,386 @@
+# Fresh prologue variant a-vampiresa for pasado-oscuro. Prose written from zero for this pass; record locators reused from git history 09ca857 source_index only. Legend lines carry claims: []. No core payoff.
+episode: pasado-oscuro/prueba-prologo-tema-a-vampiresa
+lines:
+- scene: hook
+  text: Csejte entra en el año mil seiscientos diez. Una cámara queda cerrada, con una vela encendida. Una muchacha no vuelve a bajar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: noche en Csejte
+  visual:
+    shot: Castillo de Csejte de noche, puerta grande, una joven entra con la cabeza baja
+    banner:
+      title: La noche de Csejte
+      date: '1610'
+      key_point: cámara cerrada en el año de la redada
+    ticker:
+    - date: '1610'
+      text: Csejte, invierno de 1610
+  claims:
+  - c-redada
+  gap: null
+  cta: null
+- scene: hook
+  text: ¿Cuántas muchachas entraron por la puerta grande? ¿Cuántas salieron caminando, con vida, al amanecer?
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: la pregunta sin respuesta
+  visual:
+    shot: Puerta cerrada del castillo vista desde el pueblo, camino vacío al amanecer
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: El pueblo se hace esas preguntas en voz baja. Nadie las escribe, nadie las grita, nadie las firma.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.1
+  music:
+    type: suspense-dark
+    mood: preguntas en voz baja
+  visual:
+    shot: Plaza del pueblo al anochecer, gente hablando junto a una pared
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: Porque en esa casa manda una sola mujer, y su orden llega a cada cuarto y a cada cocina.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.18
+  music:
+    type: tension
+    mood: una sola dueña de la casa
+  visual:
+    shot: Interior oscuro del castillo, cocina y pasillos obedeciendo en silencio
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Ella es bella, se viste con ropa fina y recibe a quien llega con una sonrisa corta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.26
+  music:
+    type: suspense-dark
+    mood: la condesa que recibe
+  visual:
+    shot: Condesa junto a una ventana alta, mirando a una visita en la entrada
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Cuando ella mira a una muchacha nueva, la muchacha baja los ojos. Entiende rápido, o se va rápido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.34
+  music:
+    type: tension
+    mood: mirada que ordena
+  visual:
+    shot: Muchacha nueva bajando los ojos ante la condesa en un pasillo
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Y las muchachas siguen llegando, de pueblo en pueblo, con un fardo pequeño y una promesa de trabajo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: angry
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: muchachas en el camino
+  visual:
+    shot: Muchachas de pueblo con fardos pequeños entrando por la puerta de servicio
+  claims:
+  - c-llegada
+  gap: null
+  cta: null
+- scene: context
+  text: También llegan hijas de familias nobles pobres. Buscan aprender modales y ropa fina, en una casa grande.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.22
+  music:
+    type: suspense-dark
+    mood: hijas enviadas a aprender
+  visual:
+    shot: Jóvenes nobles pobres llegando en un carruaje sencillo a la entrada del castillo
+  claims:
+  - c-llegada
+  gap: null
+  cta: null
+- scene: escalation
+  text: Algunas madres esconden a sus hijas cuando ven pasar el carruaje. Cierran la puerta y esperan, en silencio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: suspense-dark
+    mood: madres que esconden
+  visual:
+    shot: Familia campesina escondiendo a una hija tras una cortina, camino al castillo al fondo
+  claims:
+  - c-escondidas
+  gap: null
+  cta: null
+- scene: escalation
+  text: Y aun así llegan otras, con paso rápido. La necesidad de su casa pesa más, y el miedo queda para el camino.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.36
+  music:
+    type: tension
+    mood: el hambre y el miedo
+  visual:
+    shot: Muchacha con un fardo mirando la puerta de su casa antes de salir
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: En los caminos ya le dicen la vampiresa de Csejte. Lo dicen bajito, mirando al suelo, sin repetirlo dos veces.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.38
+  music:
+    type: suspense-dark
+    mood: el nombre en los caminos
+  visual:
+    shot: Campesinos en un camino, nombres susurrados de boca en boca
+    banner:
+      title: La vampiresa de Csejte
+      date: '1610'
+      key_point: el nombre que corre por los caminos
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Adentro, quien sirve aprende a no quedarse quieto en el pasillo. Aprende a bajar la vista y a hablar poco.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: angry
+    intensity: 0.4
+  music:
+    type: tension
+    mood: miedo en la cocina
+  visual:
+    shot: Cocina del castillo en silencio, sirvientes trabajando con la mirada baja
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: De noche, baja sola por el pasillo largo, con una vela. Las puertas quedan cerradas a su paso.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.32
+  music:
+    type: suspense-dark
+    mood: el pasillo de noche
+  visual:
+    shot: Corredor de noche iluminado por velas, puertas cerrándose una tras otra
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: La gente cuenta que mira a las muchachas nuevas con gusto, como quien mira algo suyo, algo que ya ganó.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.24
+  music:
+    type: suspense-dark
+    mood: mirada de la condesa
+  visual:
+    shot: Sombra de una mujer junto a una puerta, una joven espera en la penumbra
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Pero no todo es un rumor de camino. Abajo hay un silencio, y ese silencio pesa en las casas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: el silencio que pesa
+  visual:
+    shot: Salón vacío del castillo, polvo flotando en la luz de una vela
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Cada muchacha llegó buscando pan, una cama limpia y un techo seguro. Llegó a trabajar, no a perderse.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music:
+    type: suspense-dark
+    mood: las que llegaron a trabajar
+  visual:
+    shot: Camino vacío subiendo al castillo al amanecer, sin nadie
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Cuando una hija no vuelve, su familia no arma un escándalo en la plaza. Espera en la puerta, día tras día.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: la espera de las familias
+  visual:
+    shot: Familia desde la puerta de su casa, mirando el camino hacia el castillo
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Respeto para esas familias, en una sola frase: esperaron con dignidad, sin que nadie escuchara su espera.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.26
+  music:
+    type: suspense-dark
+    mood: respeto por la espera
+  visual:
+    shot: Patio de una casa campesina al atardecer, una madre junto a la puerta
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Y cada invierno, el pueblo lo cuenta junto al fuego, despacio, con miedo y respeto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music:
+    type: tension
+    mood: el relato junto al fuego
+  visual:
+    shot: Vecinos alrededor de un fuego, acercándose, mitad de la cara en la luz
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: Hay una historia que se repite en cada casa, de boca en boca, sin que nadie la pare.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: la historia que vuelve
+  visual:
+    shot: Interior de una casa de pueblo, gente escuchando junto a una mesa
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Dicen que ella se baña en sangre para seguir joven. Lo cuentan en voz baja, como un secreto terrible.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.12
+  music:
+    type: tension
+    mood: lo que se cuenta de noche
+  visual:
+    shot: Vela encendida en una habitación oscura, una sombra grande en la pared
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: Y el relato crece, en la plaza, en el camino y detrás de cada puerta cerrada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.24
+  music:
+    type: tension
+    mood: el relato que crece
+  visual:
+    shot: Plaza del pueblo de noche, grupos hablando en voz baja junto a las casas
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: ¿Qué pasaba en esa cámara cerrada, cuando la vela se apagaba y la puerta quedaba sola? La historia abre ahí.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: angry
+    intensity: 0.32
+  music:
+    type: suspense-dark
+    mood: la cámara cerrada
+  visual:
+    shot: Puerta grande del castillo cerrada, la vela se apaga, fundido a negro
+    banner:
+      title: La cámara cerrada
+      date: '1610'
+      key_point: la pregunta que abre la historia
+  claims: []
+  gap: null
+  cta: null
+source_index:
+  c-escondidas: ATRIBUIDO - local families hid daughters from her service (Thorne, Countess Dracula 1997, via National Geographic 2022).
+  c-llegada: ATRIBUIDO (testimony summaries) - peasant girls lured by work offers; lesser-noble daughters sent to learn courtly manners (Bartosiewicz 2018 summarising trial testimonies).
+  c-redada: DOCUMENTADO - raid on Csejte 29 Dec 1610, house arrest (Bledsaw thesis; EBSCO research starter).

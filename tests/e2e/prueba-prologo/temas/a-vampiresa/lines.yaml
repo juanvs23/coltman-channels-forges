@@ -1,0 +1,100 @@
+episode: pasado-oscuro/prueba-prologo-tema-a-vampiresa
+channel: pasado-oscuro
+note: Plain line index of segmented.yaml for review (same texts, same order). Source of truth is segmented.yaml.
+lines:
+- n: 1
+  scene: hook
+  text: Csejte entra en el año mil seiscientos diez. Una cámara queda cerrada, con una vela encendida. Una muchacha no vuelve a bajar.
+  claims:
+  - c-redada
+- n: 2
+  scene: hook
+  text: ¿Cuántas muchachas entraron por la puerta grande? ¿Cuántas salieron caminando, con vida, al amanecer?
+  claims: []
+- n: 3
+  scene: hook
+  text: El pueblo se hace esas preguntas en voz baja. Nadie las escribe, nadie las grita, nadie las firma.
+  claims: []
+- n: 4
+  scene: hook
+  text: Porque en esa casa manda una sola mujer, y su orden llega a cada cuarto y a cada cocina.
+  claims: []
+- n: 5
+  scene: context
+  text: Ella es bella, se viste con ropa fina y recibe a quien llega con una sonrisa corta.
+  claims: []
+- n: 6
+  scene: escalation
+  text: Cuando ella mira a una muchacha nueva, la muchacha baja los ojos. Entiende rápido, o se va rápido.
+  claims: []
+- n: 7
+  scene: context
+  text: Y las muchachas siguen llegando, de pueblo en pueblo, con un fardo pequeño y una promesa de trabajo.
+  claims:
+  - c-llegada
+- n: 8
+  scene: context
+  text: También llegan hijas de familias nobles pobres. Buscan aprender modales y ropa fina, en una casa grande.
+  claims:
+  - c-llegada
+- n: 9
+  scene: escalation
+  text: Algunas madres esconden a sus hijas cuando ven pasar el carruaje. Cierran la puerta y esperan, en silencio.
+  claims:
+  - c-escondidas
+- n: 10
+  scene: escalation
+  text: Y aun así llegan otras, con paso rápido. La necesidad de su casa pesa más, y el miedo queda para el camino.
+  claims: []
+- n: 11
+  scene: escalation
+  text: En los caminos ya le dicen la vampiresa de Csejte. Lo dicen bajito, mirando al suelo, sin repetirlo dos veces.
+  claims: []
+- n: 12
+  scene: escalation
+  text: Adentro, quien sirve aprende a no quedarse quieto en el pasillo. Aprende a bajar la vista y a hablar poco.
+  claims: []
+- n: 13
+  scene: escalation
+  text: De noche, baja sola por el pasillo largo, con una vela. Las puertas quedan cerradas a su paso.
+  claims: []
+- n: 14
+  scene: escalation
+  text: La gente cuenta que mira a las muchachas nuevas con gusto, como quien mira algo suyo, algo que ya ganó.
+  claims: []
+- n: 15
+  scene: context
+  text: Pero no todo es un rumor de camino. Abajo hay un silencio, y ese silencio pesa en las casas.
+  claims: []
+- n: 16
+  scene: escalation
+  text: Cada muchacha llegó buscando pan, una cama limpia y un techo seguro. Llegó a trabajar, no a perderse.
+  claims: []
+- n: 17
+  scene: escalation
+  text: Cuando una hija no vuelve, su familia no arma un escándalo en la plaza. Espera en la puerta, día tras día.
+  claims: []
+- n: 18
+  scene: escalation
+  text: 'Respeto para esas familias, en una sola frase: esperaron con dignidad, sin que nadie escuchara su espera.'
+  claims: []
+- n: 19
+  scene: context
+  text: Y cada invierno, el pueblo lo cuenta junto al fuego, despacio, con miedo y respeto.
+  claims: []
+- n: 20
+  scene: context
+  text: Hay una historia que se repite en cada casa, de boca en boca, sin que nadie la pare.
+  claims: []
+- n: 21
+  scene: escalation
+  text: Dicen que ella se baña en sangre para seguir joven. Lo cuentan en voz baja, como un secreto terrible.
+  claims: []
+- n: 22
+  scene: escalation
+  text: Y el relato crece, en la plaza, en el camino y detrás de cada puerta cerrada.
+  claims: []
+- n: 23
+  scene: hook
+  text: ¿Qué pasaba en esa cámara cerrada, cuando la vela se apagaba y la puerta quedaba sola? La historia abre ahí.
+  claims: []
