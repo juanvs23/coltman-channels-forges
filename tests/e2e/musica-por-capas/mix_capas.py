@@ -40,6 +40,11 @@ ATTACK_MS = "15"       # profile audio.ducking.attack
 RELEASE_MS = "600"     # profile audio.ducking.release
 RATIO = "5.0"          # profile audio.ducking.ratio (tool default is 10; the
                        # channel declares 5 — pass it, the tool accepts it)
+GAIN_DB = "-4.44"      # profile audio.music.music_gain_db — operator rule
+                       # 2026-12-17: the bed is 40% lower in amplitude
+                       # (x0.6 = 20*log10(0.6) dB), never covering the voice,
+                       # pauses included. Static bed gain, applied by the
+                       # mixer BEFORE ducking, so the whole bed shifts.
 
 
 def run(cmd: list[str]) -> subprocess.CompletedProcess:
@@ -75,7 +80,8 @@ def main():
         sys.exit(f"narration missing: {NARRATION}")
     MIXES.mkdir(parents=True, exist_ok=True)
     report: dict = {"duck_db": DUCK_DB, "attack_ms": ATTACK_MS,
-                    "release_ms": RELEASE_MS, "ratio": RATIO, "acts": {}}
+                    "release_ms": RELEASE_MS, "ratio": RATIO,
+                    "music_gain_db": GAIN_DB, "acts": {}}
     concat_list = MIXES / "concat.txt"
     lines = []
     for name, start, end, cue in ACTS:
@@ -93,7 +99,8 @@ def main():
                  "--out", str(mix), "--duck-db", DUCK_DB,
                  "--duck-attack-ms", ATTACK_MS,
                  "--duck-release-ms", RELEASE_MS,
-                 "--duck-ratio", RATIO])
+                 "--duck-ratio", RATIO,
+                 "--music-gain-db", GAIN_DB])
         entry = {"cue": cue, "span_s": round(end - start, 1),
                  "mix_stderr": m.stderr[-1200:], "measurement": None}
         if m.returncode != 0:

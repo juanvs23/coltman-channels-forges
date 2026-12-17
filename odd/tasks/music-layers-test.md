@@ -2,7 +2,9 @@
 
 **Feature:** `music-layers-test`
 **Branch:** `feat/voice-music-catalog` (channel-studio local; nothing pushed)
-**Status:** generation + mixes complete; verdict PENDING OPERATOR (ear)
+**Status:** operator approved the music (2026-12-17) with one MANDATORY
+correction — bed 40% lower, never covering the voice — implemented as
+`music_gain_db: -4.44` and mixes regenerated; final ear check pending
 **Route:** direct inline (bounded command actions: ACE generation, mixing, measurement; one evidence README)
 **Delivery strategy:** n/a (test/evidence pass, no PR)
 
@@ -77,11 +79,21 @@ pasado-oscuro (air `epica-estridente`, approved; `bed_db: -4`).
   ROOT path bug (`parents[2]`). Added the profile's ratio 5.0 to the mix
   call.
 - Full record: `tests/e2e/musica-por-capas/README.md` + both results JSONs.
+- 2026-12-17 (operator, after listening): "la música está perfecta" — the
+  layered approach is APPROVED — with one MANDATORY correction: the bed must
+  be 40% lower in volume, never covering the voice. Implemented:
+  `--music-gain-db -4.44` (x0.6 = 20·log₁₀(0.6) dB, static bed gain before
+  ducking, pauses included) + new profile field `audio.music.music_gain_db`
+  (schema `maximum: 0` — a bed may only be lowered, never raised; validate.py
+  strict schema required declaring it in `schemas/profile.schema.json`;
+  guide + workers/music.md updated with the standing rule). Mixes
+  regenerated; A/B on a pure-silence pause: bed −33.2 → −37.0 dB absolute
+  (−4.44 dB relative to the voice, exactly ×0.6; the smaller absolute delta
+  is the −18 LUFS normalization partially re-trimming — documented in the
+  README). 224 tests OK, both channels validate.
 
 ## Next step
 
-Operator listens: `mini-episodio-capas.wav` (full episode, per-act beds) +
-the 7 raw cues (color contrast: capa-7 vs capa-1). The 5 open questions in
-the README (color legibility, moment coherence, −4 dB depth, BPM band for
-slow moments, CTA bed) are ear + catalog decisions — nothing is adopted by
-this pass.
+Operator listens to the REGENERATED `mini-episodio-capas.wav` (bed at the
+mandatory −4.44 dB). Still open (ear + catalog): color legibility (capa-7 vs
+capa-1), moment coherence across acts, BPM band for slow moments, CTA bed.

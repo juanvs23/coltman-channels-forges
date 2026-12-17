@@ -232,6 +232,10 @@ audio:
     default_style: epica-estridente   # [planned] catalogs/music-styles/; operator-approved G direction
     styles_available: [epica-estridente]
     bed_db: -4                        # [planned] dB under the voice — operator-approved (G direction, 2026-12-17)
+    music_gain_db: -4.44              # [planned] constant bed gain — operator rule 2026-12-17 (MANDATORY):
+                                      # the bed is 40% lower in amplitude (x0.6 = 20*log10(0.6) dB) so it
+                                      # NEVER covers the voice, pauses included. Applied as --music-gain-db
+                                      # on every mix call (static gain, before ducking).
     status: approved                  # operator-confirmed 2026-12-17
 
 # -----------------------------------------------------------------------------

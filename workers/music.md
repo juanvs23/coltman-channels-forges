@@ -76,11 +76,17 @@ defaults to 0.0. The ducking threshold is derived from `--duck-db`, the ratio
 (`--duck-ratio`, default 10) and the narration's measured gated loudness, and
 the derivation is printed on stderr; `--duck-attack-ms` / `--duck-release-ms`
 (default 20 / 250) take a profile's declared `audio.ducking` envelope —e.g.
-pasado-oscuro declares attack 15 / release 600. The profile's absolute
-threshold/ratio are not CLI values: an absolute threshold only means something
-at one narration level, so the depth intent is carried by `--duck-db` and the
-threshold is re-derived per narration. The profile declares no duck depth or
-music-gain field today; the depth is stated per call by the caller.
+pasado-oscuro declares attack 15 / release 600 / ratio 5. The profile's
+absolute threshold is not a CLI value: it only means something at one
+narration level, so the depth intent is carried by `--duck-db` and the
+threshold is re-derived per narration. The profile declares `bed_db` (duck
+depth under the voice) and `music_gain_db` (constant bed gain); neither is
+wired into the manifest yet, so the caller states both per call
+(`--duck-db`, `--music-gain-db`). **Standing rule (operator, 2026-12-17,
+MANDATORY):** the bed must never cover the voice — pasado-oscuro declares
+`music_gain_db: -4.44` (the bed 40% lower in amplitude, x0.6 = 20·log₁₀(0.6)
+dB), pauses included; every other channel declares its own value under the
+same principle.
 
 **Measured guarantees** (`tests/test_music_mix.py`, synthetic lavfi tones):
 output duration equals the target within 0.05 s, including targets longer than

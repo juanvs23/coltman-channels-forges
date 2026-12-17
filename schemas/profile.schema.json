@@ -754,6 +754,13 @@
               "x-status": "planned",
               "x-why": "Bed level under the voice in dB relative to the voice (0 = level with it). A relative placement, never a multiplier: the mixer owns the absolute level, the channel owns how far under the voice the bed sits."
             },
+            "music_gain_db": {
+              "type": "number",
+              "minimum": -48,
+              "maximum": 0,
+              "x-status": "planned",
+              "x-why": "Constant gain on the WHOLE bed in dB, applied before ducking and passed as --music-gain-db on every mix call; pauses included, so this is a static level, distinct from bed_db (duck depth while the voice is active). Lowering is allowed, raising is not (maximum 0): operator's standing rule of 2026-12-17 — the bed must never cover the voice. pasado-oscuro declares -4.44 (40% lower in amplitude, x0.6 = 20*log10(0.6))."
+            },
             "status": {
               "type": "string",
               "enum": ["approved", "proposed"],
