@@ -171,6 +171,22 @@ def _name_errors(profile: dict) -> list[str]:
         if not (ROOT / "catalogs/music-styles" / f"{style}.yaml").is_file():
             missing.append(f"audio.music.styles_available = {style!r}  (no file in catalogs/music-styles/)")
 
+    # the publication destinations resolve like every other named catalog: a
+    # destination whose medium has no catalogs/media/<medium>.yaml is a video
+    # that cannot be published anywhere, and a default that is not a declared
+    # destination points at nothing
+    destinations = _dig(profile, "publication.destinations") or []
+    declared_ids = {d.get("id") for d in destinations if isinstance(d, dict)}
+    for dest in destinations:
+        if not isinstance(dest, dict):
+            continue
+        medium = dest.get("medium")
+        if medium and not (ROOT / "catalogs" / "media" / f"{medium}.yaml").is_file():
+            missing.append(f"publication.destinations[{dest.get('id')!r}].medium = {medium!r}  (no file in catalogs/media/)")
+    default_dest = _dig(profile, "publication.default_destination")
+    if default_dest and declared_ids and default_dest not in declared_ids:
+        missing.append(f"publication.default_destination = {default_dest!r}  (not one of the declared destinations)")
+
     # the override is not a channel key. It releases the instruments and the
     # regime's ceiling, so a channel that declared it would be a channel that
     # declared its own licence; and an agent editing a channel could set it.

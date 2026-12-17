@@ -345,29 +345,46 @@ reproducibility check in one unit.
 # 8 — Publication
 
 **Interface.** `production_manifest.json` + `seo_package.json` + `publication`
-block → `PublishPort` → `publication.json`.
+block → `PublishPort` (`tools/publish.py`) → `publication.json`.
 
-**Catalog.** `catalogs/media/youtube.yaml` `[planned: P1]`.
+**Catalog.** `catalogs/media/<medium>.yaml` — the platform registry (each medium
+carries its content policy + an `upload:` block: adapter id, metadata
+capabilities, visibility, credentials). `schemas/publication.schema.json` — the
+artifact. Adding a platform = add its registry file + its adapter.
+
+**Multi-destination.** A run may publish to several declared destinations. The
+publish stage asks the operator which (`human_choice`: `option:<id>` /
+`custom:<list>` / cancel), defaulting from the profile's `default_destination`;
+the artifact carries one result per platform. This supersedes the old "one run
+targets ONE".
+
+**Modes.** `stage` (default, no credentials): validate + package + write the
+artifact with `status: staged`, `video_id: null`. `upload`: the real push,
+behind the platform's credential seam — without the wired credentials/client a
+platform is `failed` with the reason in `blocked_by`; the port never fakes a
+push and never probes for or hardcodes secrets.
 
 **Laws.**
 
 - **L1** The network always delivers private. A public push is a human decision.
-  *Guard*: `tests/test_publication_contract.py [planned: P5]`.
+  *Guard*: `tests/test_publication_contract.py`.
 - **L2** The schedule is a proposal; it never schedules before
   `now + review_buffer_hours`. *Guard*: the same test.
-- **L3** Platform flags come from the profile, never from a default invented in
-  code. *Guard*: the schema requires the `publication.youtube` block.
+- **L3** Platform flags come from the profile destination, never from a default
+  invented in code. *Guard*: the same test; `validate.py` resolves each
+  destination's `medium` in `catalogs/media/`.
 - **L4** A partial upload is a failure and says so. *Guard*: `blocked_by` must be
-  empty for `stage.succeeded`.
+  empty for `stage.succeeded`; the port exits nonzero on any blocker.
 - **L5** An archived run never touches the publishing port. The video is produced
   for the operator and published nowhere; the channel is not exposed.
   *Guard*: `tests/test_orchestrator_graph.py`
   (`test_an_archived_run_produces_and_never_publishes`).
 
-**How to extend it.** Add the platform block to the schema, the field to the
-publication artifact, and the guard together.
+**How to extend it.** Add the platform block to the registry, the field to the
+publication schema, and the guard together.
 
-**Guards.** `tests/test_publication_contract.py` `[planned: P5]`.
+**Guards.** `tests/test_publication_contract.py` (the §8 laws the port owns);
+L5 is the orchestrator graph guard.
 
 ---
 

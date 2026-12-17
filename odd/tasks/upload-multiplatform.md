@@ -69,11 +69,18 @@ Decisions (operator-confirmed defaults):
 - [ ] **T5 — `agents/upload/SKILL.md` redesign.** Multi-platform; `human_choice`
   platform question defaulting to the profile; per-platform metadata; new
   `publication.json` output; honest status.
-- [ ] **T6 — Guard `tests/test_publication_contract.py` (§8 P5).** Private-first;
-  schedule sanity; flags from profile; partial upload fails (`blocked_by`);
-  multi-destination; archived run never publishes.
-- [ ] **T7 — Contract §8 + profile.** Document the multi-platform extension +
-  the `human_choice` publish gate; update «one run targets ONE» → multi.
+- [x] **T6 — Guard `tests/test_publication_contract.py` (§8 P5).** 9 tests,
+  all green: private-first (L1) + privacy-enum block; schedule ≥ now+buffer
+  (L2); flags from profile (L3); upload-without-credentials fails the run (L4);
+  missing metadata blocks (L4); multi-destination one-result-each; chapters
+  from scene starts; artifact shape. L5 (archived never publishes) is the
+  orchestrator graph guard's, declared out of scope for the port.
+- [x] **T7 — Contract §8 + schema + profile + validate.** §8 rewritten: the
+  PublishPort (tools/publish.py), the platform registry, multi-destination with
+  the `human_choice` publish gate, stage/upload modes, guards no longer
+  *planned*. `schemas/profile.schema.json` + the channel profile: «one run
+  targets ONE» → multi-destination. `validate.py`: each destination's `medium`
+  must resolve in `catalogs/media/` + `default_destination` must be declared.
 - [ ] **T8 — Close.** Feature doc + engram mirror + work-unit commits (local).
 
 ## Constraints
@@ -93,4 +100,6 @@ Decisions (operator-confirmed defaults):
   contract tests / no upload worker yet, googleapiclient NOT installed.
 - Work unit 1 (T1–T3): registry upload block + publication schema +
   tools/publish.py. PublishPort smoke-tested (stage/upload/blocked paths).
-  Suite green. Committed local.
+  Suite green. Committed local (4c63042).
+- Work unit 2 (T6–T7): the §8 guard (9 tests) + contract/schema/profile/
+  validate update. 233 tests green, both channels validate. Committed local.

@@ -947,7 +947,7 @@
           "minItems": 1,
           "x-contract": 8,
           "x-status": "wired",
-          "x-why": "A channel may publish to several media; one run targets exactly one.",
+          "x-why": "A channel may publish to several media; a run may target one or more (multi-destination — the publish stage asks the operator which, defaulting from this profile).",
           "items": {
             "type": "object",
             "additionalProperties": false,

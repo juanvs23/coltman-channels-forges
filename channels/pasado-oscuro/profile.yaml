@@ -299,7 +299,9 @@ seo:
 publication:
   default_destination: youtube-main   # [wired]  must be one of the ids below
   destinations:                       # [wired]  a channel may publish to several
-    - id: youtube-main                #            media; one run targets ONE.
+    - id: youtube-main                #            media; a run may target ONE or
+                                      #            MORE (multi-destination — the
+                                      #            publish gate asks, defaults here).
       medium: youtube                 # resolves in catalogs/media/<medium>.yaml
       category: education
       video_language: es              # language: channel (declared to the platform)
