@@ -104,11 +104,20 @@ down by the same constant gain; nothing is compressed to reach loudness.
 
 Each channel names ONE bed typology in `audio.music` (schema contract 6;
 `tools/validate.py` refuses a style name with no file in
-`catalogs/music-styles/`). The catalog entry carries the RULES —
-instrumentation, tempo band, tension curve, forbidden elements, anchor. The
-caption below is this worker's translation of those rules into the generation
-call; it lives here, never in `catalogs/`. `bed_db` is the bed's level under
-the voice in dB (relative, declared per channel in the profile).
+`catalogs/music-styles/`). It is **not a fixed catalog of sounds**: the
+entry is the channel's AIR — the base timbre identity every generated cue
+must keep — used as a FILTER on the generation inspiration per moment
+(operator rule, 2026-12-17). The moment decides the state within that
+air: a pause/context moment keeps the channel air but PAUSED (sparse,
+held breath); a build moment tightens it (ostinato pressure rising); an
+impact moment (opening, a fight, the climax) sounds strong and dramatic
+(full energy of the air, never a generic pad). Same air recognizable
+across the chapter, never the same bed repeated — cues are generated
+per moment with this filter applied to the caption (moment state ×
+channel air), not selected from a shelf of finished styles. The catalog
+entry carries the air's RULES — instrumentation family, forbidden
+elements, anchor — and `bed_db` is the bed's level under the voice in dB
+(relative, declared per channel in the profile).
 
 | Channel | Style (`catalogs/music-styles/`) | Status | BPM band | Tension curve | Forbidden |
 |---|---|---|---|---|---|

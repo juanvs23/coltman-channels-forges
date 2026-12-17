@@ -1,9 +1,14 @@
 # Voz-canal-v2 — channel voice v2 candidates + per-channel music typology
 
-**Feature:** `voice-music-catalog` · **Verdict: PENDING OPERATOR** — the
-operator listens to the 3 voice candidates and the 2 music samples and picks.
-Nothing here is adopted: `pasado-oscuro` still declares
-`narrator.voice: storyteller_grave`; the Inmaterium typology is PROPOSED.
+**Feature:** `voice-music-catalog` · **Operator verdict 2026-12-17: voice
+candidates REJECTED** — they sound stuck in a funnel / like a damaged
+speaker (the −6 st derive resamples formants; that artifact is the cause,
+not the design brief). Nothing adopted: `pasado-oscuro` still declares
+`narrator.voice: storyteller_grave`. Music concept corrected by the
+operator: not a fixed catalog — a FILTER on the generation inspiration
+per moment (pause moments keep the channel air but paused; impact
+moments — opening, a fight — sound strong and dramatic). See
+`workers/music.md` § *Per-channel bed typology*.
 
 Feature record: `odd/tasks/voice-music-catalog.md`. Audio products live in
 `evidence/` (gitignored, rule 11); scripts (`analyze.py`, `measure.py`,
