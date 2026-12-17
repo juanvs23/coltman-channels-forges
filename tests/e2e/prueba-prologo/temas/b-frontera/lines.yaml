@@ -38,7 +38,7 @@ lines:
   - c-siervos
 - n: 8
   scene: context
-  text: Ella se casó con Ferenc Nádasdy, en mil quinientos setenta y cinco. Él era un soldado, de esa misma guerra.
+  text: Elisabeth Báthory se casó con Ferenc Nádasdy, en mil quinientos setenta y cinco. Él era un soldado, de esa misma guerra.
   claims:
   - c-matrimonio
   - c-esposo

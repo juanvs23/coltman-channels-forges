@@ -9,10 +9,10 @@ All narration lines are new prose written for this pass. No prior prologue versi
 ## Size math (segmenter formula)
 
 - Lines: 21 (target ~18–24)
-- Narration words: 428 (target ~400–480)
-- Speech: 428 / 152 × 60 = 168.9 s
-- Pauses: Σ pause_after_ms = 16500 ms = 16.5 s (each 600–1200 ms; last line 600 ms)
-- **Estimate: 168.9 + 16.5 = 185.4 s = 3.09 min** (window 2.7–3.2 min)
+- Narration words: 429 (target ~400–480)
+- Speech: 429 / 152 × 60 = 169.3 s
+- Pauses: Σ pause_after_ms = 16500 ms = 16.5 s (each 600–1200 ms; last line 800 ms)
+- **Estimate: 169.3 + 16.5 = 185.8 s = 3.10 min** (window 2.7–3.2 min)
 
 ## Anatomy (estimated seconds from the formula above)
 
@@ -22,8 +22,8 @@ All narration lines are new prose written for this pass. No prior prologue versi
 | 5–15 s question lock | 2 | 7.3–12.8 s | Statable, unanswerable: who rules there with war outside, and who brakes her if nobody enters — lock lands inside 15 s |
 | 15–30 s title promise delivered + loop opened | 3–4 | 14.0–33.0 s | Promise: inside a woman commands, outside war passes, nobody watches the seam between both; frontier castles are armed posts (`c-frontera`) |
 | 30–60 s first local payoff + escalation | 6–7 | 42.4–59.0 s | Payoff (small, never the core): serfs bound to the lord's land cannot leave (`c-siervos`, glossed in-line), and the house's own court judges complaints against the house (`c-siervos`) |
-| 60 s → exit sell-straight escalation | 8–20 | 59.9–176.8 s | Marriage 1575 and the soldier husband (`c-matrimonio`, `c-esposo`), death in 1604 (`c-esposo`), widowhood with a minor son (`c-viuda`), servants' double weight and one clean respect stroke, soldiers still on the roads (`c-frontera`), girls arriving (`c-llegada`) and families hiding daughters (`c-escondidas`), until the fortress that should protect starts closing its people in |
-| Exit button into Act 1 | 21 | 177.5–184.6 s | Unresolved trap question: when the war outside stopped protecting the house, what remained inside with her — enters Act 1 without paying numbers, bath or conspiracy |
+| 60 s → exit sell-straight escalation | 8–20 | 59.9–177.2 s | Marriage 1575 and the soldier husband (`c-matrimonio`, `c-esposo`), death in 1604 (`c-esposo`), widowhood with a minor son (`c-viuda`), servants' double weight and one clean respect stroke, soldiers still on the roads (`c-frontera`), girls arriving (`c-llegada`) and families hiding daughters (`c-escondidas`), until the fortress that should protect starts closing its people in |
+| Exit button into Act 1 | 21 | 177.9–185.0 s | Unresolved trap question: when the war outside stopped protecting the house, what remained inside with her — enters Act 1 without paying numbers, bath or conspiracy |
 
 War/serf/marriage/widowhood lines carry their recovered claims; the trap reading on lines 19–20 is escalation intent over those facts and carries no claim. No record fact is invented. Irony is aimed at power (the house that is its own court; nobody says no), never at victims; each variant carries one clean pity/respect stroke where a victim beat lands. No digits appear in narration texts; dates are spelled in the text or carried on banner/ticker fields (1610, 1593–1606, 1575, 1604, 1514 where used).
 

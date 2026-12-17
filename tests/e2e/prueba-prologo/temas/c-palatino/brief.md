@@ -9,10 +9,10 @@ All narration lines are new prose written for this pass. No prior prologue versi
 ## Size math (segmenter formula)
 
 - Lines: 22 (target ~18–24)
-- Narration words: 417 (target ~400–480)
-- Speech: 417 / 152 × 60 = 164.6 s
+- Narration words: 418 (target ~400–480)
+- Speech: 418 / 152 × 60 = 165.0 s
 - Pauses: Σ pause_after_ms = 16900 ms = 16.9 s (each 600–1200 ms; last line 600 ms)
-- **Estimate: 164.6 + 16.9 = 181.5 s = 3.03 min** (window 2.7–3.2 min)
+- **Estimate: 165.0 + 16.9 = 181.9 s = 3.03 min** (window 2.7–3.2 min)
 
 ## Anatomy (estimated seconds from the formula above)
 
@@ -22,8 +22,8 @@ All narration lines are new prose written for this pass. No prior prologue versi
 | 5–15 s question lock | 2 | 7.7–13.2 s | Statable, unanswerable: who rules inside — her behind her walls, or the king's man outside — lock lands inside 15 s |
 | 15–30 s title promise delivered + loop opened | 3–4 | 14.4–30.2 s | Promise: inside nobody says no to her; outside one name starts moving — the palatine, glossed in-line, is Gyorgy Thurzó (`c-thurzo-encargo`, `c-investigacion`) |
 | 30–60 s first local payoff + escalation | 5–6 | 31.0–48.7 s | Payoff (small, never the core): on Ferenc's death in 1604 the widow and heirs were entrusted to Thurzó (`c-esposo`, `c-thurzo-encargo`), and no complaint against the house is recorded before 1610 (`c-queja`, located absence) |
-| 60 s → exit sell-straight escalation | 7–21 | 49.6–171.8 s | Marriage 1575 (`c-matrimonio`), widowhood and sole management (`c-viuda`), servants with nowhere to complain and the house judging itself (`c-siervos`), one clean respect stroke, girls arriving (`c-llegada`) and families hiding daughters (`c-escondidas`), then the spring-1610 order and the notaries (`c-investigacion`, notaries' names ride the banner, not the voice) and her surviving letters (`c-cartas`) as the vise closes — no numbers truth, no bath truth, no conspiracy solution paid |
-| Exit button into Act 1 | 22 | 172.6–180.9 s | Unresolved power question: who holds the last word when the king's man reaches her door — enters Act 1 without paying anything core |
+| 60 s → exit sell-straight escalation | 7–21 | 49.6–172.2 s | Marriage 1575 (`c-matrimonio`), widowhood and sole management (`c-viuda`), servants with nowhere to complain and the house judging itself (`c-siervos`), one clean respect stroke, girls arriving (`c-llegada`) and families hiding daughters (`c-escondidas`), then the spring-1610 order and the notaries (`c-investigacion`, notaries' names ride the banner, not the voice) and her surviving letters (`c-cartas`) as the vise closes — no numbers truth, no bath truth, no conspiracy solution paid |
+| Exit button into Act 1 | 22 | 173.0–181.3 s | Unresolved power question: who holds the last word when the king's man reaches her door — enters Act 1 without paying anything core |
 
 Political-order lines carry `c-investigacion` / `c-thurzo-encargo`; «palatino» is glossed in-line in plain words at first use. Notary and palatine proper names ride banners where the voice would only stumble. No record fact is invented. Irony is aimed at power (the house that is its own court; nobody says no), never at victims; each variant carries one clean pity/respect stroke where a victim beat lands. No digits appear in narration texts; dates are spelled in the text or carried on banner/ticker fields (1610, 1593–1606, 1575, 1604, 1514 where used).
 

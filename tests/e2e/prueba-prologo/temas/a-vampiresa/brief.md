@@ -9,10 +9,10 @@ All narration lines are new prose written for this pass. No prior prologue versi
 ## Size math (segmenter formula)
 
 - Lines: 23 (target ~18–24)
-- Narration words: 424 (target ~400–480)
-- Speech: 424 / 152 × 60 = 167.4 s
+- Narration words: 423 (target ~400–480)
+- Speech: 423 / 152 × 60 = 167.0 s
 - Pauses: Σ pause_after_ms = 18000 ms = 18.0 s (each 600–1200 ms; last line 600 ms)
-- **Estimate: 167.4 + 18.0 = 185.4 s = 3.09 min** (window 2.7–3.2 min)
+- **Estimate: 167.0 + 18.0 = 185.0 s = 3.08 min** (window 2.7–3.2 min)
 
 ## Anatomy (estimated seconds from the formula above)
 
@@ -20,10 +20,10 @@ All narration lines are new prose written for this pass. No prior prologue versi
 |---|---|---|---|
 | 0–5 s in-scene image + anchor fact | 1 | 0.0–8.7 s | Closed chamber in Csejte in 1610; a girl does not come back down (`c-redada`, place/date anchor only) |
 | 5–15 s question lock | 2 | 9.3–14.8 s | Statable, unanswerable: how many entered / how many left alive at dawn — lock lands inside 15 s |
-| 15–30 s title promise delivered + loop opened | 3–4 | 16.0–31.4 s | The village whispers those questions; inside, one woman's order reaches every room — the loop opens on her house |
-| 30–60 s first local payoff + escalation | 6–8 | 39.6–61.9 s | Payoff (small, never the core): girls keep arriving for work offers and lesser-noble daughters arrive to learn manners (`c-llegada`); escalation: a new girl lowers her eyes at her look |
-| 60 s → exit sell-straight escalation | 9–22 | 62.7–176.2 s | Families hide daughters (`c-escondidas`), need outweighs fear, the name 'vampiresa de Csejte' on the roads, the night corridor, fear inside, one clean pity/respect stroke for waiting families, the bath legend told as whisper («Dicen que…») — never asserted, never debunked, never paid |
-| Exit button into Act 1 | 23 | 176.9–184.8 s | Unresolved question over the closed chamber when the candle goes out; enters Act 1 without paying numbers, bath or conspiracy |
+| 15–30 s title promise delivered + loop opened | 3–4 | 16.0–31.0 s | The village whispers those questions; inside, one woman's order reaches every room — the loop opens on her house |
+| 30–60 s first local payoff + escalation | 6–8 | 39.2–61.6 s | Payoff (small, never the core): girls keep arriving for work offers and lesser-noble daughters arrive to learn manners (`c-llegada`); escalation: a new girl lowers her eyes at her look |
+| 60 s → exit sell-straight escalation | 9–22 | 62.4–175.8 s | Families hide daughters (`c-escondidas`), need outweighs fear, the name 'vampiresa de Csejte' on the roads, the night corridor, fear inside, one clean pity/respect stroke for waiting families, the bath legend told as whisper («Dicen que…») — never asserted, never debunked, never paid |
+| Exit button into Act 1 | 23 | 176.5–184.4 s | Unresolved question over the closed chamber when the candle goes out; enters Act 1 without paying numbers, bath or conspiracy |
 
 Legend/atmosphere lines carry `claims: []`. Only line 1 (`c-redada`) and the arrival/hiding lines (`c-llegada`, `c-escondidas`) carry record/attributed claims; no record fact is invented. Irony is aimed at power (the house that is its own court; nobody says no), never at victims; each variant carries one clean pity/respect stroke where a victim beat lands. No digits appear in narration texts; dates are spelled in the text or carried on banner/ticker fields (1610, 1593–1606, 1575, 1604, 1514 where used).
 
