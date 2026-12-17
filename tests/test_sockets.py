@@ -60,6 +60,8 @@ BANNED: tuple[str, ...] = (
     "flux2-klein-4b-gguf-q4",  # the images service draft entry
     "flux.2",
     "gemma",
+    "google-api-python-client",  # the youtube upload adapter's dependency
+    "google-auth",               # (workers/publish.md); stage mode needs neither
     "llama.cpp",
     "midjourney",
     "ming-3",

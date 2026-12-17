@@ -64,11 +64,15 @@ Decisions (operator-confirmed defaults):
   partial (nonzero exit). Smoke-tested: stage ok (private, 3 chapters,
   schedule vie-18 19:00), upload blocked (creds+client), missing thumbnail
   blocked.
-- [ ] **T4 — `workers/publish.md`.** Tool doc (call contract, modes, adapters,
-  credential seam) — mirrors images.md/render.md.
-- [ ] **T5 — `agents/upload/SKILL.md` redesign.** Multi-platform; `human_choice`
-  platform question defaulting to the profile; per-platform metadata; new
-  `publication.json` output; honest status.
+- [x] **T4 — `workers/publish.md`.** Tool doc: the call, the two modes, the
+  registry, the credential seam (operator wires it, rule 14), the §8 laws, the
+  artifact, the measured guarantees, the honest limitations (upload untested
+  until credentials; youtube only).
+- [x] **T5 — `agents/upload/SKILL.md` redesign.** Multi-platform; the publish
+  stage is a `human_choice` gate (propose the profile's destinations, default
+  `default_destination`, `option:<id>`/`custom:<list>`/cancel); stage-then-gated
+  upload; per-platform metadata; the new multi-destination `publication.json`
+  output. Status stays `draft` (the project-wide craft convention).
 - [x] **T6 — Guard `tests/test_publication_contract.py` (§8 P5).** 9 tests,
   all green: private-first (L1) + privacy-enum block; schedule ≥ now+buffer
   (L2); flags from profile (L3); upload-without-credentials fails the run (L4);
@@ -103,3 +107,7 @@ Decisions (operator-confirmed defaults):
   Suite green. Committed local (4c63042).
 - Work unit 2 (T6–T7): the §8 guard (9 tests) + contract/schema/profile/
   validate update. 233 tests green, both channels validate. Committed local.
+- Work unit 3 (T4–T5): workers/publish.md + the upload craft redesign. The
+  §4 sockets law learned two new worker names (google-api-python-client,
+  google-auth — the adapter's deps) and declared them in BANNED; PublishPort
+  stays a concept (not a banned tool name). 233 tests green. Committed local.
