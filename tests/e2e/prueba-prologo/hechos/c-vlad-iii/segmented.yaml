@@ -1,0 +1,311 @@
+episode: "pasado-oscuro/prueba-prologo-hechos-c-vlad-iii"
+lines:
+  - scene: "hook"
+    text: "Mil cuatrocientos sesenta y dos, Valaquia. Vlad ataca de noche un campamento otomano. Atrás, estacas de madera con niebla."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: "calm", intensity: 0.1}
+    music: {type: "suspense-dark", mood: "ataque nocturno en Valaquia"}
+    visual:
+      shot: "Colina con estacas de madera entre niebla, sin cuerpos, un campamento lejano de noche"
+      banner: {title: "El ataque nocturno", date: "1462", key_point: "Vlad ataca de noche un campamento otomano en 1462"}
+      ticker:
+        - {date: "1462", text: "Vlad ataca de noche en Valaquia"}
+    claims: ["c-campana-1462"]
+    gap: null
+    cta: null
+  - scene: "hook"
+    text: "¿El monstruo de los cuentos o un príncipe que defiende una frontera?"
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1200
+    emotion: {emotion: "calm", intensity: 0.16}
+    music: {type: "suspense-dark", mood: "monstruo o príncipe"}
+    visual:
+      shot: "Silueta de un príncipe con capa sobre una colina fronteriza al anochecer"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "hook"
+    text: "Para entenderlo, mira primero su frontera. Valaquia queda entre dos poderes grandes, y dos ejércitos cerca. Hungría y el Imperio otomano miran ese paso desde fuera."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.22}
+    music: {type: "neutral-bed", mood: "Valaquia entre dos poderes"}
+    visual:
+      shot: "Mapa viejo de una frontera entre montañas, ríos y dos ciudades lejanas"
+      ticker:
+        - {date: "1456", text: "Valaquia, frontera entre poderes"}
+    claims: ["c-frontera-valaquia"]
+    gap: null
+    cta: null
+  - scene: "hook"
+    text: "La razón es simple. Un príncipe con pocos soldados pelea con miedo, sorpresa y golpes de noche."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.28}
+    music: {type: "tension", mood: "pocos soldados, golpes de noche"}
+    visual:
+      shot: "Pequeña columna de soldados cruzando un paso de montaña de noche"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "En mil cuatrocientos sesenta y dos, los otomanos cruzan para castigar su rebeldía. Vlad les sale al paso, antes de que lleguen a sus pueblos."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.34}
+    music: {type: "tension", mood: "salir al paso de noche"}
+    visual:
+      shot: "Soldados cruzando un río fronterizo al amanecer con tiendas al fondo"
+      banner: {title: "La campaña de 1462", date: "1462", key_point: "Vlad sale al paso de los otomanos antes de que lleguen a sus pueblos"}
+    claims: ["c-campana-1462"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Las fuentes de su tiempo hablan de empalamientos, y de un miedo grande entre sus enemigos."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.38}
+    music: {type: "suspense-dark", mood: "miedo en las fuentes"}
+    visual:
+      shot: "Colina con estacas de madera en niebla vista de lejos, sin cuerpos"
+      banner: {title: "La reputación de Vlad", date: "1462", key_point: "Las fuentes de su época hablan de empalamientos"}
+    claims: ["c-reputacion-estacas"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "El ataque nocturno siembra confusión en tiendas y caminos. Los otomanos buscan al príncipe, y no lo encuentran en el sitio previsto."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.34}
+    music: {type: "tension", mood: "confusión en el campamento"}
+    visual:
+      shot: "Tiendas oscuras de un campamento con antorchas lejanas y caminos vacíos"
+    claims: ["c-campana-1462"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Ahora vuelve atrás. Vlad es hijo de Vlad Dracul, y crece en una corte pequeña."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: "calm", intensity: 0.14}
+    music: {type: "neutral-bed", mood: "vuelve atrás, hijo de Dracul"}
+    visual:
+      shot: "Castillo pequeño de piedra junto a un río en un valle de Valaquia"
+    claims: ["c-padre-dracul"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "De joven, los otomanos lo tienen como rehén. Allí aprende su lengua, y allí aprende su poder. Vlad vuelve años después, y ya no es un niño."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "afraid", intensity: 0.2}
+    music: {type: "neutral-bed", mood: "rehén entre otomanos"}
+    visual:
+      shot: "Joven en un patio de palacio otomano mirando hacia dos soldados"
+    claims: ["c-rehen-otomano", "c-reinado-valaquia"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Ya adulto, gobierna Valaquia en dos tramos, desde mil cuatrocientos cincuenta y seis."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "calm", intensity: 0.12}
+    music: {type: "neutral-bed", mood: "príncipe de Valaquia"}
+    visual:
+      shot: "Joven príncipe entrando en una sala de piedra con nobles de Valaquia"
+      banner: {title: "Príncipe de Valaquia", date: "1456", key_point: "Vlad gobierna Valaquia desde 1456, en dos tramos"}
+    claims: ["c-reinado-valaquia"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Su trabajo es claro: guarda la frontera contra un imperio mayor que su país."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: "angry", intensity: 0.2}
+    music: {type: "tension", mood: "guardar la frontera"}
+    visual:
+      shot: "Torre de vigilancia sobre un río fronterizo con montañas al fondo"
+    claims: ["c-frontera-valaquia"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Los enviados firman lejos de Valaquia. Los soldados mueren cerca de sus pueblos, en la misma frontera."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: "angry", intensity: 0.26}
+    music: {type: "tension", mood: "firmar lejos, morir cerca"}
+    visual:
+      shot: "Mesa con papeles en una sala lejana y un camino de soldados en el campo"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Los pueblos pagan con casas quemadas, y con hijos perdidos cada vez que cruza un ejército."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "calm", intensity: 0.14}
+    music: {type: "calm-resolve", mood: "pueblos que pagan la frontera"}
+    visual:
+      shot: "Casas de pueblo con humo lejano y campos vacíos al mediodía"
+    claims: ["c-frontera-valaquia"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Cuando cruza un ejército, los campos quedan sin cosecha. Las casas quedan sin pan, y los caminos quedan sin gente."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "sad", intensity: 0.2}
+    music: {type: "calm-resolve", mood: "campos sin cosecha"}
+    visual:
+      shot: "Campos abandonados junto a un camino vacío entre pueblos"
+    claims: ["c-frontera-valaquia"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Sus enemigos lo llaman tirano, y cuentan historias terribles. Sus defensores lo llaman escudo de la frontera."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "sad", intensity: 0.24}
+    music: {type: "suspense-dark", mood: "tirano o escudo"}
+    visual:
+      shot: "Dos grupos de hombres hablando en lados opuestos de una sala de piedra"
+    claims: ["c-reputacion-estacas"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Nadie sabe hoy cuántas de esas historias son ciertas, y cuántas creció el miedo al contarlas."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "calm", intensity: 0.1}
+    music: {type: "calm-resolve", mood: "historias que creció el miedo"}
+    visual:
+      shot: "Hombres contando historias junto a un fuego bajo en una noche de pueblo"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "En mil cuatrocientos sesenta y dos, Vlad pierde el trono tras esa campaña."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.18}
+    music: {type: "tension", mood: "Vlad pierde el trono"}
+    visual:
+      shot: "Trono vacío en una sala de piedra con luz de tarde"
+      banner: {title: "Vlad pierde el trono", date: "1462", key_point: "Vlad pierde el trono en 1462 tras la campaña"}
+    claims: ["c-reinado-valaquia"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "El empalamiento era su castigo más temido, dicen las fuentes de entonces."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.24}
+    music: {type: "suspense-dark", mood: "el castigo temido"}
+    visual:
+      shot: "Estacas de madera en una colina con niebla, vista lejana sin cuerpos"
+    claims: ["c-reputacion-estacas"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Sus enemigos también castigan con dureza, y escriben sus propias historias de miedo."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: "angry", intensity: 0.3}
+    music: {type: "tension", mood: "castigos a ambos lados"}
+    visual:
+      shot: "Dos campamentos enfrentados a ambos lados de un río fronterizo"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Con los años, los cuentos lo unen a otro nombre: Drácula. El nombre viaja de corte en corte, con miedo nuevo cada vez."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "calm", intensity: 0.14}
+    music: {type: "neutral-bed", mood: "el nombre viaja en los cuentos"}
+    visual:
+      shot: "Viajeros contando historias en un camino entre pueblos al anochecer"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "En mil ochocientos noventa y siete, Bram Stoker publica una novela llamada Drácula."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "calm", intensity: 0.18}
+    music: {type: "suspense-dark", mood: "la novela de 1897"}
+    visual:
+      shot: "Libro antiguo abierto sobre una mesa con una vela baja"
+      banner: {title: "Dracula, la novela", date: "1897", key_point: "Bram Stoker publica Drácula en 1897; el vínculo con Vlad es tradición posterior"}
+      ticker:
+        - {date: "1897", text: "Stoker publica Drácula"}
+    claims: ["c-novela-1897"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Y ahora vuelve la primera imagen, la de la colina. Estacas de madera, niebla, y un ataque de noche."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.26}
+    music: {type: "suspense-dark", mood: "vuelve la colina con niebla"}
+    visual:
+      shot: "La misma colina con estacas y niebla, campamento lejano de noche"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Para saber cómo un príncipe de frontera se vuelve monstruo de cuento, sigue su vida desde el principio."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: "angry", intensity: 0.32}
+    music: {type: "tension", mood: "sigue su vida desde el principio"}
+    visual:
+      shot: "Camino de montaña desde un castillo pequeño hacia una frontera lejana"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "¿Fue Vlad un príncipe que defendió su frontera, o el monstruo que cuentan los cuentos? ¿Cómo nace Drácula de un hombre real?"
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: "angry", intensity: 0.36}
+    music: {type: "suspense-dark", mood: "de príncipe a Drácula"}
+    visual:
+      shot: "Silueta de príncipe y libro antiguo en una misma mesa en penumbra"
+      banner: {title: "De Vlad a Drácula", date: "1897", key_point: "Un príncipe real de Valaquia llega a la tradición de Drácula"}
+    claims: []
+    gap: null
+    cta: null
+source_index:
+  c-campana-1462: "DOCUMENTADO — Vlad campaigned against the Ottomans in 1462, including the night attack on the Ottoman camp; details of that night are debated in the sources and are not asserted beyond the campaign and the night attack itself."
+  c-frontera-valaquia: "DOCUMENTADO — Wallachia was a border principality between Ottoman power and Hungary, exposed to armies crossing its lands."
+  c-reputacion-estacas: "ATRIBUIDO / CONTESTADO — period foreign sources report impalements and a terror reputation; the scale is disputed and the narration attributes the report to the sources of the time, with no gore depiction."
+  c-padre-dracul: "DOCUMENTADO — Vlad III was the son of Vlad Dracul."
+  c-rehen-otomano: "DOCUMENTADO — Vlad spent part of his youth as an Ottoman hostage and later returned to Wallachia."
+  c-reinado-valaquia: "DOCUMENTADO — Vlad III was prince of Wallachia from 1456, in interrupted reigns, and lost the throne in 1462."
+  c-novela-1897: "DOCUMENTADO — Bram Stoker published the novel Dracula in 1897; a direct documented link from Vlad III to Stoker's count is not asserted, only the later tradition named in the banner."

@@ -1,0 +1,319 @@
+episode: "pasado-oscuro/prueba-prologo-hechos-b-juana-de-arco"
+lines:
+  - scene: "hook"
+    text: "Orleans, mil cuatrocientos veintinueve. Una muchacha de campo entra con armadura y estandarte, y los soldados la siguen."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: "calm", intensity: 0.1}
+    music: {type: "suspense-dark", mood: "muchacha con armadura ante Orleans"}
+    visual:
+      shot: "Muchacha con armadura bajo un estandarte blanco ante las murallas de Orleans"
+      banner: {title: "Juana ante Orleans", date: "1429", key_point: "Una muchacha de campo con armadura entra en la batalla"}
+      ticker:
+        - {date: "1429", text: "Juana llega ante Orleans"}
+    claims: ["c-orleans-1429"]
+    gap: null
+    cta: null
+  - scene: "hook"
+    text: "¿Una muchacha de campo o una salvadora enviada por el cielo?"
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1200
+    emotion: {emotion: "calm", intensity: 0.16}
+    music: {type: "suspense-dark", mood: "la pregunta de la muchacha"}
+    visual:
+      shot: "Estandarte blanco sobre un campo de batalla lejano al amanecer"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "hook"
+    text: "Para entenderlo, empieza en Domrémy. Juana trabaja en el campo, cuida animales y reza en la iglesia del pueblo."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.22}
+    music: {type: "neutral-bed", mood: "vida en Domrémy"}
+    visual:
+      shot: "Muchacha trabajando en un campo junto a una iglesia pequeña de pueblo"
+      banner: {title: "Juana de Domrémy", date: "1412", key_point: "Juana nace en Domrémy hacia 1412"}
+    claims: ["c-domremy-1412"]
+    gap: null
+    cta: null
+  - scene: "hook"
+    text: "La razón es simple. Francia lleva años en guerra, pierde batallas y ya no cree en sus jefes."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.28}
+    music: {type: "tension", mood: "Francia pierde batallas"}
+    visual:
+      shot: "Soldados cansados saliendo de un pueblo con casas dañadas"
+    claims: ["c-guerra"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Los pueblos pagan impuestos, entierran hijos y esperan malas noticias cada semana."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.32}
+    music: {type: "tension", mood: "pueblos que pagan la guerra"}
+    visual:
+      shot: "Plaza de pueblo vacía con carros parados al mediodía"
+      ticker:
+        - {date: "1429", text: "Francia lleva años en guerra"}
+    claims: ["c-guerra"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Con unos diecisiete años, Juana llega ante Carlos. Pide soldados, un estandarte y paso libre hacia Orleans."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.34}
+    music: {type: "tension", mood: "Juana pide soldados a Carlos"}
+    visual:
+      shot: "Muchacha de campo hablando ante un joven rey en una sala de piedra"
+      banner: {title: "Juana ante Carlos", date: "1429", key_point: "Juana pide soldados y un estandarte para llegar a Orleans"}
+    claims: ["c-audiencia-carlos"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Los soldados miran su estandarte blanco, y marchan detrás de ella paso a paso."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.36}
+    music: {type: "tension", mood: "soldados detrás del estandarte"}
+    visual:
+      shot: "Soldados marchando detrás de un estandarte blanco por un camino abierto"
+    claims: ["c-audiencia-carlos"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Y Orleans resiste. Los soldados franceses atacan con más fuerza, y la ciudad sale del sitio. La noticia corre por Francia."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "angry", intensity: 0.38}
+    music: {type: "tension", mood: "Orleans sale del sitio"}
+    visual:
+      shot: "Puertas de Orleans abiertas con soldados entrando tras la batalla"
+      banner: {title: "El socorro de Orleans", date: "1429", key_point: "Orleans sale del sitio en 1429"}
+    claims: ["c-orleans-1429"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Después, en mil cuatrocientos veintinueve, Carlos entra en Reims y recibe la corona de Francia."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "angry", intensity: 0.34}
+    music: {type: "tension", mood: "la corona en Reims"}
+    visual:
+      shot: "Catedral de Reims con una procesión entrando bajo campanas"
+      banner: {title: "La coronación en Reims", date: "1429", key_point: "Carlos recibe la corona en Reims tras el socorro de Orleans"}
+    claims: ["c-reims-1429"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Una muchacha sin título abre camino a un rey. Los nobles miran, escuchan y no saben qué hacer con ella."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.26}
+    music: {type: "neutral-bed", mood: "nobles que miran sin saber"}
+    visual:
+      shot: "Nobles en una sala mirando en silencio hacia una puerta"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Detrás de cada victoria quedan soldados muertos. Quedan pueblos saqueados y casas quemadas. Quedan familias sin techo, en la calle."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "calm", intensity: 0.14}
+    music: {type: "calm-resolve", mood: "coste de cada victoria"}
+    visual:
+      shot: "Camino de pueblo con casas vacías y carros abandonados"
+    claims: ["c-guerra"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "En mil cuatrocientos treinta, Juana cae prisionera, y sale de los campos de batalla. Ya nadie la llama salvadora entre sus enemigos."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "sad", intensity: 0.2}
+    music: {type: "suspense-dark", mood: "Juana cae prisionera"}
+    visual:
+      shot: "Muchacha con armadura rodeada de soldados enemigos en un camino"
+      banner: {title: "La captura de Juana", date: "1430", key_point: "Juana cae prisionera en 1430 cerca de Compiègne"}
+    claims: ["c-captura-1430"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Sus captores la entregan al bando contrario, y Juana ya no manda soldados."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "sad", intensity: 0.24}
+    music: {type: "suspense-dark", mood: "entregada al otro bando"}
+    visual:
+      shot: "Escolta llevando a una prisionera entre dos filas de soldados"
+    claims: ["c-captura-1430"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "La juzgan en Ruan, sola y sin ejército. Allí responde durante meses, con hombres que escriben cada palabra."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "sad", intensity: 0.22}
+    music: {type: "suspense-dark", mood: "juicio en Ruan"}
+    visual:
+      shot: "Muchacha sola ante una mesa de jueces en una sala de piedra"
+      banner: {title: "El juicio de Ruan", date: "1431", key_point: "Juana responde sola ante el tribunal de Ruan"}
+    claims: ["c-proceso-1431"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Juana afirma que escuchó voces del cielo. Sus jueces lo escriben, palabra por palabra, en el proceso."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "sad", intensity: 0.18}
+    music: {type: "suspense-dark", mood: "voces en el proceso"}
+    visual:
+      shot: "Pluma escribiendo en un registro abierto junto a una vela"
+    claims: ["c-voces-testimonio"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Los jueces escriben otra palabra sobre ella, y esa palabra es hereje."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "calm", intensity: 0.1}
+    music: {type: "suspense-dark", mood: "la palabra hereje"}
+    visual:
+      shot: "Página de registro con una sola línea marcada bajo la luz de una vela"
+    claims: ["c-proceso-1431"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "El tribunal condena a la muchacha que ayudó a un rey. Ese rey, Carlos, no mueve un dedo para salvarla."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "angry", intensity: 0.2}
+    music: {type: "tension", mood: "un rey que no salva"}
+    visual:
+      shot: "Trono vacío en una sala lejana mientras escriben en otra"
+    claims: ["c-proceso-1431"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "En mil cuatrocientos treinta y uno, la queman en Ruan. La plaza queda en silencio."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "angry", intensity: 0.26}
+    music: {type: "suspense-dark", mood: "silencio en la plaza de Ruan"}
+    visual:
+      shot: "Plaza de Ruan en silencio vista de lejos, con humo sobre los tejados"
+      banner: {title: "Juana muere en Ruan", date: "1431", key_point: "Juana es quemada en Ruan en 1431"}
+    claims: ["c-muerte-1431"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Una muchacha de unos diecinueve años muere así, sin corona y sin perdón."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "calm", intensity: 0.12}
+    music: {type: "calm-resolve", mood: "una vida cortada en Ruan"}
+    visual:
+      shot: "Estandarte blanco guardado en una caja de madera en penumbra"
+    claims: ["c-muerte-1431"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Veinticinco años después, otro tribunal revisa el caso. La familia vuelve al proceso, y los jueces escuchan. Borra la condena y declara nulo aquel juicio."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "calm", intensity: 0.14}
+    music: {type: "calm-resolve", mood: "el caso vuelve a juicio"}
+    visual:
+      shot: "Jueces leyendo un registro viejo en una sala de piedra"
+      banner: {title: "Juicio revisado", date: "1456", key_point: "Otro tribunal anula la condena de Juana en 1456"}
+      ticker:
+        - {date: "1456", text: "La condena de Juana queda anulada"}
+    claims: ["c-rehabilitacion-1456"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "En mil novecientos veinte, Roma la declara santa, y la muchacha de Domrémy entra en los altares."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "calm", intensity: 0.18}
+    music: {type: "calm-resolve", mood: "santa en los altares"}
+    visual:
+      shot: "Interior de iglesia con velas encendidas y un estandarte blanco en la pared"
+      banner: {title: "Juana, santa", date: "1920", key_point: "Roma declara santa a Juana en 1920"}
+    claims: ["c-canonizacion-1920"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Y ahora vuelve esa primera imagen, la de Orleans. Una muchacha de campo, con armadura, bajo un estandarte."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "angry", intensity: 0.26}
+    music: {type: "tension", mood: "vuelve la imagen de Orleans"}
+    visual:
+      shot: "La misma muchacha con armadura bajo el estandarte ante Orleans"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Para saber quién decide, escucha su juicio palabra por palabra, despacio. Cada juez pregunta, escribe y sentencia."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.32}
+    music: {type: "tension", mood: "escuchar el juicio despacio"}
+    visual:
+      shot: "Registro del juicio abierto sobre una mesa, pluma junto a la página"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Voces, juicio y fuego: ¿santa o bruja? ¿Quién tuvo la última palabra sobre Juana, el tribunal que la quemó o el tribunal que la absolvió?"
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: "angry", intensity: 0.36}
+    music: {type: "suspense-dark", mood: "santa o bruja, quién decide"}
+    visual:
+      shot: "Estandarte blanco entre dos mesas de jueces en penumbra"
+      banner: {title: "Santa o bruja", date: "1431", key_point: "El juicio de Juana quedó entre la condena y la absolución"}
+    claims: []
+    gap: null
+    cta: null
+source_index:
+  c-domremy-1412: "DOCUMENTADO — Joan was born in Domrémy around 1412 (conservative established anchor supplied for this test)."
+  c-guerra: "DOCUMENTADO (general) — France was at war and losing ground in the period before Joan reached Charles; kept as a general context claim."
+  c-audiencia-carlos: "DOCUMENTADO — Joan reached Charles, asked for troops and a banner, and marched with soldiers toward Orleans (conservative established anchor)."
+  c-orleans-1429: "DOCUMENTADO — Joan entered the Orleans campaign in 1429 and the siege was lifted (conservative established anchor)."
+  c-reims-1429: "DOCUMENTADO — Charles was crowned at Reims in 1429 after the Orleans relief."
+  c-captura-1430: "DOCUMENTADO — Joan was captured in 1430 and handed over to the other side (near Compiègne)."
+  c-proceso-1431: "DOCUMENTADO — Joan was tried and condemned at Rouen in 1431; Charles did not rescue her."
+  c-voces-testimonio: "TESTIMONIO DOCUMENTADO — at her trial Joan stated that she heard voices; the narration reports her statement, not the voices as a verified fact."
+  c-muerte-1431: "DOCUMENTADO — Joan was burned at Rouen in 1431, aged about nineteen."
+  c-rehabilitacion-1456: "DOCUMENTADO — a later tribunal reviewed the case and annulled the condemnation in 1456."
+  c-canonizacion-1920: "DOCUMENTADO — Joan was canonized in 1920."

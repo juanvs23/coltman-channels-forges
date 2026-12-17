@@ -1,0 +1,293 @@
+episode: "pasado-oscuro/prueba-prologo-hechos-a-peste-negra"
+lines:
+  - scene: "hook"
+    text: "Mesina recibe tres galeras de Génova, en mil trescientos cuarenta y siete. La mitad de la tripulación viene muerta o agonizando."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: "calm", intensity: 0.1}
+    music: {type: "suspense-dark", mood: "galeras en Mesina"}
+    visual:
+      shot: "Tres galeras entran despacio en el puerto de Mesina al amanecer, cubierta en silencio"
+      banner: {title: "La llegada a Mesina", date: "1347", key_point: "Galeras de Génova con tripulación muerta o agonizando"}
+      ticker:
+        - {date: "1347", text: "Mesina recibe las galeras"}
+    claims: ["c-mesina-1347"]
+    gap: null
+    cta: null
+  - scene: "hook"
+    text: "¿Cómo derriba un barco sin soldados a un mundo entero?"
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1200
+    emotion: {emotion: "afraid", intensity: 0.18}
+    music: {type: "suspense-dark", mood: "la pregunta del barco"}
+    visual:
+      shot: "Un solo barco contra una ciudad amurallada vista desde el mar"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "hook"
+    text: "Para entenderlo, sigue ese barco. No trae soldados ni cañones. Trae hombres enfermos y un puerto abierto."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.22}
+    music: {type: "tension", mood: "seguir el barco"}
+    visual:
+      shot: "Marineros enfermos bajan de una galera junto al muelle de Mesina"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "hook"
+    text: "La razón es simple: ese barco llega a otro puerto antes de que el primero entienda el peligro."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.28}
+    music: {type: "tension", mood: "el peligro llega antes"}
+    visual:
+      shot: "Mapa de rutas marítimas con puertos unidos por líneas en el Mediterráneo"
+      ticker:
+        - {date: "1347", text: "La enfermedad sigue las rutas del mar"}
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Y entonces, la enfermedad sigue el mismo camino. Sale de Mesina y entra en otros puertos del mar Mediterráneo."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.32}
+    music: {type: "tension", mood: "de puerto en puerto"}
+    visual:
+      shot: "Galeras pequeñas cruzando un mar abierto entre costas lejanas"
+    claims: ["c-rutas"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "En varios puertos, cierran las puertas a los barcos nuevos. Nadie quiere recibir hombres enfermos ni mercancía de un barco enfermo."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "angry", intensity: 0.36}
+    music: {type: "tension", mood: "puertas cerradas en el puerto"}
+    visual:
+      shot: "Puertas de madera cerradas en un puerto, barcos esperando fuera"
+      banner: {title: "Puertos que cierran", date: "1347", key_point: "Varios puertos cierran sus puertas a barcos nuevos"}
+    claims: ["c-puertos-cierran"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "En algunas casas, ya no queda nadie para abrir. Las mesas quedan puestas y nadie vuelve a sentarse."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "calm", intensity: 0.14}
+    music: {type: "calm-resolve", mood: "casas vacías"}
+    visual:
+      shot: "Interior vacío con una mesa puesta y sillas sin nadie"
+    claims: ["c-puertos-cierran"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Los mercados se quedan sin compradores, los talleres se quedan sin manos. El hambre llega después."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "sad", intensity: 0.2}
+    music: {type: "calm-resolve", mood: "mercados detenidos"}
+    visual:
+      shot: "Mercado vacío al mediodía, puestos cerrados y calle sola"
+    claims: ["c-cronicas"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "La enfermedad no se queda en el mar. Sigue los carros y los caminos. Pueblo tras pueblo, la noticia llega tarde."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "calm", intensity: 0.1}
+    music: {type: "neutral-bed", mood: "caminos hacia el interior"}
+    visual:
+      shot: "Carros con sacos avanzando por un camino de tierra entre pueblos"
+    claims: ["c-rutas"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Muchas familias intentan huir de las ciudades enfermas, dejan casas y trabajo. Caminan sin saber a dónde ir."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "afraid", intensity: 0.2}
+    music: {type: "tension", mood: "huida de las ciudades"}
+    visual:
+      shot: "Familia con un hatillo saliendo por una puerta de ciudad al amanecer"
+    claims: ["c-rutas"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Detrás de cada puerta cerrada, quedan familias enteras sin ayuda. Nadie entra. Nadie sale. Esa gente importaba."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "sad", intensity: 0.24}
+    music: {type: "calm-resolve", mood: "familias sin ayuda"}
+    visual:
+      shot: "Puerta cerrada de una casa humilde en una calle desierta"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Los señores cierran sus muros altos: guardan piedras y almacenes. No guardan a nadie de lo ya entrado."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "calm", intensity: 0.12}
+    music: {type: "neutral-bed", mood: "muros que no bastan"}
+    visual:
+      shot: "Muro alto de una ciudad con viajeros entrando por la puerta principal"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Los guardias miran el horizonte, con las manos vacías. Esperan banderas y soldados. Ese enemigo no trae nada."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.22}
+    music: {type: "tension", mood: "un enemigo sin banderas"}
+    visual:
+      shot: "Guardias en una torre mirando un camino vacío sin ejército a la vista"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Las crónicas guardan el camino de la enfermedad: puertos, años y casas vacías. No guardan una explicación completa."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.26}
+    music: {type: "suspense-dark", mood: "lo que guardan las crónicas"}
+    visual:
+      shot: "Manos sobre un registro viejo junto a una vela baja"
+    claims: ["c-cronicas"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Hablan de fiebre alta, y de muerte rápida. Hablan de callejas vacías y de trabajo detenido."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.3}
+    music: {type: "suspense-dark", mood: "muerte rápida en las casas"}
+    visual:
+      shot: "Calle estrecha y vacía junto a puertas cerradas"
+    claims: ["c-cronicas"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Faltan manos para cuidar enfermos, faltan manos para enterrar muertos. Faltan voces para rezar junto a las camas."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "angry", intensity: 0.34}
+    music: {type: "tension", mood: "manos que faltan"}
+    visual:
+      shot: "Camas vacías en una sala grande con luz de tarde"
+    claims: ["c-cronicas"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Pasan los años, y la enfermedad vuelve. Vuelve a puertos que ya habían abierto. Vuelve a ciudades que creían haber terminado."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.36}
+    music: {type: "tension", mood: "la enfermedad vuelve"}
+    visual:
+      shot: "Puertas de puerto abiertas de nuevo bajo un cielo gris"
+      ticker:
+        - {date: "1350", text: "La enfermedad vuelve en años siguientes"}
+    claims: ["c-olas"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Ningún rey gana esa guerra con un ejército: el enemigo no espera en un campo. Avanza con la gente que viaja."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.38}
+    music: {type: "tension", mood: "sin campo de batalla"}
+    visual:
+      shot: "Un camino lleno de viajeros sin soldados ni banderas"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Un barco rápido cruza el mar en semanas, un mensajero a pie tarda mucho más en tierra."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.34}
+    music: {type: "tension", mood: "más rápido que un mensajero"}
+    visual:
+      shot: "Galera con velas extendidas y un camino solitario en tierra"
+    claims: ["c-rutas"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Por eso, muchos puertos cierran tarde. Cierran cuando el barco ya descargó y los hombres ya entraron."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "calm", intensity: 0.14}
+    music: {type: "suspense-dark", mood: "puertas que cierran tarde"}
+    visual:
+      shot: "Mercaderes bajando cajas de una galera mientras cierran una puerta lejana"
+    claims: ["c-puertos-cierran"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Y ahora, escucha otra vez el puerto de Mesina. Tres galeras entran despacio. La mitad de la tripulación viene muerta o agonizando."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 1000
+    emotion: {emotion: "afraid", intensity: 0.22}
+    music: {type: "suspense-dark", mood: "vuelve el barco de Mesina"}
+    visual:
+      shot: "Las mismas tres galeras entrando despacio en la bahía de Mesina"
+    claims: ["c-mesina-1347"]
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "Para entender qué mataba, sigue ese camino desde Mesina. El camino ya muestra dónde golpeó primero."
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 800
+    emotion: {emotion: "angry", intensity: 0.3}
+    music: {type: "tension", mood: "sigue el camino del barco"}
+    visual:
+      shot: "Línea de ruta sobre un mapa viejo desde Mesina hacia otros puertos"
+    claims: []
+    gap: null
+    cta: null
+  - scene: "escalation"
+    text: "¿Qué mataba de verdad a esa gente, y por qué avanzaba más rápido que cualquier ejército?"
+    voice: "narration"
+    speaker: null
+    pause_after_ms: 600
+    emotion: {emotion: "angry", intensity: 0.36}
+    music: {type: "suspense-dark", mood: "la pregunta sin pagar"}
+    visual:
+      shot: "Barco alejándose de Mesina hacia un mar abierto al anochecer"
+      banner: {title: "El barco de Mesina", date: "1347", key_point: "Un barco sin ejército abre la pregunta del episodio"}
+    claims: []
+    gap: null
+    cta: null
+source_index:
+  c-mesina-1347: "DOCUMENTADO — Genoese galleys reached Messina in 1347 with much of the crew dead or dying; plague entered Europe through Mediterranean ports in that period (conservative established anchor supplied for this test)."
+  c-rutas: "DOCUMENTADO — the plague spread from port to port along sea and land trade routes in the following years, with people moving between towns; the transmission mechanism is not asserted in the narration."
+  c-puertos-cierran: "DOCUMENTADO (general) — ports and towns closed doors and restricted entry as the disease arrived, and houses emptied in affected places; kept as a conservative general claim, not a single-city record."
+  c-cronicas: "REGISTRO — contemporary chronicles broadly record high fever, rapid death in whole houses, empty streets and stopped work; no specific transmission mechanism is asserted."
+  c-olas: "DOCUMENTADO — the disease returned in waves over the following years."

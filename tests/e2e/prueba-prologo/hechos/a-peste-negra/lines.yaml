@@ -1,0 +1,110 @@
+episode: pasado-oscuro/prueba-prologo-hechos-a-peste-negra
+channel: pasado-oscuro
+note: Plain line index of segmented.yaml for review (same texts, same order). Source of truth is segmented.yaml.
+lines:
+- n: 1
+  scene: hook
+  text: Mesina recibe tres galeras de Génova, en mil trescientos cuarenta y siete. La mitad de la tripulación viene muerta o agonizando.
+  claims:
+  - c-mesina-1347
+- n: 2
+  scene: hook
+  text: ¿Cómo derriba un barco sin soldados a un mundo entero?
+  claims: []
+- n: 3
+  scene: hook
+  text: Para entenderlo, sigue ese barco. No trae soldados ni cañones. Trae hombres enfermos y un puerto abierto.
+  claims: []
+- n: 4
+  scene: hook
+  text: 'La razón es simple: ese barco llega a otro puerto antes de que el primero entienda el peligro.'
+  claims: []
+- n: 5
+  scene: escalation
+  text: Y entonces, la enfermedad sigue el mismo camino. Sale de Mesina y entra en otros puertos del mar Mediterráneo.
+  claims:
+  - c-rutas
+- n: 6
+  scene: escalation
+  text: En varios puertos, cierran las puertas a los barcos nuevos. Nadie quiere recibir hombres enfermos ni mercancía de un barco enfermo.
+  claims:
+  - c-puertos-cierran
+- n: 7
+  scene: escalation
+  text: En algunas casas, ya no queda nadie para abrir. Las mesas quedan puestas y nadie vuelve a sentarse.
+  claims:
+  - c-puertos-cierran
+- n: 8
+  scene: escalation
+  text: Los mercados se quedan sin compradores, los talleres se quedan sin manos. El hambre llega después.
+  claims:
+  - c-cronicas
+- n: 9
+  scene: escalation
+  text: La enfermedad no se queda en el mar. Sigue los carros y los caminos. Pueblo tras pueblo, la noticia llega tarde.
+  claims:
+  - c-rutas
+- n: 10
+  scene: escalation
+  text: Muchas familias intentan huir de las ciudades enfermas, dejan casas y trabajo. Caminan sin saber a dónde ir.
+  claims:
+  - c-rutas
+- n: 11
+  scene: escalation
+  text: Detrás de cada puerta cerrada, quedan familias enteras sin ayuda. Nadie entra. Nadie sale. Esa gente importaba.
+  claims: []
+- n: 12
+  scene: escalation
+  text: 'Los señores cierran sus muros altos: guardan piedras y almacenes. No guardan a nadie de lo ya entrado.'
+  claims: []
+- n: 13
+  scene: escalation
+  text: Los guardias miran el horizonte, con las manos vacías. Esperan banderas y soldados. Ese enemigo no trae nada.
+  claims: []
+- n: 14
+  scene: escalation
+  text: 'Las crónicas guardan el camino de la enfermedad: puertos, años y casas vacías. No guardan una explicación completa.'
+  claims:
+  - c-cronicas
+- n: 15
+  scene: escalation
+  text: Hablan de fiebre alta, y de muerte rápida. Hablan de callejas vacías y de trabajo detenido.
+  claims:
+  - c-cronicas
+- n: 16
+  scene: escalation
+  text: Faltan manos para cuidar enfermos, faltan manos para enterrar muertos. Faltan voces para rezar junto a las camas.
+  claims:
+  - c-cronicas
+- n: 17
+  scene: escalation
+  text: Pasan los años, y la enfermedad vuelve. Vuelve a puertos que ya habían abierto. Vuelve a ciudades que creían haber terminado.
+  claims:
+  - c-olas
+- n: 18
+  scene: escalation
+  text: 'Ningún rey gana esa guerra con un ejército: el enemigo no espera en un campo. Avanza con la gente que viaja.'
+  claims: []
+- n: 19
+  scene: escalation
+  text: Un barco rápido cruza el mar en semanas, un mensajero a pie tarda mucho más en tierra.
+  claims:
+  - c-rutas
+- n: 20
+  scene: escalation
+  text: Por eso, muchos puertos cierran tarde. Cierran cuando el barco ya descargó y los hombres ya entraron.
+  claims:
+  - c-puertos-cierran
+- n: 21
+  scene: escalation
+  text: Y ahora, escucha otra vez el puerto de Mesina. Tres galeras entran despacio. La mitad de la tripulación viene muerta o agonizando.
+  claims:
+  - c-mesina-1347
+- n: 22
+  scene: escalation
+  text: Para entender qué mataba, sigue ese camino desde Mesina. El camino ya muestra dónde golpeó primero.
+  claims: []
+- n: 23
+  scene: escalation
+  text: ¿Qué mataba de verdad a esa gente, y por qué avanzaba más rápido que cualquier ejército?
+  claims: []

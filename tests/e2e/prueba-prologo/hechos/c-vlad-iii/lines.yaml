@@ -1,0 +1,116 @@
+episode: pasado-oscuro/prueba-prologo-hechos-c-vlad-iii
+channel: pasado-oscuro
+note: Plain line index of segmented.yaml for review (same texts, same order). Source of truth is segmented.yaml.
+lines:
+- n: 1
+  scene: hook
+  text: Mil cuatrocientos sesenta y dos, Valaquia. Vlad ataca de noche un campamento otomano. Atrás, estacas de madera con niebla.
+  claims:
+  - c-campana-1462
+- n: 2
+  scene: hook
+  text: ¿El monstruo de los cuentos o un príncipe que defiende una frontera?
+  claims: []
+- n: 3
+  scene: hook
+  text: Para entenderlo, mira primero su frontera. Valaquia queda entre dos poderes grandes, y dos ejércitos cerca. Hungría y el Imperio otomano miran ese paso desde fuera.
+  claims:
+  - c-frontera-valaquia
+- n: 4
+  scene: hook
+  text: La razón es simple. Un príncipe con pocos soldados pelea con miedo, sorpresa y golpes de noche.
+  claims: []
+- n: 5
+  scene: escalation
+  text: En mil cuatrocientos sesenta y dos, los otomanos cruzan para castigar su rebeldía. Vlad les sale al paso, antes de que lleguen a sus pueblos.
+  claims:
+  - c-campana-1462
+- n: 6
+  scene: escalation
+  text: Las fuentes de su tiempo hablan de empalamientos, y de un miedo grande entre sus enemigos.
+  claims:
+  - c-reputacion-estacas
+- n: 7
+  scene: escalation
+  text: El ataque nocturno siembra confusión en tiendas y caminos. Los otomanos buscan al príncipe, y no lo encuentran en el sitio previsto.
+  claims:
+  - c-campana-1462
+- n: 8
+  scene: escalation
+  text: Ahora vuelve atrás. Vlad es hijo de Vlad Dracul, y crece en una corte pequeña.
+  claims:
+  - c-padre-dracul
+- n: 9
+  scene: escalation
+  text: De joven, los otomanos lo tienen como rehén. Allí aprende su lengua, y allí aprende su poder. Vlad vuelve años después, y ya no es un niño.
+  claims:
+  - c-rehen-otomano
+  - c-reinado-valaquia
+- n: 10
+  scene: escalation
+  text: Ya adulto, gobierna Valaquia en dos tramos, desde mil cuatrocientos cincuenta y seis.
+  claims:
+  - c-reinado-valaquia
+- n: 11
+  scene: escalation
+  text: 'Su trabajo es claro: guarda la frontera contra un imperio mayor que su país.'
+  claims:
+  - c-frontera-valaquia
+- n: 12
+  scene: escalation
+  text: Los enviados firman lejos de Valaquia. Los soldados mueren cerca de sus pueblos, en la misma frontera.
+  claims: []
+- n: 13
+  scene: escalation
+  text: Los pueblos pagan con casas quemadas, y con hijos perdidos cada vez que cruza un ejército.
+  claims:
+  - c-frontera-valaquia
+- n: 14
+  scene: escalation
+  text: Cuando cruza un ejército, los campos quedan sin cosecha. Las casas quedan sin pan, y los caminos quedan sin gente.
+  claims:
+  - c-frontera-valaquia
+- n: 15
+  scene: escalation
+  text: Sus enemigos lo llaman tirano, y cuentan historias terribles. Sus defensores lo llaman escudo de la frontera.
+  claims:
+  - c-reputacion-estacas
+- n: 16
+  scene: escalation
+  text: Nadie sabe hoy cuántas de esas historias son ciertas, y cuántas creció el miedo al contarlas.
+  claims: []
+- n: 17
+  scene: escalation
+  text: En mil cuatrocientos sesenta y dos, Vlad pierde el trono tras esa campaña.
+  claims:
+  - c-reinado-valaquia
+- n: 18
+  scene: escalation
+  text: El empalamiento era su castigo más temido, dicen las fuentes de entonces.
+  claims:
+  - c-reputacion-estacas
+- n: 19
+  scene: escalation
+  text: Sus enemigos también castigan con dureza, y escriben sus propias historias de miedo.
+  claims: []
+- n: 20
+  scene: escalation
+  text: 'Con los años, los cuentos lo unen a otro nombre: Drácula. El nombre viaja de corte en corte, con miedo nuevo cada vez.'
+  claims: []
+- n: 21
+  scene: escalation
+  text: En mil ochocientos noventa y siete, Bram Stoker publica una novela llamada Drácula.
+  claims:
+  - c-novela-1897
+- n: 22
+  scene: escalation
+  text: Y ahora vuelve la primera imagen, la de la colina. Estacas de madera, niebla, y un ataque de noche.
+  claims: []
+- n: 23
+  scene: escalation
+  text: Para saber cómo un príncipe de frontera se vuelve monstruo de cuento, sigue su vida desde el principio.
+  claims: []
+- n: 24
+  scene: escalation
+  text: ¿Fue Vlad un príncipe que defendió su frontera, o el monstruo que cuentan los cuentos? ¿Cómo nace Drácula de un hombre real?
+  claims: []

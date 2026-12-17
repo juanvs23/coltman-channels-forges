@@ -1,0 +1,119 @@
+episode: pasado-oscuro/prueba-prologo-hechos-b-juana-de-arco
+channel: pasado-oscuro
+note: Plain line index of segmented.yaml for review (same texts, same order). Source of truth is segmented.yaml.
+lines:
+- n: 1
+  scene: hook
+  text: Orleans, mil cuatrocientos veintinueve. Una muchacha de campo entra con armadura y estandarte, y los soldados la siguen.
+  claims:
+  - c-orleans-1429
+- n: 2
+  scene: hook
+  text: ¿Una muchacha de campo o una salvadora enviada por el cielo?
+  claims: []
+- n: 3
+  scene: hook
+  text: Para entenderlo, empieza en Domrémy. Juana trabaja en el campo, cuida animales y reza en la iglesia del pueblo.
+  claims:
+  - c-domremy-1412
+- n: 4
+  scene: hook
+  text: La razón es simple. Francia lleva años en guerra, pierde batallas y ya no cree en sus jefes.
+  claims:
+  - c-guerra
+- n: 5
+  scene: escalation
+  text: Los pueblos pagan impuestos, entierran hijos y esperan malas noticias cada semana.
+  claims:
+  - c-guerra
+- n: 6
+  scene: escalation
+  text: Con unos diecisiete años, Juana llega ante Carlos. Pide soldados, un estandarte y paso libre hacia Orleans.
+  claims:
+  - c-audiencia-carlos
+- n: 7
+  scene: escalation
+  text: Los soldados miran su estandarte blanco, y marchan detrás de ella paso a paso.
+  claims:
+  - c-audiencia-carlos
+- n: 8
+  scene: escalation
+  text: Y Orleans resiste. Los soldados franceses atacan con más fuerza, y la ciudad sale del sitio. La noticia corre por Francia.
+  claims:
+  - c-orleans-1429
+- n: 9
+  scene: escalation
+  text: Después, en mil cuatrocientos veintinueve, Carlos entra en Reims y recibe la corona de Francia.
+  claims:
+  - c-reims-1429
+- n: 10
+  scene: escalation
+  text: Una muchacha sin título abre camino a un rey. Los nobles miran, escuchan y no saben qué hacer con ella.
+  claims: []
+- n: 11
+  scene: escalation
+  text: Detrás de cada victoria quedan soldados muertos. Quedan pueblos saqueados y casas quemadas. Quedan familias sin techo, en la calle.
+  claims:
+  - c-guerra
+- n: 12
+  scene: escalation
+  text: En mil cuatrocientos treinta, Juana cae prisionera, y sale de los campos de batalla. Ya nadie la llama salvadora entre sus enemigos.
+  claims:
+  - c-captura-1430
+- n: 13
+  scene: escalation
+  text: Sus captores la entregan al bando contrario, y Juana ya no manda soldados.
+  claims:
+  - c-captura-1430
+- n: 14
+  scene: escalation
+  text: La juzgan en Ruan, sola y sin ejército. Allí responde durante meses, con hombres que escriben cada palabra.
+  claims:
+  - c-proceso-1431
+- n: 15
+  scene: escalation
+  text: Juana afirma que escuchó voces del cielo. Sus jueces lo escriben, palabra por palabra, en el proceso.
+  claims:
+  - c-voces-testimonio
+- n: 16
+  scene: escalation
+  text: Los jueces escriben otra palabra sobre ella, y esa palabra es hereje.
+  claims:
+  - c-proceso-1431
+- n: 17
+  scene: escalation
+  text: El tribunal condena a la muchacha que ayudó a un rey. Ese rey, Carlos, no mueve un dedo para salvarla.
+  claims:
+  - c-proceso-1431
+- n: 18
+  scene: escalation
+  text: En mil cuatrocientos treinta y uno, la queman en Ruan. La plaza queda en silencio.
+  claims:
+  - c-muerte-1431
+- n: 19
+  scene: escalation
+  text: Una muchacha de unos diecinueve años muere así, sin corona y sin perdón.
+  claims:
+  - c-muerte-1431
+- n: 20
+  scene: escalation
+  text: Veinticinco años después, otro tribunal revisa el caso. La familia vuelve al proceso, y los jueces escuchan. Borra la condena y declara nulo aquel juicio.
+  claims:
+  - c-rehabilitacion-1456
+- n: 21
+  scene: escalation
+  text: En mil novecientos veinte, Roma la declara santa, y la muchacha de Domrémy entra en los altares.
+  claims:
+  - c-canonizacion-1920
+- n: 22
+  scene: escalation
+  text: Y ahora vuelve esa primera imagen, la de Orleans. Una muchacha de campo, con armadura, bajo un estandarte.
+  claims: []
+- n: 23
+  scene: escalation
+  text: Para saber quién decide, escucha su juicio palabra por palabra, despacio. Cada juez pregunta, escribe y sentencia.
+  claims: []
+- n: 24
+  scene: escalation
+  text: 'Voces, juicio y fuego: ¿santa o bruja? ¿Quién tuvo la última palabra sobre Juana, el tribunal que la quemó o el tribunal que la absolvió?'
+  claims: []
