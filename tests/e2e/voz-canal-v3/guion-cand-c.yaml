@@ -1,0 +1,13 @@
+title: voz-canal-v3 candidato c
+lines:
+- voice: voz-v3-c
+  text: Castillo de Csejte. Mil seiscientos diez. La condesa recibe a una joven, y esa joven no sale nunca.
+  pause_after_ms: 600
+- voice: voz-v3-c
+  text: Dicen que se baña en la sangre de las muchachas, para no envejecer. Eso lo cuenta el pueblo.
+  pause_after_ms: 800
+  emotion: {angry: 1.0, intensity: 0.3}
+- voice: voz-v3-c
+  text: ¿Qué fue esa mujer de verdad? ¿La condesa de Csejte, o la vampiresa?
+  pause_after_ms: 700
+  emotion: {angry: 1.0, intensity: 0.12}
