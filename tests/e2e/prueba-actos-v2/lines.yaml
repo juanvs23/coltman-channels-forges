@@ -1,0 +1,248 @@
+episode: pasado-oscuro/prueba-actos-v2
+lines:
+- n: 1
+  scene: hook
+  text: En octubre de mil trescientos cuarenta y siete, unos barcos genoveses tocaron Mesina, y el puerto entero quedó en silencio.
+- n: 2
+  scene: hook
+  text: 'Venían de mares lejanos con hombres enfermos a bordo: era un monstruo sin cara, que entraba callado en el puerto.'
+- n: 3
+  scene: hook
+  text: Primero caían los hombres del muelle, después los de las casas, y luego nadie contaba bien los entierros de la noche.
+- n: 4
+  scene: hook
+  text: Las campanas sonaban al amanecer, sonaban al mediodía, sonaban al anochecer, y por la noche sonaban por todas partes.
+- n: 5
+  scene: hook
+  text: La gente cerraba sus entradas, rezaba en voz baja y miraba el muelle, sin saber qué nave traía el golpe siguiente.
+- n: 6
+  scene: hook
+  text: En las casas sonaba un rezo bajito, en la calle sonaba el silencio, y en el puerto nadie levantaba la vista.
+- n: 7
+  scene: hook
+  text: ¿Quién trajo esa muerte a Mesina, y por qué ninguna puerta, ningún guardia y ningún rezo la detuvieron al entrar?
+- n: 8
+  scene: hook
+  text: Para entenderlo, hay que retroceder unos años, a un mundo lleno de barcos, de pan, de fe y de mercados.
+- n: 9
+  scene: context
+  text: Estamos antes de mil trescientos cuarenta y siete, en pueblos del Mediterráneo, unidos por naves, muelles y caminos.
+- n: 10
+  scene: context
+  text: Esos barcos llevaban grano, sal, madera, telas y aceite, y volvían cargados de noticias, de gente y de trabajo.
+- n: 11
+  scene: context
+  text: Una nave salía de una costa tranquila, paraba en otra costa, y la misma gente pasaba de pueblo en pueblo.
+- n: 12
+  scene: context
+  text: 'El pueblo vivía del muelle cada día: allí se vendía el pan, se pagaba el trabajo y corrían las noticias.'
+- n: 13
+  scene: context
+  text: Arriba mandaban el obispo, el señor y el consejo, y abajo trabajaba casi todo el pueblo desde el amanecer.
+- n: 14
+  scene: context
+  text: Los artesanos se juntaban en gremios, talleres con reglas propias, y cada oficio guardaba su calle y su esquina.
+- n: 15
+  scene: context
+  text: Al amanecer sonaba la primera campana, se abría el mercado y cada familia salía de casa con su canasta.
+- n: 16
+  scene: context
+  text: La gente iba a misa, rezaba en las procesiones y pedía ayuda a Dios cuando llegaba una enfermedad grave.
+- n: 17
+  scene: context
+  text: Cuando alguien caía enfermo, venía el médico, lo miraba en silencio y ordenaba sacarle sangre, purgas y hierbas.
+- n: 18
+  scene: context
+  text: Los médicos leían a los autores antiguos, y muchos creían que un aire malo traía la enfermedad a la casa.
+- n: 19
+  scene: context
+  text: Otros creían que Dios castigaba a la ciudad, que el aire estaba corrompido o que alguien había envenenado el agua.
+- n: 20
+  scene: context
+  text: El enfermo guardaba cama en una casa pequeña, y su familia le traía agua, sopa caliente y rezos bajitos.
+- n: 21
+  scene: context
+  text: Si moría, lo enterraban junto a la iglesia, con la familia alrededor, como se había hecho siempre en el pueblo.
+- n: 22
+  scene: context
+  text: 'Todo ese mundo era fuerte y frágil al mismo tiempo: fuerte porque comerciaba, frágil porque todo llegaba por barco.'
+- n: 23
+  scene: context
+  text: Nadie vigilaba cada barco que entraba, porque el puerto era la vida, y cerrarlo era parar la ciudad entera.
+- n: 24
+  scene: context
+  text: La vida seguía igual cada mañana, con barcos, pan y campanas, como si nada fuera a cambiar nunca.
+- n: 25
+  scene: context
+  text: Mientras tanto, en puertos lejanos del este circulaban noticias de muertes extrañas, contadas bajito, de boca en boca.
+- n: 26
+  scene: context
+  text: 'Ese era el mundo antes de la llegada: barcos, fe, médicos, consejos y calles llenas cada mañana temprano.'
+- n: 27
+  scene: escalation
+  text: Y entonces, en octubre de mil trescientos cuarenta y siete, la noticia dejó de ser lejana para Mesina.
+- n: 28
+  scene: escalation
+  text: Unos barcos grandes de Génova llegaron a Mesina con hombres enfermos, y el puerto se llenó de preguntas.
+- n: 29
+  scene: escalation
+  text: Los cronistas, los hombres que escribían lo que pasaba, contaron que muchos de esos hombres murieron pronto.
+- n: 30
+  scene: escalation
+  text: 'El pueblo no supo qué hacer al principio: unos querían cerrar el muelle y otros querían seguir vendiendo.'
+- n: 31
+  scene: escalation
+  text: El consejo hablaba de guardias y de entradas cerradas, mientras las madres llevaban a los enfermos a sus hogares.
+- n: 32
+  scene: escalation
+  text: En la iglesia se rezaba por la ciudad, se sacaban imágenes a la calle y se pedía perdón a Dios.
+- n: 33
+  scene: escalation
+  text: Y en los hogares, las familias cuidaban a los suyos, les daban agua y cerraban la puerta con miedo.
+- n: 34
+  scene: escalation
+  text: Pero la nave siguiente ya venía hacia el muelle, y el muelle de al lado esperaba su turno tranquilo.
+- n: 35
+  scene: escalation
+  text: Mesina avisó a otros muelles por nave, y aun así la enfermedad siguió de muelle en muelle, de calle en calle.
+- n: 36
+  scene: escalation
+  text: Génova y Venecia recibieron la misma noticia, y el miedo, que ya viajaba en nave, cambió de muelle sin pedir permiso.
+- n: 37
+  scene: escalation
+  text: Marsella y otros muelles del sur la vieron llegar poco después, por mar, por tierra y con la gente.
+- n: 38
+  scene: escalation
+  text: Cada pueblo creyó que podía pararla en su entrada, hasta que la muerte ya estaba dentro de los hogares.
+- n: 39
+  scene: escalation
+  text: Los médicos escribían recetas, los sacerdotes visitaban enfermos y los consejos discutían si cerrar, enterrar fuera o esperar.
+- n: 40
+  scene: escalation
+  text: Algunos pueblos prohibieron que entraran naves enfermas, otros guardaron sus entradas y otros solo rezaron más fuerte.
+- n: 41
+  scene: escalation
+  text: Pero las naves seguían llegando, porque el pan no espera, y el pueblo come cada día gracias al muelle.
+- n: 42
+  scene: escalation
+  text: Mientras tanto, las noticias corrían más rápido que la enfermedad, y cada puerto oía el miedo antes que las campanas.
+- n: 43
+  scene: escalation
+  text: La pregunta ya no era si llegaría al pueblo siguiente, sino cuánto tardaría en cruzar la entrada.
+- n: 44
+  scene: escalation
+  text: 'Esa noche, en Mesina, nadie cerró el mar entero: solo se cerró una puerta, y las demás siguieron abiertas.'
+- n: 45
+  scene: reveal
+  text: En mil trescientos cuarenta y ocho, la peste ya estaba en muchas ciudades, y subía por caminos, ríos y costas.
+- n: 46
+  scene: reveal
+  text: Llegaba con naves, con carretas y con gente que huía, y entraba en los hogares sin llamar a la entrada.
+- n: 47
+  scene: reveal
+  text: Los enfermos tenían fiebre alta, dolor en todo el cuerpo y unas hinchazones dolorosas, que entonces llamaban bubones.
+- n: 48
+  scene: reveal
+  text: Algunos morían en pocos días, otros tardaban más, y nadie podía decir, con seguridad, quién se salvaría aquella vez.
+- n: 49
+  scene: reveal
+  text: Las iglesias se llenaban de rezos, los médicos cambiaban recetas y muchos hogares quedaban en silencio con la entrada cerrada.
+- n: 50
+  scene: reveal
+  text: En muchas ciudades ya no enterraban a cada muerto junto a la iglesia, sino en hoyos grandes, donde cabían muchos juntos.
+- n: 51
+  scene: reveal
+  text: Los enterradores trabajaban día y noche, las campanas sonaban sin parar y los vivos pasaban junto a los muertos en silencio.
+- n: 52
+  scene: reveal
+  text: El trabajo se paraba en los talleres y en los mercados, porque faltaban manos para amasar, cargar, coser y enterrar.
+- n: 53
+  scene: reveal
+  text: Y detrás de cada casa cerrada había personas con oficio, familia y nombre, y merecen respeto, sin una palabra de más.
+- n: 54
+  scene: reveal
+  text: Y ahora, sin adornos, cada camino llega a su respuesta, y cada respuesta llega solo hasta el papel.
+- n: 55
+  scene: turn
+  text: 'La respuesta clara es esta: se movió con el mundo de cada día, por puertos, barcos, caminos y casas.'
+- n: 56
+  scene: turn
+  text: Cada barco que entraba con enfermos podía llevar la muerte al puerto siguiente, y cada camino hacía lo mismo tierra adentro.
+- n: 57
+  scene: turn
+  text: Los cronistas vieron ciudades calladas, mercados sin gente y casas cerradas, y escribieron solo lo que tenían delante.
+- n: 58
+  scene: turn
+  text: También vieron morir a mucha gente en poco tiempo, en ciudades distintas, durante esos años terribles y largos.
+- n: 59
+  scene: turn
+  text: Los médicos de entonces hablaban de un aire corrompido, los sacerdotes pedían perdón a Dios, y muchos buscaban un veneno.
+- n: 60
+  scene: turn
+  text: 'Lo que sí vieron fue claro: enfermos en las naves, muertos en los hogares y miedo en cada entrada del pueblo.'
+- n: 61
+  scene: turn
+  text: ¿Cómo pasaba exactamente de una persona a otra? Eso no lo supieron entonces, y hoy no se cierra en una sola vía.
+- n: 62
+  scene: turn
+  text: 'No hace falta inventar una certeza que el papel no trae: la vía exacta sigue abierta, y se dice así, claro.'
+- n: 63
+  scene: turn
+  text: Y en algunos lugares, esa incertidumbre buscó culpables, y muchos judíos fueron golpeados o muertos por gente de su propia ciudad.
+- n: 64
+  scene: turn
+  text: Los consejos pusieron guardias y cerraron entradas, muchos tarde, cuando la enfermedad ya estaba dentro de los hogares.
+- n: 65
+  scene: turn
+  text: 'El golpe mayor quedó en el trabajo: menos manos en los campos, menos gente en los talleres y mercados casi vacíos.'
+- n: 66
+  scene: turn
+  text: 'Así se pagó la promesa del puerto: la muerte entró por el mismo mundo que la movía cada día.'
+- n: 67
+  scene: closure
+  text: Cuando las muertes bajaron, cada ciudad miró sus calles y contó lo que quedaba en pie, y lo que faltaba.
+- n: 68
+  scene: closure
+  text: Faltaban campesinos en los campos, faltaban oficiales en los talleres y faltaban sacerdotes en muchas iglesias pequeñas.
+- n: 69
+  scene: closure
+  text: Las casas vacías esperaban en las calles, las tierras sin sembrar esperaban en el campo y el pan escaseaba al principio.
+- n: 70
+  scene: closure
+  text: En muchos lugares, quienes quedaban para sembrar pidieron más por su trabajo, porque había menos manos y la misma necesidad de pan.
+- n: 71
+  scene: closure
+  text: Algunos señores quisieron mandar como antes, con rentas y trabajos de siempre, pero la tierra vacía no obedecía.
+- n: 72
+  scene: closure
+  text: La Iglesia había perdido sacerdotes y gente de misa, y aun así siguió enterrando, rezando y mandando en cada parroquia.
+- n: 73
+  scene: closure
+  text: 'El comercio no murió con la peste: los barcos siguieron entrando, aunque cada puerto miró dos veces a cada barco.'
+- n: 74
+  scene: closure
+  text: La medicina no encontró una respuesta segura en esos años, y los médicos siguieron recetando, rezando y probando remedios.
+- n: 75
+  scene: closure
+  text: El mundo cambió porque cambió el número de manos, de bocas y de casas llenas en cada calle y pueblo.
+- n: 76
+  scene: closure
+  text: Lo que se rompió no volvió a ser igual, y lo que quedó en pie tampoco fue exactamente lo anterior.
+- n: 77
+  scene: cta
+  text: 'Si esta historia te dejó pensando, cuéntalo en los comentarios con calma: tu respuesta también forma parte de ella.'
+- n: 78
+  scene: cta
+  text: 'Y si quieres seguir caminando por estos puertos oscuros, suscríbete: cada semana abrimos una historia nueva aquí.'
+- n: 79
+  scene: cta
+  text: La próxima historia traerá otro puerto, otro papel y otra pregunta que el papel no cierra solo, nunca.
+- n: 80
+  scene: cta
+  text: Gracias por escuchar hasta el final, y por mirar de frente una historia que todavía duele.
+- n: 81
+  scene: cta
+  text: Hasta aquí llega esta peste, y desde aquí la historia sigue por otros muelles y otros senderos.
+- n: 82
+  scene: cta
+  text: 'Hasta la próxima historia: ¿qué cerrarías tú primero, el puerto o tu puerta?'
