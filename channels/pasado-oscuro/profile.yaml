@@ -112,7 +112,11 @@ narrative:
 #             both, in that order.
 # -----------------------------------------------------------------------------
 narrator:
-  voice: storyteller_grave            # [wired]  read into the manifest; catalog P1
+  voice: narrador_qw_a                # [wired]  read into the manifest; catalog P1 —
+                                      # Qwen3-TTS VoiceDesign (qw-a, 89.6 Hz render,
+                                      # operator pick 2026-12-17), narrated by IndexTTS-2.5
+                                      # (voice-forge catalog slug: narrador-qw-a).
+                                      # Supersedes storyteller_grave (kept in both catalogs).
   delivery: dramatic                  # [wired]  read into the manifest; catalog P1
   instruct: >-                        # language: channel
     Peso grave y cercano al micrófono. Baja antes de cada revelación y deja que

@@ -16,3 +16,5 @@
 #   iris_warm    no counterpart in the tool's catalog         -> NOT declared
 lucia_grave: lucia-grave
 storyteller_grave: storyteller-grave   # 2026-12-08: the operator's ear, Chatterbox cloning a generated 34 s reference
+narrador_qw_a: narrador-qw-a           # 2026-12-17: the operator's ear, IndexTTS-2.5 cloning a Qwen-designed
+                                       # reference (voz-qwen take A; evidence tests/e2e/voz-qwen/)

@@ -1,0 +1,13 @@
+# narrador_qw_a — Pasado Oscuro's narrator since 2026-12-17: a designed low
+# voice picked by the operator's ear from the 2026-12 voice-design
+# exploration (stable across takes, 89.6 Hz rendered median, 172 wpm — the
+# deepest candidate closest to the reference narrator's ~79 Hz zone; record:
+# odd/tasks/voice-music-catalog.md). Provenance and the rendering engine
+# live outside the catalog — this entry names WHO speaks, nothing else.
+# Supersedes storyteller_grave (kept in both catalogs). Identity only; how
+# the lines are delivered is `deliveries/`. Provisional like every entry
+# here: `deep` is the one token the design brief and the measured F0
+# support.
+language: es
+pitch: low
+timbre: [deep]
