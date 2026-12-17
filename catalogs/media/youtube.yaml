@@ -20,3 +20,35 @@ rules:
   self_harm: forbidden
   dangerous_acts: forbidden
   misinformation: forbidden
+
+# --- upload (contract §8) ---------------------------------------------------
+# The medium's publication capabilities, what the PublishPort binds to, and
+# what a REAL upload needs. The content policy above is checked BEFORE
+# production; this block is what the upload stage reads. `adapter_status`
+# tracks the ADAPTER, not the policy: a medium can be policy-checked and still
+# have no wired upload path. Adding a platform = add its catalogs/media file
+# + its adapter; nothing here names a tool beyond the adapter id.
+upload:
+  adapter: youtube                 # the PublishPort adapter id (tools/publish.py)
+  metadata_supported:              # what the platform takes; the publication
+    - title                        # schema (schemas/publication.schema.json)
+    - description                  # carries exactly these, per platform
+    - tags
+    - hashtags
+    - thumbnail_text
+    - thumbnail_image
+    - chapters                     # derived from scene starts, never invented
+  title_max_chars: 100
+  description_max_chars: 5000
+  tags_max: 30                     # platform tag count budget (total char
+                                    # budget is the channel's, in the profile)
+  visibility: [private, unlisted, public]
+  default_visibility: private      # §8 L1 — private-first; public is a human
+                                    # decision, never a code default
+  chapters_from_scene_starts: true
+  credentials_for_upload:          # a REAL push needs these; STAGE mode does
+    - youtube_oauth_client_id      # not. The operator wires OAuth (rule 14);
+    - youtube_oauth_client_secret  # the build never probes for or hardcodes them.
+    - youtube_refresh_token
+  adapter_status: stage-ready      # stage mode wired; upload mode sits behind
+                                    # the credential seam above
