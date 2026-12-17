@@ -1,0 +1,38 @@
+{
+  "pass": "voz-qwen-femeninas-v3",
+  "goal": "deeper/graver than qf-7 (193 Hz) AND darker timbre: target spectral centroid ~1800 Hz, F0 ~150-185 Hz, clearly FEMALE (avoid the masculine-reading zone; qf-1 at 107 Hz read male).",
+  "language": "Spanish",
+  "candidates_per_brief": 5,
+  "preview_text": "En el silencio de la noche, el viento recorre las calles vacías del pueblo. Las casas duermen con las puertas cerradas y las ventanas apagadas, mientras la luna alumbra el camino de tierra que baja hacia el valle. Nadie camina por él a estas horas, y sin embargo el camino parece esperar a alguien.",
+  "words_avoided": {
+    "masculine_pushers_v1": ["muy grave", "profunda", "peso de pecho"],
+    "shrill_pushers_v1": ["brillante", "liviana", "ligera", "joven"],
+    "note": "v3 re-admits the timbre-darkness words (oscura/oscuro/grave/profundo) that v1 associated with the male read, BUT each is paired with an explicit feminine anchor (claramente femenino / inequívocamente femenino / voz femenina / mujer / no infantil) and an adult age (38-40). The feminine anchor is the guard; measurement is the safety net — any take that drifts male is rejected by its F0."
+  },
+  "briefs": [
+    {
+      "slug": "qf-8",
+      "lever": "A - moderate darkness, anchored 'grave'",
+      "axis": "timbre darkness words + a single anchored pitch word ('grave pero claramente femenino')",
+      "description": "Mujer de 38 años, voz femenina oscura y cálida, timbre redondo y con cuerpo, grave pero claramente femenino, no infantil, presencia serena, dicción clara, español neutro."
+    },
+    {
+      "slug": "qf-9",
+      "lever": "B - pure timbre darkness, no pitch words",
+      "axis": "darkness carried ONLY by timbre/body words (oscuro, cálido, aterciopelado, redonda, con cuerpo); tests whether timbre wording alone lowers the centroid without dragging F0 down",
+      "description": "Mujer de 40 años, voz femenina de timbre oscuro, cálido y aterciopelado, redonda y con cuerpo, claramente femenino, no infantil, dicción clara, español neutro."
+    },
+    {
+      "slug": "qf-10",
+      "lever": "C - explicit pitch band + timbre darkness",
+      "axis": "v2's proven explicit-Hz lever (holds F0 in the grave-but-female band) combined with timbre-darkness words (v2 lever A worked for pitch precision; here it guards F0 while darkness words aim at the centroid)",
+      "description": "Mujer de 40 años, voz femenina grave en la zona de 155 a 180 Hz, timbre oscuro, cálido y redondo, claramente femenino, no infantil, cuerpo y presencia, dicción clara, español neutro."
+    },
+    {
+      "slug": "qf-11",
+      "lever": "D - darkest probe (max sanctioned dark wording, heavy feminine anchor)",
+      "axis": "floor probe: stacks every task-sanctioned dark word (oscura, grave, profundo, cuerpo, presencia) under the heaviest feminine anchor, to find how dark Qwen goes while staying female. Uses «profundo»/«grave pero femenino» (sanctioned), NOT v1's «profunda»/«muy grave»/«peso de pecho» (failures).",
+      "description": "Mujer de 42 años, voz femenina oscura y grave, timbre redondo y profundo pero claramente femenino, cuerpo y presencia, dicción clara, grave pero femenino, no infantil, español neutro."
+    }
+  ]
+}

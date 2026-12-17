@@ -1,0 +1,13 @@
+title: voz-qwen-femeninas-v3 candidato 8 (lever A - moderate darkness, anchored grave, Qwen3-TTS VoiceDesign design, IndexTTS narration)
+lines:
+- voice: voz-qf-8
+  text: Castillo de Csejte. Mil seiscientos diez. La condesa recibe a una joven, y esa joven no sale nunca.
+  pause_after_ms: 600
+- voice: voz-qf-8
+  text: Dicen que se baña en la sangre de las muchachas, para no envejecer. Eso lo cuenta el pueblo.
+  pause_after_ms: 800
+  emotion: {angry: 1.0, intensity: 0.3}
+- voice: voz-qf-8
+  text: ¿Qué fue esa mujer de verdad? ¿La condesa de Csejte, o la vampiresa?
+  pause_after_ms: 700
+  emotion: {angry: 1.0, intensity: 0.12}
