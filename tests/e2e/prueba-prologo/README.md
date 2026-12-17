@@ -103,15 +103,16 @@ atmosphere lines carry `claims: []`; only the anchor fact (Csejte, 1610) keeps
 **Re-narration BLOCKED — GPU VRAM (not produced this pass).** The cycle is
 `up`/`warm`/`render --fragments --trim`/`join`/`down` with the wired IndexTTS
 (`VOICEFORGE_ADAPTER=indextts VOICEFORGE_SPEECH_ENGINE=indextts`). Before
-`up`, the GPU held only **670–722 MiB free** of 8188 MiB: the session's OWN
+`up`, the GPU held only **666–722 MiB free** of 8188 MiB: the session's OWN
 model host occupies it — `strata-host` (pid 436306, ~5.5 GB,
 `strata_control.runtime --host launch-qwen4-balanced-128k`) + `strata-vision`
 (pid 436286, ~1.15 GB). That is this assistant's qwen4 inference host; it is
 persistent and may NOT be killed (task rule: never kill; killing it would end
 the runtime). IndexTTS-2.5 needs ≈5–6 GB (doctor advisory floor ≥6 GB; v2 used
 ~5.26 GB). Polled the GPU for the full ≤15 min window (60 s cadence, early
-exit at ≥2.5 G free): free stayed **670–722 MiB throughout** — stable, not a
-transient spike. `prologo-limpio-v3.wav` therefore does NOT exist; no
+exit at ≥2.5 G free; 15/15 polls completed): free stayed **666–722 MiB
+throughout** — stable, not a transient spike; the window closed with the GPU
+still blocked. `prologo-limpio-v3.wav` therefore does NOT exist; no
 fragments, no ASR, no hash this pass. **Resume:** re-run the render cycle once
 the GPU frees (≥~6 G free) — the script and `evidence/guion-v3.yaml` are ready.
 
