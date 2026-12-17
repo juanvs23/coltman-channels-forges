@@ -556,6 +556,11 @@ not as a hope:
   Death: raw hook prologue, Act 1 context, Act 2 the road into the
   conflict, Act 3 the conflict, epilogue consequences (the Báthory
   bullets in `craft/scenes.md` are the worked example, not the template).
+  Mechanics (operator, 2026-12-16): every act sells its promise and pays
+  its own part; the central debt travels unpaid until Act 3, where
+  everything explodes, closes if payable, and every path arrives; the
+  epilogue collects what broke and what stayed intact, and carries the
+  farewell.
   Hedging every line («es un cuento») is forbidden: it pays the sale
   before selling it. Full text in `craft/scenes.md` § *Chapter scale*.
 - **Superseded proof (2026-12-16).** The first full-chapter script proof

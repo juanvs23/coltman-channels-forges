@@ -277,35 +277,43 @@ Báthory bullets below are the worked example, not the template:**
 - **Act 1 — context: the world and the principals** —the world where the
   events will happen and the prior history of the main characters: who
   she was as a girl, how servants were treated inside those walls, where
-  she stood politically. Empathy is built here (comprehension, never
-  justification) so later acts judge a person inside her machine, not a
-  cartoon.
+  she stood politically. Act 1 sells the origins and pays them off —
+  the world, the principals, how it all stood — while the central debt
+  stays fully open, everything owed to Act 2. Empathy is built here
+  (comprehension, never justification) so later acts judge a person
+  inside her machine, not a cartoon.
 - **Act 2 — the time before: what was cooking** —the prior events that
   carry the characters toward the conflict: what was already simmering
   and how it starts to boil, and the tension between the principal
   characters —in Báthory's case the husband's death, how she treated
-  her servants, the situation of Europe, the palatine's position. Acts
-  run as open-loop chains — each act opens at least one loop a later act
+  her servants, the situation of Europe, the palatine's position. This
+  act pays its own part — the prior events land as facts and the tension
+  tightens — leaving everything tied tight for the conflict, everything
+  already cooking. Acts run as open-loop chains — each act opens at
+  least one loop a later act
   pays and escalates one an earlier act opened; each act boundary carries
   a hook of its own. Loops are paid by the story's own facts, never
   manufactured (craft/prose.md § *Platform-native register*).
 - **Act 3 — the conflict: climax and denouement** —the final conflict
   itself happens here: the war breaks out, Elizabeth is taken prisoner,
-  the trauma and the real why peak. Everything the prologue sold and
-  Acts 1–2 built is paid here, at full strength.
+  the trauma and the real why peak. Everything explodes here and is
+  paid: the central point closes if the record allows it to close, and
+  every path the chapter opened arrives at its destination.
 - **Recap beats** —at each act boundary after the first, one short plain
   restatement of where the story stands (what is known, what is still
   owed), in scene time and in common words. A recap is a beat, not a
   summary paragraph: it re-grounds the listener, then the next act opens.
   Restating a distinction the chapter already stated is still the
   say-it-once defect —recap the *state of the debts*, never re-argue.
-- **Epilogue — results and the open door** —what happened after Act 3 to
-  the characters, and whether it changed the world: the death, who ended
-  with the lands, how an act of expropriation became the hunt for a cruel
-  vampira. The last debt is paid and the residue
-  declared (see *The premise, not the question*), and where the record
-  genuinely does not close, the chapter ends on the open question for
-  the viewer to decide — never manufactured ambiguity over settled fact.
+- **Epilogue — results and the open door** —what happened after Act 3:
+  everything is collected here and counted — what broke and what stayed
+  intact, whether it changed the world: the death, who ended with the
+  lands, how an act of expropriation became the hunt for a cruel
+  vampira. The last debt is paid and the residue declared (see *The
+  premise, not the question*), and where the record genuinely does not
+  close, the chapter ends on the open question for the viewer to decide
+  — never manufactured ambiguity over settled fact. The farewell lives
+  here, after the last payment.
 
 **Register at chapter scale** is the platform-native register sustained,
 not relaxed for length: common-frequency vocabulary, short spoken
