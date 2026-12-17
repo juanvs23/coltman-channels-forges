@@ -266,7 +266,11 @@ Báthory bullets below are the worked example, not the template:**
   Capture happens in the first ~15 seconds or the viewer leaves; the
   prologue is an entrance, roughly the first tenth of the chapter, never
   near half of it, and it never pays the core mystery — that debt belongs
-  to Act 3. No per-line «es un cuento» disclaimers (they kill the tension
+  to Act 3. **The prologue sells the fish; it does not give it, and much
+  less does it pay it off:** beyond the anchor image/fact that opens the
+  question, nothing is delivered — no local payoff either. The middle of
+  the prologue only deepens the mystery with images, questions and
+  escalation; the goods are handed over in the acts, never here. No per-line «es un cuento» disclaimers (they kill the tension
   being sold), no victim-lament dilution in the prologue: murders and
   sinister facts of the legend are shouted, not insinuated. Framing is
   structural (section banners), payoff is delayed by design.

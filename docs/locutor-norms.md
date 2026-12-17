@@ -545,7 +545,8 @@ not as a hope:
   strong, without apologies: the **prologue sells the myth undiluted**
   (the monster shown at full strength in the first ~15 seconds; roughly
   the first tenth of the chapter, never near half of it, and never paying
-  the core mystery), **Act 1** gives the characters' prior history and
+  the core mystery — it sells the fish without giving it: no local payoff
+  either, only deeper mystery until the acts deliver), **Act 1** gives the characters' prior history and
   historical context, **Act 2** runs the prior events toward the
   conflict, **Act 3** pays everything before it (the acts themselves,
   with their trauma and their real why), and the **epilogue** settles
