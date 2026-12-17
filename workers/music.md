@@ -104,20 +104,34 @@ down by the same constant gain; nothing is compressed to reach loudness.
 
 Each channel names ONE bed typology in `audio.music` (schema contract 6;
 `tools/validate.py` refuses a style name with no file in
-`catalogs/music-styles/`). It is **not a fixed catalog of sounds**: the
-entry is the channel's AIR — the base timbre identity every generated cue
-must keep — used as a FILTER on the generation inspiration per moment
-(operator rule, 2026-12-17). The moment decides the state within that
-air: a pause/context moment keeps the channel air but PAUSED (sparse,
-held breath); a build moment tightens it (ostinato pressure rising); an
-impact moment (opening, a fight, the climax) sounds strong and dramatic
-(full energy of the air, never a generic pad). Same air recognizable
-across the chapter, never the same bed repeated — cues are generated
-per moment with this filter applied to the caption (moment state ×
-channel air), not selected from a shelf of finished styles. The catalog
-entry carries the air's RULES — instrumentation family, forbidden
-elements, anchor — and `bed_db` is the bed's level under the voice in dB
-(relative, declared per channel in the profile).
+`catalogs/music-styles/`). It is **not a fixed catalog of sounds** — the
+bed is built from THREE stacked layers, composed into every cue's caption
+at generation time (operator rule, 2026-12-17):
+
+1. **Channel layer (the AIR)** — the channel's constant identity, the one
+   thing every cue keeps. For Pasado Oscuro: instrumental music with a
+   mystery-centered ambiance (the `epica-estridente` air). The catalog
+   entry carries this layer's RULES — instrumentation family, forbidden
+   elements, anchor. Same air recognizable across the whole channel.
+2. **Chapter layer (the COLOR)** — the chapter's subject/setting flavor,
+   declared per chapter in its brief. A chapter about China colors the
+   music with an Asian sonic feel; a Transylvania chapter with a darker
+   Old-World weight. This coloration works **inside** the channel's rules
+   — it never introduces a forbidden element (no medieval/folk if the air
+   forbids it); it shades the air's instrumentation/scales, not replaces
+   it. Two chapters of the same channel share the air but sound distinct.
+3. **Scene layer (the MOMENT)** — the emotional state of the scene shapes
+   rhythm and dynamics. The moment defines it: a battle is strident and
+   fast; a sad moment slows down; a pause keeps the air but held and
+   sparse; a build tightens (ostinato pressure rising); an impact moment
+   (opening, a fight, the climax) sounds strong and dramatic. Never a
+   generic pad at a peak.
+
+The cue caption = **channel air + chapter color + moment state**. Layers
+are generated per moment, never selected from a shelf of finished styles;
+the same air stays recognizable because layer 1 is constant while layers
+2–3 shift. `bed_db` is the bed's level under the voice in dB (relative,
+declared per channel in the profile).
 
 | Channel | Style (`catalogs/music-styles/`) | Status | BPM band | Tension curve | Forbidden |
 |---|---|---|---|---|---|
