@@ -1,0 +1,30 @@
+# imperium-sacro-industrial — Desde el Inmaterium's bed.
+# Operator-directed 2026-12-17 (refines the earlier PROPOSED grimdark-industrial):
+# a blend of SACRED church music (chants + organs, the gothic Imperium) and
+# TECHNOLOGICAL / INDUSTRIAL sound. Still PROPOSED — pending operator listen
+# of the generated sample, but the direction is now operator-given.
+approval: proposed
+instrumentation:
+  - pipe organ (church / cathedral)
+  - sacred wordless choral chants (Latin-style, ecclesiastical)
+  - deep industrial drone
+  - machine and technological textures (metal, servo, hiss)
+  - metal percussion hits
+  - slow heavy synth pulse
+  - sub-bass pressure
+bpm_range: [54, 68]         # slow and heavy by design; sacred weight over speed
+tension_curve: >-
+  Slow relentless build; cathedral-and-machine pressure without release.
+  The sacred layer gives weight and awe, the industrial layer gives dread
+  and scale. Soft only in brief lulls before a reveal; never a bright lift.
+forbidden:
+  - medieval folk instruments
+  - hurdy-gurdy
+  - folk instruments
+  - bright major-key adventure lift
+  - pop or lyrical vocals (sacred wordless chants ARE allowed — they are the
+    channel's sacred voice, not a pop vocal)
+anchor: >-
+  The Imperium — cathedral fused with machine. Sacred dread and industrial
+  might at once: the awe of a cathedral and the grind of a forge under the
+  same vast sky. Never adventure, never bright.

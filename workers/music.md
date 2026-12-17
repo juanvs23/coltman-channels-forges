@@ -110,7 +110,7 @@ at generation time (operator rule, 2026-12-17):
 
 1. **Channel layer (the AIR)** — the channel's constant identity, the one
    thing every cue keeps. For Pasado Oscuro: instrumental music with a
-   mystery-centered ambiance (the `epica-estridente` air). The catalog
+   mystery-centered ambiance (the epica-estridente air). The catalog
    entry carries this layer's RULES — instrumentation family, forbidden
    elements, anchor. Same air recognizable across the whole channel.
 2. **Chapter layer (the COLOR)** — the chapter's subject/setting flavor,
@@ -136,7 +136,7 @@ declared per channel in the profile).
 | Channel | Style (`catalogs/music-styles/`) | Status | BPM band | Tension curve | Forbidden |
 |---|---|---|---|---|---|
 | pasado-oscuro | epica-estridente | **approved** (operator, G direction 2026-12-16/17) | 84–104 (sample at 96) | strong from the first second; whisper-quiet↔fortissimo swings; soft only epilogue/closure | medieval instruments, hurdy-gurdy, folk instruments, soft pads at peaks, vocals |
-| desde-el-inmaterium | grimdark-industrial | **PROPOSED** — derived from the channel's grimdark sci-fi identity, pending operator confirmation | 54–68 (sample at 60) | slow relentless build; pressure without release; soft only in brief lulls | medieval/folk instruments, bright adventure lift, vocals |
+| desde-el-inmaterium | imperium-sacro-industrial | **PROPOSED** — operator-directed 2026-12-17: sacred church (chants+organs) fused with technological/industrial sound; sample listen pending | 54–68 (sample at 60) | slow relentless build; cathedral-and-machine pressure; soft only in brief lulls | medieval folk instruments, bright adventure lift, pop/lyrical vocals (sacred wordless chants allowed) |
 
 **Captions (verbatim as generated).**
 
@@ -148,11 +148,13 @@ declared per channel in the profile).
   percussion hits, rising dissonant emotional tension, strong from the first
   second, instrumental background music, no lyrics, no vocals, no medieval
   instruments, no hurdy-gurdy, no folk instruments" — 96 BPM, D minor.
-- grimdark-industrial (PROPOSED): "grimdark industrial sci-fi underscore,
-  deep industrial drone, slow heavy synth pulse, distant orchestral brass
-  swells, vast cosmic dread, oppressive empty pressure, slow relentless
-  build, instrumental background music, no lyrics, no vocals, no medieval
-  instruments, no folk instruments" — 60 BPM, D minor.
+- imperium-sacro-industrial (PROPOSED, operator-directed 2026-12-17):
+  "sacred industrial Imperium underscore, pipe organ and wordless sacred
+  choral chants fused with deep industrial drone, machine and technological
+  textures, metal percussion hits, slow heavy synth pulse, sub-bass pressure,
+  vast cathedral-and-machinery dread, slow relentless build, sacred wordless
+  choral voices allowed, no lyrics, no pop vocals, no medieval folk
+  instruments, no hurdy-gurdy, no bright adventure lift" — 60 BPM, D minor.
 
 **Reference-bed analysis behind the typology**
 (tests/e2e/voz-canal-v2/README.md § T3): the reference MP3's bed is a

@@ -148,11 +148,11 @@ audio:
     ratio: 5.0
     attack: 15                        # 1-1000 ms
     release: 600                      # 1-5000 ms
-  music:                              # [planned] bed typology — PROPOSED, pending operator (2026-12-17)
-    default_style: grimdark-industrial  # [planned] catalogs/music-styles/; derived from channel identity, NOT yet operator-confirmed
-    styles_available: [grimdark-industrial]
+  music:                              # [planned] bed typology — operator-directed 2026-12-17, sample listen pending
+    default_style: imperium-sacro-industrial  # [planned] catalogs/music-styles/; sacred church (chants+organs) fused with technological/industrial sound
+    styles_available: [imperium-sacro-industrial]
     bed_db: -4                        # [proposed] starting value only, pending operator
-    status: proposed                  # PROPOSED — derived from the grimdark sci-fi identity; operator confirmation pending
+    status: proposed                  # operator-given direction (sacred+industrial Imperium); pending operator listen of the generated sample
 
 # -----------------------------------------------------------------------------
 # CONTRACT 4 — SEO
