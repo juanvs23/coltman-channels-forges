@@ -100,6 +100,55 @@ around it. When the ceiling binds, the mix is quieter than −18 LUFS by design
 and the shortfall is reported, not hidden. Louder-than-target mixes are turned
 down by the same constant gain; nothing is compressed to reach loudness.
 
+## Per-channel bed typology (voice-music-catalog, 2026-12-17)
+
+Each channel names ONE bed typology in `audio.music` (schema contract 6;
+`tools/validate.py` refuses a style name with no file in
+`catalogs/music-styles/`). The catalog entry carries the RULES —
+instrumentation, tempo band, tension curve, forbidden elements, anchor. The
+caption below is this worker's translation of those rules into the generation
+call; it lives here, never in `catalogs/`. `bed_db` is the bed's level under
+the voice in dB (relative, declared per channel in the profile).
+
+| Channel | Style (`catalogs/music-styles/`) | Status | BPM band | Tension curve | Forbidden |
+|---|---|---|---|---|---|
+| pasado-oscuro | epica-estridente | **approved** (operator, G direction 2026-12-16/17) | 84–104 (sample at 96) | strong from the first second; whisper-quiet↔fortissimo swings; soft only epilogue/closure | medieval instruments, hurdy-gurdy, folk instruments, soft pads at peaks, vocals |
+| desde-el-inmaterium | grimdark-industrial | **PROPOSED** — derived from the channel's grimdark sci-fi identity, pending operator confirmation | 54–68 (sample at 60) | slow relentless build; pressure without release; soft only in brief lulls | medieval/folk instruments, bright adventure lift, vocals |
+
+**Captions (verbatim as generated).**
+
+- epica-estridente (= cue G, tests/e2e/prueba-prologo, operator-approved):
+  "epic strident striking emotional cinematic underscore, piercing high
+  string accents and staccato swells, a crying solo cello and violin melodic
+  motif that leads and soars with raw emotion, dramatic dynamic swings from
+  whisper quiet to huge fortissimo peaks, bold brass fanfare stabs, cinematic
+  percussion hits, rising dissonant emotional tension, strong from the first
+  second, instrumental background music, no lyrics, no vocals, no medieval
+  instruments, no hurdy-gurdy, no folk instruments" — 96 BPM, D minor.
+- grimdark-industrial (PROPOSED): "grimdark industrial sci-fi underscore,
+  deep industrial drone, slow heavy synth pulse, distant orchestral brass
+  swells, vast cosmic dread, oppressive empty pressure, slow relentless
+  build, instrumental background music, no lyrics, no vocals, no medieval
+  instruments, no folk instruments" — 60 BPM, D minor.
+
+**Reference-bed analysis behind the typology**
+(tests/e2e/voz-canal-v2/README.md § T3): the reference MP3's bed is a
+constant-level underscore — RMS −23.4 dBFS mean in every 9.3-min segment
+after the opening (5 s-window std 0.66–0.81 dB; −23.5 LUFS-I, LRA ≈3 LU).
+Tempo estimates on the mixed narration+music read 152 BPM in all three
+speech windows (112 in the outro) and key estimates are unstable across
+windows — both LOW confidence: on a mixed track the tracker follows the
+voice's syllable pulse, so neither number defines the typology. What the
+analysis does fix is the bed's character: even, present, never competing —
+which is why both entries above specify tension by instrumentation and
+curve, and the level by the profile's `bed_db` under ducking, not by
+generation loudness.
+
+**Sample cues (60 s, generated 2026-12-17, −18 LUFS-I):**
+`tests/e2e/voz-canal-v2/evidence/music/pasado-epica-estridente-60s.wav`,
+`tests/e2e/voz-canal-v2/evidence/music/inmaterium-grimdark-industrial-60s.wav`
+(the second is PROPOSED listening evidence, not an approved bed).
+
 **Auth:** none locally — the API listens on port 8001 on this machine; a bearer
 key is optional (`ACESTEP_API_KEY`). The wrapper is **not registered** in any
 harness yet; registering it is the operator's step.

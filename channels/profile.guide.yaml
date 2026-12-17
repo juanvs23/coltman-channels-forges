@@ -229,6 +229,11 @@ audio:
     ratio: 4.0                        # 1-10
     attack: 20                        # 1-1000 ms
     release: 400                      # 1-5000 ms
+  music:                              # [planned] the bed typology, as rules
+    default_style: epica-estridente   # names a file in catalogs/music-styles/
+    styles_available: [epica-estridente]
+    bed_db: -4                        # dB under the voice, -24..0, relative
+    status: approved                  # approved | proposed — this channel's own word
 
 # -----------------------------------------------------------------------------
 # CONTRACT 4 — SEO

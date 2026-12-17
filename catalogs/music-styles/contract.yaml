@@ -1,0 +1,32 @@
+# The music-styles catalog — HOW the bed sounds.
+#
+# A music style is a bed recipe, not a song prompt. The channel NAMES a style
+# (`audio.music.default_style`, `audio.music.styles_available`); this catalog
+# RESOLVES it; the music worker APPLIES it (the generation caption that
+# carries these rules lives in workers/music.md, the worker's own doc — a
+# catalog entry names no tool, model or endpoint).
+#
+# Fields of one style (`music-styles/<slug>.yaml`):
+#   approval       REQUIRED. `approved` = the operator has confirmed this
+#                  typology by ear; `proposed` = derived from the channel's
+#                  identity, pending operator confirmation. Declared per
+#                  entry, never inherited.
+#   instrumentation REQUIRED. The instruments and textures that build the bed.
+#   bpm_range      REQUIRED. [min, max] sanctioned tempo band. A band around
+#                  a generation setting is declared, never a bare BPM: a
+#                  number without a measurement is a guess (contract 6).
+#   tension_curve  REQUIRED. Where the bed may soften and where it must not.
+#   forbidden      REQUIRED. Elements the style refuses, by name.
+#   anchor         REQUIRED. The era/character tail every cue obeys, quoted
+#                  whole into the caption tail. Rules only — no mechanism.
+#
+# To add a style: write `music-styles/<slug>.yaml` with the six fields.
+# The profile may only name styles that exist here; `tools/validate.py`
+# refuses a name with no file, exactly as it does for image styles.
+
+contract:
+  # Provisional until each entry is validated by ear against a generated cue
+  # from the library this project actually uses; `validated_against` names
+  # the system that validated it when that happens (AGENTS.md rule 15).
+  status: provisional
+  validated_against: null

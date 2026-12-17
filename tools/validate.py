@@ -162,6 +162,15 @@ def _name_errors(profile: dict) -> list[str]:
         if not (ROOT / "catalogs/music" / f"{mood}.yaml").is_file():
             missing.append(f"narrative.moods = {mood!r}  (no file in catalogs/music/)")
 
+    # the bed typology resolves like the image style roster: a named music
+    # style with no catalog entry is a bed that cannot be generated
+    music_default = _dig(profile, "audio.music.default_style")
+    if music_default and not (ROOT / "catalogs/music-styles" / f"{music_default}.yaml").is_file():
+        missing.append(f"audio.music.default_style = {music_default!r}  (no file in catalogs/music-styles/)")
+    for style in _dig(profile, "audio.music.styles_available") or []:
+        if not (ROOT / "catalogs/music-styles" / f"{style}.yaml").is_file():
+            missing.append(f"audio.music.styles_available = {style!r}  (no file in catalogs/music-styles/)")
+
     # the override is not a channel key. It releases the instruments and the
     # regime's ceiling, so a channel that declared it would be a channel that
     # declared its own licence; and an agent editing a channel could set it.

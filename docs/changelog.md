@@ -2,6 +2,32 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-17 · Voice v2 candidates pending operator pick; per-channel bed typology wired (voice-music-catalog)
+
+Operator verdict on the current Pasado voice: too calm («se nota que está
+hecho con IA»). T1 measured the reference narrator (pyin F0, faster-whisper
+pace/pauses, loudnorm, centroid; same code on `prologo-limpio.wav`): pace is
+NOT the gap (articulation 173 vs 165–178 wpm); the gaps are pitch zone
+(median 94 vs ≈79 Hz), contour width (6.5 vs ≈11 st), brightness (2359 vs
+≈2158–2289 Hz) and pause spacing (0.72 vs 0.60–0.62 s median). T2: Ming
+designs in this runtime land at 160–188 Hz whatever the brief says (two
+attempts measured; attempt 1 archived in the evidence) — candidates were
+derived −6 st per the documented `derive --pitch` bound and rendered on the
+same 3 prologue lines through IndexTTS: A/B/C medians (rendered) 134/137/
+117 Hz, spans 8.2–9.0 st, articulation 172–188 wpm, darker than the
+reference. Strict ASR coverage 0.82–0.88 — every loss the same «Csejte»/
+spelled-date ASR artifact, no dropped words; below the 0.90 pickability
+bar as scored, so **nothing is pickable/adopted this pass**
+(`storyteller_grave` unchanged; temporary registrations removed). T3: the
+reference bed is a constant-level underscore (−23.4 dBFS every segment;
+tempo/key reads LOW confidence on the mix); new `catalogs/music-styles/`
+mirroring the image-style pattern — `epica-estridente` APPROVED for Pasado
+(G basis, bed −4 dB), `grimdark-industrial` PROPOSED for Inmaterium —
+wired as optional `audio.music` in schema/guide/validator/brief and both
+profiles; 60 s ACE sample cues at −18 LUFS each. Suite 224 OK.
+Evidence: `tests/e2e/voz-canal-v2/README.md`. **Verdict PENDING OPERATOR**
+(ear pick of voice candidates + confirmation of the Inmaterium proposal).
+
 ## 2026-12-16 · Short v9.2: texts exclusive, content restored, airy pauses (text-exclusivity-v91, amended)
 
 Operator verdict on v9: visual/story/music fine; one fault — banner and

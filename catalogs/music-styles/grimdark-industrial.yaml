@@ -1,0 +1,20 @@
+# grimdark-industrial — Desde el Inmaterium's bed. PROPOSED 2026-12-17:
+# derived from the channel's identity (Warhammer-40k grimdark sci-fi lore),
+# pending operator confirmation. Not an approved typology.
+approval: proposed
+instrumentation:
+  - deep industrial drone
+  - slow heavy synth pulse
+  - distant orchestral brass swells
+  - sub-bass pressure
+bpm_range: [54, 68]         # slow and heavy by design; band around the 60 BPM sample cue
+tension_curve: >-
+  Slow relentless build; oppressive pressure without release. Soft only in
+  brief lulls before a reveal; never a bright lift.
+forbidden:
+  - medieval instruments
+  - folk instruments
+  - bright major-key adventure lift
+  - vocals
+anchor: >-
+  Cosmic dread — vast, empty, industrial. The horror of scale, never adventure.

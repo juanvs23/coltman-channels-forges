@@ -148,6 +148,11 @@ audio:
     ratio: 5.0
     attack: 15                        # 1-1000 ms
     release: 600                      # 1-5000 ms
+  music:                              # [planned] bed typology — PROPOSED, pending operator (2026-12-17)
+    default_style: grimdark-industrial  # [planned] catalogs/music-styles/; derived from channel identity, NOT yet operator-confirmed
+    styles_available: [grimdark-industrial]
+    bed_db: -4                        # [proposed] starting value only, pending operator
+    status: proposed                  # PROPOSED — derived from the grimdark sci-fi identity; operator confirmation pending
 
 # -----------------------------------------------------------------------------
 # CONTRACT 4 — SEO

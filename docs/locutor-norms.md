@@ -578,3 +578,39 @@ not as a hope:
   epilogue; at the peaks it drives constantly toward the energetic, and a
   character's marked word or phrase may return as a motif. Tragic
   lamentation is a defect here; epic is the register.
+
+## 10. Addendum 2026-12-17 — voice v2 candidates pending pick; per-channel bed typology (voice-music-catalog)
+
+Operator verdict on the current Pasado Oscuro voice: too calm — "se nota que
+está hecho con IA". Measured against the reference narrator (T1,
+`tests/e2e/voz-canal-v2/`): articulation pace is NOT the difference (~173
+vs ~165–178 wpm, same method). The measurable differences are a higher pitch
+zone (median 94 vs ≈79 Hz), a narrower pitch contour (6.5 vs ≈11 semitones
+p90–p10 — pitch flatness is the numeric form of "flat"), a brighter timbre
+(centroid 2359 vs ≈2158–2289 Hz) and longer pauses (median 0.72 vs
+0.60–0.62 s). Contour width and spacing are performance axes (§1): they live
+in the emotion dial and the channel `instruct`, not in tempo-stretching and
+not in the voice's timbre. What a new voice can carry is zone, darkness and
+weight.
+
+Three Ming-designed candidates (A older/rough, B warm/heavy, C projected,
+each pitch-derived −6 st because raw Ming Spanish "grave" designs measured
+160–188 Hz in this runtime) stand rendered on the same three prologue lines
+at `tests/e2e/voz-canal-v2/evidence/renders/cand-{a,b,c}.wav`: derived
+medians 113–130 Hz, contours 8–12 semitones, articulation 172–188 wpm,
+centroids 1811–1955 Hz (darker than the reference). Strict faster-whisper
+coverage is 0.86–0.88 on every candidate — every loss is the same ASR
+proper-noun/date artifact («Csejte», «mil seiscientos diez» heard as digits),
+no dropped words; none clears the 0.90 pickability bar as scored. **The
+pick is the operator's, by ear; nothing is adopted** —
+`pasado-oscuro` still declares `storyteller_grave`, and adoption is a
+separate follow-up once a candidate is chosen (re-register the evidence wav,
+flip the slug).
+
+Music is now a per-channel typology, declared in each profile's
+`audio.music` and resolved in `catalogs/music-styles/`: Pasado Oscuro =
+`epica-estridente`, approved, bed −4 dB under the voice (the G direction);
+Desde el Inmaterium = `grimdark-industrial`, **proposed** pending operator
+confirmation. Caption templates and 60 s sample cues:
+`workers/music.md` § Per-channel bed typology and
+`tests/e2e/voz-canal-v2/evidence/music/`.

@@ -1,0 +1,29 @@
+# epica-estridente — Pasado Oscuro's bed (operator-approved 2026-12-17).
+#
+# Basis: cue G of tests/e2e/prueba-prologo (the operator's refined
+# epic-strident-emotional, non-medieval direction, refined from F's
+# orchestral-tension base) + the reference-bed analysis in
+# tests/e2e/voz-canal-v2/README.md (a constant-level underscore; the
+# typology's identity is instrumentation and tension, not density).
+approval: approved
+instrumentation:
+  - low strings ostinato
+  - piercing high string accents and staccato swells
+  - solo cello melodic lead
+  - solo violin melodic lead
+  - bold brass fanfare stabs
+  - cinematic percussion hits
+bpm_range: [84, 104]        # cue G was generated at 96; this is its sanctioned band
+tension_curve: >-
+  Strong from the first second. Dramatic dynamic swings from whisper quiet
+  to huge fortissimo peaks. Soft only in the epilogue/closure; never soft
+  pads at peaks.
+forbidden:
+  - medieval instruments
+  - hurdy-gurdy
+  - folk instruments
+  - soft pads at tension peaks
+  - vocals
+anchor: >-
+  Orchestral tension with a crying solo lead that carries the emotion;
+  epic and strident, never medieval, never folk.

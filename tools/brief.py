@@ -166,6 +166,10 @@ def brief(channel_id: str) -> dict:
         "sfx_volume": a.get("sfx_volume"),
         "output_gain_db": a.get("output_gain_db"),
         "ducking": a.get("ducking"),
+        # the bed typology as declared rules (style names + relative bed
+        # level + approval state); the style's recipe stays in its catalog
+        # entry and its caption in workers/music.md, never in the brief
+        "music": a.get("music"),
     }
 
     # --- retention, seo, publication: declared bounds ----------------------

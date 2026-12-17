@@ -228,6 +228,11 @@ audio:
     ratio: 5.0
     attack: 15                        # 1-1000 ms
     release: 600                      # 1-5000 ms
+  music:                              # [planned] bed typology (voice-music-catalog, 2026-12-17)
+    default_style: epica-estridente   # [planned] catalogs/music-styles/; operator-approved G direction
+    styles_available: [epica-estridente]
+    bed_db: -4                        # [planned] dB under the voice — operator-approved (G direction, 2026-12-17)
+    status: approved                  # operator-confirmed 2026-12-17
 
 # -----------------------------------------------------------------------------
 # CONTRACT 4 — SEO
