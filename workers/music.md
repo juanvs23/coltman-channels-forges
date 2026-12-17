@@ -83,10 +83,12 @@ threshold is re-derived per narration. The profile declares `bed_db` (duck
 depth under the voice) and `music_gain_db` (constant bed gain); neither is
 wired into the manifest yet, so the caller states both per call
 (`--duck-db`, `--music-gain-db`). **Standing rule (operator, 2026-12-17,
-MANDATORY):** the bed must never cover the voice — pasado-oscuro declares
-`music_gain_db: -4.44` (the bed 40% lower in amplitude, x0.6 = 20·log₁₀(0.6)
-dB), pauses included; every other channel declares its own value under the
-same principle.
+v2, MANDATORY):** the bed must sit 50% below the voice at any moment —
+pasado-oscuro declares `bed_db: -6` (duck target = voice − 6.02 dB = 0.5×
+the voice) and `music_gain_db: -10.46` (static ceiling on the whole bed,
+pauses included, landing it ~0.23× the voice — under the 50% ceiling with
+margin); every other channel declares its own values under the same
+principle.
 
 **Measured guarantees** (`tests/test_music_mix.py`, synthetic lavfi tones):
 output duration equals the target within 0.05 s, including targets longer than

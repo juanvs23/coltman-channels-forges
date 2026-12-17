@@ -35,16 +35,19 @@ ACTS = [
     ("epilogo", 560.2, 688.5, "capa-6-epilogo-cierre.wav"),
 ]
 
-DUCK_DB = "4"          # profile bed_db: -4 (positive convention)
+DUCK_DB = "6"          # profile bed_db: -6 (positive convention) — duck target
+                       # = voice - 6.02 dB = 50% of the voice (20*log10(0.5)),
+                       # the operator's bed rule of 2026-12-17 (v2).
 ATTACK_MS = "15"       # profile audio.ducking.attack
 RELEASE_MS = "600"     # profile audio.ducking.release
 RATIO = "5.0"          # profile audio.ducking.ratio (tool default is 10; the
                        # channel declares 5 — pass it, the tool accepts it)
-GAIN_DB = "-4.44"      # profile audio.music.music_gain_db — operator rule
-                       # 2026-12-17: the bed is 40% lower in amplitude
-                       # (x0.6 = 20*log10(0.6) dB), never covering the voice,
-                       # pauses included. Static bed gain, applied by the
-                       # mixer BEFORE ducking, so the whole bed shifts.
+GAIN_DB = "-10.46"     # profile audio.music.music_gain_db — operator rule
+                       # 2026-12-17 (v2, MANDATORY): the bed must sit 50%
+                       # below the voice AT ANY MOMENT. Static gain on the
+                       # whole bed (x0.5 of the previous -4.44 rule, applied
+                       # before ducking, pauses included) so the bed lands
+                       # ~0.23x the voice — under the 50% ceiling with margin.
 
 
 def run(cmd: list[str]) -> subprocess.CompletedProcess:

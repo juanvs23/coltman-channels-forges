@@ -1,13 +1,13 @@
 # musica-por-capas — three-layer bed test (air + color + moment)
 
 **Verdict: music approach OPERATOR-APPROVED (2026-12-17, "la música está
-perfecta") with one MANDATORY correction, now implemented: the bed must be
-40% lower in volume so it never covers the voice.** The level rule lives in
-the profile (`audio.music.music_gain_db: -4.44` = x0.6 = 20·log₁₀(0.6) dB,
-schema-enforced `maximum: 0` — a bed may only ever be lowered). Mixes below
-were regenerated with the gain; final level check PENDING OPERATOR EAR on the
-regenerated sample. The open questions about color legibility and moment
-coherence remain open.
+perfecta") with the bed level under mandatory iteration — now at rule v2:
+the bed must sit 50% below the voice AT ANY MOMENT** (`bed_db: -6` duck
+target = 0.5× voice + `music_gain_db: -10.46` static ceiling, schema-enforced
+`maximum: 0` — a bed may only ever be lowered). Mixes below were regenerated
+under rule v2; final level check PENDING OPERATOR EAR on the regenerated
+sample. The open questions about color legibility and moment coherence
+remain open.
 
 **Material:** the Black Death mini-episode
 (`../prueba-actos-v2/evidence/mini-episodio.wav`, 688.6 s, 48 kHz mono —
@@ -67,37 +67,41 @@ seeds do NOT reproduce audio. All cues at −18 LUFS-I post-generation
 
 ## Mixes (T3) — `tools/music_mix.py`, profile envelope
 
-`--duck-db 4 --duck-attack-ms 15 --duck-release-ms 600 --duck-ratio 5.0
---music-gain-db -4.44`
-(ratio 5.0 is the profile's declared value, the tool default 10 was NOT used;
-`-4.44` is the profile's mandatory bed rule, below). Duck thresholds derived
-per act from the narration's gated loudness (0.0637–0.0796; narration
-references −16.98 … −18.92 LUFS; full derivations in
-`evidence/mix-capas-results.json`). Independent measurement: ffmpeg ebur128
-on the output files (the tool's own report is not the evidence).
+`--duck-db 6 --duck-attack-ms 15 --duck-release-ms 600 --duck-ratio 5.0
+--music-gain-db -10.46`
+(ratio 5.0 is the profile's declared value, the tool default 10 was NOT
+used; the bed values are the profile's mandatory rule v2, below). Duck
+thresholds derived per act from the narration's gated loudness (full
+derivations in `evidence/mix-capas-results.json`). Independent measurement:
+ffmpeg ebur128 on the output files (the tool's own report is not the
+evidence).
 
-**Bed level rule (operator, 2026-12-17, MANDATORY):** the bed is 40% lower
-in amplitude — ×0.6 = 20·log₁₀(0.6) = −4.44 dB — applied as a static gain on
-the whole bed BEFORE ducking (`--music-gain-db`), so pauses are included and
-the bed can never cover the voice. Verified A/B on a pure-silence pause
-window (340.6–342.0 s, narration silent, bed only): bed-alone level went
-−33.2 dB → −37.0 dB (Δ −3.8 dB absolute). The absolute delta is smaller than
-4.44 because the −18 LUFS normalization re-trims the summed mix (act2:
-applied gain moved −1.49 → −0.80 dB, a +0.69 dB partial compensation);
-**relative to the voice the bed is exactly −4.44 dB lower (×0.6)** — the
-normalization gain is constant across the summed voice+bed, so the
-music-to-voice ratio is preserved exactly. That ratio is what decides
-whether the bed covers the voice.
+**Bed level rule (operator, 2026-12-17, v2, MANDATORY):** the bed must sit
+**50% below the voice at any moment**. Implemented with both knobs so the
+rule holds under any mixer mechanism:
+
+- `bed_db: -6` — the duck target during speech = voice − 6.02 dB = 0.5× the
+  voice (20·log₁₀(0.5)).
+- `music_gain_db: -10.46` — a static ceiling on the WHOLE bed (×0.5 of the
+  prior −4.44 rule), applied before ducking, pauses included; it lands the
+  bed ≈ 0.23× the voice — under the 50% ceiling with ≈ 6.7 dB of margin,
+  because a dense orchestral bed masks and reads louder than its RMS.
+
+Verified A/B on a pure-silence pause window (340.6–342.0 s, bed only):
+bed-alone loudness went **−31.6 → −37.4 LUFS** (Δ −5.8 dB ≈ 50% lower
+loudness), i.e. **voice − 19.4 dB** against the voice's −18.0 LUFS. The
+voice sits at −18.0 LUFS-I; the full mix holds −18.0 LUFS-I under the
+−1.0 dBTP ceiling (peaks −3.1 … −4.8 dBFS).
 
 | Mix | Span | Duration | LUFS-I | Peak (dBFS) |
 |---|---:|---:|---:|---:|
-| capa-mix-prologo | 67.6 s | 67.669 s | −17.9 | −3.6 |
+| capa-mix-prologo | 67.6 s | 67.669 s | −17.9 | −3.8 |
 | capa-mix-act1-contexto | 150.4 s | 150.357 s | −18.0 | −3.2 |
-| capa-mix-act2-escalada | 148.7 s | 148.736 s | −18.0 | −4.4 |
-| capa-mix-act3-revelacion | 86.6 s | 86.613 s | −17.9 | −3.7 |
-| capa-mix-act3-giro | 106.9 s | 106.837 s | −17.9 | −4.1 |
+| capa-mix-act2-escalada | 148.7 s | 148.736 s | −17.9 | −4.8 |
+| capa-mix-act3-revelacion | 86.6 s | 86.613 s | −18.0 | −3.5 |
+| capa-mix-act3-giro | 106.9 s | 106.837 s | −17.9 | −4.6 |
 | capa-mix-epilogo | 128.3 s | 128.341 s | −18.0 | −3.1 |
-| **mini-episodio-capas** (concatenated) | 688.5 s | 688.555 s | −17.9 | −3.1 |
+| **mini-episodio-capas** (concatenated) | 688.5 s | 688.555 s | −18.0 | −3.1 |
 
 Duration matches each span within 0.05 s. Loudness lands at −17.9/−18.0 LUFS-I
 (target −18); the −1.0 dBTP ceiling never bound (peaks −3.8 … −4.6 dBFS). The
@@ -124,10 +128,10 @@ Mixes: prologo `cfb047bd305b314e…` · act1 `b023cd6a17d05517…` · act2
 2. **Does the moment read across acts?** Listen to `mini-episodio-capas.wav`:
    does the bed feel like ONE channel air changing per act, or six unrelated
    songs?
-3. ~~**−4 dB under the voice:** right depth?~~ **RESOLVED 2026-12-17:** the
-   operator required the bed 40% lower, never covering the voice — implemented
-   as `music_gain_db: -4.44` (see the bed level rule above). Final ear check
-   on the regenerated sample pending.
+3. ~~**−4 dB under the voice:** right depth?~~ **RESOLVED 2026-12-17 (v2):**
+   the operator required the bed 50% below the voice at any moment —
+   implemented as `bed_db: -6` + `music_gain_db: -10.46` (see the bed level
+   rule above). Final ear check on the regenerated sample pending.
 4. **BPM band vs slow moments:** this test kept every moment inside the
    approved 84–104 band (the earlier `filtro-pausa` used 66 BPM, outside it).
    If sad/pause moments should sit BELOW the band, that is a catalog

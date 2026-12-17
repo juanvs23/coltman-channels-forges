@@ -759,7 +759,7 @@
               "minimum": -48,
               "maximum": 0,
               "x-status": "planned",
-              "x-why": "Constant gain on the WHOLE bed in dB, applied before ducking and passed as --music-gain-db on every mix call; pauses included, so this is a static level, distinct from bed_db (duck depth while the voice is active). Lowering is allowed, raising is not (maximum 0): operator's standing rule of 2026-12-17 — the bed must never cover the voice. pasado-oscuro declares -4.44 (40% lower in amplitude, x0.6 = 20*log10(0.6))."
+              "x-why": "Constant gain on the WHOLE bed in dB, applied before ducking and passed as --music-gain-db on every mix call; pauses included, so this is a static level, distinct from bed_db (duck depth while the voice is active). Lowering is allowed, raising is not (maximum 0): operator's standing rule of 2026-12-17 (v2) — the bed must sit 50% below the voice at any moment. pasado-oscuro declares -10.46 (the bed lands ~0.23x the voice, under the 50% ceiling with margin)."
             },
             "status": {
               "type": "string",

@@ -2,9 +2,9 @@
 
 **Feature:** `music-layers-test`
 **Branch:** `feat/voice-music-catalog` (channel-studio local; nothing pushed)
-**Status:** operator approved the music (2026-12-17) with one MANDATORY
-correction — bed 40% lower, never covering the voice — implemented as
-`music_gain_db: -4.44` and mixes regenerated; final ear check pending
+**Status:** operator approved the music (2026-12-17); bed level at rule v2
+(50% below the voice at any moment: `bed_db: -6` + `music_gain_db: -10.46`),
+mixes regenerated; final ear check pending
 **Route:** direct inline (bounded command actions: ACE generation, mixing, measurement; one evidence README)
 **Delivery strategy:** n/a (test/evidence pass, no PR)
 
@@ -92,8 +92,19 @@ pasado-oscuro (air `epica-estridente`, approved; `bed_db: -4`).
   is the −18 LUFS normalization partially re-trimming — documented in the
   README). 224 tests OK, both channels validate.
 
+- 2026-12-17 (operator, second iteration): "baja más — la música debe estar
+  50% más bajo que la voz en cualquier momento". Rule v2 implemented with
+  BOTH knobs so it holds under any mixer mechanism: `bed_db: -6` (duck
+  target = voice − 6.02 dB = 0.5× voice) + `music_gain_db: -10.46` (static
+  ceiling, ×0.5 of the prior rule, pauses included → bed ≈ 0.23× voice,
+  ~6.7 dB of margin past the 50% ceiling because a dense bed masks and reads
+  louder than its RMS). Note: per-act normalization confounds power-
+  subtraction forensics of the speech-window bed (the voice inside a mix sits
+  below its solo level); the pause-window A/B is the clean measurement: bed
+  −31.6 → −37.4 LUFS (voice − 19.4 dB). 224 tests OK, profile validates.
+
 ## Next step
 
-Operator listens to the REGENERATED `mini-episodio-capas.wav` (bed at the
-mandatory −4.44 dB). Still open (ear + catalog): color legibility (capa-7 vs
-capa-1), moment coherence across acts, BPM band for slow moments, CTA bed.
+Operator listens to the REGENERATED `mini-episodio-capas.wav` (bed at rule
+v2). Still open (ear + catalog): color legibility (capa-7 vs capa-1), moment
+coherence across acts, BPM band for slow moments, CTA bed.

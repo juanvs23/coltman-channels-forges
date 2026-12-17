@@ -235,9 +235,10 @@ audio:
     bed_db: -4                        # dB under the voice, -24..0, relative
     music_gain_db: 0.0                # constant gain on the WHOLE bed, dB (-48..0: the schema allows
                                       # lowering, never raising); applied before ducking, pauses
-                                      # included. Operator's standing rule pattern: the bed must
-                                      # never cover the voice (pasado-oscuro: -4.44 = 40% lower
-                                      # amplitude, x0.6). Distinct from bed_db (duck depth under voice).
+                                      # included. Operator's standing rule pattern: the bed must sit
+                                      # 50% below the voice at any moment (pasado-oscuro: -10.46,
+                                      # landing ~0.23x the voice — under the ceiling with margin).
+                                      # Distinct from bed_db (duck depth under voice).
     status: approved                  # approved | proposed — this channel's own word
 
 # -----------------------------------------------------------------------------

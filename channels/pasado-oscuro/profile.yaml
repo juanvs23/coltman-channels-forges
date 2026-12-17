@@ -231,11 +231,14 @@ audio:
   music:                              # [planned] bed typology (voice-music-catalog, 2026-12-17)
     default_style: epica-estridente   # [planned] catalogs/music-styles/; operator-approved G direction
     styles_available: [epica-estridente]
-    bed_db: -4                        # [planned] dB under the voice — operator-approved (G direction, 2026-12-17)
-    music_gain_db: -4.44              # [planned] constant bed gain — operator rule 2026-12-17 (MANDATORY):
-                                      # the bed is 40% lower in amplitude (x0.6 = 20*log10(0.6) dB) so it
-                                      # NEVER covers the voice, pauses included. Applied as --music-gain-db
-                                      # on every mix call (static gain, before ducking).
+    bed_db: -6                        # [planned] dB under the voice — duck target = 50% of the voice
+                                      # (20*log10(0.5) = -6.02), operator bed rule 2026-12-17 v2
+                                      # (supersedes the -4 of the G-direction approval).
+    music_gain_db: -10.46             # [planned] constant bed gain — operator rule 2026-12-17 v2 (MANDATORY):
+                                      # the bed must sit 50% below the voice AT ANY MOMENT (pauses included).
+                                      # Static gain on the whole bed (x0.5 of the prior -4.44, before ducking),
+                                      # landing the bed ~0.23x the voice — under the 50% ceiling with margin.
+                                      # Applied as --music-gain-db on every mix call.
     status: approved                  # operator-confirmed 2026-12-17
 
 # -----------------------------------------------------------------------------
