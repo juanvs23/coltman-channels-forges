@@ -260,8 +260,8 @@ the conflict, Act 3 the conflict itself, epilogue consequences. The
 Báthory bullets below are the worked example, not the template:**
 
 - **Prologue — strong myth, no hedging** (operator rule, 2026-12-15). The
-  prologue SELLS the legend straight: the monster shown without pity and
-  without timidity, the strongest image first (the Cid who wins a war
+  prologue SELLS the legend straight: the monster shown intense and
+  strong, without pity and without timidity, the strongest image first (the Cid who wins a war
   already dead is the pattern — open on the mythic peak, not on setup).
   Capture happens in the first ~15 seconds or the viewer leaves; the
   prologue is an entrance, roughly the first tenth of the chapter, never
@@ -270,31 +270,35 @@ Báthory bullets below are the worked example, not the template:**
   being sold), no victim-lament dilution in the prologue: murders and
   sinister facts of the legend are shouted, not insinuated. Framing is
   structural (section banners), payoff is delayed by design.
-- **Act 1 — context** —the prior history of the characters and their
-  historical world: who she was as a girl, how servants were treated
-  inside those walls, where she stood politically. Empathy is built here
-  (comprehension, never justification) so later acts judge a person inside
-  her machine, not a cartoon.
-- **Act 2 — runway** —the prior events that carry the characters toward
-  the conflict: the husband's death, how she treated her servants, the
-  situation of Europe, the palatine's position. Acts run as open-loop
-  chains — each act opens at least one loop a later act pays and
-  escalates one an earlier act opened; each act boundary carries a
-  hook of its own. Loops are paid by the story's
-  own facts, never manufactured (craft/prose.md § *Platform-native
-  register*).
-- **Act 3 — conflict / payoff** —the acts themselves happen here: the
-  battle, the imprisonment, the trauma and the real why. Everything the
-  prologue sold and Acts 1–2 built is paid here, at full strength.
+- **Act 1 — context: the world and the principals** —the world where the
+  events will happen and the prior history of the main characters: who
+  she was as a girl, how servants were treated inside those walls, where
+  she stood politically. Empathy is built here (comprehension, never
+  justification) so later acts judge a person inside her machine, not a
+  cartoon.
+- **Act 2 — the time before: what was cooking** —the prior events that
+  carry the characters toward the conflict: what was already simmering
+  and how it starts to boil, and the tension between the principal
+  characters —in Báthory's case the husband's death, how she treated
+  her servants, the situation of Europe, the palatine's position. Acts
+  run as open-loop chains — each act opens at least one loop a later act
+  pays and escalates one an earlier act opened; each act boundary carries
+  a hook of its own. Loops are paid by the story's own facts, never
+  manufactured (craft/prose.md § *Platform-native register*).
+- **Act 3 — the conflict: climax and denouement** —the final conflict
+  itself happens here: the war breaks out, Elizabeth is taken prisoner,
+  the trauma and the real why peak. Everything the prologue sold and
+  Acts 1–2 built is paid here, at full strength.
 - **Recap beats** —at each act boundary after the first, one short plain
   restatement of where the story stands (what is known, what is still
   owed), in scene time and in common words. A recap is a beat, not a
   summary paragraph: it re-grounds the listener, then the next act opens.
   Restating a distinction the chapter already stated is still the
   say-it-once defect —recap the *state of the debts*, never re-argue.
-- **Epilogue — results and the open door** —what the acts left behind:
-  the death, who ended with the lands, how an act of expropriation became
-  the hunt for a cruel vampira. The last debt is paid and the residue
+- **Epilogue — results and the open door** —what happened after Act 3 to
+  the characters, and whether it changed the world: the death, who ended
+  with the lands, how an act of expropriation became the hunt for a cruel
+  vampira. The last debt is paid and the residue
   declared (see *The premise, not the question*), and where the record
   genuinely does not close, the chapter ends on the open question for
   the viewer to decide — never manufactured ambiguity over settled fact.
