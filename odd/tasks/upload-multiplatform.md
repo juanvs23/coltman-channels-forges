@@ -2,7 +2,8 @@
 
 **Feature:** `upload-multiplatform`
 **Branch:** `feat/voice-music-catalog` (channel-studio local; nothing pushed)
-**Status:** in progress
+**Status:** done — multi-destination PublishPort built, guarded, documented;
+stage mode proven, real push behind the operator's credential seam
 **Route:** direct inline (design resolved in orchestrator context from this
 session's seam survey; 8 interdependent files governed by contract §8 — the
 tight coupling and production criticality argue against splitting across a
@@ -85,7 +86,9 @@ Decisions (operator-confirmed defaults):
   *planned*. `schemas/profile.schema.json` + the channel profile: «one run
   targets ONE» → multi-destination. `validate.py`: each destination's `medium`
   must resolve in `catalogs/media/` + `default_destination` must be declared.
-- [ ] **T8 — Close.** Feature doc + engram mirror + work-unit commits (local).
+- [x] **T8 — Close.** Feature doc + engram mirror (#2515) + work-unit commits
+  (local: 4c63042 port/registry/schema, 120e3e1 guard/contract, dc09096
+  worker/craft). 233 tests green throughout.
 
 ## Constraints
 
@@ -111,3 +114,14 @@ Decisions (operator-confirmed defaults):
   §4 sockets law learned two new worker names (google-api-python-client,
   google-auth — the adapter's deps) and declared them in BANNED; PublishPort
   stays a concept (not a banned tool name). 233 tests green. Committed local.
+- T8 close: the system meets all three operator requirements — multi-platform
+  (registry + platforms[]), the ask (human_choice publish gate), the profile
+  default (default_destination + destinations). Stage mode is the proven path;
+  the real YouTube push needs the operator's OAuth (rule 14) — the seam is
+  built and never faked. engram #2515.
+
+## Operator's next decision
+
+Wire the YouTube OAuth seam (install google-api-python-client + the three env
+values) to turn stage-ready packages into real private pushes — or leave the
+port in stage mode until a production run needs it.
