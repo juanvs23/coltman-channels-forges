@@ -117,7 +117,20 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
   pauses add the same ~+9% Bathory showed (27.27 → 29.8). Act spans (speech +
   pauses): prólogo 201.2 s, acto1 411.8 s, acto2 432.3 s, acto3 458.2 s,
   epílogo 453.2 s. Engine down, VRAM freed, pipeline exit 0.
-- [ ] **P3–P6 — same pipeline** (music rule v2 → images → composition → render).
+- [x] **P3 — Music.** 7 cues generated (ACE-Step, seeds 5701–5707, each ≥
+  span + margin, −18 LUFS postprocess) + mixed at rule v2 (`--duck-db 6
+  --music-gain-db -10.46`, attack 15 / release 600 / ratio 5.0) →
+  `peste-musica.wav` 1955.58 s, **−18.0 LUFS integrated**, TP −3.2 dBFS,
+  no loop seam (cues ≥ spans). Plan: AIR epica-estridente (verbatim cue G)
+  + COLOR funereal dirge + 7 momentos; act 3 split at declared functions
+  (escalation/reveal/turn). Per-moment mixes all −17.9…−18.0 LUFS. Scripts
+  committed (wavs gitignored, Bathory precedent).
+- [ ] **P4 — Images.** **Style DECIDED (operator, 2026-12-18): use the
+  DESATURATED version** (the `*-DESATURADO.png` style; the new
+  dark-fantasy-animated look plus the desaturated/clean pass). Apply to the
+  full ~228-still batch when the GPU is free (after P3 mix). Generate as
+  provisional iterations per the save/redo rule.
+- [ ] **P5–P6 — composition → render.**
 
 ## Constraints
 
@@ -130,6 +143,20 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
 
 ## Progress log
 
+- 2026-12-18 (peste P3 done): 7 cues generated (seeds 5701–5707, 2004 s
+  total, all ≥ spans) and mixed at rule v2 → `peste-musica.wav` 1955.58 s,
+  −18.0 LUFS integrated, TP −3.2 dBFS, per-moment −17.9…−18.0 LUFS.
+  Scripts/results committed (wavs gitignored). Operator decided image style:
+  DESATURATED (the dark-fantasy-animated look plus the desaturated/clean
+  pass). GPU freed — P4 images next.
+- 2026-12-18 (peste P3 launch): operator «hazlo» + «¿por que no proceed?».
+  Wrote music-plan.md + generate_cues.py + mix_cues.py over the Bathory
+  precedent (walk-up root resolution, depth-safe). Route note: P3 ran direct
+  inline — the operator's momentum instruction supersedes the stale
+  "delegated workers" route note for this bounded, fully-precedented stage.
+  7 cues, 2004 s total, seeds 5701–5707. Generation launched in background
+  (shell sh_28b09ebbb001OC3lGx7CZB4vco). Operator also asked where the image
+  samples are — pointed to test-stills/ver-muestras.html in the channel.
 - 2026-12-18 (placement fix): operator ruled the placement rule binds every
   asset, not only finished videos («cada video y sus assets deben quedar en el
   canal correspondiente»). Moved `production/peste-negra/` →

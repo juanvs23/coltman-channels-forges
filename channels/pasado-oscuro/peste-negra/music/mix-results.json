@@ -1,0 +1,100 @@
+{
+ "duck_db": "6",
+ "music_gain_db": "-10.46",
+ "attack_ms": "15",
+ "release_ms": "600",
+ "ratio": "5.0",
+ "narration": {
+  "duration_s": 1955.580583,
+  "integrated_lufs": "-18.1",
+  "true_peak_dbfs": "-1.5"
+ },
+ "moments": {
+  "prologo": {
+   "cue": "capa-1-prologo-impacto.wav",
+   "lines": "1-23",
+   "span_s": 201.2,
+   "mix_stderr": "music_mix: music 208.00s fitted to 201.30s; duck threshold 0.057346 (narration reference -17.33 LUFS); mix was -17.66 LUFS / TP -4.02 dBTP; applied -0.340000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/mixes/peste-mix-prologo.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 201.301333,
+    "integrated_lufs": "-18.0",
+    "true_peak_dbfs": "-4.4"
+   }
+  },
+  "act1-contexto": {
+   "cue": "capa-2-act1-contexto.wav",
+   "lines": "24-74",
+   "span_s": 411.8,
+   "mix_stderr": "music_mix: music 418.00s fitted to 411.82s; duck threshold 0.052119 (narration reference -18.16 LUFS); mix was -18.41 LUFS / TP -4.17 dBTP; applied 0.410000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/mixes/peste-mix-act1-contexto.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 411.818667,
+    "integrated_lufs": "-18.0",
+    "true_peak_dbfs": "-3.8"
+   }
+  },
+  "act2-escalada": {
+   "cue": "capa-3-act2-escalada.wav",
+   "lines": "75-125",
+   "span_s": 432.3,
+   "mix_stderr": "music_mix: music 440.00s fitted to 432.30s; duck threshold 0.051404 (narration reference -18.28 LUFS); mix was -18.52 LUFS / TP -4.18 dBTP; applied 0.520000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/mixes/peste-mix-act2-escalada.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 432.298667,
+    "integrated_lufs": "-17.9",
+    "true_peak_dbfs": "-3.7"
+   }
+  },
+  "act3-escalada": {
+   "cue": "capa-4-act3-escalada.wav",
+   "lines": "126-153",
+   "span_s": 247.5,
+   "mix_stderr": "music_mix: music 254.00s fitted to 247.47s; duck threshold 0.054388 (narration reference -17.79 LUFS); mix was -17.98 LUFS / TP -4.17 dBTP; applied -0.020000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/mixes/peste-mix-act3-escalada.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 247.466667,
+    "integrated_lufs": "-18.0",
+    "true_peak_dbfs": "-4.2"
+   }
+  },
+  "act3-revelacion": {
+   "cue": "capa-5-act3-revelacion.wav",
+   "lines": "154-169",
+   "span_s": 141.0,
+   "mix_stderr": "music_mix: music 148.00s fitted to 140.97s; duck threshold 0.051464 (narration reference -18.27 LUFS); mix was -18.45 LUFS / TP -4.13 dBTP; applied 0.450000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/mixes/peste-mix-act3-revelacion.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 140.970667,
+    "integrated_lufs": "-17.9",
+    "true_peak_dbfs": "-3.7"
+   }
+  },
+  "act3-giro": {
+   "cue": "capa-6-act3-giro.wav",
+   "lines": "170-177",
+   "span_s": 69.7,
+   "mix_stderr": "music_mix: music 76.00s fitted to 69.72s; duck threshold 0.048809 (narration reference -18.73 LUFS); mix was -18.94 LUFS / TP -4.09 dBTP; applied 0.940000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/mixes/peste-mix-act3-giro.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 69.717333,
+    "integrated_lufs": "-17.9",
+    "true_peak_dbfs": "-3.2"
+   }
+  },
+  "epilogo": {
+   "cue": "capa-7-epilogo-cierre.wav",
+   "lines": "178-228",
+   "span_s": 453.2,
+   "mix_stderr": "music_mix: music 460.00s fitted to 452.01s; duck threshold 0.050176 (narration reference -18.49 LUFS); mix was -18.69 LUFS / TP -4.11 dBTP; applied 0.690000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/mixes/peste-mix-epilogo.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 452.00725,
+    "integrated_lufs": "-18.0",
+    "true_peak_dbfs": "-3.4"
+   }
+  }
+ },
+ "full_bed": {
+  "path": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/peste-musica.wav",
+  "ok": true,
+  "measurement": {
+   "duration_s": 1955.580583,
+   "integrated_lufs": "-18.0",
+   "true_peak_dbfs": "-3.2"
+  }
+ }
+}
