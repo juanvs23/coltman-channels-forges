@@ -108,7 +108,16 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
   - Acto 3 (conflict/payoff): 52 lines (`segmented-acto3.yaml`) — Inglaterra y París, los flagelantes, los pogromos y la revelación biológica de Yersinia pestis.
   - Epílogo (consequences): 51 lines (`segmented-epilogo.yaml`) — Saldo demográfico (30+ millones de muertos), la quiebra del feudalismo, la Danza Macabra y la pregunta abierta al espectador.
   - Verified: `narration_lint` passed with 0 violations across all checks; `guion.py` exit 0 (all 228 lines bound to `narrador-qw-a`); suite 233 OK.
-- [ ] **P2–P6 — same pipeline** (narration qw-a → music rule v2 → images → composition → render).
+- [x] **P2 — Narration.** IndexTTS qw-a: 228 fragments (all narrador-qw-a,
+  indices contiguous), 1767.8 s speech + 189.0 s authored pauses → joined
+  `narracion-peste-negra.wav` 1955.58 s (32.6 min), 48 kHz mono 16-bit,
+  **−18.1 LUFS** (target −18 ✓), TP −1.5 dBFS, F0 median 87.6 Hz over a
+  15-fragment sample (range 85.3–102.1; qw-a grave ✓ — Bathory's same recipe
+  measured 90.9). The 29.99 min script estimate is word-based; the authored
+  pauses add the same ~+9% Bathory showed (27.27 → 29.8). Act spans (speech +
+  pauses): prólogo 201.2 s, acto1 411.8 s, acto2 432.3 s, acto3 458.2 s,
+  epílogo 453.2 s. Engine down, VRAM freed, pipeline exit 0.
+- [ ] **P3–P6 — same pipeline** (music rule v2 → images → composition → render).
 
 ## Constraints
 
@@ -121,6 +130,21 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
 
 ## Progress log
 
+- 2026-12-18 (peste P2 done): narration verified. 228/228 fragments (all
+  narrador-qw-a, contiguous indices), 1767.8 s speech + 189.0 s authored
+  pauses → joined 1955.58 s (32.6 min) 48 kHz mono. −18.1 LUFS (target −18
+  ✓), TP −1.5 dBFS. F0 median 87.6 Hz (15-fragment sample, range 85.3–102.1)
+  — qw-a grave confirmed. Act spans: prólogo 201.2, acto1 411.8, acto2 432.3,
+  acto3 458.2, epílogo 453.2 s. Engine down, VRAM freed, exit 0. Manifest
+  committed (wavs gitignored *.wav — Bathory precedent). Next: P3 music
+  (rule v2, spans above); P4 images gated on the style decision (test-stills
+  await operator review).
+- 2026-12-18 (peste P2 launch): operator said "lanza la narracion". Pipeline
+  launched in background (shell sh_28ac543670013lwk2qzNZMJxoE): voice-forge
+  up → warm → render guion.yaml (228 lines, narrador-qw-a, IndexTTS explicit
+  engine) --fragments --trim → join --lufs -18 → down. GPU was free (0%,
+  320 MiB). On completion verify: 228 fragments, joined duration vs the 29.99
+  min estimate, −18 LUFS, F0 median ≈ 90.9 Hz; then commit + mark P2.
 - 2026-12-18 (redo): operator ruled prose/audio/images are improving iterations,
   NOT correct — only the latest prologue meets the standard. Durable foundations
   persisted (briefs + claims + locators + guion-structure skeletons; engram

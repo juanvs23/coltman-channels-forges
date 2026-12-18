@@ -1,0 +1,2057 @@
+{
+  "title": "pasado-oscuro/production-peste-negra",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "narrador-qw-a",
+      "text": "Mesina recibe tres galeras de Génova, en mil trescientos cuarenta y siete. La mitad de la tripulación viene muerta o agonizando.",
+      "file": "line-0000.wav",
+      "duration_s": 9.095,
+      "pause_after_ms": 600,
+      "trimmed_ms": 843
+    },
+    {
+      "index": 1,
+      "voice": "narrador-qw-a",
+      "text": "¿Cómo derriba un barco sin soldados a un mundo entero?",
+      "file": "line-0001.wav",
+      "duration_s": 4.223,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 84
+    },
+    {
+      "index": 2,
+      "voice": "narrador-qw-a",
+      "text": "Para entenderlo, sigue ese barco. No trae soldados ni cañones. Trae hombres enfermos y un puerto abierto.",
+      "file": "line-0002.wav",
+      "duration_s": 7.498,
+      "pause_after_ms": 800,
+      "trimmed_ms": 838
+    },
+    {
+      "index": 3,
+      "voice": "narrador-qw-a",
+      "text": "La razón es simple: ese barco llega a otro puerto antes de que el primero entienda el peligro.",
+      "file": "line-0003.wav",
+      "duration_s": 6.144,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1124
+    },
+    {
+      "index": 4,
+      "voice": "narrador-qw-a",
+      "text": "Y entonces, la enfermedad sigue el mismo camino. Sale de Mesina y entra en otros puertos del mar Mediterráneo.",
+      "file": "line-0004.wav",
+      "duration_s": 8.074,
+      "pause_after_ms": 800,
+      "trimmed_ms": 749
+    },
+    {
+      "index": 5,
+      "voice": "narrador-qw-a",
+      "text": "En varios puertos, cierran las puertas a los barcos nuevos. Nadie quiere recibir hombres enfermos ni mercancía de un barco enfermo.",
+      "file": "line-0005.wav",
+      "duration_s": 9.869,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 951
+    },
+    {
+      "index": 6,
+      "voice": "narrador-qw-a",
+      "text": "En algunas casas, ya no queda nadie para abrir. Las mesas quedan puestas y nadie vuelve a sentarse.",
+      "file": "line-0006.wav",
+      "duration_s": 7.31,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 597
+    },
+    {
+      "index": 7,
+      "voice": "narrador-qw-a",
+      "text": "Los mercados se quedan sin compradores, los talleres se quedan sin manos. El hambre llega después.",
+      "file": "line-0007.wav",
+      "duration_s": 7.238,
+      "pause_after_ms": 800,
+      "trimmed_ms": 749
+    },
+    {
+      "index": 8,
+      "voice": "narrador-qw-a",
+      "text": "La enfermedad no se queda en el mar. Sigue los carros y los caminos. Pueblo tras pueblo, la noticia llega tarde.",
+      "file": "line-0008.wav",
+      "duration_s": 7.505,
+      "pause_after_ms": 800,
+      "trimmed_ms": 634
+    },
+    {
+      "index": 9,
+      "voice": "narrador-qw-a",
+      "text": "Muchas familias intentan huir de las ciudades enfermas, dejan casas y trabajo. Caminan sin saber a dónde ir.",
+      "file": "line-0009.wav",
+      "duration_s": 7.861,
+      "pause_after_ms": 800,
+      "trimmed_ms": 765
+    },
+    {
+      "index": 10,
+      "voice": "narrador-qw-a",
+      "text": "Detrás de cada puerta cerrada, quedan familias enteras sin ayuda. Nadie entra. Nadie sale. Esa gente importaba.",
+      "file": "line-0010.wav",
+      "duration_s": 9.203,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 932
+    },
+    {
+      "index": 11,
+      "voice": "narrador-qw-a",
+      "text": "Los señores cierran sus muros altos: guardan piedras y almacenes. No guardan a nadie de lo ya entrado.",
+      "file": "line-0011.wav",
+      "duration_s": 7.376,
+      "pause_after_ms": 800,
+      "trimmed_ms": 646
+    },
+    {
+      "index": 12,
+      "voice": "narrador-qw-a",
+      "text": "Los guardias miran el horizonte, con las manos vacías. Esperan banderas y soldados. Ese enemigo no trae nada.",
+      "file": "line-0012.wav",
+      "duration_s": 8.613,
+      "pause_after_ms": 800,
+      "trimmed_ms": 803
+    },
+    {
+      "index": 13,
+      "voice": "narrador-qw-a",
+      "text": "Las crónicas guardan el camino de la enfermedad: puertos, años y casas vacías. No guardan una explicación completa.",
+      "file": "line-0013.wav",
+      "duration_s": 8.814,
+      "pause_after_ms": 800,
+      "trimmed_ms": 764
+    },
+    {
+      "index": 14,
+      "voice": "narrador-qw-a",
+      "text": "Hablan de fiebre alta, y de muerte rápida. Hablan de callejas vacías y de trabajo detenido.",
+      "file": "line-0014.wav",
+      "duration_s": 6.135,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1051
+    },
+    {
+      "index": 15,
+      "voice": "narrador-qw-a",
+      "text": "Faltan manos para cuidar enfermos, faltan manos para enterrar muertos. Faltan voces para rezar junto a las camas.",
+      "file": "line-0015.wav",
+      "duration_s": 8.953,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1229
+    },
+    {
+      "index": 16,
+      "voice": "narrador-qw-a",
+      "text": "Pasan los años, y la enfermedad vuelve. Vuelve a puertos que ya habían abierto. Vuelve a ciudades que creían haber terminado.",
+      "file": "line-0016.wav",
+      "duration_s": 9.391,
+      "pause_after_ms": 800,
+      "trimmed_ms": 594
+    },
+    {
+      "index": 17,
+      "voice": "narrador-qw-a",
+      "text": "Ningún rey gana esa guerra con un ejército: el enemigo no espera en un campo. Avanza con la gente que viaja.",
+      "file": "line-0017.wav",
+      "duration_s": 9.145,
+      "pause_after_ms": 800,
+      "trimmed_ms": 956
+    },
+    {
+      "index": 18,
+      "voice": "narrador-qw-a",
+      "text": "Un barco rápido cruza el mar en semanas, un mensajero a pie tarda mucho más en tierra.",
+      "file": "line-0018.wav",
+      "duration_s": 6.629,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1034
+    },
+    {
+      "index": 19,
+      "voice": "narrador-qw-a",
+      "text": "Por eso, muchos puertos cierran tarde. Cierran cuando el barco ya descargó y los hombres ya entraron.",
+      "file": "line-0019.wav",
+      "duration_s": 7.06,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 81
+    },
+    {
+      "index": 20,
+      "voice": "narrador-qw-a",
+      "text": "Y ahora, escucha otra vez el puerto de Mesina. Tres galeras entran despacio. La mitad de la tripulación viene muerta o agonizando.",
+      "file": "line-0020.wav",
+      "duration_s": 9.692,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 409
+    },
+    {
+      "index": 21,
+      "voice": "narrador-qw-a",
+      "text": "Para entender qué mataba, sigue ese camino desde Mesina. El camino ya muestra dónde golpeó primero.",
+      "file": "line-0021.wav",
+      "duration_s": 8.316,
+      "pause_after_ms": 800,
+      "trimmed_ms": 984
+    },
+    {
+      "index": 22,
+      "voice": "narrador-qw-a",
+      "text": "¿Qué mataba de verdad a esa gente, y por qué avanzaba más rápido que cualquier ejército?",
+      "file": "line-0022.wav",
+      "duration_s": 6.077,
+      "pause_after_ms": 2000,
+      "trimmed_ms": 1110
+    },
+    {
+      "index": 23,
+      "voice": "narrador-qw-a",
+      "text": "Para entender el golpe de mil trescientos cuarenta y siete, primero hay que mirar el mar.",
+      "file": "line-0023.wav",
+      "duration_s": 5.631,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 24,
+      "voice": "narrador-qw-a",
+      "text": "En aquel siglo, el Mediterráneo no era una frontera: era una autopista de madera y lona.",
+      "file": "line-0024.wav",
+      "duration_s": 6.943,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 25,
+      "voice": "narrador-qw-a",
+      "text": "Dos ciudades dominaban cada ruta y cada puerto: Génova y Venecia.",
+      "file": "line-0025.wav",
+      "duration_s": 4.992,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 26,
+      "voice": "narrador-qw-a",
+      "text": "Sus barcos navegaban sin descanso, cruzando aguas conocidas para buscar grano, especias y seda fina.",
+      "file": "line-0026.wav",
+      "duration_s": 7.539,
+      "pause_after_ms": 800,
+      "trimmed_ms": 368
+    },
+    {
+      "index": 27,
+      "voice": "narrador-qw-a",
+      "text": "Génova había empujado sus almacenes muy lejos, más allá del estrecho del Bósforo.",
+      "file": "line-0027.wav",
+      "duration_s": 5.847,
+      "pause_after_ms": 800,
+      "trimmed_ms": 259
+    },
+    {
+      "index": 28,
+      "voice": "narrador-qw-a",
+      "text": "En la península de Crimea, junto al mar Negro, levantaron una plaza fuerte de piedra llamada Caffa.",
+      "file": "line-0028.wav",
+      "duration_s": 6.074,
+      "pause_after_ms": 800,
+      "trimmed_ms": 787
+    },
+    {
+      "index": 29,
+      "voice": "narrador-qw-a",
+      "text": "Caffa era un nudo comercial decisivo, donde terminaban las caravanas que venían del oriente lejano.",
+      "file": "line-0029.wav",
+      "duration_s": 7.024,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 30,
+      "voice": "narrador-qw-a",
+      "text": "Allí se tocaban dos mundos distintos: los mercaderes italianos y los jinetes del Imperio mongol.",
+      "file": "line-0030.wav",
+      "duration_s": 7.12,
+      "pause_after_ms": 800,
+      "trimmed_ms": 624
+    },
+    {
+      "index": 31,
+      "voice": "narrador-qw-a",
+      "text": "Durante décadas, las dos partes negociaron y acumularon plata sin mirar demasiado a quién pertenecía la tierra.",
+      "file": "line-0031.wav",
+      "duration_s": 7.278,
+      "pause_after_ms": 800,
+      "trimmed_ms": 581
+    },
+    {
+      "index": 32,
+      "voice": "narrador-qw-a",
+      "text": "Pero la paz entre mercaderes y tártaros era frágil, y en cualquier momento un desacuerdo encendía la chispa.",
+      "file": "line-0032.wav",
+      "duration_s": 7.685,
+      "pause_after_ms": 800,
+      "trimmed_ms": 697
+    },
+    {
+      "index": 33,
+      "voice": "narrador-qw-a",
+      "text": "En mil trescientos cuarenta y seis, las tensiones estallaron, y el ejército mongol puso sitio a Caffa.",
+      "file": "line-0033.wav",
+      "duration_s": 7.247,
+      "pause_after_ms": 800,
+      "trimmed_ms": 775
+    },
+    {
+      "index": 34,
+      "voice": "narrador-qw-a",
+      "text": "Los jinetes rodearon los muros cristianos, cortando los suministros y esperando una rendición rápida.",
+      "file": "line-0034.wav",
+      "duration_s": 6.962,
+      "pause_after_ms": 800,
+      "trimmed_ms": 898
+    },
+    {
+      "index": 35,
+      "voice": "narrador-qw-a",
+      "text": "Pero dentro del campamento de los sitiadores, apareció de pronto un enemigo invisible que nadie esperaba.",
+      "file": "line-0035.wav",
+      "duration_s": 7.698,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 36,
+      "voice": "narrador-qw-a",
+      "text": "Entre las tiendas de campaña, los soldados empezaron a caer con fiebres altísimas y manchas oscuras.",
+      "file": "line-0036.wav",
+      "duration_s": 6.33,
+      "pause_after_ms": 800,
+      "trimmed_ms": 415
+    },
+    {
+      "index": 37,
+      "voice": "narrador-qw-a",
+      "text": "Morían por miles cada semana, y los comandantes tártaros comprendieron que el asedio estaba perdido.",
+      "file": "line-0037.wav",
+      "duration_s": 6.97,
+      "pause_after_ms": 800,
+      "trimmed_ms": 971
+    },
+    {
+      "index": 38,
+      "voice": "narrador-qw-a",
+      "text": "Fue entonces cuando el cronista Gabriel de Mussis recogió, en sus escritos, un hecho que pasó a la leyenda.",
+      "file": "line-0038.wav",
+      "duration_s": 7.705,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1154
+    },
+    {
+      "index": 39,
+      "voice": "narrador-qw-a",
+      "text": "Antes de levantar el cerco, los atacantes colocaron los cadáveres de sus propios hombres en las catapultas.",
+      "file": "line-0039.wav",
+      "duration_s": 8.318,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1899
+    },
+    {
+      "index": 40,
+      "voice": "narrador-qw-a",
+      "text": "Lanzaron los cuerpos por encima de las murallas, para que el hedor pudriera el aire de la ciudad.",
+      "file": "line-0040.wav",
+      "duration_s": 6.83,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1390
+    },
+    {
+      "index": 41,
+      "voice": "narrador-qw-a",
+      "text": "Los defensores arrojaron los restos al mar, pero el aire de Caffa ya estaba cargado de muerte.",
+      "file": "line-0041.wav",
+      "duration_s": 6.884,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1139
+    },
+    {
+      "index": 42,
+      "voice": "narrador-qw-a",
+      "text": "Hoy la ciencia duda si aquello propagó el mal, pero los genoveses supieron que debían escapar deprisa.",
+      "file": "line-0042.wav",
+      "duration_s": 6.835,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1663
+    },
+    {
+      "index": 43,
+      "voice": "narrador-qw-a",
+      "text": "Los marineros cargaron sus bodegas apresuradamente, soltaron las amarras y salieron a mar abierto.",
+      "file": "line-0043.wav",
+      "duration_s": 6.581,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1047
+    },
+    {
+      "index": 44,
+      "voice": "narrador-qw-a",
+      "text": "Doce galeras enfilaron el viaje de regreso, buscando el camino seguro hacia los puertos de Italia.",
+      "file": "line-0044.wav",
+      "duration_s": 6.605,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1255
+    },
+    {
+      "index": 45,
+      "voice": "narrador-qw-a",
+      "text": "Navegaban rumbo a occidente, pero en el vientre de los barcos viajaba algo más que grano y telas.",
+      "file": "line-0045.wav",
+      "duration_s": 7.159,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1537
+    },
+    {
+      "index": 46,
+      "voice": "narrador-qw-a",
+      "text": "En la madera oscura de las bodegas, el contagio ya estaba vivo, pasando de hombre a hombre en silencio.",
+      "file": "line-0046.wav",
+      "duration_s": 6.915,
+      "pause_after_ms": 800,
+      "trimmed_ms": 864
+    },
+    {
+      "index": 47,
+      "voice": "narrador-qw-a",
+      "text": "Primero cayó Constantinopla, la gran capital del imperio bizantino donde aquellas naves hicieron escala.",
+      "file": "line-0047.wav",
+      "duration_s": 7.705,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1200
+    },
+    {
+      "index": 48,
+      "voice": "narrador-qw-a",
+      "text": "En las tabernas del puerto y en los muelles de descarga, la fiebre se encendió como yesca seca.",
+      "file": "line-0048.wav",
+      "duration_s": 6.548,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 49,
+      "voice": "narrador-qw-a",
+      "text": "El hijo del propio emperador murió a los pocos días, demostrando que las coronas de oro no servían de nada.",
+      "file": "line-0049.wav",
+      "duration_s": 7.58,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1475
+    },
+    {
+      "index": 50,
+      "voice": "narrador-qw-a",
+      "text": "Las galeras genovesas continuaron su travesía, ajenas al rastro de destrucción que iban sembrando detrás.",
+      "file": "line-0050.wav",
+      "duration_s": 7.549,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1472
+    },
+    {
+      "index": 51,
+      "voice": "narrador-qw-a",
+      "text": "Cruzaron el mar Egeo bajo el sol de verano, mientras la tripulación menguaba jornada tras jornada.",
+      "file": "line-0051.wav",
+      "duration_s": 6.769,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1010
+    },
+    {
+      "index": 52,
+      "voice": "narrador-qw-a",
+      "text": "Cuando los marineros caían sin fuerzas, los que aún quedaban en pie arrojaban sus cuerpos por la borda.",
+      "file": "line-0052.wav",
+      "duration_s": 7.459,
+      "pause_after_ms": 800,
+      "trimmed_ms": 285
+    },
+    {
+      "index": 53,
+      "voice": "narrador-qw-a",
+      "text": "Los remos pesaban cada vez más, y el hedor en cubierta avisaba del desastre a cualquier vigía.",
+      "file": "line-0053.wav",
+      "duration_s": 6.387,
+      "pause_after_ms": 800,
+      "trimmed_ms": 800
+    },
+    {
+      "index": 54,
+      "voice": "narrador-qw-a",
+      "text": "En octubre de mil trescientos cuarenta y siete, las primeras naves avistaron por fin la costa de Sicilia.",
+      "file": "line-0054.wav",
+      "duration_s": 6.944,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1682
+    },
+    {
+      "index": 55,
+      "voice": "narrador-qw-a",
+      "text": "Entraron en el puerto de Mesina buscando refugio, agua fresca y un lugar donde enterrar a sus muertos.",
+      "file": "line-0055.wav",
+      "duration_s": 8.023,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 56,
+      "voice": "narrador-qw-a",
+      "text": "Los habitantes de la ciudad se acercaron a los muelles, atraídos por la llegada de mercancías valiosas.",
+      "file": "line-0056.wav",
+      "duration_s": 6.854,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1285
+    },
+    {
+      "index": 57,
+      "voice": "narrador-qw-a",
+      "text": "Lo que encontraron a bordo fue una pesadilla: hombres con dolores intolerables y bubones negros en las axilas.",
+      "file": "line-0057.wav",
+      "duration_s": 8.123,
+      "pause_after_ms": 800,
+      "trimmed_ms": 376
+    },
+    {
+      "index": 58,
+      "voice": "narrador-qw-a",
+      "text": "Muchos expiraban mientras intentaban hablar, y otros deliraban con la piel ardiendo por la fiebre.",
+      "file": "line-0058.wav",
+      "duration_s": 5.734,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1174
+    },
+    {
+      "index": 59,
+      "voice": "narrador-qw-a",
+      "text": "El cronista Michele da Piazza lo dejó anotado con espanto, describiendo cómo el aliento ajeno parecía transmitir la muerte.",
+      "file": "line-0059.wav",
+      "duration_s": 9.625,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 60,
+      "voice": "narrador-qw-a",
+      "text": "Los magistrados de Mesina tardaron pocos días en comprender, con horror, que la desgracia había desembarcado.",
+      "file": "line-0060.wav",
+      "duration_s": 7.75,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1305
+    },
+    {
+      "index": 61,
+      "voice": "narrador-qw-a",
+      "text": "Ordenaron expulsar inmediatamente las galeras del puerto, bajo pena de quemarlas con fuego si no partían.",
+      "file": "line-0061.wav",
+      "duration_s": 8.345,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1512
+    },
+    {
+      "index": 62,
+      "voice": "narrador-qw-a",
+      "text": "Pero la orden llegó demasiado tarde: los marineros ya habían caminado por las tabernas y las plazas.",
+      "file": "line-0062.wav",
+      "duration_s": 7.774,
+      "pause_after_ms": 800,
+      "trimmed_ms": 527
+    },
+    {
+      "index": 63,
+      "voice": "narrador-qw-a",
+      "text": "El veneno invisible ya estaba dentro de las casas de Mesina, y los primeros vecinos empezaban a toser.",
+      "file": "line-0063.wav",
+      "duration_s": 7.524,
+      "pause_after_ms": 800,
+      "trimmed_ms": 859
+    },
+    {
+      "index": 64,
+      "voice": "narrador-qw-a",
+      "text": "El pánico quebró la ciudad en cuestión de horas, y quienes podían caminar huyeron hacia los campos.",
+      "file": "line-0064.wav",
+      "duration_s": 6.259,
+      "pause_after_ms": 800,
+      "trimmed_ms": 324
+    },
+    {
+      "index": 65,
+      "voice": "narrador-qw-a",
+      "text": "Llevaron consigo sus ropas, sus miedos y, sin sospecharlo, la semilla de la destrucción a cada aldea vecina.",
+      "file": "line-0065.wav",
+      "duration_s": 9.16,
+      "pause_after_ms": 800,
+      "trimmed_ms": 894
+    },
+    {
+      "index": 66,
+      "voice": "narrador-qw-a",
+      "text": "En Catania y en Palermo cerraron los portones de piedra, pero los refugiados infectados ya rodeaban las murallas.",
+      "file": "line-0066.wav",
+      "duration_s": 7.889,
+      "pause_after_ms": 800,
+      "trimmed_ms": 447
+    },
+    {
+      "index": 67,
+      "voice": "narrador-qw-a",
+      "text": "Las galeras expulsadas de Mesina no se detuvieron allí: necesitaban un muelle donde no las recibieran con ballestas.",
+      "file": "line-0067.wav",
+      "duration_s": 8.338,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1287
+    },
+    {
+      "index": 68,
+      "voice": "narrador-qw-a",
+      "text": "Navegaron hacia el norte buscando Génova, tocando los puertos de Cerdeña y la costa de Córcega en su huida.",
+      "file": "line-0068.wav",
+      "duration_s": 7.472,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1514
+    },
+    {
+      "index": 69,
+      "voice": "narrador-qw-a",
+      "text": "En cada escala que intentaron, dejaron tras de sí la misma estela de fosas abiertas y calles vacías.",
+      "file": "line-0069.wav",
+      "duration_s": 7.479,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1066
+    },
+    {
+      "index": 70,
+      "voice": "narrador-qw-a",
+      "text": "A finales de año, los barcos llegaron ante las murallas de Génova, la ciudad natal de aquellos marineros moribundos.",
+      "file": "line-0070.wav",
+      "duration_s": 7.546,
+      "pause_after_ms": 800,
+      "trimmed_ms": 314
+    },
+    {
+      "index": 71,
+      "voice": "narrador-qw-a",
+      "text": "Los genoveses, avisados por mensajeros terrestres, dispararon flechas incendiarias para impedir que atracaran.",
+      "file": "line-0071.wav",
+      "duration_s": 9.263,
+      "pause_after_ms": 800,
+      "trimmed_ms": 513
+    },
+    {
+      "index": 72,
+      "voice": "narrador-qw-a",
+      "text": "Rechazadas con violencia, las naves viraron hacia el oeste, rumbo a Marsella y las costas del reino de Francia.",
+      "file": "line-0072.wav",
+      "duration_s": 7.534,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1208
+    },
+    {
+      "index": 73,
+      "voice": "narrador-qw-a",
+      "text": "El candado medieval había saltado por los aires, y las puertas de Europa quedaban abiertas de par en par.",
+      "file": "line-0073.wav",
+      "duration_s": 7.023,
+      "pause_after_ms": 2000,
+      "trimmed_ms": 721
+    },
+    {
+      "index": 74,
+      "voice": "narrador-qw-a",
+      "text": "A principios de mil trescientos cuarenta y ocho, la plaga saltó de los puertos a la tierra firme.",
+      "file": "line-0074.wav",
+      "duration_s": 6.136,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1410
+    },
+    {
+      "index": 75,
+      "voice": "narrador-qw-a",
+      "text": "Marsella fue la primera en recibir el golpe en el reino de Francia, con una furia desconocida.",
+      "file": "line-0075.wav",
+      "duration_s": 6.64,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1104
+    },
+    {
+      "index": 76,
+      "voice": "narrador-qw-a",
+      "text": "En pocas semanas, la ciudad portuaria perdió a más de la mitad de sus habitantes entre lamentos.",
+      "file": "line-0076.wav",
+      "duration_s": 6.452,
+      "pause_after_ms": 800,
+      "trimmed_ms": 886
+    },
+    {
+      "index": 77,
+      "voice": "narrador-qw-a",
+      "text": "Desde allí, la muerte remontó el curso del río Ródano, entrando en Aviñón con paso firme.",
+      "file": "line-0077.wav",
+      "duration_s": 6.547,
+      "pause_after_ms": 800,
+      "trimmed_ms": 837
+    },
+    {
+      "index": 78,
+      "voice": "narrador-qw-a",
+      "text": "Aviñón no era una villa cualquiera: era la sede del papado, repleta de cardenales y riquezas.",
+      "file": "line-0078.wav",
+      "duration_s": 6.719,
+      "pause_after_ms": 800,
+      "trimmed_ms": 421
+    },
+    {
+      "index": 79,
+      "voice": "narrador-qw-a",
+      "text": "El papa Clemente Sexto se encerró en sus aposentos, rodeado por grandes hogueras encendidas día y noche.",
+      "file": "line-0079.wav",
+      "duration_s": 7.591,
+      "pause_after_ms": 800,
+      "trimmed_ms": 872
+    },
+    {
+      "index": 80,
+      "voice": "narrador-qw-a",
+      "text": "Sus médicos creían, firmemente, que el calor del fuego purificaba el aire corrompido que traía la enfermedad.",
+      "file": "line-0080.wav",
+      "duration_s": 7.798,
+      "pause_after_ms": 800,
+      "trimmed_ms": 468
+    },
+    {
+      "index": 81,
+      "voice": "narrador-qw-a",
+      "text": "Mientras el pontífice sobrevivía entre llamas, en las calles de la ciudad los muertos no cabían en las iglesias.",
+      "file": "line-0081.wav",
+      "duration_s": 8.632,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1144
+    },
+    {
+      "index": 82,
+      "voice": "narrador-qw-a",
+      "text": "Compraron un campo entero junto al río, y lo consagraron para arrojar cuerpos en fosas comunes.",
+      "file": "line-0082.wav",
+      "duration_s": 6.267,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1001
+    },
+    {
+      "index": 83,
+      "voice": "narrador-qw-a",
+      "text": "El médico del papa, Guy de Chauliac, contrajo la peste, pero logró sobrevivir para dejar constancia escrita.",
+      "file": "line-0083.wav",
+      "duration_s": 7.639,
+      "pause_after_ms": 800,
+      "trimmed_ms": 500
+    },
+    {
+      "index": 84,
+      "voice": "narrador-qw-a",
+      "text": "Anotó con amargura que los médicos no sabían qué hacer, y que sentían vergüenza de su propia impotencia.",
+      "file": "line-0084.wav",
+      "duration_s": 7.962,
+      "pause_after_ms": 800,
+      "trimmed_ms": 2058
+    },
+    {
+      "index": 85,
+      "voice": "narrador-qw-a",
+      "text": "Nadie conocía el origen del mal: unos culpaban a la alineación de Saturno y Marte, otros a la cólera divina.",
+      "file": "line-0085.wav",
+      "duration_s": 8.323,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1418
+    },
+    {
+      "index": 86,
+      "voice": "narrador-qw-a",
+      "text": "En las universidades más prestigiosas de Europa, los sabios debatían sobre vapores pestilentes que salían de la tierra.",
+      "file": "line-0086.wav",
+      "duration_s": 7.439,
+      "pause_after_ms": 800,
+      "trimmed_ms": 664
+    },
+    {
+      "index": 87,
+      "voice": "narrador-qw-a",
+      "text": "La teoría médica dominante decía que el miasma entraba por los poros, y recomendaban evitar los baños calientes.",
+      "file": "line-0087.wav",
+      "duration_s": 7.297,
+      "pause_after_ms": 800,
+      "trimmed_ms": 725
+    },
+    {
+      "index": 88,
+      "voice": "narrador-qw-a",
+      "text": "Aconsejaban oler flores secas, quemar hierbas aromáticas y taparse la boca con telas empapadas en vinagre.",
+      "file": "line-0088.wav",
+      "duration_s": 7.819,
+      "pause_after_ms": 800,
+      "trimmed_ms": 517
+    },
+    {
+      "index": 89,
+      "voice": "narrador-qw-a",
+      "text": "Pero las hierbas y el vinagre no detenían nada: el contagio seguía cobrándose cientos de vidas por jornada.",
+      "file": "line-0089.wav",
+      "duration_s": 7.345,
+      "pause_after_ms": 800,
+      "trimmed_ms": 318
+    },
+    {
+      "index": 90,
+      "voice": "narrador-qw-a",
+      "text": "Al norte de Italia, las ricas ciudades de la Toscana vieron llegar el horror a través de los caminos comerciales.",
+      "file": "line-0090.wav",
+      "duration_s": 7.614,
+      "pause_after_ms": 800,
+      "trimmed_ms": 687
+    },
+    {
+      "index": 91,
+      "voice": "narrador-qw-a",
+      "text": "Pisa, Siena y Lucca cayeron casi al mismo tiempo, con calles desiertas donde solo resonaban las campanas de difuntos.",
+      "file": "line-0091.wav",
+      "duration_s": 10.075,
+      "pause_after_ms": 800,
+      "trimmed_ms": 339
+    },
+    {
+      "index": 92,
+      "voice": "narrador-qw-a",
+      "text": "En Florencia, la metrópoli más refinada y poblada del momento, la tragedia golpeó con una fuerza aterradora.",
+      "file": "line-0092.wav",
+      "duration_s": 8.562,
+      "pause_after_ms": 800,
+      "trimmed_ms": 622
+    },
+    {
+      "index": 93,
+      "voice": "narrador-qw-a",
+      "text": "El escritor Giovanni Boccaccio fue testigo directo del desastre, y lo describió en las primeras páginas del Decamerón.",
+      "file": "line-0093.wav",
+      "duration_s": 9.111,
+      "pause_after_ms": 800,
+      "trimmed_ms": 665
+    },
+    {
+      "index": 94,
+      "voice": "narrador-qw-a",
+      "text": "Escribió que las personas comían con sus parientes al mediodía, y cenaban ya en el otro mundo con sus antepasados.",
+      "file": "line-0094.wav",
+      "duration_s": 8.049,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1285
+    },
+    {
+      "index": 95,
+      "voice": "narrador-qw-a",
+      "text": "Los lazos de la sangre se disolvieron, sepultados bajo el pánico general que dominaba la ciudad.",
+      "file": "line-0095.wav",
+      "duration_s": 6.34,
+      "pause_after_ms": 800,
+      "trimmed_ms": 963
+    },
+    {
+      "index": 96,
+      "voice": "narrador-qw-a",
+      "text": "Los hermanos abandonaban a los hermanos, los tíos a los sobrinos, y muchas madres se negaban a cuidar a sus hijos.",
+      "file": "line-0096.wav",
+      "duration_s": 7.858,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1047
+    },
+    {
+      "index": 97,
+      "voice": "narrador-qw-a",
+      "text": "Nadie quería entrar en una casa donde alguien tosía sangre, por temor a no salir vivo de allí.",
+      "file": "line-0097.wav",
+      "duration_s": 7.002,
+      "pause_after_ms": 800,
+      "trimmed_ms": 416
+    },
+    {
+      "index": 98,
+      "voice": "narrador-qw-a",
+      "text": "Los enfermos morían solos en sus camas, sin consuelo espiritual ni una mano que les alcanzara un jarro de agua.",
+      "file": "line-0098.wav",
+      "duration_s": 7.873,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1508
+    },
+    {
+      "index": 99,
+      "voice": "narrador-qw-a",
+      "text": "Los sacerdotes huían de sus parroquias, y los notarios se negaban a redactar los testamentos de los moribundos.",
+      "file": "line-0099.wav",
+      "duration_s": 7.982,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1318
+    },
+    {
+      "index": 100,
+      "voice": "narrador-qw-a",
+      "text": "Quienes aceptaban retirar los cadáveres eran hombres desesperados, presos sacados de las cárceles a cambio de dinero.",
+      "file": "line-0100.wav",
+      "duration_s": 9.416,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 101,
+      "voice": "narrador-qw-a",
+      "text": "Cargaban carretas por las noches, apilando los cuerpos como fardos de tela para llevarlos fuera de los muros.",
+      "file": "line-0101.wav",
+      "duration_s": 7.542,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1317
+    },
+    {
+      "index": 102,
+      "voice": "narrador-qw-a",
+      "text": "En Venecia, el gobierno de la república comprendió que las murallas no servían para frenar este enemigo.",
+      "file": "line-0102.wav",
+      "duration_s": 6.717,
+      "pause_after_ms": 800,
+      "trimmed_ms": 667
+    },
+    {
+      "index": 103,
+      "voice": "narrador-qw-a",
+      "text": "El Gran Consejo nombró a tres magistrados extraordinarios, con plenos poderes para contener el avance del mal.",
+      "file": "line-0103.wav",
+      "duration_s": 8.125,
+      "pause_after_ms": 800,
+      "trimmed_ms": 536
+    },
+    {
+      "index": 104,
+      "voice": "narrador-qw-a",
+      "text": "Fue allí donde nació una de las instituciones más duraderas de la historia sanitaria: la cuarentena.",
+      "file": "line-0104.wav",
+      "duration_s": 6.667,
+      "pause_after_ms": 800,
+      "trimmed_ms": 915
+    },
+    {
+      "index": 105,
+      "voice": "narrador-qw-a",
+      "text": "Todo barco que llegaba a la laguna debía fondear en islas aisladas, durante cuarenta días completos antes de desembarcar.",
+      "file": "line-0105.wav",
+      "duration_s": 8.313,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1265
+    },
+    {
+      "index": 106,
+      "voice": "narrador-qw-a",
+      "text": "Crearon el primer lazareto del mundo en la isla de Santa María de Nazaret, para aislar a tripulaciones sospechosas.",
+      "file": "line-0106.wav",
+      "duration_s": 8.07,
+      "pause_after_ms": 800,
+      "trimmed_ms": 510
+    },
+    {
+      "index": 107,
+      "voice": "narrador-qw-a",
+      "text": "Pero la cuarentena veneciana llegó tarde: la ciudad de los canales ya albergaba la peste dentro de sus barrios.",
+      "file": "line-0107.wav",
+      "duration_s": 7.29,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1336
+    },
+    {
+      "index": 108,
+      "voice": "narrador-qw-a",
+      "text": "En el fango y en los puentes, la plaga se extendió con la misma rapidez que en las ciudades del interior.",
+      "file": "line-0108.wav",
+      "duration_s": 6.586,
+      "pause_after_ms": 800,
+      "trimmed_ms": 960
+    },
+    {
+      "index": 109,
+      "voice": "narrador-qw-a",
+      "text": "Otras villas intentaron medidas más brutales, buscando salvarse del destino de sus vecinos más próximos.",
+      "file": "line-0109.wav",
+      "duration_s": 8.082,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1496
+    },
+    {
+      "index": 110,
+      "voice": "narrador-qw-a",
+      "text": "En Pistoya prohibieron a los ciudadanos recibir a parientes, si venían de Florencia o de Pisa.",
+      "file": "line-0110.wav",
+      "duration_s": 6.528,
+      "pause_after_ms": 800,
+      "trimmed_ms": 218
+    },
+    {
+      "index": 111,
+      "voice": "narrador-qw-a",
+      "text": "Guardias armados vigilaban las puertas día y noche, expulsando a pedradas a cualquier forastero que pidiera entrar.",
+      "file": "line-0111.wav",
+      "duration_s": 8.406,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1370
+    },
+    {
+      "index": 112,
+      "voice": "narrador-qw-a",
+      "text": "En Milán, el señor Bernabò Visconti ordenó emparedar vivas a las familias enteras donde se detectara un contagio.",
+      "file": "line-0112.wav",
+      "duration_s": 8.88,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1535
+    },
+    {
+      "index": 113,
+      "voice": "narrador-qw-a",
+      "text": "Sellaban puertas y ventanas con ladrillos y argamasa, dejando que sanos y enfermos perecieran juntos en la oscuridad.",
+      "file": "line-0113.wav",
+      "duration_s": 8.033,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1104
+    },
+    {
+      "index": 114,
+      "voice": "narrador-qw-a",
+      "text": "Aquella crueldad implacable libró a Milán de la primera embestida, pero no pudo evitar que el mal regresara después.",
+      "file": "line-0114.wav",
+      "duration_s": 7.477,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1266
+    },
+    {
+      "index": 115,
+      "voice": "narrador-qw-a",
+      "text": "En los campos abiertos, los campesinos morían sobre los surcos de trigo sin que nadie recogiera las cosechas.",
+      "file": "line-0115.wav",
+      "duration_s": 7.035,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1592
+    },
+    {
+      "index": 116,
+      "voice": "narrador-qw-a",
+      "text": "El ganado vagaba sin rumbo por las colinas, y las ovejas perecían devoradas por los lobos en los caminos desiertos.",
+      "file": "line-0116.wav",
+      "duration_s": 8.539,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1399
+    },
+    {
+      "index": 117,
+      "voice": "narrador-qw-a",
+      "text": "Los monasterios quedaron vacíos: comunidades enteras de monjes desaparecieron en cuestión de diez días.",
+      "file": "line-0117.wav",
+      "duration_s": 7.331,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1214
+    },
+    {
+      "index": 118,
+      "voice": "narrador-qw-a",
+      "text": "Al no haber campanas para tantos entierros, las autoridades prohibieron los toques de difuntos para no enloquecer a la gente.",
+      "file": "line-0118.wav",
+      "duration_s": 8.196,
+      "pause_after_ms": 800,
+      "trimmed_ms": 709
+    },
+    {
+      "index": 119,
+      "voice": "narrador-qw-a",
+      "text": "El silencio que siguió fue más aterrador, incluso, que el estruendo de los carros mortuorios sobre el empedrado.",
+      "file": "line-0119.wav",
+      "duration_s": 8.265,
+      "pause_after_ms": 800,
+      "trimmed_ms": 396
+    },
+    {
+      "index": 120,
+      "voice": "narrador-qw-a",
+      "text": "La primavera avanzaba, pero Europa ya no parecía un continente de hombres vivos y mercados prósperos.",
+      "file": "line-0120.wav",
+      "duration_s": 6.83,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1227
+    },
+    {
+      "index": 121,
+      "voice": "narrador-qw-a",
+      "text": "Parecía una inmensa antesala del juicio final, donde cada amanecer amanecía con menos rostros conocidos.",
+      "file": "line-0121.wav",
+      "duration_s": 8.355,
+      "pause_after_ms": 800,
+      "trimmed_ms": 666
+    },
+    {
+      "index": 122,
+      "voice": "narrador-qw-a",
+      "text": "Y sin embargo, la peste apenas estaba empezando a recorrer la mitad de su camino geográfico.",
+      "file": "line-0122.wav",
+      "duration_s": 6.636,
+      "pause_after_ms": 800,
+      "trimmed_ms": 830
+    },
+    {
+      "index": 123,
+      "voice": "narrador-qw-a",
+      "text": "Hacia el norte y hacia el oeste, grandes reinos enteros aún ignoraban lo que cabalgaba hacia sus fronteras.",
+      "file": "line-0123.wav",
+      "duration_s": 7.563,
+      "pause_after_ms": 800,
+      "trimmed_ms": 575
+    },
+    {
+      "index": 124,
+      "voice": "narrador-qw-a",
+      "text": "En las islas británicas y en las tierras del Rin, el invierno aún mantenía un engañoso espejismo de seguridad.",
+      "file": "line-0124.wav",
+      "duration_s": 8.363,
+      "pause_after_ms": 2000,
+      "trimmed_ms": 1412
+    },
+    {
+      "index": 125,
+      "voice": "narrador-qw-a",
+      "text": "En el verano de mil trescientos cuarenta y ocho, la muerte cruzó las aguas del canal de la Mancha.",
+      "file": "line-0125.wav",
+      "duration_s": 6.5,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1523
+    },
+    {
+      "index": 126,
+      "voice": "narrador-qw-a",
+      "text": "Un barco procedente de Gascuña atracó en el puerto de Melcombe, en la costa de Dorset.",
+      "file": "line-0126.wav",
+      "duration_s": 6.074,
+      "pause_after_ms": 800,
+      "trimmed_ms": 788
+    },
+    {
+      "index": 127,
+      "voice": "narrador-qw-a",
+      "text": "Un marinero desembarcó con fiebre en el pecho, y antes de una semana el pueblo entero estaba infectado.",
+      "file": "line-0127.wav",
+      "duration_s": 6.227,
+      "pause_after_ms": 800,
+      "trimmed_ms": 995
+    },
+    {
+      "index": 128,
+      "voice": "narrador-qw-a",
+      "text": "Desde los muelles del sur, el avance hacia el interior de Inglaterra fue fulminante e imparable.",
+      "file": "line-0128.wav",
+      "duration_s": 6.618,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1160
+    },
+    {
+      "index": 129,
+      "voice": "narrador-qw-a",
+      "text": "En otoño la plaga penetró en Londres, una ciudad populosa con calles angostas y barro acumulado.",
+      "file": "line-0129.wav",
+      "duration_s": 7.996,
+      "pause_after_ms": 800,
+      "trimmed_ms": 584
+    },
+    {
+      "index": 130,
+      "voice": "narrador-qw-a",
+      "text": "Excavaron inmensas fosas en Smithfield y en Spitalfields, donde enterraban hasta doscientos cuerpos al día.",
+      "file": "line-0130.wav",
+      "duration_s": 9.134,
+      "pause_after_ms": 800,
+      "trimmed_ms": 130
+    },
+    {
+      "index": 131,
+      "voice": "narrador-qw-a",
+      "text": "El parlamento inglés suspendió sus sesiones de urgencia, y los tribunales reales cerraron sus salas.",
+      "file": "line-0131.wav",
+      "duration_s": 6.654,
+      "pause_after_ms": 800,
+      "trimmed_ms": 254
+    },
+    {
+      "index": 132,
+      "voice": "narrador-qw-a",
+      "text": "El rey Eduardo Tercero huyó de la capital con su corte, pero la peste alcanzó incluso a su propia hija Juana.",
+      "file": "line-0132.wav",
+      "duration_s": 8.456,
+      "pause_after_ms": 800,
+      "trimmed_ms": 530
+    },
+    {
+      "index": 133,
+      "voice": "narrador-qw-a",
+      "text": "La princesa murió en Burdeos de camino a su boda con el heredero de Castilla, sin llegar a su destino.",
+      "file": "line-0133.wav",
+      "duration_s": 6.881,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1223
+    },
+    {
+      "index": 134,
+      "voice": "narrador-qw-a",
+      "text": "En París, la situación fue todavía más dramática: las crónicas estiman ochocientos muertos diarios en el momento cumbre.",
+      "file": "line-0134.wav",
+      "duration_s": 8.431,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1786
+    },
+    {
+      "index": 135,
+      "voice": "narrador-qw-a",
+      "text": "El hospital del Hôtel-Dieu vio morir a todas sus religiosas enfermeras, reemplazadas una y otra vez por voluntarias.",
+      "file": "line-0135.wav",
+      "duration_s": 8.267,
+      "pause_after_ms": 800,
+      "trimmed_ms": 789
+    },
+    {
+      "index": 136,
+      "voice": "narrador-qw-a",
+      "text": "Con medio continente sepultado en el luto, la razón medieval comenzó a quebrarse bajo el peso del espanto.",
+      "file": "line-0136.wav",
+      "duration_s": 8.493,
+      "pause_after_ms": 800,
+      "trimmed_ms": 6
+    },
+    {
+      "index": 137,
+      "voice": "narrador-qw-a",
+      "text": "Si la medicina no ofrecía respuestas y los rezos no detenían la mortandad, la mente buscaba explicaciones desesperadas.",
+      "file": "line-0137.wav",
+      "duration_s": 9.158,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1140
+    },
+    {
+      "index": 138,
+      "voice": "narrador-qw-a",
+      "text": "Fue entonces cuando surgió por los caminos de Europa central un fenómeno sombrío: la hermandad de los flagelantes.",
+      "file": "line-0138.wav",
+      "duration_s": 7.539,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1238
+    },
+    {
+      "index": 139,
+      "voice": "narrador-qw-a",
+      "text": "Grupos de cientos de hombres, vestidos con sayales blancos, marchaban de ciudad en ciudad cantando salmos.",
+      "file": "line-0139.wav",
+      "duration_s": 8.341,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1156
+    },
+    {
+      "index": 140,
+      "voice": "narrador-qw-a",
+      "text": "En las plazas públicas formaban círculos solemnes, se desnudaban el torso y se azotaban con látigos de cuero y clavos.",
+      "file": "line-0140.wav",
+      "duration_s": 9.044,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1091
+    },
+    {
+      "index": 141,
+      "voice": "narrador-qw-a",
+      "text": "Creían que su propia sangre derramada apaciguaría a Dios, tras una penitencia rigurosa de treinta y tres días.",
+      "file": "line-0141.wav",
+      "duration_s": 7.404,
+      "pause_after_ms": 800,
+      "trimmed_ms": 2012
+    },
+    {
+      "index": 142,
+      "voice": "narrador-qw-a",
+      "text": "Al principio, las multitudes los recibían con veneración, besando sus hábitos y recogiendo su sangre como reliquia.",
+      "file": "line-0142.wav",
+      "duration_s": 8.724,
+      "pause_after_ms": 800,
+      "trimmed_ms": 459
+    },
+    {
+      "index": 143,
+      "voice": "narrador-qw-a",
+      "text": "Pronto el fervor religioso degeneró, con rapidez, en una furia ciega contra quienes no compartían su credo.",
+      "file": "line-0143.wav",
+      "duration_s": 7.147,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1236
+    },
+    {
+      "index": 144,
+      "voice": "narrador-qw-a",
+      "text": "Se extendió el rumor siniestro de que la peste no era un castigo natural, sino una conspiración de veneno en los pozos.",
+      "file": "line-0144.wav",
+      "duration_s": 8.139,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1276
+    },
+    {
+      "index": 145,
+      "voice": "narrador-qw-a",
+      "text": "Acusaron a las comunidades judías, falsamente, de verter sustancias tóxicas en los manantiales de agua potable.",
+      "file": "line-0145.wav",
+      "duration_s": 9.007,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1210
+    },
+    {
+      "index": 146,
+      "voice": "narrador-qw-a",
+      "text": "Fue una de las mayores oleadas de violencia colectiva de la Edad Media, alimentada por el miedo irracional a la muerte.",
+      "file": "line-0146.wav",
+      "duration_s": 8.204,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1374
+    },
+    {
+      "index": 147,
+      "voice": "narrador-qw-a",
+      "text": "En Basilea, en Fráncfort y en Maguncia, turbas enfurecidas quemaron barrios enteros sin escuchar ruegos ni razones.",
+      "file": "line-0147.wav",
+      "duration_s": 10.001,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1458
+    },
+    {
+      "index": 148,
+      "voice": "narrador-qw-a",
+      "text": "En febrero de mil trescientos cuarenta y nueve, en Estrasburgo, condujeron a cerca de dos mil personas a una inmensa pira.",
+      "file": "line-0148.wav",
+      "duration_s": 9.378,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1558
+    },
+    {
+      "index": 149,
+      "voice": "narrador-qw-a",
+      "text": "El papa Clemente Sexto promulgó dos bulas solemnes, defendiendo la inocencia de los acusados con argumentos lógicos.",
+      "file": "line-0149.wav",
+      "duration_s": 8.286,
+      "pause_after_ms": 800,
+      "trimmed_ms": 97
+    },
+    {
+      "index": 150,
+      "voice": "narrador-qw-a",
+      "text": "Recordó que la plaga golpeaba por igual a cristianos y judíos, y que en tierras sin pozos morían igual.",
+      "file": "line-0150.wav",
+      "duration_s": 7.113,
+      "pause_after_ms": 800,
+      "trimmed_ms": 387
+    },
+    {
+      "index": 151,
+      "voice": "narrador-qw-a",
+      "text": "Pero las bulas del pontífice apenas llegaron a tiempo: el pánico popular pesaba mucho más que la palabra del vicario de Roma.",
+      "file": "line-0151.wav",
+      "duration_s": 7.875,
+      "pause_after_ms": 800,
+      "trimmed_ms": 670
+    },
+    {
+      "index": 152,
+      "voice": "narrador-qw-a",
+      "text": "En las regiones del Rin, la histeria consumió vidas inocentes mientras la peste continuaba avanzando ajena a los odios humanos.",
+      "file": "line-0152.wav",
+      "duration_s": 10.003,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1294
+    },
+    {
+      "index": 153,
+      "voice": "narrador-qw-a",
+      "text": "El verdadero causante de la catástrofe permanecía oculto a los ojos de todos, en una escala microscópica inaccesible.",
+      "file": "line-0153.wav",
+      "duration_s": 8.2,
+      "pause_after_ms": 800,
+      "trimmed_ms": 543
+    },
+    {
+      "index": 154,
+      "voice": "narrador-qw-a",
+      "text": "Ni los médicos de la Sorbona, ni los flagelantes, ni los notarios llegaron a sospechar jamás la verdad del fenómeno.",
+      "file": "line-0154.wav",
+      "duration_s": 7.689,
+      "pause_after_ms": 800,
+      "trimmed_ms": 809
+    },
+    {
+      "index": 155,
+      "voice": "narrador-qw-a",
+      "text": "No había veneno en los cubos, ni conspiraciones nocturnas, ni planetas colisionando en el cielo invisible.",
+      "file": "line-0155.wav",
+      "duration_s": 7.732,
+      "pause_after_ms": 800,
+      "trimmed_ms": 325
+    },
+    {
+      "index": 156,
+      "voice": "narrador-qw-a",
+      "text": "Había un organismo vivo, una bacteria diminuta que la ciencia bautizaría cinco siglos más tarde: Yersinia pestis.",
+      "file": "line-0156.wav",
+      "duration_s": 8.276,
+      "pause_after_ms": 800,
+      "trimmed_ms": 861
+    },
+    {
+      "index": 157,
+      "voice": "narrador-qw-a",
+      "text": "Ese microorganismo habitaba en la sangre de las ratas negras, que anidaban en graneros y en navíos.",
+      "file": "line-0157.wav",
+      "duration_s": 7.321,
+      "pause_after_ms": 800,
+      "trimmed_ms": 899
+    },
+    {
+      "index": 158,
+      "voice": "narrador-qw-a",
+      "text": "Las pulgas de las ratas se alimentaban de su sangre, multiplicando la bacteria hasta bloquear por completo su tubo digestivo.",
+      "file": "line-0158.wav",
+      "duration_s": 8.284,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1700
+    },
+    {
+      "index": 159,
+      "voice": "narrador-qw-a",
+      "text": "Cuando la rata moría por la infección, la pulga hambrienta saltaba al primer ser vivo de sangre caliente a su alcance.",
+      "file": "line-0159.wav",
+      "duration_s": 7.285,
+      "pause_after_ms": 800,
+      "trimmed_ms": 737
+    },
+    {
+      "index": 160,
+      "voice": "narrador-qw-a",
+      "text": "En los puertos medievales repletos de lana, grano y basura acumulada, el hombre y la rata compartían el mismo espacio.",
+      "file": "line-0160.wav",
+      "duration_s": 8.67,
+      "pause_after_ms": 800,
+      "trimmed_ms": 316
+    },
+    {
+      "index": 161,
+      "voice": "narrador-qw-a",
+      "text": "Al picar a un ser humano, la pulga regurgitaba millones de bacterias directamente bajo la piel de la víctima.",
+      "file": "line-0161.wav",
+      "duration_s": 7.86,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 162,
+      "voice": "narrador-qw-a",
+      "text": "El sistema linfático reaccionaba con violencia, inflamando los ganglios de las ingles y del cuello en bubones dolorosos.",
+      "file": "line-0162.wav",
+      "duration_s": 8.624,
+      "pause_after_ms": 800,
+      "trimmed_ms": 711
+    },
+    {
+      "index": 163,
+      "voice": "narrador-qw-a",
+      "text": "En su forma pulmonar, la más mortífera de todas, la bacteria se transmitía por el aire a través de una tos sanguinolenta.",
+      "file": "line-0163.wav",
+      "duration_s": 8.574,
+      "pause_after_ms": 800,
+      "trimmed_ms": 807
+    },
+    {
+      "index": 164,
+      "voice": "narrador-qw-a",
+      "text": "Un enfermo pulmonar podía contagiar a una habitación entera en cuestión de minutos, sin necesidad de contacto físico alguno.",
+      "file": "line-0164.wav",
+      "duration_s": 9.332,
+      "pause_after_ms": 800,
+      "trimmed_ms": 524
+    },
+    {
+      "index": 165,
+      "voice": "narrador-qw-a",
+      "text": "Los puertos cerrados no sirvieron de nada: las ratas trepaban por los cabos de amarre en la noche.",
+      "file": "line-0165.wav",
+      "duration_s": 6.281,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1265
+    },
+    {
+      "index": 166,
+      "voice": "narrador-qw-a",
+      "text": "Los médicos empapados en vinagre caían igual, sin remedio, que los mendigos a los que intentaban socorrer.",
+      "file": "line-0166.wav",
+      "duration_s": 8.392,
+      "pause_after_ms": 800,
+      "trimmed_ms": 907
+    },
+    {
+      "index": 167,
+      "voice": "narrador-qw-a",
+      "text": "Para el mundo medieval de mil trescientos cuarenta y ocho, la muerte era una sombra todopoderosa y sin rostro.",
+      "file": "line-0167.wav",
+      "duration_s": 8.027,
+      "pause_after_ms": 800,
+      "trimmed_ms": 599
+    },
+    {
+      "index": 168,
+      "voice": "narrador-qw-a",
+      "text": "Un juicio implacable dictado por fuerzas misteriosas, ante el cual solo quedaba la resignación o la fuga desesperada.",
+      "file": "line-0168.wav",
+      "duration_s": 7.627,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1359
+    },
+    {
+      "index": 169,
+      "voice": "narrador-qw-a",
+      "text": "Hacia finales de mil trescientos cuarenta y nueve, la ola alcanzó las tierras heladas de Escandinavia y el mar Báltico.",
+      "file": "line-0169.wav",
+      "duration_s": 8.24,
+      "pause_after_ms": 800,
+      "trimmed_ms": 224
+    },
+    {
+      "index": 170,
+      "voice": "narrador-qw-a",
+      "text": "Un barco fantasma, con toda su tripulación muerta, encalló en las costas rocosas del reino de Noruega.",
+      "file": "line-0170.wav",
+      "duration_s": 6.91,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1309
+    },
+    {
+      "index": 171,
+      "voice": "narrador-qw-a",
+      "text": "Los pescadores locales subieron a bordo para saquear la carga, y llevaron la peste hasta las aldeas de los fiordos.",
+      "file": "line-0171.wav",
+      "duration_s": 7.856,
+      "pause_after_ms": 800,
+      "trimmed_ms": 840
+    },
+    {
+      "index": 172,
+      "voice": "narrador-qw-a",
+      "text": "En las lejanas islas de Islandia y Groenlandia, el eco de la tragedia interrumpió el contacto humano.",
+      "file": "line-0172.wav",
+      "duration_s": 7.16,
+      "pause_after_ms": 800,
+      "trimmed_ms": 944
+    },
+    {
+      "index": 173,
+      "voice": "narrador-qw-a",
+      "text": "Hacia mil trescientos cincuenta y uno, la marea de muerte comenzó a remitir lentamente en las fronteras de Moscú.",
+      "file": "line-0173.wav",
+      "duration_s": 7.846,
+      "pause_after_ms": 800,
+      "trimmed_ms": 652
+    },
+    {
+      "index": 174,
+      "voice": "narrador-qw-a",
+      "text": "La primera gran oleada se detenía, no por la acción del hombre, sino porque se agotaban los cuerpos a los que infectar.",
+      "file": "line-0174.wav",
+      "duration_s": 7.505,
+      "pause_after_ms": 800,
+      "trimmed_ms": 273
+    },
+    {
+      "index": 175,
+      "voice": "narrador-qw-a",
+      "text": "El fuego se apagaba tras consumir el bosque entero, dejando tras de sí un paisaje irreconocible de cenizas y silencio.",
+      "file": "line-0175.wav",
+      "duration_s": 8.633,
+      "pause_after_ms": 800,
+      "trimmed_ms": 667
+    },
+    {
+      "index": 176,
+      "voice": "narrador-qw-a",
+      "text": "Europa había sobrevivido a la tormenta, pero el continente que despertó en mil trescientos cincuenta y dos era otro mundo.",
+      "file": "line-0176.wav",
+      "duration_s": 7.964,
+      "pause_after_ms": 2000,
+      "trimmed_ms": 859
+    },
+    {
+      "index": 177,
+      "voice": "narrador-qw-a",
+      "text": "Cuando el polvo de la mortandad se asentó por fin, el recuento de las ausencias dejó sin aliento a los cronistas.",
+      "file": "line-0177.wav",
+      "duration_s": 7.804,
+      "pause_after_ms": 800,
+      "trimmed_ms": 939
+    },
+    {
+      "index": 178,
+      "voice": "narrador-qw-a",
+      "text": "En apenas cuatro años, entre mil trescientos cuarenta y siete y mil trescientos cincuenta y uno, Europa cambió para siempre.",
+      "file": "line-0178.wav",
+      "duration_s": 9.291,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1251
+    },
+    {
+      "index": 179,
+      "voice": "narrador-qw-a",
+      "text": "Los historiadores calculan, con datos firmes, que entre un tercio y la mitad de la población pereció.",
+      "file": "line-0179.wav",
+      "duration_s": 6.707,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1560
+    },
+    {
+      "index": 180,
+      "voice": "narrador-qw-a",
+      "text": "De los cerca de ochenta millones de almas que habitaban Europa, más de treinta millones desaparecieron en fosas sin nombre.",
+      "file": "line-0180.wav",
+      "duration_s": 7.968,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1052
+    },
+    {
+      "index": 181,
+      "voice": "narrador-qw-a",
+      "text": "Regiones enteras quedaron desiertas: en la Toscana, en Provenza y en el sur de Inglaterra, aldeas completas se extinguieron.",
+      "file": "line-0181.wav",
+      "duration_s": 10.035,
+      "pause_after_ms": 800,
+      "trimmed_ms": 460
+    },
+    {
+      "index": 182,
+      "voice": "narrador-qw-a",
+      "text": "En los censos parroquiales posteriores, los nombres de familias enteras figuran tachados con una simple raya negra.",
+      "file": "line-0182.wav",
+      "duration_s": 8.383,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1079
+    },
+    {
+      "index": 183,
+      "voice": "narrador-qw-a",
+      "text": "Casas solariegas de piedra quedaron abiertas al viento, con los tejados hundidos y la maleza creciendo en los patios.",
+      "file": "line-0183.wav",
+      "duration_s": 8.355,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1061
+    },
+    {
+      "index": 184,
+      "voice": "narrador-qw-a",
+      "text": "La muerte masiva trajo consigo, sin embargo, una consecuencia económica que ningún rey había previsto.",
+      "file": "line-0184.wav",
+      "duration_s": 7.119,
+      "pause_after_ms": 800,
+      "trimmed_ms": 427
+    },
+    {
+      "index": 185,
+      "voice": "narrador-qw-a",
+      "text": "De pronto, la tierra que antes sobraba se quedó sin manos campesinas que empuñaran el arado y la hoz.",
+      "file": "line-0185.wav",
+      "duration_s": 6.665,
+      "pause_after_ms": 800,
+      "trimmed_ms": 440
+    },
+    {
+      "index": 186,
+      "voice": "narrador-qw-a",
+      "text": "Los señores feudales, dueños de inmensos latifundios, vieron pudrirse sus cosechas al no encontrar quien las segara.",
+      "file": "line-0186.wav",
+      "duration_s": 8.685,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1091
+    },
+    {
+      "index": 187,
+      "voice": "narrador-qw-a",
+      "text": "Por primera vez en la historia medieval, los campesinos supervivientes descubrieron que su trabajo valía oro.",
+      "file": "line-0187.wav",
+      "duration_s": 7.683,
+      "pause_after_ms": 800,
+      "trimmed_ms": 14
+    },
+    {
+      "index": 188,
+      "voice": "narrador-qw-a",
+      "text": "Si un señor se negaba a pagarles un salario digno, los siervos recogían sus pertenencias y se marchaban al feudo vecino.",
+      "file": "line-0188.wav",
+      "duration_s": 8.042,
+      "pause_after_ms": 800,
+      "trimmed_ms": 816
+    },
+    {
+      "index": 189,
+      "voice": "narrador-qw-a",
+      "text": "La servidumbre de la gleba, que durante siglos había encadenado al hombre pobre a la tierra, comenzó a resquebrajarse.",
+      "file": "line-0189.wav",
+      "duration_s": 6.895,
+      "pause_after_ms": 800,
+      "trimmed_ms": 524
+    },
+    {
+      "index": 190,
+      "voice": "narrador-qw-a",
+      "text": "Los reyes intentaron frenar la subida de jornales, promulgando leyes severas para obligar a trabajar barato.",
+      "file": "line-0190.wav",
+      "duration_s": 8.139,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 191,
+      "voice": "narrador-qw-a",
+      "text": "En Inglaterra, el Estatuto de los Trabajadores intentó fijar los salarios por decreto real, bajo amenaza de cárcel.",
+      "file": "line-0191.wav",
+      "duration_s": 7.782,
+      "pause_after_ms": 800,
+      "trimmed_ms": 159
+    },
+    {
+      "index": 192,
+      "voice": "narrador-qw-a",
+      "text": "Pero las leyes no podían doblegar la ley implacable de la escasez: nadie arriesgaba la vida en el campo por monedas miserables.",
+      "file": "line-0192.wav",
+      "duration_s": 8.66,
+      "pause_after_ms": 800,
+      "trimmed_ms": 36
+    },
+    {
+      "index": 193,
+      "voice": "narrador-qw-a",
+      "text": "La tensión entre señores y campesinos creció durante décadas, estallando en rebeliones que sacudieron los cimientos del poder.",
+      "file": "line-0193.wav",
+      "duration_s": 9.102,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 194,
+      "voice": "narrador-qw-a",
+      "text": "La Jacquerie francesa y la gran rebelión de Wat Tyler, en Inglaterra, nacieron de aquella fractura social.",
+      "file": "line-0194.wav",
+      "duration_s": 7.54,
+      "pause_after_ms": 800,
+      "trimmed_ms": 564
+    },
+    {
+      "index": 195,
+      "voice": "narrador-qw-a",
+      "text": "La plaga había roto el viejo pacto feudal, y la servidumbre medieval jamás volvería a tener la misma fuerza de antes.",
+      "file": "line-0195.wav",
+      "duration_s": 7.981,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1481
+    },
+    {
+      "index": 196,
+      "voice": "narrador-qw-a",
+      "text": "En las ciudades, los gremios de artesanos tuvieron que abrir sus puertas a nuevos aprendices para no desaparecer.",
+      "file": "line-0196.wav",
+      "duration_s": 7.27,
+      "pause_after_ms": 800,
+      "trimmed_ms": 358
+    },
+    {
+      "index": 197,
+      "voice": "narrador-qw-a",
+      "text": "Aumentaron los salarios urbanos, mejoró la alimentación de las clases populares y comenzó a formarse una incipiente clase media.",
+      "file": "line-0197.wav",
+      "duration_s": 8.437,
+      "pause_after_ms": 800,
+      "trimmed_ms": 665
+    },
+    {
+      "index": 198,
+      "voice": "narrador-qw-a",
+      "text": "El impacto en la mente de los supervivientes fue, si cabe, más profundo que las transformaciones económicas.",
+      "file": "line-0198.wav",
+      "duration_s": 7.653,
+      "pause_after_ms": 800,
+      "trimmed_ms": 927
+    },
+    {
+      "index": 199,
+      "voice": "narrador-qw-a",
+      "text": "La Iglesia, que durante siglos había sido el refugio supremo ante la angustia del hombre, vio tambalearse su prestigio.",
+      "file": "line-0199.wav",
+      "duration_s": 8.548,
+      "pause_after_ms": 800,
+      "trimmed_ms": 507
+    },
+    {
+      "index": 200,
+      "voice": "narrador-qw-a",
+      "text": "Los clérigos habían muerto al mismo ritmo que los laicos, y las oraciones no habían salvado ni a conventos ni a cardenales.",
+      "file": "line-0200.wav",
+      "duration_s": 8.398,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1261
+    },
+    {
+      "index": 201,
+      "voice": "narrador-qw-a",
+      "text": "Muchos puestos eclesiásticos vacantes fueron ocupados a toda prisa por hombres ignorantes, que apenas sabían leer el latín.",
+      "file": "line-0201.wav",
+      "duration_s": 9.565,
+      "pause_after_ms": 800,
+      "trimmed_ms": 733
+    },
+    {
+      "index": 202,
+      "voice": "narrador-qw-a",
+      "text": "La devoción popular se volvió más personal, más directa y, al mismo tiempo, más desconfiada de la jerarquía establecida.",
+      "file": "line-0202.wav",
+      "duration_s": 7.792,
+      "pause_after_ms": 800,
+      "trimmed_ms": 149
+    },
+    {
+      "index": 203,
+      "voice": "narrador-qw-a",
+      "text": "Aquella grieta espiritual sembró las dudas que, dos siglos más tarde, abrirían el camino a la Reforma protestante.",
+      "file": "line-0203.wav",
+      "duration_s": 7.959,
+      "pause_after_ms": 800,
+      "trimmed_ms": 667
+    },
+    {
+      "index": 204,
+      "voice": "narrador-qw-a",
+      "text": "En el arte y la literatura, la muerte dejó de ser lejana para convertirse en una obsesión visible.",
+      "file": "line-0204.wav",
+      "duration_s": 7.747,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1274
+    },
+    {
+      "index": 205,
+      "voice": "narrador-qw-a",
+      "text": "Apareció el género de la Danza Macabra, donde reyes, papas, mendigos y campesinos bailan cogidos de la mano con esqueletos sonrientes.",
+      "file": "line-0205.wav",
+      "duration_s": 9.722,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1610
+    },
+    {
+      "index": 206,
+      "voice": "narrador-qw-a",
+      "text": "Una lección gráfica y democrática grabada en los muros de las iglesias: ante el sepulcro, ninguna jerarquía terrenal conserva valor.",
+      "file": "line-0206.wav",
+      "duration_s": 9.907,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1111
+    },
+    {
+      "index": 207,
+      "voice": "narrador-qw-a",
+      "text": "En los cementerios y en los libros de horas, el recordatorio del memento mori se grabó en la memoria de varias generaciones.",
+      "file": "line-0207.wav",
+      "duration_s": 7.153,
+      "pause_after_ms": 800,
+      "trimmed_ms": 951
+    },
+    {
+      "index": 208,
+      "voice": "narrador-qw-a",
+      "text": "La medicina se vio forzada, tras un fracaso evidente, a una dolorosa revolución en sus métodos prácticos.",
+      "file": "line-0208.wav",
+      "duration_s": 7.219,
+      "pause_after_ms": 800,
+      "trimmed_ms": 641
+    },
+    {
+      "index": 209,
+      "voice": "narrador-qw-a",
+      "text": "Los tratados antiguos de Galeno y Aristóteles perdieron, ante el desastre, su autoridad indiscutible de siglos.",
+      "file": "line-0209.wav",
+      "duration_s": 8.042,
+      "pause_after_ms": 800,
+      "trimmed_ms": 294
+    },
+    {
+      "index": 210,
+      "voice": "narrador-qw-a",
+      "text": "Comenzó a valorarse la observación directa, la disección anatómica y la experiencia práctica por encima de las doctrinas teóricas.",
+      "file": "line-0210.wav",
+      "duration_s": 8.185,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 211,
+      "voice": "narrador-qw-a",
+      "text": "La peste negra no fue solo un episodio cerrado en el calendario: regresó en oleadas sucesivas durante más de tres siglos.",
+      "file": "line-0211.wav",
+      "duration_s": 8.266,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1150
+    },
+    {
+      "index": 212,
+      "voice": "narrador-qw-a",
+      "text": "Regresó en mil trescientos sesenta y uno, y siguió golpeando a Europa en oleadas sucesivas posteriores.",
+      "file": "line-0212.wav",
+      "duration_s": 7.907,
+      "pause_after_ms": 800,
+      "trimmed_ms": 394
+    },
+    {
+      "index": 213,
+      "voice": "narrador-qw-a",
+      "text": "Pero ninguna oleada posterior alcanzó, jamás, la violencia universal de aquella primera sacudida.",
+      "file": "line-0213.wav",
+      "duration_s": 7.382,
+      "pause_after_ms": 800,
+      "trimmed_ms": 919
+    },
+    {
+      "index": 214,
+      "voice": "narrador-qw-a",
+      "text": "Antes de cerrar el relato, conviene apartar por un momento las cifras frías y las interpretaciones sociológicas abstractas.",
+      "file": "line-0214.wav",
+      "duration_s": 7.999,
+      "pause_after_ms": 800,
+      "trimmed_ms": 697
+    },
+    {
+      "index": 215,
+      "voice": "narrador-qw-a",
+      "text": "Bajo aquellos millones de muertos hubo seres humanos con nombres, oficios, amores y temores que quedaron truncados.",
+      "file": "line-0215.wav",
+      "duration_s": 8.599,
+      "pause_after_ms": 800,
+      "trimmed_ms": 224
+    },
+    {
+      "index": 216,
+      "voice": "narrador-qw-a",
+      "text": "Madres que no consolaron a sus niños, artesanos sin obra y campesinos que no recogieron su siembra.",
+      "file": "line-0216.wav",
+      "duration_s": 7.632,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1470
+    },
+    {
+      "index": 217,
+      "voice": "narrador-qw-a",
+      "text": "La historia suele recordar las coronas de los monarcas y las firmas de los tratados, olvidando a quienes sostienen el mundo.",
+      "file": "line-0217.wav",
+      "duration_s": 8.029,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1236
+    },
+    {
+      "index": 218,
+      "voice": "narrador-qw-a",
+      "text": "Esta narración deja constancia de su memoria, devolviéndoles el lugar que el silencio de las fosas comunes les arrebató.",
+      "file": "line-0218.wav",
+      "duration_s": 8.336,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 219,
+      "voice": "narrador-qw-a",
+      "text": "Ahora las piezas fundamentales han quedado colocadas sobre la mesa, y el testimonio del expediente se cierra ante tus ojos.",
+      "file": "line-0219.wav",
+      "duration_s": 8.14,
+      "pause_after_ms": 800,
+      "trimmed_ms": 323
+    },
+    {
+      "index": 220,
+      "voice": "narrador-qw-a",
+      "text": "Permanecen los hechos demostrados: la llegada en los barcos genoveses, la incomprensión médica y la muerte de medio continente.",
+      "file": "line-0220.wav",
+      "duration_s": 9.625,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 221,
+      "voice": "narrador-qw-a",
+      "text": "Y permanece también una pregunta de fondo, que los historiadores continúan debatiendo sin alcanzar un acuerdo definitivo.",
+      "file": "line-0221.wav",
+      "duration_s": 8.163,
+      "pause_after_ms": 800,
+      "trimmed_ms": 57
+    },
+    {
+      "index": 222,
+      "voice": "narrador-qw-a",
+      "text": "¿Fue la peste negra únicamente una catástrofe biológica ciega, un horror desprovisto de cualquier sentido humano?",
+      "file": "line-0222.wav",
+      "duration_s": 8.554,
+      "pause_after_ms": 800,
+      "trimmed_ms": 943
+    },
+    {
+      "index": 223,
+      "voice": "narrador-qw-a",
+      "text": "¿O fue el martillazo brutal que rompió el viejo orden medieval, abriendo paso a la modernidad?",
+      "file": "line-0223.wav",
+      "duration_s": 5.718,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1144
+    },
+    {
+      "index": 224,
+      "voice": "narrador-qw-a",
+      "text": "Las crónicas de la época registraron el sufrimiento, pero dejaron la respuesta final abierta para las generaciones venideras.",
+      "file": "line-0224.wav",
+      "duration_s": 8.1,
+      "pause_after_ms": 800,
+      "trimmed_ms": 526
+    },
+    {
+      "index": 225,
+      "voice": "narrador-qw-a",
+      "text": "El archivo conserva los documentos de los escribanos, pero el juicio sobre su significado te corresponde ahora a ti.",
+      "file": "line-0225.wav",
+      "duration_s": 7.508,
+      "pause_after_ms": 800,
+      "trimmed_ms": 317
+    },
+    {
+      "index": 226,
+      "voice": "narrador-qw-a",
+      "text": "Tú decides si aquel desastre fue el fin de un mundo, o el doloroso parto que alumbró la civilización que hoy habitamos.",
+      "file": "line-0226.wav",
+      "duration_s": 8.103,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1
+    },
+    {
+      "index": 227,
+      "voice": "narrador-qw-a",
+      "text": "El expediente de la gran plaga se cierra aquí, y la última conclusión queda para siempre en tus propias manos.",
+      "file": "line-0227.wav",
+      "duration_s": 7.543,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 317
+    }
+  ]
+}
