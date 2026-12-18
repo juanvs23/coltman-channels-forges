@@ -1,0 +1,2066 @@
+{
+  "title": "pasado-oscuro/production-bathory",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "narrador-qw-a",
+      "text": "Castillo de Csejte. Mil seiscientos diez. La condesa recibe a una joven, y esa joven no sale nunca.",
+      "file": "line-0000.wav",
+      "duration_s": 7.908,
+      "pause_after_ms": 600,
+      "trimmed_ms": 195
+    },
+    {
+      "index": 1,
+      "voice": "narrador-qw-a",
+      "text": "¿Cuántas jóvenes entraron por esa puerta? ¿Y cuántas salieron vivas?",
+      "file": "line-0001.wav",
+      "duration_s": 5.91,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 672
+    },
+    {
+      "index": 2,
+      "voice": "narrador-qw-a",
+      "text": "El pueblo lo pregunta en voz baja: cree que el castillo no escucha.",
+      "file": "line-0002.wav",
+      "duration_s": 4.605,
+      "pause_after_ms": 800,
+      "trimmed_ms": 863
+    },
+    {
+      "index": 3,
+      "voice": "narrador-qw-a",
+      "text": "Detrás de esa puerta, hay una casa entera. Una sola mujer manda en cada cocina y en cada cama.",
+      "file": "line-0003.wav",
+      "duration_s": 7.55,
+      "pause_after_ms": 800,
+      "trimmed_ms": 867
+    },
+    {
+      "index": 4,
+      "voice": "narrador-qw-a",
+      "text": "Y siguen llegando muchachas de los pueblos vecinos: la casa grande promete trabajo y comida.",
+      "file": "line-0004.wav",
+      "duration_s": 6.734,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1323
+    },
+    {
+      "index": 5,
+      "voice": "narrador-qw-a",
+      "text": "También llegan hijas de familias nobles pobres, para aprender a comportarse como una dama en una casa grande.",
+      "file": "line-0005.wav",
+      "duration_s": 7.331,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1411
+    },
+    {
+      "index": 6,
+      "voice": "narrador-qw-a",
+      "text": "Algunas familias esconden a sus hijas: el camino al castillo ya se conoce, y da miedo.",
+      "file": "line-0006.wav",
+      "duration_s": 6.011,
+      "pause_after_ms": 800,
+      "trimmed_ms": 932
+    },
+    {
+      "index": 7,
+      "voice": "narrador-qw-a",
+      "text": "Y aun así hay quien llega: el hambre de sus casas pesa más que el miedo.",
+      "file": "line-0007.wav",
+      "duration_s": 4.981,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1080
+    },
+    {
+      "index": 8,
+      "voice": "narrador-qw-a",
+      "text": "Su nombre corre por los caminos. La gente la llama la vampiresa de Csejte, y lo dice en voz baja.",
+      "file": "line-0008.wav",
+      "duration_s": 7.194,
+      "pause_after_ms": 800,
+      "trimmed_ms": 631
+    },
+    {
+      "index": 9,
+      "voice": "narrador-qw-a",
+      "text": "Y hay un rumor que la sigue. Va con ella a todas partes, a cualquier hora, y nadie lo para.",
+      "file": "line-0009.wav",
+      "duration_s": 6.323,
+      "pause_after_ms": 700,
+      "trimmed_ms": 818
+    },
+    {
+      "index": 10,
+      "voice": "narrador-qw-a",
+      "text": "De noche baja sola por el pasillo, y las puertas se cierran una tras otra a su paso.",
+      "file": "line-0010.wav",
+      "duration_s": 6.455,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1045
+    },
+    {
+      "index": 11,
+      "voice": "narrador-qw-a",
+      "text": "Y los que sirven dentro viven con miedo. Temen una respuesta violenta: un plato roto, una palabra mal dicha.",
+      "file": "line-0011.wav",
+      "duration_s": 8.624,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1279
+    },
+    {
+      "index": 12,
+      "voice": "narrador-qw-a",
+      "text": "Dicen que se baña en la sangre de las muchachas, para no envejecer. Eso lo cuenta el pueblo.",
+      "file": "line-0012.wav",
+      "duration_s": 6.33,
+      "pause_after_ms": 800,
+      "trimmed_ms": 972
+    },
+    {
+      "index": 13,
+      "voice": "narrador-qw-a",
+      "text": "Y el pueblo no lo olvida. Cada invierno lo vuelve a contarlo junto al fuego, y tiembla.",
+      "file": "line-0013.wav",
+      "duration_s": 5.918,
+      "pause_after_ms": 900,
+      "trimmed_ms": 746
+    },
+    {
+      "index": 14,
+      "voice": "narrador-qw-a",
+      "text": "Pero no todo eso es rumor. Debajo hay un silencio hondo, y ese pesa.",
+      "file": "line-0014.wav",
+      "duration_s": 5.367,
+      "pause_after_ms": 600,
+      "trimmed_ms": 462
+    },
+    {
+      "index": 15,
+      "voice": "narrador-qw-a",
+      "text": "Fueron buscando pan y techo, y muchas de ellas no volvieron nunca a sus casas.",
+      "file": "line-0015.wav",
+      "duration_s": 5.62,
+      "pause_after_ms": 800,
+      "trimmed_ms": 928
+    },
+    {
+      "index": 16,
+      "voice": "narrador-qw-a",
+      "text": "Algunas familias aún esperan a las suyas. Miran el camino cada día, y no llega nadie.",
+      "file": "line-0016.wav",
+      "duration_s": 7.243,
+      "pause_after_ms": 800,
+      "trimmed_ms": 617
+    },
+    {
+      "index": 17,
+      "voice": "narrador-qw-a",
+      "text": "El castillo todavía está en pie, firme, como entonces. Ellas ya no volvieron.",
+      "file": "line-0017.wav",
+      "duration_s": 6.126,
+      "pause_after_ms": 900,
+      "trimmed_ms": 782
+    },
+    {
+      "index": 18,
+      "voice": "narrador-qw-a",
+      "text": "Y aun queda una pregunta, y esa no se va de ahí.",
+      "file": "line-0018.wav",
+      "duration_s": 3.996,
+      "pause_after_ms": 600,
+      "trimmed_ms": 67
+    },
+    {
+      "index": 19,
+      "voice": "narrador-qw-a",
+      "text": "¿Qué fue esa mujer de verdad? ¿La condesa de Csejte, o la vampiresa?",
+      "file": "line-0019.wav",
+      "duration_s": 5.461,
+      "pause_after_ms": 700,
+      "trimmed_ms": 959
+    },
+    {
+      "index": 20,
+      "voice": "narrador-qw-a",
+      "text": "Cuenta el pueblo que no era una mujer de este mundo, y eso no lo suelta.",
+      "file": "line-0020.wav",
+      "duration_s": 4.966,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1141
+    },
+    {
+      "index": 21,
+      "voice": "narrador-qw-a",
+      "text": "Lo que fue, lo fue dentro de ese castillo, y allí se quedó para siempre.",
+      "file": "line-0021.wav",
+      "duration_s": 5.23,
+      "pause_after_ms": 700,
+      "trimmed_ms": 714
+    },
+    {
+      "index": 22,
+      "voice": "narrador-qw-a",
+      "text": "Las puertas se cerraron entonces, y ya no hubo forma de abrirlas del todo.",
+      "file": "line-0022.wav",
+      "duration_s": 5.027,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1394
+    },
+    {
+      "index": 23,
+      "voice": "narrador-qw-a",
+      "text": "Y la respuesta sigue ahí dentro, en la oscuridad, esperando que alguien se atreva.",
+      "file": "line-0023.wav",
+      "duration_s": 6.136,
+      "pause_after_ms": 2000,
+      "trimmed_ms": 970
+    },
+    {
+      "index": 24,
+      "voice": "narrador-qw-a",
+      "text": "Su nombre fue Isabel Báthory, y la historia lo conoció mucho antes de vestirlo de vampiresa.",
+      "file": "line-0024.wav",
+      "duration_s": 6.972,
+      "pause_after_ms": 800,
+      "trimmed_ms": 169
+    },
+    {
+      "index": 25,
+      "voice": "narrador-qw-a",
+      "text": "Mucho antes del cuento de la vampiresa, caminó por un patio una niña de una familia noble.",
+      "file": "line-0025.wav",
+      "duration_s": 6.141,
+      "pause_after_ms": 800,
+      "trimmed_ms": 326
+    },
+    {
+      "index": 26,
+      "voice": "narrador-qw-a",
+      "text": "Si quieres entender a esa niña, primero cruza la puerta de su casa y mira ese mundo entero.",
+      "file": "line-0026.wav",
+      "duration_s": 6.611,
+      "pause_after_ms": 900,
+      "trimmed_ms": 611
+    },
+    {
+      "index": 27,
+      "voice": "narrador-qw-a",
+      "text": "Hacia mil quinientos sesenta nació, heredera de una casa noble húngara con tierras y gente.",
+      "file": "line-0027.wav",
+      "duration_s": 6.123,
+      "pause_after_ms": 800,
+      "trimmed_ms": 738
+    },
+    {
+      "index": 28,
+      "voice": "narrador-qw-a",
+      "text": "De niña vio a los suyos decidir en consejos, comandar ejércitos y recibir obediencia sin discusión.",
+      "file": "line-0028.wav",
+      "duration_s": 7.465,
+      "pause_after_ms": 700,
+      "trimmed_ms": 476
+    },
+    {
+      "index": 29,
+      "voice": "narrador-qw-a",
+      "text": "Pronto aprendió la regla de esas salas: unos daban órdenes, y la mayoría de la gente solo obedecía.",
+      "file": "line-0029.wav",
+      "duration_s": 7.995,
+      "pause_after_ms": 800,
+      "trimmed_ms": 504
+    },
+    {
+      "index": 30,
+      "voice": "narrador-qw-a",
+      "text": "Muy joven se casó, en mil quinientos setenta y cinco, con Ferenc Nádasdy, soldado de frontera.",
+      "file": "line-0030.wav",
+      "duration_s": 7.332,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1248
+    },
+    {
+      "index": 31,
+      "voice": "narrador-qw-a",
+      "text": "Su esposo mandaba las fortalezas del oeste, en tierras que combatían al imperio otomano.",
+      "file": "line-0031.wav",
+      "duration_s": 5.727,
+      "pause_after_ms": 800,
+      "trimmed_ms": 380
+    },
+    {
+      "index": 32,
+      "voice": "narrador-qw-a",
+      "text": "Año tras año, la guerra abierta reclamaba hombres de cada aldea cercana, sin detenerse nunca.",
+      "file": "line-0032.wav",
+      "duration_s": 7.187,
+      "pause_after_ms": 800,
+      "trimmed_ms": 673
+    },
+    {
+      "index": 33,
+      "voice": "narrador-qw-a",
+      "text": "Él pasaba las temporadas en el frente, mientras ella permanecía en casa revisando cuentas, rentas y cartas.",
+      "file": "line-0033.wav",
+      "duration_s": 8.382,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 34,
+      "voice": "narrador-qw-a",
+      "text": "Aquella época tenía leyes claras, y esas leyes protegían casi siempre a quien ya tenía el poder arriba.",
+      "file": "line-0034.wav",
+      "duration_s": 7.066,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1154
+    },
+    {
+      "index": 35,
+      "voice": "narrador-qw-a",
+      "text": "Los siervos quedaban ligados a las tierras del señor, y no podían marcharse para buscar otra vida.",
+      "file": "line-0035.wav",
+      "duration_s": 6.703,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1436
+    },
+    {
+      "index": 36,
+      "voice": "narrador-qw-a",
+      "text": "En su propia casa juzgaba el señor a los suyos, haciendo de aquella sala un tribunal.",
+      "file": "line-0036.wav",
+      "duration_s": 6.126,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1699
+    },
+    {
+      "index": 37,
+      "voice": "narrador-qw-a",
+      "text": "Quien buscaba justicia llamaba a la puerta del señor, y encontraba al mismo señor sentado como juez.",
+      "file": "line-0037.wav",
+      "duration_s": 7.63,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1588
+    },
+    {
+      "index": 38,
+      "voice": "narrador-qw-a",
+      "text": "Ese mismo señor juzgaba a sus siervos y, por ley, también debía protegerlos cuando viniera un peligro.",
+      "file": "line-0038.wav",
+      "duration_s": 7.662,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1324
+    },
+    {
+      "index": 39,
+      "voice": "narrador-qw-a",
+      "text": "Contaba poco la vida de un siervo; en cambio, pesaba mucho cualquier palabra dicha por un noble.",
+      "file": "line-0039.wav",
+      "duration_s": 7.549,
+      "pause_after_ms": 800,
+      "trimmed_ms": 555
+    },
+    {
+      "index": 40,
+      "voice": "narrador-qw-a",
+      "text": "Sucedía en muchas casas señoriales, porque formaba parte del orden establecido en aquel tiempo.",
+      "file": "line-0040.wav",
+      "duration_s": 6.081,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1303
+    },
+    {
+      "index": 41,
+      "voice": "narrador-qw-a",
+      "text": "Los señores vivían del trabajo ajeno, y lo decían en público sin vergüenza alguna.",
+      "file": "line-0041.wav",
+      "duration_s": 5.557,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1386
+    },
+    {
+      "index": 42,
+      "voice": "narrador-qw-a",
+      "text": "Un siervo que reclamaba un daño, subía escaleras oscuras y pedía ayuda a quien podía castigarlo.",
+      "file": "line-0042.wav",
+      "duration_s": 8.251,
+      "pause_after_ms": 800,
+      "trimmed_ms": 526
+    },
+    {
+      "index": 43,
+      "voice": "narrador-qw-a",
+      "text": "Sin embargo, antes de mil seiscientos diez, ningún papel guardó una queja presentada fuera de la casa.",
+      "file": "line-0043.wav",
+      "duration_s": 7.041,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1260
+    },
+    {
+      "index": 44,
+      "voice": "narrador-qw-a",
+      "text": "Faltan sus nombres en los papeles, pero vivieron con trabajo, casa y familia.",
+      "file": "line-0044.wav",
+      "duration_s": 6.113,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 632
+    },
+    {
+      "index": 45,
+      "voice": "narrador-qw-a",
+      "text": "Esa gente merece un nombre propio en esta historia, aunque ningún documento lo haya conservado para nosotros.",
+      "file": "line-0045.wav",
+      "duration_s": 8.195,
+      "pause_after_ms": 900,
+      "trimmed_ms": 466
+    },
+    {
+      "index": 46,
+      "voice": "narrador-qw-a",
+      "text": "No leerás todos sus nombres, pero el peso diario que cargaban sí aparece en el relato.",
+      "file": "line-0046.wav",
+      "duration_s": 7.118,
+      "pause_after_ms": 800,
+      "trimmed_ms": 428
+    },
+    {
+      "index": 47,
+      "voice": "narrador-qw-a",
+      "text": "Semana tras semana pasaban soldados por los caminos, y cada aldea entregaba hombres y comida.",
+      "file": "line-0047.wav",
+      "duration_s": 6.655,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1007
+    },
+    {
+      "index": 48,
+      "voice": "narrador-qw-a",
+      "text": "El siervo sostenía esa guerra con su esfuerzo diario, y nadie le preguntó nunca si aceptaba sostenerla.",
+      "file": "line-0048.wav",
+      "duration_s": 7.533,
+      "pause_after_ms": 800,
+      "trimmed_ms": 849
+    },
+    {
+      "index": 49,
+      "voice": "narrador-qw-a",
+      "text": "Hacia el sur miraban las torres de piedra, vigilantes cada noche, porque los otomanos seguían presionando la frontera.",
+      "file": "line-0049.wav",
+      "duration_s": 8.217,
+      "pause_after_ms": 800,
+      "trimmed_ms": 769
+    },
+    {
+      "index": 50,
+      "voice": "narrador-qw-a",
+      "text": "Esa guerra del sur ordenó el matrimonio de Isabel, y también marcó el puesto que ocupó su marido.",
+      "file": "line-0050.wav",
+      "duration_s": 6.828,
+      "pause_after_ms": 800,
+      "trimmed_ms": 80
+    },
+    {
+      "index": 51,
+      "voice": "narrador-qw-a",
+      "text": "La casa de Báthory pesaba en las cortes, porque su esposo defendía en persona aquella frontera del sur.",
+      "file": "line-0051.wav",
+      "duration_s": 7.837,
+      "pause_after_ms": 800,
+      "trimmed_ms": 267
+    },
+    {
+      "index": 52,
+      "voice": "narrador-qw-a",
+      "text": "Isabel era la señora de aquella casa fronteriza: firmaba documentos, revisaba cuentas y administraba las tierras cada semana.",
+      "file": "line-0052.wav",
+      "duration_s": 9.182,
+      "pause_after_ms": 800,
+      "trimmed_ms": 442
+    },
+    {
+      "index": 53,
+      "voice": "narrador-qw-a",
+      "text": "Sus cartas personales sobrevivieron al paso de los años, y hoy se leen traducidas en otras lenguas.",
+      "file": "line-0053.wav",
+      "duration_s": 7.548,
+      "pause_after_ms": 800,
+      "trimmed_ms": 359
+    },
+    {
+      "index": 54,
+      "voice": "narrador-qw-a",
+      "text": "Una mujer que escribía con esa firmeza no decoraba la casa: ejercía el mando también sobre el papel.",
+      "file": "line-0054.wav",
+      "duration_s": 7.669,
+      "pause_after_ms": 800,
+      "trimmed_ms": 273
+    },
+    {
+      "index": 55,
+      "voice": "narrador-qw-a",
+      "text": "Su dominio se extendía lejos: campos, aldeas, molinos, caminos, y vecinos que la veían pasar a caballo.",
+      "file": "line-0055.wav",
+      "duration_s": 8.206,
+      "pause_after_ms": 800,
+      "trimmed_ms": 652
+    },
+    {
+      "index": 56,
+      "voice": "narrador-qw-a",
+      "text": "Aquella propiedad producía casi todo lo necesario, y apenas pedía ayuda a nadie de fuera de sus límites.",
+      "file": "line-0056.wav",
+      "duration_s": 7.856,
+      "pause_after_ms": 800,
+      "trimmed_ms": 131
+    },
+    {
+      "index": 57,
+      "voice": "narrador-qw-a",
+      "text": "La gente del lugar la recibía con caballos y llaves preparadas, y entendía sin palabras quién ordenaba allí.",
+      "file": "line-0057.wav",
+      "duration_s": 7.808,
+      "pause_after_ms": 800,
+      "trimmed_ms": 737
+    },
+    {
+      "index": 58,
+      "voice": "narrador-qw-a",
+      "text": "Tras esos muros corría la vida de otro mundo completo, con jornadas largas y con un miedo aprendido.",
+      "file": "line-0058.wav",
+      "duration_s": 8.336,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 59,
+      "voice": "narrador-qw-a",
+      "text": "Para quien servía dentro no existía otro juez, ni otro camino posible fuera de aquella casa cerrada.",
+      "file": "line-0059.wav",
+      "duration_s": 6.704,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1156
+    },
+    {
+      "index": 60,
+      "voice": "narrador-qw-a",
+      "text": "El poder verdadero no se medía en los recibimientos: se ejercía en pasillos interiores donde nadie ajeno miraba.",
+      "file": "line-0060.wav",
+      "duration_s": 8.118,
+      "pause_after_ms": 800,
+      "trimmed_ms": 300
+    },
+    {
+      "index": 61,
+      "voice": "narrador-qw-a",
+      "text": "La regla interior era clara: nadie, dentro de casa, le decía que no a la señora.",
+      "file": "line-0061.wav",
+      "duration_s": 6.304,
+      "pause_after_ms": 900,
+      "trimmed_ms": 755
+    },
+    {
+      "index": 62,
+      "voice": "narrador-qw-a",
+      "text": "También servían dentro personas sometidas a la misma ley, y vivían bajo el mismo temor cada jornada.",
+      "file": "line-0062.wav",
+      "duration_s": 7.043,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1502
+    },
+    {
+      "index": 63,
+      "voice": "narrador-qw-a",
+      "text": "Temían un castigo por una pieza rota, por una respuesta torpe, o por cualquier gesto fuera de sitio.",
+      "file": "line-0063.wav",
+      "duration_s": 7.087,
+      "pause_after_ms": 800,
+      "trimmed_ms": 970
+    },
+    {
+      "index": 64,
+      "voice": "narrador-qw-a",
+      "text": "Tampoco podían buscar amparo en otro lugar, porque el juez temido era el mismo señor de la casa.",
+      "file": "line-0064.wav",
+      "duration_s": 6.887,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1414
+    },
+    {
+      "index": 65,
+      "voice": "narrador-qw-a",
+      "text": "La casa funcionaba como un mundo aparte, con normas propias que rara vez miraban hacia el exterior.",
+      "file": "line-0065.wav",
+      "duration_s": 7.083,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1497
+    },
+    {
+      "index": 66,
+      "voice": "narrador-qw-a",
+      "text": "Allí obedecer no se discutía: dudar traía castigo, y obedecer deprisa evitaba males.",
+      "file": "line-0066.wav",
+      "duration_s": 6.05,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1450
+    },
+    {
+      "index": 67,
+      "voice": "narrador-qw-a",
+      "text": "Isabel aprendió muy temprano que, en su presencia, ningún criado alzaría la voz para contradecirla públicamente.",
+      "file": "line-0067.wav",
+      "duration_s": 7.811,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1814
+    },
+    {
+      "index": 68,
+      "voice": "narrador-qw-a",
+      "text": "Nadie le llevaba la contraria, aunque tuviera toda la razón, ni de día ni de madrugada.",
+      "file": "line-0068.wav",
+      "duration_s": 6.693,
+      "pause_after_ms": 800,
+      "trimmed_ms": 935
+    },
+    {
+      "index": 69,
+      "voice": "narrador-qw-a",
+      "text": "Ella no creó aquel engranaje: lo recibió ya montado, y fue aprendiendo poco a poco cómo hacerlo girar.",
+      "file": "line-0069.wav",
+      "duration_s": 7.786,
+      "pause_after_ms": 900,
+      "trimmed_ms": 631
+    },
+    {
+      "index": 70,
+      "voice": "narrador-qw-a",
+      "text": "El mundo le entregó el mando sin pedirle permiso, y tampoco le enseñó dónde debía detenerse jamás.",
+      "file": "line-0070.wav",
+      "duration_s": 7.322,
+      "pause_after_ms": 800,
+      "trimmed_ms": 700
+    },
+    {
+      "index": 71,
+      "voice": "narrador-qw-a",
+      "text": "Cuando toda la casa escucha a una sola voz, ninguna orden interior encuentra un freno que la pare.",
+      "file": "line-0071.wav",
+      "duration_s": 7.628,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 72,
+      "voice": "narrador-qw-a",
+      "text": "La guerra del sur continuaba, y su marido cabalgaba hacia la frontera cuando lo llamaban.",
+      "file": "line-0072.wav",
+      "duration_s": 6.58,
+      "pause_after_ms": 900,
+      "trimmed_ms": 49
+    },
+    {
+      "index": 73,
+      "voice": "narrador-qw-a",
+      "text": "Una casa que obedece a una sola voz guarda, en silencio, una pregunta todavía sin formular.",
+      "file": "line-0073.wav",
+      "duration_s": 7.384,
+      "pause_after_ms": 900,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 74,
+      "voice": "narrador-qw-a",
+      "text": "¿Qué ocurre cuando una persona hace cuanto quiere, y nadie se atreve a decirle basta?",
+      "file": "line-0074.wav",
+      "duration_s": 5.627,
+      "pause_after_ms": 2000,
+      "trimmed_ms": 1002
+    },
+    {
+      "index": 75,
+      "voice": "narrador-qw-a",
+      "text": "Ya están las piezas: una niña noble, una casa que manda y la guerra al sur.",
+      "file": "line-0075.wav",
+      "duration_s": 5.889,
+      "pause_after_ms": 900,
+      "trimmed_ms": 531
+    },
+    {
+      "index": 76,
+      "voice": "narrador-qw-a",
+      "text": "La guerra del sur terminó, pero antes arrebató a la familia a uno de los suyos.",
+      "file": "line-0076.wav",
+      "duration_s": 5.176,
+      "pause_after_ms": 800,
+      "trimmed_ms": 327
+    },
+    {
+      "index": 77,
+      "voice": "narrador-qw-a",
+      "text": "Ferenc Nádasdy, el soldado que defendía la frontera, murió el cuatro de enero de mil seiscientos cuatro.",
+      "file": "line-0077.wav",
+      "duration_s": 7.314,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1069
+    },
+    {
+      "index": 78,
+      "voice": "narrador-qw-a",
+      "text": "Quedó viuda siendo aún joven, con las tierras, los hijos y un mando enorme.",
+      "file": "line-0078.wav",
+      "duration_s": 5.386,
+      "pause_after_ms": 800,
+      "trimmed_ms": 558
+    },
+    {
+      "index": 79,
+      "voice": "narrador-qw-a",
+      "text": "Mantener en pie aquella casa exigía un trabajo completo, y apenas dejaba horas para mirar hacia otra parte.",
+      "file": "line-0079.wav",
+      "duration_s": 7.302,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1034
+    },
+    {
+      "index": 80,
+      "voice": "narrador-qw-a",
+      "text": "Nadie la había preparado para ejercer ese mando, y de pronto todo el poder recayó en sus manos.",
+      "file": "line-0080.wav",
+      "duration_s": 7.06,
+      "pause_after_ms": 800,
+      "trimmed_ms": 161
+    },
+    {
+      "index": 81,
+      "voice": "narrador-qw-a",
+      "text": "Su hijo mayor era todavía menor, y la ley impedía que ella lo tutelara.",
+      "file": "line-0081.wav",
+      "duration_s": 5.341,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 82,
+      "voice": "narrador-qw-a",
+      "text": "Un tutor educaba al heredero, pero los papeles seguían saliendo de manos de Isabel.",
+      "file": "line-0082.wav",
+      "duration_s": 5.278,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1061
+    },
+    {
+      "index": 83,
+      "voice": "narrador-qw-a",
+      "text": "Ella llevaba las cuentas y los negocios familiares, porque nadie más en la casa sabía hacerlo con solvencia.",
+      "file": "line-0083.wav",
+      "duration_s": 7.39,
+      "pause_after_ms": 800,
+      "trimmed_ms": 877
+    },
+    {
+      "index": 84,
+      "voice": "narrador-qw-a",
+      "text": "Su autoridad alcanzaba varios castillos y pueblos enteros, donde la gente obedecía sin conocer otra autoridad cercana.",
+      "file": "line-0084.wav",
+      "duration_s": 7.993,
+      "pause_after_ms": 800,
+      "trimmed_ms": 946
+    },
+    {
+      "index": 85,
+      "voice": "narrador-qw-a",
+      "text": "Esa gente vivía entre colina, camino y castillo, y apenas salía de aquel horizonte.",
+      "file": "line-0085.wav",
+      "duration_s": 6.397,
+      "pause_after_ms": 800,
+      "trimmed_ms": 186
+    },
+    {
+      "index": 86,
+      "voice": "narrador-qw-a",
+      "text": "En el interior mandaba Isabel sin discusión; fuera, el rey y su palatino conservaban la palabra decisiva.",
+      "file": "line-0086.wav",
+      "duration_s": 8.229,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1187
+    },
+    {
+      "index": 87,
+      "voice": "narrador-qw-a",
+      "text": "Ante la corte continuaba siendo la viuda del defensor de la frontera, y ese título todavía pesaba.",
+      "file": "line-0087.wav",
+      "duration_s": 7.581,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 88,
+      "voice": "narrador-qw-a",
+      "text": "Llegaron pleitos por todas partes con los años, y su vida se volvió más solitaria.",
+      "file": "line-0088.wav",
+      "duration_s": 5.711,
+      "pause_after_ms": 800,
+      "trimmed_ms": 953
+    },
+    {
+      "index": 89,
+      "voice": "narrador-qw-a",
+      "text": "Defendió tierras y rentas contra vecinos poderosos, pleito tras pleito y año tras año.",
+      "file": "line-0089.wav",
+      "duration_s": 6.243,
+      "pause_after_ms": 800,
+      "trimmed_ms": 746
+    },
+    {
+      "index": 90,
+      "voice": "narrador-qw-a",
+      "text": "El castillo quedaba apartado entre colinas, con caminos pobres y muy lejos del movimiento habitual de la corte.",
+      "file": "line-0090.wav",
+      "duration_s": 7.539,
+      "pause_after_ms": 800,
+      "trimmed_ms": 728
+    },
+    {
+      "index": 91,
+      "voice": "narrador-qw-a",
+      "text": "Sobre los nobles pesaba entonces, por encargo real, György Thurzó: el palatino de Hungría.",
+      "file": "line-0091.wav",
+      "duration_s": 6.971,
+      "pause_after_ms": 800,
+      "trimmed_ms": 332
+    },
+    {
+      "index": 92,
+      "voice": "narrador-qw-a",
+      "text": "Al morir su esposo, Thurzó asumió un encargo preciso: velar por la viuda y por los hijos pequeños.",
+      "file": "line-0092.wav",
+      "duration_s": 7.114,
+      "pause_after_ms": 800,
+      "trimmed_ms": 270
+    },
+    {
+      "index": 93,
+      "voice": "narrador-qw-a",
+      "text": "Ese encargo le abría las puertas de la casa, y le concedía además una vigilancia constante sobre ella.",
+      "file": "line-0093.wav",
+      "duration_s": 8.731,
+      "pause_after_ms": 900,
+      "trimmed_ms": 487
+    },
+    {
+      "index": 94,
+      "voice": "narrador-qw-a",
+      "text": "Thurzó ejercía su cargo en la corte; Isabel ejercía el suyo en casa, mandando y soportando las consecuencias.",
+      "file": "line-0094.wav",
+      "duration_s": 7.768,
+      "pause_after_ms": 800,
+      "trimmed_ms": 812
+    },
+    {
+      "index": 95,
+      "voice": "narrador-qw-a",
+      "text": "La guerra contra el otomano terminó en mil seiscientos seis, y la frontera entró en calma.",
+      "file": "line-0095.wav",
+      "duration_s": 6.353,
+      "pause_after_ms": 800,
+      "trimmed_ms": 346
+    },
+    {
+      "index": 96,
+      "voice": "narrador-qw-a",
+      "text": "Muchos soldados regresaron a sus aldeas, y las fortalezas del sur quedaron casi vacías durante la paz.",
+      "file": "line-0096.wav",
+      "duration_s": 7.102,
+      "pause_after_ms": 800,
+      "trimmed_ms": 757
+    },
+    {
+      "index": 97,
+      "voice": "narrador-qw-a",
+      "text": "Sin guerra que los ocupara, los nobles miraban cada vez más hacia la corte.",
+      "file": "line-0097.wav",
+      "duration_s": 5.6,
+      "pause_after_ms": 800,
+      "trimmed_ms": 704
+    },
+    {
+      "index": 98,
+      "voice": "narrador-qw-a",
+      "text": "Dentro de casa era señora absoluta; fuera respondía ante la corona, y ambas obligaciones pesaban sobre sus hombros.",
+      "file": "line-0098.wav",
+      "duration_s": 7.714,
+      "pause_after_ms": 800,
+      "trimmed_ms": 553
+    },
+    {
+      "index": 99,
+      "voice": "narrador-qw-a",
+      "text": "El rey necesitaba orden entre los nobles, y para imponer ese orden contaba con la autoridad del palatino.",
+      "file": "line-0099.wav",
+      "duration_s": 7.377,
+      "pause_after_ms": 800,
+      "trimmed_ms": 645
+    },
+    {
+      "index": 100,
+      "voice": "narrador-qw-a",
+      "text": "La muerte de Ferenc no alteró las costumbres de la casa: la autoridad interior continuó concentrada en Isabel.",
+      "file": "line-0100.wav",
+      "duration_s": 7.882,
+      "pause_after_ms": 900,
+      "trimmed_ms": 454
+    },
+    {
+      "index": 101,
+      "voice": "narrador-qw-a",
+      "text": "Los siervos seguían ligados a la tierra, y una sola señora decidía en la casa.",
+      "file": "line-0101.wav",
+      "duration_s": 5.278,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1305
+    },
+    {
+      "index": 102,
+      "voice": "narrador-qw-a",
+      "text": "El trabajo continuaba sin pausa: cocinas encendidas, campos labrados, hilos y camas, la misma tarea en cada jornada.",
+      "file": "line-0102.wav",
+      "duration_s": 9.396,
+      "pause_after_ms": 800,
+      "trimmed_ms": 867
+    },
+    {
+      "index": 103,
+      "voice": "narrador-qw-a",
+      "text": "Tiempo después, los testimonios explicaron que muchas muchachas llegaron hasta allí atraídas por promesas de trabajo.",
+      "file": "line-0103.wav",
+      "duration_s": 8.009,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1454
+    },
+    {
+      "index": 104,
+      "voice": "narrador-qw-a",
+      "text": "Otras procedían de familias nobles pobres, enviadas por sus padres a aprender aquel trato.",
+      "file": "line-0104.wav",
+      "duration_s": 6.794,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1113
+    },
+    {
+      "index": 105,
+      "voice": "narrador-qw-a",
+      "text": "Algunas familias comenzaron a ocultar a sus hijas, porque el nombre de aquella casa ya producía temor.",
+      "file": "line-0105.wav",
+      "duration_s": 7.827,
+      "pause_after_ms": 900,
+      "trimmed_ms": 555
+    },
+    {
+      "index": 106,
+      "voice": "narrador-qw-a",
+      "text": "Un criado de la casa lo declaró después: desconocía el nombre de muchas muchachas.",
+      "file": "line-0106.wav",
+      "duration_s": 6.504,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1356
+    },
+    {
+      "index": 107,
+      "voice": "narrador-qw-a",
+      "text": "En otros pueblos, testigos posteriores vieron a una muchacha a la que ya estaban curándole las manos.",
+      "file": "line-0107.wav",
+      "duration_s": 7.541,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1236
+    },
+    {
+      "index": 108,
+      "voice": "narrador-qw-a",
+      "text": "Nadie necesitaba anunciar el castigo en la cocina: todos sabían de sobra cuándo podía caer sobre cualquiera.",
+      "file": "line-0108.wav",
+      "duration_s": 7.358,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1419
+    },
+    {
+      "index": 109,
+      "voice": "narrador-qw-a",
+      "text": "Esas voces nunca cruzaban los muros: fuera del castillo no había quien escuchara aquellas palabras.",
+      "file": "line-0109.wav",
+      "duration_s": 7.543,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1153
+    },
+    {
+      "index": 110,
+      "voice": "narrador-qw-a",
+      "text": "La rutina interior seguía su curso de siempre, lejos de cualquier mirada capaz de detenerla desde el exterior.",
+      "file": "line-0110.wav",
+      "duration_s": 7.797,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1224
+    },
+    {
+      "index": 111,
+      "voice": "narrador-qw-a",
+      "text": "Bajo esos nombres ausentes hubo madres, oficios, pueblos y una identidad que los papeles no registraron.",
+      "file": "line-0111.wav",
+      "duration_s": 9.335,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 112,
+      "voice": "narrador-qw-a",
+      "text": "Esas muchachas merecen ser nombradas como personas con historia propia, y no como una simple cifra fría.",
+      "file": "line-0112.wav",
+      "duration_s": 7.531,
+      "pause_after_ms": 900,
+      "trimmed_ms": 689
+    },
+    {
+      "index": 113,
+      "voice": "narrador-qw-a",
+      "text": "En el expediente casi todas quedaron sin nombre completo, y esa ausencia forma parte del registro disponible.",
+      "file": "line-0113.wav",
+      "duration_s": 7.153,
+      "pause_after_ms": 900,
+      "trimmed_ms": 951
+    },
+    {
+      "index": 114,
+      "voice": "narrador-qw-a",
+      "text": "Mientras tanto, Isabel seguía escribiendo: cartas firmes, con la seguridad de quien acostumbraba a dar órdenes.",
+      "file": "line-0114.wav",
+      "duration_s": 7.025,
+      "pause_after_ms": 800,
+      "trimmed_ms": 440
+    },
+    {
+      "index": 115,
+      "voice": "narrador-qw-a",
+      "text": "Esas misivas sobrevivieron en los archivos y hoy se leen traducidas: muestran a una administradora que decidía.",
+      "file": "line-0115.wav",
+      "duration_s": 7.879,
+      "pause_after_ms": 800,
+      "trimmed_ms": 782
+    },
+    {
+      "index": 116,
+      "voice": "narrador-qw-a",
+      "text": "Sobre el papel, Isabel mandaba sin oposición, y ninguna orden suya recibía allí una negativa.",
+      "file": "line-0116.wav",
+      "duration_s": 6.658,
+      "pause_after_ms": 800,
+      "trimmed_ms": 726
+    },
+    {
+      "index": 117,
+      "voice": "narrador-qw-a",
+      "text": "Pero el papel tiene alcance limitado: el mundo exterior seguía avanzando alrededor de su casa sin detenerse.",
+      "file": "line-0117.wav",
+      "duration_s": 7.048,
+      "pause_after_ms": 900,
+      "trimmed_ms": 777
+    },
+    {
+      "index": 118,
+      "voice": "narrador-qw-a",
+      "text": "Desde fuera, el castillo parecía tranquilo, aunque dentro continuaban rigiendo las mismas costumbres de siempre.",
+      "file": "line-0118.wav",
+      "duration_s": 8.1,
+      "pause_after_ms": 800,
+      "trimmed_ms": 758
+    },
+    {
+      "index": 119,
+      "voice": "narrador-qw-a",
+      "text": "Sin embargo, ya existía un palatino con hombres, documentos y paciencia suficiente para esperar su momento.",
+      "file": "line-0119.wav",
+      "duration_s": 8.021,
+      "pause_after_ms": 800,
+      "trimmed_ms": 674
+    },
+    {
+      "index": 120,
+      "voice": "narrador-qw-a",
+      "text": "Un cargo así, sometido además al rey, permitía a Thurzó empezar a formular preguntas sobre la casa.",
+      "file": "line-0120.wav",
+      "duration_s": 7.325,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1499
+    },
+    {
+      "index": 121,
+      "voice": "narrador-qw-a",
+      "text": "Una pregunta de un palatino deja de ser conversación: se redacta, se firma y viaja.",
+      "file": "line-0121.wav",
+      "duration_s": 6.63,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1068
+    },
+    {
+      "index": 122,
+      "voice": "narrador-qw-a",
+      "text": "Aquellos documentos, una vez firmados y sellados, partían hacia la casa señalada sin esperar respuesta previa.",
+      "file": "line-0122.wav",
+      "duration_s": 8.022,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1278
+    },
+    {
+      "index": 123,
+      "voice": "narrador-qw-a",
+      "text": "De momento, Thurzó continuaba siendo únicamente el protector encargado por el difunto esposo, y nada más que eso.",
+      "file": "line-0123.wav",
+      "duration_s": 7.659,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1397
+    },
+    {
+      "index": 124,
+      "voice": "narrador-qw-a",
+      "text": "La casa no rendía cuentas ni dentro ni fuera, ante juez alguno del exterior.",
+      "file": "line-0124.wav",
+      "duration_s": 5.723,
+      "pause_after_ms": 900,
+      "trimmed_ms": 500
+    },
+    {
+      "index": 125,
+      "voice": "narrador-qw-a",
+      "text": "¿Qué ocurriría si ese protector entrara un día, cruzara el patio y mirara dentro?",
+      "file": "line-0125.wav",
+      "duration_s": 5.84,
+      "pause_after_ms": 2000,
+      "trimmed_ms": 906
+    },
+    {
+      "index": 126,
+      "voice": "narrador-qw-a",
+      "text": "Con la casa, la viuda y el protector ya presentados, ahora comienzan a entrar los documentos del caso.",
+      "file": "line-0126.wav",
+      "duration_s": 7.038,
+      "pause_after_ms": 900,
+      "trimmed_ms": 68
+    },
+    {
+      "index": 127,
+      "voice": "narrador-qw-a",
+      "text": "En primavera de mil seiscientos diez, el rey Matías ordenó investigar el castillo, y Thurzó obedeció.",
+      "file": "line-0127.wav",
+      "duration_s": 7.361,
+      "pause_after_ms": 800,
+      "trimmed_ms": 742
+    },
+    {
+      "index": 128,
+      "voice": "narrador-qw-a",
+      "text": "Thurzó no recorrió las aldeas: mandó a Mozes Czirdky y a Andras Keresztury a recoger declaraciones.",
+      "file": "line-0128.wav",
+      "duration_s": 7.195,
+      "pause_after_ms": 800,
+      "trimmed_ms": 943
+    },
+    {
+      "index": 129,
+      "voice": "narrador-qw-a",
+      "text": "Los notarios iban de pueblo en pueblo, con la hoja abierta y la tinta lista.",
+      "file": "line-0129.wav",
+      "duration_s": 6.308,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1111
+    },
+    {
+      "index": 130,
+      "voice": "narrador-qw-a",
+      "text": "Anotaban fielmente las palabras recibidas y las pasaban a limpio después, sin agregar opiniones propias al texto.",
+      "file": "line-0130.wav",
+      "duration_s": 7.861,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1194
+    },
+    {
+      "index": 131,
+      "voice": "narrador-qw-a",
+      "text": "Las declaraciones entraron por decenas: cincuenta y dos en octubre, y más de trescientas después.",
+      "file": "line-0131.wav",
+      "duration_s": 6.572,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1126
+    },
+    {
+      "index": 132,
+      "voice": "narrador-qw-a",
+      "text": "La mayoría de quienes hablaron no habían presenciado los hechos: repetían relatos recibidos de una boca a otra.",
+      "file": "line-0132.wav",
+      "duration_s": 8.008,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1407
+    },
+    {
+      "index": 133,
+      "voice": "narrador-qw-a",
+      "text": "Frente a esa avalancha falta un dato anterior: hasta entonces no constaba ninguna denuncia presentada ante autoridad alguna.",
+      "file": "line-0133.wav",
+      "duration_s": 9.17,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1372
+    },
+    {
+      "index": 134,
+      "voice": "narrador-qw-a",
+      "text": "Para el palatino el rumor ya no bastaba: había que entrar y mirar dentro.",
+      "file": "line-0134.wav",
+      "duration_s": 7.179,
+      "pause_after_ms": 900,
+      "trimmed_ms": 89
+    },
+    {
+      "index": 135,
+      "voice": "narrador-qw-a",
+      "text": "El veintinueve de diciembre de mil seiscientos diez, Thurzó cruzó la puerta de Csejte acompañado por hombres armados.",
+      "file": "line-0135.wav",
+      "duration_s": 8.822,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1592
+    },
+    {
+      "index": 136,
+      "voice": "narrador-qw-a",
+      "text": "La entrada se hizo de día y con testigos presentes, para que cada actuación quedara asentada por escrito.",
+      "file": "line-0136.wav",
+      "duration_s": 7.943,
+      "pause_after_ms": 800,
+      "trimmed_ms": 753
+    },
+    {
+      "index": 137,
+      "voice": "narrador-qw-a",
+      "text": "Encontraron allí a una joven que aún vivía, y pudo hablar tras la entrada.",
+      "file": "line-0137.wav",
+      "duration_s": 5.049,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1093
+    },
+    {
+      "index": 138,
+      "voice": "narrador-qw-a",
+      "text": "Dejaron detenida a Isabel en su castillo, esperando una decisión lenta.",
+      "file": "line-0138.wav",
+      "duration_s": 5.655,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1091
+    },
+    {
+      "index": 139,
+      "voice": "narrador-qw-a",
+      "text": "Desde entonces, la casa respondió ante palatino y rey por lo ocurrido dentro.",
+      "file": "line-0139.wav",
+      "duration_s": 5.721,
+      "pause_after_ms": 800,
+      "trimmed_ms": 978
+    },
+    {
+      "index": 140,
+      "voice": "narrador-qw-a",
+      "text": "El caso no se detuvo tras la entrada: mensajeros y papeles siguieron viajando.",
+      "file": "line-0140.wav",
+      "duration_s": 5.574,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1090
+    },
+    {
+      "index": 141,
+      "voice": "narrador-qw-a",
+      "text": "Apartaron a cuatro sirvientes de la casa para juzgarlos, y el acta conservó sus nombres.",
+      "file": "line-0141.wav",
+      "duration_s": 6.231,
+      "pause_after_ms": 900,
+      "trimmed_ms": 955
+    },
+    {
+      "index": 142,
+      "voice": "narrador-qw-a",
+      "text": "Eran Ilona Jó, Dorottya Szentes, János Újváry y Katarina Benická, gente del servicio diario.",
+      "file": "line-0142.wav",
+      "duration_s": 7.298,
+      "pause_after_ms": 800,
+      "trimmed_ms": 249
+    },
+    {
+      "index": 143,
+      "voice": "narrador-qw-a",
+      "text": "Bajo tortura fueron interrogados los cuatro, siguiendo una práctica judicial frecuente en aquel siglo para forzar confesiones.",
+      "file": "line-0143.wav",
+      "duration_s": 8.498,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1045
+    },
+    {
+      "index": 144,
+      "voice": "narrador-qw-a",
+      "text": "La tortura rara vez quedaba anotada en los libros: en el archivo solía permanecer solamente la confesión obtenida.",
+      "file": "line-0144.wav",
+      "duration_s": 7.855,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1329
+    },
+    {
+      "index": 145,
+      "voice": "narrador-qw-a",
+      "text": "Aquellas confesiones contenían conteos precisos de muertes: desde treinta y seis hasta cincuenta y una, según cada declaración.",
+      "file": "line-0145.wav",
+      "duration_s": 8.942,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1275
+    },
+    {
+      "index": 146,
+      "voice": "narrador-qw-a",
+      "text": "Las cantidades no coincidían entre declarante y declarante: cada uno entregó una cifra distinta durante los interrogatorios.",
+      "file": "line-0146.wav",
+      "duration_s": 10.022,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1437
+    },
+    {
+      "index": 147,
+      "voice": "narrador-qw-a",
+      "text": "Conviene escuchar este punto con atención: confesar bajo presión no demuestra por sí solo ninguna muerte concreta.",
+      "file": "line-0147.wav",
+      "duration_s": 8.014,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1610
+    },
+    {
+      "index": 148,
+      "voice": "narrador-qw-a",
+      "text": "Esas cifras nacieron bajo coacción, y el proceso tuvo que arrastrarlas después como si fueran hechos establecidos.",
+      "file": "line-0148.wav",
+      "duration_s": 8.31,
+      "pause_after_ms": 800,
+      "trimmed_ms": 989
+    },
+    {
+      "index": 149,
+      "voice": "narrador-qw-a",
+      "text": "El expediente viajó después hasta Bytča, donde residía la corte del palatino y donde actuaban los jueces encargados.",
+      "file": "line-0149.wav",
+      "duration_s": 7.812,
+      "pause_after_ms": 900,
+      "trimmed_ms": 570
+    },
+    {
+      "index": 150,
+      "voice": "narrador-qw-a",
+      "text": "El dos y el siete de enero de mil seiscientos once, en Bytča juzgaron a los criados.",
+      "file": "line-0150.wav",
+      "duration_s": 6.567,
+      "pause_after_ms": 800,
+      "trimmed_ms": 341
+    },
+    {
+      "index": 151,
+      "voice": "narrador-qw-a",
+      "text": "El tribunal consignó ochenta muertes en la acusación, y dejó esa cifra asentada en un acta debidamente sellada.",
+      "file": "line-0151.wav",
+      "duration_s": 9.137,
+      "pause_after_ms": 900,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 152,
+      "voice": "narrador-qw-a",
+      "text": "Tres de los acusados fueron ejecutados tras la sentencia, y Katarina Benická permaneció encerrada de por vida.",
+      "file": "line-0152.wav",
+      "duration_s": 9.146,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 595
+    },
+    {
+      "index": 153,
+      "voice": "narrador-qw-a",
+      "text": "La acusada principal, en cambio, nunca se presentó ante los jueces de Bytča para responder por los cargos.",
+      "file": "line-0153.wav",
+      "duration_s": 7.555,
+      "pause_after_ms": 900,
+      "trimmed_ms": 944
+    },
+    {
+      "index": 154,
+      "voice": "narrador-qw-a",
+      "text": "Dictaron sentencia sin Isabel presente: juzgaron a los criados en su ausencia.",
+      "file": "line-0154.wav",
+      "duration_s": 5.66,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1364
+    },
+    {
+      "index": 155,
+      "voice": "narrador-qw-a",
+      "text": "En el acta del juicio, las muchachas carecen casi todas de nombre propio.",
+      "file": "line-0155.wav",
+      "duration_s": 6.13,
+      "pause_after_ms": 900,
+      "trimmed_ms": 371
+    },
+    {
+      "index": 156,
+      "voice": "narrador-qw-a",
+      "text": "Queda una pregunta abierta: qué impulsó a Thurzó a actuar así en este caso.",
+      "file": "line-0156.wav",
+      "duration_s": 5.664,
+      "pause_after_ms": 900,
+      "trimmed_ms": 37
+    },
+    {
+      "index": 157,
+      "voice": "narrador-qw-a",
+      "text": "Algunos investigadores sospechan intereses de dinero, tierras y posición cortesana ocultos detrás de la actuación del palatino.",
+      "file": "line-0157.wav",
+      "duration_s": 8.9,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1200
+    },
+    {
+      "index": 158,
+      "voice": "narrador-qw-a",
+      "text": "Otros sostienen que siguió el procedimiento habitual de su época, sin otro móvil.",
+      "file": "line-0158.wav",
+      "duration_s": 5.774,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1053
+    },
+    {
+      "index": 159,
+      "voice": "narrador-qw-a",
+      "text": "La controversia continúa abierta entre ambas lecturas: se discute mucho, pero ningún documento la resuelve por completo.",
+      "file": "line-0159.wav",
+      "duration_s": 8.131,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1168
+    },
+    {
+      "index": 160,
+      "voice": "narrador-qw-a",
+      "text": "Nadie lo demuestra hoy por completo, ni acusando ni defendiendo al palatino.",
+      "file": "line-0160.wav",
+      "duration_s": 6.027,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1159
+    },
+    {
+      "index": 161,
+      "voice": "narrador-qw-a",
+      "text": "Queda un examen aparte: el origen de las cifras más altas posteriores.",
+      "file": "line-0161.wav",
+      "duration_s": 5.662,
+      "pause_after_ms": 900,
+      "trimmed_ms": 399
+    },
+    {
+      "index": 162,
+      "voice": "narrador-qw-a",
+      "text": "La mayor cifra no salió de las confesiones, ni del acta de Bytča.",
+      "file": "line-0162.wav",
+      "duration_s": 5.021,
+      "pause_after_ms": 800,
+      "trimmed_ms": 679
+    },
+    {
+      "index": 163,
+      "voice": "narrador-qw-a",
+      "text": "Apareció en la declaración de Susana, sirvienta de la casa, ante los notarios.",
+      "file": "line-0163.wav",
+      "duration_s": 5.954,
+      "pause_after_ms": 800,
+      "trimmed_ms": 908
+    },
+    {
+      "index": 164,
+      "voice": "narrador-qw-a",
+      "text": "Susana era todavía casi una niña cuando declaró, y su juventud obliga a valorar su testimonio con cautela.",
+      "file": "line-0164.wav",
+      "duration_s": 7.309,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1317
+    },
+    {
+      "index": 165,
+      "voice": "narrador-qw-a",
+      "text": "Dijo que Isabel guardaba un registro, con seiscientas cincuenta víctimas anotadas.",
+      "file": "line-0165.wav",
+      "duration_s": 5.739,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1320
+    },
+    {
+      "index": 166,
+      "voice": "narrador-qw-a",
+      "text": "Al revisar el origen, aparece una limitación importante: Susana aseguró no haber visto personalmente ese supuesto libro.",
+      "file": "line-0166.wav",
+      "duration_s": 8.902,
+      "pause_after_ms": 800,
+      "trimmed_ms": 873
+    },
+    {
+      "index": 167,
+      "voice": "narrador-qw-a",
+      "text": "Aquello procedía de Jakab Szilvásy, funcionario de la casa, que afirmaba haberlo visto.",
+      "file": "line-0167.wav",
+      "duration_s": 6.404,
+      "pause_after_ms": 800,
+      "trimmed_ms": 980
+    },
+    {
+      "index": 168,
+      "voice": "narrador-qw-a",
+      "text": "Ahí se rompe la cadena: jamás citaron a Szilvásy, y nunca confirmó nada.",
+      "file": "line-0168.wav",
+      "duration_s": 5.292,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1128
+    },
+    {
+      "index": 169,
+      "voice": "narrador-qw-a",
+      "text": "El registro nunca estuvo ante los jueces, ni se abrió un libro semejante.",
+      "file": "line-0169.wav",
+      "duration_s": 5.164,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1222
+    },
+    {
+      "index": 170,
+      "voice": "narrador-qw-a",
+      "text": "Para decirlo claramente: el registro de seiscientas cincuenta víctimas no forma parte del expediente conservado.",
+      "file": "line-0170.wav",
+      "duration_s": 7.878,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1538
+    },
+    {
+      "index": 171,
+      "voice": "narrador-qw-a",
+      "text": "Es una cifra sin respaldo: falta el libro, falta el acta, falta el testigo.",
+      "file": "line-0171.wav",
+      "duration_s": 6.062,
+      "pause_after_ms": 800,
+      "trimmed_ms": 764
+    },
+    {
+      "index": 172,
+      "voice": "narrador-qw-a",
+      "text": "Algo parecido ocurre con el baño de sangre, la imagen más famosa y terrible de la leyenda posterior.",
+      "file": "line-0172.wav",
+      "duration_s": 7.449,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1177
+    },
+    {
+      "index": 173,
+      "voice": "narrador-qw-a",
+      "text": "No figura en ningún documento de mil seiscientos diez, ni de mil seiscientos once.",
+      "file": "line-0173.wav",
+      "duration_s": 6.145,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1273
+    },
+    {
+      "index": 174,
+      "voice": "narrador-qw-a",
+      "text": "Entre todas las declaraciones de aquellos años, ninguna habla de baños de sangre ni una sola vez.",
+      "file": "line-0174.wav",
+      "duration_s": 6.99,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1346
+    },
+    {
+      "index": 175,
+      "voice": "narrador-qw-a",
+      "text": "Se imprimió por primera vez en mil setecientos veintinueve, más de un siglo después.",
+      "file": "line-0175.wav",
+      "duration_s": 6.274,
+      "pause_after_ms": 900,
+      "trimmed_ms": 948
+    },
+    {
+      "index": 176,
+      "voice": "narrador-qw-a",
+      "text": "El motivo de la vanidad llegó con esa versión impresa, cuando ya no quedaba testigo vivo.",
+      "file": "line-0176.wav",
+      "duration_s": 6.589,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1039
+    },
+    {
+      "index": 177,
+      "voice": "narrador-qw-a",
+      "text": "El baño no está en los papeles de la época: apareció impreso mucho después.",
+      "file": "line-0177.wav",
+      "duration_s": 5.523,
+      "pause_after_ms": 2000,
+      "trimmed_ms": 1257
+    },
+    {
+      "index": 178,
+      "voice": "narrador-qw-a",
+      "text": "Concluyó el juicio a los criados y se selló el acta, pero la historia siguió fuera.",
+      "file": "line-0178.wav",
+      "duration_s": 5.437,
+      "pause_after_ms": 900,
+      "trimmed_ms": 344
+    },
+    {
+      "index": 179,
+      "voice": "narrador-qw-a",
+      "text": "Quedaron una mujer confinada, un castillo cerrado y una cifra desbordante que ya no cabía en el expediente.",
+      "file": "line-0179.wav",
+      "duration_s": 8.011,
+      "pause_after_ms": 800,
+      "trimmed_ms": 325
+    },
+    {
+      "index": 180,
+      "voice": "narrador-qw-a",
+      "text": "Lo último ocurrió fuera del tribunal, y afectó directamente a la condesa.",
+      "file": "line-0180.wav",
+      "duration_s": 5.624,
+      "pause_after_ms": 900,
+      "trimmed_ms": 76
+    },
+    {
+      "index": 181,
+      "voice": "narrador-qw-a",
+      "text": "Juzgaron a los sirvientes, pero nunca juzgaron a Isabel: ninguna sentencia se leyó ante ella en público.",
+      "file": "line-0181.wav",
+      "duration_s": 7.233,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 465
+    },
+    {
+      "index": 182,
+      "voice": "narrador-qw-a",
+      "text": "Quedó encerrada en Csejte sin juicio. El rey pidió un juicio hasta mil seiscientos trece, que nunca se celebró.",
+      "file": "line-0182.wav",
+      "duration_s": 8.382,
+      "pause_after_ms": 900,
+      "trimmed_ms": 918
+    },
+    {
+      "index": 183,
+      "voice": "narrador-qw-a",
+      "text": "Pasó encerrada el resto de su vida, mientras los pueblos seguían hablando de ella.",
+      "file": "line-0183.wav",
+      "duration_s": 5.491,
+      "pause_after_ms": 800,
+      "trimmed_ms": 976
+    },
+    {
+      "index": 184,
+      "voice": "narrador-qw-a",
+      "text": "En casa cerrada los años pasaban despacio, y cada jornada imitaba a la anterior.",
+      "file": "line-0184.wav",
+      "duration_s": 6.583,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 185,
+      "voice": "narrador-qw-a",
+      "text": "Nadie subía a verla desde los pueblos: solo bajaba un relato junto al fuego.",
+      "file": "line-0185.wav",
+      "duration_s": 5.09,
+      "pause_after_ms": 800,
+      "trimmed_ms": 901
+    },
+    {
+      "index": 186,
+      "voice": "narrador-qw-a",
+      "text": "Murió a mediados de agosto de mil seiscientos catorce, con una edad aproximada de cincuenta y cuatro años.",
+      "file": "line-0186.wav",
+      "duration_s": 7.36,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1464
+    },
+    {
+      "index": 187,
+      "voice": "narrador-qw-a",
+      "text": "Falleció encerrada y sin juicio, tras pasar cuatro años completos sin abandonar el castillo de Csejte.",
+      "file": "line-0187.wav",
+      "duration_s": 7.987,
+      "pause_after_ms": 900,
+      "trimmed_ms": 755
+    },
+    {
+      "index": 188,
+      "voice": "narrador-qw-a",
+      "text": "Su muerte clausuró cualquier posibilidad de procesarla, y ningún tribunal pudo citarla ya para declarar.",
+      "file": "line-0188.wav",
+      "duration_s": 6.883,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1221
+    },
+    {
+      "index": 189,
+      "voice": "narrador-qw-a",
+      "text": "Esto permanece firme: nadie pronunció una condena contra ella, y el archivo guarda ese vacío sin explicación.",
+      "file": "line-0189.wav",
+      "duration_s": 8.054,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1525
+    },
+    {
+      "index": 190,
+      "voice": "narrador-qw-a",
+      "text": "El castillo quedó sin señora, y el paso silencioso de los años fue deteriorándolo lentamente, piedra a piedra.",
+      "file": "line-0190.wav",
+      "duration_s": 8.932,
+      "pause_after_ms": 900,
+      "trimmed_ms": 54
+    },
+    {
+      "index": 191,
+      "voice": "narrador-qw-a",
+      "text": "El archivo no nombra a ningún heredero de las tierras: el castillo pasó a otras manos.",
+      "file": "line-0191.wav",
+      "duration_s": 5.958,
+      "pause_after_ms": 900,
+      "trimmed_ms": 265
+    },
+    {
+      "index": 192,
+      "voice": "narrador-qw-a",
+      "text": "Permanece sin cerrar esta pregunta: quién se benefició finalmente de aquellas tierras y de la resolución del caso.",
+      "file": "line-0192.wav",
+      "duration_s": 8.301,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 193,
+      "voice": "narrador-qw-a",
+      "text": "El expediente nombra muertos y beneficiarios, pero guarda silencio sobre el heredero.",
+      "file": "line-0193.wav",
+      "duration_s": 6.583,
+      "pause_after_ms": 800,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 194,
+      "voice": "narrador-qw-a",
+      "text": "De haber intereses económicos detrás, el expediente no los prueba en ningún sentido.",
+      "file": "line-0194.wav",
+      "duration_s": 6.031,
+      "pause_after_ms": 900,
+      "trimmed_ms": 308
+    },
+    {
+      "index": 195,
+      "voice": "narrador-qw-a",
+      "text": "La cifra sí viajó: salió del expediente y empezó a correr de boca en boca.",
+      "file": "line-0195.wav",
+      "duration_s": 5.539,
+      "pause_after_ms": 900,
+      "trimmed_ms": 881
+    },
+    {
+      "index": 196,
+      "voice": "narrador-qw-a",
+      "text": "Pasó de cocina en cocina y de camino en camino, cada vez con menos documentos que la sujetaran.",
+      "file": "line-0196.wav",
+      "duration_s": 7.624,
+      "pause_after_ms": 800,
+      "trimmed_ms": 596
+    },
+    {
+      "index": 197,
+      "voice": "narrador-qw-a",
+      "text": "Cada narrador que la repetía la agrandaba un poco, y entregaba la versión siguiente con mayor seguridad.",
+      "file": "line-0197.wav",
+      "duration_s": 7.189,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1031
+    },
+    {
+      "index": 198,
+      "voice": "narrador-qw-a",
+      "text": "Cerca del castillo guardaron el relato como advertencia, y dejó de ser un caso.",
+      "file": "line-0198.wav",
+      "duration_s": 6.194,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1143
+    },
+    {
+      "index": 199,
+      "voice": "narrador-qw-a",
+      "text": "Mostrando la colina, una madre advertía a su niña del peligro de aquel camino.",
+      "file": "line-0199.wav",
+      "duration_s": 5.596,
+      "pause_after_ms": 800,
+      "trimmed_ms": 952
+    },
+    {
+      "index": 200,
+      "voice": "narrador-qw-a",
+      "text": "Esa advertencia viajó más lejos que cualquier documento judicial, porque no precisaba tinta, sello ni escribano para continuar.",
+      "file": "line-0200.wav",
+      "duration_s": 9.351,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1307
+    },
+    {
+      "index": 201,
+      "voice": "narrador-qw-a",
+      "text": "Tras tanto viaje perdió la cifra su primera boca, y también su aldea inicial.",
+      "file": "line-0201.wav",
+      "duration_s": 5.633,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1426
+    },
+    {
+      "index": 202,
+      "voice": "narrador-qw-a",
+      "text": "Libros posteriores repitieron la cifra máxima durante años, aunque hoy la dudan.",
+      "file": "line-0202.wav",
+      "duration_s": 5.694,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1690
+    },
+    {
+      "index": 203,
+      "voice": "narrador-qw-a",
+      "text": "Un siglo más tarde la leyenda se imprimió, ya con el baño de sangre dentro.",
+      "file": "line-0203.wav",
+      "duration_s": 6.151,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1070
+    },
+    {
+      "index": 204,
+      "voice": "narrador-qw-a",
+      "text": "Ese baño faltaba en los papeles de mil seiscientos diez: vivía en el temor posterior.",
+      "file": "line-0204.wav",
+      "duration_s": 6.623,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1644
+    },
+    {
+      "index": 205,
+      "voice": "narrador-qw-a",
+      "text": "Así, un caso de tierras se transformó con el tiempo en otra narración.",
+      "file": "line-0205.wav",
+      "duration_s": 5.565,
+      "pause_after_ms": 900,
+      "trimmed_ms": 380
+    },
+    {
+      "index": 206,
+      "voice": "narrador-qw-a",
+      "text": "Un trámite judicial y patrimonial se volvió, en la memoria, cacería de vampiresa.",
+      "file": "line-0206.wav",
+      "duration_s": 5.718,
+      "pause_after_ms": 900,
+      "trimmed_ms": 911
+    },
+    {
+      "index": 207,
+      "voice": "narrador-qw-a",
+      "text": "La versión legendaria creció entre la población, mientras los documentos quedaban relegados a un fondo silencioso y olvidado.",
+      "file": "line-0207.wav",
+      "duration_s": 9.961,
+      "pause_after_ms": 800,
+      "trimmed_ms": 534
+    },
+    {
+      "index": 208,
+      "voice": "narrador-qw-a",
+      "text": "Con el tiempo, la imagen de la administradora cedió ante la vampiresa de los caminos.",
+      "file": "line-0208.wav",
+      "duration_s": 5.766,
+      "pause_after_ms": 800,
+      "trimmed_ms": 979
+    },
+    {
+      "index": 209,
+      "voice": "narrador-qw-a",
+      "text": "Antes de terminar, conviene señalar un aspecto que el estruendo de la leyenda mantuvo fuera del centro.",
+      "file": "line-0209.wav",
+      "duration_s": 7.191,
+      "pause_after_ms": 900,
+      "trimmed_ms": 355
+    },
+    {
+      "index": 210,
+      "voice": "narrador-qw-a",
+      "text": "Las jóvenes del caso exceden cualquier cifra, y tampoco sirven solo como advertencia posterior.",
+      "file": "line-0210.wav",
+      "duration_s": 7.469,
+      "pause_after_ms": 900,
+      "trimmed_ms": 472
+    },
+    {
+      "index": 211,
+      "voice": "narrador-qw-a",
+      "text": "Tenían nombre en su pueblo y una casa esperándolas cada noche, como personas reales.",
+      "file": "line-0211.wav",
+      "duration_s": 6.107,
+      "pause_after_ms": 900,
+      "trimmed_ms": 313
+    },
+    {
+      "index": 212,
+      "voice": "narrador-qw-a",
+      "text": "Queda una deuda mínima: nadie leyó en voz alta unos nombres que debieron escucharse.",
+      "file": "line-0212.wav",
+      "duration_s": 6.031,
+      "pause_after_ms": 800,
+      "trimmed_ms": 715
+    },
+    {
+      "index": 213,
+      "voice": "narrador-qw-a",
+      "text": "Lo único que puede devolverles hoy el relato es esa mención, y aquí queda hecha sin rodeos.",
+      "file": "line-0213.wav",
+      "duration_s": 6.787,
+      "pause_after_ms": 900,
+      "trimmed_ms": 481
+    },
+    {
+      "index": 214,
+      "voice": "narrador-qw-a",
+      "text": "Permanecen dos conclusiones sólidas respaldadas por los documentos, y una tercera cuestión que continúa sin solución.",
+      "file": "line-0214.wav",
+      "duration_s": 8.72,
+      "pause_after_ms": 900,
+      "trimmed_ms": 266
+    },
+    {
+      "index": 215,
+      "voice": "narrador-qw-a",
+      "text": "Es firme: ningún papel de mil seiscientos diez u once menciona el baño de sangre.",
+      "file": "line-0215.wav",
+      "duration_s": 7.547,
+      "pause_after_ms": 900,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 216,
+      "voice": "narrador-qw-a",
+      "text": "La segunda también es firme: el registro de seiscientas cincuenta víctimas nunca llegó a presentarse ante los investigadores.",
+      "file": "line-0216.wav",
+      "duration_s": 8.499,
+      "pause_after_ms": 900,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 217,
+      "voice": "narrador-qw-a",
+      "text": "Ambos hechos se enuncian sin añadir nada: falta el baño en el archivo, y falta el registro.",
+      "file": "line-0217.wav",
+      "duration_s": 6.2,
+      "pause_after_ms": 800,
+      "trimmed_ms": 742
+    },
+    {
+      "index": 218,
+      "voice": "narrador-qw-a",
+      "text": "Sobre esas dos ausencias, la documentación disponible no ofrece margen razonable para sostener lo contrario.",
+      "file": "line-0218.wav",
+      "duration_s": 7.955,
+      "pause_after_ms": 800,
+      "trimmed_ms": 741
+    },
+    {
+      "index": 219,
+      "voice": "narrador-qw-a",
+      "text": "Lo probado debe decirse con firmeza, y lo no probado debe quedar abierto sin inventar una respuesta tranquilizadora.",
+      "file": "line-0219.wav",
+      "duration_s": 7.648,
+      "pause_after_ms": 800,
+      "trimmed_ms": 897
+    },
+    {
+      "index": 220,
+      "voice": "narrador-qw-a",
+      "text": "El interrogante pendiente es distinto: qué fue exactamente esa mujer, y hasta dónde llegó realmente aquella conducta.",
+      "file": "line-0220.wav",
+      "duration_s": 7.481,
+      "pause_after_ms": 900,
+      "trimmed_ms": 855
+    },
+    {
+      "index": 221,
+      "voice": "narrador-qw-a",
+      "text": "Ni el acta ni la leyenda lo cierran: queda abierto para quien examine los papeles.",
+      "file": "line-0221.wav",
+      "duration_s": 5.923,
+      "pause_after_ms": 900,
+      "trimmed_ms": 706
+    },
+    {
+      "index": 222,
+      "voice": "narrador-qw-a",
+      "text": "Mantenerla abierta no equivale a renunciar: equivale a cerrar el relato reconociendo los límites reales de la evidencia.",
+      "file": "line-0222.wav",
+      "duration_s": 8.778,
+      "pause_after_ms": 800,
+      "trimmed_ms": 638
+    },
+    {
+      "index": 223,
+      "voice": "narrador-qw-a",
+      "text": "Ahora la pregunta regresa a ti, porque las piezas esenciales ya se han colocado sobre la mesa.",
+      "file": "line-0223.wav",
+      "duration_s": 6.498,
+      "pause_after_ms": 900,
+      "trimmed_ms": 561
+    },
+    {
+      "index": 224,
+      "voice": "narrador-qw-a",
+      "text": "¿Vampiresa de los cuentos, o mujer de su época y sus papeles? ¿O algo intermedio entre ambas?",
+      "file": "line-0224.wav",
+      "duration_s": 6.835,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 665
+    },
+    {
+      "index": 225,
+      "voice": "narrador-qw-a",
+      "text": "El papel no decide esa parte: entregó lo conservado y allí se detuvo.",
+      "file": "line-0225.wav",
+      "duration_s": 5.276,
+      "pause_after_ms": 900,
+      "trimmed_ms": 192
+    },
+    {
+      "index": 226,
+      "voice": "narrador-qw-a",
+      "text": "Decidir corresponde ahora al espectador: el material probado es claro, y el resto quedó expresamente sin resolver.",
+      "file": "line-0226.wav",
+      "duration_s": 7.869,
+      "pause_after_ms": 800,
+      "trimmed_ms": 351
+    },
+    {
+      "index": 227,
+      "voice": "narrador-qw-a",
+      "text": "Esa respuesta pendiente la decides tú: es lo único abierto en el archivo.",
+      "file": "line-0227.wav",
+      "duration_s": 5.631,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 228,
+      "voice": "narrador-qw-a",
+      "text": "Los papeles expusieron su versión, y el expediente se cierra con la última pieza en tus manos.",
+      "file": "line-0228.wav",
+      "duration_s": 6.537,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 568
+    }
+  ]
+}

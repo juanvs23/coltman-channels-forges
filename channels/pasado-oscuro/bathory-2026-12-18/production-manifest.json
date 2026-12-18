@@ -1,0 +1,13 @@
+{
+  "run": "pasado-oscuro/production-bathory",
+  "video": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/bathory-2026-12-18/bathory.mp4",
+  "scenes": [
+    {"scene": "Prólogo: la leyenda", "start": "00:00:00.000"},
+    {"scene": "Acto I: el castillo y su mundo", "start": "00:02:46.850"},
+    {"scene": "Acto II: la redada y el juicio", "start": "00:09:36.750"},
+    {"scene": "Acto III: lo que el registro dice (y lo que calla)", "start": "00:16:22.990"},
+    {"scene": "Epílogo: el mito toma el relevo", "start": "00:23:13.680"}
+  ],
+  "duration_ms": 1788612,
+  "thumbnail": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/bathory-2026-12-18/thumbnail.png"
+}

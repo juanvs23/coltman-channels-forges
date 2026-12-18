@@ -34,7 +34,10 @@ from pathlib import Path
 import yaml
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]  # production/bathory -> repo root
+# Repo root by marker walk-up, not by depth: a parents[N] index breaks
+# silently when the episode folder moves (this one already moved, to
+# channels/pasado-oscuro/bathory-2026-12-18).
+ROOT = next(p for p in (HERE, *HERE.parents) if (p / "AGENTS.md").is_file())
 
 SOURCES = [
     ("prologue", ROOT / "tests" / "e2e" / "prueba-prologo" / "segmented.yaml"),
@@ -53,7 +56,7 @@ HEADER = """\
 # Master chapter — BATHORY PRODUCTION: the five acts merged into ONE chapter.
 # Structural merge only — no prose rewritten here. Each act's prose is the
 # production v3 register (direct-staccato, breath-marked), written fresh in
-# production/bathory/ over the SAVED research (claims + source_index locators,
+# channels/pasado-oscuro/bathory-2026-12-18/ over the SAVED research (claims + source_index locators,
 # scene functions, emotion arcs, declared gaps) — operator rule 2026-12-17:
 # the test-pass prose is not reused; only its brief/claims/locators/structure.
 #
@@ -61,15 +64,15 @@ HEADER = """\
 # (conflict/payoff) -> epilogue (consequences).
 # Sources (line-for-line unchanged, except the four boundary pauses):
 #   tests/e2e/prueba-prologo/segmented.yaml       (approved v3 pure-myth prologue)
-#   production/bathory/segmented-acto1.yaml       (v3 production)
-#   production/bathory/segmented-acto2.yaml       (v3 production)
-#   production/bathory/segmented-acto3.yaml       (v3 production)
-#   production/bathory/segmented-epilogo.yaml     (v3 production)
+#   channels/pasado-oscuro/bathory-2026-12-18/segmented-acto1.yaml       (v3 production)
+#   channels/pasado-oscuro/bathory-2026-12-18/segmented-acto2.yaml       (v3 production)
+#   channels/pasado-oscuro/bathory-2026-12-18/segmented-acto3.yaml       (v3 production)
+#   channels/pasado-oscuro/bathory-2026-12-18/segmented-epilogo.yaml     (v3 production)
 # Every line keeps its act file's scene function, emotion, music{type,mood},
 # visual{shot,banner?,ticker?}, claims and source_index locator. The only
 # change: the four act transitions carry a longer boundary pause (2000 ms,
 # marked at each boundary below); ordinary line pauses are untouched.
-# Regenerate with: python3 production/bathory/merge_chapter.py
+# Regenerate with: python3 channels/pasado-oscuro/bathory-2026-12-18/merge_chapter.py
 # Source of truth for narration; lines-capitulo.yaml is the review index.
 # ============================================================================="""
 

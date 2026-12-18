@@ -1,0 +1,583 @@
+{
+ "capa-1-prologo-impacto.wav": {
+  "bpm": 100,
+  "seed": 5201,
+  "duration": 172,
+  "result": {
+   "success": true,
+   "task_id": "c1b25afb-9e45-4129-a598-10591babf19d",
+   "elapsed_seconds": 27.59,
+   "generation_seconds": 20.2,
+   "preflight_vram": {
+    "ok": true,
+    "checked": true,
+    "free_mib": 2845,
+    "required_mib": 1000,
+    "vram": {
+     "used_mib": 5013,
+     "total_mib": 8188,
+     "free_mib": 2845
+    },
+    "detail": "2845 MiB free, 1000 MiB required."
+   },
+   "lora": null,
+   "lora_restore": null,
+   "request": {
+    "prompt": "epic strident striking emotional cinematic underscore, piercing high string accents and staccato swells, a crying solo cello and violin melodic motif that leads and soars with raw emotion, dramatic dynamic swings from whisper quiet to huge fortissimo peaks, bold brass fanfare stabs, cinematic percussion hits, rising dissonant emotional tension, strong from the first second, instrumental background music, no lyrics, no vocals, no medieval instruments, no hurdy-gurdy, no folk instruments, a colder gothic weight, noble menace and predatory gravity in the low strings, cold dread beneath the melody as if the house is watching, solemn and menacing, strong and dramatic from the first second, huge fortissimo brass fanfare stabs, powerful cinematic percussion hits, urgent driving ostinato, a shocking revelation or a monster unveiled, intense climactic energy",
+    "thinking": false,
+    "audio_duration": 172,
+    "audio_format": "wav",
+    "vocal_language": "en",
+    "batch_size": 1,
+    "bpm": 100,
+    "keyscale": "D minor",
+    "seed": 5201,
+    "use_random_seed": false
+   },
+   "seed_note": "The seed is echoed by the API (use_random_seed=false) but the DiT sampler is stochastic: the same seed does NOT reproduce identical audio.",
+   "songs": [
+    {
+     "index": 0,
+     "source_path": "/mnt/1TB/IA/ACE-Step-1.5/.cache/acestep/tmp/api_audio/2417627c-2610-7ce5-ed55-c262e1d39571.wav",
+     "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+       "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-15.40:measured_TP=-0.81:measured_LRA=9.30:measured_thresh=-25.74:offset=-1.13:linear=true",
+       "afade=t=in:st=0:d=0.500",
+       "afade=t=out:st=171.000:d=1.000"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": 0.0,
+      "measured_before": {
+       "integrated_lufs": -15.4,
+       "lra": 9.3,
+       "true_peak_dbtp": -0.81
+      },
+      "measured_after": {
+       "integrated_lufs": -18.0,
+       "lra": 9.3,
+       "true_peak_dbtp": -3.41
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.0,
+      "duration_seconds": 172.0,
+      "size_bytes": 33024078,
+      "elapsed_seconds": 7.31,
+      "warning": null
+     },
+     "library_path": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-b8eb788c",
+     "audio_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-b8eb788c/audio.wav",
+     "meta_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-b8eb788c/meta.json",
+     "id": "b8eb788c",
+     "size_bytes": 33024078
+    }
+   ],
+   "warnings": []
+  }
+ },
+ "capa-2-act1-contexto.wav": {
+  "bpm": 88,
+  "seed": 5212,
+  "duration": 415,
+  "result": {
+   "success": true,
+   "task_id": "34757d14-1fa6-4dbe-87ae-29139fc21863",
+   "elapsed_seconds": 54.42,
+   "generation_seconds": 36.17,
+   "preflight_vram": {
+    "ok": true,
+    "checked": true,
+    "free_mib": 2575,
+    "required_mib": 1000,
+    "vram": {
+     "used_mib": 5283,
+     "total_mib": 8188,
+     "free_mib": 2575
+    },
+    "detail": "2575 MiB free, 1000 MiB required."
+   },
+   "lora": null,
+   "lora_restore": null,
+   "request": {
+    "prompt": "epic strident striking emotional cinematic underscore, piercing high string accents and staccato swells, a crying solo cello and violin melodic motif that leads and soars with raw emotion, dramatic dynamic swings from whisper quiet to huge fortissimo peaks, bold brass fanfare stabs, cinematic percussion hits, rising dissonant emotional tension, strong from the first second, instrumental background music, no lyrics, no vocals, no medieval instruments, no hurdy-gurdy, no folk instruments, a colder gothic weight, noble menace and predatory gravity in the low strings, cold dread beneath the melody as if the house is watching, solemn and menacing, held and present beneath the story, steady low-string ostinato at low activity, breathing space between phrases, watchful and restrained, the tension waiting under the surface, no big hits yet",
+    "thinking": false,
+    "audio_duration": 415,
+    "audio_format": "wav",
+    "vocal_language": "en",
+    "batch_size": 1,
+    "bpm": 88,
+    "keyscale": "D minor",
+    "seed": 5212,
+    "use_random_seed": false
+   },
+   "seed_note": "The seed is echoed by the API (use_random_seed=false) but the DiT sampler is stochastic: the same seed does NOT reproduce identical audio.",
+   "songs": [
+    {
+     "index": 0,
+     "source_path": "/mnt/1TB/IA/ACE-Step-1.5/.cache/acestep/tmp/api_audio/6ecfb5af-91f6-0b73-9800-880bf3692b51.wav",
+     "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+       "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-14.00:measured_TP=-0.95:measured_LRA=10.30:measured_thresh=-24.37:offset=-1.93:linear=true",
+       "afade=t=in:st=0:d=0.500",
+       "afade=t=out:st=414.000:d=1.000"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": 0.0,
+      "measured_before": {
+       "integrated_lufs": -14.0,
+       "lra": 10.3,
+       "true_peak_dbtp": -0.95
+      },
+      "measured_after": {
+       "integrated_lufs": -18.0,
+       "lra": 10.3,
+       "true_peak_dbtp": -4.95
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.0,
+      "duration_seconds": 415.0,
+      "size_bytes": 79680078,
+      "elapsed_seconds": 18.14,
+      "warning": null
+     },
+     "library_path": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-24b7dd88",
+     "audio_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-24b7dd88/audio.wav",
+     "meta_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-24b7dd88/meta.json",
+     "id": "24b7dd88",
+     "size_bytes": 79680078
+    }
+   ],
+   "warnings": []
+  }
+ },
+ "capa-3-act2-escalada.wav": {
+  "bpm": 96,
+  "seed": 5213,
+  "duration": 412,
+  "result": {
+   "success": true,
+   "task_id": "030c8269-4707-4ffd-b45f-71b6508e56d1",
+   "elapsed_seconds": 53.26,
+   "generation_seconds": 36.21,
+   "preflight_vram": {
+    "ok": true,
+    "checked": true,
+    "free_mib": 2523,
+    "required_mib": 1000,
+    "vram": {
+     "used_mib": 5335,
+     "total_mib": 8188,
+     "free_mib": 2523
+    },
+    "detail": "2523 MiB free, 1000 MiB required."
+   },
+   "lora": null,
+   "lora_restore": null,
+   "request": {
+    "prompt": "epic strident striking emotional cinematic underscore, piercing high string accents and staccato swells, a crying solo cello and violin melodic motif that leads and soars with raw emotion, dramatic dynamic swings from whisper quiet to huge fortissimo peaks, bold brass fanfare stabs, cinematic percussion hits, rising dissonant emotional tension, strong from the first second, instrumental background music, no lyrics, no vocals, no medieval instruments, no hurdy-gurdy, no folk instruments, a colder gothic weight, noble menace and predatory gravity in the low strings, cold dread beneath the melody as if the house is watching, solemn and menacing, rising pressure and mounting tension, tightening ostinato, staccato string swells climbing, muted percussion building, pressure rising toward a breaking point, urgent and driving",
+    "thinking": false,
+    "audio_duration": 412,
+    "audio_format": "wav",
+    "vocal_language": "en",
+    "batch_size": 1,
+    "bpm": 96,
+    "keyscale": "D minor",
+    "seed": 5213,
+    "use_random_seed": false
+   },
+   "seed_note": "The seed is echoed by the API (use_random_seed=false) but the DiT sampler is stochastic: the same seed does NOT reproduce identical audio.",
+   "songs": [
+    {
+     "index": 0,
+     "source_path": "/mnt/1TB/IA/ACE-Step-1.5/.cache/acestep/tmp/api_audio/8146a15f-f1ec-eefb-5937-0541ea61e485.wav",
+     "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+       "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-13.98:measured_TP=-0.82:measured_LRA=10.10:measured_thresh=-24.59:offset=-1.47:linear=true",
+       "afade=t=in:st=0:d=0.500",
+       "afade=t=out:st=411.000:d=1.000"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": 0.0,
+      "measured_before": {
+       "integrated_lufs": -13.98,
+       "lra": 10.1,
+       "true_peak_dbtp": -0.82
+      },
+      "measured_after": {
+       "integrated_lufs": -18.0,
+       "lra": 10.1,
+       "true_peak_dbtp": -4.84
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.0,
+      "duration_seconds": 412.0,
+      "size_bytes": 79104078,
+      "elapsed_seconds": 16.93,
+      "warning": null
+     },
+     "library_path": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-d9a01049",
+     "audio_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-d9a01049/audio.wav",
+     "meta_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-d9a01049/meta.json",
+     "id": "d9a01049",
+     "size_bytes": 79104078
+    }
+   ],
+   "warnings": []
+  }
+ },
+ "capa-4-act3-escalada.wav": {
+  "bpm": 100,
+  "seed": 5214,
+  "duration": 204,
+  "result": {
+   "success": true,
+   "task_id": "d707a2f2-cf35-4786-9f77-3a250913ccac",
+   "elapsed_seconds": 29.03,
+   "generation_seconds": 20.01,
+   "preflight_vram": {
+    "ok": true,
+    "checked": true,
+    "free_mib": 2431,
+    "required_mib": 1000,
+    "vram": {
+     "used_mib": 5427,
+     "total_mib": 8188,
+     "free_mib": 2431
+    },
+    "detail": "2431 MiB free, 1000 MiB required."
+   },
+   "lora": null,
+   "lora_restore": null,
+   "request": {
+    "prompt": "epic strident striking emotional cinematic underscore, piercing high string accents and staccato swells, a crying solo cello and violin melodic motif that leads and soars with raw emotion, dramatic dynamic swings from whisper quiet to huge fortissimo peaks, bold brass fanfare stabs, cinematic percussion hits, rising dissonant emotional tension, strong from the first second, instrumental background music, no lyrics, no vocals, no medieval instruments, no hurdy-gurdy, no folk instruments, a colder gothic weight, noble menace and predatory gravity in the low strings, cold dread beneath the melody as if the house is watching, solemn and menacing, mounting conflict and violence approaching, urgent driving ostinato, brass and percussion tightening, the house under siege, pressure with a predatory edge, strident and relentless",
+    "thinking": false,
+    "audio_duration": 204,
+    "audio_format": "wav",
+    "vocal_language": "en",
+    "batch_size": 1,
+    "bpm": 100,
+    "keyscale": "D minor",
+    "seed": 5214,
+    "use_random_seed": false
+   },
+   "seed_note": "The seed is echoed by the API (use_random_seed=false) but the DiT sampler is stochastic: the same seed does NOT reproduce identical audio.",
+   "songs": [
+    {
+     "index": 0,
+     "source_path": "/mnt/1TB/IA/ACE-Step-1.5/.cache/acestep/tmp/api_audio/0d3604fe-fba8-0c35-0907-4fc192e1832c.wav",
+     "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+       "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-13.60:measured_TP=-0.88:measured_LRA=11.10:measured_thresh=-24.09:offset=-1.48:linear=true",
+       "afade=t=in:st=0:d=0.500",
+       "afade=t=out:st=203.000:d=1.000"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": 0.0,
+      "measured_before": {
+       "integrated_lufs": -13.6,
+       "lra": 11.1,
+       "true_peak_dbtp": -0.88
+      },
+      "measured_after": {
+       "integrated_lufs": -18.0,
+       "lra": 11.1,
+       "true_peak_dbtp": -5.28
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.0,
+      "duration_seconds": 204.0,
+      "size_bytes": 39168078,
+      "elapsed_seconds": 8.96,
+      "warning": null
+     },
+     "library_path": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-74bd4c21",
+     "audio_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-74bd4c21/audio.wav",
+     "meta_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-74bd4c21/meta.json",
+     "id": "74bd4c21",
+     "size_bytes": 39168078
+    }
+   ],
+   "warnings": []
+  }
+ },
+ "capa-5-act3-revelacion.wav": {
+  "bpm": 84,
+  "seed": 5205,
+  "duration": 50,
+  "result": {
+   "success": true,
+   "task_id": "852b05d2-86e7-49de-8ca1-21ef8f9a7e53",
+   "elapsed_seconds": 14.71,
+   "generation_seconds": 12.07,
+   "preflight_vram": {
+    "ok": true,
+    "checked": true,
+    "free_mib": 2445,
+    "required_mib": 1000,
+    "vram": {
+     "used_mib": 5413,
+     "total_mib": 8188,
+     "free_mib": 2445
+    },
+    "detail": "2445 MiB free, 1000 MiB required."
+   },
+   "lora": null,
+   "lora_restore": null,
+   "request": {
+    "prompt": "epic strident striking emotional cinematic underscore, piercing high string accents and staccato swells, a crying solo cello and violin melodic motif that leads and soars with raw emotion, dramatic dynamic swings from whisper quiet to huge fortissimo peaks, bold brass fanfare stabs, cinematic percussion hits, rising dissonant emotional tension, strong from the first second, instrumental background music, no lyrics, no vocals, no medieval instruments, no hurdy-gurdy, no folk instruments, a colder gothic weight, noble menace and predatory gravity in the low strings, cold dread beneath the melody as if the house is watching, solemn and menacing, a slow heavy moment of grief, the crying solo lead over sustained low strings, restrained sorrow carried by the melody, tension held underneath, sparse percussion, slow breathing weight",
+    "thinking": false,
+    "audio_duration": 50,
+    "audio_format": "wav",
+    "vocal_language": "en",
+    "batch_size": 1,
+    "bpm": 84,
+    "keyscale": "D minor",
+    "seed": 5205,
+    "use_random_seed": false
+   },
+   "seed_note": "The seed is echoed by the API (use_random_seed=false) but the DiT sampler is stochastic: the same seed does NOT reproduce identical audio.",
+   "songs": [
+    {
+     "index": 0,
+     "source_path": "/mnt/1TB/IA/ACE-Step-1.5/.cache/acestep/tmp/api_audio/0b2e5da9-3998-8c84-2736-2786b6859a5d.wav",
+     "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+       "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-13.89:measured_TP=-0.95:measured_LRA=3.10:measured_thresh=-24.00:offset=-0.35:linear=true",
+       "afade=t=in:st=0:d=0.500",
+       "afade=t=out:st=49.000:d=1.000"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": 0.0,
+      "measured_before": {
+       "integrated_lufs": -13.89,
+       "lra": 3.1,
+       "true_peak_dbtp": -0.95
+      },
+      "measured_after": {
+       "integrated_lufs": -18.0,
+       "lra": 3.1,
+       "true_peak_dbtp": -5.06
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.0,
+      "duration_seconds": 50.0,
+      "size_bytes": 9600078,
+      "elapsed_seconds": 2.61,
+      "warning": null
+     },
+     "library_path": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-f75305a7",
+     "audio_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-f75305a7/audio.wav",
+     "meta_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-f75305a7/meta.json",
+     "id": "f75305a7",
+     "size_bytes": 9600078
+    }
+   ],
+   "warnings": []
+  }
+ },
+ "capa-6-act3-giro.wav": {
+  "bpm": 104,
+  "seed": 5216,
+  "duration": 168,
+  "result": {
+   "success": true,
+   "task_id": "c78d1169-f277-4fa2-864f-e3c23fe32752",
+   "elapsed_seconds": 27.98,
+   "generation_seconds": 20.11,
+   "preflight_vram": {
+    "ok": true,
+    "checked": true,
+    "free_mib": 2397,
+    "required_mib": 1000,
+    "vram": {
+     "used_mib": 5461,
+     "total_mib": 8188,
+     "free_mib": 2397
+    },
+    "detail": "2397 MiB free, 1000 MiB required."
+   },
+   "lora": null,
+   "lora_restore": null,
+   "request": {
+    "prompt": "epic strident striking emotional cinematic underscore, piercing high string accents and staccato swells, a crying solo cello and violin melodic motif that leads and soars with raw emotion, dramatic dynamic swings from whisper quiet to huge fortissimo peaks, bold brass fanfare stabs, cinematic percussion hits, rising dissonant emotional tension, strong from the first second, instrumental background music, no lyrics, no vocals, no medieval instruments, no hurdy-gurdy, no folk instruments, a colder gothic weight, noble menace and predatory gravity in the low strings, cold dread beneath the melody as if the house is watching, solemn and menacing, a violent turn, abrupt fortissimo hits, angry driving energy, brass stabs and percussion slams, the situation breaks open, strident and forceful",
+    "thinking": false,
+    "audio_duration": 168,
+    "audio_format": "wav",
+    "vocal_language": "en",
+    "batch_size": 1,
+    "bpm": 104,
+    "keyscale": "D minor",
+    "seed": 5216,
+    "use_random_seed": false
+   },
+   "seed_note": "The seed is echoed by the API (use_random_seed=false) but the DiT sampler is stochastic: the same seed does NOT reproduce identical audio.",
+   "songs": [
+    {
+     "index": 0,
+     "source_path": "/mnt/1TB/IA/ACE-Step-1.5/.cache/acestep/tmp/api_audio/327ceef9-bb45-000e-19a2-33deca8b1332.wav",
+     "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+       "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-14.39:measured_TP=-0.81:measured_LRA=10.50:measured_thresh=-24.95:offset=-1.10:linear=true",
+       "afade=t=in:st=0:d=0.500",
+       "afade=t=out:st=167.000:d=1.000"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": -0.01,
+      "measured_before": {
+       "integrated_lufs": -14.39,
+       "lra": 10.5,
+       "true_peak_dbtp": -0.81
+      },
+      "measured_after": {
+       "integrated_lufs": -18.01,
+       "lra": 10.5,
+       "true_peak_dbtp": -4.42
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.0,
+      "duration_seconds": 168.0,
+      "size_bytes": 32256078,
+      "elapsed_seconds": 7.81,
+      "warning": null
+     },
+     "library_path": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-dd042015",
+     "audio_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-dd042015/audio.wav",
+     "meta_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-dd042015/meta.json",
+     "id": "dd042015",
+     "size_bytes": 32256078
+    }
+   ],
+   "warnings": []
+  }
+ },
+ "capa-7-epilogo-cierre.wav": {
+  "bpm": 84,
+  "seed": 5217,
+  "duration": 402,
+  "result": {
+   "success": true,
+   "task_id": "a644351d-5d57-42a0-ae24-5ed95cc5d2a5",
+   "elapsed_seconds": 62.13,
+   "generation_seconds": 36.16,
+   "preflight_vram": {
+    "ok": true,
+    "checked": true,
+    "free_mib": 2395,
+    "required_mib": 1000,
+    "vram": {
+     "used_mib": 5463,
+     "total_mib": 8188,
+     "free_mib": 2395
+    },
+    "detail": "2395 MiB free, 1000 MiB required."
+   },
+   "lora": null,
+   "lora_restore": null,
+   "request": {
+    "prompt": "epic strident striking emotional cinematic underscore, piercing high string accents and staccato swells, a crying solo cello and violin melodic motif that leads and soars with raw emotion, dramatic dynamic swings from whisper quiet to huge fortissimo peaks, bold brass fanfare stabs, cinematic percussion hits, rising dissonant emotional tension, strong from the first second, instrumental background music, no lyrics, no vocals, no medieval instruments, no hurdy-gurdy, no folk instruments, a colder gothic weight, noble menace and predatory gravity in the low strings, cold dread beneath the melody as if the house is watching, solemn and menacing, a quiet closure, the only soft moment, the melody settling into a slow resolved cadence, soft sustained strings, gentle final cello phrase, calm aftermath, weight fading away",
+    "thinking": false,
+    "audio_duration": 402,
+    "audio_format": "wav",
+    "vocal_language": "en",
+    "batch_size": 1,
+    "bpm": 84,
+    "keyscale": "D minor",
+    "seed": 5217,
+    "use_random_seed": false
+   },
+   "seed_note": "The seed is echoed by the API (use_random_seed=false) but the DiT sampler is stochastic: the same seed does NOT reproduce identical audio.",
+   "songs": [
+    {
+     "index": 0,
+     "source_path": "/mnt/1TB/IA/ACE-Step-1.5/.cache/acestep/tmp/api_audio/f95894cd-9ff3-2960-a3b6-e6bd31e35422.wav",
+     "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+       "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-12.88:measured_TP=-0.99:measured_LRA=14.20:measured_thresh=-23.65:offset=-2.01:linear=true",
+       "afade=t=in:st=0:d=0.500",
+       "afade=t=out:st=401.000:d=1.000"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": -0.03,
+      "measured_before": {
+       "integrated_lufs": -12.88,
+       "lra": 14.2,
+       "true_peak_dbtp": -0.99
+      },
+      "measured_after": {
+       "integrated_lufs": -18.03,
+       "lra": 11.9,
+       "true_peak_dbtp": -3.16
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.0,
+      "duration_seconds": 402.0,
+      "size_bytes": 77184078,
+      "elapsed_seconds": 25.85,
+      "warning": null
+     },
+     "library_path": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-6062c6cd",
+     "audio_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-6062c6cd/audio.wav",
+     "meta_file": "/mnt/1TB/IA/music-library/2026-12-18/epic-strident-striking-emotional-cinemat-6062c6cd/meta.json",
+     "id": "6062c6cd",
+     "size_bytes": 77184078
+    }
+   ],
+   "warnings": []
+  }
+ }
+}

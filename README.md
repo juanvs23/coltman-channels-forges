@@ -24,7 +24,7 @@ second door and no glob. Read `AGENTS.md` before anything else: it is the law.
 
 | Directory | What it holds |
 |---|---|
-| `channels/` | a channel is data — profiles, and the assets a run produced |
+| `channels/` | a channel is data — its profile, and its finished episodes: `<episode>-<publication-date>/` |
 | `catalogs/` | **styles** (17 how the frame looks) · **voices** (4) · **deliveries**, **directions**, **structures**, **music**, **transitions** · **media** · **research** (6 regimes: how much proof a sentence needs) · **intensity** (7 instruments for rendering violence) |
 | `agents/` | the thirteen crafts as files behind the door. Never installed |
 | `flows/` | the declarative flow: closed contract vocabulary, the shared tail, six regime flows — resolved by `tools/flows.py`, never executed |

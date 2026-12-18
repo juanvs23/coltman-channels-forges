@@ -27,9 +27,11 @@ from pathlib import Path
 
 import yaml
 
-HERE = Path(__file__).resolve().parent            # production/bathory/images
-BATH = HERE.parent                                # production/bathory
-ROOT = BATH.parents[1]                            # repo root
+HERE = Path(__file__).resolve().parent            # the episode's images/
+BATH = HERE.parent                                # channels/pasado-oscuro/bathory-2026-12-18
+# Repo root by marker walk-up, not by depth: a parents[N] index breaks
+# silently when the episode folder moves (this one already moved).
+ROOT = next(p for p in (BATH, *BATH.parents) if (p / "AGENTS.md").is_file())
 CHAPTER = BATH / "segmented-capitulo.yaml"
 STYLE = ROOT / "catalogs" / "styles" / "dark-fantasy-animated.yaml"
 COLTMAN = "/mnt/1TB/IA/coltman-images-service/bin/coltman-images"

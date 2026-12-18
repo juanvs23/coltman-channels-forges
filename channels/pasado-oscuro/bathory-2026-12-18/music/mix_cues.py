@@ -16,9 +16,11 @@ import subprocess
 import sys
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent          # production/bathory/music
-BATH = HERE.parent                              # production/bathory
-ROOT = BATH.parents[1]                          # repo root
+HERE = Path(__file__).resolve().parent          # the episode's music/
+BATH = HERE.parent                              # channels/pasado-oscuro/bathory-2026-12-18
+# Repo root by marker walk-up, not by depth: a parents[N] index breaks
+# silently when the episode folder moves (this one already moved).
+ROOT = next(p for p in (BATH, *BATH.parents) if (p / "AGENTS.md").is_file())
 NARRATION = BATH / "narracion-bathory.wav"
 MANIFEST = BATH / "fragments" / "manifest.json"
 CUES = HERE

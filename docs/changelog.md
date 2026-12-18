@@ -2,6 +2,27 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-18 · Episodes live under their channel — bathory moved to channels/pasado-oscuro/bathory-2026-12-18
+
+Operator rule (2026-12-18): «todos los videos debe vivir en su canal correspondiente
+y el nombre de la carpeta debe indicar el nombre y la fecha de publicacion». The
+first finished episode had been rendered into `production/bathory/` — an
+undeclared staging area: the README already said `channels/` holds «the assets
+a run produced», and the structure map never named `production/` at all. The
+episode now lives at `channels/pasado-oscuro/bathory-2026-12-18/` (publication
+date set by the operator; the render finished the same morning, 08:58 — no
+upload record existed: no `publication.json`, empty run store, no `video_id`).
+The four episode scripts resolved the repo root by depth (`parents[1]`), which
+the move would break silently; all four now walk up to the `AGENTS.md` marker
+instead, and `production-manifest.json`'s absolute paths point at the new
+location. Historical records (mix results, generated-file headers, renderer
+state) keep their old paths — they record what happened there. The rule is
+written into the README, AGENTS.md §5 and the structure map: a finished episode
+lives at `channels/<id>/<episode>-<YYYY-MM-DD>/`; `production/` is staging for
+work in progress and holds no finished episode. `peste-negra` (a guion, not
+yet a video) stays in staging until it has one. Suite 233 OK; both channels
+validate.
+
 ## 2026-12-17 · Voice v2 candidates pending operator pick; per-channel bed typology wired (voice-music-catalog)
 
 Operator verdict on the current Pasado voice: too calm («se nota que está

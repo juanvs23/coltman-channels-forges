@@ -1,0 +1,31 @@
+{
+ "total_s": 1789.804,
+ "lines": 229,
+ "stills": 229,
+ "banners": 24,
+ "banner_shifts": [],
+ "text_windows": 24,
+ "overlaps": [],
+ "act_boundaries": [
+  [
+   "prologo",
+   0.0
+  ],
+  [
+   "acto-1",
+   166.85
+  ],
+  [
+   "acto-2",
+   576.75
+  ],
+  [
+   "acto-3",
+   982.99
+  ],
+  [
+   "epilogo",
+   1393.68
+  ]
+ ]
+}

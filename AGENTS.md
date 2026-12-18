@@ -104,9 +104,15 @@ own, and the manifest loader refuses it.
 
 ## 5. The channel is data
 
-One directory, one file: `channels/<id>/profile.yaml`. The template
+`channels/<id>/profile.yaml` is the channel's definition; the template
 `channels/profile.guide.yaml` is the only surface a new channel ever sees. If
 creating a channel needs a developer, this project is wrong.
+
+A finished episode lives under its channel:
+`channels/<id>/<episode>-<YYYY-MM-DD>/`, the date being its publication date.
+`production/` is staging for work in progress and holds no finished episode —
+an episode moves into its channel at publication and takes the date then
+(operator rule, 2026-12-18).
 
 ```
 python3 tools/validate.py <id>     # every NAME resolves

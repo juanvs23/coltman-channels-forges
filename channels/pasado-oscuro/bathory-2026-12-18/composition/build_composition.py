@@ -32,7 +32,7 @@ Audio: the finished mix (narration + music already laid) is the single track —
 `bathory-musica.wav`, never a raw bed.
 
 Usage:
-  python3 build_composition.py            # defaults to production/bathory
+  python3 build_composition.py            # defaults to the episode folder
   python3 build_composition.py --placeholder-images   # grey stills, for testing
 """
 import argparse
@@ -47,9 +47,11 @@ from pathlib import Path
 
 import yaml
 
-HERE = Path(__file__).resolve().parent          # production/bathory/composition
-BATH = HERE.parent                              # production/bathory
-ROOT = BATH.parents[1]                          # repo root
+HERE = Path(__file__).resolve().parent          # the episode's composition/
+BATH = HERE.parent                              # channels/pasado-oscuro/bathory-2026-12-18
+# Repo root by marker walk-up, not by depth: a parents[N] index breaks
+# silently when the episode folder moves (this one already moved).
+ROOT = next(p for p in (BATH, *BATH.parents) if (p / "AGENTS.md").is_file())
 
 FADE_S = 0.6
 # Deterministic Ken Burns variants: (scale_from, scale_to, x_from, x_to, y_from, y_to)
