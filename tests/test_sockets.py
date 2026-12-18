@@ -74,11 +74,13 @@ BANNED: tuple[str, ...] = (
     "stepfun",
     "tone-color-vc",
     "videoserver",
+    "yt-studio",  # the YouTube MCP server — the publish push path (worker-named)
+    "yt-studio-mcp",
 )
 
 # A data file is not a tool, and a measurement is not a name: `<name>.yaml`
 # and `307 MiB` are read past before anything is called a name.
-DATA_SUFFIXES = (".md", ".yaml", ".py", ".json", ".mp4", ".wav", ".html", ".txt")
+DATA_SUFFIXES = (".md", ".yaml", ".py", ".json", ".mp4", ".wav", ".html", ".txt", ".sh")
 UNITS = {"mib", "gib", "mb", "gb", "kb", "tb", "fps", "hz", "ms"}
 NAME_RE = re.compile(r"^[A-Za-z][A-Za-z0-9._+-]*$")
 BACKTICK = re.compile(r"`([^`]*)`")

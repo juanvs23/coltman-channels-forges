@@ -7,8 +7,9 @@ server, no daemon.
 platforms and records the publication. It never invents metadata (the SEO
 package owns title/description/tags/thumbnail text), never invents chapters
 (they come from the render manifest's scene starts), and never invents platform
-flags (they come from the profile destination). It is the only place that
-touches a platform, and it does so private-first.
+flags (they come from the profile destination). It is the STAGING port — it
+packages and validates private-first; the real push to a platform goes through
+the platform's authenticated adapter (yt-studio for YouTube), below.
 
 **The call.**
 
@@ -39,14 +40,32 @@ block — adapter id, `metadata_supported`, platform bounds, visibility enum
 a platform = add its registry file + its adapter; nothing in a channel profile
 names a tool.
 
-**The credential seam (upload mode).** A real push needs the platform's
-credentials AND client. For youtube: `google-api-python-client` +
-`google-auth`, and the env values `YOUTUBE_OAUTH_CLIENT_ID`,
-`YOUTUBE_OAUTH_CLIENT_SECRET`, `YOUTUBE_REFRESH_TOKEN`. The port reports what
-is missing in `blocked_by` and fails the run; it never probes for, hardcodes,
-or fakes a secret. **Wiring these is the operator's step (rule 14)** — the
-build ships the seam, not the credentials. Until they are wired, `upload` mode
-reports `failed` with the reason; that is correct, not a bug.
+**The push — yt-studio (authenticated).** `tools/publish.py` stages: it
+validates the package and writes `publication.json` (`status: staged`). The
+real YouTube push goes through the `yt-studio` MCP server — opencode's
+authenticated YouTube integration — which the agent invokes after staging:
+`youtube_upload` (private by default), `youtube_set_thumbnail`,
+`youtube_update_video`, `youtube_upload_captions`, and the playlist tools. The
+returned `video_id`/URL is recorded back into `publication.json`
+(`status: published`). The live channel is "Pasado Oscuro"; auth verified
+2026-12-17.
+
+**Re-auth (yt-studio on Linux).** yt-studio's own `auth` flow carries two
+Linux bugs: it opens the browser with macOS `open` (never opens here) and waits
+only 60 s for the callback (too short for sign-in + 2FA + consent).
+`tools/reauth-yt-studio.sh` idempotently patches both in the installed package
+(xdg-open + a 300 s window), runs the flow, and verifies. Run it when the token
+expires, and re-run after `npm update -g yt-studio-mcp` (the patch is
+re-applied). To stop the refresh token dying every 7 days, the Google Cloud app
+must be **Published**, not in Testing mode.
+
+**The standalone env-var seam (publish.py `upload` mode).** publish.py also
+carries an `upload` mode that pushes via `google-api-python-client` with
+`YOUTUBE_OAUTH_CLIENT_ID/SECRET/REFRESH_TOKEN`. It is a standalone alternative
+for environments without the yt-studio MCP, NOT the canonical path here; it
+reports what is missing in `blocked_by` and never probes for or fakes a secret.
+It stays untested by design (no credentials are wired for it — yt-studio is the
+push).
 
 **The laws (§8).** Private-first unless a human gate set `--privacy` (L1 — a
 public push is a human decision); the schedule proposal is never before
@@ -69,11 +88,12 @@ profile; upload without credentials fails the run; missing metadata blocks;
 multi-destination yields one result each; chapters derive from scene starts;
 the artifact carries the §8 fields.
 
-**Limitations, honestly.** Only `youtube` is registered. `upload` mode is
-**untested until the operator wires the OAuth seam** — no credentials exist in
-this environment, so the real push path has never run; `stage` mode is the
-proven one. The schedule is a proposal, not a commit; the slot choice and the
-public/private decision stay with the operator.
+**Limitations, honestly.** Only `youtube` is registered. The yt-studio push is
+live-verified (auth valid, channel "Pasado Oscuro"); publish.py's `stage` mode
+is the proven packaging path (9 guard tests); its standalone `upload` (env-var)
+mode is untested by design (yt-studio is the push). The schedule is a proposal,
+not a commit; the slot choice and the public/private decision stay with the
+operator.
 
 **Retire when:** the platform clients move behind a different port, or a
 composer answers the same §8 rules. Retiring is deleting this entry; nothing
