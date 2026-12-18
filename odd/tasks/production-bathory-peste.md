@@ -125,11 +125,16 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
   + COLOR funereal dirge + 7 momentos; act 3 split at declared functions
   (escalation/reveal/turn). Per-moment mixes all −17.9…−18.0 LUFS. Scripts
   committed (wavs gitignored, Bathory precedent).
-- [ ] **P4 — Images.** **Style DECIDED (operator, 2026-12-18): use the
-  DESATURATED version** (the `*-DESATURADO.png` style; the new
-  dark-fantasy-animated look plus the desaturated/clean pass). Apply to the
-  full ~228-still batch when the GPU is free (after P3 mix). Generate as
-  provisional iterations per the save/redo rule.
+- [~] **P4 — Images (IN PROGRESS, launched 2026-12-18).** Style DECIDED
+  (operator): DESATURATED (dark-fantasy-animated desaturated/clean pass,
+  catalog commit 2fcdb0f; operator validated test-stills). Full batch 228
+  stills via coltman `moss-dmd-int8` (1280×720, 8 steps), seed 6100+n,
+  one per visual.shot (all 228 present). Generator:
+  `channels/pasado-oscuro/peste-negra/images/generate_images.py` (walk-up
+  root, same contract as Bathory). First attempt failed (wrong CLI flag
+  `--output` → fixed to `--out --json --width/height/steps`); relaunched
+  (shell sh_28b1d10e6001) and generating (~41 s/image, ~2.6 h ETA). On
+  return: verify 228 PNGs + manifest, spot-check risk lines.
 - [ ] **P5–P6 — composition → render.**
 
 ## Constraints
