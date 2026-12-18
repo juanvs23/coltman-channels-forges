@@ -24,7 +24,7 @@
 episode: pasado-oscuro/production-bathory-epilogo
 lines:
 - scene: context
-  text: 'El juicio terminó y el acta quedó sellada, pero la historia siguió después del tribunal.'
+  text: 'Concluyó el juicio a los criados y se selló el acta, pero la historia siguió fuera.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -36,7 +36,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Quedan una mujer encerrada, un castillo cerrado, y un número que ya no cabe en el expediente.'
+  text: 'Quedaron una mujer confinada, un castillo cerrado y una cifra desbordante que ya no cabía en el expediente.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -48,7 +48,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Lo último de esta historia pasó fuera del tribunal, y afectó directamente a ella.'
+  text: 'Lo último ocurrió fuera del tribunal, y afectó directamente a la condesa.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -60,7 +60,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Los criados fueron juzgados, y ella nunca fue juzgada: nadie le leyó una sentencia en voz alta.'
+  text: 'Juzgaron a los sirvientes, pero nunca juzgaron a Isabel: ninguna sentencia se leyó ante ella en público.'
   voice: narration
   speaker: null
   pause_after_ms: 1000
@@ -72,7 +72,7 @@ lines:
   gap: gap-juicio-ella
   cta: null
 - scene: context
-  text: 'La dejaron encerrada en Csejte sin juicio: el rey pidió un juicio hasta mil seiscientos trece, y nunca se hizo.'
+  text: 'Quedó encerrada en Csejte sin juicio. El rey pidió un juicio hasta mil seiscientos trece, que nunca se celebró.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -87,7 +87,7 @@ lines:
   gap: gap-juicio-ella
   cta: null
 - scene: context
-  text: 'Así pasó sus últimos años encerrada, lejos de los pueblos de abajo, que seguían hablando de ella.'
+  text: 'Pasó encerrada el resto de su vida, mientras los pueblos seguían hablando de ella.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -99,7 +99,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Los años pasaban despacio en una casa cerrada: cada día se parecía mucho al día anterior.'
+  text: 'En casa cerrada los años pasaban despacio, y cada jornada imitaba a la anterior.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -111,7 +111,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Nadie subía de los pueblos a verla: de ella solo bajaba un cuento junto al fuego.'
+  text: 'Nadie subía a verla desde los pueblos: solo bajaba un relato junto al fuego.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -123,7 +123,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Murió a mediados de agosto de mil seiscientos catorce, con unos cincuenta y cuatro años.'
+  text: 'Murió a mediados de agosto de mil seiscientos catorce, con una edad aproximada de cincuenta y cuatro años.'
   voice: narration
   speaker: null
   pause_after_ms: 1000
@@ -138,7 +138,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Murió encerrada y sin juicio, tras cuatro años enteros sin salir de su propio castillo de Csejte.'
+  text: 'Falleció encerrada y sin juicio, tras pasar cuatro años completos sin abandonar el castillo de Csejte.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -150,7 +150,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Con su muerte se cerró la posibilidad de juzgarla, y ningún tribunal pudo llamarla a declarar.'
+  text: 'Su muerte clausuró cualquier posibilidad de procesarla, y ningún tribunal pudo citarla ya para declarar.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -162,7 +162,7 @@ lines:
   gap: gap-juicio-ella
   cta: null
 - scene: context
-  text: 'Lo firme es claro: nadie le dictó sentencia, y el archivo conserva ese silencio.'
+  text: 'Esto permanece firme: nadie pronunció una condena contra ella, y el archivo guarda ese vacío sin explicación.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -174,7 +174,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'El castillo se quedó sin señora, y el tiempo hizo su trabajo despacio, sin prisa.'
+  text: 'El castillo quedó sin señora, y el paso silencioso de los años fue deteriorándolo lentamente, piedra a piedra.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -186,7 +186,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'El expediente no dice quién heredó las tierras: el castillo pasó con los años a otras manos.'
+  text: 'El archivo no nombra a ningún heredero de las tierras: el castillo pasó a otras manos.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -198,7 +198,7 @@ lines:
   gap: gap-herencia
   cta: null
 - scene: context
-  text: 'Queda una pregunta sin cerrar: quién ganó con aquellas tierras, y quién ganó con el caso.'
+  text: 'Permanece sin cerrar esta pregunta: quién se benefició finalmente de aquellas tierras y de la resolución del caso.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -210,7 +210,7 @@ lines:
   gap: gap-conspiracion
   cta: null
 - scene: context
-  text: 'El expediente nombra a los muertos y a varios ganadores, pero no nombra al heredero.'
+  text: 'El expediente nombra muertos y beneficiarios, pero guarda silencio sobre el heredero.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -222,7 +222,7 @@ lines:
   gap: gap-herencia
   cta: null
 - scene: context
-  text: 'Si hubo intereses de tierra y dinero detrás, el expediente no los prueba de ningún lado.'
+  text: 'De haber intereses económicos detrás, el expediente no los prueba en ningún sentido.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -234,7 +234,7 @@ lines:
   gap: gap-conspiracion
   cta: null
 - scene: context
-  text: 'Lo que sí viajó fue el número: salió del expediente, y empezó a vivir en las bocas.'
+  text: 'La cifra sí viajó: salió del expediente y empezó a correr de boca en boca.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -246,7 +246,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Viajó de cocina en cocina y de camino en camino, sin papel que lo sujetara.'
+  text: 'Pasó de cocina en cocina y de camino en camino, cada vez con menos documentos que la sujetaran.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -258,7 +258,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Cada boca que repetía la cifra la dejaba más grande, y más segura para todos.'
+  text: 'Cada narrador que la repetía la agrandaba un poco, y entregaba la versión siguiente con mayor seguridad.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -270,7 +270,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'En los pueblos cercanos, la historia se guardó como una advertencia, y dejó de ser un caso.'
+  text: 'Cerca del castillo guardaron el relato como advertencia, y dejó de ser un caso.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -282,7 +282,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Una madre señalaba el castillo y decía a su niña: de allí no se vuelve igual.'
+  text: 'Mostrando la colina, una madre advertía a su niña del peligro de aquel camino.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -294,7 +294,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Ese aviso viajó más lejos que los papeles del caso: no necesitaba tinta, ni sello, ni escriba.'
+  text: 'Esa advertencia viajó más lejos que cualquier documento judicial, porque no precisaba tinta, sello ni escribano para continuar.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -306,7 +306,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Con tanto viaje, el número perdió su primera boca, y también el pueblo que lo oyó.'
+  text: 'Tras tanto viaje perdió la cifra su primera boca, y también su aldea inicial.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -318,7 +318,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Algunos libros guardaron durante años la cifra mayor del caso, y hoy incluso esos libros la dudan.'
+  text: 'Libros posteriores repitieron la cifra máxima durante años, aunque hoy la dudan.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -330,7 +330,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'La leyenda se imprimió más de un siglo después, con el baño de sangre ya dentro.'
+  text: 'Un siglo más tarde la leyenda se imprimió, ya con el baño de sangre dentro.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -345,7 +345,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Ese baño no estaba en los papeles de mil seiscientos diez: estaba en el miedo posterior.'
+  text: 'Ese baño faltaba en los papeles de mil seiscientos diez: vivía en el temor posterior.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -357,7 +357,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Así, lo que empezó como un caso y unas tierras se convirtió, después, en otra historia.'
+  text: 'Así, un caso de tierras se transformó con el tiempo en otra narración.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -369,7 +369,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Un procedimiento con tierras y papeles se convirtió, en la memoria, en la caza de una vampiresa.'
+  text: 'Un trámite judicial y patrimonial se volvió, en la memoria, cacería de vampiresa.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -381,7 +381,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'La leyenda fue creciendo en los pueblos, y los papeles quedaron aparte, guardados y olvidados.'
+  text: 'La versión legendaria creció entre la población, mientras los documentos quedaban relegados a un fondo silencioso y olvidado.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -393,7 +393,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Lo que se recordaba ya no era la señora de los papeles: era la vampiresa de los caminos.'
+  text: 'Con el tiempo, la imagen de la administradora cedió ante la vampiresa de los caminos.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -405,7 +405,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Antes de cerrar, hay que decir una cosa que el ruido dejó fuera.'
+  text: 'Antes de terminar, conviene señalar un aspecto que el estruendo de la leyenda mantuvo fuera del centro.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -417,7 +417,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Las muchachas del caso no fueron un número, ni una advertencia para las niñas que vinieran después.'
+  text: 'Las jóvenes del caso exceden cualquier cifra, y tampoco sirven solo como advertencia posterior.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -429,7 +429,7 @@ lines:
   gap: gap-nombres
   cta: null
 - scene: context
-  text: 'Eran personas con nombre en su pueblo, y con una casa que las esperaba cada noche.'
+  text: 'Tenían nombre en su pueblo y una casa esperándolas cada noche, como personas reales.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -441,7 +441,7 @@ lines:
   gap: gap-nombres
   cta: null
 - scene: context
-  text: 'Sus nombres merecían leerse, y no se leyeron nunca: ese peso queda con la historia.'
+  text: 'Queda una deuda mínima: nadie leyó en voz alta unos nombres que debieron escucharse.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -453,7 +453,7 @@ lines:
   gap: gap-nombres
   cta: null
 - scene: context
-  text: 'Eso es lo único que el papel les debe todavía, y aquí queda dicho.'
+  text: 'Lo único que puede devolverles hoy el relato es esa mención, y aquí queda hecha sin rodeos.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -465,7 +465,7 @@ lines:
   gap: gap-nombres
   cta: null
 - scene: closure
-  text: 'Quedan dos cosas firmes que el papel sí sostiene, y una tercera que no cierra.'
+  text: 'Permanecen dos conclusiones sólidas respaldadas por los documentos, y una tercera cuestión que continúa sin solución.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -477,7 +477,7 @@ lines:
   gap: null
   cta: null
 - scene: closure
-  text: 'Esto queda firme: el baño de sangre no está en papel de mil seiscientos diez u once.'
+  text: 'Es firme: ningún papel de mil seiscientos diez u once menciona el baño de sangre.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -489,7 +489,7 @@ lines:
   gap: null
   cta: null
 - scene: closure
-  text: 'Y esto también queda claro: el registro de las seiscientas cincuenta nunca apareció ante nadie.'
+  text: 'La segunda también es firme: el registro de seiscientas cincuenta víctimas nunca llegó a presentarse ante los investigadores.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -501,7 +501,7 @@ lines:
   gap: gap-registro
   cta: null
 - scene: closure
-  text: 'Las dos se dicen sin añadir nada: el baño no está en el papel, y el registro tampoco apareció.'
+  text: 'Ambos hechos se enuncian sin añadir nada: falta el baño en el archivo, y falta el registro.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -513,7 +513,7 @@ lines:
   gap: null
   cta: null
 - scene: closure
-  text: 'Sobre esas dos cosas el papel es claro, y no deja ninguna duda en el expediente.'
+  text: 'Sobre esas dos ausencias, la documentación disponible no ofrece margen razonable para sostener lo contrario.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -525,7 +525,7 @@ lines:
   gap: null
   cta: null
 - scene: closure
-  text: 'Lo firme se dice con claridad, y lo abierto queda abierto, sin forzar respuesta falsa.'
+  text: 'Lo probado debe decirse con firmeza, y lo no probado debe quedar abierto sin inventar una respuesta tranquilizadora.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -537,7 +537,7 @@ lines:
   gap: null
   cta: null
 - scene: closure
-  text: 'Lo que no está cerrado es otra cosa: lo que fue esa mujer, y hasta dónde llegó.'
+  text: 'El interrogante pendiente es distinto: qué fue exactamente esa mujer, y hasta dónde llegó realmente aquella conducta.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -549,7 +549,7 @@ lines:
   gap: gap-veredicto
   cta: null
 - scene: closure
-  text: 'Ni el acta ni la leyenda cierran eso: queda abierto para quien mire los papeles hoy.'
+  text: 'Ni el acta ni la leyenda lo cierran: queda abierto para quien examine los papeles.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -561,7 +561,7 @@ lines:
   gap: gap-veredicto
   cta: null
 - scene: closure
-  text: 'Dejarla abierta no es rendirse sin más: es la manera honesta de cerrar esta historia.'
+  text: 'Mantenerla abierta no equivale a renunciar: equivale a cerrar el relato reconociendo los límites reales de la evidencia.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -573,7 +573,7 @@ lines:
   gap: gap-veredicto
   cta: null
 - scene: closure
-  text: 'Y la pregunta vuelve a ti, porque las piezas están ya sobre la mesa.'
+  text: 'Ahora la pregunta regresa a ti, porque las piezas esenciales ya se han colocado sobre la mesa.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -585,7 +585,7 @@ lines:
   gap: null
   cta: null
 - scene: closure
-  text: '¿Vampira de las historias, o mujer de su mundo y de sus papeles? O algo entre las dos.'
+  text: '¿Vampiresa de los cuentos, o mujer de su época y sus papeles? ¿O algo intermedio entre ambas?'
   voice: narration
   speaker: null
   pause_after_ms: 1000
@@ -597,7 +597,7 @@ lines:
   gap: gap-veredicto
   cta: null
 - scene: closure
-  text: 'El papel no decide esa parte: dio todo lo guardado, y ahí se detuvo para siempre.'
+  text: 'El papel no decide esa parte: entregó lo conservado y allí se detuvo.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -609,7 +609,7 @@ lines:
   gap: null
   cta: null
 - scene: closure
-  text: 'La decisión te toca a ti: el papel fue claro en lo suyo, y en esto guardó silencio.'
+  text: 'Decidir corresponde ahora al espectador: el material probado es claro, y el resto quedó expresamente sin resolver.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -621,7 +621,7 @@ lines:
   gap: null
   cta: null
 - scene: closure
-  text: 'Esa respuesta la dejas tú: es lo único que el archivo dejó abierto.'
+  text: 'Esa respuesta pendiente la decides tú: es lo único abierto en el archivo.'
   voice: narration
   speaker: null
   pause_after_ms: 1000
@@ -633,7 +633,7 @@ lines:
   gap: gap-veredicto
   cta: null
 - scene: closure
-  text: 'Los papeles ya hablaron, y el expediente se cierra aquí: la última pieza la pones tú.'
+  text: 'Los papeles expusieron su versión, y el expediente se cierra con la última pieza en tus manos.'
   voice: narration
   speaker: null
   pause_after_ms: 1200

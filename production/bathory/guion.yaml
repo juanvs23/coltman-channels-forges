@@ -264,7 +264,7 @@ lines:
   visual:
     shot: Castillo bajo el cielo de noche, la puerta grande cerrada, fundido
 - voice: narrador-qw-a
-  text: La mujer de los papeles se llamó Isabel Báthory, y ese nombre llegó antes que la leyenda.
+  text: Su nombre fue Isabel Báthory, y la historia lo conoció mucho antes de vestirlo de vampiresa.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -279,7 +279,7 @@ lines:
     - date: '1560'
       text: nace hacia 1560 en una casa noble
 - voice: narrador-qw-a
-  text: Antes de la vampiresa de la leyenda, hubo una niña noble en una casa grande.
+  text: Mucho antes del cuento de la vampiresa, caminó por un patio una niña de una familia noble.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -287,7 +287,7 @@ lines:
   visual:
     shot: Paisaje de colinas y aldeas húngaras al amanecer, castillo en la distancia
 - voice: narrador-qw-a
-  text: Para entender a la niña, hay que entrar primero en esa casa y en ese mundo.
+  text: Si quieres entender a esa niña, primero cruza la puerta de su casa y mira ese mundo entero.
   pause_after_ms: 900
   music:
     type: suspense-dark
@@ -295,7 +295,7 @@ lines:
   visual:
     shot: Puerta grande de castillo abriéndose despacio, luz fría de la mañana
 - voice: narrador-qw-a
-  text: Nació hacia mil quinientos sesenta, en una casa noble de Hungría, con tierras y con gente.
+  text: Hacia mil quinientos sesenta nació, heredera de una casa noble húngara con tierras y gente.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -303,7 +303,7 @@ lines:
   visual:
     shot: Interior de casa noble, mapas y estandartes en la pared, un niño y su nodriza
 - voice: narrador-qw-a
-  text: De niña vio de cerca cómo mandaba su familia, en consejos y también en la guerra.
+  text: De niña vio a los suyos decidir en consejos, comandar ejércitos y recibir obediencia sin discusión.
   pause_after_ms: 700
   music:
     type: neutral-bed
@@ -311,7 +311,7 @@ lines:
   visual:
     shot: Niña observando desde una columna a nobles reunidos en un salón
 - voice: narrador-qw-a
-  text: Aprendió pronto que unas voces mandaban y otras obedecían, y que casi todos obedecían.
+  text: 'Pronto aprendió la regla de esas salas: unos daban órdenes, y la mayoría de la gente solo obedecía.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -322,7 +322,7 @@ lines:
   visual:
     shot: Señor noble gesticulando ante siervos encorvados en un patio
 - voice: narrador-qw-a
-  text: Se casó joven, en mil quinientos setenta y cinco, con un soldado de la guerra del sur.
+  text: Muy joven se casó, en mil quinientos setenta y cinco, con Ferenc Nádasdy, soldado de frontera.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -337,7 +337,7 @@ lines:
     - date: '1575'
       text: matrimonio con Ferenc Nádasdy
 - voice: narrador-qw-a
-  text: Su marido mandaba fortalezas en el oeste, en una tierra que peleaba contra el imperio otomano.
+  text: Su esposo mandaba las fortalezas del oeste, en tierras que combatían al imperio otomano.
   pause_after_ms: 800
   music:
     type: tension
@@ -352,7 +352,7 @@ lines:
     - date: 1593–1606
       text: guerra larga en la frontera
 - voice: narrador-qw-a
-  text: La guerra duraba años y años, y cada año se llevaba hombres de pueblo en pueblo.
+  text: Año tras año, la guerra abierta reclamaba hombres de cada aldea cercana, sin detenerse nunca.
   pause_after_ms: 800
   music:
     type: tension
@@ -360,7 +360,7 @@ lines:
   visual:
     shot: Caravana de soldados y carros por un camino de tierra, aldeanos apartándose
 - voice: narrador-qw-a
-  text: Él estaba siempre en el lado que peleaba, y ella se quedaba en casa, con las cuentas.
+  text: Él pasaba las temporadas en el frente, mientras ella permanecía en casa revisando cuentas, rentas y cartas.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -368,7 +368,7 @@ lines:
   visual:
     shot: Mujer joven revisando papeles en una mesa, un soldado partiendo por la puerta
 - voice: narrador-qw-a
-  text: El mundo de entonces tenía su ley, y la ley favorecía siempre a los señores de arriba.
+  text: Aquella época tenía leyes claras, y esas leyes protegían casi siempre a quien ya tenía el poder arriba.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -379,7 +379,7 @@ lines:
   visual:
     shot: Balanza de viejo con un peso de un solo lado, sobre una mesa de piedra
 - voice: narrador-qw-a
-  text: Los siervos vivían atados a la tierra del señor, y no podían irse por su cuenta.
+  text: Los siervos quedaban ligados a las tierras del señor, y no podían marcharse para buscar otra vida.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -390,7 +390,7 @@ lines:
   visual:
     shot: Siervos trabajando un campo bajo sol duro, el castillo al fondo
 - voice: narrador-qw-a
-  text: El señor juzgaba a sus siervos en su propia casa, y su casa hacía de tribunal.
+  text: En su propia casa juzgaba el señor a los suyos, haciendo de aquella sala un tribunal.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -401,7 +401,7 @@ lines:
   visual:
     shot: Salón de justicia señorial, el señor sentado, siervos de pie ante él
 - voice: narrador-qw-a
-  text: Un siervo pedía justicia en la casa del señor, y el señor era el juez allí.
+  text: Quien buscaba justicia llamaba a la puerta del señor, y encontraba al mismo señor sentado como juez.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -412,7 +412,7 @@ lines:
   visual:
     shot: Pasillo vacío del castillo, una puerta que no se abre, sombra de siervo fuera
 - voice: narrador-qw-a
-  text: El señor juzgaba a los siervos y debía defenderlos, porque la ley le daba esa doble tarea.
+  text: Ese mismo señor juzgaba a sus siervos y, por ley, también debía protegerlos cuando viniera un peligro.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -423,7 +423,7 @@ lines:
   visual:
     shot: Señor recibiendo tributo de siervos, con la otra mano sobre el puño de la espada
 - voice: narrador-qw-a
-  text: La vida de un siervo valía poco, y la palabra de un noble pesaba mucho.
+  text: Contaba poco la vida de un siervo; en cambio, pesaba mucho cualquier palabra dicha por un noble.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -434,7 +434,7 @@ lines:
   visual:
     shot: Mano de noble señalando, siervo inclinado en el suelo de piedra
 - voice: narrador-qw-a
-  text: 'Esto no pasaba en un castillo: pasaba en muchas casas, porque era costumbre de la época.'
+  text: Sucedía en muchas casas señoriales, porque formaba parte del orden establecido en aquel tiempo.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -445,7 +445,7 @@ lines:
   visual:
     shot: Vista de varias casas señoriales y campos de siervos, la misma ley en cada una
 - voice: narrador-qw-a
-  text: 'Los de arriba vivían del trabajo de los de abajo, y nadie lo escondía: era el orden.'
+  text: Los señores vivían del trabajo ajeno, y lo decían en público sin vergüenza alguna.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -456,7 +456,7 @@ lines:
   visual:
     shot: Mes de banquete señorial abundante, sirvientes recogiendo migas abajo
 - voice: narrador-qw-a
-  text: Si un siervo se quejaba de un daño, subía y pedía ayuda al que podía castigarlo.
+  text: Un siervo que reclamaba un daño, subía escaleras oscuras y pedía ayuda a quien podía castigarlo.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -467,7 +467,7 @@ lines:
   visual:
     shot: Siervo subiendo una escalera de piedra oscura, hacia una puerta cerrada
 - voice: narrador-qw-a
-  text: Antes de mil seiscientos diez, ninguna queja consta en un papel fuera de la casa.
+  text: Sin embargo, antes de mil seiscientos diez, ningún papel guardó una queja presentada fuera de la casa.
   pause_after_ms: 900
   music:
     type: suspense-dark
@@ -475,7 +475,7 @@ lines:
   visual:
     shot: Camino real polvoriento, un mensajero lejano, ninguna voz que llegue
 - voice: narrador-qw-a
-  text: Detrás de cada nombre que falta en los papeles había una persona, con su trabajo.
+  text: Faltan sus nombres en los papeles, pero vivieron con trabajo, casa y familia.
   pause_after_ms: 1000
   emotion:
     sad: 1.0
@@ -486,7 +486,7 @@ lines:
   visual:
     shot: Retratos sencillos de caras de siervo, mirando al frente, sin gesto
 - voice: narrador-qw-a
-  text: Esas personas merecen al menos un nombre en esta historia, aunque el papel no lo guardó.
+  text: Esa gente merece un nombre propio en esta historia, aunque ningún documento lo haya conservado para nosotros.
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -497,7 +497,7 @@ lines:
   visual:
     shot: Manos escribiendo un nombre en un libro viejo, la letra con cuidado
 - voice: narrador-qw-a
-  text: No vas a conocer todos sus nombres, pero sí conoces el peso diario de lo que cargaban.
+  text: No leerás todos sus nombres, pero el peso diario que cargaban sí aparece en el relato.
   pause_after_ms: 800
   emotion:
     sad: 1.0
@@ -508,7 +508,7 @@ lines:
   visual:
     shot: Espaldas de cargadores de leña bajo el peso, camino de tierra
 - voice: narrador-qw-a
-  text: Por los caminos pasaban soldados cada semana, y cada pueblo pagaba la guerra con hombres y comida.
+  text: Semana tras semana pasaban soldados por los caminos, y cada aldea entregaba hombres y comida.
   pause_after_ms: 800
   music:
     type: tension
@@ -516,7 +516,7 @@ lines:
   visual:
     shot: Aldeanos entregando carros de grano a soldados en la plaza del pueblo
 - voice: narrador-qw-a
-  text: El siervo sostenía esa guerra con su trabajo diario, y nadie le preguntó si quería sostenerla.
+  text: El siervo sostenía esa guerra con su esfuerzo diario, y nadie le preguntó nunca si aceptaba sostenerla.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -524,7 +524,7 @@ lines:
   visual:
     shot: Campesino y soldado caminando ambos bajo la misma lluvia, caminos distintos
 - voice: narrador-qw-a
-  text: Las fortalezas miraban hacia el sur, listas cada noche, porque el imperio otomano seguía presionando.
+  text: Hacia el sur miraban las torres de piedra, vigilantes cada noche, porque los otomanos seguían presionando la frontera.
   pause_after_ms: 800
   music:
     type: tension
@@ -532,7 +532,7 @@ lines:
   visual:
     shot: Torre de fortaleza al atardecer, centinela en la almena, llanura del sur
 - voice: narrador-qw-a
-  text: La guerra del sur marcó ese matrimonio, y marcó el lugar de su marido.
+  text: Esa guerra del sur ordenó el matrimonio de Isabel, y también marcó el puesto que ocupó su marido.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -540,7 +540,7 @@ lines:
   visual:
     shot: Mapa de la frontera con fortalezas marcadas, una mano señalando el oeste
 - voice: narrador-qw-a
-  text: La casa tenía peso en las cortes, porque el marido defendía la frontera del sur.
+  text: La casa de Báthory pesaba en las cortes, porque su esposo defendía en persona aquella frontera del sur.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -548,7 +548,7 @@ lines:
   visual:
     shot: Sello con armas noble sobre cera blanda, el peso de la casa en el papel
 - voice: narrador-qw-a
-  text: 'Ella era la señora de esa casa de frontera: administraba las tierras y firmaba papeles cada semana.'
+  text: 'Isabel era la señora de aquella casa fronteriza: firmaba documentos, revisaba cuentas y administraba las tierras cada semana.'
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -556,7 +556,7 @@ lines:
   visual:
     shot: Mujer sentada firmando un escrito con un notario de pie, sello al lado
 - voice: narrador-qw-a
-  text: Escribía cartas con su propia mano, y esas cartas todavía se conservan hoy, traducidas a otras lenguas.
+  text: Sus cartas personales sobrevivieron al paso de los años, y hoy se leen traducidas en otras lenguas.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -564,7 +564,7 @@ lines:
   visual:
     shot: Cartas atadas con hilo sobre una mesa de madera oscura, vela al lado
 - voice: narrador-qw-a
-  text: 'Una mujer que escribía así mandaba de verdad: mandaba en los papeles y en la casa entera.'
+  text: 'Una mujer que escribía con esa firmeza no decoraba la casa: ejercía el mando también sobre el papel.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -575,7 +575,7 @@ lines:
   visual:
     shot: Pluma sobre hoja con letra clara, mano firme que escribe
 - voice: narrador-qw-a
-  text: 'Su mundo era grande: colinas, aldeas, molinos, caminos, y gente que la veía pasar.'
+  text: 'Su dominio se extendía lejos: campos, aldeas, molinos, caminos, y vecinos que la veían pasar a caballo.'
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -583,7 +583,7 @@ lines:
   visual:
     shot: Extensa propiedad con aldeas y campos, la señora a caballo rodeada de séquito
 - voice: narrador-qw-a
-  text: Ese mundo se bastaba a sí mismo, con su comida y su gente, y pedía poco fuera.
+  text: Aquella propiedad producía casi todo lo necesario, y apenas pedía ayuda a nadie de fuera de sus límites.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -591,7 +591,7 @@ lines:
   visual:
     shot: 'Propiedad autosuficiente: campos, molinos, ganado, gente trabajando, sin camino de fuera'
 - voice: narrador-qw-a
-  text: La veían llegar con llaves y con caballos, y cada recibimiento dejaba claro quién mandaba allí.
+  text: La gente del lugar la recibía con caballos y llaves preparadas, y entendía sin palabras quién ordenaba allí.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -599,7 +599,7 @@ lines:
   visual:
     shot: Séquito entrando a un pueblo, la señora en un caballo blanco, gente inclinada
 - voice: narrador-qw-a
-  text: Dentro de esos muros vivía otro mundo entero, con su trabajo diario y con su miedo diario.
+  text: Tras esos muros corría la vida de otro mundo completo, con jornadas largas y con un miedo aprendido.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -607,7 +607,7 @@ lines:
   visual:
     shot: Patios y cocinas del castillo con sirvientes en su labor, mundo aparte
 - voice: narrador-qw-a
-  text: No había otro juez fuera de la casa, ni otro camino para quien servía dentro.
+  text: Para quien servía dentro no existía otro juez, ni otro camino posible fuera de aquella casa cerrada.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -618,7 +618,7 @@ lines:
   visual:
     shot: Sirviente mirando por la ventana hacia el camino, la puerta cerrada detrás
 - voice: narrador-qw-a
-  text: 'Pero el mando de verdad no estaba en los recibimientos: estaba dentro, donde nadie miraba.'
+  text: 'El poder verdadero no se medía en los recibimientos: se ejercía en pasillos interiores donde nadie ajeno miraba.'
   pause_after_ms: 800
   music:
     type: suspense-dark
@@ -626,7 +626,7 @@ lines:
   visual:
     shot: Recibimiento con llaves y caballos, y detrás, un pasillo interior donde nadie miraba
 - voice: narrador-qw-a
-  text: 'La casa grande tenía una regla simple: dentro, nadie decía que no a la señora.'
+  text: 'La regla interior era clara: nadie, dentro de casa, le decía que no a la señora.'
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -637,7 +637,7 @@ lines:
   visual:
     shot: Pasillo largo del castillo, sirvientes apartándose, la señora avanza sin mirar
 - voice: narrador-qw-a
-  text: Los que servían dentro eran siervos también, y vivían con el mismo miedo de cada día.
+  text: También servían dentro personas sometidas a la misma ley, y vivían bajo el mismo temor cada jornada.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -648,7 +648,7 @@ lines:
   visual:
     shot: Cocina del castillo de noche, sirvientes trabajando en silencio, miradas bajas
 - voice: narrador-qw-a
-  text: 'Vivían con miedo al castigo: por un plato roto o por una palabra dicha fuera de lugar.'
+  text: Temían un castigo por una pieza rota, por una respuesta torpe, o por cualquier gesto fuera de sitio.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -659,7 +659,7 @@ lines:
   visual:
     shot: Plato roto en el suelo de piedra, un sirviente recogiendo trozos con las manos
 - voice: narrador-qw-a
-  text: Nadie podía pedir ayuda fuera, porque el juez era el mismo señor al que había que temer.
+  text: Tampoco podían buscar amparo en otro lugar, porque el juez temido era el mismo señor de la casa.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -670,7 +670,7 @@ lines:
   visual:
     shot: Silla del señor vacía en el salón de justicia, el estrado mirando al que entra
 - voice: narrador-qw-a
-  text: La casa era un mundo cerrado, con su ley propia, y esa ley no miraba hacia fuera.
+  text: La casa funcionaba como un mundo aparte, con normas propias que rara vez miraban hacia el exterior.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -681,7 +681,7 @@ lines:
   visual:
     shot: Muros altos del castillo desde dentro, el pueblo y el camino quedando fuera
 - voice: narrador-qw-a
-  text: 'Allí la obediencia no se discutía: se obedecía pronto, o el castigo llegaba en seguida.'
+  text: 'Allí obedecer no se discutía: dudar traía castigo, y obedecer deprisa evitaba males.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -692,7 +692,7 @@ lines:
   visual:
     shot: Sirviente inclinando la cabeza ante la señora, la espera de la respuesta
 - voice: narrador-qw-a
-  text: Ella aprendió muy pronto que, en su casa, nadie alzaría la voz contra ella en público.
+  text: Isabel aprendió muy temprano que, en su presencia, ningún criado alzaría la voz para contradecirla públicamente.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -703,7 +703,7 @@ lines:
   visual:
     shot: La señora de pie en un salón, todos los presentes en silencio y con la mirada baja
 - voice: narrador-qw-a
-  text: Nadie le decía que no, ni de noche ni de día, ni con toda la razón.
+  text: Nadie le llevaba la contraria, aunque tuviera toda la razón, ni de día ni de madrugada.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -714,7 +714,7 @@ lines:
   visual:
     shot: Ventana de noche del castillo, una figura de pie mirando el pueblo oscuro
 - voice: narrador-qw-a
-  text: 'Ella no inventó ese sistema: lo encontró ya funcionando, y aprendió pronto cómo usarlo cada día.'
+  text: 'Ella no creó aquel engranaje: lo recibió ya montado, y fue aprendiendo poco a poco cómo hacerlo girar.'
   pause_after_ms: 900
   music:
     type: neutral-bed
@@ -722,7 +722,7 @@ lines:
   visual:
     shot: Engranajes de un molino viejo, girando solos, sin mano que los pare
 - voice: narrador-qw-a
-  text: El mundo le dio el mando antes de que ella pidiera nada, y nadie le enseñó límites.
+  text: El mundo le entregó el mando sin pedirle permiso, y tampoco le enseñó dónde debía detenerse jamás.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -730,7 +730,7 @@ lines:
   visual:
     shot: Llaves colgadas de un cinturón, entregadas de una mano noble a otra
 - voice: narrador-qw-a
-  text: Cuando una sola voz mandaba en toda la casa, ningún freno podía parar una orden dada dentro.
+  text: Cuando toda la casa escucha a una sola voz, ninguna orden interior encuentra un freno que la pare.
   pause_after_ms: 800
   music:
     type: suspense-dark
@@ -738,7 +738,7 @@ lines:
   visual:
     shot: Espejo antiguo de un salón vacío, reflejo del castillo y de la soledad
 - voice: narrador-qw-a
-  text: La guerra del sur seguía viva, y él seguía cabalgando a la frontera cada vez que lo llamaban.
+  text: La guerra del sur continuaba, y su marido cabalgaba hacia la frontera cuando lo llamaban.
   pause_after_ms: 900
   music:
     type: tension
@@ -746,7 +746,7 @@ lines:
   visual:
     shot: Soldado cabalgando hacia el sur al amanecer, fortalezas en la línea del horizonte
 - voice: narrador-qw-a
-  text: Una casa obedece a una sola voz, y esa casa siempre guarda una pregunta sin respuesta dentro.
+  text: Una casa que obedece a una sola voz guarda, en silencio, una pregunta todavía sin formular.
   pause_after_ms: 900
   music:
     type: suspense-dark
@@ -754,7 +754,7 @@ lines:
   visual:
     shot: Salón vacío al anochecer, una sola vela encendida sobre una mesa larga
 - voice: narrador-qw-a
-  text: ¿Qué pasa cuando una persona puede hacer todo lo que quiere, y nadie le dice que pare?
+  text: ¿Qué ocurre cuando una persona hace cuanto quiere, y nadie se atreve a decirle basta?
   pause_after_ms: 2000
   emotion:
     angry: 1.0
@@ -765,7 +765,7 @@ lines:
   visual:
     shot: Retrato oscuro de la señora joven, mirada directa, fondo del castillo
 - voice: narrador-qw-a
-  text: 'El mundo estaba en pie: la casa que mandaba, la niña noble, la guerra del sur viva.'
+  text: 'Ya están las piezas: una niña noble, una casa que manda y la guerra al sur.'
   pause_after_ms: 900
   music:
     type: neutral-bed
@@ -773,7 +773,7 @@ lines:
   visual:
     shot: Mapa de Hungría con el sur en llamas y el norte en calma, paso del tiempo
 - voice: narrador-qw-a
-  text: La guerra del sur terminó, pero antes de terminar se llevó a uno de los suyos.
+  text: La guerra del sur terminó, pero antes arrebató a la familia a uno de los suyos.
   pause_after_ms: 800
   music:
     type: suspense-dark
@@ -781,7 +781,7 @@ lines:
   visual:
     shot: Camino de tierra con un soldado ausente, la casa del fondo, una carta sin abrir
 - voice: narrador-qw-a
-  text: Ferenc Nádasdy murió el cuatro de enero de mil seiscientos cuatro, el soldado de la frontera.
+  text: Ferenc Nádasdy, el soldado que defendía la frontera, murió el cuatro de enero de mil seiscientos cuatro.
   pause_after_ms: 1000
   emotion:
     sad: 1.0
@@ -799,7 +799,7 @@ lines:
     - date: '1604'
       text: muere Ferenc Nádasdy
 - voice: narrador-qw-a
-  text: Quedó viuda muy pronto, con las tierras, con los niños, y con un mando enorme.
+  text: Quedó viuda siendo aún joven, con las tierras, los hijos y un mando enorme.
   pause_after_ms: 800
   emotion:
     sad: 1.0
@@ -810,7 +810,7 @@ lines:
   visual:
     shot: Mujer viuda de pie ante la puerta principal del castillo, las tierras detrás
 - voice: narrador-qw-a
-  text: Sostener esa casa era un trabajo entero, y no dejaba tiempo para mirar alrededor.
+  text: Mantener en pie aquella casa exigía un trabajo completo, y apenas dejaba horas para mirar hacia otra parte.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -818,7 +818,7 @@ lines:
   visual:
     shot: Mujer en medio de papeles y gente esperando, el oficio de la casa sin pausa
 - voice: narrador-qw-a
-  text: Nadie le enseñó a mandar en esa casa, y todo el poder cayó sobre sus manos.
+  text: Nadie la había preparado para ejercer ese mando, y de pronto todo el poder recayó en sus manos.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -826,7 +826,7 @@ lines:
   visual:
     shot: Manos de mujer recibiendo las llaves y los papeles de la casa, sin preparación
 - voice: narrador-qw-a
-  text: Su hijo mayor era un niño, y la ley no dejaba que ella mandara por él.
+  text: Su hijo mayor era todavía menor, y la ley impedía que ella lo tutelara.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -834,7 +834,7 @@ lines:
   visual:
     shot: Niño con un tutor en un patio, la madre lejos en la ventana
 - voice: narrador-qw-a
-  text: Un tutor educó al heredero, pero los papeles de la casa siguieron saliendo de sus manos.
+  text: Un tutor educaba al heredero, pero los papeles seguían saliendo de manos de Isabel.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -842,7 +842,7 @@ lines:
   visual:
     shot: Mujer firmando documentos con un sello, el tutor con el niño al fondo
 - voice: narrador-qw-a
-  text: 'Ella manejaba los negocios de la familia: no había otra persona que supiera llevarlos bien.'
+  text: Ella llevaba las cuentas y los negocios familiares, porque nadie más en la casa sabía hacerlo con solvencia.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -850,7 +850,7 @@ lines:
   visual:
     shot: Mujer contando monedas y revisando un libro de cuentas en una mesa larga
 - voice: narrador-qw-a
-  text: Su mando llegaba a varios castillos y pueblos, y allí la gente obedecía sin otra salida.
+  text: Su autoridad alcanzaba varios castillos y pueblos enteros, donde la gente obedecía sin conocer otra autoridad cercana.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -858,7 +858,7 @@ lines:
   visual:
     shot: Mapa de las propiedades con varios castillos y pueblos, la casa matriz en el centro
 - voice: narrador-qw-a
-  text: Esa gente conocía solo la colina, el camino y el castillo, y apenas salía de ese mundo.
+  text: Esa gente vivía entre colina, camino y castillo, y apenas salía de aquel horizonte.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -866,7 +866,7 @@ lines:
   visual:
     shot: Gente de la casa mirando el cielo sobre la colina, el camino como único afuera
 - voice: narrador-qw-a
-  text: Dentro mandaba ella sola, y fuera el rey y su palatino tenían la última palabra.
+  text: En el interior mandaba Isabel sin discusión; fuera, el rey y su palatino conservaban la palabra decisiva.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -877,7 +877,7 @@ lines:
   visual:
     shot: 'Contraste: el interior del castillo y, a lo lejos, la corte del rey'
 - voice: narrador-qw-a
-  text: Ante la corte seguía siendo la viuda del defensor de la frontera, y ese nombre pesaba.
+  text: Ante la corte continuaba siendo la viuda del defensor de la frontera, y ese título todavía pesaba.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -885,7 +885,7 @@ lines:
   visual:
     shot: Salón de la corte, la viuda recibiendo con la gravedad de su nombre
 - voice: narrador-qw-a
-  text: Con los años vinieron pleitos por todas partes, y su vida se hizo más solitaria.
+  text: Llegaron pleitos por todas partes con los años, y su vida se volvió más solitaria.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -893,7 +893,7 @@ lines:
   visual:
     shot: Mujer sola en un salón grande, mapas de pleitos por las tierras en la mesa
 - voice: narrador-qw-a
-  text: Tuvo que defender sus tierras y sus rentas de vecinos poderosos, pleito tras pleito, año tras año.
+  text: Defendió tierras y rentas contra vecinos poderosos, pleito tras pleito y año tras año.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -901,7 +901,7 @@ lines:
   visual:
     shot: Escritura de pleito sobre una mesa, dos linajes enfrentados por un límite
 - voice: narrador-qw-a
-  text: Su castillo quedaba apartado, entre colinas y caminos, lejos del ruido de la corte.
+  text: El castillo quedaba apartado entre colinas, con caminos pobres y muy lejos del movimiento habitual de la corte.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -909,7 +909,7 @@ lines:
   visual:
     shot: Castillo entre colinas y caminos malos, lejos de una ciudad lejana
 - voice: narrador-qw-a
-  text: El hombre del rey con más peso sobre los nobles era György Thurzó, el palatino de Hungría.
+  text: 'Sobre los nobles pesaba entonces, por encargo real, György Thurzó: el palatino de Hungría.'
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -924,7 +924,7 @@ lines:
     - date: '1604'
       text: György Thurzó, palatino
 - voice: narrador-qw-a
-  text: 'Cuando murió su marido, Thurzó recibió un encargo claro: cuidar de la viuda y de los hijos.'
+  text: 'Al morir su esposo, Thurzó asumió un encargo preciso: velar por la viuda y por los hijos pequeños.'
   pause_after_ms: 800
   music:
     type: suspense-dark
@@ -932,7 +932,7 @@ lines:
   visual:
     shot: Escritura con sello lacrado, una mano noble entregándola a otra
 - voice: narrador-qw-a
-  text: Ese encargo le daba derecho a entrar, y le daba también un ojo fijo sobre ella.
+  text: Ese encargo le abría las puertas de la casa, y le concedía además una vigilancia constante sobre ella.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -943,7 +943,7 @@ lines:
   visual:
     shot: Ventana del castillo desde fuera, la figura de un vigilante entre las sombras
 - voice: narrador-qw-a
-  text: 'Thurzó cumplía su cargo en la corte, y la viuda el suyo en casa: mandar y aguantar.'
+  text: Thurzó ejercía su cargo en la corte; Isabel ejercía el suyo en casa, mandando y soportando las consecuencias.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -951,7 +951,7 @@ lines:
   visual:
     shot: 'Partitura de dos casas: Thurzó en la corte, la viuda en el castillo, cada una en su lado'
 - voice: narrador-qw-a
-  text: La Guerra Larga con el otomano terminó en mil seiscientos seis, y la frontera quedó en calma.
+  text: La guerra contra el otomano terminó en mil seiscientos seis, y la frontera entró en calma.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -966,7 +966,7 @@ lines:
     - date: '1606'
       text: fin de la guerra larga
 - voice: narrador-qw-a
-  text: Los soldados volvieron a sus pueblos con la paz, y las fortalezas quedaron casi vacías.
+  text: Muchos soldados regresaron a sus aldeas, y las fortalezas del sur quedaron casi vacías durante la paz.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -974,7 +974,7 @@ lines:
   visual:
     shot: Soldados volviendo a sus aldeas, la fortaleza vacía al fondo, viento en la frontera
 - voice: narrador-qw-a
-  text: Sin guerra que los ocupara, los nobles miraban cada vez más hacia la corte y el rey.
+  text: Sin guerra que los ocupara, los nobles miraban cada vez más hacia la corte.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -982,7 +982,7 @@ lines:
   visual:
     shot: Nobles en un camino mirando hacia una ciudad amurallada, la corte al fondo
 - voice: narrador-qw-a
-  text: 'Era señora dentro de su casa y vasalla del rey fuera: las dos cargas pesaban sobre ella.'
+  text: Dentro de casa era señora absoluta; fuera respondía ante la corona, y ambas obligaciones pesaban sobre sus hombros.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -990,7 +990,7 @@ lines:
   visual:
     shot: Mujer con anillo señorial en una mano, y un estandarte real en la otra
 - voice: narrador-qw-a
-  text: El rey quería orden, y para guardar ese orden entre los nobles estaba el palatino.
+  text: El rey necesitaba orden entre los nobles, y para imponer ese orden contaba con la autoridad del palatino.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -998,7 +998,7 @@ lines:
   visual:
     shot: Sello real sobre un edicto, la mano del palatino que lo hace llegar
 - voice: narrador-qw-a
-  text: 'La muerte del marido no cambió la regla de la casa: la regla seguía siendo solo suya.'
+  text: 'La muerte de Ferenc no alteró las costumbres de la casa: la autoridad interior continuó concentrada en Isabel.'
   pause_after_ms: 900
   music:
     type: suspense-dark
@@ -1006,7 +1006,7 @@ lines:
   visual:
     shot: Patio interior del castillo, la misma vida de siempre, otra la señora al mando
 - voice: narrador-qw-a
-  text: Los siervos seguían atados a la tierra, y ahora una sola mujer decidía por toda la casa.
+  text: Los siervos seguían ligados a la tierra, y una sola señora decidía en la casa.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1017,7 +1017,7 @@ lines:
   visual:
     shot: Sirvientes en el patio esperando la orden de una sola señora
 - voice: narrador-qw-a
-  text: 'El trabajo no paraba nunca: cocinas, campos, hilos, camas, la misma lista de tareas cada día.'
+  text: 'El trabajo continuaba sin pausa: cocinas encendidas, campos labrados, hilos y camas, la misma tarea en cada jornada.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1028,7 +1028,7 @@ lines:
   visual:
     shot: Cocina y campos en movimiento, sirvientes en la misma labor de siempre
 - voice: narrador-qw-a
-  text: Después los testigos contaron que muchas muchachas llegaron por ofertas de trabajo.
+  text: Tiempo después, los testimonios explicaron que muchas muchachas llegaron hasta allí atraídas por promesas de trabajo.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1039,7 +1039,7 @@ lines:
   visual:
     shot: Muchachas de pueblo con fardos entrando por la puerta de servicio
 - voice: narrador-qw-a
-  text: Otras venían de familias nobles pobres, enviadas por sus padres a aprender el modo de los grandes.
+  text: Otras procedían de familias nobles pobres, enviadas por sus padres a aprender aquel trato.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1050,7 +1050,7 @@ lines:
   visual:
     shot: Jóvenes de familias nobles pobres llegando en un carruaje sencillo
 - voice: narrador-qw-a
-  text: 'Algunas familias empezaron a esconder a sus hijas: el nombre de esa casa ya daba miedo.'
+  text: Algunas familias comenzaron a ocultar a sus hijas, porque el nombre de aquella casa ya producía temor.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1061,7 +1061,7 @@ lines:
   visual:
     shot: Familia campesina escondiendo a una hija tras una cortina, camino al castillo al fondo
 - voice: narrador-qw-a
-  text: 'Un testigo de la casa dijo después: no conocía el nombre de todas las muchachas.'
+  text: 'Un criado de la casa lo declaró después: desconocía el nombre de muchas muchachas.'
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1072,7 +1072,7 @@ lines:
   visual:
     shot: Testigo con la mirada en el suelo, negando con la cabeza al recordar
 - voice: narrador-qw-a
-  text: Otros testigos vieron después, en otros pueblos, a una muchacha a la que estaban curando las manos.
+  text: En otros pueblos, testigos posteriores vieron a una muchacha a la que ya estaban curándole las manos.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1083,7 +1083,7 @@ lines:
   visual:
     shot: Manos vendadas siendo tratadas por una mujer, sin mostrar la herida ni el acto
 - voice: narrador-qw-a
-  text: 'El castigo no hacía falta anunciarlo en voz alta: en la cocina todos sabían cuándo podía llegar.'
+  text: 'Nadie necesitaba anunciar el castigo en la cocina: todos sabían de sobra cuándo podía caer sobre cualquiera.'
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1094,7 +1094,7 @@ lines:
   visual:
     shot: Cocina en silencio, sirvientes trabajando con la mirada baja, el miedo aprendido
 - voice: narrador-qw-a
-  text: 'Ninguna de esas voces salía de la casa: fuera no había nadie que recogiera esas palabras.'
+  text: 'Esas voces nunca cruzaban los muros: fuera del castillo no había quien escuchara aquellas palabras.'
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1105,7 +1105,7 @@ lines:
   visual:
     shot: Voz que grita tras una puerta cerrada, el camino de afuera vacío
 - voice: narrador-qw-a
-  text: La casa seguía igual cada día, con su regla de siempre, lejos de todo ojo que la parara.
+  text: La rutina interior seguía su curso de siempre, lejos de cualquier mirada capaz de detenerla desde el exterior.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1116,7 +1116,7 @@ lines:
   visual:
     shot: Engranajes del molino otra vez, girando, sin mano que los pare
 - voice: narrador-qw-a
-  text: Esas muchachas sin nombre en los papeles tuvieron madre y trabajo, y un nombre en su pueblo.
+  text: Bajo esos nombres ausentes hubo madres, oficios, pueblos y una identidad que los papeles no registraron.
   pause_after_ms: 1000
   emotion:
     sad: 1.0
@@ -1127,7 +1127,7 @@ lines:
   visual:
     shot: Retratos de muchachas de pueblo con su nombre bordado en una tela sencilla
 - voice: narrador-qw-a
-  text: Merecen que alguien diga sus nombres como personas, y no como una cifra en un papel frío.
+  text: Esas muchachas merecen ser nombradas como personas con historia propia, y no como una simple cifra fría.
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -1138,7 +1138,7 @@ lines:
   visual:
     shot: Manos escribiendo un nombre completo en un libro, con respeto, sin prisa
 - voice: narrador-qw-a
-  text: 'Eso es todo lo que su memoria pide hoy: un nombre claro, y una persona.'
+  text: En el expediente casi todas quedaron sin nombre completo, y esa ausencia forma parte del registro disponible.
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -1149,7 +1149,7 @@ lines:
   visual:
     shot: Una vela encendida sobre una tumba sin nombre, la memoria con cuidado
 - voice: narrador-qw-a
-  text: Mientras tanto, ella seguía escribiendo cartas, con la letra firme de quien manda.
+  text: 'Mientras tanto, Isabel seguía escribiendo: cartas firmes, con la seguridad de quien acostumbraba a dar órdenes.'
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -1157,7 +1157,7 @@ lines:
   visual:
     shot: Mano escribiendo una carta con letra clara, el sello al lado
 - voice: narrador-qw-a
-  text: Esas cartas se conservan hoy, ya traducidas, y muestran a una señora que administraba y decidía.
+  text: 'Esas misivas sobrevivieron en los archivos y hoy se leen traducidas: muestran a una administradora que decidía.'
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -1165,7 +1165,7 @@ lines:
   visual:
     shot: Cartas traducidas abiertas sobre una mesa, la voz intacta en el papel
 - voice: narrador-qw-a
-  text: En el papel ella era la dueña, y nadie le decía que no a una orden.
+  text: Sobre el papel, Isabel mandaba sin oposición, y ninguna orden suya recibía allí una negativa.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1176,7 +1176,7 @@ lines:
   visual:
     shot: Hoja de papel con su firma al final, el poder quieto en la tinta
 - voice: narrador-qw-a
-  text: 'Pero el papel manda poco en el mundo real: el mundo seguía moviéndose alrededor de su casa.'
+  text: 'Pero el papel tiene alcance limitado: el mundo exterior seguía avanzando alrededor de su casa sin detenerse.'
   pause_after_ms: 900
   music:
     type: neutral-bed
@@ -1184,7 +1184,7 @@ lines:
   visual:
     shot: Carta sobre la mesa, por la ventana el mundo que se mueve, la corte al fondo
 - voice: narrador-qw-a
-  text: La casa seguía funcionando como siempre, tras muros que el mundo miraba desde lejos.
+  text: Desde fuera, el castillo parecía tranquilo, aunque dentro continuaban rigiendo las mismas costumbres de siempre.
   pause_after_ms: 800
   music:
     type: suspense-dark
@@ -1192,7 +1192,7 @@ lines:
   visual:
     shot: Castillo desde lejos, la máquina de dentro invisible, el mundo mirando
 - voice: narrador-qw-a
-  text: Pero el mundo ya tenía un palatino con hombres y papeles, y con paciencia para esperar.
+  text: Sin embargo, ya existía un palatino con hombres, documentos y paciencia suficiente para esperar su momento.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1203,7 +1203,7 @@ lines:
   visual:
     shot: Thurzó con sus hombres y papeles, la paciencia de quien puede esperar
 - voice: narrador-qw-a
-  text: Un hombre con ese cargo, y con un rey encima, podía empezar a hacer preguntas.
+  text: Un cargo así, sometido además al rey, permitía a Thurzó empezar a formular preguntas sobre la casa.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1214,7 +1214,7 @@ lines:
   visual:
     shot: Palatino escribiendo una carta de pregunta, el sello del rey al lado
 - voice: narrador-qw-a
-  text: 'Las preguntas hechas a un palatino dejan de ser solo preguntas: se escriben, se firman, y viajan.'
+  text: 'Una pregunta de un palatino deja de ser conversación: se redacta, se firma y viaja.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1225,7 +1225,7 @@ lines:
   visual:
     shot: Papeles con preguntas escritas, ordenados, listos para viajar
 - voice: narrador-qw-a
-  text: Esos papeles, una vez firmados por el palatino, viajaban directos hasta la casa señalada en el pueblo.
+  text: Aquellos documentos, una vez firmados y sellados, partían hacia la casa señalada sin esperar respuesta previa.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1236,7 +1236,7 @@ lines:
   visual:
     shot: Mensajero con una carta sellada cabalgando hacia el castillo de la colina
 - voice: narrador-qw-a
-  text: Thurzó seguía siendo el guardián de la familia, y su cargo, por ahora, no decía otra cosa.
+  text: De momento, Thurzó continuaba siendo únicamente el protector encargado por el difunto esposo, y nada más que eso.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1247,7 +1247,7 @@ lines:
   visual:
     shot: Thurzó con la escritura del encargo, el cargo siendo solo eso, por ahora
 - voice: narrador-qw-a
-  text: Y la casa no daba cuentas dentro, y tampoco las daba fuera a ningún juez.
+  text: La casa no rendía cuentas ni dentro ni fuera, ante juez alguno del exterior.
   pause_after_ms: 900
   music:
     type: suspense-dark
@@ -1255,7 +1255,7 @@ lines:
   visual:
     shot: Casa del castillo desde fuera, ninguna ventana que devuelva la cuenta
 - voice: narrador-qw-a
-  text: ¿Y si llega el día en que ese guardián empuja la puerta, entra, y mira dentro?
+  text: ¿Qué ocurriría si ese protector entrara un día, cruzara el patio y mirara dentro?
   pause_after_ms: 2000
   emotion:
     angry: 1.0
@@ -1266,7 +1266,7 @@ lines:
   visual:
     shot: Mano sobre la puerta grande del castillo, a punto de empujar, al anochecer
 - voice: narrador-qw-a
-  text: La casa, la viuda, el guardián y su cargo ya están puestos, y ahora entran los papeles.
+  text: Con la casa, la viuda y el protector ya presentados, ahora comienzan a entrar los documentos del caso.
   pause_after_ms: 900
   music:
     type: neutral-bed
@@ -1274,7 +1274,7 @@ lines:
   visual:
     shot: Mesa de gobierno con sellos y papeles, un mensajero de pie ante ellos
 - voice: narrador-qw-a
-  text: 'La orden llegó del rey en mil seiscientos diez, en primavera: había que investigar la casa, y Thurzó obedeció.'
+  text: En primavera de mil seiscientos diez, el rey Matías ordenó investigar el castillo, y Thurzó obedeció.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1292,7 +1292,7 @@ lines:
     - date: '1610'
       text: 'primavera: orden de investigar'
 - voice: narrador-qw-a
-  text: 'Thurzó no fue de pueblo en pueblo: envió a dos notarios a tomar declaraciones en su nombre.'
+  text: 'Thurzó no recorrió las aldeas: mandó a Mozes Czirdky y a Andras Keresztury a recoger declaraciones.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1310,7 +1310,7 @@ lines:
     - date: '1610'
       text: notarios pueblo por pueblo
 - voice: narrador-qw-a
-  text: Los notarios iban de aldea en aldea con la hoja abierta, y la tinta lista para escribir.
+  text: Los notarios iban de pueblo en pueblo, con la hoja abierta y la tinta lista.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1321,7 +1321,7 @@ lines:
   visual:
     shot: Notario calentando la tinta junto a un brasero, la hoja ya abierta
 - voice: narrador-qw-a
-  text: Cada palabra quedaba escrita, y el notario la pasaba en limpio sin añadir su juicio.
+  text: Anotaban fielmente las palabras recibidas y las pasaban a limpio después, sin agregar opiniones propias al texto.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1332,7 +1332,7 @@ lines:
   visual:
     shot: Notario copiando en limpio una declaración, la letra clara sobre el borrador
 - voice: narrador-qw-a
-  text: 'Las declaraciones entraron en gran número: cincuenta y dos en octubre, y más de trescientas después.'
+  text: 'Las declaraciones entraron por decenas: cincuenta y dos en octubre, y más de trescientas después.'
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1350,7 +1350,7 @@ lines:
     - date: '1611'
       text: más de trescientas declaraciones
 - voice: narrador-qw-a
-  text: 'Pero la mayoría no había visto nada: repetía lo que oía de boca en boca.'
+  text: 'La mayoría de quienes hablaron no habían presenciado los hechos: repetían relatos recibidos de una boca a otra.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1361,7 +1361,7 @@ lines:
   visual:
     shot: Vecinos hablando en un portal, repitiendo palabra en palabra lo que les llega
 - voice: narrador-qw-a
-  text: 'Y aquí está el hueco: antes de ese año no consta ni una queja presentada.'
+  text: 'Frente a esa avalancha falta un dato anterior: hasta entonces no constaba ninguna denuncia presentada ante autoridad alguna.'
   pause_after_ms: 1000
   emotion:
     angry: 1.0
@@ -1379,7 +1379,7 @@ lines:
     - date: '1610'
       text: sin queja previa ante la autoridad
 - voice: narrador-qw-a
-  text: 'Los rumores ya no bastaban para el palatino: hacía falta entrar en la casa y mirar dentro.'
+  text: 'Para el palatino el rumor ya no bastaba: había que entrar y mirar dentro.'
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1390,7 +1390,7 @@ lines:
   visual:
     shot: Thurzó mirando el castillo de la colina, la decisión tomada, los hombres ya armados
 - voice: narrador-qw-a
-  text: El veintinueve de diciembre de mil seiscientos diez, Thurzó entró en el castillo con hombres armados.
+  text: El veintinueve de diciembre de mil seiscientos diez, Thurzó cruzó la puerta de Csejte acompañado por hombres armados.
   pause_after_ms: 1000
   emotion:
     angry: 1.0
@@ -1408,7 +1408,7 @@ lines:
     - date: 29/12/1610
       text: Thurzó entra en el castillo
 - voice: narrador-qw-a
-  text: 'No entró a escondidas: entró de día, con testigos, para que cada paso quedara escrito.'
+  text: La entrada se hizo de día y con testigos presentes, para que cada actuación quedara asentada por escrito.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1419,7 +1419,7 @@ lines:
   visual:
     shot: Escribano anotando la entrada con testigos presentes, la puerta abierta de par en par
 - voice: narrador-qw-a
-  text: Allí halló a una joven que seguía viva, y que pudo hablar después de la entrada.
+  text: Encontraron allí a una joven que aún vivía, y pudo hablar tras la entrada.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1430,7 +1430,7 @@ lines:
   visual:
     shot: Joven sentada, viva, siendo atendida; se muestra el después, no el hecho
 - voice: narrador-qw-a
-  text: Dejaron a la condesa arrestada en su castillo, esperando una decisión que tardó.
+  text: Dejaron detenida a Isabel en su castillo, esperando una decisión lenta.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1441,7 +1441,7 @@ lines:
   visual:
     shot: Ventana del castillo cerrada desde dentro, la señora mirando el patio
 - voice: narrador-qw-a
-  text: La casa empezó a rendir cuentas, ante el palatino y ante el rey.
+  text: Desde entonces, la casa respondió ante palatino y rey por lo ocurrido dentro.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1452,7 +1452,7 @@ lines:
   visual:
     shot: Papeles de la casa siendo revisados por hombres del palatino
 - voice: narrador-qw-a
-  text: 'Con la entrada hecha en el castillo, el caso siguió adelante: los papeles continuaron su camino.'
+  text: 'El caso no se detuvo tras la entrada: mensajeros y papeles siguieron viajando.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1463,7 +1463,7 @@ lines:
   visual:
     shot: Papeles y mensajeros en ruta, el caso siguiendo su camino hacia los pueblos
 - voice: narrador-qw-a
-  text: De la casa salieron cuatro personas a juicio, y sus nombres quedaron en el acta.
+  text: Apartaron a cuatro sirvientes de la casa para juzgarlos, y el acta conservó sus nombres.
   pause_after_ms: 900
   music:
     type: suspense-dark
@@ -1478,7 +1478,7 @@ lines:
     - date: '1611'
       text: cuatro criados llevados a juicio
 - voice: narrador-qw-a
-  text: Eran cuatro personas del servicio del castillo, las que obedecían cada día dentro de esos muros.
+  text: Eran Ilona Jó, Dorottya Szentes, János Újváry y Katarina Benická, gente del servicio diario.
   pause_after_ms: 800
   music:
     type: suspense-dark
@@ -1486,7 +1486,7 @@ lines:
   visual:
     shot: Servidores del castillo en su labor diaria, cocinas y pasillos, rostros conocibles
 - voice: narrador-qw-a
-  text: Los interrogaron bajo tortura, porque en aquel siglo ese era el modo habitual de sacar una confesión.
+  text: Bajo tortura fueron interrogados los cuatro, siguiendo una práctica judicial frecuente en aquel siglo para forzar confesiones.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1497,7 +1497,7 @@ lines:
   visual:
     shot: Pasillo de piedra hacia una celda; se muestra la puerta, no el interior ni el método
 - voice: narrador-qw-a
-  text: 'Y de la tortura muchas veces no quedaba papel: lo que quedaba era solo la confesión.'
+  text: 'La tortura rara vez quedaba anotada en los libros: en el archivo solía permanecer solamente la confesión obtenida.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1508,7 +1508,7 @@ lines:
   visual:
     shot: Un acta abierta con la confesión escrita, y un margen en blanco donde no se anotó la tortura
 - voice: narrador-qw-a
-  text: 'Esas confesiones dejaron cifras escritas en el papel: desde treinta y seis muertes hasta cincuenta y una.'
+  text: 'Aquellas confesiones contenían conteos precisos de muertes: desde treinta y seis hasta cincuenta y una, según cada declaración.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1526,7 +1526,7 @@ lines:
     - date: '1611'
       text: confesiones de 36 a 51 muertes
 - voice: narrador-qw-a
-  text: 'Y esas cifras no cuadraban entre sí: cada confesión daba un número distinto en la sala.'
+  text: 'Las cantidades no coincidían entre declarante y declarante: cada uno entregó una cifra distinta durante los interrogatorios.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1537,7 +1537,7 @@ lines:
   visual:
     shot: Varias hojas de confesión, cada una con un número distinto escrito encima
 - voice: narrador-qw-a
-  text: 'Esto hay que oírlo con cuidado: una confesión sacada bajo tortura no prueba ninguna muerte.'
+  text: 'Conviene escuchar este punto con atención: confesar bajo presión no demuestra por sí solo ninguna muerte concreta.'
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1548,7 +1548,7 @@ lines:
   visual:
     shot: Manos escribiendo en un acta, la palabra confesión subrayada con cuidado
 - voice: narrador-qw-a
-  text: Eran números sacados bajo presión, y el caso tuvo que cargar con ellos durante un tiempo.
+  text: Esas cifras nacieron bajo coacción, y el proceso tuvo que arrastrarlas después como si fueran hechos establecidos.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1559,7 +1559,7 @@ lines:
   visual:
     shot: Acta cerrada con una correa, los números quedando dentro, sin resolver
 - voice: narrador-qw-a
-  text: El caso pasó a Bytča, donde estaba la corte del palatino y los jueces.
+  text: El expediente viajó después hasta Bytča, donde residía la corte del palatino y donde actuaban los jueces encargados.
   pause_after_ms: 900
   music:
     type: suspense-dark
@@ -1574,7 +1574,7 @@ lines:
     - date: '1611'
       text: el juicio se traslada a Bytča
 - voice: narrador-qw-a
-  text: El dos y el siete de enero de mil seiscientos once, los criados fueron juzgados allí en Bytča.
+  text: El dos y el siete de enero de mil seiscientos once, en Bytča juzgaron a los criados.
   pause_after_ms: 800
   emotion:
     sad: 1.0
@@ -1594,7 +1594,7 @@ lines:
     - date: 07/01/1611
       text: sentencia
 - voice: narrador-qw-a
-  text: Los jueces cargaron ochenta muertes, y esa cifra quedó en un acta sellada.
+  text: El tribunal consignó ochenta muertes en la acusación, y dejó esa cifra asentada en un acta debidamente sellada.
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -1612,7 +1612,7 @@ lines:
     - date: '1611'
       text: ochenta muertes cargadas por el tribunal
 - voice: narrador-qw-a
-  text: Tres de los cuatro fueron ejecutados, y Katarina Benická quedó encerrada de por vida después del juicio.
+  text: Tres de los acusados fueron ejecutados tras la sentencia, y Katarina Benická permaneció encerrada de por vida.
   pause_after_ms: 1000
   emotion:
     sad: 1.0
@@ -1623,7 +1623,7 @@ lines:
   visual:
     shot: Dos puertas que se cierran, una al patio y otra a los presos; el después, no el hecho
 - voice: narrador-qw-a
-  text: 'Pero falta la parte principal: la gran acusada nunca compareció ante ese tribunal de Bytča.'
+  text: La acusada principal, en cambio, nunca se presentó ante los jueces de Bytča para responder por los cargos.
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -1634,7 +1634,7 @@ lines:
   visual:
     shot: Sala del juicio con la banca de la acusada vacía, el acta sin su nombre
 - voice: narrador-qw-a
-  text: 'La sentencia se pronunció sin que ella estuviera presente: la acusada no estuvo allí.'
+  text: 'Dictaron sentencia sin Isabel presente: juzgaron a los criados en su ausencia.'
   pause_after_ms: 800
   emotion:
     sad: 1.0
@@ -1645,7 +1645,7 @@ lines:
   visual:
     shot: Juez hablando a una sala vacía de la acusada, el acta cerrándose
 - voice: narrador-qw-a
-  text: 'Y las muchachas no tienen nombre en el acta: casi nadie anotó sus nombres en aquellos días.'
+  text: En el acta del juicio, las muchachas carecen casi todas de nombre propio.
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -1656,7 +1656,7 @@ lines:
   visual:
     shot: Acta del juicio con los nombres de los acusados; las muchachas quedan sin nombre
 - voice: narrador-qw-a
-  text: 'Queda una pregunta que el papel no cierra: por qué Thurzó actuó como actuó en el caso.'
+  text: 'Queda una pregunta abierta: qué impulsó a Thurzó a actuar así en este caso.'
   pause_after_ms: 900
   music:
     type: suspense-dark
@@ -1664,7 +1664,7 @@ lines:
   visual:
     shot: Thurzó de espaldas ante el mapa del caso, su motivación sin escribir
 - voice: narrador-qw-a
-  text: 'Unos investigadores hablan de intereses ocultos detrás del caso: dinero, tierras, y poder en la corte.'
+  text: Algunos investigadores sospechan intereses de dinero, tierras y posición cortesana ocultos detrás de la actuación del palatino.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1675,7 +1675,7 @@ lines:
   visual:
     shot: Escrituras de tierras y de dinero, papeles de interés detrás del caso
 - voice: narrador-qw-a
-  text: Otros responden que el procedimiento fue el normal de su tiempo, y que no hace falta otro motivo.
+  text: Otros sostienen que siguió el procedimiento habitual de su época, sin otro móvil.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1686,7 +1686,7 @@ lines:
   visual:
     shot: Documentos de procedimiento judicial normal de la época, sin nada raro
 - voice: narrador-qw-a
-  text: 'Esa discusión sigue abierta: se nombra muchas veces, pero nadie la puede cerrar.'
+  text: 'La controversia continúa abierta entre ambas lecturas: se discute mucho, pero ningún documento la resuelve por completo.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1697,7 +1697,7 @@ lines:
   visual:
     shot: Dos montones de papeles enfrentados, ninguno cerrando la discusión
 - voice: narrador-qw-a
-  text: 'Nadie lo prueba del todo hoy: ni quienes acusan al palatino, ni quienes defienden su actuación.'
+  text: Nadie lo demuestra hoy por completo, ni acusando ni defendiendo al palatino.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1708,7 +1708,7 @@ lines:
   visual:
     shot: Dos montones de papeles, ninguno cerrando la pregunta de los intereses
 - voice: narrador-qw-a
-  text: 'Y ahora viene lo decisivo: hay que mirar de dónde salieron los números más grandes.'
+  text: 'Queda un examen aparte: el origen de las cifras más altas posteriores.'
   pause_after_ms: 900
   music:
     type: suspense-dark
@@ -1716,7 +1716,7 @@ lines:
   visual:
     shot: Números escritos en un papel, una mano señalando el mayor de ellos
 - voice: narrador-qw-a
-  text: El número más grande no salió de las confesiones, ni del acta del tribunal de Bytča.
+  text: La mayor cifra no salió de las confesiones, ni del acta de Bytča.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1727,7 +1727,7 @@ lines:
   visual:
     shot: Tres papeles con números, uno aparte, sin acta ni confesión detrás
 - voice: narrador-qw-a
-  text: Salió de una muchacha de servicio, Susana, que declaró esas palabras ante los notarios del caso.
+  text: Apareció en la declaración de Susana, sirvienta de la casa, ante los notarios.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1738,7 +1738,7 @@ lines:
   visual:
     shot: Joven de servicio en el banco de las declaraciones, esperando su turno
 - voice: narrador-qw-a
-  text: Y era una muchacha todavía casi una niña, y eso también pesa mucho sobre su declaración.
+  text: Susana era todavía casi una niña cuando declaró, y su juventud obliga a valorar su testimonio con cautela.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1749,7 +1749,7 @@ lines:
   visual:
     shot: Muchacha muy joven en el banco de declaraciones, la mirada al suelo, casi una niña
 - voice: narrador-qw-a
-  text: Ella dijo que la señora llevaba un registro, con seiscientas cincuenta víctimas escritas una a una.
+  text: Dijo que Isabel guardaba un registro, con seiscientas cincuenta víctimas anotadas.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1767,7 +1767,7 @@ lines:
     - date: '1611'
       text: seiscientas cincuenta, de segunda mano
 - voice: narrador-qw-a
-  text: 'Pero hay que mirar de dónde venía esa cifra: Susana nunca vio ningún registro con sus ojos.'
+  text: 'Al revisar el origen, aparece una limitación importante: Susana aseguró no haber visto personalmente ese supuesto libro.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1778,7 +1778,7 @@ lines:
   visual:
     shot: Hoja de declaraciones con la cifra, pero ningún libro visible junto a ella
 - voice: narrador-qw-a
-  text: Repetía lo que decía haber visto Jakab Szilvásy, un funcionario de la casa de la condesa.
+  text: Aquello procedía de Jakab Szilvásy, funcionario de la casa, que afirmaba haberlo visto.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1789,7 +1789,7 @@ lines:
   visual:
     shot: Sombra de un funcionario hablando, la voz llegando a otra boca
 - voice: narrador-qw-a
-  text: 'Y ahí se corta la cadena: a Szilvásy nunca lo llamaron a declarar, y nunca confirmó nada.'
+  text: 'Ahí se rompe la cadena: jamás citaron a Szilvásy, y nunca confirmó nada.'
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1800,7 +1800,7 @@ lines:
   visual:
     shot: Banco de declaraciones vacío, la silla del funcionario que nunca llegó
 - voice: narrador-qw-a
-  text: 'El registro nunca estuvo sobre la mesa: nadie lo presentó, nadie lo abrió, nadie contó hojas.'
+  text: El registro nunca estuvo ante los jueces, ni se abrió un libro semejante.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1818,7 +1818,7 @@ lines:
     - date: '1611'
       text: el registro nunca fue producido
 - voice: narrador-qw-a
-  text: 'Dicho sin rodeos: el registro de las seiscientas cincuenta no está en el expediente.'
+  text: 'Para decirlo claramente: el registro de seiscientas cincuenta víctimas no forma parte del expediente conservado.'
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1829,7 +1829,7 @@ lines:
   visual:
     shot: Expediente abierto, la página del registro en blanco, el hueco a la vista
 - voice: narrador-qw-a
-  text: 'Es un dato sin objeto detrás: no hay registro, no hay acta, ni testigo que lo sostenga.'
+  text: 'Es una cifra sin respaldo: falta el libro, falta el acta, falta el testigo.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1840,7 +1840,7 @@ lines:
   visual:
     shot: Número brillante sobre el papel, sosteniéndose solo, sin nada que lo apoye
 - voice: narrador-qw-a
-  text: 'Lo mismo pasa con el baño de sangre: es lo más terrible de la leyenda posterior.'
+  text: Algo parecido ocurre con el baño de sangre, la imagen más famosa y terrible de la leyenda posterior.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1851,7 +1851,7 @@ lines:
   visual:
     shot: Bañera antigua de cobre en una cámara oscura, vapor; imagen de leyenda, no de hecho
 - voice: narrador-qw-a
-  text: Ese baño no aparece en ningún papel de mil seiscientos diez, ni de mil seiscientos once.
+  text: No figura en ningún documento de mil seiscientos diez, ni de mil seiscientos once.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1862,7 +1862,7 @@ lines:
   visual:
     shot: Papeles de 1610 y 1611 revisados hoja por hoja, ninguna mención del baño
 - voice: narrador-qw-a
-  text: Ni una sola declaración de aquella época habla de baños de sangre, en ningún lugar.
+  text: Entre todas las declaraciones de aquellos años, ninguna habla de baños de sangre ni una sola vez.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1873,7 +1873,7 @@ lines:
   visual:
     shot: Montón de declaraciones de la época, ninguna con esa palabra
 - voice: narrador-qw-a
-  text: La primera impresión fue en mil setecientos veintinueve, más de un siglo después.
+  text: Se imprimió por primera vez en mil setecientos veintinueve, más de un siglo después.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -1891,7 +1891,7 @@ lines:
     - date: '1729'
       text: primera impresión del baño de sangre
 - voice: narrador-qw-a
-  text: El motivo de la vanidad llegó con esa historia tardía, ya impresa, ya sin testigos vivos.
+  text: El motivo de la vanidad llegó con esa versión impresa, cuando ya no quedaba testigo vivo.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -1902,7 +1902,7 @@ lines:
   visual:
     shot: Página impresa del siglo XVIII con el motivo de la vanidad, lejos de la sala
 - voice: narrador-qw-a
-  text: 'El baño de sangre no está en los papeles: apareció impreso mucho después, y eso está probado.'
+  text: 'El baño no está en los papeles de la época: apareció impreso mucho después.'
   pause_after_ms: 2000
   emotion:
     angry: 1.0
@@ -1913,7 +1913,7 @@ lines:
   visual:
     shot: Libro abierto con la página del baño, la fecha de impresión a la vista
 - voice: narrador-qw-a
-  text: El juicio terminó y el acta quedó sellada, pero la historia siguió después del tribunal.
+  text: Concluyó el juicio a los criados y se selló el acta, pero la historia siguió fuera.
   pause_after_ms: 900
   music:
     type: neutral-bed
@@ -1921,7 +1921,7 @@ lines:
   visual:
     shot: Sala de tribunal vacía, el acta sellada sobre la mesa, la luz entrando despacio
 - voice: narrador-qw-a
-  text: Quedan una mujer encerrada, un castillo cerrado, y un número que ya no cabe en el expediente.
+  text: Quedaron una mujer confinada, un castillo cerrado y una cifra desbordante que ya no cabía en el expediente.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -1929,7 +1929,7 @@ lines:
   visual:
     shot: Castillo de Csejte al atardecer, el pueblo abajo, la colina guardando el silencio
 - voice: narrador-qw-a
-  text: Lo último de esta historia pasó fuera del tribunal, y afectó directamente a ella.
+  text: Lo último ocurrió fuera del tribunal, y afectó directamente a la condesa.
   pause_after_ms: 900
   music:
     type: suspense-dark
@@ -1937,7 +1937,7 @@ lines:
   visual:
     shot: Pasillo del castillo después del juicio, puertas cerrándose, el eco quedando
 - voice: narrador-qw-a
-  text: 'Los criados fueron juzgados, y ella nunca fue juzgada: nadie le leyó una sentencia en voz alta.'
+  text: 'Juzgaron a los sirvientes, pero nunca juzgaron a Isabel: ninguna sentencia se leyó ante ella en público.'
   pause_after_ms: 1000
   emotion:
     sad: 1.0
@@ -1948,7 +1948,7 @@ lines:
   visual:
     shot: Banca de acusados vacía en la sala del juicio, el acta sin su nombre
 - voice: narrador-qw-a
-  text: 'La dejaron encerrada en Csejte sin juicio: el rey pidió un juicio hasta mil seiscientos trece, y nunca se hizo.'
+  text: Quedó encerrada en Csejte sin juicio. El rey pidió un juicio hasta mil seiscientos trece, que nunca se celebró.
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -1966,7 +1966,7 @@ lines:
     - date: '1613'
       text: el rey pide juicio, sin resultado
 - voice: narrador-qw-a
-  text: Así pasó sus últimos años encerrada, lejos de los pueblos de abajo, que seguían hablando de ella.
+  text: Pasó encerrada el resto de su vida, mientras los pueblos seguían hablando de ella.
   pause_after_ms: 800
   emotion:
     sad: 1.0
@@ -1977,7 +1977,7 @@ lines:
   visual:
     shot: Ventana alta del castillo, la señora viendo el pueblo que la buscaba de lejos
 - voice: narrador-qw-a
-  text: 'Los años pasaban despacio en una casa cerrada: cada día se parecía mucho al día anterior.'
+  text: En casa cerrada los años pasaban despacio, y cada jornada imitaba a la anterior.
   pause_after_ms: 800
   emotion:
     sad: 1.0
@@ -1988,7 +1988,7 @@ lines:
   visual:
     shot: Páginas de un calendario pasando, una puerta cerrada, la misma luz en el suelo
 - voice: narrador-qw-a
-  text: 'Nadie subía de los pueblos a verla: de ella solo bajaba un cuento junto al fuego.'
+  text: 'Nadie subía a verla desde los pueblos: solo bajaba un relato junto al fuego.'
   pause_after_ms: 800
   emotion:
     sad: 1.0
@@ -1999,7 +1999,7 @@ lines:
   visual:
     shot: Gente alrededor de una chimenea de pueblo, contando en voz baja lo de arriba
 - voice: narrador-qw-a
-  text: Murió a mediados de agosto de mil seiscientos catorce, con unos cincuenta y cuatro años.
+  text: Murió a mediados de agosto de mil seiscientos catorce, con una edad aproximada de cincuenta y cuatro años.
   pause_after_ms: 1000
   emotion:
     sad: 1.0
@@ -2017,7 +2017,7 @@ lines:
     - date: '1614'
       text: muere encerrada en su castillo
 - voice: narrador-qw-a
-  text: Murió encerrada y sin juicio, tras cuatro años enteros sin salir de su propio castillo de Csejte.
+  text: Falleció encerrada y sin juicio, tras pasar cuatro años completos sin abandonar el castillo de Csejte.
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -2028,7 +2028,7 @@ lines:
   visual:
     shot: Puerta del castillo cerrada con llave desde dentro, el patio vacío
 - voice: narrador-qw-a
-  text: Con su muerte se cerró la posibilidad de juzgarla, y ningún tribunal pudo llamarla a declarar.
+  text: Su muerte clausuró cualquier posibilidad de procesarla, y ningún tribunal pudo citarla ya para declarar.
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -2039,7 +2039,7 @@ lines:
   visual:
     shot: Puerta de la sala de tribunal que no se abre, el pasillo quedando sin uso
 - voice: narrador-qw-a
-  text: 'Lo firme es claro: nadie le dictó sentencia, y el archivo conserva ese silencio.'
+  text: 'Esto permanece firme: nadie pronunció una condena contra ella, y el archivo guarda ese vacío sin explicación.'
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -2050,7 +2050,7 @@ lines:
   visual:
     shot: Expediente cerrado con su sello, el caso guardado tal cual terminó
 - voice: narrador-qw-a
-  text: El castillo se quedó sin señora, y el tiempo hizo su trabajo despacio, sin prisa.
+  text: El castillo quedó sin señora, y el paso silencioso de los años fue deteriorándolo lentamente, piedra a piedra.
   pause_after_ms: 900
   music:
     type: neutral-bed
@@ -2058,7 +2058,7 @@ lines:
   visual:
     shot: Piedras del castillo sin señora, la hiedra y el tiempo haciendo su trabajo
 - voice: narrador-qw-a
-  text: 'El expediente no dice quién heredó las tierras: el castillo pasó con los años a otras manos.'
+  text: 'El archivo no nombra a ningún heredero de las tierras: el castillo pasó a otras manos.'
   pause_after_ms: 900
   music:
     type: neutral-bed
@@ -2066,7 +2066,7 @@ lines:
   visual:
     shot: Escrituras de tierras que cambian de mano, un sello que se retira y otro que llega
 - voice: narrador-qw-a
-  text: 'Queda una pregunta sin cerrar: quién ganó con aquellas tierras, y quién ganó con el caso.'
+  text: 'Permanece sin cerrar esta pregunta: quién se benefició finalmente de aquellas tierras y de la resolución del caso.'
   pause_after_ms: 800
   music:
     type: suspense-dark
@@ -2074,7 +2074,7 @@ lines:
   visual:
     shot: Mapa de las propiedades con la pregunta de quién las obtuvo, sin respuesta escrita
 - voice: narrador-qw-a
-  text: El expediente nombra a los muertos y a varios ganadores, pero no nombra al heredero.
+  text: El expediente nombra muertos y beneficiarios, pero guarda silencio sobre el heredero.
   pause_after_ms: 800
   music:
     type: suspense-dark
@@ -2082,7 +2082,7 @@ lines:
   visual:
     shot: Escritura con nombres de muertos y ganadores, la línea del heredero en blanco
 - voice: narrador-qw-a
-  text: Si hubo intereses de tierra y dinero detrás, el expediente no los prueba de ningún lado.
+  text: De haber intereses económicos detrás, el expediente no los prueba en ningún sentido.
   pause_after_ms: 900
   music:
     type: suspense-dark
@@ -2090,7 +2090,7 @@ lines:
   visual:
     shot: Dos montones de papeles, la discusión de los intereses sin fallo ni cierre
 - voice: narrador-qw-a
-  text: 'Lo que sí viajó fue el número: salió del expediente, y empezó a vivir en las bocas.'
+  text: 'La cifra sí viajó: salió del expediente y empezó a correr de boca en boca.'
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -2101,7 +2101,7 @@ lines:
   visual:
     shot: Número saliendo de un papel y poniéndose en boca de la gente, de cocina en cocina
 - voice: narrador-qw-a
-  text: Viajó de cocina en cocina y de camino en camino, sin papel que lo sujetara.
+  text: Pasó de cocina en cocina y de camino en camino, cada vez con menos documentos que la sujetaran.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -2112,7 +2112,7 @@ lines:
   visual:
     shot: Gente contando la historia en cocinas y caminos, el número creciendo al contarse
 - voice: narrador-qw-a
-  text: Cada boca que repetía la cifra la dejaba más grande, y más segura para todos.
+  text: Cada narrador que la repetía la agrandaba un poco, y entregaba la versión siguiente con mayor seguridad.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -2123,7 +2123,7 @@ lines:
   visual:
     shot: Círculo de oyentes, la historia agrandándose con cada repetición
 - voice: narrador-qw-a
-  text: En los pueblos cercanos, la historia se guardó como una advertencia, y dejó de ser un caso.
+  text: Cerca del castillo guardaron el relato como advertencia, y dejó de ser un caso.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -2134,7 +2134,7 @@ lines:
   visual:
     shot: Vecinos alrededor de un fuego, la historia pasada como aviso, no como caso
 - voice: narrador-qw-a
-  text: 'Una madre señalaba el castillo y decía a su niña: de allí no se vuelve igual.'
+  text: Mostrando la colina, una madre advertía a su niña del peligro de aquel camino.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -2145,7 +2145,7 @@ lines:
   visual:
     shot: Madre señalando el castillo en la colina, la niña escuchando junto al fuego
 - voice: narrador-qw-a
-  text: 'Ese aviso viajó más lejos que los papeles del caso: no necesitaba tinta, ni sello, ni escriba.'
+  text: Esa advertencia viajó más lejos que cualquier documento judicial, porque no precisaba tinta, sello ni escribano para continuar.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -2156,7 +2156,7 @@ lines:
   visual:
     shot: Aviso viajando por caminos y cocinas, sin papel, sin sello
 - voice: narrador-qw-a
-  text: Con tanto viaje, el número perdió su primera boca, y también el pueblo que lo oyó.
+  text: Tras tanto viaje perdió la cifra su primera boca, y también su aldea inicial.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -2167,7 +2167,7 @@ lines:
   visual:
     shot: Número viajando lejos, la boca primera y el pueblo quedados atrás, fuera de la vista
 - voice: narrador-qw-a
-  text: Algunos libros guardaron durante años la cifra mayor del caso, y hoy incluso esos libros la dudan.
+  text: Libros posteriores repitieron la cifra máxima durante años, aunque hoy la dudan.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -2178,7 +2178,7 @@ lines:
   visual:
     shot: Libros de récords con la cifra impresa, el dedo que hoy la duda
 - voice: narrador-qw-a
-  text: La leyenda se imprimió más de un siglo después, con el baño de sangre ya dentro.
+  text: Un siglo más tarde la leyenda se imprimió, ya con el baño de sangre dentro.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -2196,7 +2196,7 @@ lines:
     - date: '1729'
       text: la leyenda encuentra su forma impresa
 - voice: narrador-qw-a
-  text: 'Ese baño no estaba en los papeles de mil seiscientos diez: estaba en el miedo posterior.'
+  text: 'Ese baño faltaba en los papeles de mil seiscientos diez: vivía en el temor posterior.'
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -2207,7 +2207,7 @@ lines:
   visual:
     shot: Siglo de bocas contando el baño, los papeles de 1610 quedando fuera
 - voice: narrador-qw-a
-  text: Así, lo que empezó como un caso y unas tierras se convirtió, después, en otra historia.
+  text: Así, un caso de tierras se transformó con el tiempo en otra narración.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -2218,7 +2218,7 @@ lines:
   visual:
     shot: Un expediente transformándose, paso a paso, en la figura de la leyenda
 - voice: narrador-qw-a
-  text: Un procedimiento con tierras y papeles se convirtió, en la memoria, en la caza de una vampiresa.
+  text: Un trámite judicial y patrimonial se volvió, en la memoria, cacería de vampiresa.
   pause_after_ms: 900
   emotion:
     angry: 1.0
@@ -2229,7 +2229,7 @@ lines:
   visual:
     shot: La memoria del caso convirtiendo la casa en la caza de una vampiresa
 - voice: narrador-qw-a
-  text: La leyenda fue creciendo en los pueblos, y los papeles quedaron aparte, guardados y olvidados.
+  text: La versión legendaria creció entre la población, mientras los documentos quedaban relegados a un fondo silencioso y olvidado.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -2240,7 +2240,7 @@ lines:
   visual:
     shot: La figura de la leyenda creciendo, los papeles quedando aparte, en su sitio
 - voice: narrador-qw-a
-  text: 'Lo que se recordaba ya no era la señora de los papeles: era la vampiresa de los caminos.'
+  text: Con el tiempo, la imagen de la administradora cedió ante la vampiresa de los caminos.
   pause_after_ms: 800
   emotion:
     angry: 1.0
@@ -2251,7 +2251,7 @@ lines:
   visual:
     shot: La señora de los papeles desvaneciéndose, la vampiresa de los caminos quedando
 - voice: narrador-qw-a
-  text: Antes de cerrar, hay que decir una cosa que el ruido dejó fuera.
+  text: Antes de terminar, conviene señalar un aspecto que el estruendo de la leyenda mantuvo fuera del centro.
   pause_after_ms: 900
   music:
     type: calm-resolve
@@ -2259,7 +2259,7 @@ lines:
   visual:
     shot: Ruido de voces apagándose, dejando el centro de la escena en silencio
 - voice: narrador-qw-a
-  text: Las muchachas del caso no fueron un número, ni una advertencia para las niñas que vinieran después.
+  text: Las jóvenes del caso exceden cualquier cifra, y tampoco sirven solo como advertencia posterior.
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -2270,7 +2270,7 @@ lines:
   visual:
     shot: Rostros de muchachas de pueblo, cada una con su nombre y su cara, sin ser número
 - voice: narrador-qw-a
-  text: Eran personas con nombre en su pueblo, y con una casa que las esperaba cada noche.
+  text: Tenían nombre en su pueblo y una casa esperándolas cada noche, como personas reales.
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -2281,7 +2281,7 @@ lines:
   visual:
     shot: Casa de pueblo con la puerta abierta, esperando a quien no volvió
 - voice: narrador-qw-a
-  text: 'Sus nombres merecían leerse, y no se leyeron nunca: ese peso queda con la historia.'
+  text: 'Queda una deuda mínima: nadie leyó en voz alta unos nombres que debieron escucharse.'
   pause_after_ms: 800
   emotion:
     sad: 1.0
@@ -2292,7 +2292,7 @@ lines:
   visual:
     shot: Nombres que no fueron leídos en voz alta, la página guardando su peso
 - voice: narrador-qw-a
-  text: Eso es lo único que el papel les debe todavía, y aquí queda dicho.
+  text: Lo único que puede devolverles hoy el relato es esa mención, y aquí queda hecha sin rodeos.
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -2303,7 +2303,7 @@ lines:
   visual:
     shot: Manos escribiendo nombres completos, con respeto, uno por uno, sin prisa
 - voice: narrador-qw-a
-  text: Quedan dos cosas firmes que el papel sí sostiene, y una tercera que no cierra.
+  text: Permanecen dos conclusiones sólidas respaldadas por los documentos, y una tercera cuestión que continúa sin solución.
   pause_after_ms: 900
   music:
     type: neutral-bed
@@ -2311,7 +2311,7 @@ lines:
   visual:
     shot: Dos papeles firmes sobre la mesa y un tercero abierto, sin cerrar
 - voice: narrador-qw-a
-  text: 'Esto queda firme: el baño de sangre no está en papel de mil seiscientos diez u once.'
+  text: 'Es firme: ningún papel de mil seiscientos diez u once menciona el baño de sangre.'
   pause_after_ms: 900
   music:
     type: neutral-bed
@@ -2319,7 +2319,7 @@ lines:
   visual:
     shot: Papeles de 1610 y 1611 revisados, ninguna mención del baño de sangre
 - voice: narrador-qw-a
-  text: 'Y esto también queda claro: el registro de las seiscientas cincuenta nunca apareció ante nadie.'
+  text: 'La segunda también es firme: el registro de seiscientas cincuenta víctimas nunca llegó a presentarse ante los investigadores.'
   pause_after_ms: 900
   music:
     type: neutral-bed
@@ -2327,7 +2327,7 @@ lines:
   visual:
     shot: Mesa donde el registro nunca fue puesto, el hueco visible, sin libro
 - voice: narrador-qw-a
-  text: 'Las dos se dicen sin añadir nada: el baño no está en el papel, y el registro tampoco apareció.'
+  text: 'Ambos hechos se enuncian sin añadir nada: falta el baño en el archivo, y falta el registro.'
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -2335,7 +2335,7 @@ lines:
   visual:
     shot: 'Dos papeles frente a la cámara: el hueco del baño, el silencio del registro'
 - voice: narrador-qw-a
-  text: Sobre esas dos cosas el papel es claro, y no deja ninguna duda en el expediente.
+  text: Sobre esas dos ausencias, la documentación disponible no ofrece margen razonable para sostener lo contrario.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -2343,7 +2343,7 @@ lines:
   visual:
     shot: Dos actas selladas, el sello apretado, sin duda posible
 - voice: narrador-qw-a
-  text: Lo firme se dice con claridad, y lo abierto queda abierto, sin forzar respuesta falsa.
+  text: Lo probado debe decirse con firmeza, y lo no probado debe quedar abierto sin inventar una respuesta tranquilizadora.
   pause_after_ms: 800
   music:
     type: neutral-bed
@@ -2351,7 +2351,7 @@ lines:
   visual:
     shot: Manos poniendo dos papeles en su sitio, uno cerrado, otro abierto
 - voice: narrador-qw-a
-  text: 'Lo que no está cerrado es otra cosa: lo que fue esa mujer, y hasta dónde llegó.'
+  text: 'El interrogante pendiente es distinto: qué fue exactamente esa mujer, y hasta dónde llegó realmente aquella conducta.'
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -2362,7 +2362,7 @@ lines:
   visual:
     shot: Retrato oscuro de la señora, la lectura de lo que fue, abierta, sin cerrar
 - voice: narrador-qw-a
-  text: 'Ni el acta ni la leyenda cierran eso: queda abierto para quien mire los papeles hoy.'
+  text: 'Ni el acta ni la leyenda lo cierran: queda abierto para quien examine los papeles.'
   pause_after_ms: 900
   emotion:
     sad: 1.0
@@ -2373,7 +2373,7 @@ lines:
   visual:
     shot: Ventana abierta al valle, la pregunta quedando en el aire, sin resolver
 - voice: narrador-qw-a
-  text: 'Dejarla abierta no es rendirse sin más: es la manera honesta de cerrar esta historia.'
+  text: 'Mantenerla abierta no equivale a renunciar: equivale a cerrar el relato reconociendo los límites reales de la evidencia.'
   pause_after_ms: 800
   emotion:
     sad: 1.0
@@ -2384,7 +2384,7 @@ lines:
   visual:
     shot: Una puerta que no se cierra con llave, quedando abierta a propósito
 - voice: narrador-qw-a
-  text: Y la pregunta vuelve a ti, porque las piezas están ya sobre la mesa.
+  text: Ahora la pregunta regresa a ti, porque las piezas esenciales ya se han colocado sobre la mesa.
   pause_after_ms: 900
   music:
     type: suspense-dark
@@ -2392,7 +2392,7 @@ lines:
   visual:
     shot: 'Mesa con las piezas puestas: el papel, la leyenda, y un sitio vacío frente a ellas'
 - voice: narrador-qw-a
-  text: ¿Vampira de las historias, o mujer de su mundo y de sus papeles? O algo entre las dos.
+  text: ¿Vampiresa de los cuentos, o mujer de su época y sus papeles? ¿O algo intermedio entre ambas?
   pause_after_ms: 1000
   music:
     type: suspense-dark
@@ -2400,7 +2400,7 @@ lines:
   visual:
     shot: 'Tres tarjetas frente a la cámara: la vampiresa, la mujer de los papeles, la del medio'
 - voice: narrador-qw-a
-  text: 'El papel no decide esa parte: dio todo lo guardado, y ahí se detuvo para siempre.'
+  text: 'El papel no decide esa parte: entregó lo conservado y allí se detuvo.'
   pause_after_ms: 900
   music:
     type: calm-resolve
@@ -2408,7 +2408,7 @@ lines:
   visual:
     shot: Expediente cerrado, la última página quedando sin la respuesta buscada
 - voice: narrador-qw-a
-  text: 'La decisión te toca a ti: el papel fue claro en lo suyo, y en esto guardó silencio.'
+  text: 'Decidir corresponde ahora al espectador: el material probado es claro, y el resto quedó expresamente sin resolver.'
   pause_after_ms: 800
   music:
     type: calm-resolve
@@ -2416,7 +2416,7 @@ lines:
   visual:
     shot: El expediente abierto en la última página, la decisión quedando del lado de quien mira
 - voice: narrador-qw-a
-  text: 'Esa respuesta la dejas tú: es lo único que el archivo dejó abierto.'
+  text: 'Esa respuesta pendiente la decides tú: es lo único abierto en el archivo.'
   pause_after_ms: 1000
   music:
     type: calm-resolve
@@ -2424,7 +2424,7 @@ lines:
   visual:
     shot: Sitio vacío frente al expediente, la decisión quedando del lado de quien mira
 - voice: narrador-qw-a
-  text: 'Los papeles ya hablaron, y el expediente se cierra aquí: la última pieza la pones tú.'
+  text: Los papeles expusieron su versión, y el expediente se cierra con la última pieza en tus manos.
   pause_after_ms: 1200
   music:
     type: calm-resolve

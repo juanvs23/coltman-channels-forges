@@ -131,6 +131,17 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
   narration/music/images were generated from the superseded prose — all audio
   and images are now obsolete iterations to redo (music cues re-verified
   against new narration spans; regenerate any cue that falls short).
+- 2026-12-18 (redo 2, operator decision "estructura salvada, prosa nueva"): the
+  first redo kept 3 lines byte-identical — operator ruled the script must be
+  NEW prose in full, written by a fresh writer agent. Narration launched on the
+  first redo was CANCELLED (SIGTERM, engine down, GPU freed). A fresh-context
+  writer rewrote all 205 act texts; parent verified programmatically: 0
+  identical texts vs HEAD (dfc83d4) AND vs superseded (7ba5f6d), 0 non-text
+  diff lines, structure == guion-structure skeleton, 0 digits,
+  narration_lint --channel 0 (parent-run), chapter 229 lines / 3647 words /
+  27.27 min estimate (no padding). guion.yaml regenerated (all narrador-qw-a).
+  Narration relaunched on this prose; music spans re-verified after; images
+  regenerated after (shots unchanged — visual intents are saved structure).
 
 - 2026-12-17: operator approved prologue/form + points 1–2 + order + save/redo
   rule. Read the Bathory brief (32 claims, act map, loop ledger, gaps, tone

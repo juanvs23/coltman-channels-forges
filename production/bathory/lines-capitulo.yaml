@@ -101,949 +101,949 @@ lines:
   claims: []
 - n: 25
   scene: context
-  text: La mujer de los papeles se llamó Isabel Báthory, y ese nombre llegó antes que la leyenda.
+  text: Su nombre fue Isabel Báthory, y la historia lo conoció mucho antes de vestirlo de vampiresa.
   claims:
   - c-muerte
 - n: 26
   scene: context
-  text: Antes de la vampiresa de la leyenda, hubo una niña noble en una casa grande.
+  text: Mucho antes del cuento de la vampiresa, caminó por un patio una niña de una familia noble.
   claims: []
 - n: 27
   scene: context
-  text: Para entender a la niña, hay que entrar primero en esa casa y en ese mundo.
+  text: Si quieres entender a esa niña, primero cruza la puerta de su casa y mira ese mundo entero.
   claims: []
 - n: 28
   scene: context
-  text: Nació hacia mil quinientos sesenta, en una casa noble de Hungría, con tierras y con gente.
+  text: Hacia mil quinientos sesenta nació, heredera de una casa noble húngara con tierras y gente.
   claims:
   - c-muerte
 - n: 29
   scene: context
-  text: De niña vio de cerca cómo mandaba su familia, en consejos y también en la guerra.
+  text: De niña vio a los suyos decidir en consejos, comandar ejércitos y recibir obediencia sin discusión.
   claims: []
 - n: 30
   scene: context
-  text: Aprendió pronto que unas voces mandaban y otras obedecían, y que casi todos obedecían.
+  text: 'Pronto aprendió la regla de esas salas: unos daban órdenes, y la mayoría de la gente solo obedecía.'
   claims: []
 - n: 31
   scene: context
-  text: Se casó joven, en mil quinientos setenta y cinco, con un soldado de la guerra del sur.
+  text: Muy joven se casó, en mil quinientos setenta y cinco, con Ferenc Nádasdy, soldado de frontera.
   claims:
   - c-matrimonio
   - c-esposo
 - n: 32
   scene: context
-  text: Su marido mandaba fortalezas en el oeste, en una tierra que peleaba contra el imperio otomano.
+  text: Su esposo mandaba las fortalezas del oeste, en tierras que combatían al imperio otomano.
   claims:
   - c-frontera
 - n: 33
   scene: context
-  text: La guerra duraba años y años, y cada año se llevaba hombres de pueblo en pueblo.
+  text: Año tras año, la guerra abierta reclamaba hombres de cada aldea cercana, sin detenerse nunca.
   claims:
   - c-frontera
 - n: 34
   scene: context
-  text: Él estaba siempre en el lado que peleaba, y ella se quedaba en casa, con las cuentas.
+  text: Él pasaba las temporadas en el frente, mientras ella permanecía en casa revisando cuentas, rentas y cartas.
   claims:
   - c-esposo
 - n: 35
   scene: context
-  text: El mundo de entonces tenía su ley, y la ley favorecía siempre a los señores de arriba.
+  text: Aquella época tenía leyes claras, y esas leyes protegían casi siempre a quien ya tenía el poder arriba.
   claims: []
 - n: 36
   scene: escalation
-  text: Los siervos vivían atados a la tierra del señor, y no podían irse por su cuenta.
+  text: Los siervos quedaban ligados a las tierras del señor, y no podían marcharse para buscar otra vida.
   claims:
   - c-siervos
 - n: 37
   scene: escalation
-  text: El señor juzgaba a sus siervos en su propia casa, y su casa hacía de tribunal.
+  text: En su propia casa juzgaba el señor a los suyos, haciendo de aquella sala un tribunal.
   claims:
   - c-siervos
 - n: 38
   scene: escalation
-  text: Un siervo pedía justicia en la casa del señor, y el señor era el juez allí.
+  text: Quien buscaba justicia llamaba a la puerta del señor, y encontraba al mismo señor sentado como juez.
   claims:
   - c-siervos
 - n: 39
   scene: escalation
-  text: El señor juzgaba a los siervos y debía defenderlos, porque la ley le daba esa doble tarea.
+  text: Ese mismo señor juzgaba a sus siervos y, por ley, también debía protegerlos cuando viniera un peligro.
   claims:
   - c-siervos
 - n: 40
   scene: escalation
-  text: La vida de un siervo valía poco, y la palabra de un noble pesaba mucho.
+  text: Contaba poco la vida de un siervo; en cambio, pesaba mucho cualquier palabra dicha por un noble.
   claims:
   - c-disciplina
 - n: 41
   scene: escalation
-  text: 'Esto no pasaba en un castillo: pasaba en muchas casas, porque era costumbre de la época.'
+  text: Sucedía en muchas casas señoriales, porque formaba parte del orden establecido en aquel tiempo.
   claims:
   - c-disciplina
 - n: 42
   scene: escalation
-  text: 'Los de arriba vivían del trabajo de los de abajo, y nadie lo escondía: era el orden.'
+  text: Los señores vivían del trabajo ajeno, y lo decían en público sin vergüenza alguna.
   claims: []
 - n: 43
   scene: escalation
-  text: Si un siervo se quejaba de un daño, subía y pedía ayuda al que podía castigarlo.
+  text: Un siervo que reclamaba un daño, subía escaleras oscuras y pedía ayuda a quien podía castigarlo.
   claims:
   - c-siervos
 - n: 44
   scene: escalation
-  text: Antes de mil seiscientos diez, ninguna queja consta en un papel fuera de la casa.
+  text: Sin embargo, antes de mil seiscientos diez, ningún papel guardó una queja presentada fuera de la casa.
   claims:
   - c-queja
 - n: 45
   scene: context
-  text: Detrás de cada nombre que falta en los papeles había una persona, con su trabajo.
+  text: Faltan sus nombres en los papeles, pero vivieron con trabajo, casa y familia.
   claims: []
 - n: 46
   scene: context
-  text: Esas personas merecen al menos un nombre en esta historia, aunque el papel no lo guardó.
+  text: Esa gente merece un nombre propio en esta historia, aunque ningún documento lo haya conservado para nosotros.
   claims: []
 - n: 47
   scene: context
-  text: No vas a conocer todos sus nombres, pero sí conoces el peso diario de lo que cargaban.
+  text: No leerás todos sus nombres, pero el peso diario que cargaban sí aparece en el relato.
   claims: []
 - n: 48
   scene: context
-  text: Por los caminos pasaban soldados cada semana, y cada pueblo pagaba la guerra con hombres y comida.
+  text: Semana tras semana pasaban soldados por los caminos, y cada aldea entregaba hombres y comida.
   claims:
   - c-frontera
 - n: 49
   scene: context
-  text: El siervo sostenía esa guerra con su trabajo diario, y nadie le preguntó si quería sostenerla.
+  text: El siervo sostenía esa guerra con su esfuerzo diario, y nadie le preguntó nunca si aceptaba sostenerla.
   claims: []
 - n: 50
   scene: context
-  text: Las fortalezas miraban hacia el sur, listas cada noche, porque el imperio otomano seguía presionando.
+  text: Hacia el sur miraban las torres de piedra, vigilantes cada noche, porque los otomanos seguían presionando la frontera.
   claims:
   - c-frontera
 - n: 51
   scene: context
-  text: La guerra del sur marcó ese matrimonio, y marcó el lugar de su marido.
+  text: Esa guerra del sur ordenó el matrimonio de Isabel, y también marcó el puesto que ocupó su marido.
   claims:
   - c-frontera
   - c-esposo
 - n: 52
   scene: context
-  text: La casa tenía peso en las cortes, porque el marido defendía la frontera del sur.
+  text: La casa de Báthory pesaba en las cortes, porque su esposo defendía en persona aquella frontera del sur.
   claims:
   - c-frontera
   - c-esposo
 - n: 53
   scene: context
-  text: 'Ella era la señora de esa casa de frontera: administraba las tierras y firmaba papeles cada semana.'
+  text: 'Isabel era la señora de aquella casa fronteriza: firmaba documentos, revisaba cuentas y administraba las tierras cada semana.'
   claims:
   - c-cartas
 - n: 54
   scene: context
-  text: Escribía cartas con su propia mano, y esas cartas todavía se conservan hoy, traducidas a otras lenguas.
+  text: Sus cartas personales sobrevivieron al paso de los años, y hoy se leen traducidas en otras lenguas.
   claims:
   - c-cartas
 - n: 55
   scene: context
-  text: 'Una mujer que escribía así mandaba de verdad: mandaba en los papeles y en la casa entera.'
+  text: 'Una mujer que escribía con esa firmeza no decoraba la casa: ejercía el mando también sobre el papel.'
   claims:
   - c-cartas
 - n: 56
   scene: context
-  text: 'Su mundo era grande: colinas, aldeas, molinos, caminos, y gente que la veía pasar.'
+  text: 'Su dominio se extendía lejos: campos, aldeas, molinos, caminos, y vecinos que la veían pasar a caballo.'
   claims: []
 - n: 57
   scene: context
-  text: Ese mundo se bastaba a sí mismo, con su comida y su gente, y pedía poco fuera.
+  text: Aquella propiedad producía casi todo lo necesario, y apenas pedía ayuda a nadie de fuera de sus límites.
   claims: []
 - n: 58
   scene: context
-  text: La veían llegar con llaves y con caballos, y cada recibimiento dejaba claro quién mandaba allí.
+  text: La gente del lugar la recibía con caballos y llaves preparadas, y entendía sin palabras quién ordenaba allí.
   claims: []
 - n: 59
   scene: context
-  text: Dentro de esos muros vivía otro mundo entero, con su trabajo diario y con su miedo diario.
+  text: Tras esos muros corría la vida de otro mundo completo, con jornadas largas y con un miedo aprendido.
   claims: []
 - n: 60
   scene: escalation
-  text: No había otro juez fuera de la casa, ni otro camino para quien servía dentro.
+  text: Para quien servía dentro no existía otro juez, ni otro camino posible fuera de aquella casa cerrada.
   claims:
   - c-siervos
 - n: 61
   scene: context
-  text: 'Pero el mando de verdad no estaba en los recibimientos: estaba dentro, donde nadie miraba.'
+  text: 'El poder verdadero no se medía en los recibimientos: se ejercía en pasillos interiores donde nadie ajeno miraba.'
   claims: []
 - n: 62
   scene: escalation
-  text: 'La casa grande tenía una regla simple: dentro, nadie decía que no a la señora.'
+  text: 'La regla interior era clara: nadie, dentro de casa, le decía que no a la señora.'
   claims: []
 - n: 63
   scene: escalation
-  text: Los que servían dentro eran siervos también, y vivían con el mismo miedo de cada día.
+  text: También servían dentro personas sometidas a la misma ley, y vivían bajo el mismo temor cada jornada.
   claims:
   - c-siervos
   - c-disciplina
 - n: 64
   scene: escalation
-  text: 'Vivían con miedo al castigo: por un plato roto o por una palabra dicha fuera de lugar.'
+  text: Temían un castigo por una pieza rota, por una respuesta torpe, o por cualquier gesto fuera de sitio.
   claims:
   - c-disciplina
 - n: 65
   scene: escalation
-  text: Nadie podía pedir ayuda fuera, porque el juez era el mismo señor al que había que temer.
+  text: Tampoco podían buscar amparo en otro lugar, porque el juez temido era el mismo señor de la casa.
   claims:
   - c-siervos
 - n: 66
   scene: escalation
-  text: La casa era un mundo cerrado, con su ley propia, y esa ley no miraba hacia fuera.
+  text: La casa funcionaba como un mundo aparte, con normas propias que rara vez miraban hacia el exterior.
   claims: []
 - n: 67
   scene: escalation
-  text: 'Allí la obediencia no se discutía: se obedecía pronto, o el castigo llegaba en seguida.'
+  text: 'Allí obedecer no se discutía: dudar traía castigo, y obedecer deprisa evitaba males.'
   claims: []
 - n: 68
   scene: escalation
-  text: Ella aprendió muy pronto que, en su casa, nadie alzaría la voz contra ella en público.
+  text: Isabel aprendió muy temprano que, en su presencia, ningún criado alzaría la voz para contradecirla públicamente.
   claims: []
 - n: 69
   scene: escalation
-  text: Nadie le decía que no, ni de noche ni de día, ni con toda la razón.
+  text: Nadie le llevaba la contraria, aunque tuviera toda la razón, ni de día ni de madrugada.
   claims: []
 - n: 70
   scene: context
-  text: 'Ella no inventó ese sistema: lo encontró ya funcionando, y aprendió pronto cómo usarlo cada día.'
+  text: 'Ella no creó aquel engranaje: lo recibió ya montado, y fue aprendiendo poco a poco cómo hacerlo girar.'
   claims: []
 - n: 71
   scene: context
-  text: El mundo le dio el mando antes de que ella pidiera nada, y nadie le enseñó límites.
+  text: El mundo le entregó el mando sin pedirle permiso, y tampoco le enseñó dónde debía detenerse jamás.
   claims: []
 - n: 72
   scene: context
-  text: Cuando una sola voz mandaba en toda la casa, ningún freno podía parar una orden dada dentro.
+  text: Cuando toda la casa escucha a una sola voz, ninguna orden interior encuentra un freno que la pare.
   claims: []
 - n: 73
   scene: context
-  text: La guerra del sur seguía viva, y él seguía cabalgando a la frontera cada vez que lo llamaban.
+  text: La guerra del sur continuaba, y su marido cabalgaba hacia la frontera cuando lo llamaban.
   claims:
   - c-esposo
   - c-frontera
 - n: 74
   scene: context
-  text: Una casa obedece a una sola voz, y esa casa siempre guarda una pregunta sin respuesta dentro.
+  text: Una casa que obedece a una sola voz guarda, en silencio, una pregunta todavía sin formular.
   claims: []
 - n: 75
   scene: escalation
-  text: ¿Qué pasa cuando una persona puede hacer todo lo que quiere, y nadie le dice que pare?
+  text: ¿Qué ocurre cuando una persona hace cuanto quiere, y nadie se atreve a decirle basta?
   claims: []
 - n: 76
   scene: context
-  text: 'El mundo estaba en pie: la casa que mandaba, la niña noble, la guerra del sur viva.'
+  text: 'Ya están las piezas: una niña noble, una casa que manda y la guerra al sur.'
   claims: []
 - n: 77
   scene: context
-  text: La guerra del sur terminó, pero antes de terminar se llevó a uno de los suyos.
+  text: La guerra del sur terminó, pero antes arrebató a la familia a uno de los suyos.
   claims: []
 - n: 78
   scene: context
-  text: Ferenc Nádasdy murió el cuatro de enero de mil seiscientos cuatro, el soldado de la frontera.
+  text: Ferenc Nádasdy, el soldado que defendía la frontera, murió el cuatro de enero de mil seiscientos cuatro.
   claims:
   - c-esposo
 - n: 79
   scene: context
-  text: Quedó viuda muy pronto, con las tierras, con los niños, y con un mando enorme.
+  text: Quedó viuda siendo aún joven, con las tierras, los hijos y un mando enorme.
   claims:
   - c-viuda
 - n: 80
   scene: context
-  text: Sostener esa casa era un trabajo entero, y no dejaba tiempo para mirar alrededor.
+  text: Mantener en pie aquella casa exigía un trabajo completo, y apenas dejaba horas para mirar hacia otra parte.
   claims: []
 - n: 81
   scene: context
-  text: Nadie le enseñó a mandar en esa casa, y todo el poder cayó sobre sus manos.
+  text: Nadie la había preparado para ejercer ese mando, y de pronto todo el poder recayó en sus manos.
   claims: []
 - n: 82
   scene: context
-  text: Su hijo mayor era un niño, y la ley no dejaba que ella mandara por él.
+  text: Su hijo mayor era todavía menor, y la ley impedía que ella lo tutelara.
   claims:
   - c-viuda
 - n: 83
   scene: context
-  text: Un tutor educó al heredero, pero los papeles de la casa siguieron saliendo de sus manos.
+  text: Un tutor educaba al heredero, pero los papeles seguían saliendo de manos de Isabel.
   claims:
   - c-viuda
 - n: 84
   scene: context
-  text: 'Ella manejaba los negocios de la familia: no había otra persona que supiera llevarlos bien.'
+  text: Ella llevaba las cuentas y los negocios familiares, porque nadie más en la casa sabía hacerlo con solvencia.
   claims:
   - c-viuda
 - n: 85
   scene: context
-  text: Su mando llegaba a varios castillos y pueblos, y allí la gente obedecía sin otra salida.
+  text: Su autoridad alcanzaba varios castillos y pueblos enteros, donde la gente obedecía sin conocer otra autoridad cercana.
   claims: []
 - n: 86
   scene: context
-  text: Esa gente conocía solo la colina, el camino y el castillo, y apenas salía de ese mundo.
+  text: Esa gente vivía entre colina, camino y castillo, y apenas salía de aquel horizonte.
   claims: []
 - n: 87
   scene: context
-  text: Dentro mandaba ella sola, y fuera el rey y su palatino tenían la última palabra.
+  text: En el interior mandaba Isabel sin discusión; fuera, el rey y su palatino conservaban la palabra decisiva.
   claims: []
 - n: 88
   scene: context
-  text: Ante la corte seguía siendo la viuda del defensor de la frontera, y ese nombre pesaba.
+  text: Ante la corte continuaba siendo la viuda del defensor de la frontera, y ese título todavía pesaba.
   claims:
   - c-esposo
   - c-frontera
 - n: 89
   scene: context
-  text: Con los años vinieron pleitos por todas partes, y su vida se hizo más solitaria.
+  text: Llegaron pleitos por todas partes con los años, y su vida se volvió más solitaria.
   claims: []
 - n: 90
   scene: context
-  text: Tuvo que defender sus tierras y sus rentas de vecinos poderosos, pleito tras pleito, año tras año.
+  text: Defendió tierras y rentas contra vecinos poderosos, pleito tras pleito y año tras año.
   claims: []
 - n: 91
   scene: context
-  text: Su castillo quedaba apartado, entre colinas y caminos, lejos del ruido de la corte.
+  text: El castillo quedaba apartado entre colinas, con caminos pobres y muy lejos del movimiento habitual de la corte.
   claims: []
 - n: 92
   scene: context
-  text: El hombre del rey con más peso sobre los nobles era György Thurzó, el palatino de Hungría.
+  text: 'Sobre los nobles pesaba entonces, por encargo real, György Thurzó: el palatino de Hungría.'
   claims:
   - c-thurzo-encargo
 - n: 93
   scene: context
-  text: 'Cuando murió su marido, Thurzó recibió un encargo claro: cuidar de la viuda y de los hijos.'
+  text: 'Al morir su esposo, Thurzó asumió un encargo preciso: velar por la viuda y por los hijos pequeños.'
   claims:
   - c-thurzo-encargo
 - n: 94
   scene: context
-  text: Ese encargo le daba derecho a entrar, y le daba también un ojo fijo sobre ella.
+  text: Ese encargo le abría las puertas de la casa, y le concedía además una vigilancia constante sobre ella.
   claims:
   - c-thurzo-encargo
 - n: 95
   scene: context
-  text: 'Thurzó cumplía su cargo en la corte, y la viuda el suyo en casa: mandar y aguantar.'
+  text: Thurzó ejercía su cargo en la corte; Isabel ejercía el suyo en casa, mandando y soportando las consecuencias.
   claims: []
 - n: 96
   scene: context
-  text: La Guerra Larga con el otomano terminó en mil seiscientos seis, y la frontera quedó en calma.
+  text: La guerra contra el otomano terminó en mil seiscientos seis, y la frontera entró en calma.
   claims:
   - c-frontera
 - n: 97
   scene: context
-  text: Los soldados volvieron a sus pueblos con la paz, y las fortalezas quedaron casi vacías.
+  text: Muchos soldados regresaron a sus aldeas, y las fortalezas del sur quedaron casi vacías durante la paz.
   claims:
   - c-frontera
 - n: 98
   scene: context
-  text: Sin guerra que los ocupara, los nobles miraban cada vez más hacia la corte y el rey.
+  text: Sin guerra que los ocupara, los nobles miraban cada vez más hacia la corte.
   claims: []
 - n: 99
   scene: context
-  text: 'Era señora dentro de su casa y vasalla del rey fuera: las dos cargas pesaban sobre ella.'
+  text: Dentro de casa era señora absoluta; fuera respondía ante la corona, y ambas obligaciones pesaban sobre sus hombros.
   claims: []
 - n: 100
   scene: context
-  text: El rey quería orden, y para guardar ese orden entre los nobles estaba el palatino.
+  text: El rey necesitaba orden entre los nobles, y para imponer ese orden contaba con la autoridad del palatino.
   claims: []
 - n: 101
   scene: context
-  text: 'La muerte del marido no cambió la regla de la casa: la regla seguía siendo solo suya.'
+  text: 'La muerte de Ferenc no alteró las costumbres de la casa: la autoridad interior continuó concentrada en Isabel.'
   claims: []
 - n: 102
   scene: escalation
-  text: Los siervos seguían atados a la tierra, y ahora una sola mujer decidía por toda la casa.
+  text: Los siervos seguían ligados a la tierra, y una sola señora decidía en la casa.
   claims:
   - c-siervos
 - n: 103
   scene: escalation
-  text: 'El trabajo no paraba nunca: cocinas, campos, hilos, camas, la misma lista de tareas cada día.'
+  text: 'El trabajo continuaba sin pausa: cocinas encendidas, campos labrados, hilos y camas, la misma tarea en cada jornada.'
   claims: []
 - n: 104
   scene: escalation
-  text: Después los testigos contaron que muchas muchachas llegaron por ofertas de trabajo.
+  text: Tiempo después, los testimonios explicaron que muchas muchachas llegaron hasta allí atraídas por promesas de trabajo.
   claims:
   - c-llegada
 - n: 105
   scene: escalation
-  text: Otras venían de familias nobles pobres, enviadas por sus padres a aprender el modo de los grandes.
+  text: Otras procedían de familias nobles pobres, enviadas por sus padres a aprender aquel trato.
   claims:
   - c-llegada
 - n: 106
   scene: escalation
-  text: 'Algunas familias empezaron a esconder a sus hijas: el nombre de esa casa ya daba miedo.'
+  text: Algunas familias comenzaron a ocultar a sus hijas, porque el nombre de aquella casa ya producía temor.
   claims:
   - c-escondidas
 - n: 107
   scene: escalation
-  text: 'Un testigo de la casa dijo después: no conocía el nombre de todas las muchachas.'
+  text: 'Un criado de la casa lo declaró después: desconocía el nombre de muchas muchachas.'
   claims:
   - c-nombres-olvidados
 - n: 108
   scene: escalation
-  text: Otros testigos vieron después, en otros pueblos, a una muchacha a la que estaban curando las manos.
+  text: En otros pueblos, testigos posteriores vieron a una muchacha a la que ya estaban curándole las manos.
   claims:
   - c-testigo-herida
 - n: 109
   scene: escalation
-  text: 'El castigo no hacía falta anunciarlo en voz alta: en la cocina todos sabían cuándo podía llegar.'
+  text: 'Nadie necesitaba anunciar el castigo en la cocina: todos sabían de sobra cuándo podía caer sobre cualquiera.'
   claims:
   - c-disciplina
 - n: 110
   scene: escalation
-  text: 'Ninguna de esas voces salía de la casa: fuera no había nadie que recogiera esas palabras.'
+  text: 'Esas voces nunca cruzaban los muros: fuera del castillo no había quien escuchara aquellas palabras.'
   claims: []
 - n: 111
   scene: escalation
-  text: La casa seguía igual cada día, con su regla de siempre, lejos de todo ojo que la parara.
+  text: La rutina interior seguía su curso de siempre, lejos de cualquier mirada capaz de detenerla desde el exterior.
   claims: []
 - n: 112
   scene: context
-  text: Esas muchachas sin nombre en los papeles tuvieron madre y trabajo, y un nombre en su pueblo.
+  text: Bajo esos nombres ausentes hubo madres, oficios, pueblos y una identidad que los papeles no registraron.
   claims:
   - c-nombres-olvidados
 - n: 113
   scene: context
-  text: Merecen que alguien diga sus nombres como personas, y no como una cifra en un papel frío.
+  text: Esas muchachas merecen ser nombradas como personas con historia propia, y no como una simple cifra fría.
   claims: []
 - n: 114
   scene: context
-  text: 'Eso es todo lo que su memoria pide hoy: un nombre claro, y una persona.'
+  text: En el expediente casi todas quedaron sin nombre completo, y esa ausencia forma parte del registro disponible.
   claims: []
 - n: 115
   scene: context
-  text: Mientras tanto, ella seguía escribiendo cartas, con la letra firme de quien manda.
+  text: 'Mientras tanto, Isabel seguía escribiendo: cartas firmes, con la seguridad de quien acostumbraba a dar órdenes.'
   claims:
   - c-cartas
 - n: 116
   scene: context
-  text: Esas cartas se conservan hoy, ya traducidas, y muestran a una señora que administraba y decidía.
+  text: 'Esas misivas sobrevivieron en los archivos y hoy se leen traducidas: muestran a una administradora que decidía.'
   claims:
   - c-cartas
 - n: 117
   scene: context
-  text: En el papel ella era la dueña, y nadie le decía que no a una orden.
+  text: Sobre el papel, Isabel mandaba sin oposición, y ninguna orden suya recibía allí una negativa.
   claims:
   - c-cartas
 - n: 118
   scene: context
-  text: 'Pero el papel manda poco en el mundo real: el mundo seguía moviéndose alrededor de su casa.'
+  text: 'Pero el papel tiene alcance limitado: el mundo exterior seguía avanzando alrededor de su casa sin detenerse.'
   claims: []
 - n: 119
   scene: context
-  text: La casa seguía funcionando como siempre, tras muros que el mundo miraba desde lejos.
+  text: Desde fuera, el castillo parecía tranquilo, aunque dentro continuaban rigiendo las mismas costumbres de siempre.
   claims: []
 - n: 120
   scene: escalation
-  text: Pero el mundo ya tenía un palatino con hombres y papeles, y con paciencia para esperar.
+  text: Sin embargo, ya existía un palatino con hombres, documentos y paciencia suficiente para esperar su momento.
   claims:
   - c-thurzo-encargo
 - n: 121
   scene: escalation
-  text: Un hombre con ese cargo, y con un rey encima, podía empezar a hacer preguntas.
+  text: Un cargo así, sometido además al rey, permitía a Thurzó empezar a formular preguntas sobre la casa.
   claims: []
 - n: 122
   scene: escalation
-  text: 'Las preguntas hechas a un palatino dejan de ser solo preguntas: se escriben, se firman, y viajan.'
+  text: 'Una pregunta de un palatino deja de ser conversación: se redacta, se firma y viaja.'
   claims: []
 - n: 123
   scene: escalation
-  text: Esos papeles, una vez firmados por el palatino, viajaban directos hasta la casa señalada en el pueblo.
+  text: Aquellos documentos, una vez firmados y sellados, partían hacia la casa señalada sin esperar respuesta previa.
   claims: []
 - n: 124
   scene: escalation
-  text: Thurzó seguía siendo el guardián de la familia, y su cargo, por ahora, no decía otra cosa.
+  text: De momento, Thurzó continuaba siendo únicamente el protector encargado por el difunto esposo, y nada más que eso.
   claims:
   - c-thurzo-encargo
 - n: 125
   scene: context
-  text: Y la casa no daba cuentas dentro, y tampoco las daba fuera a ningún juez.
+  text: La casa no rendía cuentas ni dentro ni fuera, ante juez alguno del exterior.
   claims: []
 - n: 126
   scene: escalation
-  text: ¿Y si llega el día en que ese guardián empuja la puerta, entra, y mira dentro?
+  text: ¿Qué ocurriría si ese protector entrara un día, cruzara el patio y mirara dentro?
   claims: []
 - n: 127
   scene: context
-  text: La casa, la viuda, el guardián y su cargo ya están puestos, y ahora entran los papeles.
+  text: Con la casa, la viuda y el protector ya presentados, ahora comienzan a entrar los documentos del caso.
   claims: []
 - n: 128
   scene: context
-  text: 'La orden llegó del rey en mil seiscientos diez, en primavera: había que investigar la casa, y Thurzó obedeció.'
+  text: En primavera de mil seiscientos diez, el rey Matías ordenó investigar el castillo, y Thurzó obedeció.
   claims:
   - c-investigacion
 - n: 129
   scene: context
-  text: 'Thurzó no fue de pueblo en pueblo: envió a dos notarios a tomar declaraciones en su nombre.'
+  text: 'Thurzó no recorrió las aldeas: mandó a Mozes Czirdky y a Andras Keresztury a recoger declaraciones.'
   claims:
   - c-investigacion
 - n: 130
   scene: escalation
-  text: Los notarios iban de aldea en aldea con la hoja abierta, y la tinta lista para escribir.
+  text: Los notarios iban de pueblo en pueblo, con la hoja abierta y la tinta lista.
   claims:
   - c-investigacion
 - n: 131
   scene: escalation
-  text: Cada palabra quedaba escrita, y el notario la pasaba en limpio sin añadir su juicio.
+  text: Anotaban fielmente las palabras recibidas y las pasaban a limpio después, sin agregar opiniones propias al texto.
   claims:
   - c-investigacion
 - n: 132
   scene: escalation
-  text: 'Las declaraciones entraron en gran número: cincuenta y dos en octubre, y más de trescientas después.'
+  text: 'Las declaraciones entraron por decenas: cincuenta y dos en octubre, y más de trescientas después.'
   claims:
   - c-declaraciones
 - n: 133
   scene: escalation
-  text: 'Pero la mayoría no había visto nada: repetía lo que oía de boca en boca.'
+  text: 'La mayoría de quienes hablaron no habían presenciado los hechos: repetían relatos recibidos de una boca a otra.'
   claims:
   - c-declaraciones
 - n: 134
   scene: escalation
-  text: 'Y aquí está el hueco: antes de ese año no consta ni una queja presentada.'
+  text: 'Frente a esa avalancha falta un dato anterior: hasta entonces no constaba ninguna denuncia presentada ante autoridad alguna.'
   claims:
   - c-queja
 - n: 135
   scene: escalation
-  text: 'Los rumores ya no bastaban para el palatino: hacía falta entrar en la casa y mirar dentro.'
+  text: 'Para el palatino el rumor ya no bastaba: había que entrar y mirar dentro.'
   claims:
   - c-redada
 - n: 136
   scene: escalation
-  text: El veintinueve de diciembre de mil seiscientos diez, Thurzó entró en el castillo con hombres armados.
+  text: El veintinueve de diciembre de mil seiscientos diez, Thurzó cruzó la puerta de Csejte acompañado por hombres armados.
   claims:
   - c-redada
 - n: 137
   scene: escalation
-  text: 'No entró a escondidas: entró de día, con testigos, para que cada paso quedara escrito.'
+  text: La entrada se hizo de día y con testigos presentes, para que cada actuación quedara asentada por escrito.
   claims:
   - c-redada
 - n: 138
   scene: escalation
-  text: Allí halló a una joven que seguía viva, y que pudo hablar después de la entrada.
+  text: Encontraron allí a una joven que aún vivía, y pudo hablar tras la entrada.
   claims:
   - c-viva
 - n: 139
   scene: escalation
-  text: Dejaron a la condesa arrestada en su castillo, esperando una decisión que tardó.
+  text: Dejaron detenida a Isabel en su castillo, esperando una decisión lenta.
   claims:
   - c-redada
 - n: 140
   scene: escalation
-  text: La casa empezó a rendir cuentas, ante el palatino y ante el rey.
+  text: Desde entonces, la casa respondió ante palatino y rey por lo ocurrido dentro.
   claims: []
 - n: 141
   scene: escalation
-  text: 'Con la entrada hecha en el castillo, el caso siguió adelante: los papeles continuaron su camino.'
+  text: 'El caso no se detuvo tras la entrada: mensajeros y papeles siguieron viajando.'
   claims:
   - c-redada
 - n: 142
   scene: context
-  text: De la casa salieron cuatro personas a juicio, y sus nombres quedaron en el acta.
+  text: Apartaron a cuatro sirvientes de la casa para juzgarlos, y el acta conservó sus nombres.
   claims:
   - c-cuatro
 - n: 143
   scene: context
-  text: Eran cuatro personas del servicio del castillo, las que obedecían cada día dentro de esos muros.
+  text: Eran Ilona Jó, Dorottya Szentes, János Újváry y Katarina Benická, gente del servicio diario.
   claims:
   - c-cuatro
 - n: 144
   scene: escalation
-  text: Los interrogaron bajo tortura, porque en aquel siglo ese era el modo habitual de sacar una confesión.
+  text: Bajo tortura fueron interrogados los cuatro, siguiendo una práctica judicial frecuente en aquel siglo para forzar confesiones.
   claims:
   - c-tortura
 - n: 145
   scene: escalation
-  text: 'Y de la tortura muchas veces no quedaba papel: lo que quedaba era solo la confesión.'
+  text: 'La tortura rara vez quedaba anotada en los libros: en el archivo solía permanecer solamente la confesión obtenida.'
   claims:
   - c-tortura
 - n: 146
   scene: escalation
-  text: 'Esas confesiones dejaron cifras escritas en el papel: desde treinta y seis muertes hasta cincuenta y una.'
+  text: 'Aquellas confesiones contenían conteos precisos de muertes: desde treinta y seis hasta cincuenta y una, según cada declaración.'
   claims:
   - c-confesiones
 - n: 147
   scene: escalation
-  text: 'Y esas cifras no cuadraban entre sí: cada confesión daba un número distinto en la sala.'
+  text: 'Las cantidades no coincidían entre declarante y declarante: cada uno entregó una cifra distinta durante los interrogatorios.'
   claims:
   - c-confesiones
 - n: 148
   scene: escalation
-  text: 'Esto hay que oírlo con cuidado: una confesión sacada bajo tortura no prueba ninguna muerte.'
+  text: 'Conviene escuchar este punto con atención: confesar bajo presión no demuestra por sí solo ninguna muerte concreta.'
   claims:
   - c-confesiones
 - n: 149
   scene: escalation
-  text: Eran números sacados bajo presión, y el caso tuvo que cargar con ellos durante un tiempo.
+  text: Esas cifras nacieron bajo coacción, y el proceso tuvo que arrastrarlas después como si fueran hechos establecidos.
   claims:
   - c-confesiones
 - n: 150
   scene: context
-  text: El caso pasó a Bytča, donde estaba la corte del palatino y los jueces.
+  text: El expediente viajó después hasta Bytča, donde residía la corte del palatino y donde actuaban los jueces encargados.
   claims:
   - c-bytca
 - n: 151
   scene: reveal
-  text: El dos y el siete de enero de mil seiscientos once, los criados fueron juzgados allí en Bytča.
+  text: El dos y el siete de enero de mil seiscientos once, en Bytča juzgaron a los criados.
   claims:
   - c-bytca
 - n: 152
   scene: reveal
-  text: Los jueces cargaron ochenta muertes, y esa cifra quedó en un acta sellada.
+  text: El tribunal consignó ochenta muertes en la acusación, y dejó esa cifra asentada en un acta debidamente sellada.
   claims:
   - c-80
 - n: 153
   scene: reveal
-  text: Tres de los cuatro fueron ejecutados, y Katarina Benická quedó encerrada de por vida después del juicio.
+  text: Tres de los acusados fueron ejecutados tras la sentencia, y Katarina Benická permaneció encerrada de por vida.
   claims:
   - c-bytca
 - n: 154
   scene: reveal
-  text: 'Pero falta la parte principal: la gran acusada nunca compareció ante ese tribunal de Bytča.'
+  text: La acusada principal, en cambio, nunca se presentó ante los jueces de Bytča para responder por los cargos.
   claims:
   - c-ausente
 - n: 155
   scene: reveal
-  text: 'La sentencia se pronunció sin que ella estuviera presente: la acusada no estuvo allí.'
+  text: 'Dictaron sentencia sin Isabel presente: juzgaron a los criados en su ausencia.'
   claims:
   - c-ausente
 - n: 156
   scene: reveal
-  text: 'Y las muchachas no tienen nombre en el acta: casi nadie anotó sus nombres en aquellos días.'
+  text: En el acta del juicio, las muchachas carecen casi todas de nombre propio.
   claims:
   - c-nombres-olvidados
 - n: 157
   scene: context
-  text: 'Queda una pregunta que el papel no cierra: por qué Thurzó actuó como actuó en el caso.'
+  text: 'Queda una pregunta abierta: qué impulsó a Thurzó a actuar así en este caso.'
   claims:
   - c-conspiracion
 - n: 158
   scene: turn
-  text: 'Unos investigadores hablan de intereses ocultos detrás del caso: dinero, tierras, y poder en la corte.'
+  text: Algunos investigadores sospechan intereses de dinero, tierras y posición cortesana ocultos detrás de la actuación del palatino.
   claims:
   - c-conspiracion
 - n: 159
   scene: turn
-  text: Otros responden que el procedimiento fue el normal de su tiempo, y que no hace falta otro motivo.
+  text: Otros sostienen que siguió el procedimiento habitual de su época, sin otro móvil.
   claims:
   - c-conspiracion
 - n: 160
   scene: turn
-  text: 'Esa discusión sigue abierta: se nombra muchas veces, pero nadie la puede cerrar.'
+  text: 'La controversia continúa abierta entre ambas lecturas: se discute mucho, pero ningún documento la resuelve por completo.'
   claims:
   - c-conspiracion
 - n: 161
   scene: turn
-  text: 'Nadie lo prueba del todo hoy: ni quienes acusan al palatino, ni quienes defienden su actuación.'
+  text: Nadie lo demuestra hoy por completo, ni acusando ni defendiendo al palatino.
   claims:
   - c-conspiracion
 - n: 162
   scene: context
-  text: 'Y ahora viene lo decisivo: hay que mirar de dónde salieron los números más grandes.'
+  text: 'Queda un examen aparte: el origen de las cifras más altas posteriores.'
   claims: []
 - n: 163
   scene: turn
-  text: El número más grande no salió de las confesiones, ni del acta del tribunal de Bytča.
+  text: La mayor cifra no salió de las confesiones, ni del acta de Bytča.
   claims:
   - c-650
 - n: 164
   scene: turn
-  text: Salió de una muchacha de servicio, Susana, que declaró esas palabras ante los notarios del caso.
+  text: Apareció en la declaración de Susana, sirvienta de la casa, ante los notarios.
   claims:
   - c-650
 - n: 165
   scene: turn
-  text: Y era una muchacha todavía casi una niña, y eso también pesa mucho sobre su declaración.
+  text: Susana era todavía casi una niña cuando declaró, y su juventud obliga a valorar su testimonio con cautela.
   claims:
   - c-650
 - n: 166
   scene: turn
-  text: Ella dijo que la señora llevaba un registro, con seiscientas cincuenta víctimas escritas una a una.
+  text: Dijo que Isabel guardaba un registro, con seiscientas cincuenta víctimas anotadas.
   claims:
   - c-650
 - n: 167
   scene: turn
-  text: 'Pero hay que mirar de dónde venía esa cifra: Susana nunca vio ningún registro con sus ojos.'
+  text: 'Al revisar el origen, aparece una limitación importante: Susana aseguró no haber visto personalmente ese supuesto libro.'
   claims:
   - c-650
 - n: 168
   scene: turn
-  text: Repetía lo que decía haber visto Jakab Szilvásy, un funcionario de la casa de la condesa.
+  text: Aquello procedía de Jakab Szilvásy, funcionario de la casa, que afirmaba haberlo visto.
   claims:
   - c-650
 - n: 169
   scene: turn
-  text: 'Y ahí se corta la cadena: a Szilvásy nunca lo llamaron a declarar, y nunca confirmó nada.'
+  text: 'Ahí se rompe la cadena: jamás citaron a Szilvásy, y nunca confirmó nada.'
   claims:
   - c-registro-vacio
 - n: 170
   scene: turn
-  text: 'El registro nunca estuvo sobre la mesa: nadie lo presentó, nadie lo abrió, nadie contó hojas.'
+  text: El registro nunca estuvo ante los jueces, ni se abrió un libro semejante.
   claims:
   - c-registro-vacio
 - n: 171
   scene: turn
-  text: 'Dicho sin rodeos: el registro de las seiscientas cincuenta no está en el expediente.'
+  text: 'Para decirlo claramente: el registro de seiscientas cincuenta víctimas no forma parte del expediente conservado.'
   claims:
   - c-registro-vacio
 - n: 172
   scene: turn
-  text: 'Es un dato sin objeto detrás: no hay registro, no hay acta, ni testigo que lo sostenga.'
+  text: 'Es una cifra sin respaldo: falta el libro, falta el acta, falta el testigo.'
   claims:
   - c-registro-vacio
 - n: 173
   scene: turn
-  text: 'Lo mismo pasa con el baño de sangre: es lo más terrible de la leyenda posterior.'
+  text: Algo parecido ocurre con el baño de sangre, la imagen más famosa y terrible de la leyenda posterior.
   claims:
   - c-sin-bano1610
 - n: 174
   scene: turn
-  text: Ese baño no aparece en ningún papel de mil seiscientos diez, ni de mil seiscientos once.
+  text: No figura en ningún documento de mil seiscientos diez, ni de mil seiscientos once.
   claims:
   - c-sin-bano1610
 - n: 175
   scene: turn
-  text: Ni una sola declaración de aquella época habla de baños de sangre, en ningún lugar.
+  text: Entre todas las declaraciones de aquellos años, ninguna habla de baños de sangre ni una sola vez.
   claims:
   - c-sin-bano1610
 - n: 176
   scene: turn
-  text: La primera impresión fue en mil setecientos veintinueve, más de un siglo después.
+  text: Se imprimió por primera vez en mil setecientos veintinueve, más de un siglo después.
   claims:
   - c-1729
 - n: 177
   scene: turn
-  text: El motivo de la vanidad llegó con esa historia tardía, ya impresa, ya sin testigos vivos.
+  text: El motivo de la vanidad llegó con esa versión impresa, cuando ya no quedaba testigo vivo.
   claims:
   - c-1729
 - n: 178
   scene: turn
-  text: 'El baño de sangre no está en los papeles: apareció impreso mucho después, y eso está probado.'
+  text: 'El baño no está en los papeles de la época: apareció impreso mucho después.'
   claims:
   - c-1729
 - n: 179
   scene: context
-  text: El juicio terminó y el acta quedó sellada, pero la historia siguió después del tribunal.
+  text: Concluyó el juicio a los criados y se selló el acta, pero la historia siguió fuera.
   claims: []
 - n: 180
   scene: context
-  text: Quedan una mujer encerrada, un castillo cerrado, y un número que ya no cabe en el expediente.
+  text: Quedaron una mujer confinada, un castillo cerrado y una cifra desbordante que ya no cabía en el expediente.
   claims: []
 - n: 181
   scene: context
-  text: Lo último de esta historia pasó fuera del tribunal, y afectó directamente a ella.
+  text: Lo último ocurrió fuera del tribunal, y afectó directamente a la condesa.
   claims: []
 - n: 182
   scene: context
-  text: 'Los criados fueron juzgados, y ella nunca fue juzgada: nadie le leyó una sentencia en voz alta.'
+  text: 'Juzgaron a los sirvientes, pero nunca juzgaron a Isabel: ninguna sentencia se leyó ante ella en público.'
   claims:
   - c-ausente
 - n: 183
   scene: context
-  text: 'La dejaron encerrada en Csejte sin juicio: el rey pidió un juicio hasta mil seiscientos trece, y nunca se hizo.'
+  text: Quedó encerrada en Csejte sin juicio. El rey pidió un juicio hasta mil seiscientos trece, que nunca se celebró.
   claims:
   - c-encierro
 - n: 184
   scene: context
-  text: Así pasó sus últimos años encerrada, lejos de los pueblos de abajo, que seguían hablando de ella.
+  text: Pasó encerrada el resto de su vida, mientras los pueblos seguían hablando de ella.
   claims:
   - c-encierro
 - n: 185
   scene: context
-  text: 'Los años pasaban despacio en una casa cerrada: cada día se parecía mucho al día anterior.'
+  text: En casa cerrada los años pasaban despacio, y cada jornada imitaba a la anterior.
   claims: []
 - n: 186
   scene: context
-  text: 'Nadie subía de los pueblos a verla: de ella solo bajaba un cuento junto al fuego.'
+  text: 'Nadie subía a verla desde los pueblos: solo bajaba un relato junto al fuego.'
   claims: []
 - n: 187
   scene: context
-  text: Murió a mediados de agosto de mil seiscientos catorce, con unos cincuenta y cuatro años.
+  text: Murió a mediados de agosto de mil seiscientos catorce, con una edad aproximada de cincuenta y cuatro años.
   claims:
   - c-muerte
 - n: 188
   scene: context
-  text: Murió encerrada y sin juicio, tras cuatro años enteros sin salir de su propio castillo de Csejte.
+  text: Falleció encerrada y sin juicio, tras pasar cuatro años completos sin abandonar el castillo de Csejte.
   claims:
   - c-encierro
   - c-muerte
 - n: 189
   scene: context
-  text: Con su muerte se cerró la posibilidad de juzgarla, y ningún tribunal pudo llamarla a declarar.
+  text: Su muerte clausuró cualquier posibilidad de procesarla, y ningún tribunal pudo citarla ya para declarar.
   claims:
   - c-encierro
 - n: 190
   scene: context
-  text: 'Lo firme es claro: nadie le dictó sentencia, y el archivo conserva ese silencio.'
+  text: 'Esto permanece firme: nadie pronunció una condena contra ella, y el archivo guarda ese vacío sin explicación.'
   claims:
   - c-encierro
 - n: 191
   scene: context
-  text: El castillo se quedó sin señora, y el tiempo hizo su trabajo despacio, sin prisa.
+  text: El castillo quedó sin señora, y el paso silencioso de los años fue deteriorándolo lentamente, piedra a piedra.
   claims: []
 - n: 192
   scene: context
-  text: 'El expediente no dice quién heredó las tierras: el castillo pasó con los años a otras manos.'
+  text: 'El archivo no nombra a ningún heredero de las tierras: el castillo pasó a otras manos.'
   claims: []
 - n: 193
   scene: context
-  text: 'Queda una pregunta sin cerrar: quién ganó con aquellas tierras, y quién ganó con el caso.'
+  text: 'Permanece sin cerrar esta pregunta: quién se benefició finalmente de aquellas tierras y de la resolución del caso.'
   claims:
   - c-conspiracion
 - n: 194
   scene: context
-  text: El expediente nombra a los muertos y a varios ganadores, pero no nombra al heredero.
+  text: El expediente nombra muertos y beneficiarios, pero guarda silencio sobre el heredero.
   claims: []
 - n: 195
   scene: context
-  text: Si hubo intereses de tierra y dinero detrás, el expediente no los prueba de ningún lado.
+  text: De haber intereses económicos detrás, el expediente no los prueba en ningún sentido.
   claims:
   - c-conspiracion
 - n: 196
   scene: context
-  text: 'Lo que sí viajó fue el número: salió del expediente, y empezó a vivir en las bocas.'
+  text: 'La cifra sí viajó: salió del expediente y empezó a correr de boca en boca.'
   claims:
   - c-circula
 - n: 197
   scene: escalation
-  text: Viajó de cocina en cocina y de camino en camino, sin papel que lo sujetara.
+  text: Pasó de cocina en cocina y de camino en camino, cada vez con menos documentos que la sujetaran.
   claims:
   - c-circula
 - n: 198
   scene: escalation
-  text: Cada boca que repetía la cifra la dejaba más grande, y más segura para todos.
+  text: Cada narrador que la repetía la agrandaba un poco, y entregaba la versión siguiente con mayor seguridad.
   claims:
   - c-circula
 - n: 199
   scene: escalation
-  text: En los pueblos cercanos, la historia se guardó como una advertencia, y dejó de ser un caso.
+  text: Cerca del castillo guardaron el relato como advertencia, y dejó de ser un caso.
   claims: []
 - n: 200
   scene: escalation
-  text: 'Una madre señalaba el castillo y decía a su niña: de allí no se vuelve igual.'
+  text: Mostrando la colina, una madre advertía a su niña del peligro de aquel camino.
   claims: []
 - n: 201
   scene: escalation
-  text: 'Ese aviso viajó más lejos que los papeles del caso: no necesitaba tinta, ni sello, ni escriba.'
+  text: Esa advertencia viajó más lejos que cualquier documento judicial, porque no precisaba tinta, sello ni escribano para continuar.
   claims: []
 - n: 202
   scene: escalation
-  text: Con tanto viaje, el número perdió su primera boca, y también el pueblo que lo oyó.
+  text: Tras tanto viaje perdió la cifra su primera boca, y también su aldea inicial.
   claims: []
 - n: 203
   scene: escalation
-  text: Algunos libros guardaron durante años la cifra mayor del caso, y hoy incluso esos libros la dudan.
+  text: Libros posteriores repitieron la cifra máxima durante años, aunque hoy la dudan.
   claims:
   - c-record
 - n: 204
   scene: escalation
-  text: La leyenda se imprimió más de un siglo después, con el baño de sangre ya dentro.
+  text: Un siglo más tarde la leyenda se imprimió, ya con el baño de sangre dentro.
   claims:
   - c-1729
 - n: 205
   scene: escalation
-  text: 'Ese baño no estaba en los papeles de mil seiscientos diez: estaba en el miedo posterior.'
+  text: 'Ese baño faltaba en los papeles de mil seiscientos diez: vivía en el temor posterior.'
   claims:
   - c-sin-bano1610
 - n: 206
   scene: escalation
-  text: Así, lo que empezó como un caso y unas tierras se convirtió, después, en otra historia.
+  text: Así, un caso de tierras se transformó con el tiempo en otra narración.
   claims:
   - c-circula
 - n: 207
   scene: escalation
-  text: Un procedimiento con tierras y papeles se convirtió, en la memoria, en la caza de una vampiresa.
+  text: Un trámite judicial y patrimonial se volvió, en la memoria, cacería de vampiresa.
   claims:
   - c-circula
 - n: 208
   scene: escalation
-  text: La leyenda fue creciendo en los pueblos, y los papeles quedaron aparte, guardados y olvidados.
+  text: La versión legendaria creció entre la población, mientras los documentos quedaban relegados a un fondo silencioso y olvidado.
   claims: []
 - n: 209
   scene: escalation
-  text: 'Lo que se recordaba ya no era la señora de los papeles: era la vampiresa de los caminos.'
+  text: Con el tiempo, la imagen de la administradora cedió ante la vampiresa de los caminos.
   claims: []
 - n: 210
   scene: context
-  text: Antes de cerrar, hay que decir una cosa que el ruido dejó fuera.
+  text: Antes de terminar, conviene señalar un aspecto que el estruendo de la leyenda mantuvo fuera del centro.
   claims: []
 - n: 211
   scene: context
-  text: Las muchachas del caso no fueron un número, ni una advertencia para las niñas que vinieran después.
+  text: Las jóvenes del caso exceden cualquier cifra, y tampoco sirven solo como advertencia posterior.
   claims:
   - c-nombres-olvidados
 - n: 212
   scene: context
-  text: Eran personas con nombre en su pueblo, y con una casa que las esperaba cada noche.
+  text: Tenían nombre en su pueblo y una casa esperándolas cada noche, como personas reales.
   claims:
   - c-nombres-olvidados
 - n: 213
   scene: context
-  text: 'Sus nombres merecían leerse, y no se leyeron nunca: ese peso queda con la historia.'
+  text: 'Queda una deuda mínima: nadie leyó en voz alta unos nombres que debieron escucharse.'
   claims:
   - c-nombres-olvidados
 - n: 214
   scene: context
-  text: Eso es lo único que el papel les debe todavía, y aquí queda dicho.
+  text: Lo único que puede devolverles hoy el relato es esa mención, y aquí queda hecha sin rodeos.
   claims: []
 - n: 215
   scene: closure
-  text: Quedan dos cosas firmes que el papel sí sostiene, y una tercera que no cierra.
+  text: Permanecen dos conclusiones sólidas respaldadas por los documentos, y una tercera cuestión que continúa sin solución.
   claims: []
 - n: 216
   scene: closure
-  text: 'Esto queda firme: el baño de sangre no está en papel de mil seiscientos diez u once.'
+  text: 'Es firme: ningún papel de mil seiscientos diez u once menciona el baño de sangre.'
   claims:
   - c-sin-bano1610
 - n: 217
   scene: closure
-  text: 'Y esto también queda claro: el registro de las seiscientas cincuenta nunca apareció ante nadie.'
+  text: 'La segunda también es firme: el registro de seiscientas cincuenta víctimas nunca llegó a presentarse ante los investigadores.'
   claims:
   - c-registro-vacio
 - n: 218
   scene: closure
-  text: 'Las dos se dicen sin añadir nada: el baño no está en el papel, y el registro tampoco apareció.'
+  text: 'Ambos hechos se enuncian sin añadir nada: falta el baño en el archivo, y falta el registro.'
   claims: []
 - n: 219
   scene: closure
-  text: Sobre esas dos cosas el papel es claro, y no deja ninguna duda en el expediente.
+  text: Sobre esas dos ausencias, la documentación disponible no ofrece margen razonable para sostener lo contrario.
   claims: []
 - n: 220
   scene: closure
-  text: Lo firme se dice con claridad, y lo abierto queda abierto, sin forzar respuesta falsa.
+  text: Lo probado debe decirse con firmeza, y lo no probado debe quedar abierto sin inventar una respuesta tranquilizadora.
   claims: []
 - n: 221
   scene: closure
-  text: 'Lo que no está cerrado es otra cosa: lo que fue esa mujer, y hasta dónde llegó.'
+  text: 'El interrogante pendiente es distinto: qué fue exactamente esa mujer, y hasta dónde llegó realmente aquella conducta.'
   claims: []
 - n: 222
   scene: closure
-  text: 'Ni el acta ni la leyenda cierran eso: queda abierto para quien mire los papeles hoy.'
+  text: 'Ni el acta ni la leyenda lo cierran: queda abierto para quien examine los papeles.'
   claims: []
 - n: 223
   scene: closure
-  text: 'Dejarla abierta no es rendirse sin más: es la manera honesta de cerrar esta historia.'
+  text: 'Mantenerla abierta no equivale a renunciar: equivale a cerrar el relato reconociendo los límites reales de la evidencia.'
   claims: []
 - n: 224
   scene: closure
-  text: Y la pregunta vuelve a ti, porque las piezas están ya sobre la mesa.
+  text: Ahora la pregunta regresa a ti, porque las piezas esenciales ya se han colocado sobre la mesa.
   claims: []
 - n: 225
   scene: closure
-  text: ¿Vampira de las historias, o mujer de su mundo y de sus papeles? O algo entre las dos.
+  text: ¿Vampiresa de los cuentos, o mujer de su época y sus papeles? ¿O algo intermedio entre ambas?
   claims: []
 - n: 226
   scene: closure
-  text: 'El papel no decide esa parte: dio todo lo guardado, y ahí se detuvo para siempre.'
+  text: 'El papel no decide esa parte: entregó lo conservado y allí se detuvo.'
   claims: []
 - n: 227
   scene: closure
-  text: 'La decisión te toca a ti: el papel fue claro en lo suyo, y en esto guardó silencio.'
+  text: 'Decidir corresponde ahora al espectador: el material probado es claro, y el resto quedó expresamente sin resolver.'
   claims: []
 - n: 228
   scene: closure
-  text: 'Esa respuesta la dejas tú: es lo único que el archivo dejó abierto.'
+  text: 'Esa respuesta pendiente la decides tú: es lo único abierto en el archivo.'
   claims: []
 - n: 229
   scene: closure
-  text: 'Los papeles ya hablaron, y el expediente se cierra aquí: la última pieza la pones tú.'
+  text: Los papeles expusieron su versión, y el expediente se cierra con la última pieza en tus manos.
   claims: []

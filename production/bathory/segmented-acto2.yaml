@@ -24,7 +24,7 @@
 episode: pasado-oscuro/production-bathory-acto2
 lines:
 - scene: context
-  text: 'El mundo estaba en pie: la casa que mandaba, la niña noble, la guerra del sur viva.'
+  text: 'Ya están las piezas: una niña noble, una casa que manda y la guerra al sur.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -36,7 +36,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'La guerra del sur terminó, pero antes de terminar se llevó a uno de los suyos.'
+  text: 'La guerra del sur terminó, pero antes arrebató a la familia a uno de los suyos.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -48,7 +48,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Ferenc Nádasdy murió el cuatro de enero de mil seiscientos cuatro, el soldado de la frontera.'
+  text: 'Ferenc Nádasdy, el soldado que defendía la frontera, murió el cuatro de enero de mil seiscientos cuatro.'
   voice: narration
   speaker: null
   pause_after_ms: 1000
@@ -63,7 +63,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Quedó viuda muy pronto, con las tierras, con los niños, y con un mando enorme.'
+  text: 'Quedó viuda siendo aún joven, con las tierras, los hijos y un mando enorme.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -75,7 +75,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Sostener esa casa era un trabajo entero, y no dejaba tiempo para mirar alrededor.'
+  text: 'Mantener en pie aquella casa exigía un trabajo completo, y apenas dejaba horas para mirar hacia otra parte.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -87,7 +87,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Nadie le enseñó a mandar en esa casa, y todo el poder cayó sobre sus manos.'
+  text: 'Nadie la había preparado para ejercer ese mando, y de pronto todo el poder recayó en sus manos.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -99,7 +99,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Su hijo mayor era un niño, y la ley no dejaba que ella mandara por él.'
+  text: 'Su hijo mayor era todavía menor, y la ley impedía que ella lo tutelara.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -111,7 +111,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Un tutor educó al heredero, pero los papeles de la casa siguieron saliendo de sus manos.'
+  text: 'Un tutor educaba al heredero, pero los papeles seguían saliendo de manos de Isabel.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -123,7 +123,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Ella manejaba los negocios de la familia: no había otra persona que supiera llevarlos bien.'
+  text: 'Ella llevaba las cuentas y los negocios familiares, porque nadie más en la casa sabía hacerlo con solvencia.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -135,7 +135,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Su mando llegaba a varios castillos y pueblos, y allí la gente obedecía sin otra salida.'
+  text: 'Su autoridad alcanzaba varios castillos y pueblos enteros, donde la gente obedecía sin conocer otra autoridad cercana.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -147,7 +147,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Esa gente conocía solo la colina, el camino y el castillo, y apenas salía de ese mundo.'
+  text: 'Esa gente vivía entre colina, camino y castillo, y apenas salía de aquel horizonte.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -159,7 +159,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Dentro mandaba ella sola, y fuera el rey y su palatino tenían la última palabra.'
+  text: 'En el interior mandaba Isabel sin discusión; fuera, el rey y su palatino conservaban la palabra decisiva.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -171,7 +171,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Ante la corte seguía siendo la viuda del defensor de la frontera, y ese nombre pesaba.'
+  text: 'Ante la corte continuaba siendo la viuda del defensor de la frontera, y ese título todavía pesaba.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -183,7 +183,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Con los años vinieron pleitos por todas partes, y su vida se hizo más solitaria.'
+  text: 'Llegaron pleitos por todas partes con los años, y su vida se volvió más solitaria.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -195,7 +195,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Tuvo que defender sus tierras y sus rentas de vecinos poderosos, pleito tras pleito, año tras año.'
+  text: 'Defendió tierras y rentas contra vecinos poderosos, pleito tras pleito y año tras año.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -207,7 +207,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Su castillo quedaba apartado, entre colinas y caminos, lejos del ruido de la corte.'
+  text: 'El castillo quedaba apartado entre colinas, con caminos pobres y muy lejos del movimiento habitual de la corte.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -219,7 +219,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'El hombre del rey con más peso sobre los nobles era György Thurzó, el palatino de Hungría.'
+  text: 'Sobre los nobles pesaba entonces, por encargo real, György Thurzó: el palatino de Hungría.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -234,7 +234,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Cuando murió su marido, Thurzó recibió un encargo claro: cuidar de la viuda y de los hijos.'
+  text: 'Al morir su esposo, Thurzó asumió un encargo preciso: velar por la viuda y por los hijos pequeños.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -246,7 +246,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Ese encargo le daba derecho a entrar, y le daba también un ojo fijo sobre ella.'
+  text: 'Ese encargo le abría las puertas de la casa, y le concedía además una vigilancia constante sobre ella.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -258,7 +258,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Thurzó cumplía su cargo en la corte, y la viuda el suyo en casa: mandar y aguantar.'
+  text: 'Thurzó ejercía su cargo en la corte; Isabel ejercía el suyo en casa, mandando y soportando las consecuencias.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -270,7 +270,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'La Guerra Larga con el otomano terminó en mil seiscientos seis, y la frontera quedó en calma.'
+  text: 'La guerra contra el otomano terminó en mil seiscientos seis, y la frontera entró en calma.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -285,7 +285,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Los soldados volvieron a sus pueblos con la paz, y las fortalezas quedaron casi vacías.'
+  text: 'Muchos soldados regresaron a sus aldeas, y las fortalezas del sur quedaron casi vacías durante la paz.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -297,7 +297,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Sin guerra que los ocupara, los nobles miraban cada vez más hacia la corte y el rey.'
+  text: 'Sin guerra que los ocupara, los nobles miraban cada vez más hacia la corte.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -309,7 +309,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Era señora dentro de su casa y vasalla del rey fuera: las dos cargas pesaban sobre ella.'
+  text: 'Dentro de casa era señora absoluta; fuera respondía ante la corona, y ambas obligaciones pesaban sobre sus hombros.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -321,7 +321,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'El rey quería orden, y para guardar ese orden entre los nobles estaba el palatino.'
+  text: 'El rey necesitaba orden entre los nobles, y para imponer ese orden contaba con la autoridad del palatino.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -333,7 +333,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'La muerte del marido no cambió la regla de la casa: la regla seguía siendo solo suya.'
+  text: 'La muerte de Ferenc no alteró las costumbres de la casa: la autoridad interior continuó concentrada en Isabel.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -345,7 +345,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Los siervos seguían atados a la tierra, y ahora una sola mujer decidía por toda la casa.'
+  text: 'Los siervos seguían ligados a la tierra, y una sola señora decidía en la casa.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -357,7 +357,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'El trabajo no paraba nunca: cocinas, campos, hilos, camas, la misma lista de tareas cada día.'
+  text: 'El trabajo continuaba sin pausa: cocinas encendidas, campos labrados, hilos y camas, la misma tarea en cada jornada.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -369,7 +369,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Después los testigos contaron que muchas muchachas llegaron por ofertas de trabajo.'
+  text: 'Tiempo después, los testimonios explicaron que muchas muchachas llegaron hasta allí atraídas por promesas de trabajo.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -381,7 +381,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Otras venían de familias nobles pobres, enviadas por sus padres a aprender el modo de los grandes.'
+  text: 'Otras procedían de familias nobles pobres, enviadas por sus padres a aprender aquel trato.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -393,7 +393,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Algunas familias empezaron a esconder a sus hijas: el nombre de esa casa ya daba miedo.'
+  text: 'Algunas familias comenzaron a ocultar a sus hijas, porque el nombre de aquella casa ya producía temor.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -405,7 +405,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Un testigo de la casa dijo después: no conocía el nombre de todas las muchachas.'
+  text: 'Un criado de la casa lo declaró después: desconocía el nombre de muchas muchachas.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -417,7 +417,7 @@ lines:
   gap: gap-nombres
   cta: null
 - scene: escalation
-  text: 'Otros testigos vieron después, en otros pueblos, a una muchacha a la que estaban curando las manos.'
+  text: 'En otros pueblos, testigos posteriores vieron a una muchacha a la que ya estaban curándole las manos.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -429,7 +429,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'El castigo no hacía falta anunciarlo en voz alta: en la cocina todos sabían cuándo podía llegar.'
+  text: 'Nadie necesitaba anunciar el castigo en la cocina: todos sabían de sobra cuándo podía caer sobre cualquiera.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -441,7 +441,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Ninguna de esas voces salía de la casa: fuera no había nadie que recogiera esas palabras.'
+  text: 'Esas voces nunca cruzaban los muros: fuera del castillo no había quien escuchara aquellas palabras.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -453,7 +453,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'La casa seguía igual cada día, con su regla de siempre, lejos de todo ojo que la parara.'
+  text: 'La rutina interior seguía su curso de siempre, lejos de cualquier mirada capaz de detenerla desde el exterior.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -465,7 +465,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Esas muchachas sin nombre en los papeles tuvieron madre y trabajo, y un nombre en su pueblo.'
+  text: 'Bajo esos nombres ausentes hubo madres, oficios, pueblos y una identidad que los papeles no registraron.'
   voice: narration
   speaker: null
   pause_after_ms: 1000
@@ -477,7 +477,7 @@ lines:
   gap: gap-nombres
   cta: null
 - scene: context
-  text: 'Merecen que alguien diga sus nombres como personas, y no como una cifra en un papel frío.'
+  text: 'Esas muchachas merecen ser nombradas como personas con historia propia, y no como una simple cifra fría.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -489,7 +489,7 @@ lines:
   gap: gap-nombres
   cta: null
 - scene: context
-  text: 'Eso es todo lo que su memoria pide hoy: un nombre claro, y una persona.'
+  text: 'En el expediente casi todas quedaron sin nombre completo, y esa ausencia forma parte del registro disponible.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -501,7 +501,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Mientras tanto, ella seguía escribiendo cartas, con la letra firme de quien manda.'
+  text: 'Mientras tanto, Isabel seguía escribiendo: cartas firmes, con la seguridad de quien acostumbraba a dar órdenes.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -513,7 +513,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Esas cartas se conservan hoy, ya traducidas, y muestran a una señora que administraba y decidía.'
+  text: 'Esas misivas sobrevivieron en los archivos y hoy se leen traducidas: muestran a una administradora que decidía.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -525,7 +525,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'En el papel ella era la dueña, y nadie le decía que no a una orden.'
+  text: 'Sobre el papel, Isabel mandaba sin oposición, y ninguna orden suya recibía allí una negativa.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -537,7 +537,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Pero el papel manda poco en el mundo real: el mundo seguía moviéndose alrededor de su casa.'
+  text: 'Pero el papel tiene alcance limitado: el mundo exterior seguía avanzando alrededor de su casa sin detenerse.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -549,7 +549,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'La casa seguía funcionando como siempre, tras muros que el mundo miraba desde lejos.'
+  text: 'Desde fuera, el castillo parecía tranquilo, aunque dentro continuaban rigiendo las mismas costumbres de siempre.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -561,7 +561,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Pero el mundo ya tenía un palatino con hombres y papeles, y con paciencia para esperar.'
+  text: 'Sin embargo, ya existía un palatino con hombres, documentos y paciencia suficiente para esperar su momento.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -573,7 +573,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Un hombre con ese cargo, y con un rey encima, podía empezar a hacer preguntas.'
+  text: 'Un cargo así, sometido además al rey, permitía a Thurzó empezar a formular preguntas sobre la casa.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -585,7 +585,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Las preguntas hechas a un palatino dejan de ser solo preguntas: se escriben, se firman, y viajan.'
+  text: 'Una pregunta de un palatino deja de ser conversación: se redacta, se firma y viaja.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -597,7 +597,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Esos papeles, una vez firmados por el palatino, viajaban directos hasta la casa señalada en el pueblo.'
+  text: 'Aquellos documentos, una vez firmados y sellados, partían hacia la casa señalada sin esperar respuesta previa.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -609,7 +609,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Thurzó seguía siendo el guardián de la familia, y su cargo, por ahora, no decía otra cosa.'
+  text: 'De momento, Thurzó continuaba siendo únicamente el protector encargado por el difunto esposo, y nada más que eso.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -621,7 +621,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Y la casa no daba cuentas dentro, y tampoco las daba fuera a ningún juez.'
+  text: 'La casa no rendía cuentas ni dentro ni fuera, ante juez alguno del exterior.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -633,7 +633,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: '¿Y si llega el día en que ese guardián empuja la puerta, entra, y mira dentro?'
+  text: '¿Qué ocurriría si ese protector entrara un día, cruzara el patio y mirara dentro?'
   voice: narration
   speaker: null
   pause_after_ms: 1200

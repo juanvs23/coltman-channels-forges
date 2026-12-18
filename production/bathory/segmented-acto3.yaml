@@ -25,7 +25,7 @@
 episode: pasado-oscuro/production-bathory-acto3
 lines:
 - scene: context
-  text: 'La casa, la viuda, el guardián y su cargo ya están puestos, y ahora entran los papeles.'
+  text: 'Con la casa, la viuda y el protector ya presentados, ahora comienzan a entrar los documentos del caso.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -37,7 +37,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'La orden llegó del rey en mil seiscientos diez, en primavera: había que investigar la casa, y Thurzó obedeció.'
+  text: 'En primavera de mil seiscientos diez, el rey Matías ordenó investigar el castillo, y Thurzó obedeció.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -52,7 +52,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Thurzó no fue de pueblo en pueblo: envió a dos notarios a tomar declaraciones en su nombre.'
+  text: 'Thurzó no recorrió las aldeas: mandó a Mozes Czirdky y a Andras Keresztury a recoger declaraciones.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -67,7 +67,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Los notarios iban de aldea en aldea con la hoja abierta, y la tinta lista para escribir.'
+  text: 'Los notarios iban de pueblo en pueblo, con la hoja abierta y la tinta lista.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -79,7 +79,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Cada palabra quedaba escrita, y el notario la pasaba en limpio sin añadir su juicio.'
+  text: 'Anotaban fielmente las palabras recibidas y las pasaban a limpio después, sin agregar opiniones propias al texto.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -91,7 +91,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Las declaraciones entraron en gran número: cincuenta y dos en octubre, y más de trescientas después.'
+  text: 'Las declaraciones entraron por decenas: cincuenta y dos en octubre, y más de trescientas después.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -106,7 +106,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Pero la mayoría no había visto nada: repetía lo que oía de boca en boca.'
+  text: 'La mayoría de quienes hablaron no habían presenciado los hechos: repetían relatos recibidos de una boca a otra.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -118,7 +118,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Y aquí está el hueco: antes de ese año no consta ni una queja presentada.'
+  text: 'Frente a esa avalancha falta un dato anterior: hasta entonces no constaba ninguna denuncia presentada ante autoridad alguna.'
   voice: narration
   speaker: null
   pause_after_ms: 1000
@@ -133,7 +133,7 @@ lines:
   gap: gap-queja
   cta: null
 - scene: escalation
-  text: 'Los rumores ya no bastaban para el palatino: hacía falta entrar en la casa y mirar dentro.'
+  text: 'Para el palatino el rumor ya no bastaba: había que entrar y mirar dentro.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -145,7 +145,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'El veintinueve de diciembre de mil seiscientos diez, Thurzó entró en el castillo con hombres armados.'
+  text: 'El veintinueve de diciembre de mil seiscientos diez, Thurzó cruzó la puerta de Csejte acompañado por hombres armados.'
   voice: narration
   speaker: null
   pause_after_ms: 1000
@@ -160,7 +160,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'No entró a escondidas: entró de día, con testigos, para que cada paso quedara escrito.'
+  text: 'La entrada se hizo de día y con testigos presentes, para que cada actuación quedara asentada por escrito.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -172,7 +172,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Allí halló a una joven que seguía viva, y que pudo hablar después de la entrada.'
+  text: 'Encontraron allí a una joven que aún vivía, y pudo hablar tras la entrada.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -184,7 +184,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Dejaron a la condesa arrestada en su castillo, esperando una decisión que tardó.'
+  text: 'Dejaron detenida a Isabel en su castillo, esperando una decisión lenta.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -196,7 +196,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'La casa empezó a rendir cuentas, ante el palatino y ante el rey.'
+  text: 'Desde entonces, la casa respondió ante palatino y rey por lo ocurrido dentro.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -208,7 +208,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Con la entrada hecha en el castillo, el caso siguió adelante: los papeles continuaron su camino.'
+  text: 'El caso no se detuvo tras la entrada: mensajeros y papeles siguieron viajando.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -220,7 +220,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'De la casa salieron cuatro personas a juicio, y sus nombres quedaron en el acta.'
+  text: 'Apartaron a cuatro sirvientes de la casa para juzgarlos, y el acta conservó sus nombres.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -235,7 +235,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Eran cuatro personas del servicio del castillo, las que obedecían cada día dentro de esos muros.'
+  text: 'Eran Ilona Jó, Dorottya Szentes, János Újváry y Katarina Benická, gente del servicio diario.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -247,7 +247,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Los interrogaron bajo tortura, porque en aquel siglo ese era el modo habitual de sacar una confesión.'
+  text: 'Bajo tortura fueron interrogados los cuatro, siguiendo una práctica judicial frecuente en aquel siglo para forzar confesiones.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -259,7 +259,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Y de la tortura muchas veces no quedaba papel: lo que quedaba era solo la confesión.'
+  text: 'La tortura rara vez quedaba anotada en los libros: en el archivo solía permanecer solamente la confesión obtenida.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -271,7 +271,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Esas confesiones dejaron cifras escritas en el papel: desde treinta y seis muertes hasta cincuenta y una.'
+  text: 'Aquellas confesiones contenían conteos precisos de muertes: desde treinta y seis hasta cincuenta y una, según cada declaración.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -286,7 +286,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Y esas cifras no cuadraban entre sí: cada confesión daba un número distinto en la sala.'
+  text: 'Las cantidades no coincidían entre declarante y declarante: cada uno entregó una cifra distinta durante los interrogatorios.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -298,7 +298,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Esto hay que oírlo con cuidado: una confesión sacada bajo tortura no prueba ninguna muerte.'
+  text: 'Conviene escuchar este punto con atención: confesar bajo presión no demuestra por sí solo ninguna muerte concreta.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -310,7 +310,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Eran números sacados bajo presión, y el caso tuvo que cargar con ellos durante un tiempo.'
+  text: 'Esas cifras nacieron bajo coacción, y el proceso tuvo que arrastrarlas después como si fueran hechos establecidos.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -322,7 +322,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'El caso pasó a Bytča, donde estaba la corte del palatino y los jueces.'
+  text: 'El expediente viajó después hasta Bytča, donde residía la corte del palatino y donde actuaban los jueces encargados.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -337,7 +337,7 @@ lines:
   gap: null
   cta: null
 - scene: reveal
-  text: 'El dos y el siete de enero de mil seiscientos once, los criados fueron juzgados allí en Bytča.'
+  text: 'El dos y el siete de enero de mil seiscientos once, en Bytča juzgaron a los criados.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -353,7 +353,7 @@ lines:
   gap: null
   cta: null
 - scene: reveal
-  text: 'Los jueces cargaron ochenta muertes, y esa cifra quedó en un acta sellada.'
+  text: 'El tribunal consignó ochenta muertes en la acusación, y dejó esa cifra asentada en un acta debidamente sellada.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -368,7 +368,7 @@ lines:
   gap: null
   cta: null
 - scene: reveal
-  text: 'Tres de los cuatro fueron ejecutados, y Katarina Benická quedó encerrada de por vida después del juicio.'
+  text: 'Tres de los acusados fueron ejecutados tras la sentencia, y Katarina Benická permaneció encerrada de por vida.'
   voice: narration
   speaker: null
   pause_after_ms: 1000
@@ -380,7 +380,7 @@ lines:
   gap: null
   cta: null
 - scene: reveal
-  text: 'Pero falta la parte principal: la gran acusada nunca compareció ante ese tribunal de Bytča.'
+  text: 'La acusada principal, en cambio, nunca se presentó ante los jueces de Bytča para responder por los cargos.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -392,7 +392,7 @@ lines:
   gap: gap-juicio-ella
   cta: null
 - scene: reveal
-  text: 'La sentencia se pronunció sin que ella estuviera presente: la acusada no estuvo allí.'
+  text: 'Dictaron sentencia sin Isabel presente: juzgaron a los criados en su ausencia.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -404,7 +404,7 @@ lines:
   gap: gap-juicio-ella
   cta: null
 - scene: reveal
-  text: 'Y las muchachas no tienen nombre en el acta: casi nadie anotó sus nombres en aquellos días.'
+  text: 'En el acta del juicio, las muchachas carecen casi todas de nombre propio.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -416,7 +416,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Queda una pregunta que el papel no cierra: por qué Thurzó actuó como actuó en el caso.'
+  text: 'Queda una pregunta abierta: qué impulsó a Thurzó a actuar así en este caso.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -428,7 +428,7 @@ lines:
   gap: gap-conspiracion
   cta: null
 - scene: turn
-  text: 'Unos investigadores hablan de intereses ocultos detrás del caso: dinero, tierras, y poder en la corte.'
+  text: 'Algunos investigadores sospechan intereses de dinero, tierras y posición cortesana ocultos detrás de la actuación del palatino.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -440,7 +440,7 @@ lines:
   gap: gap-conspiracion
   cta: null
 - scene: turn
-  text: 'Otros responden que el procedimiento fue el normal de su tiempo, y que no hace falta otro motivo.'
+  text: 'Otros sostienen que siguió el procedimiento habitual de su época, sin otro móvil.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -452,7 +452,7 @@ lines:
   gap: gap-conspiracion
   cta: null
 - scene: turn
-  text: 'Esa discusión sigue abierta: se nombra muchas veces, pero nadie la puede cerrar.'
+  text: 'La controversia continúa abierta entre ambas lecturas: se discute mucho, pero ningún documento la resuelve por completo.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -464,7 +464,7 @@ lines:
   gap: gap-conspiracion
   cta: null
 - scene: turn
-  text: 'Nadie lo prueba del todo hoy: ni quienes acusan al palatino, ni quienes defienden su actuación.'
+  text: 'Nadie lo demuestra hoy por completo, ni acusando ni defendiendo al palatino.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -476,7 +476,7 @@ lines:
   gap: gap-conspiracion
   cta: null
 - scene: context
-  text: 'Y ahora viene lo decisivo: hay que mirar de dónde salieron los números más grandes.'
+  text: 'Queda un examen aparte: el origen de las cifras más altas posteriores.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -488,7 +488,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'El número más grande no salió de las confesiones, ni del acta del tribunal de Bytča.'
+  text: 'La mayor cifra no salió de las confesiones, ni del acta de Bytča.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -500,7 +500,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'Salió de una muchacha de servicio, Susana, que declaró esas palabras ante los notarios del caso.'
+  text: 'Apareció en la declaración de Susana, sirvienta de la casa, ante los notarios.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -512,7 +512,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'Y era una muchacha todavía casi una niña, y eso también pesa mucho sobre su declaración.'
+  text: 'Susana era todavía casi una niña cuando declaró, y su juventud obliga a valorar su testimonio con cautela.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -524,7 +524,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'Ella dijo que la señora llevaba un registro, con seiscientas cincuenta víctimas escritas una a una.'
+  text: 'Dijo que Isabel guardaba un registro, con seiscientas cincuenta víctimas anotadas.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -539,7 +539,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'Pero hay que mirar de dónde venía esa cifra: Susana nunca vio ningún registro con sus ojos.'
+  text: 'Al revisar el origen, aparece una limitación importante: Susana aseguró no haber visto personalmente ese supuesto libro.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -551,7 +551,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'Repetía lo que decía haber visto Jakab Szilvásy, un funcionario de la casa de la condesa.'
+  text: 'Aquello procedía de Jakab Szilvásy, funcionario de la casa, que afirmaba haberlo visto.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -563,7 +563,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'Y ahí se corta la cadena: a Szilvásy nunca lo llamaron a declarar, y nunca confirmó nada.'
+  text: 'Ahí se rompe la cadena: jamás citaron a Szilvásy, y nunca confirmó nada.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -575,7 +575,7 @@ lines:
   gap: gap-registro
   cta: null
 - scene: turn
-  text: 'El registro nunca estuvo sobre la mesa: nadie lo presentó, nadie lo abrió, nadie contó hojas.'
+  text: 'El registro nunca estuvo ante los jueces, ni se abrió un libro semejante.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -590,7 +590,7 @@ lines:
   gap: gap-registro
   cta: null
 - scene: turn
-  text: 'Dicho sin rodeos: el registro de las seiscientas cincuenta no está en el expediente.'
+  text: 'Para decirlo claramente: el registro de seiscientas cincuenta víctimas no forma parte del expediente conservado.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -602,7 +602,7 @@ lines:
   gap: gap-registro
   cta: null
 - scene: turn
-  text: 'Es un dato sin objeto detrás: no hay registro, no hay acta, ni testigo que lo sostenga.'
+  text: 'Es una cifra sin respaldo: falta el libro, falta el acta, falta el testigo.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -614,7 +614,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'Lo mismo pasa con el baño de sangre: es lo más terrible de la leyenda posterior.'
+  text: 'Algo parecido ocurre con el baño de sangre, la imagen más famosa y terrible de la leyenda posterior.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -626,7 +626,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'Ese baño no aparece en ningún papel de mil seiscientos diez, ni de mil seiscientos once.'
+  text: 'No figura en ningún documento de mil seiscientos diez, ni de mil seiscientos once.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -638,7 +638,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'Ni una sola declaración de aquella época habla de baños de sangre, en ningún lugar.'
+  text: 'Entre todas las declaraciones de aquellos años, ninguna habla de baños de sangre ni una sola vez.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -650,7 +650,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'La primera impresión fue en mil setecientos veintinueve, más de un siglo después.'
+  text: 'Se imprimió por primera vez en mil setecientos veintinueve, más de un siglo después.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -665,7 +665,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'El motivo de la vanidad llegó con esa historia tardía, ya impresa, ya sin testigos vivos.'
+  text: 'El motivo de la vanidad llegó con esa versión impresa, cuando ya no quedaba testigo vivo.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -677,7 +677,7 @@ lines:
   gap: null
   cta: null
 - scene: turn
-  text: 'El baño de sangre no está en los papeles: apareció impreso mucho después, y eso está probado.'
+  text: 'El baño no está en los papeles de la época: apareció impreso mucho después.'
   voice: narration
   speaker: null
   pause_after_ms: 900
