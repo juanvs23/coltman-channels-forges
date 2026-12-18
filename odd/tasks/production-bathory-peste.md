@@ -118,6 +118,20 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
 
 ## Progress log
 
+- 2026-12-18 (redo): operator ruled prose/audio/images are improving iterations,
+  NOT correct — only the latest prologue meets the standard. Durable foundations
+  persisted (briefs + claims + locators + guion-structure skeletons; engram
+  #2519-#2521; commit 7ba5f6d). Then, on "procede": act prose REDONE against the
+  prologue standard by one writer (text: only; 202/205 texts changed, 3 already
+  met standard; structure/claims/emotion/visual identical to skeleton — parent
+  verified: 0 non-text diff lines, 0 digits, structure == skeleton). Chapter:
+  229 lines, 3654 words, narration_lint --channel 0, floor estimate 27.31 min
+  (speech+pauses formula; words-only 24.04 — no padding added, +40 words net).
+  guion.yaml regenerated (229 lines, all narrador-qw-a). Consequence: prior
+  narration/music/images were generated from the superseded prose — all audio
+  and images are now obsolete iterations to redo (music cues re-verified
+  against new narration spans; regenerate any cue that falls short).
+
 - 2026-12-17: operator approved prologue/form + points 1–2 + order + save/redo
   rule. Read the Bathory brief (32 claims, act map, loop ledger, gaps, tone
   examples — tone = old prose, NOT reused) + prologue-v3 (style reference + the

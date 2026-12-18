@@ -29,7 +29,7 @@
 episode: pasado-oscuro/production-bathory-acto1
 lines:
 - scene: context
-  text: 'Esa mujer de los papeles tuvo un nombre propio, mucho antes del que la historia le puso.'
+  text: 'La mujer de los papeles se llamó Isabel Báthory, y ese nombre llegó antes que la leyenda.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -44,7 +44,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Antes de la vampiresa, una niña. Y antes de la niña, un mundo que no le preguntó nada.'
+  text: 'Antes de la vampiresa de la leyenda, hubo una niña noble en una casa grande.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -56,7 +56,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Ese mundo es la puerta que hay que abrir, antes de que se cerrara.'
+  text: 'Para entender a la niña, hay que entrar primero en esa casa y en ese mundo.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -68,7 +68,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Nació hacia mil quinientos sesenta: casa noble de Hungría, de las que mandan en tierras y en gente.'
+  text: 'Nació hacia mil quinientos sesenta, en una casa noble de Hungría, con tierras y con gente.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -80,7 +80,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'De niña vio mandar de cerca: parientes que hablaban en consejos y en ejércitos.'
+  text: 'De niña vio de cerca cómo mandaba su familia, en consejos y también en la guerra.'
   voice: narration
   speaker: null
   pause_after_ms: 700
@@ -92,7 +92,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Aprendió que hay voces que ordenan y otras que solo obedecen, y que casi todos obedecen.'
+  text: 'Aprendió pronto que unas voces mandaban y otras obedecían, y que casi todos obedecían.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -104,7 +104,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Se casó muy joven: mil quinientos setenta y cinco, con un soldado de la guerra del sur.'
+  text: 'Se casó joven, en mil quinientos setenta y cinco, con un soldado de la guerra del sur.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -119,7 +119,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Su marido mandaba las fortalezas del oeste, en una tierra que llevaba años peleando contra el imperio otomano.'
+  text: 'Su marido mandaba fortalezas en el oeste, en una tierra que peleaba contra el imperio otomano.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -134,7 +134,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'La guerra no terminaba nunca, y se comía a los hombres del camino, aldea por aldea.'
+  text: 'La guerra duraba años y años, y cada año se llevaba hombres de pueblo en pueblo.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -146,7 +146,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Él estaba siempre del lado que pelea; ella se quedaba atrás, con la casa y las cuentas.'
+  text: 'Él estaba siempre en el lado que peleaba, y ella se quedaba en casa, con las cuentas.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -158,7 +158,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'El mundo de entonces tenía su ley, y esa ley tenía una sola balanza.'
+  text: 'El mundo de entonces tenía su ley, y la ley favorecía siempre a los señores de arriba.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -170,7 +170,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Los siervos estaban atados a la tierra del señor, y no se iban por su cuenta.'
+  text: 'Los siervos vivían atados a la tierra del señor, y no podían irse por su cuenta.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -182,7 +182,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'El señor juzgaba a sus siervos en su propia casa, y esa casa era su tribunal.'
+  text: 'El señor juzgaba a sus siervos en su propia casa, y su casa hacía de tribunal.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -194,7 +194,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Un siervo no tenía dónde pedir justicia: la justicia tenía la dirección del señor.'
+  text: 'Un siervo pedía justicia en la casa del señor, y el señor era el juez allí.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -206,7 +206,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'El mismo señor que los juzgaba debía también defenderlos; esa era la soga con dos vueltas.'
+  text: 'El señor juzgaba a los siervos y debía defenderlos, porque la ley le daba esa doble tarea.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -218,7 +218,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'La vida de un siervo valía poco, al lado de la palabra de un noble.'
+  text: 'La vida de un siervo valía poco, y la palabra de un noble pesaba mucho.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -230,7 +230,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'No era una rareza de un castillo: era la costumbre de todo un tiempo.'
+  text: 'Esto no pasaba en un castillo: pasaba en muchas casas, porque era costumbre de la época.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -242,7 +242,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Los de arriba vivían de la labor de los de abajo, y no lo negaban: lo ordenaban.'
+  text: 'Los de arriba vivían del trabajo de los de abajo, y nadie lo escondía: era el orden.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -254,7 +254,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Y el siervo que se quejaba subía las escaleras, hacia el que lo podía castigar.'
+  text: 'Si un siervo se quejaba de un daño, subía y pedía ayuda al que podía castigarlo.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -266,7 +266,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Nadie, desde su casa de fuera, gritaba tan fuerte que lo oyera el rey.'
+  text: 'Antes de mil seiscientos diez, ninguna queja consta en un papel fuera de la casa.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -278,7 +278,7 @@ lines:
   gap: gap-queja
   cta: null
 - scene: context
-  text: 'Detrás de cada nombre que falta hay una persona que trabajó, y que obedeció, y que quiso volver a casa.'
+  text: 'Detrás de cada nombre que falta en los papeles había una persona, con su trabajo.'
   voice: narration
   speaker: null
   pause_after_ms: 1000
@@ -290,7 +290,7 @@ lines:
   gap: gap-nombres
   cta: null
 - scene: context
-  text: 'A esos de abajo la leyenda nunca les dio nombre, y merecen al menos uno de los que quedan.'
+  text: 'Esas personas merecen al menos un nombre en esta historia, aunque el papel no lo guardó.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -302,7 +302,7 @@ lines:
   gap: gap-nombres
   cta: null
 - scene: context
-  text: 'No los vas a conocer por el nombre, pero conoces el peso de lo que cargaron.'
+  text: 'No vas a conocer todos sus nombres, pero sí conoces el peso diario de lo que cargaban.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -314,7 +314,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Los caminos estaban llenos de soldados, y cada pueblo pagaba la guerra con hombres y con comida.'
+  text: 'Por los caminos pasaban soldados cada semana, y cada pueblo pagaba la guerra con hombres y comida.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -326,7 +326,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'La guerra y el siervo se parecían: ambos pagaban una cuenta que no habían hecho.'
+  text: 'El siervo sostenía esa guerra con su trabajo diario, y nadie le preguntó si quería sostenerla.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -338,7 +338,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Las fortalezas miraban el sur, listas, porque el imperio otomano no descansaba nunca.'
+  text: 'Las fortalezas miraban hacia el sur, listas cada noche, porque el imperio otomano seguía presionando.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -350,7 +350,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Esa guerra fue la casa de su matrimonio, y el campo donde su marido ganaría su lugar.'
+  text: 'La guerra del sur marcó ese matrimonio, y marcó el lugar de su marido.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -362,7 +362,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Su casa tenía nombre en las cortes, porque el marido de ella defendía la frontera del sur.'
+  text: 'La casa tenía peso en las cortes, porque el marido defendía la frontera del sur.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -374,7 +374,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Ella era la señora de esa casa de frontera: la mujer que administraba y que firmaba.'
+  text: 'Ella era la señora de esa casa de frontera: administraba las tierras y firmaba papeles cada semana.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -386,7 +386,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Escribía cartas de su propia mano, y esas cartas sobreviven, traducidas, todavía con su voz.'
+  text: 'Escribía cartas con su propia mano, y esas cartas todavía se conservan hoy, traducidas a otras lenguas.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -398,7 +398,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Quien escribía así no era una pieza del decorado: mandaba sobre el papel y sobre la casa.'
+  text: 'Una mujer que escribía así mandaba de verdad: mandaba en los papeles y en la casa entera.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -410,7 +410,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Su mundo era grande y estaba lejos: colinas, aldeas, molinos, y gente que la veía pasar.'
+  text: 'Su mundo era grande: colinas, aldeas, molinos, caminos, y gente que la veía pasar.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -422,7 +422,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Ese mundo bastaba por sí mismo, con su comida y su gente, y no necesitaba casi a nadie de fuera.'
+  text: 'Ese mundo se bastaba a sí mismo, con su comida y su gente, y pedía poco fuera.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -434,7 +434,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'La veían llegar con llaves y caballos, y cada recibimiento le recordaba quién ordenaba allí.'
+  text: 'La veían llegar con llaves y con caballos, y cada recibimiento dejaba claro quién mandaba allí.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -446,7 +446,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Dentro de esos muros vivía otro mundo entero, donde la gente tenía su labor y su miedo.'
+  text: 'Dentro de esos muros vivía otro mundo entero, con su trabajo diario y con su miedo diario.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -458,7 +458,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'No había afuera donde ir, ni un juez distinto al que ya conocían.'
+  text: 'No había otro juez fuera de la casa, ni otro camino para quien servía dentro.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -470,7 +470,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Pero ese mando de verdad no se veía en los recibimientos; vivía dentro, donde nadie miraba.'
+  text: 'Pero el mando de verdad no estaba en los recibimientos: estaba dentro, donde nadie miraba.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -482,7 +482,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Pero la casa grande tenía su regla secreta: dentro de sus muros, nadie dice que no.'
+  text: 'La casa grande tenía una regla simple: dentro, nadie decía que no a la señora.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -494,7 +494,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Los que servían dentro eran siervos también, con el mismo miedo de siempre.'
+  text: 'Los que servían dentro eran siervos también, y vivían con el mismo miedo de cada día.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -506,7 +506,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Vivían con miedo al castigo, por un plato roto o por una palabra fuera de lugar.'
+  text: 'Vivían con miedo al castigo: por un plato roto o por una palabra dicha fuera de lugar.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -518,7 +518,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Nadie podía quejarse afuera, porque el que juzgaba era el mismo de quien hay que quejarse.'
+  text: 'Nadie podía pedir ayuda fuera, porque el juez era el mismo señor al que había que temer.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -530,7 +530,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'La casa era su propio mundo, con su propia ley, y su ley no miraba hacia afuera.'
+  text: 'La casa era un mundo cerrado, con su ley propia, y esa ley no miraba hacia fuera.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -542,7 +542,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'En su casa, la obediencia no se negocia: se da, o se paga.'
+  text: 'Allí la obediencia no se discutía: se obedecía pronto, o el castigo llegaba en seguida.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -554,7 +554,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Y ella lo supo muy pronto: en su casa nadie alzaría la voz contra ella.'
+  text: 'Ella aprendió muy pronto que, en su casa, nadie alzaría la voz contra ella en público.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -566,7 +566,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: 'Nadie le decía que no, ni de noche, ni a gritos, ni con la razón de su lado.'
+  text: 'Nadie le decía que no, ni de noche ni de día, ni con toda la razón.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -578,7 +578,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Ella no inventó esa máquina: la encontró funcionando, y le aprendió el uso.'
+  text: 'Ella no inventó ese sistema: lo encontró ya funcionando, y aprendió pronto cómo usarlo cada día.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -590,7 +590,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'El mundo le dio el mando antes de que ella pidiera nada, y no le enseñó dónde está el límite.'
+  text: 'El mundo le dio el mando antes de que ella pidiera nada, y nadie le enseñó límites.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -602,7 +602,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Cuando una casa obedece a una sola voz, se queda sin freno y sin espejo.'
+  text: 'Cuando una sola voz mandaba en toda la casa, ningún freno podía parar una orden dada dentro.'
   voice: narration
   speaker: null
   pause_after_ms: 800
@@ -614,7 +614,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Y la guerra del sur seguía viva, y él seguía cabalgando hacia ella cada vez que la frontera lo llamaba.'
+  text: 'La guerra del sur seguía viva, y él seguía cabalgando a la frontera cada vez que lo llamaban.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -626,7 +626,7 @@ lines:
   gap: null
   cta: null
 - scene: context
-  text: 'Porque una casa que obedece a una sola voz guarda una pregunta dentro, callada.'
+  text: 'Una casa obedece a una sola voz, y esa casa siempre guarda una pregunta sin respuesta dentro.'
   voice: narration
   speaker: null
   pause_after_ms: 900
@@ -638,7 +638,7 @@ lines:
   gap: null
   cta: null
 - scene: escalation
-  text: '¿Qué se vuelve una persona que lo puede todo, y no tiene por encima a nadie que la frene?'
+  text: '¿Qué pasa cuando una persona puede hacer todo lo que quiere, y nadie le dice que pare?'
   voice: narration
   speaker: null
   pause_after_ms: 1200
