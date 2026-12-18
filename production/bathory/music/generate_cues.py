@@ -49,17 +49,17 @@ KEY_SCALE = "D minor"
 CUES = [
     {"name": "capa-1-prologo-impacto.wav", "bpm": 100, "duration": 172, "seed": 5201,
      "moment": ", strong and dramatic from the first second, huge fortissimo brass fanfare stabs, powerful cinematic percussion hits, urgent driving ostinato, a shocking revelation or a monster unveiled, intense climactic energy"},
-    {"name": "capa-2-act1-contexto.wav", "bpm": 88, "duration": 363, "seed": 5202,
+    {"name": "capa-2-act1-contexto.wav", "bpm": 88, "duration": 415, "seed": 5212,
      "moment": ", held and present beneath the story, steady low-string ostinato at low activity, breathing space between phrases, watchful and restrained, the tension waiting under the surface, no big hits yet"},
-    {"name": "capa-3-act2-escalada.wav", "bpm": 96, "duration": 371, "seed": 5203,
+    {"name": "capa-3-act2-escalada.wav", "bpm": 96, "duration": 412, "seed": 5213,
      "moment": ", rising pressure and mounting tension, tightening ostinato, staccato string swells climbing, muted percussion building, pressure rising toward a breaking point, urgent and driving"},
-    {"name": "capa-4-act3-escalada.wav", "bpm": 100, "duration": 182, "seed": 5204,
+    {"name": "capa-4-act3-escalada.wav", "bpm": 100, "duration": 204, "seed": 5214,
      "moment": ", mounting conflict and violence approaching, urgent driving ostinato, brass and percussion tightening, the house under siege, pressure with a predatory edge, strident and relentless"},
     {"name": "capa-5-act3-revelacion.wav", "bpm": 84, "duration": 50, "seed": 5205,
      "moment": ", a slow heavy moment of grief, the crying solo lead over sustained low strings, restrained sorrow carried by the melody, tension held underneath, sparse percussion, slow breathing weight"},
-    {"name": "capa-6-act3-giro.wav", "bpm": 104, "duration": 160, "seed": 5206,
+    {"name": "capa-6-act3-giro.wav", "bpm": 104, "duration": 168, "seed": 5216,
      "moment": ", a violent turn, abrupt fortissimo hits, angry driving energy, brass stabs and percussion slams, the situation breaks open, strident and forceful"},
-    {"name": "capa-7-epilogo-cierre.wav", "bpm": 84, "duration": 373, "seed": 5207,
+    {"name": "capa-7-epilogo-cierre.wav", "bpm": 84, "duration": 402, "seed": 5217,
      "moment": ", a quiet closure, the only soft moment, the melody settling into a slow resolved cadence, soft sustained strings, gentle final cello phrase, calm aftermath, weight fading away"},
 ]
 

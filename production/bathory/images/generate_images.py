@@ -8,7 +8,10 @@ Run AFTER the music cues (GPU exclusive):
 
 Prompt per call = shot + style PROMPT (technique, from the catalog) + style
 ANCHOR (law). Model: moss-dmd-int8 (production entry, 8 steps, CFG 3.0 per
-entry, 1280x720 default box). Seed = 5300 + line index (auditable). The
+entry, 1280x720 default box). Seed = 5600 + line index (redo batch — MOSS is
+seed-deterministic, so the 5300 series would reproduce the prior iteration
+byte-for-byte, defects included: line-165 face wounds/gibberish/logo).
+Auditable either way. The
 service owns the lifecycle: start --model -> generate x N (one at a time,
 exit 4 = server down, never auto-retry) -> stop.
 
@@ -77,7 +80,7 @@ def main():
     results = {}
     try:
         for n, shot in todo:
-            seed = 5300 + n
+            seed = 5600 + n
             prompt = build_prompt(shot, style)
             out = HERE / f"line-{n:03d}.png"
             t0 = time.time()
@@ -108,7 +111,7 @@ def main():
         print("coltman stop:", s.returncode, flush=True)
 
     manifest.update({str(k): v for k, v in results.items()})
-    manifest_path.write_text(json.dumps(manifest, indent=1, ensure_ascii=False)[:200000])
+    manifest_path.write_text(json.dumps(manifest, indent=1, ensure_ascii=False))
     ok = sum(1 for v in results.values() if "error" not in v)
     print(f"DONE {ok}/{len(results)} stills — manifest: {manifest_path}")
 

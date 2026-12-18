@@ -142,6 +142,17 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
   27.27 min estimate (no padding). guion.yaml regenerated (all narrador-qw-a).
   Narration relaunched on this prose; music spans re-verified after; images
   regenerated after (shots unchanged — visual intents are saved structure).
+- 2026-12-18 (redo 2 audio): narration on the new prose DONE (first attempt hit
+  the 30-min tool timeout — render_fragments writes all pieces to a temp dir
+  before copying, so no partial output; relaunched with 60-min timeout):
+  229 fragments, 1593.3 s speech, joined 1788.6 s (29.8 min), −18.1 LUFS,
+  F0 median 90.9 Hz (qw-a ✓). New spans made 5/7 prior cues short → all 7 cues
+  regenerated at ≥ new spans (durations 172/415/412/204/50/168/402 s; short
+  cues re-seeded 5212-5217) and re-mixed at bed rule v2: bathory-musica.wav
+  1788.61 s, −18.0 LUFS, TP −2.8 dBTP, no loop seam. Images regenerating with
+  fresh seed base 5600+n (MOSS is seed-deterministic — old 5300 series would
+  reproduce defects byte-for-byte, incl. line-165). Spot-check of the new
+  batch's risk lines pending before composition.
 
 - 2026-12-17: operator approved prologue/form + points 1–2 + order + save/redo
   rule. Read the Bathory brief (32 claims, act map, loop ledger, gaps, tone
