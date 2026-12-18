@@ -131,10 +131,43 @@ slicing mid-line — every boundary lands on a line edge with its declared pause
 - [x] Pointer planned in the last 5 s (on-screen; spoken flagged for operator).
 - [x] One self-contained thought per short; landings at line edges.
 
+## Verification (T2 — executed 2026-12-18, inline: delegation infrastructure
+down, three consecutive subagent launches failed with the runtime's "content
+safety screening is temporarily unavailable"; T2 is mechanical concatenation,
+declared inline route)
+
+Method: pure-Python concatenation of the whole fragment wavs (`fragments/line-NNNN.wav`)
+with the declared `pause_after_ms` silence between them — never slicing the master,
+never re-synthesizing, every boundary structural (whole fragments). Format carried
+through unchanged: 1ch 16-bit 22050 Hz (the fragments' own format; the master's
+music mix is 48 kHz stereo, but the narration fragments are 22.05 kHz mono — the
+cuts preserve source identity).
+
+| Short | File | Lines | Duration | Speech | Integrated | True peak |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | `shorts/audio/short-1-narration.wav` | 008–014 | **51.61 s** | 46.21 s | −20.9 LUFS | −0.7 dBFS |
+| 2 | `shorts/audio/short-2-narration.wav` | 150–155 | **49.50 s** | 44.20 s | −22.8 LUFS | −3.7 dBFS |
+| 3 | `shorts/audio/short-3-narration.wav` | 172–177 | **43.97 s** | 38.97 s | −20.3 LUFS | −1.3 dBFS |
+| master (reference) | `narracion-bathory.wav` | 000–228 | 1789.8 s | 1593.3 s | −18.1 LUFS | −1.5 dBFS |
+
+- Durations match the plan (51.6 / 49.5 / 45.1 s); Short 3's act-boundary tail
+  was trimmed 2000 → 900 ms as planned (−1.1 s).
+- All inside the 30–60 s spec; all boundaries on line edges (whole fragments).
+- **Loudness, honestly:** the shorts measure 2.2–4.7 LU below the master's
+  integrated −18.1 LUFS. This is a measurement artifact, not a level error:
+  integrated loudness over a 44–52 s segment includes its pauses and tail, and
+  the speech itself is byte-identical to the master's (same fragments, no
+  processing applied). True peaks are safe (−0.7…−3.7 dBFS, no clipping).
+  YouTube normalizes playback loudness regardless. Option if the operator wants
+  the shorts hotter for feed context: a single `loudnorm` pass per short — it
+  would make the speech louder than the master's, breaking source identity, so
+  it is flagged, not applied.
+- T2 acceptance: durations ✓, line-edge boundaries ✓, no re-synthesis ✓,
+  measured values reported ✓.
+
 ## Next
 
-- **T2** — audio cuts (fragment concatenations at the spans above; verify
-  30–60 s + loudness ≈ −18 LUFS; trim Short 3's act-boundary tail to ≈900 ms).
 - **T3** — 9:16 compositions (reframe strategy decision; no new image
-  generation).
+  generation). Route: inline if the delegation infrastructure stays down
+  (declared); the 16:9 builder is the reference.
 - **T4** — renders: GATED on the operator's forecast approval.

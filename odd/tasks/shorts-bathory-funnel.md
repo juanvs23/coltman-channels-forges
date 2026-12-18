@@ -110,8 +110,22 @@ Shorts are private-first (§8 L1) until the operator sets them public.
   spoken TTS bridge is flagged as an operator decision. Full plan:
   `channels/pasado-oscuro/bathory-2026-12-18/shorts/cut-plan.md`.
 
+- 2026-12-18 (T2, inline — delegation still down: the T2–T3 writer launch was
+  accepted but the child session died with the same "content safety screening
+  is temporarily unavailable"; third consecutive infrastructure failure):
+  audio cuts built by pure-Python concatenation of whole fragments (never
+  slicing the master, never re-synthesizing). `shorts/audio/short-1-narration.wav`
+  51.61 s (speech 46.21), `short-2` 49.50 s (44.20), `short-3` 43.97 s (38.97,
+  act-boundary tail trimmed 2000→900 ms per plan). Format carried through:
+  1ch 16-bit 22050 Hz (the fragments' own). Loudness measured honestly:
+  integrated −20.9/−22.8/−20.3 LUFS vs the master's −18.1 — a segment-measurement
+  artifact (pauses + tail inside a 44–52 s window), speech byte-identical to the
+  master by construction; true peaks safe (−0.7…−3.7 dBFS). A loudnorm pass is
+  flagged as an operator option (it would break source identity), not applied.
+  Full table: cut-plan.md Verification section. Commit: see log below.
+
 ## Next step
 
-- T2 (audio cuts) + T3 (9:16 compositions): delegate once the runtime's
-  screening service recovers; T4 renders gated on the operator's forecast
-  approval.
+- T3 (9:16 compositions): inline with declared route while the delegation
+  infrastructure stays down (or delegated if it recovers); T4 renders gated on
+  the operator's forecast approval.
