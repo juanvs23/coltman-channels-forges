@@ -50,6 +50,17 @@ returned `video_id`/URL is recorded back into `publication.json`
 (`status: published`). The live channel is "Pasado Oscuro"; auth verified
 2026-12-17.
 
+**Post-upload, mandatory (until the seam covers it).** Two platform steps
+the current yt-studio tools do not expose, both required by AGENTS.md §8:
+the **synthetic-content declaration** — the API carries
+`status.containsSyntheticMedia`, but the installed tools preserve the field
+and never set it, so the toggle is flipped in Studio, on every upload, by
+default (operator rule 2026-12-18) — and the **Related video link** on every
+short (Studio → Content → the short → Related video → the long-form it was
+cut from). Both are honest gaps until a tool exposes them; the description's
+AI-authorship line and `publication.json`'s `uses_ai: true` travel with the
+package in the meantime.
+
 **Re-auth (yt-studio on Linux).** yt-studio's own `auth` flow carries two
 Linux bugs: it opens the browser with macOS `open` (never opens here) and waits
 only 60 s for the callback (too short for sign-in + 2FA + consent).

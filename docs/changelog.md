@@ -2,6 +2,31 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-18 · The shorts law + the AI-disclosure default — researched, codified
+
+Operator directive (2026-12-18): every video must ship with shorts; research
+how many and in what order; uploads go out AI-marked by default. Research
+(converging 2026 sources): **3–5 shorts per long video** is the band
+(koldflux, pubshr, lumiclip, medialeto; vidozen: 2–3 minimum, ten repeats
+itself); Metricool 2026 (799,718 videos): ~5 shorts/month correlates with the
+most long-form views (8,789 vs 4,364 for none — correlation, not causation),
+and 35+/month falls back to no-shorts levels. **Order: long-form first,
+always** — each short's Related video link needs its destination (lumiclip,
+vidozen); same-day short-vs-long order is empirically neutral (overseeros:
+3,953 uploads, 348 matched channel-months, 173 vs 175, median ratio ~1.00x);
+then stagger the shorts over the following days (~1 every 1–2 days, inside
+~10 — framewizards: release within ten days; pubshr: never batch, never the
+launch hour). Official YouTube (blog.youtube, Jul 2026): the Related Videos
+link plus a designed CTA are the funnel's engine. Codified in AGENTS.md §8
+(the shorts law + the AI-disclosure default) and workers/publish.md (the two
+mandatory post-upload steps). The AI flag itself: the YouTube API carries
+`status.containsSyntheticMedia`, but the installed yt-studio tools preserve
+it and never set it — no tool exposes it, so bathory (`prQfzZ0olvI`) needs
+the Studio toggle by hand, recorded as an honest gap. The bathory shorts
+feature: `odd/tasks/shorts-bathory-funnel.md` — 3 shorts (the profile's
+declared ratio, inside the researched band), 9:16, private-first, staggered
+after the long-form goes public.
+
 ## 2026-12-18 · bathory pushed to YouTube — private, `prQfzZ0olvI`
 
 Operator decision («hazlo, súbelo»), the first real push through the documented

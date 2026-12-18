@@ -131,3 +131,26 @@ It is not a pipeline, not a renderer, not an orchestrator and not a model
 host. It never calls a model. It resolves channels into briefs and serves the
 crafts on request. The driver decides; the code materialises; the catalogs
 carry the taste.
+
+## 8. Every finished video ships with its shorts
+
+An episode is not finished when it renders; it is finished when its shorts
+are cut (operator rule, 2026-12-18 — shorts are where channels get new
+people). The count is the channel's declared ratio (pasado-oscuro: 1 long
+: 3 shorts; the researched band is 3–5 per long video — Metricool 2026:
+~5 shorts/month correlates with the most long-form views, and 35+/month
+falls back to no-shorts levels, so more is not better).
+
+**The long-form goes first, always** — each short's Related video link needs
+its destination to exist — then the shorts stagger across the following days
+(~1 every 1–2 days, inside ~10), never in the launch hour. Same-day order is
+empirically neutral (3,953 uploads studied, ~1.00x median), so the order
+follows the link, not algorithm folklore. Each short: one self-contained
+moment, the payoff in its first seconds, one spoken pointer in the last 5,
+one destination.
+
+**Every upload declares its AI authorship by default**: the description
+carries the declaration, `publication.json` carries `uses_ai: true`, and the
+platform's synthetic-content toggle is a mandatory post-upload step until
+the push seam exposes it (the API has `status.containsSyntheticMedia`; the
+current yt-studio tools preserve it but never set it).
