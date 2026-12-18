@@ -99,8 +99,11 @@ The old `channels/pasado-oscuro/assets/` (previous-run history, untouched).
 
 ## Next step
 
-None owed by this feature. The actual YouTube upload of the episode remains
-the operator's decision (remote authorization + credential seam); when it
-happens, the folder date is already the publication date per the operator's
-answer. `production/peste-negra/` moves to `channels/pasado-oscuro/` when it
+None owed by this feature. The upload anticipated here happened the same day
+(operator: «hazlo, súbelo»): staged via `tools/publish.py`, pushed through
+yt-studio as **private** — video id `prQfzZ0olvI`,
+https://youtu.be/prQfzZ0olvI, thumbnail set, `publication.json` written back
+(`status: published`). The folder date (2026-12-18) is the publication date,
+per the operator's answer. Public push + slot choice remain the operator's
+(§8 L1). `production/peste-negra/` moves to `channels/pasado-oscuro/` when it
 has a video, per the codified rule.

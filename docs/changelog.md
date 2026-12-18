@@ -2,6 +2,24 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-18 · bathory pushed to YouTube — private, `prQfzZ0olvI`
+
+Operator decision («hazlo, súbelo»), the first real push through the documented
+seam: `tools/publish.py --mode stage` packaged the episode (private-first,
+chapters from the scene starts, schedule proposal dom 2026-12-20 19:00
+America/Bogota — a proposal, not a commit), then the yt-studio MCP pushed:
+`youtube_upload` (1002.1 MB in 126.4 s, category 27 education, language es,
+16 tags, chapters in the description) → **video id `prQfzZ0olvI`**, and
+`youtube_set_thumbnail` (1280×720, 913 KB). The `video_id` was written back
+into `publication.json` (`status: published`); the URL is
+https://youtu.be/prQfzZ0olvI. The video is **PRIVATE** — the public push and
+the slot choice stay the operator's (§8 L1). Two honest gaps: the platform's
+synthetic-content disclosure is not exposed by the current yt-studio tools
+(the profile declares `uses_ai: true`; the description states the AI authorship,
+the Studio toggle remains), and no caption track exists yet (the episode's
+narration script can seed one). Mobile 9:16 shorts: none exist for this
+episode — the profile's `delivery.ratio` shorts are still unbuilt.
+
 ## 2026-12-18 · Episodes live under their channel — bathory moved to channels/pasado-oscuro/bathory-2026-12-18
 
 Operator rule (2026-12-18): «todos los videos debe vivir en su canal correspondiente

@@ -1,0 +1,52 @@
+{
+  "agent": "upload",
+  "stage": "publish",
+  "run": "pasado-oscuro/production-bathory",
+  "platforms": [
+    {
+      "destination": "youtube-main",
+      "medium": "youtube",
+      "video_id": "prQfzZ0olvI",
+      "privacy": "private",
+      "scheduled_for": "2026-12-20T19:00:00-05:00",
+      "status": "published",
+      "metadata": {
+        "title": "Isabel B\u00e1thory: la historia real tras la leyenda de la Condesa Sangrienta",
+        "description": "Isabel B\u00e1thory es el rostro m\u00e1s famoso de la historia oscura europea\u2026 y tambi\u00e9n el caso donde la leyenda devor\u00f3 al documento. En enero de 1610, el palatino de Hungr\u00eda cruz\u00f3 las puertas del castillo de Csejte con una orden real. Lo que encontr\u00f3 dentro \u2014y lo que los tribunales escribieron despu\u00e9s\u2014 es otra historia: un juicio sin la acusada, cifras que se contradicen entre s\u00ed, y una leyenda de vampiros y ba\u00f1os de sangre que naci\u00f3 m\u00e1s de un siglo despu\u00e9s, cuando ya nadie pod\u00eda desmentirla.\n\nEste episodio recorre el registro documental paso a paso: el mundo que la rodeaba, la redada de 1610, el juicio de 1611 y el silencio que sigui\u00f3. Separamos en cada momento qu\u00e9 est\u00e1 documentado, qu\u00e9 se atribuye y qu\u00e9 es leyenda posterior. La famosa ba\u00f1era de sangre, por ejemplo, no aparece en ning\u00fan documento de la \u00e9poca: es invenci\u00f3n del siglo XVIII. El horror real no necesita inventos.\n\nCap\u00edtulos:\n00:00 Pr\u00f3logo: la leyenda\n02:47 Acto I: el castillo y su mundo\n09:37 Acto II: la redada y el juicio\n16:23 Acto III: lo que el registro dice (y lo que calla)\n23:14 Ep\u00edlogo: el mito toma el relevo\n\nNarraci\u00f3n e im\u00e1genes generadas con inteligencia artificial. Contenido hist\u00f3rico basado en el registro documental de la \u00e9poca; la leyenda se presenta como leyenda, nunca como hecho.",
+        "tags": [
+          "Isabel B\u00e1thory",
+          "Elizabeth Bathory",
+          "condesa sangrienta",
+          "historia oscura",
+          "Csejte",
+          "\u010cachtice",
+          "siglo XVII",
+          "Hungr\u00eda",
+          "historia real",
+          "vampiros",
+          "leyenda urbana",
+          "juicio 1611",
+          "Thurz\u00f3",
+          "documental historia",
+          "cr\u00edmenes hist\u00f3ricos",
+          "misterios hist\u00f3ricos"
+        ],
+        "hashtags": [
+          "#historia",
+          "#IsabelBathory",
+          "#historiaoscura"
+        ],
+        "thumbnail_text": "LA CONDESA SANGRIENTA",
+        "thumbnail_image": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/bathory-2026-12-18/thumbnail.png"
+      },
+      "chapters": 5,
+      "category": "education",
+      "video_language": "es",
+      "made_for_kids": false,
+      "paid_promotion": false,
+      "uses_ai": true,
+      "blocked_by": []
+    }
+  ],
+  "blocked_by": []
+}
