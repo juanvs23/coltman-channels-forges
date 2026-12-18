@@ -1,0 +1,2881 @@
+# =============================================================================
+# Master chapter — BATHORY PRODUCTION: the five acts merged into ONE chapter.
+# Structural merge only — no prose rewritten here. Each act's prose is the
+# production v3 register (direct-staccato, breath-marked), written fresh in
+# production/bathory/ over the SAVED research (claims + source_index locators,
+# scene functions, emotion arcs, declared gaps) — operator rule 2026-12-17:
+# the test-pass prose is not reused; only its brief/claims/locators/structure.
+#
+# Order: prologue -> act 1 (context) -> act 2 (runway) -> act 3
+# (conflict/payoff) -> epilogue (consequences).
+# Sources (line-for-line unchanged, except the four boundary pauses):
+#   tests/e2e/prueba-prologo/segmented.yaml       (approved v3 pure-myth prologue)
+#   production/bathory/segmented-acto1.yaml       (v3 production)
+#   production/bathory/segmented-acto2.yaml       (v3 production)
+#   production/bathory/segmented-acto3.yaml       (v3 production)
+#   production/bathory/segmented-epilogo.yaml     (v3 production)
+# Every line keeps its act file's scene function, emotion, music{type,mood},
+# visual{shot,banner?,ticker?}, claims and source_index locator. The only
+# change: the four act transitions carry a longer boundary pause (2000 ms,
+# marked at each boundary below); ordinary line pauses are untouched.
+# Regenerate with: python3 production/bathory/merge_chapter.py
+# Source of truth for narration; lines-capitulo.yaml is the review index.
+# =============================================================================
+episode: pasado-oscuro/production-bathory
+lines:
+- scene: hook
+  text: 'Castillo de Csejte. Mil seiscientos diez. La condesa recibe a una joven, y esa joven no sale nunca.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: null
+  music: {type: suspense-dark, mood: 'noche cerrada en el castillo'}
+  visual:
+    shot: 'Castillo de Csejte de noche, puerta grande, una joven entra con la cabeza baja'
+    banner: {title: 'La noche de Csejte', date: '1610', key_point: 'el castillo sobre el pueblo, en el año de la orden'}
+    ticker:
+    - {date: '1610', text: 'Csejte, invierno de 1610'}
+  claims: [c-redada]
+  gap: null
+  cta: null
+- scene: hook
+  text: '¿Cuántas jóvenes entraron por esa puerta? ¿Y cuántas salieron vivas?'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion: null
+  music: {type: suspense-dark, mood: 'la pregunta sin respuesta'}
+  visual:
+    shot: 'Puerta cerrada del castillo vista desde el pueblo, camino vacío al amanecer'
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: 'El pueblo lo pregunta en voz baja: cree que el castillo no escucha.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.1}
+  music: {type: suspense-dark, mood: 'el pueblo en voz baja'}
+  visual:
+    shot: 'Plaza del pueblo al anochecer, gente hablando en voz baja junto a una pared'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Detrás de esa puerta, hay una casa entera. Una sola mujer manda en cada cocina y en cada cama.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.2}
+  music: {type: suspense-dark, mood: 'una sola dueña de la casa'}
+  visual:
+    shot: 'Interior oscuro del castillo, cocina y pasillos obedeciendo en silencio'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y siguen llegando muchachas de los pueblos vecinos: la casa grande promete trabajo y comida.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'muchachas en el camino'}
+  visual:
+    shot: 'Muchachas de pueblo con fardos pequeños entrando por la puerta de servicio'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'También llegan hijas de familias nobles pobres, para aprender a comportarse como una dama en una casa grande.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: suspense-dark, mood: 'hijas enviadas a aprender'}
+  visual:
+    shot: 'Jóvenes nobles pobres llegando en un carruaje sencillo a la entrada del castillo'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Algunas familias esconden a sus hijas: el camino al castillo ya se conoce, y da miedo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: suspense-dark, mood: 'familias que escondían a sus hijas'}
+  visual:
+    shot: 'Familia campesina escondiendo a una hija tras una cortina, camino al castillo al fondo'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y aun así hay quien llega: el hambre de sus casas pesa más que el miedo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'el hambre que manda'}
+  visual:
+    shot: 'Casa campesina vacía de comida, una muchacha que mira la puerta y sale'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Su nombre corre por los caminos. La gente la llama la vampiresa de Csejte, y lo dice en voz baja.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: suspense-dark, mood: 'el nombre en los caminos'}
+  visual:
+    shot: 'Grupo de campesinos en un camino, nombres susurrados de boca en boca'
+    banner: {title: 'La vampiresa de Csejte', date: '1610', key_point: 'el nombre que corre por los caminos'}
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y hay un rumor que la sigue. Va con ella a todas partes, a cualquier hora, y nadie lo para.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: suspense-dark, mood: 'el rumor que no se para'}
+  visual:
+    shot: 'Sombra de una mujer cruzando un muro a la luz de una vela'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'De noche baja sola por el pasillo, y las puertas se cierran una tras otra a su paso.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: suspense-dark, mood: 'el pasillo de noche'}
+  visual:
+    shot: 'Corredor de noche iluminado por velas, puertas cerrándose una tras otra'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y los que sirven dentro viven con miedo. Temen una respuesta violenta: un plato roto, una palabra mal dicha.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: {emotion: angry, intensity: 0.38}
+  music: {type: tension, mood: 'miedo en la cocina'}
+  visual:
+    shot: 'Cocina del castillo en silencio, sirvientes trabajando con la mirada baja'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Dicen que se baña en la sangre de las muchachas, para no envejecer. Eso lo cuenta el pueblo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'lo que se cuenta de noche'}
+  visual:
+    shot: 'Vela encendida en una habitación oscura, una sombra grande en la pared'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y el pueblo no lo olvida. Cada invierno lo vuelve a contarlo junto al fuego, y tiembla.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'el pueblo que tiembla'}
+  visual:
+    shot: 'Vecinos alrededor de un fuego, acercándose, mitad de la cara en la luz'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Pero no todo eso es rumor. Debajo hay un silencio hondo, y ese pesa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: null
+  music: {type: suspense-dark, mood: 'el silencio que pesa'}
+  visual:
+    shot: 'Salón vacío del castillo, polvo flotando en la luz de una vela'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Fueron buscando pan y techo, y muchas de ellas no volvieron nunca a sus casas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.12}
+  music: {type: suspense-dark, mood: 'las que no volvieron'}
+  visual:
+    shot: 'Camino vacío subiendo al castillo al amanecer, sin nadie'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Algunas familias aún esperan a las suyas. Miran el camino cada día, y no llega nadie.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.22}
+  music: {type: suspense-dark, mood: 'lo que esperan'}
+  visual:
+    shot: 'Familia desde la puerta de su casa, mirando el camino hacia el castillo'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'El castillo todavía está en pie, firme, como entonces. Ellas ya no volvieron.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.24}
+  music: {type: suspense-dark, mood: 'el castillo en pie'}
+  visual:
+    shot: 'Castillo sobre la colina con luz fría, las ventanas oscuras'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Y aun queda una pregunta, y esa no se va de ahí.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion: null
+  music: {type: suspense-dark, mood: 'la pregunta que se queda'}
+  visual:
+    shot: 'Puerta grande del castillo cerrada, sin luz por ninguna parte'
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: '¿Qué fue esa mujer de verdad? ¿La condesa de Csejte, o la vampiresa?'
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: {emotion: angry, intensity: 0.12}
+  music: {type: tension, mood: 'la condesa o la vampiresa'}
+  visual:
+    shot: 'Silueta de una mujer junto a un ventana, sin distinguir el rostro'
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: 'Cuenta el pueblo que no era una mujer de este mundo, y eso no lo suelta.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: tension, mood: 'lo que no suelta'}
+  visual:
+    shot: 'Vecinos de noche, uno señalando hacia el castillo en la distancia'
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: 'Lo que fue, lo fue dentro de ese castillo, y allí se quedó para siempre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: suspense-dark, mood: 'lo que se quedó dentro'}
+  visual:
+    shot: 'Pasillo interior del castillo, una puerta cerrada al final'
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: 'Las puertas se cerraron entonces, y ya no hubo forma de abrirlas del todo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: suspense-dark, mood: 'las puertas cerradas'}
+  visual:
+    shot: 'Puertas de madera cerrándose, una tras otra, en la penumbra'
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  text: 'Y la respuesta sigue ahí dentro, en la oscuridad, esperando que alguien se atreva.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 2000
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'la respuesta que espera'}
+  visual:
+    shot: 'Castillo bajo el cielo de noche, la puerta grande cerrada, fundido'
+  claims: []
+  gap: null
+  cta: null
+# ==== ACT BOUNDARY 1/4 — prologue -> act 1 (context): boundary pause 2000 ms on line 24 (the line above); act 1 (context) starts at line 25 ====
+- scene: context
+  text: 'Esa mujer de los papeles tuvo un nombre propio, mucho antes del que la historia le puso.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'antes del nombre, la niña'}
+  visual:
+    shot: 'Niña de familia noble en un patio de castillo, sirvientes trabajando al fondo'
+    banner: {title: 'Antes del nombre', date: '1560', key_point: 'nace hacia 1560 en una casa noble de Hungría'}
+    ticker:
+    - {date: '1560', text: 'nace hacia 1560 en una casa noble'}
+  claims: [c-muerte]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Antes de la vampiresa, una niña. Y antes de la niña, un mundo que no le preguntó nada.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'el mundo que no pregunta'}
+  visual:
+    shot: 'Paisaje de colinas y aldeas húngaras al amanecer, castillo en la distancia'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Ese mundo es la puerta que hay que abrir, antes de que se cerrara.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'volver antes de que se cierre'}
+  visual:
+    shot: 'Puerta grande de castillo abriéndose despacio, luz fría de la mañana'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Nació hacia mil quinientos sesenta: casa noble de Hungría, de las que mandan en tierras y en gente.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'la casa que manda'}
+  visual:
+    shot: 'Interior de casa noble, mapas y estandartes en la pared, un niño y su nodriza'
+  claims: [c-muerte]
+  gap: null
+  cta: null
+- scene: context
+  text: 'De niña vio mandar de cerca: parientes que hablaban en consejos y en ejércitos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music: {type: neutral-bed, mood: 'aprender a ver el mando'}
+  visual:
+    shot: 'Niña observando desde una columna a nobles reunidos en un salón'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Aprendió que hay voces que ordenan y otras que solo obedecen, y que casi todos obedecen.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.1}
+  music: {type: suspense-dark, mood: 'las dos clases de voz'}
+  visual:
+    shot: 'Señor noble gesticulando ante siervos encorvados en un patio'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Se casó muy joven: mil quinientos setenta y cinco, con un soldado de la guerra del sur.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'la joven y el soldado'}
+  visual:
+    shot: 'Joven noble y soldado de frontera frente a un altar sencillo, testigos abajo'
+    banner: {title: 'El matrimonio', date: '1575', key_point: 'se casa con Ferenc Nádasdy, soldado de la frontera'}
+    ticker:
+    - {date: '1575', text: 'matrimonio con Ferenc Nádasdy'}
+  claims: [c-matrimonio, c-esposo]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Su marido mandaba las fortalezas del oeste, en una tierra que llevaba años peleando contra el imperio otomano.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: tension, mood: 'las fortalezas del oeste'}
+  visual:
+    shot: 'Fortaleza de piedra en una colina, soldados en la muralla, humo en el horizonte sur'
+    banner: {title: 'La frontera', date: '1593–1606', key_point: 'guerra larga contra el imperio otomano'}
+    ticker:
+    - {date: '1593–1606', text: 'guerra larga en la frontera'}
+  claims: [c-frontera]
+  gap: null
+  cta: null
+- scene: context
+  text: 'La guerra no terminaba nunca, y se comía a los hombres del camino, aldea por aldea.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: tension, mood: 'la guerra que se come a los hombres'}
+  visual:
+    shot: 'Caravana de soldados y carros por un camino de tierra, aldeanos apartándose'
+  claims: [c-frontera]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Él estaba siempre del lado que pelea; ella se quedaba atrás, con la casa y las cuentas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'la casa en sus manos'}
+  visual:
+    shot: 'Mujer joven revisando papeles en una mesa, un soldado partiendo por la puerta'
+  claims: [c-esposo]
+  gap: null
+  cta: null
+- scene: context
+  text: 'El mundo de entonces tenía su ley, y esa ley tenía una sola balanza.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.14}
+  music: {type: suspense-dark, mood: 'la ley de una sola balanza'}
+  visual:
+    shot: 'Balanza de viejo con un peso de un solo lado, sobre una mesa de piedra'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Los siervos estaban atados a la tierra del señor, y no se iban por su cuenta.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'atados a la tierra'}
+  visual:
+    shot: 'Siervos trabajando un campo bajo sol duro, el castillo al fondo'
+  claims: [c-siervos]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'El señor juzgaba a sus siervos en su propia casa, y esa casa era su tribunal.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'el tribunal con dirección particular'}
+  visual:
+    shot: 'Salón de justicia señorial, el señor sentado, siervos de pie ante él'
+  claims: [c-siervos]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Un siervo no tenía dónde pedir justicia: la justicia tenía la dirección del señor.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.26}
+  music: {type: tension, mood: 'la justicia con la dirección del señor'}
+  visual:
+    shot: 'Pasillo vacío del castillo, una puerta que no se abre, sombra de siervo fuera'
+  claims: [c-siervos]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'El mismo señor que los juzgaba debía también defenderlos; esa era la soga con dos vueltas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: tension, mood: 'la soga con dos vueltas'}
+  visual:
+    shot: 'Señor recibiendo tributo de siervos, con la otra mano sobre el puño de la espada'
+  claims: [c-siervos]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'La vida de un siervo valía poco, al lado de la palabra de un noble.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'una palabra vale más que una vida'}
+  visual:
+    shot: 'Mano de noble señalando, siervo inclinado en el suelo de piedra'
+  claims: [c-disciplina]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'No era una rareza de un castillo: era la costumbre de todo un tiempo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.34}
+  music: {type: tension, mood: 'la costumbre de un tiempo entero'}
+  visual:
+    shot: 'Vista de varias casas señoriales y campos de siervos, la misma ley en cada una'
+  claims: [c-disciplina]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Los de arriba vivían de la labor de los de abajo, y no lo negaban: lo ordenaban.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'lo que se ordena y no se nombra'}
+  visual:
+    shot: 'Mes de banquete señorial abundante, sirvientes recogiendo migas abajo'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y el siervo que se quejaba subía las escaleras, hacia el que lo podía castigar.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: suspense-dark, mood: 'la queja que sube hacia el castigo'}
+  visual:
+    shot: 'Siervo subiendo una escalera de piedra oscura, hacia una puerta cerrada'
+  claims: [c-siervos]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Nadie, desde su casa de fuera, gritaba tan fuerte que lo oyera el rey.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'el grito que no llega al rey'}
+  visual:
+    shot: 'Camino real polvoriento, un mensajero lejano, ninguna voz que llegue'
+  claims: [c-queja]
+  gap: gap-queja
+  cta: null
+- scene: context
+  text: 'Detrás de cada nombre que falta hay una persona que trabajó, y que obedeció, y que quiso volver a casa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: {emotion: sad, intensity: 0.08}
+  music: {type: calm-resolve, mood: 'las personas detrás de los nombres'}
+  visual:
+    shot: 'Retratos sencillos de caras de siervo, mirando al frente, sin gesto'
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: context
+  text: 'A esos de abajo la leyenda nunca les dio nombre, y merecen al menos uno de los que quedan.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.12}
+  music: {type: calm-resolve, mood: 'el nombre que merecen'}
+  visual:
+    shot: 'Manos escribiendo un nombre en un libro viejo, la letra con cuidado'
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: context
+  text: 'No los vas a conocer por el nombre, pero conoces el peso de lo que cargaron.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.08}
+  music: {type: calm-resolve, mood: 'el peso que cargaron'}
+  visual:
+    shot: 'Espaldas de cargadores de leña bajo el peso, camino de tierra'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Los caminos estaban llenos de soldados, y cada pueblo pagaba la guerra con hombres y con comida.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: tension, mood: 'el precio de la guerra'}
+  visual:
+    shot: 'Aldeanos entregando carros de grano a soldados en la plaza del pueblo'
+  claims: [c-frontera]
+  gap: null
+  cta: null
+- scene: context
+  text: 'La guerra y el siervo se parecían: ambos pagaban una cuenta que no habían hecho.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'la cuenta que no hicieron'}
+  visual:
+    shot: 'Campesino y soldado caminando ambos bajo la misma lluvia, caminos distintos'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Las fortalezas miraban el sur, listas, porque el imperio otomano no descansaba nunca.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: tension, mood: 'fortalezas que miran el sur'}
+  visual:
+    shot: 'Torre de fortaleza al atardecer, centinela en la almena, llanura del sur'
+  claims: [c-frontera]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Esa guerra fue la casa de su matrimonio, y el campo donde su marido ganaría su lugar.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'la guerra como casa común'}
+  visual:
+    shot: 'Mapa de la frontera con fortalezas marcadas, una mano señalando el oeste'
+  claims: [c-frontera, c-esposo]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Su casa tenía nombre en las cortes, porque el marido de ella defendía la frontera del sur.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'el peso de su casa'}
+  visual:
+    shot: 'Sello con armas noble sobre cera blanda, el peso de la casa en el papel'
+  claims: [c-frontera, c-esposo]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Ella era la señora de esa casa de frontera: la mujer que administraba y que firmaba.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'la señora que administra'}
+  visual:
+    shot: 'Mujer sentada firmando un escrito con un notario de pie, sello al lado'
+  claims: [c-cartas]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Escribía cartas de su propia mano, y esas cartas sobreviven, traducidas, todavía con su voz.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'su voz en el papel'}
+  visual:
+    shot: 'Cartas atadas con hilo sobre una mesa de madera oscura, vela al lado'
+  claims: [c-cartas]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Quien escribía así no era una pieza del decorado: mandaba sobre el papel y sobre la casa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.1}
+  music: {type: suspense-dark, mood: 'la que manda sobre el papel'}
+  visual:
+    shot: 'Pluma sobre hoja con letra clara, mano firme que escribe'
+  claims: [c-cartas]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Su mundo era grande y estaba lejos: colinas, aldeas, molinos, y gente que la veía pasar.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'un mundo grande y lejos'}
+  visual:
+    shot: 'Extensa propiedad con aldeas y campos, la señora a caballo rodeada de séquito'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Ese mundo bastaba por sí mismo, con su comida y su gente, y no necesitaba casi a nadie de fuera.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'un mundo que se basta'}
+  visual:
+    shot: 'Propiedad autosuficiente: campos, molinos, ganado, gente trabajando, sin camino de fuera'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'La veían llegar con llaves y caballos, y cada recibimiento le recordaba quién ordenaba allí.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'quién ordenaba allí'}
+  visual:
+    shot: 'Séquito entrando a un pueblo, la señora en un caballo blanco, gente inclinada'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Dentro de esos muros vivía otro mundo entero, donde la gente tenía su labor y su miedo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'otro mundo dentro de los muros'}
+  visual:
+    shot: 'Patios y cocinas del castillo con sirvientes en su labor, mundo aparte'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'No había afuera donde ir, ni un juez distinto al que ya conocían.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.12}
+  music: {type: suspense-dark, mood: 'no había afuera a donde ir'}
+  visual:
+    shot: 'Sirviente mirando por la ventana hacia el camino, la puerta cerrada detrás'
+  claims: [c-siervos]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Pero ese mando de verdad no se veía en los recibimientos; vivía dentro, donde nadie miraba.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: suspense-dark, mood: 'el mando que vivía dentro'}
+  visual:
+    shot: 'Recibimiento con llaves y caballos, y detrás, un pasillo interior donde nadie miraba'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Pero la casa grande tenía su regla secreta: dentro de sus muros, nadie dice que no.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: suspense-dark, mood: 'la regla secreta de la casa'}
+  visual:
+    shot: 'Pasillo largo del castillo, sirvientes apartándose, la señora avanza sin mirar'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Los que servían dentro eran siervos también, con el mismo miedo de siempre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'el mismo miedo de siempre'}
+  visual:
+    shot: 'Cocina del castillo de noche, sirvientes trabajando en silencio, miradas bajas'
+  claims: [c-siervos, c-disciplina]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Vivían con miedo al castigo, por un plato roto o por una palabra fuera de lugar.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: tension, mood: 'el castigo por un plato'}
+  visual:
+    shot: 'Plato roto en el suelo de piedra, un sirviente recogiendo trozos con las manos'
+  claims: [c-disciplina]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Nadie podía quejarse afuera, porque el que juzgaba era el mismo de quien hay que quejarse.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.34}
+  music: {type: tension, mood: 'juzgar al que juzga'}
+  visual:
+    shot: 'Silla del señor vacía en el salón de justicia, el estrado mirando al que entra'
+  claims: [c-siervos]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'La casa era su propio mundo, con su propia ley, y su ley no miraba hacia afuera.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.38}
+  music: {type: tension, mood: 'una ley que no mira afuera'}
+  visual:
+    shot: 'Muros altos del castillo desde dentro, el pueblo y el camino quedando fuera'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'En su casa, la obediencia no se negocia: se da, o se paga.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.34}
+  music: {type: tension, mood: 'se da, o se paga'}
+  visual:
+    shot: 'Sirviente inclinando la cabeza ante la señora, la espera de la respuesta'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y ella lo supo muy pronto: en su casa nadie alzaría la voz contra ella.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: suspense-dark, mood: 'nadie alzaría la voz'}
+  visual:
+    shot: 'La señora de pie en un salón, todos los presentes en silencio y con la mirada baja'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Nadie le decía que no, ni de noche, ni a gritos, ni con la razón de su lado.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: suspense-dark, mood: 'ni con la razón de su lado'}
+  visual:
+    shot: 'Ventana de noche del castillo, una figura de pie mirando el pueblo oscuro'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Ella no inventó esa máquina: la encontró funcionando, y le aprendió el uso.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: neutral-bed, mood: 'la máquina que se hereda'}
+  visual:
+    shot: 'Engranajes de un molino viejo, girando solos, sin mano que los pare'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'El mundo le dio el mando antes de que ella pidiera nada, y no le enseñó dónde está el límite.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'el mando sin límite enseñado'}
+  visual:
+    shot: 'Llaves colgadas de un cinturón, entregadas de una mano noble a otra'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Cuando una casa obedece a una sola voz, se queda sin freno y sin espejo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: suspense-dark, mood: 'casa sin freno y sin espejo'}
+  visual:
+    shot: 'Espejo antiguo de un salón vacío, reflejo del castillo y de la soledad'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Y la guerra del sur seguía viva, y él seguía cabalgando hacia ella cada vez que la frontera lo llamaba.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: tension, mood: 'la guerra que sigue viva'}
+  visual:
+    shot: 'Soldado cabalgando hacia el sur al amanecer, fortalezas en la línea del horizonte'
+  claims: [c-esposo, c-frontera]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Porque una casa que obedece a una sola voz guarda una pregunta dentro, callada.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'la pregunta callada dentro'}
+  visual:
+    shot: 'Salón vacío al anochecer, una sola vela encendida sobre una mesa larga'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: '¿Qué se vuelve una persona que lo puede todo, y no tiene por encima a nadie que la frene?'
+  voice: narration
+  speaker: null
+  pause_after_ms: 2000
+  emotion: {emotion: angry, intensity: 0.12}
+  music: {type: suspense-dark, mood: 'la pregunta que abre el acto'}
+  visual:
+    shot: 'Retrato oscuro de la señora joven, mirada directa, fondo del castillo'
+  claims: []
+  gap: null
+  cta: null
+# ==== ACT BOUNDARY 2/4 — act 1 (context) -> act 2 (runway): boundary pause 2000 ms on line 75 (the line above); act 2 (runway) starts at line 76 ====
+- scene: context
+  text: 'El mundo ya está en pie: la niña noble, la casa que manda, la guerra del sur que no paraba.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: neutral-bed, mood: 'recordad el mundo'}
+  visual:
+    shot: 'Mapa de Hungría con el sur en llamas y el norte en calma, paso del tiempo'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'La guerra del sur terminó; pero antes de terminar, se llevó a uno de los suyos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: suspense-dark, mood: 'la guerra que se lleva a alguien'}
+  visual:
+    shot: 'Camino de tierra con un soldado ausente, la casa del fondo, una carta sin abrir'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Ferenc Nádasdy cayó muerto en mil seiscientos cuatro; era el soldado de la frontera.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: {emotion: sad, intensity: 0.08}
+  music: {type: calm-resolve, mood: 'la noticia que llega a caballo'}
+  visual:
+    shot: 'Carta desde la frontera abierta sobre una mesa, una mujer leyendo de pie, quieta'
+    banner: {title: 'La viuda', date: '1604', key_point: 'muere Ferenc Nádasdy y ella queda al mando'}
+    ticker:
+    - {date: '1604', text: 'muere Ferenc Nádasdy'}
+  claims: [c-esposo]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Quedó viuda: con las tierras, con los niños, y con un mando enorme.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.12}
+  music: {type: calm-resolve, mood: 'el mando que queda'}
+  visual:
+    shot: 'Mujer viuda de pie ante la puerta principal del castillo, las tierras detrás'
+  claims: [c-viuda]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Sostener una casa así era un oficio entero; no dejaba tiempo para mirar alrededor.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'un oficio que no da tregua'}
+  visual:
+    shot: 'Mujer en medio de papeles y gente esperando, el oficio de la casa sin pausa'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Nadie le enseñó a mandar; el poder entero cayó sobre unas manos de mujer.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'el poder que cae de golpe'}
+  visual:
+    shot: 'Manos de mujer recibiendo las llaves y los papeles de la casa, sin preparación'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Su hijo mayor era un niño; la ley no permitía que ella mandara del todo en su lugar.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'la ley por encima de ella'}
+  visual:
+    shot: 'Niño con un tutor en un patio, la madre lejos en la ventana'
+  claims: [c-viuda]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Al heredero lo educó un tutor; pero los papeles de la casa no salieron de sus manos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'los papeles en sus manos'}
+  visual:
+    shot: 'Mujer firmando documentos con un sello, el tutor con el niño al fondo'
+  claims: [c-viuda]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Ella manejaba los negocios de la familia: no había otra mano que supiera sostenerlos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'la única mano capaz'}
+  visual:
+    shot: 'Mujer contando monedas y revisando un libro de cuentas en una mesa larga'
+  claims: [c-viuda]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Su mando llegaba a varios castillos y a varios pueblos: su gente obedecía porque no conocía otra manera.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'un mando que llega lejos'}
+  visual:
+    shot: 'Mapa de las propiedades con varios castillos y pueblos, la casa matriz en el centro'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Esa gente no conocía más cielo que el de la colina, ni más mundo que ese camino.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'el cielo que conocían'}
+  visual:
+    shot: 'Gente de la casa mirando el cielo sobre la colina, el camino como único afuera'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Adentro mandaba ella sola; afuera, el rey y su palatino llevaban la última palabra.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.1}
+  music: {type: suspense-dark, mood: 'dos mundos, dos poderes'}
+  visual:
+    shot: 'Contraste: el interior del castillo y, a lo lejos, la corte del rey'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Ante la corte seguía siendo la viuda del que defendió la frontera: ese nombre aún la hacía alguien.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'el nombre que aún pesa'}
+  visual:
+    shot: 'Salón de la corte, la viuda recibiendo con la gravedad de su nombre'
+  claims: [c-esposo, c-frontera]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Con los años el mundo se le fue cerrando: viuda, pleitos por todas partes, y cada vez más sola.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'el mundo cerrándose'}
+  visual:
+    shot: 'Mujer sola en un salón grande, mapas de pleitos por las tierras en la mesa'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Tuvo que defender sus tierras y sus rentas de vecinos poderosos, pleito tras pleito.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'los pleitos por las tierras'}
+  visual:
+    shot: 'Escritura de pleito sobre una mesa, dos linajes enfrentados por un límite'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Su castillo quedaba apartado, entre colinas y caminos, lejos del bullicio de la corte.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'el castillo apartado'}
+  visual:
+    shot: 'Castillo entre colinas y caminos malos, lejos de una ciudad lejana'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'El hombre del rey que más pesaba sobre los nobles era György Thurzó: el palatino.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'el palatino, el segundo hombre'}
+  visual:
+    shot: 'Noble de rango con cadena de cargo, firmando ante el rey'
+    banner: {title: 'El palatino', date: '1604', key_point: 'György Thurzó, el hombre del rey sobre los nobles'}
+    ticker:
+    - {date: '1604', text: 'György Thurzó, palatino'}
+  claims: [c-thurzo-encargo]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Cuando murió su marido, Thurzó recibió un encargo: cuidar de la viuda y de los hijos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: suspense-dark, mood: 'el encargo sellado'}
+  visual:
+    shot: 'Escritura con sello lacrado, una mano noble entregándola a otra'
+  claims: [c-thurzo-encargo]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Ese encargo le daba derecho a entrar, y un ojo sobre la casa que no parpadeaba.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.12}
+  music: {type: suspense-dark, mood: 'el ojo del guardián'}
+  visual:
+    shot: 'Ventana del castillo desde fuera, la figura de un vigilante entre las sombras'
+  claims: [c-thurzo-encargo]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Thurzó cumplía su cargo; la viuda cumplía el suyo: mandar en casa, y aguantar.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'cada uno a su cargo'}
+  visual:
+    shot: 'Partitura de dos casas: Thurzó en la corte, la viuda en el castillo, cada una en su lado'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'La guerra larga con el otomano terminó en mil seiscientos seis; la frontera quedó en calma.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'la guerra que por fin para'}
+  visual:
+    shot: 'Fortaleza en calma al amanecer, soldados durmiendo, sin humo en el sur'
+    banner: {title: 'El fin de la guerra', date: '1606', key_point: 'termina la guerra larga, la frontera queda en calma'}
+    ticker:
+    - {date: '1606', text: 'fin de la guerra larga'}
+  claims: [c-frontera]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Con la paz, los soldados volvieron a sus pueblos: a la frontera solo le quedó su viento.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'la frontera que se queda en calma'}
+  visual:
+    shot: 'Soldados volviendo a sus aldeas, la fortaleza vacía al fondo, viento en la frontera'
+  claims: [c-frontera]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Sin guerra que los consumiera, los nobles miraban cada vez más hacia la corte.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'los nobles miran a la corte'}
+  visual:
+    shot: 'Nobles en un camino mirando hacia una ciudad amurallada, la corte al fondo'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Era señora en su casa y vasalla de la corona: las dos pieles pesaban sobre la misma espalda.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'dos pieles, dos mundos'}
+  visual:
+    shot: 'Mujer con anillo señorial en una mano, y un estandarte real en la otra'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'El rey quería orden; y para mantener el orden de los nobles estaba el palatino.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'el orden por mano del palatino'}
+  visual:
+    shot: 'Sello real sobre un edicto, la mano del palatino que lo hace llegar'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'En la casa, la llegada de la viuda no cambió la regla: la regla seguía siendo suya.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'la regla que no cambia'}
+  visual:
+    shot: 'Patio interior del castillo, la misma vida de siempre, otra la señora al mando'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Los que servían seguían atados a la tierra; y ahora la casa tenía una sola cabeza que decidir.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: tension, mood: 'una sola cabeza que decide'}
+  visual:
+    shot: 'Sirvientes en el patio esperando la orden de una sola señora'
+  claims: [c-siervos]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'El trabajo no paraba nunca: cocinas, campos, hilos, la misma lista de quehaceres cada día.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.2}
+  music: {type: tension, mood: 'el trabajo que no para'}
+  visual:
+    shot: 'Cocina y campos en movimiento, sirvientes en la misma labor de siempre'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Después los testigos contaron que muchas llegaban por ofertas de trabajo, y otras para aprender.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: tension, mood: 'las que llegaban y por qué'}
+  visual:
+    shot: 'Muchachas de pueblo con fardos entrando por la puerta de servicio'
+  claims: [c-llegada]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y otras llegaban de familias nobles caídas, enviadas a aprender el modo de los grandes.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: tension, mood: 'las hijas de los grandes caídos'}
+  visual:
+    shot: 'Jóvenes de familias nobles pobres llegando en un carruaje sencillo'
+  claims: [c-llegada]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Algunas familias empezaron a esconder a sus hijas: el nombre de esa casa pesaba demasiado.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.32}
+  music: {type: tension, mood: 'las familias que escondían'}
+  visual:
+    shot: 'Familia campesina escondiendo a una hija tras una cortina, camino al castillo al fondo'
+  claims: [c-escondidas]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Después vino un testigo de la casa: no conocía el nombre de todas las muchachas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.36}
+  music: {type: tension, mood: 'los nombres que no se saben'}
+  visual:
+    shot: 'Testigo con la mirada en el suelo, negando con la cabeza al recordar'
+  claims: [c-nombres-olvidados]
+  gap: gap-nombres
+  cta: null
+- scene: escalation
+  text: 'Y en otros pueblos hubo testigos: decían haber visto a una muchacha a la que curaban las manos, después.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.38}
+  music: {type: tension, mood: 'las manos que se trataban'}
+  visual:
+    shot: 'Manos vendadas siendo tratadas por una mujer, sin mostrar la herida ni el acto'
+  claims: [c-testigo-herida]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'El castigo no necesitaba anunciarse: en la cocina todos sabían su nombre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.34}
+  music: {type: tension, mood: 'el nombre que todos conocían'}
+  visual:
+    shot: 'Cocina en silencio, sirvientes trabajando con la mirada baja, el miedo aprendido'
+  claims: [c-disciplina]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Ninguna de esas voces llegaba afuera: afuera nadie recogía esa clase de voces.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: suspense-dark, mood: 'las voces que no llegan'}
+  visual:
+    shot: 'Voz que grita tras una puerta cerrada, el camino de afuera vacío'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'La casa seguía girando en su regla, lejos de cualquier ojo que pudiera pararla.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: suspense-dark, mood: 'la máquina que gira sola'}
+  visual:
+    shot: 'Engranajes del molino otra vez, girando, sin mano que los pare'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Esas muchachas sin nombre en los papeles también tuvieron madre, y trabajo, y un nombre en su pueblo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: {emotion: sad, intensity: 0.1}
+  music: {type: calm-resolve, mood: 'las personas antes del papel'}
+  visual:
+    shot: 'Retratos de muchachas de pueblo con su nombre bordado en una tela sencilla'
+  claims: [c-nombres-olvidados]
+  gap: gap-nombres
+  cta: null
+- scene: context
+  text: 'Merecen algo que el expediente les negó: que alguien dijera sus nombres como personas, y no como números.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.14}
+  music: {type: calm-resolve, mood: 'personas, no número'}
+  visual:
+    shot: 'Manos escribiendo un nombre completo en un libro, con respeto, sin prisa'
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: context
+  text: 'Eso es todo lo que su memoria pide: un nombre, y una persona, sin más.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.1}
+  music: {type: calm-resolve, mood: 'un nombre, una persona'}
+  visual:
+    shot: 'Una vela encendida sobre una tumba sin nombre, la memoria con cuidado'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Mientras tanto, ella seguía escribiendo: cartas de su mano, con letra de quien manda.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'su letra de quien manda'}
+  visual:
+    shot: 'Mano escribiendo una carta con letra clara, el sello al lado'
+  claims: [c-cartas]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Esas cartas sobreviven, traducidas: muestran a una señora que administraba y que decidía.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'la señora que decidía'}
+  visual:
+    shot: 'Cartas traducidas abiertas sobre una mesa, la voz intacta en el papel'
+  claims: [c-cartas]
+  gap: null
+  cta: null
+- scene: context
+  text: 'En el papel ella era la dueña: en el papel nadie le decía que no.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.1}
+  music: {type: suspense-dark, mood: 'la dueña del papel'}
+  visual:
+    shot: 'Hoja de papel con su firma al final, el poder quieto en la tinta'
+  claims: [c-cartas]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Pero el papel no manda en el mundo: el mundo se movía alrededor de su casa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: neutral-bed, mood: 'el papel frente al mundo'}
+  visual:
+    shot: 'Carta sobre la mesa, por la ventana el mundo que se mueve, la corte al fondo'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'La máquina de la casa giraba como siempre, tras muros que el mundo miraba de lejos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: suspense-dark, mood: 'la máquina vista de lejos'}
+  visual:
+    shot: 'Castillo desde lejos, la máquina de dentro invisible, el mundo mirando'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Pero ese mundo ya tenía palatino: sus hombres, sus papeles, y una paciencia que podía esperar.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.12}
+  music: {type: tension, mood: 'el mundo con su palatino'}
+  visual:
+    shot: 'Thurzó con sus hombres y papeles, la paciencia de quien puede esperar'
+  claims: [c-thurzo-encargo]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Un hombre con ese cargo, y un rey por encima, podía empezar a hacer preguntas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'las preguntas del que manda'}
+  visual:
+    shot: 'Palatino escribiendo una carta de pregunta, el sello del rey al lado'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Las preguntas, cuando llegan a un palatino, dejan de ser preguntas: se vuelven papeles.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'la pregunta que se vuelve papel'}
+  visual:
+    shot: 'Papeles con preguntas escritas, ordenados, listos para viajar'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y esos papeles, al firmarlos un palatino, viajan directos a la casa señalada.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'el papel que viaja a la casa'}
+  visual:
+    shot: 'Mensajero con una carta sellada cabalgando hacia el castillo de la colina'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Thurzó seguía siendo el guardián de la familia: el cargo, por ahora, no decía otra cosa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.14}
+  music: {type: suspense-dark, mood: 'el guardián, por ahora'}
+  visual:
+    shot: 'Thurzó con la escritura del encargo, el cargo siendo solo eso, por ahora'
+  claims: [c-thurzo-encargo]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Y la casa, que no daba cuentas adentro, tampoco las daba afuera.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'la casa sin cuentas'}
+  visual:
+    shot: 'Casa del castillo desde fuera, ninguna ventana que devuelva la cuenta'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: '¿Y si llega el día en que ese guardián empuja la puerta, y mira dentro?'
+  voice: narration
+  speaker: null
+  pause_after_ms: 2000
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: suspense-dark, mood: 'la puerta que se va a abrir'}
+  visual:
+    shot: 'Mano sobre la puerta grande del castillo, a punto de empujar, al anochecer'
+  claims: []
+  gap: null
+  cta: null
+# ==== ACT BOUNDARY 3/4 — act 2 (runway) -> act 3 (conflict/payoff): boundary pause 2000 ms on line 126 (the line above); act 3 (conflict/payoff) starts at line 127 ====
+- scene: context
+  text: 'Todo lo demás ya está puesto: la casa, la viuda, el guardián y su cargo. Y ahora entran los papeles.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: neutral-bed, mood: 'recordad, y entran los papeles'}
+  visual:
+    shot: 'Mesa de gobierno con sellos y papeles, un mensajero de pie ante ellos'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'La orden vino del rey en la primavera de mil seiscientos diez: investigar la casa. Thurzó la recibió y se puso a la obra.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.12}
+  music: {type: tension, mood: 'la orden del rey en la mesa'}
+  visual:
+    shot: 'Sello real sobre un mandato escrito, la mano de Thurzó tomándolo'
+    banner: {title: 'La orden', date: '1610', key_point: 'el rey Matías ordena investigar el castillo'}
+    ticker:
+    - {date: '1610', text: 'primavera: orden de investigar'}
+  claims: [c-investigacion]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Thurzó no recorrió los pueblos en persona: mandó a dos notarios a tomar declaraciones en su nombre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: tension, mood: 'los notarios en su lugar'}
+  visual:
+    shot: 'Dos notarios con sus hojas en blanco en una casa de pueblo, vecinos esperando'
+    banner: {title: 'Los notarios', date: '1610', key_point: 'Mozes Czirdky y Andras Keresztury recogen declaraciones'}
+    ticker:
+    - {date: '1610', text: 'notarios pueblo por pueblo'}
+  claims: [c-investigacion]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Los notarios iban de aldea en aldea: hoja abierta, y una tinta espesa que había que calentar.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.2}
+  music: {type: tension, mood: 'la tinta que hay que calentar'}
+  visual:
+    shot: 'Notario calentando la tinta junto a un brasero, la hoja ya abierta'
+  claims: [c-investigacion]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Cada palabra dicha quedaba escrita; el notario la pasaba en limpio, sin juzgarla.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'la palabra que se escribe'}
+  visual:
+    shot: 'Notario copiando en limpio una declaración, la letra clara sobre el borrador'
+  claims: [c-investigacion]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Las declaraciones empezaron a entrar: cincuenta y dos en octubre, y más de trescientas al año siguiente.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: tension, mood: 'las declaraciones que llegan'}
+  visual:
+    shot: 'Montón de hojas escritas apiladas sobre una mesa, la tinta aún fresca'
+    banner: {title: 'Las declaraciones', date: '1610–1611', key_point: 'casi trescientas declaraciones, mayoría de oídas'}
+    ticker:
+    - {date: '1611', text: 'más de trescientas declaraciones'}
+  claims: [c-declaraciones]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Pero la mayoría no había visto nada: repetía lo que le llegaba de boca en boca, sin mirarlo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: tension, mood: 'lo que se repite sin ver'}
+  visual:
+    shot: 'Vecinos hablando en un portal, repitiendo palabra en palabra lo que les llega'
+  claims: [c-declaraciones]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y aquí está el hueco de fondo: no consta ni una queja presentada antes de ese año.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: suspense-dark, mood: 'el hueco de la queja'}
+  visual:
+    shot: 'Expediente abierto y vacío, ninguna queja escrita en ninguna hoja'
+    banner: {title: 'Sin queja previa', date: '1610', key_point: 'no consta ninguna queja antes de ese año'}
+    ticker:
+    - {date: '1610', text: 'sin queja previa ante la autoridad'}
+  claims: [c-queja]
+  gap: gap-queja
+  cta: null
+- scene: escalation
+  text: 'Los rumores ya no bastaban para mover a un palatino: hacía falta entrar en la casa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'la decisión de entrar'}
+  visual:
+    shot: 'Thurzó mirando el castillo de la colina, la decisión tomada, los hombres ya armados'
+  claims: [c-redada]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'El veintinueve de diciembre de mil seiscientos diez entró Thurzó en el castillo, con hombres armados.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: {emotion: angry, intensity: 0.34}
+  music: {type: tension, mood: 'la entrada armada'}
+  visual:
+    shot: 'Thurzó entrando por la puerta grande con hombres armados, la casa en alerta'
+    banner: {title: 'La redada', date: '29 Dec 1610', key_point: 'Thurzó entra en Csejte con hombres armados'}
+    ticker:
+    - {date: '29/12/1610', text: 'Thurzó entra en el castillo'}
+  claims: [c-redada]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'No fue nada a escondidas: entró de día, rodeado de testigos, para que quedara escrito cada paso.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.38}
+  music: {type: tension, mood: 'la constancia de cada paso'}
+  visual:
+    shot: 'Escribano anotando la entrada con testigos presentes, la puerta abierta de par en par'
+  claims: [c-redada]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Allí halló a una joven que seguía viva y pudo hablar: sobre toda la casa, una certeza.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.34}
+  music: {type: tension, mood: 'la que aún vivía y podía hablar'}
+  visual:
+    shot: 'Joven sentada, viva, siendo atendida; se muestra el después, no el hecho'
+  claims: [c-viva]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y la pusieron arrestada en su propio castillo: esperando algo que no llegó en mucho tiempo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: suspense-dark, mood: 'el arresto en su casa'}
+  visual:
+    shot: 'Ventana del castillo cerrada desde dentro, la señora mirando el patio'
+  claims: [c-redada]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'La casa, que no le daba cuentas a nadie, empezó a darselas a un palatino y a un rey.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'la casa que ahora responde'}
+  visual:
+    shot: 'Papeles de la casa siendo revisados por hombres del palatino'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Con la redada hecha, el caso no paró: los papeles siguieron su camino.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'el caso que no se detiene'}
+  visual:
+    shot: 'Papeles y mensajeros en ruta, el caso siguiendo su camino hacia los pueblos'
+  claims: [c-redada]
+  gap: null
+  cta: null
+- scene: context
+  text: 'De la casa salieron cuatro personas llevadas a juicio: sus nombres quedan en el acta.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'los cuatro que salieron'}
+  visual:
+    shot: 'Cuatro personas bajo custodia caminando con los ojos bajos, guardias al lado'
+    banner: {title: 'Los cuatro', date: '1610', key_point: 'Ilona Jó, Dorottya Szentes, János Újváry, Katarina Benická'}
+    ticker:
+    - {date: '1611', text: 'cuatro criados llevados a juicio'}
+  claims: [c-cuatro]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Eran la gente del castillo: los que servían y obedecían siempre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: suspense-dark, mood: 'la gente del castillo'}
+  visual:
+    shot: 'Servidores del castillo en su labor diaria, cocinas y pasillos, rostros conocibles'
+  claims: [c-cuatro]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Los interrogaron bajo tortura: en aquel siglo era la forma habitual de sacar una confesión.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.14}
+  music: {type: tension, mood: 'la forma habitual de aquel siglo'}
+  visual:
+    shot: 'Pasillo de piedra hacia una celda; se muestra la puerta, no el interior ni el método'
+  claims: [c-tortura]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y de la tortura misma, muchas veces no quedó rastro: lo que queda es la confesión.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: tension, mood: 'el rastro que no quedó'}
+  visual:
+    shot: 'Un acta abierta con la confesión escrita, y un margen en blanco donde no se anotó la tortura'
+  claims: [c-tortura]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Esas confesiones dejaron números escritos: desde treinta y seis muertes hasta cincuenta y una.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'los números de las confesiones'}
+  visual:
+    shot: 'Cifras escritas en un acta, treinta y seis, cincuenta y una, la letra clara'
+    banner: {title: 'Las confesiones', date: '1611', key_point: 'conteos de 36 a 51, sacados bajo tortura'}
+    ticker:
+    - {date: '1611', text: 'confesiones de 36 a 51 muertes'}
+  claims: [c-confesiones]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y esos números no cuadraban entre sí: cada uno daba una cifra distinta.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.2}
+  music: {type: tension, mood: 'cifras que no cuadraban'}
+  visual:
+    shot: 'Varias hojas de confesión, cada una con un número distinto escrito encima'
+  claims: [c-confesiones]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y esto hay que oírlo dos veces: una confesión sacada bajo tortura no prueba ninguna muerte.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: suspense-dark, mood: 'la confesión no es prueba'}
+  visual:
+    shot: 'Manos escribiendo en un acta, la palabra confesión subrayada con cuidado'
+  claims: [c-confesiones]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Son números que salieron de la presión; y el caso tuvo que vivir con ellos un rato.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'vivir con los números'}
+  visual:
+    shot: 'Acta cerrada con una correa, los números quedando dentro, sin resolver'
+  claims: [c-confesiones]
+  gap: null
+  cta: null
+- scene: context
+  text: 'El caso se mudó a Bytča: la ciudad de mercado donde estaba la corte del palatino.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'el caso viaja a Bytča'}
+  visual:
+    shot: 'Ciudad de mercado con su sala de tribunales, el sello de Thurzó en la puerta'
+    banner: {title: 'Bytča', date: '1611', key_point: 'la sede del tribunal del palatino'}
+    ticker:
+    - {date: '1611', text: 'el juicio se traslada a Bytča'}
+  claims: [c-bytca]
+  gap: null
+  cta: null
+- scene: reveal
+  text: 'El dos y el siete de enero de mil seiscientos once, los criados fueron juzgados allí.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.12}
+  music: {type: calm-resolve, mood: 'los días del juicio'}
+  visual:
+    shot: 'Sala de tribunal en enero, dos puertas, una al patio y otra a los presos'
+    banner: {title: 'El juicio', date: '2 y 7 Jan 1611', key_point: 'los criados son juzgados en Bytča'}
+    ticker:
+    - {date: '02/01/1611', text: 'empieza el juicio'}
+    - {date: '07/01/1611', text: 'sentencia'}
+  claims: [c-bytca]
+  gap: null
+  cta: null
+- scene: reveal
+  text: 'Los jueces cargaron contra el caso ochenta muertes: eso quedó escrito en un acta sellada.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.18}
+  music: {type: calm-resolve, mood: 'los ochenta del acta'}
+  visual:
+    shot: 'Acta con el número ochenta escrito y el sello del tribunal apretado'
+    banner: {title: 'La acusación', date: '1611', key_point: 'el tribunal carga ochenta muertes'}
+    ticker:
+    - {date: '1611', text: 'ochenta muertes cargadas por el tribunal'}
+  claims: [c-80]
+  gap: null
+  cta: null
+- scene: reveal
+  text: 'De los cuatro, tres fueron ejecutados: a Katarina Benická la encerraron de por vida.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: {emotion: sad, intensity: 0.24}
+  music: {type: calm-resolve, mood: 'el castigo, dicho claro'}
+  visual:
+    shot: 'Dos puertas que se cierran, una al patio y otra a los presos; el después, no el hecho'
+  claims: [c-bytca]
+  gap: null
+  cta: null
+- scene: reveal
+  text: 'Pero falta la parte principal: la gran acusada nunca se presentó ante ese tribunal.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.28}
+  music: {type: suspense-dark, mood: 'la acusada que no estuvo'}
+  visual:
+    shot: 'Sala del juicio con la banca de la acusada vacía, el acta sin su nombre'
+  claims: [c-ausente]
+  gap: gap-juicio-ella
+  cta: null
+- scene: reveal
+  text: 'La sentencia se pronunció sin que ella la oyera: la acusada principal no estuvo allí.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.2}
+  music: {type: suspense-dark, mood: 'la palabra sin ella'}
+  visual:
+    shot: 'Juez hablando a una sala vacía de la acusada, el acta cerrándose'
+  claims: [c-ausente]
+  gap: gap-juicio-ella
+  cta: null
+- scene: reveal
+  text: 'Y las muchachas no tienen ni nombre en el acta: casi nadie los anotó.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.14}
+  music: {type: calm-resolve, mood: 'las que ni caben en el acta'}
+  visual:
+    shot: 'Acta del juicio con los nombres de los acusados; las muchachas quedan sin nombre'
+  claims: [c-nombres-olvidados]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Queda una pregunta que el papel no cierra: por qué Thurzó hizo lo que hizo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'la pregunta que no cierra'}
+  visual:
+    shot: 'Thurzó de espaldas ante el mapa del caso, su motivación sin escribir'
+  claims: [c-conspiracion]
+  gap: gap-conspiracion
+  cta: null
+- scene: turn
+  text: 'Unos investigadores hablan de intereses ocultos: de dinero, y de tierras, detrás del caso.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.14}
+  music: {type: tension, mood: 'unos hablan de intereses'}
+  visual:
+    shot: 'Escrituras de tierras y de dinero, papeles de interés detrás del caso'
+  claims: [c-conspiracion]
+  gap: gap-conspiracion
+  cta: null
+- scene: turn
+  text: 'Otros responden, en cambio, que el procedimiento fue simplemente el normal de su tiempo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'otros responden'}
+  visual:
+    shot: 'Documentos de procedimiento judicial normal de la época, sin nada raro'
+  claims: [c-conspiracion]
+  gap: gap-conspiracion
+  cta: null
+- scene: turn
+  text: 'Esa pelea de papeles sigue abierta: se nombra, pero no se cierra.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.14}
+  music: {type: suspense-dark, mood: 'la pelea que se nombra'}
+  visual:
+    shot: 'Dos montones de papeles enfrentados, ninguno cerrando la discusión'
+  claims: [c-conspiracion]
+  gap: gap-conspiracion
+  cta: null
+- scene: turn
+  text: 'Nadie lo prueba del todo: ni los que lo acusan, ni los que lo niegan.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.14}
+  music: {type: suspense-dark, mood: 'nadie puede probarlo'}
+  visual:
+    shot: 'Dos montones de papeles, ninguno cerrando la pregunta de los intereses'
+  claims: [c-conspiracion]
+  gap: gap-conspiracion
+  cta: null
+- scene: context
+  text: 'Y ahora llega lo decisivo: mirar de dónde salieron de verdad los números grandes.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'de dónde vinieron los números'}
+  visual:
+    shot: 'Números escritos en un papel, una mano señalando el mayor de ellos'
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: 'El número más grande del caso no salió de las confesiones: ni del acta del tribunal.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.12}
+  music: {type: tension, mood: 'el número que no viene de ahí'}
+  visual:
+    shot: 'Tres papeles con números, uno aparte, sin acta ni confesión detrás'
+  claims: [c-650]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Salió de una muchacha de servicio, Susana, que declaró en esa misma sala de declaraciones.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: tension, mood: 'la muchacha que declaró'}
+  visual:
+    shot: 'Joven de servicio en el banco de las declaraciones, esperando su turno'
+  claims: [c-650]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Y era una muchacha, todavía casi una niña: eso también pesa sobre su declaración.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'el peso de su edad'}
+  visual:
+    shot: 'Muchacha muy joven en el banco de declaraciones, la mirada al suelo, casi una niña'
+  claims: [c-650]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Ella dijo que la señora llevaba un registro: seiscientas cincuenta víctimas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.2}
+  music: {type: tension, mood: 'el registro de las seiscientas'}
+  visual:
+    shot: 'Mano levantándose antes de dar una cifra, la mirada al suelo'
+    banner: {title: 'El gran número', date: '1611', key_point: 'un registro de 650 víctimas, de oídas'}
+    ticker:
+    - {date: '1611', text: 'seiscientas cincuenta, de segunda mano'}
+  claims: [c-650]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Pero hay que mirar de dónde venía: Susana nunca vio ningún registro.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: tension, mood: 'de dónde venía de verdad'}
+  visual:
+    shot: 'Hoja de declaraciones con la cifra, pero ningún libro visible junto a ella'
+  claims: [c-650]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Repetía lo que decía haber visto un funcionario de la casa: Jakab Szilvásy.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: tension, mood: 'la voz prestada'}
+  visual:
+    shot: 'Sombra de un funcionario hablando, la voz llegando a otra boca'
+  claims: [c-650]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Y ahí se corta la cadena: a Szilvásy nunca lo llamaron a declarar, y nunca confirmó nada.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.32}
+  music: {type: tension, mood: 'la cadena que se rompe'}
+  visual:
+    shot: 'Banco de declaraciones vacío, la silla del funcionario que nunca llegó'
+  claims: [c-registro-vacio]
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: 'El registro nunca apareció sobre la mesa: nadie lo abrió, y nadie contó una hoja.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.36}
+  music: {type: tension, mood: 'el libro que nunca apareció'}
+  visual:
+    shot: 'Mesa vacía donde debería estar el registro, ninguna hoja, ningún libro'
+    banner: {title: 'El registro', date: '1611', key_point: 'el registro nunca fue producido'}
+    ticker:
+    - {date: '1611', text: 'el registro nunca fue producido'}
+  claims: [c-registro-vacio]
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: 'Dicho claro y sin rodeos: el registro de las seiscientas cincuenta no está en el expediente.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.34}
+  music: {type: tension, mood: 'dicho sin rodeos'}
+  visual:
+    shot: 'Expediente abierto, la página del registro en blanco, el hueco a la vista'
+  claims: [c-registro-vacio]
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: 'Es un dato falso que viaja solo: sin objeto, sin acta, sin testigo presente.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'dato falso viajando'}
+  visual:
+    shot: 'Número brillante sobre el papel, sosteniéndose solo, sin nada que lo apoye'
+  claims: [c-registro-vacio]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Y lo mismo se dice del baño de sangre: el gesto más terrible de la leyenda.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: suspense-dark, mood: 'el baño de la leyenda'}
+  visual:
+    shot: 'Bañera antigua de cobre en una cámara oscura, vapor; imagen de leyenda, no de hecho'
+  claims: [c-sin-bano1610]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Ese baño no aparece en ningún papel: ni de mil seiscientos diez, ni de mil seiscientos once.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: tension, mood: 'ausente de todos los papeles'}
+  visual:
+    shot: 'Papeles de 1610 y 1611 revisados hoja por hoja, ninguna mención del baño'
+  claims: [c-sin-bano1610]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Ni una sola declaración de aquella época habla de baños de sangre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'ni una sola declaración'}
+  visual:
+    shot: 'Montón de declaraciones de la época, ninguna con esa palabra'
+  claims: [c-sin-bano1610]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Su primera impresión fue en mil setecientos veintinueve: más de un siglo después.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.26}
+  music: {type: tension, mood: 'la imprenta de mil setecientos'}
+  visual:
+    shot: 'Prensa de imprenta del siglo XVIII imprimiendo la historia trágica'
+    banner: {title: 'La primera impresión', date: '1729', key_point: 'el baño de sangre se imprime por primera vez en 1729'}
+    ticker:
+    - {date: '1729', text: 'primera impresión del baño de sangre'}
+  claims: [c-1729]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'El motivo de la vanidad llegó con esa historia tardía: ya impresa, ya sin testigos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: suspense-dark, mood: 'el motivo que llegó tarde'}
+  visual:
+    shot: 'Página impresa del siglo XVIII con el motivo de la vanidad, lejos de la sala'
+  claims: [c-1729]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'El baño de sangre no nació en el castillo: nació en la imprenta. Eso es un hecho, no una opinión.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 2000
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: calm-resolve, mood: 'el hecho, sin adorno'}
+  visual:
+    shot: 'Libro abierto con la página del baño, la fecha de impresión a la vista'
+  claims: [c-1729]
+  gap: null
+  cta: null
+# ==== ACT BOUNDARY 4/4 — act 3 (conflict/payoff) -> epilogue (consequences): boundary pause 2000 ms on line 178 (the line above); epilogue (consequences) starts at line 179 ====
+- scene: context
+  text: 'El juicio terminó, el acta se selló: el caso parecía cerrado. Pero la historia no acaba ahí.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: neutral-bed, mood: 'el caso parecía cerrado'}
+  visual:
+    shot: 'Sala de tribunal vacía, el acta sellada sobre la mesa, la luz entrando despacio'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Queda una mujer, un castillo, y un número que ya no cabe en el expediente.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'lo que quedó atrás'}
+  visual:
+    shot: 'Castillo de Csejte al atardecer, el pueblo abajo, la colina guardando el silencio'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Porque lo último de esta historia pasó fuera del tribunal: pasó después, y le afectó a ella.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'lo último ocurrió después'}
+  visual:
+    shot: 'Pasillo del castillo después del juicio, puertas cerrándose, el eco quedando'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Los criados fueron juzgados: ella, nunca. Nadie le leyó jamás una sentencia.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: {emotion: sad, intensity: 0.1}
+  music: {type: calm-resolve, mood: 'la sentencia que nunca se leyó'}
+  visual:
+    shot: 'Banca de acusados vacía en la sala del juicio, el acta sin su nombre'
+  claims: [c-ausente]
+  gap: gap-juicio-ella
+  cta: null
+- scene: context
+  text: 'La dejaron encerrada en Csejte, sin juicio: el rey pidió juicio hasta mil seiscientos trece, y nunca se hizo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.14}
+  music: {type: calm-resolve, mood: 'el juicio que el rey pidió'}
+  visual:
+    shot: 'Carta real pidiendo el juicio, archivada sin que el juicio llegue'
+    banner: {title: 'El juicio pedido', date: 'hasta 1613', key_point: 'el rey pidió juicio y nunca se hizo'}
+    ticker:
+    - {date: '1613', text: 'el rey pide juicio, sin resultado'}
+  claims: [c-encierro]
+  gap: gap-juicio-ella
+  cta: null
+- scene: context
+  text: 'Así pasó sus últimos años encerrada, lejos de los pueblos de abajo, que tanto la buscaban.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.18}
+  music: {type: calm-resolve, mood: 'los últimos años encerrada'}
+  visual:
+    shot: 'Ventana alta del castillo, la señora viendo el pueblo que la buscaba de lejos'
+  claims: [c-encierro]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Los años pasaban como pasan en una casa cerrada: un día igual al día de antes.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.2}
+  music: {type: calm-resolve, mood: 'los años en casa cerrada'}
+  visual:
+    shot: 'Páginas de un calendario pasando, una puerta cerrada, la misma luz en el suelo'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Nadie subía de los pueblos a verla: la noticia de ella bajaba, solo como cuento de chimenea.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.21}
+  music: {type: calm-resolve, mood: 'la noticia que bajaba de cuento'}
+  visual:
+    shot: 'Gente alrededor de una chimenea de pueblo, contando en voz baja lo de arriba'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Murió a mitad de agosto de mil seiscientos catorce: cincuenta y cuatro años tenía.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: {emotion: sad, intensity: 0.22}
+  music: {type: calm-resolve, mood: 'la muerte, dicha clara'}
+  visual:
+    shot: 'Calendar de agosto, una puerta de castillo cerrándose, el verano terminando'
+    banner: {title: 'La muerte', date: 'Aug 1614', key_point: 'muere encerrada en Csejte, a los 54 años'}
+    ticker:
+    - {date: '1614', text: 'muere encerrada en su castillo'}
+  claims: [c-muerte]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Murió sin juicio y encerrada: cuatro años entera sin salir de su propio castillo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.26}
+  music: {type: calm-resolve, mood: 'cuatro años sin salir'}
+  visual:
+    shot: 'Puerta del castillo cerrada con llave desde dentro, el patio vacío'
+  claims: [c-encierro, c-muerte]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Con ella se cerró también la posibilidad de juzgarla: el caso terminó en una puerta que no se abrió.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.2}
+  music: {type: calm-resolve, mood: 'la puerta que no se abrió'}
+  visual:
+    shot: 'Puerta de la sala de tribunal que no se abre, el pasillo quedando sin uso'
+  claims: [c-encierro]
+  gap: gap-juicio-ella
+  cta: null
+- scene: context
+  text: 'Lo firme de su final es esto: nadie le dictó sentencia, y el archivo lo conserva así.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.14}
+  music: {type: calm-resolve, mood: 'lo firme de su final'}
+  visual:
+    shot: 'Expediente cerrado con su sello, el caso guardado tal cual terminó'
+  claims: [c-encierro]
+  gap: null
+  cta: null
+- scene: context
+  text: 'El castillo se quedó sin señora: el tiempo le fue haciendo su trabajo de ruina, despacio.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: neutral-bed, mood: 'el tiempo haciendo ruina'}
+  visual:
+    shot: 'Piedras del castillo sin señora, la hiedra y el tiempo haciendo su trabajo'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'El expediente no dice quién heredó las tierras: el castillo pasó, con el tiempo, a otras manos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: neutral-bed, mood: 'a otras manos'}
+  visual:
+    shot: 'Escrituras de tierras que cambian de mano, un sello que se retira y otro que llega'
+  claims: []
+  gap: gap-herencia
+  cta: null
+- scene: context
+  text: 'Queda una pregunta sin cerrar: ¿quién ganó con aquellas tierras, y con aquel caso?'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: suspense-dark, mood: 'quién ganó, pregunta abierta'}
+  visual:
+    shot: 'Mapa de las propiedades con la pregunta de quién las obtuvo, sin respuesta escrita'
+  claims: [c-conspiracion]
+  gap: gap-conspiracion
+  cta: null
+- scene: context
+  text: 'El expediente nombra a los muertos, y a los que ganaron; pero al heredero de las tierras no lo nombra.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: suspense-dark, mood: 'el heredero que el expediente no nombra'}
+  visual:
+    shot: 'Escritura con nombres de muertos y ganadores, la línea del heredero en blanco'
+  claims: []
+  gap: gap-herencia
+  cta: null
+- scene: context
+  text: 'Si hubo intereses de tierra y dinero detrás, el expediente los deja sin probar: de un lado o del otro.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'los intereses, sin probar'}
+  visual:
+    shot: 'Dos montones de papeles, la discusión de los intereses sin fallo ni cierre'
+  claims: [c-conspiracion]
+  gap: gap-conspiracion
+  cta: null
+- scene: context
+  text: 'Lo que sí viajó fue el número: salió del expediente, y se puso a vivir en las bocas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.12}
+  music: {type: tension, mood: 'el número que salió a andar'}
+  visual:
+    shot: 'Número saliendo de un papel y poniéndose en boca de la gente, de cocina en cocina'
+  claims: [c-circula]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Viajó de cocina en cocina, y de camino en camino: sin ningún papel que lo sujetara.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: tension, mood: 'sin papel que lo sujetara'}
+  visual:
+    shot: 'Gente contando la historia en cocinas y caminos, el número creciendo al contarse'
+  claims: [c-circula]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Cada boca que lo repetía lo dejaba un poco más grande, y un poco más seguro.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.2}
+  music: {type: tension, mood: 'más grande al repetirse'}
+  visual:
+    shot: 'Círculo de oyentes, la historia agrandándose con cada repetición'
+  claims: [c-circula]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y en los pueblos de alrededor, la historia se guardó ya como aviso: ya no como caso.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'la historia guardada como aviso'}
+  visual:
+    shot: 'Vecinos alrededor de un fuego, la historia pasada como aviso, no como caso'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Una madre señalaba el castillo, y le decía a su niña: de allí no se vuelve igual.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: tension, mood: 'el aviso a la niña'}
+  visual:
+    shot: 'Madre señalando el castillo en la colina, la niña escuchando junto al fuego'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Ese aviso viajó más lejos que los papeles: no necesitaba tinta, ni sello.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'el aviso que viajó más lejos'}
+  visual:
+    shot: 'Aviso viajando por caminos y cocinas, sin papel, sin sello'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'El número, tanto viaje, perdió la boca que lo dijo primero: y el pueblo que lo oyó.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: tension, mood: 'el número que perdió su origen'}
+  visual:
+    shot: 'Número viajando lejos, la boca primera y el pueblo quedados atrás, fuera de la vista'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Los libros de récords repitieron la cifra mayor durante años: hoy hasta ellos la dudan.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: tension, mood: 'los libros que hoy dudan'}
+  visual:
+    shot: 'Libros de récords con la cifra impresa, el dedo que hoy la duda'
+  claims: [c-record]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'La leyenda encontró su forma impresa más de un siglo después: con el baño de sangre dentro.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: tension, mood: 'la forma impresa de la leyenda'}
+  visual:
+    shot: 'Imprenta del siglo XVIII imprimiendo la historia trágica con el baño de sangre'
+    banner: {title: 'La leyenda impresa', date: '1729', key_point: 'la leyenda se imprime con el baño de sangre'}
+    ticker:
+    - {date: '1729', text: 'la leyenda encuentra su forma impresa'}
+  claims: [c-1729]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Ese baño no estaba en los papeles de mil seiscientos diez: estaba en el miedo de un siglo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'el miedo de un siglo'}
+  visual:
+    shot: 'Siglo de bocas contando el baño, los papeles de 1610 quedando fuera'
+  claims: [c-sin-bano1610]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Así lo que empezó como un caso y unas tierras se volvió, con los siglos, otra cosa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.26}
+  music: {type: tension, mood: 'la cosa distinta en la que se volvió'}
+  visual:
+    shot: 'Un expediente transformándose, paso a paso, en la figura de la leyenda'
+  claims: [c-circula]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Un procedimiento con tierras y papeles se volvió, en la memoria, la caza de una vampiresa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'la caza de una vampiresa'}
+  visual:
+    shot: 'La memoria del caso convirtiendo la casa en la caza de una vampiresa'
+  claims: [c-circula]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y la leyenda fue creciendo, comiéndose el miedo: y dejando los papeles aparte, donde estaban.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.2}
+  music: {type: tension, mood: 'la leyenda que crece con el miedo'}
+  visual:
+    shot: 'La figura de la leyenda creciendo, los papeles quedando aparte, en su sitio'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Lo que la gente recordaba ya no era la señora de los papeles: era la vampiresa de los caminos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: suspense-dark, mood: 'ya no la señora, la vampiresa'}
+  visual:
+    shot: 'La señora de los papeles desvaneciéndose, la vampiresa de los caminos quedando'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Antes de cerrar, hay que decir una cosa que el ruido dejó fuera.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: calm-resolve, mood: 'una cosa que el ruido dejó fuera'}
+  visual:
+    shot: 'Ruido de voces apagándose, dejando el centro de la escena en silencio'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'Las muchachas del caso no fueron un número, ni un aviso para las que vengan luego.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.1}
+  music: {type: calm-resolve, mood: 'no fueron un número'}
+  visual:
+    shot: 'Rostros de muchachas de pueblo, cada una con su nombre y su cara, sin ser número'
+  claims: [c-nombres-olvidados]
+  gap: gap-nombres
+  cta: null
+- scene: context
+  text: 'Eran personas con nombre en su pueblo: y una casa que las esperaba de vuelta.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.16}
+  music: {type: calm-resolve, mood: 'personas, no número'}
+  visual:
+    shot: 'Casa de pueblo con la puerta abierta, esperando a quien no volvió'
+  claims: [c-nombres-olvidados]
+  gap: gap-nombres
+  cta: null
+- scene: context
+  text: 'Sus nombres merecían ser leídos en voz alta: y no lo fueron. Ese peso se queda con la historia.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.18}
+  music: {type: calm-resolve, mood: 'los nombres que merecían ser leídos'}
+  visual:
+    shot: 'Nombres que no fueron leídos en voz alta, la página guardando su peso'
+  claims: [c-nombres-olvidados]
+  gap: gap-nombres
+  cta: null
+- scene: context
+  text: 'Eso es lo único que el papel les debe: y aquí queda dicho, sin una palabra de más.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.2}
+  music: {type: calm-resolve, mood: 'lo único que les debe el papel'}
+  visual:
+    shot: 'Manos escribiendo nombres completos, con respeto, uno por uno, sin prisa'
+  claims: []
+  gap: gap-nombres
+  cta: null
+- scene: closure
+  text: 'Quedan dos cosas firmes que el papel sí sostiene: y una que no.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: neutral-bed, mood: 'dos firmes y una no'}
+  visual:
+    shot: 'Dos papeles firmes sobre la mesa y un tercero abierto, sin cerrar'
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Queda firme esto: el baño de sangre no está en ningún papel de mil seiscientos diez u once.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: neutral-bed, mood: 'firme: el baño no está'}
+  visual:
+    shot: 'Papeles de 1610 y 1611 revisados, ninguna mención del baño de sangre'
+  claims: [c-sin-bano1610]
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Y también queda claro: el registro de las seiscientas cincuenta nunca apareció ante nadie.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: neutral-bed, mood: 'claro: el registro nunca'}
+  visual:
+    shot: 'Mesa donde el registro nunca fue puesto, el hueco visible, sin libro'
+  claims: [c-registro-vacio]
+  gap: gap-registro
+  cta: null
+- scene: closure
+  text: 'Las dos cosas se dicen como son: una es un hueco en el papel, la otra un silencio.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'las dos cosas como son'}
+  visual:
+    shot: 'Dos papeles frente a la cámara: el hueco del baño, el silencio del registro'
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Esas dos cosas están cerradas con sello: sobre eso, el papel no duda ni un momento.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'cerradas con sello'}
+  visual:
+    shot: 'Dos actas selladas, el sello apretado, sin duda posible'
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Lo firme se dice sin temblar: lo abierto se deja, sin forzar la mano.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: neutral-bed, mood: 'lo firme y lo abierto'}
+  visual:
+    shot: 'Manos poniendo dos papeles en su sitio, uno cerrado, otro abierto'
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Lo que no está cerrado es otra cosa: lo que ella fue, y hasta dónde llegó.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.08}
+  music: {type: calm-resolve, mood: 'lo que no se cerró'}
+  visual:
+    shot: 'Retrato oscuro de la señora, la lectura de lo que fue, abierta, sin cerrar'
+  claims: []
+  gap: gap-veredicto
+  cta: null
+- scene: closure
+  text: 'Eso no lo cierra ni el acta ni la leyenda: queda abierto, para quien la mire.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.1}
+  music: {type: calm-resolve, mood: 'queda abierto, para quien mire'}
+  visual:
+    shot: 'Ventana abierta al valle, la pregunta quedando en el aire, sin resolver'
+  claims: []
+  gap: gap-veredicto
+  cta: null
+- scene: closure
+  text: 'Dejarlo así, abierto, no es rendirse: es la forma honesta de cerrar esto.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.08}
+  music: {type: calm-resolve, mood: 'dejarlo abierto, honesto'}
+  visual:
+    shot: 'Una puerta que no se cierra con llave, quedando abierta a propósito'
+  claims: []
+  gap: gap-veredicto
+  cta: null
+- scene: closure
+  text: 'Y la pregunta vuelve ahora a ti: las piezas ya están todas sobre la mesa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'la pregunta vuelve a ti'}
+  visual:
+    shot: 'Mesa con las piezas puestas: el papel, la leyenda, y un sitio vacío frente a ellas'
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: '¿Vampira de las historias, o mujer de su mundo y de sus papeles? O algo entre las dos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: {type: suspense-dark, mood: 'las piezas sobre la mesa'}
+  visual:
+    shot: 'Tres tarjetas frente a la cámara: la vampiresa, la mujer de los papeles, la del medio'
+  claims: []
+  gap: gap-veredicto
+  cta: null
+- scene: closure
+  text: 'El papel no lo decide: dio lo suyo, y justo en eso le faltó algo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: calm-resolve, mood: 'el papel se quedó corto'}
+  visual:
+    shot: 'Expediente cerrado, la última página quedando sin la respuesta buscada'
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: 'La decisión te toca a ti: el papel fue claro en lo suyo, y en esto calló.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: calm-resolve, mood: 'decidir te toca a ti'}
+  visual:
+    shot: 'El expediente abierto en la última página, la decisión quedando del lado de quien mira'
+  claims: []
+  gap: null
+  cta: null
+- scene: closure
+  text: 'Esa respuesta la dejas tú: no es una duda barata, es lo único que el archivo dejó abierto.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music: {type: calm-resolve, mood: 'la respuesta que dejas tú'}
+  visual:
+    shot: 'Sitio vacío frente al expediente, la decisión quedando del lado de quien mira'
+  claims: []
+  gap: gap-veredicto
+  cta: null
+- scene: closure
+  text: 'Los papeles ya hablaron: el expediente se cierra, y la última pieza la pones tú.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion: null
+  music: {type: calm-resolve, mood: 'los papeles ya hablaron'}
+  visual:
+    shot: 'Expediente cerrándose suavemente, la pantalla quedando para quien mira'
+  claims: []
+  gap: null
+  cta: null
+source_index:
+  c-redada: 'DOCUMENTADO - raid on Csejte 29 Dec 1610, house arrest (Bledsaw thesis; EBSCO research starter). Used here only as place/date anchor for the opening image, not as a narrated outcome.'
+  c-muerte: 'DOCUMENTADO - died mid-to-late August 1614, aged about 54 (Bledsaw thesis; Britannica). Birth year derived (1614 − ~54 ≈ 1560).'
+  c-matrimonio: 'DOCUMENTADO - married Ferenc Nadasdy in 1575 (Monok 2005; Deutsche Biographie ADB article on Franz II Nadasdy).'
+  c-esposo: 'DOCUMENTADO - Ferenc Nadasdy soldier in the Turkish wars; died 4 January 1604 (Monok 2005; ADB article).'
+  c-frontera: 'DOCUMENTADO - Ottoman border wars and frontier castles; Long War 1593-1606 (Academia Hungarica medieval Hungary chapters; Monok 2005 on Ferenc Nadasdy captain-general of Transdanubia 1598-1604).'
+  c-siervos: 'DOCUMENTADO - serfs bound to the lord, judged in the manorial court, lord owed defence (Slavic Review 34.2, 1975, on Tripartitum perpetual serfdom; Academia medieval Hungary).'
+  c-disciplina: 'ATRIBUIDO (era-general) - servants routinely beaten, a serf life counted little against a noble word (National Geographic Historia ES podcast transcript, Feb 2026).'
+  c-cartas: 'DOCUMENTADO - her private letters survive and were translated (Craft, The Private Letters of Countess Erzsebet Bathory, 2011).'
+  c-queja: 'DESCONOCIDO - no complaint filed with any authority before 1610 is recorded (cap2 brief lock; scholarly absence noted by Kardoss, via Bledsaw ISU thesis 2024).'
+  c-viuda: 'DOCUMENTADO/ATRIBUIDO - son Paul a minor, widow managed the family business; sons education passed to a tutor (Monok 2005; Bledsaw thesis citing Fugedi CEU 1998).'
+  c-thurzo-encargo: 'DOCUMENTADO - on his death Ferenc entrusted widow and heirs to Gyorgy Thurzo (Bledsaw thesis, persons appendix; Monok 2005).'
+  c-llegada: 'ATRIBUIDO (testimony summaries) - peasant girls lured by work offers; lesser-noble daughters sent to learn courtly manners (Bartosiewicz 2018 summarising trial testimonies).'
+  c-escondidas: 'ATRIBUIDO - local families hid daughters from her service (Thorne, Countess Dracula 1997, via National Geographic 2022).'
+  c-nombres-olvidados: 'ATRIBUIDO (testimony) - a household witness said she did not know all the girls names, brought from many places (testimony via Craft, Infamous Lady).'
+  c-testigo-herida: 'ATRIBUIDO (testimony via Craft) - witnesses in Beckov/Újhely said they saw a girl being treated for hand wounds (Craft, Infamous Lady, depositions). Narrated as consequence only.'
+  c-investigacion: 'DOCUMENTADO - spring 1610 Matthias ordered Thurzo investigation; notaries Mozes Czirdky and Andras Keresztury (Bartosiewicz 2018; Bledsaw thesis timeline).'
+  c-declaraciones: 'DOCUMENTADO - 52 statements by Oct 1610, over 300 by 1611, mostly hearsay, only a handful eyewitness (Bartosiewicz 2018 via Kord 2009; Craft 2009: 306 witnesses). Script keeps cap2 wording casi trescientas.'
+  c-viva: 'ATRIBUIDO (testimony via Craft, cited Bartosiewicz 2018) - a girl still alive was found and could speak. Narrated aftermath-only, no method detail.'
+  c-cuatro: 'DOCUMENTADO - four household defendants: Ilona Jo, Dorottya Szentes, Janos Ujvary, Katarina Benicka (Bartosiewicz 2018; Bledsaw thesis).'
+  c-tortura: 'DOCUMENTADO - judicial torture was routine and often unrecorded by clerks (Bledsaw thesis).'
+  c-confesiones: 'DOCUMENTADO as confession contents (not proven deaths) - Szentes 36, Ujvary 37, others 50+; cap2 range 36-51 kept (Bartosiewicz 2018; Craft 2009).'
+  c-bytca: 'DOCUMENTADO - servants tried at Bytca 2 and 7 Jan 1611; three executed, Katarina imprisoned for life (Bartosiewicz 2018 verdict 7 Jan; Britannica: servants trial 1611, three executed).'
+  c-80: 'DOCUMENTADO - court charged 80 deaths (Bledsaw thesis: officially charged with deaths of eighty girls; Britannica cap2 lock).'
+  c-ausente: 'DOCUMENTADO - Elizabeth never appeared before the tribunal (Britannica; Bartosiewicz 2018).'
+  c-conspiracion: 'DISPUTADO - political/financial conspiracy argued by Nagy/Bartosiewicz/Craft; rejected as unsupported by Bledsaw thesis. Script asserts neither side.'
+  c-650: 'ATRIBUIDO - a servant girl, Susannah, declared that Elisabeth kept a register of 650 victims, repeating what the household overseer Jakab Szilvasy said he had seen (Bartosiewicz 2018, Univ. of Lodz journal article, DOI 10.18778/1644-857X.17.03.04, citing Craft; Craft, Infamous Lady, 2009).'
+  c-registro-vacio: 'DESCONOCIDO - Szilvasy was never summoned/confirmed and the register was never produced (Bartosiewicz 2018; Craft 2009).'
+  c-sin-bano1610: 'DOCUMENTADO absence in record - no blood bath in any 1610-11 document/testimony (NatGeo ES podcast 2026; Bartosiewicz 2018 legend-vs-record).'
+  c-1729: 'DOCUMENTADO (print fact; content legend) - blood-bath story first in print 1729, Laszlo Turoczi Tragica Historia (Bartosiewicz 2018 citing Farin 1989; NatGeo ES podcast 2026).'
+  c-encierro: 'DOCUMENTADO - confined untried in Csejte castle until death; kings demand for trial until 1613 never held (Britannica; Bledsaw thesis timeline). Motives DISPUTADO, see c-conspiracion.'
+  c-circula: 'DOCUMENTADO - the number left the file and circulated by word of mouth (cap2 P5 lock; general transmission in Bartosiewicz 2018).'
+  c-record: 'ATRIBUIDO - record books repeated the largest figure; count now treated as debated (truecrimeart Varkonyi recount; GWR caution).'

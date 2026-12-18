@@ -1,0 +1,708 @@
+# =============================================================================
+# BATHORY — Act 3 (conflict / payoff) — PRODUCTION script (v3 register).
+#
+# Prose REWRITTEN fresh in the v3 direct register, matching the approved Act 1
+# (production/bathory/segmented-acto1.yaml): short punchy SVO sentences, staccato
+# rhythm, concrete nouns, plain signposting, spoken connectors, <=1 instant
+# metaphor, no chiasmus / no inversion / no aphorism / no literary recap / no
+# expository openers. Lines over twelve words carry an internal breath mark
+# (comma/semicolon/colon) — the voice reads punctuation as breathing. ZERO digits
+# in any text (dates spelled as Spanish words; digits live only in banner/ticker).
+#
+# SAVED AND KEPT from tests/e2e/prueba-capitulo/segmented-acto3.yaml: the 50-line
+# conflict/payoff act map, the scene functions, the cited claims + source_index
+# locators, the emotion ramp (angry<=0.4 / sad<=0.3, max adjacent delta 0.25, axis
+# switches bridged), the declared gaps (gap-queja, gap-juicio-ella,
+# gap-conspiracion, gap-registro), and the music{type,mood} /
+# visual{shot,banner,ticker} intents. Only `text:` (and the `episode:` id) changed.
+#
+# The payoff order follows the brief: the palatine's move (the raid) -> the
+# conspiracy hypothesis (DISPUTADO, asserted on neither side) -> the false data
+# named false (the 650 register never produced; the bath absent from the 1610-11
+# papers, first printed 1729). Violence is AFTERMATH-NOT-ACT: no method, no
+# instrument, no wound detail; just punishment stated plainly.
+# =============================================================================
+episode: pasado-oscuro/production-bathory-acto3
+lines:
+- scene: context
+  text: 'Todo lo demás ya está puesto: la casa, la viuda, el guardián y su cargo. Y ahora entran los papeles.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: neutral-bed, mood: 'recordad, y entran los papeles'}
+  visual:
+    shot: 'Mesa de gobierno con sellos y papeles, un mensajero de pie ante ellos'
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  text: 'La orden vino del rey en la primavera de mil seiscientos diez: investigar la casa. Thurzó la recibió y se puso a la obra.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.12}
+  music: {type: tension, mood: 'la orden del rey en la mesa'}
+  visual:
+    shot: 'Sello real sobre un mandato escrito, la mano de Thurzó tomándolo'
+    banner: {title: 'La orden', date: '1610', key_point: 'el rey Matías ordena investigar el castillo'}
+    ticker:
+    - {date: '1610', text: 'primavera: orden de investigar'}
+  claims: [c-investigacion]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Thurzó no recorrió los pueblos en persona: mandó a dos notarios a tomar declaraciones en su nombre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: tension, mood: 'los notarios en su lugar'}
+  visual:
+    shot: 'Dos notarios con sus hojas en blanco en una casa de pueblo, vecinos esperando'
+    banner: {title: 'Los notarios', date: '1610', key_point: 'Mozes Czirdky y Andras Keresztury recogen declaraciones'}
+    ticker:
+    - {date: '1610', text: 'notarios pueblo por pueblo'}
+  claims: [c-investigacion]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Los notarios iban de aldea en aldea: hoja abierta, y una tinta espesa que había que calentar.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.2}
+  music: {type: tension, mood: 'la tinta que hay que calentar'}
+  visual:
+    shot: 'Notario calentando la tinta junto a un brasero, la hoja ya abierta'
+  claims: [c-investigacion]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Cada palabra dicha quedaba escrita; el notario la pasaba en limpio, sin juzgarla.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'la palabra que se escribe'}
+  visual:
+    shot: 'Notario copiando en limpio una declaración, la letra clara sobre el borrador'
+  claims: [c-investigacion]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Las declaraciones empezaron a entrar: cincuenta y dos en octubre, y más de trescientas al año siguiente.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: tension, mood: 'las declaraciones que llegan'}
+  visual:
+    shot: 'Montón de hojas escritas apiladas sobre una mesa, la tinta aún fresca'
+    banner: {title: 'Las declaraciones', date: '1610–1611', key_point: 'casi trescientas declaraciones, mayoría de oídas'}
+    ticker:
+    - {date: '1611', text: 'más de trescientas declaraciones'}
+  claims: [c-declaraciones]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Pero la mayoría no había visto nada: repetía lo que le llegaba de boca en boca, sin mirarlo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: tension, mood: 'lo que se repite sin ver'}
+  visual:
+    shot: 'Vecinos hablando en un portal, repitiendo palabra en palabra lo que les llega'
+  claims: [c-declaraciones]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y aquí está el hueco de fondo: no consta ni una queja presentada antes de ese año.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: suspense-dark, mood: 'el hueco de la queja'}
+  visual:
+    shot: 'Expediente abierto y vacío, ninguna queja escrita en ninguna hoja'
+    banner: {title: 'Sin queja previa', date: '1610', key_point: 'no consta ninguna queja antes de ese año'}
+    ticker:
+    - {date: '1610', text: 'sin queja previa ante la autoridad'}
+  claims: [c-queja]
+  gap: gap-queja
+  cta: null
+- scene: escalation
+  text: 'Los rumores ya no bastaban para mover a un palatino: hacía falta entrar en la casa.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'la decisión de entrar'}
+  visual:
+    shot: 'Thurzó mirando el castillo de la colina, la decisión tomada, los hombres ya armados'
+  claims: [c-redada]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'El veintinueve de diciembre de mil seiscientos diez entró Thurzó en el castillo, con hombres armados.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: {emotion: angry, intensity: 0.34}
+  music: {type: tension, mood: 'la entrada armada'}
+  visual:
+    shot: 'Thurzó entrando por la puerta grande con hombres armados, la casa en alerta'
+    banner: {title: 'La redada', date: '29 Dec 1610', key_point: 'Thurzó entra en Csejte con hombres armados'}
+    ticker:
+    - {date: '29/12/1610', text: 'Thurzó entra en el castillo'}
+  claims: [c-redada]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'No fue nada a escondidas: entró de día, rodeado de testigos, para que quedara escrito cada paso.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.38}
+  music: {type: tension, mood: 'la constancia de cada paso'}
+  visual:
+    shot: 'Escribano anotando la entrada con testigos presentes, la puerta abierta de par en par'
+  claims: [c-redada]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Allí halló a una joven que seguía viva y pudo hablar: sobre toda la casa, una certeza.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.34}
+  music: {type: tension, mood: 'la que aún vivía y podía hablar'}
+  visual:
+    shot: 'Joven sentada, viva, siendo atendida; se muestra el después, no el hecho'
+  claims: [c-viva]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y la pusieron arrestada en su propio castillo: esperando algo que no llegó en mucho tiempo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: suspense-dark, mood: 'el arresto en su casa'}
+  visual:
+    shot: 'Ventana del castillo cerrada desde dentro, la señora mirando el patio'
+  claims: [c-redada]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'La casa, que no le daba cuentas a nadie, empezó a darselas a un palatino y a un rey.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: tension, mood: 'la casa que ahora responde'}
+  visual:
+    shot: 'Papeles de la casa siendo revisados por hombres del palatino'
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Con la redada hecha, el caso no paró: los papeles siguieron su camino.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'el caso que no se detiene'}
+  visual:
+    shot: 'Papeles y mensajeros en ruta, el caso siguiendo su camino hacia los pueblos'
+  claims: [c-redada]
+  gap: null
+  cta: null
+- scene: context
+  text: 'De la casa salieron cuatro personas llevadas a juicio: sus nombres quedan en el acta.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'los cuatro que salieron'}
+  visual:
+    shot: 'Cuatro personas bajo custodia caminando con los ojos bajos, guardias al lado'
+    banner: {title: 'Los cuatro', date: '1610', key_point: 'Ilona Jó, Dorottya Szentes, János Újváry, Katarina Benická'}
+    ticker:
+    - {date: '1611', text: 'cuatro criados llevados a juicio'}
+  claims: [c-cuatro]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Eran la gente del castillo: los que servían y obedecían siempre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music: {type: suspense-dark, mood: 'la gente del castillo'}
+  visual:
+    shot: 'Servidores del castillo en su labor diaria, cocinas y pasillos, rostros conocibles'
+  claims: [c-cuatro]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Los interrogaron bajo tortura: en aquel siglo era la forma habitual de sacar una confesión.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.14}
+  music: {type: tension, mood: 'la forma habitual de aquel siglo'}
+  visual:
+    shot: 'Pasillo de piedra hacia una celda; se muestra la puerta, no el interior ni el método'
+  claims: [c-tortura]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y de la tortura misma, muchas veces no quedó rastro: lo que queda es la confesión.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: tension, mood: 'el rastro que no quedó'}
+  visual:
+    shot: 'Un acta abierta con la confesión escrita, y un margen en blanco donde no se anotó la tortura'
+  claims: [c-tortura]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Esas confesiones dejaron números escritos: desde treinta y seis muertes hasta cincuenta y una.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'los números de las confesiones'}
+  visual:
+    shot: 'Cifras escritas en un acta, treinta y seis, cincuenta y una, la letra clara'
+    banner: {title: 'Las confesiones', date: '1611', key_point: 'conteos de 36 a 51, sacados bajo tortura'}
+    ticker:
+    - {date: '1611', text: 'confesiones de 36 a 51 muertes'}
+  claims: [c-confesiones]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y esos números no cuadraban entre sí: cada uno daba una cifra distinta.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.2}
+  music: {type: tension, mood: 'cifras que no cuadraban'}
+  visual:
+    shot: 'Varias hojas de confesión, cada una con un número distinto escrito encima'
+  claims: [c-confesiones]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Y esto hay que oírlo dos veces: una confesión sacada bajo tortura no prueba ninguna muerte.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: suspense-dark, mood: 'la confesión no es prueba'}
+  visual:
+    shot: 'Manos escribiendo en un acta, la palabra confesión subrayada con cuidado'
+  claims: [c-confesiones]
+  gap: null
+  cta: null
+- scene: escalation
+  text: 'Son números que salieron de la presión; y el caso tuvo que vivir con ellos un rato.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'vivir con los números'}
+  visual:
+    shot: 'Acta cerrada con una correa, los números quedando dentro, sin resolver'
+  claims: [c-confesiones]
+  gap: null
+  cta: null
+- scene: context
+  text: 'El caso se mudó a Bytča: la ciudad de mercado donde estaba la corte del palatino.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'el caso viaja a Bytča'}
+  visual:
+    shot: 'Ciudad de mercado con su sala de tribunales, el sello de Thurzó en la puerta'
+    banner: {title: 'Bytča', date: '1611', key_point: 'la sede del tribunal del palatino'}
+    ticker:
+    - {date: '1611', text: 'el juicio se traslada a Bytča'}
+  claims: [c-bytca]
+  gap: null
+  cta: null
+- scene: reveal
+  text: 'El dos y el siete de enero de mil seiscientos once, los criados fueron juzgados allí.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.12}
+  music: {type: calm-resolve, mood: 'los días del juicio'}
+  visual:
+    shot: 'Sala de tribunal en enero, dos puertas, una al patio y otra a los presos'
+    banner: {title: 'El juicio', date: '2 y 7 Jan 1611', key_point: 'los criados son juzgados en Bytča'}
+    ticker:
+    - {date: '02/01/1611', text: 'empieza el juicio'}
+    - {date: '07/01/1611', text: 'sentencia'}
+  claims: [c-bytca]
+  gap: null
+  cta: null
+- scene: reveal
+  text: 'Los jueces cargaron contra el caso ochenta muertes: eso quedó escrito en un acta sellada.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.18}
+  music: {type: calm-resolve, mood: 'los ochenta del acta'}
+  visual:
+    shot: 'Acta con el número ochenta escrito y el sello del tribunal apretado'
+    banner: {title: 'La acusación', date: '1611', key_point: 'el tribunal carga ochenta muertes'}
+    ticker:
+    - {date: '1611', text: 'ochenta muertes cargadas por el tribunal'}
+  claims: [c-80]
+  gap: null
+  cta: null
+- scene: reveal
+  text: 'De los cuatro, tres fueron ejecutados: a Katarina Benická la encerraron de por vida.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: {emotion: sad, intensity: 0.24}
+  music: {type: calm-resolve, mood: 'el castigo, dicho claro'}
+  visual:
+    shot: 'Dos puertas que se cierran, una al patio y otra a los presos; el después, no el hecho'
+  claims: [c-bytca]
+  gap: null
+  cta: null
+- scene: reveal
+  text: 'Pero falta la parte principal: la gran acusada nunca se presentó ante ese tribunal.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.28}
+  music: {type: suspense-dark, mood: 'la acusada que no estuvo'}
+  visual:
+    shot: 'Sala del juicio con la banca de la acusada vacía, el acta sin su nombre'
+  claims: [c-ausente]
+  gap: gap-juicio-ella
+  cta: null
+- scene: reveal
+  text: 'La sentencia se pronunció sin que ella la oyera: la acusada principal no estuvo allí.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: sad, intensity: 0.2}
+  music: {type: suspense-dark, mood: 'la palabra sin ella'}
+  visual:
+    shot: 'Juez hablando a una sala vacía de la acusada, el acta cerrándose'
+  claims: [c-ausente]
+  gap: gap-juicio-ella
+  cta: null
+- scene: reveal
+  text: 'Y las muchachas no tienen ni nombre en el acta: casi nadie los anotó.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: sad, intensity: 0.14}
+  music: {type: calm-resolve, mood: 'las que ni caben en el acta'}
+  visual:
+    shot: 'Acta del juicio con los nombres de los acusados; las muchachas quedan sin nombre'
+  claims: [c-nombres-olvidados]
+  gap: null
+  cta: null
+- scene: context
+  text: 'Queda una pregunta que el papel no cierra: por qué Thurzó hizo lo que hizo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'la pregunta que no cierra'}
+  visual:
+    shot: 'Thurzó de espaldas ante el mapa del caso, su motivación sin escribir'
+  claims: [c-conspiracion]
+  gap: gap-conspiracion
+  cta: null
+- scene: turn
+  text: 'Unos investigadores hablan de intereses ocultos: de dinero, y de tierras, detrás del caso.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.14}
+  music: {type: tension, mood: 'unos hablan de intereses'}
+  visual:
+    shot: 'Escrituras de tierras y de dinero, papeles de interés detrás del caso'
+  claims: [c-conspiracion]
+  gap: gap-conspiracion
+  cta: null
+- scene: turn
+  text: 'Otros responden, en cambio, que el procedimiento fue simplemente el normal de su tiempo.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'otros responden'}
+  visual:
+    shot: 'Documentos de procedimiento judicial normal de la época, sin nada raro'
+  claims: [c-conspiracion]
+  gap: gap-conspiracion
+  cta: null
+- scene: turn
+  text: 'Esa pelea de papeles sigue abierta: se nombra, pero no se cierra.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.14}
+  music: {type: suspense-dark, mood: 'la pelea que se nombra'}
+  visual:
+    shot: 'Dos montones de papeles enfrentados, ninguno cerrando la discusión'
+  claims: [c-conspiracion]
+  gap: gap-conspiracion
+  cta: null
+- scene: turn
+  text: 'Nadie lo prueba del todo: ni los que lo acusan, ni los que lo niegan.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.14}
+  music: {type: suspense-dark, mood: 'nadie puede probarlo'}
+  visual:
+    shot: 'Dos montones de papeles, ninguno cerrando la pregunta de los intereses'
+  claims: [c-conspiracion]
+  gap: gap-conspiracion
+  cta: null
+- scene: context
+  text: 'Y ahora llega lo decisivo: mirar de dónde salieron de verdad los números grandes.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: null
+  music: {type: suspense-dark, mood: 'de dónde vinieron los números'}
+  visual:
+    shot: 'Números escritos en un papel, una mano señalando el mayor de ellos'
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  text: 'El número más grande del caso no salió de las confesiones: ni del acta del tribunal.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.12}
+  music: {type: tension, mood: 'el número que no viene de ahí'}
+  visual:
+    shot: 'Tres papeles con números, uno aparte, sin acta ni confesión detrás'
+  claims: [c-650]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Salió de una muchacha de servicio, Susana, que declaró en esa misma sala de declaraciones.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.16}
+  music: {type: tension, mood: 'la muchacha que declaró'}
+  visual:
+    shot: 'Joven de servicio en el banco de las declaraciones, esperando su turno'
+  claims: [c-650]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Y era una muchacha, todavía casi una niña: eso también pesa sobre su declaración.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: tension, mood: 'el peso de su edad'}
+  visual:
+    shot: 'Muchacha muy joven en el banco de declaraciones, la mirada al suelo, casi una niña'
+  claims: [c-650]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Ella dijo que la señora llevaba un registro: seiscientas cincuenta víctimas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.2}
+  music: {type: tension, mood: 'el registro de las seiscientas'}
+  visual:
+    shot: 'Mano levantándose antes de dar una cifra, la mirada al suelo'
+    banner: {title: 'El gran número', date: '1611', key_point: 'un registro de 650 víctimas, de oídas'}
+    ticker:
+    - {date: '1611', text: 'seiscientas cincuenta, de segunda mano'}
+  claims: [c-650]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Pero hay que mirar de dónde venía: Susana nunca vio ningún registro.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: tension, mood: 'de dónde venía de verdad'}
+  visual:
+    shot: 'Hoja de declaraciones con la cifra, pero ningún libro visible junto a ella'
+  claims: [c-650]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Repetía lo que decía haber visto un funcionario de la casa: Jakab Szilvásy.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: tension, mood: 'la voz prestada'}
+  visual:
+    shot: 'Sombra de un funcionario hablando, la voz llegando a otra boca'
+  claims: [c-650]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Y ahí se corta la cadena: a Szilvásy nunca lo llamaron a declarar, y nunca confirmó nada.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.32}
+  music: {type: tension, mood: 'la cadena que se rompe'}
+  visual:
+    shot: 'Banco de declaraciones vacío, la silla del funcionario que nunca llegó'
+  claims: [c-registro-vacio]
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: 'El registro nunca apareció sobre la mesa: nadie lo abrió, y nadie contó una hoja.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.36}
+  music: {type: tension, mood: 'el libro que nunca apareció'}
+  visual:
+    shot: 'Mesa vacía donde debería estar el registro, ninguna hoja, ningún libro'
+    banner: {title: 'El registro', date: '1611', key_point: 'el registro nunca fue producido'}
+    ticker:
+    - {date: '1611', text: 'el registro nunca fue producido'}
+  claims: [c-registro-vacio]
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: 'Dicho claro y sin rodeos: el registro de las seiscientas cincuenta no está en el expediente.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.34}
+  music: {type: tension, mood: 'dicho sin rodeos'}
+  visual:
+    shot: 'Expediente abierto, la página del registro en blanco, el hueco a la vista'
+  claims: [c-registro-vacio]
+  gap: gap-registro
+  cta: null
+- scene: turn
+  text: 'Es un dato falso que viaja solo: sin objeto, sin acta, sin testigo presente.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'dato falso viajando'}
+  visual:
+    shot: 'Número brillante sobre el papel, sosteniéndose solo, sin nada que lo apoye'
+  claims: [c-registro-vacio]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Y lo mismo se dice del baño de sangre: el gesto más terrible de la leyenda.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.24}
+  music: {type: suspense-dark, mood: 'el baño de la leyenda'}
+  visual:
+    shot: 'Bañera antigua de cobre en una cámara oscura, vapor; imagen de leyenda, no de hecho'
+  claims: [c-sin-bano1610]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Ese baño no aparece en ningún papel: ni de mil seiscientos diez, ni de mil seiscientos once.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.28}
+  music: {type: tension, mood: 'ausente de todos los papeles'}
+  visual:
+    shot: 'Papeles de 1610 y 1611 revisados hoja por hoja, ninguna mención del baño'
+  claims: [c-sin-bano1610]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Ni una sola declaración de aquella época habla de baños de sangre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.3}
+  music: {type: tension, mood: 'ni una sola declaración'}
+  visual:
+    shot: 'Montón de declaraciones de la época, ninguna con esa palabra'
+  claims: [c-sin-bano1610]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'Su primera impresión fue en mil setecientos veintinueve: más de un siglo después.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.26}
+  music: {type: tension, mood: 'la imprenta de mil setecientos'}
+  visual:
+    shot: 'Prensa de imprenta del siglo XVIII imprimiendo la historia trágica'
+    banner: {title: 'La primera impresión', date: '1729', key_point: 'el baño de sangre se imprime por primera vez en 1729'}
+    ticker:
+    - {date: '1729', text: 'primera impresión del baño de sangre'}
+  claims: [c-1729]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'El motivo de la vanidad llegó con esa historia tardía: ya impresa, ya sin testigos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: {emotion: angry, intensity: 0.18}
+  music: {type: suspense-dark, mood: 'el motivo que llegó tarde'}
+  visual:
+    shot: 'Página impresa del siglo XVIII con el motivo de la vanidad, lejos de la sala'
+  claims: [c-1729]
+  gap: null
+  cta: null
+- scene: turn
+  text: 'El baño de sangre no nació en el castillo: nació en la imprenta. Eso es un hecho, no una opinión.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: {emotion: angry, intensity: 0.22}
+  music: {type: calm-resolve, mood: 'el hecho, sin adorno'}
+  visual:
+    shot: 'Libro abierto con la página del baño, la fecha de impresión a la vista'
+  claims: [c-1729]
+  gap: null
+  cta: null
+source_index:
+  c-investigacion: 'DOCUMENTADO - spring 1610 Matthias ordered Thurzo investigation; notaries Mozes Czirdky and Andras Keresztury (Bartosiewicz 2018; Bledsaw thesis timeline).'
+  c-declaraciones: 'DOCUMENTADO - 52 statements by Oct 1610, over 300 by 1611, mostly hearsay, only a handful eyewitness (Bartosiewicz 2018 via Kord 2009; Craft 2009: 306 witnesses). Script keeps cap2 wording casi trescientas.'
+  c-queja: 'DESCONOCIDO - no complaint filed with any authority before 1610 is recorded (cap2 brief lock; scholarly absence noted by Kardoss, via Bledsaw ISU thesis 2024).'
+  c-redada: 'DOCUMENTADO - raid on Csejte 29 Dec 1610, house arrest (Bledsaw thesis; EBSCO research starter).'
+  c-viva: 'ATRIBUIDO (testimony via Craft, cited Bartosiewicz 2018) - a girl still alive was found and could speak. Narrated aftermath-only, no method detail.'
+  c-cuatro: 'DOCUMENTADO - four household defendants: Ilona Jo, Dorottya Szentes, Janos Ujvary, Katarina Benicka (Bartosiewicz 2018; Bledsaw thesis).'
+  c-tortura: 'DOCUMENTADO - judicial torture was routine and often unrecorded by clerks (Bledsaw thesis).'
+  c-confesiones: 'DOCUMENTADO as confession contents (not proven deaths) - Szentes 36, Ujvary 37, others 50+; cap2 range 36-51 kept (Bartosiewicz 2018; Craft 2009).'
+  c-bytca: 'DOCUMENTADO - servants tried at Bytca 2 and 7 Jan 1611; three executed, Katarina imprisoned for life (Bartosiewicz 2018 verdict 7 Jan; Britannica: servants trial 1611, three executed).'
+  c-80: 'DOCUMENTADO - court charged 80 deaths (Bledsaw thesis: officially charged with deaths of eighty girls; Britannica cap2 lock).'
+  c-ausente: 'DOCUMENTADO - Elizabeth never appeared before the tribunal (Britannica; Bartosiewicz 2018).'
+  c-nombres-olvidados: 'ATRIBUIDO (testimony) - a household witness said she did not know all the girls names, brought from many places (testimony via Craft, Infamous Lady).'
+  c-conspiracion: 'DISPUTADO - political/financial conspiracy argued by Nagy/Bartosiewicz/Craft; rejected as unsupported by Bledsaw thesis. Script asserts neither side.'
+  c-650: 'ATRIBUIDO - a servant girl, Susannah, declared that Elisabeth kept a register of 650 victims, repeating what the household overseer Jakab Szilvasy said he had seen (Bartosiewicz 2018, Univ. of Lodz journal article, DOI 10.18778/1644-857X.17.03.04, citing Craft; Craft, Infamous Lady, 2009).'
+  c-registro-vacio: 'DESCONOCIDO - Szilvasy was never summoned/confirmed and the register was never produced (Bartosiewicz 2018; Craft 2009).'
+  c-sin-bano1610: 'DOCUMENTADO absence in record - no blood bath in any 1610-11 document/testimony (NatGeo ES podcast 2026; Bartosiewicz 2018 legend-vs-record).'
+  c-1729: 'DOCUMENTADO (print fact; content legend) - blood-bath story first in print 1729, Laszlo Turoczi Tragica Historia (Bartosiewicz 2018 citing Farin 1989; NatGeo ES podcast 2026).'
