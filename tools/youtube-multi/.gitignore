@@ -1,0 +1,7 @@
+# Secrets and local state — NEVER commit
+config/client_secret.json
+config/accounts.json
+config/config.toml
+data/
+.env
+*.token
