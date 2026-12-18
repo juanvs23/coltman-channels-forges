@@ -1,0 +1,100 @@
+{
+ "duck_db": "6",
+ "music_gain_db": "-10.46",
+ "attack_ms": "15",
+ "release_ms": "600",
+ "ratio": "5.0",
+ "narration": {
+  "duration_s": 1632.140083,
+  "integrated_lufs": "-18.1",
+  "true_peak_dbfs": "-1.5"
+ },
+ "moments": {
+  "prologo": {
+   "cue": "capa-1-prologo-impacto.wav",
+   "lines": "1-24",
+   "span_s": 166.8,
+   "mix_stderr": "music_mix: music 172.00s fitted to 166.91s; duck threshold 0.053211 (narration reference -17.98 LUFS); mix was -18.25 LUFS / TP -4.18 dBTP; applied 0.250000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/production/bathory/mixes/bathory-mix-prologo.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 166.912,
+    "integrated_lufs": "-18.0",
+    "true_peak_dbfs": "-3.9"
+   }
+  },
+  "act1-contexto": {
+   "cue": "capa-2-act1-contexto.wav",
+   "lines": "25-75",
+   "span_s": 357.7,
+   "mix_stderr": "music_mix: music 363.00s fitted to 357.63s; duck threshold 0.052966 (narration reference -18.02 LUFS); mix was -18.36 LUFS / TP -4.18 dBTP; applied 0.360000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/production/bathory/mixes/bathory-mix-act1-contexto.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 357.632,
+    "integrated_lufs": "-18.0",
+    "true_peak_dbfs": "-3.8"
+   }
+  },
+  "act2-escalada": {
+   "cue": "capa-3-act2-escalada.wav",
+   "lines": "76-126",
+   "span_s": 365.9,
+   "mix_stderr": "music_mix: music 371.00s fitted to 365.99s; duck threshold 0.052420 (narration reference -18.11 LUFS); mix was -18.36 LUFS / TP -4.12 dBTP; applied 0.360000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/production/bathory/mixes/bathory-mix-act2-escalada.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 365.994667,
+    "integrated_lufs": "-18.0",
+    "true_peak_dbfs": "-3.8"
+   }
+  },
+  "act3-escalada": {
+   "cue": "capa-4-act3-escalada.wav",
+   "lines": "127-150",
+   "span_s": 176.4,
+   "mix_stderr": "music_mix: music 182.00s fitted to 176.38s; duck threshold 0.055463 (narration reference -17.62 LUFS); mix was -17.90 LUFS / TP -4.10 dBTP; applied -0.100000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/production/bathory/mixes/bathory-mix-act3-escalada.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 176.384,
+    "integrated_lufs": "-17.9",
+    "true_peak_dbfs": "-4.2"
+   }
+  },
+  "act3-revelacion": {
+   "cue": "capa-5-act3-revelacion.wav",
+   "lines": "151-156",
+   "span_s": 44.0,
+   "mix_stderr": "music_mix: music 50.00s fitted to 44.03s; duck threshold 0.046345 (narration reference -19.18 LUFS); mix was -19.50 LUFS / TP -4.28 dBTP; applied 1.500000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/production/bathory/mixes/bathory-mix-act3-revelacion.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 44.032,
+    "integrated_lufs": "-17.9",
+    "true_peak_dbfs": "-2.8"
+   }
+  },
+  "act3-giro": {
+   "cue": "capa-6-act3-giro.wav",
+   "lines": "157-178",
+   "span_s": 154.5,
+   "mix_stderr": "music_mix: music 160.00s fitted to 154.54s; duck threshold 0.056169 (narration reference -17.51 LUFS); mix was -17.81 LUFS / TP -4.24 dBTP; applied -0.190000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/production/bathory/mixes/bathory-mix-act3-giro.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 154.538667,
+    "integrated_lufs": "-17.9",
+    "true_peak_dbfs": "-4.4"
+   }
+  },
+  "epilogo": {
+   "cue": "capa-7-epilogo-cierre.wav",
+   "lines": "179-229",
+   "span_s": 367.9,
+   "mix_stderr": "music_mix: music 373.00s fitted to 366.65s; duck threshold 0.049374 (narration reference -18.63 LUFS); mix was -18.91 LUFS / TP -4.20 dBTP; applied 0.910000 dB toward target; wrote /mnt/1TB/IA/video-channels/channel-studio/production/bathory/mixes/bathory-mix-epilogo.wav (stereo, 48000 Hz)\n",
+   "measurement": {
+    "duration_s": 366.64675,
+    "integrated_lufs": "-18.0",
+    "true_peak_dbfs": "-3.3"
+   }
+  }
+ },
+ "full_bed": {
+  "path": "/mnt/1TB/IA/video-channels/channel-studio/production/bathory/bathory-musica.wav",
+  "ok": true,
+  "measurement": {
+   "duration_s": 1632.140083,
+   "integrated_lufs": "-18.0",
+   "true_peak_dbfs": "-2.8"
+  }
+ }
+}

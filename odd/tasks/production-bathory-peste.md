@@ -52,10 +52,22 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
   acto2 11/11, acto3 17/17, epilogo 10/10, no missing/unused), 0 digits.
   Chapter: merge roundtrip byte-identical, narration_lint --channel 0
   violations, estimate 27.05 ≥ floor 27.
-- [ ] **B3 — Narration.** IndexTTS (qw-a) fragments → join, −18 LUFS.
-- [ ] **B4 — Music.** Three-layer cues (air epica-estridente + color Bathory +
-  per-act moment), bed rule v2, per-act mixes.
-- [ ] **B5 — Images.** Visual sheets → channel style, aftermath-not-act.
+- [x] **B3 — Narration.** IndexTTS (qw-a) fragments → join: 229 fragments,
+  1436.8 s speech, `narracion-bathory.wav` 1632.14 s (27.2 min), −18.1 LUFS
+  (target −18 ✓), F0 median 90.9 Hz (qw-a grave ✓). Act spans: prólogo 166.8 s,
+  act1 357.7 s, act2 365.9 s, act3 375.0 s, epílogo 367.9 s.
+- [x] **B4 — Music.** Plan (`music-plan.md`): air epica-estridente (verbatim
+  cue G) + color gótico-noble + 7 momentos (act 3 splits at the reveal block
+  into escalada/revelación/giro). 7 cues generated (ACE-Step, seeds 5201-5207,
+  each ≥ its span, −18.2 LUFS). Mix at bed rule v2 (`mix_cues.py`): 7 moment
+  mixes + `bathory-musica.wav` 1632.14 s, −18.0 LUFS, TP −2.8 dBTP, no loop
+  seam (cues ≥ spans). Smoke-tested the mix logic before generating.
+- [~] **B5 — Images.** Visual plan (`visual-plan.md`): 229 stills, one per
+  `visual{shot}`, style dark-fantasy-animated (anchor travels), model
+  moss-dmd-int8 (8 steps, 1280×720, ~41 s). Spanish prompts VALIDATED by a
+  3-still smoke batch (lines 1/100/200 read back: era-faithful, no gore,
+  style-consistent — MOSS's Qwen encoder handles Spanish). Full batch
+  (229 stills) running (background, ~2.6 h, GPU exclusive).
 - [ ] **B6 — Composition + render.** HyperFrames → mp4 (private-first staging).
 
 ## La Peste Negra — pipeline (after Bathory)
@@ -91,3 +103,21 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
 - B1 Acts 2-3 + epilogue: delegated to a writer sub-agent (Act 1 as the voice
   anchor; rewrite `text:` only, preserve structure/claims/locators/emotion/
   gaps; self-verify guion+lint). In progress — orchestrator verifies on return.
+- B2 chapter merge: 229 lines, 3614 words, 27.05 min (floor 27 cleared, no
+  padding), narration_lint --channel 0, merge roundtrip byte-identical.
+  Committed (46634df act 1, def73e3 chapter).
+- B3 narration: IndexTTS qw-a, 229 fragments, 1632.14 s, −18.1 LUFS, F0 90.9 Hz
+  (grave confirmed). Act spans computed from the fragments manifest.
+- B4 music: plan + generator (7 cues, seeds 5201-5207) + mix script (smoke-
+  tested with a silent cue: exit 0, correct duration, ducking applied). Cue
+  generation running (background, GPU exclusive).
+- B5 images: plan + generator ready (229 stills, MOSS, Spanish prompts, smoke
+  batch first). Gated on music (GPU serial).
+- B4 music DONE: 7 cues generated (≥ spans, −18.2 LUFS), mixed at rule v2 →
+  `bathory-musica.wav` 1632.14 s, −18.0 LUFS, TP −2.8 dBTP, no loop seam.
+- B5 images: smoke batch (lines 1/100/200) read back — Spanish prompts work on
+  MOSS (Qwen encoder), era-faithful, no gore, style-consistent. Full 229-still
+  batch running (background, ~2.6 h).
+- B6 composition builder written (per-line granularity, 229 stills, banner
+  exclusivity scheduling + audit, act-boundary tickers/timeline). Testing with
+  placeholder images while the real batch renders.
