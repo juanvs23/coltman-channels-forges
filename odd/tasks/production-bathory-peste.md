@@ -136,6 +136,13 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
   (shell sh_28b1d10e6001) and generating (~41 s/image, ~2.6 h ETA). On
   return: verify 228 PNGs + manifest, spot-check risk lines.
 - [ ] **P5–P6 — composition → render.**
+- [ ] **P7 — Publish + shorts (operator decision).** Proposal (2026-12-18):
+  long **Sun 2026-12-27 19:00:00 America/Bogota (−05:00)**, then 3 shorts
+  staggered: **Mon 2026-12-28 19:00**, **Wed 2026-12-30 19:00**, **Fri
+  2027-01-01 19:00** (slot 19:00, buffer 24h, ratio 1:3, long first). Holds
+  the weekly Sunday rhythm and does not collide with Bathory (Sun 20 + shorts
+  21/23/25). Do not execute without operator go-ahead + explicit remote
+  authorization; AI disclosure required on every upload.
 
 ## Constraints
 
