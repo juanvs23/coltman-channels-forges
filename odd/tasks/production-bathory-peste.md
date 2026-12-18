@@ -23,6 +23,25 @@ images) as they come.
   writing predates the v3 standard), the AUDIO (narration + music), the IMAGES.
   The test pieces were proofs of the tool; the tool is built and validated.
 
+## Saved vs provisional (operator rule)
+
+- **Saved (durable foundations):** briefs (`tests/e2e/prueba-capitulo/brief.md`
+  for Bathory, `tests/e2e/prueba-actos-v2/brief.md` for La Peste Negra), marked
+  claims (DOCUMENTADO/ATRIBUIDO/DISPUTADO/DESCONOCIDO), `source_index` locators,
+  and script structure as structure-only extracts with line-level prose `text:`
+  stripped — `production/bathory/guion-structure.yaml` (229 lines, from
+  `production/bathory/segmented-capitulo.yaml`) and
+  `production/peste-negra/guion-structure.yaml` (82 lines, from
+  `tests/e2e/prueba-actos-v2/segmented.yaml`). Engram: #2519 (Bathory), #2520
+  (Peste Negra), #2521 (save/redo correction superseding #2518's implied
+  correctness).
+- **Provisional (NOT canonical, NOT saved as correct):** prose `text:` fields,
+  audio files, and image files. They are improving iterations only, pending
+  redo against the prologue-v3 standard; only the latest prologue
+  (`tests/e2e/prueba-prologue/segmented.yaml`) is the confirmed prose standard.
+  Known defect example: `production/bathory/images/line-165.png` — must be
+  redone, never shipped. No media deleted by this annotation.
+
 ## The tool (validated, used as-is)
 
 narrator `narrador-qw-a` (IndexTTS-2.5) · music three-layer (air+color+moment)
@@ -56,18 +75,27 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
   1436.8 s speech, `narracion-bathory.wav` 1632.14 s (27.2 min), −18.1 LUFS
   (target −18 ✓), F0 median 90.9 Hz (qw-a grave ✓). Act spans: prólogo 166.8 s,
   act1 357.7 s, act2 365.9 s, act3 375.0 s, epílogo 367.9 s.
+  _Annotation (save/redo rule): done-as-generated only — audio is a provisional
+  iteration, NOT canonical/saved as correct; redo pending prologue-standard
+  review._
 - [x] **B4 — Music.** Plan (`music-plan.md`): air epica-estridente (verbatim
   cue G) + color gótico-noble + 7 momentos (act 3 splits at the reveal block
   into escalada/revelación/giro). 7 cues generated (ACE-Step, seeds 5201-5207,
   each ≥ its span, −18.2 LUFS). Mix at bed rule v2 (`mix_cues.py`): 7 moment
   mixes + `bathory-musica.wav` 1632.14 s, −18.0 LUFS, TP −2.8 dBTP, no loop
   seam (cues ≥ spans). Smoke-tested the mix logic before generating.
+  _Annotation (save/redo rule): done-as-generated only — music audio is a
+  provisional iteration, NOT canonical/saved as correct; redo pending
+  prologue-standard review._
 - [~] **B5 — Images.** Visual plan (`visual-plan.md`): 229 stills, one per
   `visual{shot}`, style dark-fantasy-animated (anchor travels), model
   moss-dmd-int8 (8 steps, 1280×720, ~41 s). Spanish prompts VALIDATED by a
   3-still smoke batch (lines 1/100/200 read back: era-faithful, no gore,
   style-consistent — MOSS's Qwen encoder handles Spanish). Full batch
   (229 stills) running (background, ~2.6 h, GPU exclusive).
+  _Annotation (save/redo rule): in-progress; images are provisional iterations,
+  NOT canonical/saved as correct. Known defect: `line-165.png` must be redone,
+  never shipped; redo pending prologue-standard review._
 - [ ] **B6 — Composition + render.** HyperFrames → mp4 (private-first staging).
 
 ## La Peste Negra — pipeline (after Bathory)

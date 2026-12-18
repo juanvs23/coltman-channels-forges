@@ -1,0 +1,1370 @@
+episode: pasado-oscuro/prueba-actos-v2
+lines:
+- scene: hook
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: el puerto en silencio al llegar los barcos
+  visual:
+    shot: Puerto de Mesina al amanecer, barcos detenidos junto al muelle, gente en
+      silencio
+    banner:
+      title: La peste llega a Mesina
+      date: oct 1347
+      key_point: barcos genoveses con hombres enfermos
+    ticker:
+    - date: oct 1347
+      text: llegan barcos a Mesina
+  claims:
+  - c-mesina-oct1347
+  gap: gap-llegada
+  cta: null
+- scene: hook
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: afraid
+    intensity: 0.1
+  music:
+    type: suspense-dark
+    mood: un monstruo sin cara que entraba callado
+  visual:
+    shot: Cubierta de un barco antiguo con marineros pálidos sentados junto a la baranda
+  claims:
+  - c-barcos-enfermos
+  gap: gap-llegada
+  cta: null
+- scene: hook
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: afraid
+    intensity: 0.2
+  music:
+    type: suspense-dark
+    mood: los entierros de la noche
+  visual:
+    shot: Muelle al anochecer con carros de carga detenidos y casas con puertas cerradas
+  claims: []
+  gap: gap-llegada
+  cta: null
+- scene: hook
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: afraid
+    intensity: 0.25
+  music:
+    type: suspense-dark
+    mood: campanas sin parar día y noche
+  visual:
+    shot: Torre de iglesia sobre tejados de puerto, campana en movimiento bajo cielo
+      oscuro
+  claims:
+  - c-mortalidad-general
+  gap: gap-llegada
+  cta: null
+- scene: hook
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  music:
+    type: suspense-dark
+    mood: puertas cerradas y rezo bajito
+  visual:
+    shot: Familias junto a puertas cerradas mirando hacia el muelle, luz baja de tarde
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: afraid
+    intensity: 0.25
+  music:
+    type: suspense-dark
+    mood: rezo bajito y silencio en el puerto
+  visual:
+    shot: Casas con rezos bajitos, calle en silencio y puerto sin miradas al anochecer
+  claims: []
+  gap: null
+  cta: null
+- scene: hook
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: afraid
+    intensity: 0.15
+  music:
+    type: suspense-dark
+    mood: la pregunta que abre el puerto
+  visual:
+    shot: Puerta de ciudad entreabierta con guardias inmóviles y una calle vacía detrás
+  claims: []
+  gap: gap-llegada
+  cta: null
+- scene: hook
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: retroceder a un mundo de barcos y mercados
+  visual:
+    shot: Mapa antiguo de puertos mediterráneos sobre mesa de madera con una brújula
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: ciudades unidas por mar y caminos
+  visual:
+    shot: Vista amplia de ciudades portuarias mediterráneas conectadas por rutas marítimas
+      dibujadas en un mapa
+    banner:
+      title: El mundo antes de la peste
+      date: antes de 1347
+      key_point: ciudades unidas por barcos, puertos y caminos
+    ticker:
+    - date: antes de 1347
+      text: comercio por el Mediterráneo
+  claims:
+  - c-red-comercio
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: carga de grano, sal y telas
+  visual:
+    shot: Barcos descargando sacos de grano, barriles de sal y fardos de tela en un
+      muelle
+  claims:
+  - c-red-comercio
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: la misma gente de puerto en puerto
+  visual:
+    shot: Ruta de un barco entre dos puertos marcados en un mapa antiguo con hilo
+  claims:
+  - c-red-comercio
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: la ciudad vive del puerto
+  visual:
+    shot: Mercado junto al puerto con panaderos, compradores y marineros al amanecer
+  claims:
+  - c-red-comercio
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: quién manda y quién trabaja
+  visual:
+    shot: Plaza de ciudad con iglesia, casa señorial y consejo en alto, trabajadores
+      abajo al amanecer
+  claims:
+  - c-jerarquia-oficios
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: gremios y talleres con reglas
+  visual:
+    shot: Calle de talleres con artesanos trabajando en puertas abiertas, herramientas
+      y mesas de madera
+  claims:
+  - c-jerarquia-oficios
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: primera campana y mercado al amanecer
+  visual:
+    shot: Plaza al amanecer con campana, puestos abriendo y familias con canastas
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: misa y procesiones por los enfermos
+  visual:
+    shot: Procesión sencilla saliendo de una iglesia con velas y familias detrás
+  claims:
+  - c-fe-medicina
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: el médico ordena sangre, purgas y hierbas
+  visual:
+    shot: Médico antiguo junto a una cama sencilla, cuenco y hierbas sobre una mesa
+    banner:
+      title: La medicina de entonces
+      date: '1347'
+      key_point: sacar sangre, purgas y hierbas
+  claims:
+  - c-fe-medicina
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: libros antiguos y aire malo
+  visual:
+    shot: Médico leyendo un libro grueso junto a una ventana, enfermo en cama al fondo
+  claims:
+  - c-fe-medicina
+  - c-creencias
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: castigo, aire corrompido o veneno
+  visual:
+    shot: Vecinos hablando en una plaza junto a un pozo, gestos de duda y miedo
+  claims:
+  - c-creencias
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: agua, sopa y rezos junto a la cama
+  visual:
+    shot: Interior humilde con enfermo en cama y familia acercando agua y sopa
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: entierro junto a la iglesia, como siempre
+  visual:
+    shot: Familia alrededor de una tumba reciente junto a una iglesia pequeña, luz
+      suave
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: fuerte por el comercio, frágil por el mar
+  visual:
+    shot: Puerto lleno de barcos y almacenes, una cuerda de amarre tensa en primer
+      plano
+  claims:
+  - c-red-comercio
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: cerrar el puerto era parar la ciudad
+  visual:
+    shot: Barcos entrando sin registro junto a un muelle de trabajo, nadie anotando
+      nombres
+  claims:
+  - c-medidas-puertos
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: la vida seguía igual cada mañana
+  visual:
+    shot: Mañana normal en puerto y mercado, barcos, pan y campana sin nada raro
+  claims: []
+  gap: null
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: noticias raras del este, contadas bajito
+  visual:
+    shot: Marineros susurrando en un muelle lejano al anochecer, miradas de reojo
+  claims:
+  - c-rutas-1348
+  gap: gap-puertos
+  cta: null
+- scene: context
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music:
+    type: neutral-bed
+    mood: el mundo antes de la llegada
+  visual:
+    shot: Calles llenas temprano con barcos, iglesia y mercado en una misma vista
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.1
+  music:
+    type: tension
+    mood: la noticia llega a Mesina
+  visual:
+    shot: Mensajero bajando de un barco en Mesina con vecinos mirando en silencio
+  claims:
+  - c-mesina-oct1347
+  gap: gap-llegada
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.15
+  music:
+    type: tension
+    mood: barcos de Génova con enfermos
+  visual:
+    shot: Barcos grandes entrando en puerto con marineros enfermos en cubierta
+    banner:
+      title: Mesina, octubre de 1347
+      date: oct 1347
+      key_point: llegan barcos de Génova con enfermos
+    ticker:
+    - date: oct 1347
+      text: Mesina recibe barcos enfermos
+  claims:
+  - c-mesina-oct1347
+  - c-barcos-enfermos
+  gap: gap-llegada
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  music:
+    type: tension
+    mood: cronistas cuentan muertes a bordo
+  visual:
+    shot: Escribano anotando junto al muelle mientras dos marineros son bajados en
+      camilla
+  claims:
+  - c-barcos-enfermos
+  gap: null
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  music:
+    type: tension
+    mood: cerrar el puerto o seguir vendiendo
+  visual:
+    shot: Consejo de ciudad discutiendo junto a un mapa del puerto, comerciantes escuchando
+  claims:
+  - c-medidas-puertos
+  gap: gap-puertos
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.25
+  music:
+    type: tension
+    mood: guardias discutidos, enfermos en casa
+  visual:
+    shot: Guardias junto a una puerta de ciudad y madres llevando enfermos por una
+      calle
+  claims:
+  - c-medidas-puertos
+  gap: gap-puertos
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.25
+  music:
+    type: tension
+    mood: rezos e imágenes en la calle
+  visual:
+    shot: Imagen religiosa llevada en procesión por una calle estrecha con velas
+  claims:
+  - c-fe-medicina
+  gap: null
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: tension
+    mood: familias cuidando tras la puerta
+  visual:
+    shot: Interior humilde con familia junto a un enfermo y puerta cerrada con barra
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: tension
+    mood: el barco siguiente ya viene
+  visual:
+    shot: Vela lejana acercándose a un puerto mientras el muelle sigue trabajando
+  claims:
+  - c-rutas-1348
+  gap: gap-puertos
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  music:
+    type: tension
+    mood: aviso sin freno de puerto en puerto
+  visual:
+    shot: Mensajero en barca pequeña saliendo de Mesina hacia otros puertos en un
+      mapa
+  claims:
+  - c-rutas-1348
+  gap: gap-puertos
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  music:
+    type: tension
+    mood: el miedo cambia de puerto
+  visual:
+    shot: Dos puertos italianos con barcos entrando, muelles llenos y vigilancia baja
+    banner:
+      title: La noticia cambia de puerto
+      date: 1347–1348
+      key_point: Génova y Venecia reciben la noticia
+    ticker:
+    - date: '1348'
+      text: Génova y Venecia reciben la noticia
+  claims:
+  - c-rutas-1348
+  gap: gap-puertos
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: tension
+    mood: llega al sur por mar y camino
+  visual:
+    shot: Barcos y carretas llegando a un puerto del sur de Francia al amanecer
+    banner:
+      title: Marsella la ve llegar
+      date: '1348'
+      key_point: llega por mar, camino y con la gente
+  claims:
+  - c-rutas-1348
+  gap: null
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  music:
+    type: tension
+    mood: creyeron pararla en la puerta
+  visual:
+    shot: Puerta de ciudad cerrada con guardias, casas con ventanas oscuras detrás
+  claims:
+  - c-medidas-puertos
+  gap: gap-puertos
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.4
+  music:
+    type: tension
+    mood: recetas, visitas y discusión de consejos
+  visual:
+    shot: Mesa de consejo con mapa, médico escribiendo y sacerdote saliendo hacia
+      enfermos
+  claims:
+  - c-medidas-puertos
+  - c-fe-medicina
+  gap: null
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.4
+  music:
+    type: tension
+    mood: prohibir, guardar o rezar más fuerte
+  visual:
+    shot: 'Tres escenas de puerto: barco rechazado, puerta guardada y procesión con
+      velas'
+  claims:
+  - c-medidas-puertos
+  gap: gap-puertos
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  music:
+    type: tension
+    mood: el pan no espera al miedo
+  visual:
+    shot: Barco de grano descargando panaderos y sacos mientras el puerto sigue lleno
+  claims:
+  - c-red-comercio
+  gap: null
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: tension
+    mood: el miedo viaja antes que la muerte
+  visual:
+    shot: Vecinos contando noticias en un mercado junto al puerto, torre al fondo
+      sin campanas
+  claims: []
+  gap: null
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  music:
+    type: tension
+    mood: cuándo cruzará la siguiente puerta
+  visual:
+    shot: Guardia mirando un camino vacío hacia la siguiente ciudad al anochecer
+  claims: []
+  gap: gap-puertos
+  cta: null
+- scene: escalation
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music:
+    type: tension
+    mood: solo se cerró una puerta
+  visual:
+    shot: Noche en Mesina con una puerta cerrada y otras calles del puerto abiertas
+  claims:
+  - c-medidas-puertos
+  gap: gap-puertos
+  cta: null
+- scene: reveal
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.15
+  music:
+    type: suspense-dark
+    mood: ya estaba en muchas ciudades
+  visual:
+    shot: Mapa mediterráneo con rutas marcadas desde puertos hacia caminos y ríos
+      del interior
+    banner:
+      title: '1348: ya está en muchas ciudades'
+      date: '1348'
+      key_point: sube por caminos, ríos y costas
+    ticker:
+    - date: '1348'
+      text: la peste sube tierra adentro
+  claims:
+  - c-rutas-1348
+  gap: null
+  cta: null
+- scene: reveal
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.2
+  music:
+    type: suspense-dark
+    mood: entra sin llamar a la puerta
+  visual:
+    shot: Carreta entrando en una calle con familias apartándose hacia las puertas
+  claims:
+  - c-rutas-1348
+  gap: null
+  cta: null
+- scene: reveal
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.25
+  music:
+    type: suspense-dark
+    mood: fiebre, dolor y hinchazones
+  visual:
+    shot: Enfermo en cama con fiebre atendido por familia, paño frío sobre la frente
+    banner:
+      title: Lo que veían los médicos
+      date: '1348'
+      key_point: fiebre, dolor e hinchazones dolorosas
+    ticker:
+    - date: '1348'
+      text: hinchazones que llamaban bubones
+  claims:
+  - c-sintomas-cronicas
+  gap: null
+  cta: null
+- scene: reveal
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: suspense-dark
+    mood: nadie podía decir quién se salvaría
+  visual:
+    shot: Médico junto a dos camas, gesto serio mirando una casa en silencio
+  claims:
+  - c-sintomas-cronicas
+  gap: null
+  cta: null
+- scene: reveal
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: suspense-dark
+    mood: rezos, recetas y casas en silencio
+  visual:
+    shot: Iglesia llena de velas al fondo, casas cercanas con puertas cerradas en
+      primer plano
+  claims:
+  - c-fe-medicina
+  gap: null
+  cta: null
+- scene: reveal
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.25
+  music:
+    type: suspense-dark
+    mood: hoyos grandes fuera de la iglesia
+  visual:
+    shot: Hoyos abiertos en un campo junto a la ciudad con enterradores trabajando
+      despacio
+    banner:
+      title: Entierros fuera de lo normal
+      date: 1348–1351
+      key_point: hoyos grandes donde cabían muchos juntos
+  claims:
+  - c-entierros-trabajo
+  gap: null
+  cta: null
+- scene: reveal
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.25
+  music:
+    type: suspense-dark
+    mood: enterradores día y noche
+  visual:
+    shot: Entierro al anochecer con carretas y una campana sonando sobre tejados
+  claims:
+  - c-entierros-trabajo
+  gap: null
+  cta: null
+- scene: reveal
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.2
+  music:
+    type: suspense-dark
+    mood: faltan manos para trabajar y enterrar
+  visual:
+    shot: Taller vacío con herramientas en mesas y mercado sin puestos al mediodía
+  claims:
+  - c-entierros-trabajo
+  gap: null
+  cta: null
+- scene: reveal
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.25
+  music:
+    type: suspense-dark
+    mood: respeto para las personas de cada casa
+  visual:
+    shot: Casa humilde con puerta cerrada y luz suave de ventana, sin rostros
+    banner:
+      title: Personas, no cifras
+      date: 1348–1351
+      key_point: oficio, familia y nombre detrás de cada casa
+  claims: []
+  gap: null
+  cta: null
+- scene: reveal
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: null
+  music:
+    type: suspense-dark
+    mood: cada respuesta llega hasta el papel
+  visual:
+    shot: Mesa con papeles de cronistas y un camino dibujado que se pierde en el borde
+  claims: []
+  gap: null
+  cta: null
+- scene: turn
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.15
+  music:
+    type: tension
+    mood: se movió con el mundo de cada día
+  visual:
+    shot: Mapa con puertos, barcos, caminos y casas unidos por una misma ruta marcada
+    banner:
+      title: Cómo se movió
+      date: 1347–1351
+      key_point: puertos, barcos, caminos y casas
+    ticker:
+    - date: 1347–1351
+      text: seguía las rutas de cada día
+  claims:
+  - c-rutas-1348
+  gap: gap-llegada
+  cta: null
+- scene: turn
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  music:
+    type: tension
+    mood: cada barco y cada camino llevaba
+  visual:
+    shot: Barco saliendo hacia el puerto siguiente y carreta tomando un camino del
+      interior
+  claims:
+  - c-rutas-1348
+  gap: gap-llegada
+  cta: null
+- scene: turn
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.25
+  music:
+    type: tension
+    mood: ciudades calladas en las crónicas
+  visual:
+    shot: Plaza de mercado vacía vista por un escribano con su cuaderno abierto
+  claims:
+  - c-entierros-trabajo
+  gap: null
+  cta: null
+- scene: turn
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: tension
+    mood: mucha gente en poco tiempo
+  visual:
+    shot: Calles distintas de tres ciudades con puertas cerradas bajo el mismo cielo
+      gris
+    banner:
+      title: 1347–1351
+      date: 1347–1351
+      key_point: mortalidad masiva en muchas ciudades
+    ticker:
+    - date: 1347–1351
+      text: muertes en muchas ciudades
+  claims:
+  - c-mortalidad-1347-1351
+  gap: null
+  cta: null
+- scene: turn
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  music:
+    type: tension
+    mood: aire corrompido, perdón o veneno
+  visual:
+    shot: Médico, sacerdote y vecinos señalando el aire y el agua junto a un pozo
+  claims:
+  - c-creencias
+  gap: gap-mecanismo
+  cta: null
+- scene: turn
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: tension
+    mood: lo que sí vieron fue claro
+  visual:
+    shot: Enfermos bajados de un barco y una puerta de casa cerrada en la misma calle
+  claims:
+  - c-barcos-enfermos
+  - c-mortalidad-general
+  gap: gap-mecanismo
+  cta: null
+- scene: turn
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  music:
+    type: tension
+    mood: la vía exacta no se cierra
+  visual:
+    shot: Dos siluetas separadas por una calle vacía, signo de pregunta sobre un papel
+      sin cerrar
+    banner:
+      title: La vía exacta sigue abierta
+      date: 1347–hoy
+      key_point: no se cierra en una sola vía
+    ticker:
+    - date: hoy
+      text: 'mecanismo exacto: abierto'
+  claims:
+  - c-mecanismo-abierto
+  gap: gap-mecanismo
+  cta: null
+- scene: turn
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.4
+  music:
+    type: tension
+    mood: sin inventar certezas que no hay
+  visual:
+    shot: Libro de crónicas abierto con una página en blanco donde falta la certeza
+  claims:
+  - c-mecanismo-abierto
+  gap: gap-mecanismo
+  cta: null
+- scene: turn
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  music:
+    type: tension
+    mood: culpables buscados entre vecinos
+  visual:
+    shot: Calle vacía con una casa marcada y vecinos alejándose, tono sobrio sin violencia
+      visible
+    banner:
+      title: Culpables buscados
+      date: 1348–1349
+      key_point: en algunos lugares culparon a los judíos
+  claims:
+  - c-culpables
+  gap: null
+  cta: null
+- scene: turn
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.25
+  music:
+    type: tension
+    mood: guardias puestos demasiado tarde
+  visual:
+    shot: Guardias llegando a una puerta de ciudad al anochecer, casas ya cerradas
+      detrás
+  claims:
+  - c-medidas-puertos
+  gap: gap-puertos
+  cta: null
+- scene: turn
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: angry
+    intensity: 0.15
+  music:
+    type: tension
+    mood: menos manos en campos y talleres
+  visual:
+    shot: Campo con surcos sin sembrar y taller vacío con herramientas quietas
+  claims:
+  - c-entierros-trabajo
+  - c-consecuencias
+  gap: null
+  cta: null
+- scene: turn
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: null
+  music:
+    type: tension
+    mood: la promesa del puerto, pagada
+  visual:
+    shot: Puerto al amanecer con barcos entrando por la ruta marcada en el mapa
+  claims:
+  - c-rutas-1348
+  gap: gap-llegada
+  cta: null
+- scene: closure
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.15
+  music:
+    type: calm-resolve
+    mood: contar lo que quedaba en pie
+  visual:
+    shot: Calle de ciudad tras la peste con casas vacías y vecinos contando en voz
+      baja
+  claims:
+  - c-consecuencias
+  gap: null
+  cta: null
+- scene: closure
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.2
+  music:
+    type: calm-resolve
+    mood: faltaban campesinos, oficiales y sacerdotes
+  visual:
+    shot: Campo sin campesinos, taller vacío e iglesia con puerta sin sacerdote al
+      fondo
+    banner:
+      title: Faltaban manos
+      date: después de 1351
+      key_point: campesinos, oficiales y sacerdotes
+    ticker:
+    - date: después de 1351
+      text: faltaban manos en campo y taller
+  claims:
+  - c-consecuencias
+  gap: null
+  cta: null
+- scene: closure
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.2
+  music:
+    type: calm-resolve
+    mood: casas vacías y tierras sin sembrar
+  visual:
+    shot: Calle con casas vacías y campo sin sembrar visibles a la salida del pueblo
+  claims:
+  - c-consecuencias
+  gap: null
+  cta: null
+- scene: closure
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.25
+  music:
+    type: calm-resolve
+    mood: menos manos piden más por el trabajo
+  visual:
+    shot: Campesinos negociando junto a un campo con un señor en pie, gestos serios
+    banner:
+      title: El trabajo vale más
+      date: después de 1351
+      key_point: menos manos piden más por sembrar
+  claims:
+  - c-consecuencias
+  gap: null
+  cta: null
+- scene: closure
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: calm-resolve
+    mood: mandar como antes ya no alcanzaba
+  visual:
+    shot: Señor revisando rentas en una mesa mientras un campo vacío queda fuera
+  claims:
+  - c-consecuencias
+  gap: null
+  cta: null
+- scene: closure
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: calm-resolve
+    mood: la Iglesia perdió gente y siguió
+  visual:
+    shot: Iglesia con bancos vacíos y un sacerdote enterrando junto al cementerio
+  claims:
+  - c-consecuencias
+  gap: null
+  cta: null
+- scene: closure
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.25
+  music:
+    type: calm-resolve
+    mood: los barcos siguieron entrando con cuidado
+  visual:
+    shot: Barco entrando despacio en un puerto con guardias mirando desde el muelle
+  claims:
+  - c-consecuencias
+  gap: null
+  cta: null
+- scene: closure
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.2
+  music:
+    type: calm-resolve
+    mood: sin respuesta segura todavía
+  visual:
+    shot: Médico probando hierbas junto a recetas y a un enfermo en cama
+  claims:
+  - c-fe-medicina
+  gap: gap-mecanismo
+  cta: null
+- scene: closure
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.15
+  music:
+    type: calm-resolve
+    mood: cambió el número de manos y bocas
+  visual:
+    shot: Pueblo con casas llenas y vacías mezcladas en la misma calle al amanecer
+  claims:
+  - c-consecuencias
+  gap: null
+  cta: null
+- scene: closure
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.1
+  music:
+    type: calm-resolve
+    mood: lo roto no volvió a ser igual
+  visual:
+    shot: Muro de ciudad reparado a medias con una calle nueva junto a casas viejas
+  claims: []
+  gap: null
+  cta: null
+- scene: cta
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: calm-resolve
+    mood: cuéntalo en los comentarios
+  visual:
+    shot: Cuaderno abierto junto a una vela con una mano escribiendo una respuesta
+  claims: []
+  gap: null
+  cta: null
+- scene: cta
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: calm-resolve
+    mood: un caso nuevo cada semana
+  visual:
+    shot: Puerta de puerto entreabierta con luz cálida y una calle oscura detrás
+  claims: []
+  gap: null
+  cta: null
+- scene: cta
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: calm-resolve
+    mood: otra pregunta sin cerrar
+  visual:
+    shot: Mesa de archivo con un mapa de puertos y una hoja con una sola pregunta
+  claims: []
+  gap: gap-final
+  cta: null
+- scene: cta
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: calm-resolve
+    mood: gracias por mirar de frente
+  visual:
+    shot: Onda de puerto al anochecer en calma, luz baja y respetuosa sobre el agua
+  claims: []
+  gap: null
+  cta: null
+- scene: cta
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: null
+  music:
+    type: calm-resolve
+    mood: la historia sigue por otros caminos
+  visual:
+    shot: Camino y costa alejándose hacia otros puertos bajo amanecer claro
+  claims: []
+  gap: null
+  cta: null
+- scene: cta
+  voice: narration
+  speaker: null
+  pause_after_ms: 0
+  emotion: null
+  music:
+    type: calm-resolve
+    mood: 'hasta la próxima: tu respuesta'
+  visual:
+    shot: 'Dos puertas en una imagen: puerta de puerto y puerta de casa, luz de amanecer'
+    banner:
+      title: Tu turno
+      date: hoy
+      key_point: 'qué cerrarías tú primero: el puerto o tu puerta'
+  claims: []
+  gap: gap-final
+  cta: cta1
+scene_order:
+- hook
+- context
+- escalation
+- reveal
+- turn
+- closure
+- cta
