@@ -91,8 +91,27 @@ Shorts are private-first (§8 L1) until the operator sets them public.
 
 ## Progress log
 
-- (pending)
+- 2026-12-18 (T1, inline — delegation infrastructure down: two consecutive
+  subagent launches failed with the runtime's "content safety screening is
+  temporarily unavailable"; T1 is pure read-only mapping, cheap inline, and
+  unblocks T2–T3): timing model built from `fragments/manifest.json`
+  (229 fragments ↔ 229 chapter lines, 1:1 by index) — modeled total 1789.8 s
+  == ffprobe master, speech 1593.3 s == progress log; act boundaries (2000 ms
+  pauses) at lines 23/74/125/177. Three moments picked (reserve documented):
+  **Short 1 «La vampiresa de Csejte»** lines 008–014 (57.43→109.04 s, ≈51.6 s,
+  legend sold as rumor + the pivot «debajo hay un silencio hondo»); **Short 2
+  «El juicio sin la acusada»** lines 150–155 (1181.83→1231.32 s, ≈49.5 s, the
+  Bytča trial in the absent accused's name — note: raid/trial live in act 3,
+  act 2 is the runway); **Short 3 «El baño de sangre no existe»** lines
+  172–177 (1348.61→1393.68 s, ≈45.1 s, the 1729-invention demolition);
+  **Reserve «El mito toma el relevo»** lines 203–208 (≈45.0 s). Pointer/CTA
+  finding: no CTA line exists inside the moments (the chapter's CTA material is
+  the epilogue's open question) → on-screen pointer only for this batch; a
+  spoken TTS bridge is flagged as an operator decision. Full plan:
+  `channels/pasado-oscuro/bathory-2026-12-18/shorts/cut-plan.md`.
 
 ## Next step
 
-- Operator's go on T1–T2 (cheap prep) and the T4 forecast before any render.
+- T2 (audio cuts) + T3 (9:16 compositions): delegate once the runtime's
+  screening service recovers; T4 renders gated on the operator's forecast
+  approval.
