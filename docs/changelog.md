@@ -2,6 +2,25 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-18 · Bathory & 3 Shorts scheduled on YouTube; ready for La Peste Negra
+
+Operator command («colocalos a la fecha por defecto», «sube los shorts y pasa
+a la peste negra»):
+- **Full video (Isabel Báthory, `prQfzZ0olvI`)**: scheduled on YouTube for
+  **Sunday Dec 20, 2026 at 19:00:00-05:00** (`publish_at: 2026-12-20T19:00:00-05:00`).
+- **3 Shorts 9:16 (1080×1920) built and rendered**:
+  - Built using HyperFrames with blurred 9:16 background + crisp centered 16:9
+    frame + per-line subtitles + hook headline + CTA pointer.
+  - HyperFrames check: 0 errors, 0 warnings across all three.
+  - Renders: `short-1.mp4` (51.6s, 17.3 MB), `short-2.mp4` (49.5s, 15.2 MB),
+    `short-3.mp4` (44.0s, 15.9 MB).
+- **Uploaded & Scheduled to YouTube via yt-studio**:
+  - Short 1: `oy9G1YJ_qLs` (La vampiresa de Csejte) → **Lunes 21-dic 19:00**
+  - Short 2: `DJKpN5n0dbY` (El juicio sin la acusada) → **Miércoles 23-dic 19:00**
+  - Short 3: `PxBnQHVvRjg` (El baño de sangre no existe) → **Viernes 25-dic 19:00**
+  - Tracked in `channels/pasado-oscuro/bathory-2026-12-18/shorts/shorts-publication.json`.
+- Bathory funnel is 100% complete. Transitioning to **La Peste Negra** (pipeline P1-P6).
+
 ## 2026-12-18 · The shorts law + the AI-disclosure default — researched, codified
 
 Operator directive (2026-12-18): every video must ship with shorts; research

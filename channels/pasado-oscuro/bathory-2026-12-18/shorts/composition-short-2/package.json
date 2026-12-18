@@ -1,0 +1,9 @@
+{
+  "name": "bathory-short-2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "npx --yes hyperframes@0.9.104 check",
+    "render": "npx --yes hyperframes@0.9.104 render -o ../renders/short-2.mp4"
+  }
+}

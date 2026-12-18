@@ -1,0 +1,41 @@
+{
+  "agent": "upload",
+  "stage": "publish-shorts",
+  "run": "pasado-oscuro/bathory-shorts",
+  "parent_video_id": "prQfzZ0olvI",
+  "shorts": [
+    {
+      "short": 1,
+      "title": "La vampiresa de Csejte: el mito de Isabel Báthory #Shorts",
+      "video_id": "oy9G1YJ_qLs",
+      "url": "https://youtu.be/oy9G1YJ_qLs",
+      "status": "scheduled",
+      "privacy": "private",
+      "scheduled_for": "2026-12-21T19:00:00-05:00",
+      "duration_s": 51.6,
+      "render": "channels/pasado-oscuro/bathory-2026-12-18/shorts/renders/short-1.mp4"
+    },
+    {
+      "short": 2,
+      "title": "El juicio sin la acusada: el caso de Isabel Báthory #Shorts",
+      "video_id": "DJKpN5n0dbY",
+      "url": "https://youtu.be/DJKpN5n0dbY",
+      "status": "scheduled",
+      "privacy": "private",
+      "scheduled_for": "2026-12-23T19:00:00-05:00",
+      "duration_s": 49.5,
+      "render": "channels/pasado-oscuro/bathory-2026-12-18/shorts/renders/short-2.mp4"
+    },
+    {
+      "short": 3,
+      "title": "¿Se bañaba en sangre Isabel Báthory? La mentira histórica #Shorts",
+      "video_id": "PxBnQHVvRjg",
+      "url": "https://youtu.be/PxBnQHVvRjg",
+      "status": "scheduled",
+      "privacy": "private",
+      "scheduled_for": "2026-12-25T19:00:00-05:00",
+      "duration_s": 44.0,
+      "render": "channels/pasado-oscuro/bathory-2026-12-18/shorts/renders/short-3.mp4"
+    }
+  ]
+}

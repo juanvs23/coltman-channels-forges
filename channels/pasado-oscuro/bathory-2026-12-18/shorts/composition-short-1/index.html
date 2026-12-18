@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="gsap.min.js"></script>
+    <style>
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #060504;
+        font-family: Georgia, serif;
+      }
+      #root {
+        width: 1080px;
+        height: 1920px;
+        position: relative;
+        overflow: hidden;
+      }
+      .bg-still {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+        filter: blur(28px) brightness(0.28);
+        transform: scale(1.15);
+      }
+      .fg-frame {
+        position: absolute;
+        top: 480px;
+        left: 0;
+        width: 1080px;
+        height: 608px;
+        box-shadow: 0 25px 60px rgba(0,0,0,0.92);
+        border-top: 2px solid rgba(200, 168, 106, 0.45);
+        border-bottom: 2px solid rgba(200, 168, 106, 0.45);
+        overflow: hidden;
+      }
+      .fg-still {
+        position: absolute;
+        top: 480px;
+        left: 0;
+        width: 1080px;
+        height: 608px;
+        object-fit: cover;
+        box-shadow: 0 25px 60px rgba(0,0,0,0.95);
+        border-top: 2px solid rgba(200, 168, 106, 0.5);
+        border-bottom: 2px solid rgba(200, 168, 106, 0.5);
+      }
+      .hook-container {
+        position: absolute;
+        top: 140px;
+        left: 54px;
+        width: 972px;
+        text-align: center;
+        background: rgba(14, 11, 8, 0.88);
+        border: 2px solid #c8a86a;
+        padding: 32px 24px;
+        border-radius: 16px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.8);
+      }
+      .channel-tag {
+        font-size: 20px;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        color: #c8a86a;
+        margin-bottom: 8px;
+      }
+      .hook-title {
+        font-size: 44px;
+        font-weight: bold;
+        letter-spacing: 2px;
+        color: #f7ede0;
+        line-height: 1.2;
+      }
+      .hook-sub {
+        font-size: 26px;
+        color: #cbbba4;
+        font-style: italic;
+        margin-top: 10px;
+      }
+      .sub-box {
+        position: absolute;
+        top: 1140px;
+        left: 60px;
+        width: 960px;
+        background: rgba(12, 10, 8, 0.90);
+        border-left: 6px solid #c8a86a;
+        border-radius: 8px;
+        padding: 28px 36px;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.85);
+      }
+      .sub-box p {
+        font-size: 38px;
+        line-height: 1.35;
+        color: #ffffff;
+        font-weight: normal;
+      }
+      .pointer-container {
+        position: absolute;
+        bottom: 180px;
+        left: 60px;
+        width: 960px;
+        background: rgba(200, 168, 106, 0.18);
+        border: 2px solid #c8a86a;
+        border-radius: 16px;
+        padding: 28px 20px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.9);
+      }
+      .pointer-badge {
+        font-size: 32px;
+        font-weight: bold;
+        color: #fcefdc;
+        letter-spacing: 1px;
+      }
+      .pointer-sub {
+        font-size: 24px;
+        color: #edd7ba;
+        margin-top: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="51.611" data-width="1080" data-height="1920">
+      <img id="bg_0" class="clip bg-still" src="line-009.png" data-start="0.000" data-duration="8.494" data-track-index="10" />
+      <img id="fg_0" class="clip fg-still" src="line-009.png" data-start="0.000" data-duration="8.494" data-track-index="50" />
+      <div id="sub_0" class="clip sub-box" data-start="0.000" data-duration="7.994" data-track-index="100">        <p>Su nombre corre por los caminos. La gente la llama la vampiresa de Csejte, y lo dice en voz baja.</p>      </div>
+      <img id="bg_1" class="clip bg-still" src="line-010.png" data-start="7.994" data-duration="7.523" data-track-index="11" />
+      <img id="fg_1" class="clip fg-still" src="line-010.png" data-start="7.994" data-duration="7.523" data-track-index="51" />
+      <div id="sub_1" class="clip sub-box" data-start="7.994" data-duration="7.023" data-track-index="101">        <p>Y hay un rumor que la sigue. Va con ella a todas partes, a cualquier hora, y nadie lo para.</p>      </div>
+      <img id="bg_2" class="clip bg-still" src="line-011.png" data-start="15.017" data-duration="7.555" data-track-index="12" />
+      <img id="fg_2" class="clip fg-still" src="line-011.png" data-start="15.017" data-duration="7.555" data-track-index="52" />
+      <div id="sub_2" class="clip sub-box" data-start="15.017" data-duration="7.055" data-track-index="102">        <p>De noche baja sola por el pasillo, y las puertas se cierran una tras otra a su paso.</p>      </div>
+      <img id="bg_3" class="clip bg-still" src="line-012.png" data-start="22.072" data-duration="10.124" data-track-index="13" />
+      <img id="fg_3" class="clip fg-still" src="line-012.png" data-start="22.072" data-duration="10.124" data-track-index="53" />
+      <div id="sub_3" class="clip sub-box" data-start="22.072" data-duration="9.624" data-track-index="103">        <p>Y los que sirven dentro viven con miedo. Temen una respuesta violenta: un plato roto, una palabra mal dicha.</p>      </div>
+      <img id="bg_4" class="clip bg-still" src="line-013.png" data-start="31.696" data-duration="7.630" data-track-index="14" />
+      <img id="fg_4" class="clip fg-still" src="line-013.png" data-start="31.696" data-duration="7.630" data-track-index="54" />
+      <div id="sub_4" class="clip sub-box" data-start="31.696" data-duration="7.130" data-track-index="104">        <p>Dicen que se baña en la sangre de las muchachas, para no envejecer. Eso lo cuenta el pueblo.</p>      </div>
+      <img id="bg_5" class="clip bg-still" src="line-014.png" data-start="38.826" data-duration="7.318" data-track-index="15" />
+      <img id="fg_5" class="clip fg-still" src="line-014.png" data-start="38.826" data-duration="7.318" data-track-index="55" />
+      <div id="sub_5" class="clip sub-box" data-start="38.826" data-duration="6.818" data-track-index="105">        <p>Y el pueblo no lo olvida. Cada invierno lo vuelve a contarlo junto al fuego, y tiembla.</p>      </div>
+      <img id="bg_6" class="clip bg-still" src="line-015.png" data-start="45.644" data-duration="5.967" data-track-index="16" />
+      <img id="fg_6" class="clip fg-still" src="line-015.png" data-start="45.644" data-duration="5.967" data-track-index="56" />
+      <div id="sub_6" class="clip sub-box" data-start="45.644" data-duration="5.967" data-track-index="106">        <p>Pero no todo eso es rumor. Debajo hay un silencio hondo, y ese pesa.</p>      </div>
+
+      <div id="hook-card" class="clip hook-container" data-start="0" data-duration="51.611" data-track-index="200">
+        <div class="channel-tag">PASADO OSCURO</div>
+        <div class="hook-title">LA VAMPIRESA DE CSEJTE</div>
+        <div class="hook-sub">¿Leyenda o realidad documental?</div>
+      </div>
+    
+
+      <div id="pointer-card" class="clip pointer-container" data-start="45.611" data-duration="6.000" data-track-index="250">
+        <div class="pointer-badge">🎬 HISTORIA COMPLETA EN EL CANAL</div>
+        <div class="pointer-sub">Toca abajo en el video relacionado ↓</div>
+      </div>
+    
+      <audio id="a-roll-audio" src="mix.wav" data-start="0" data-duration="51.61" data-track-index="300" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#bg_0", {opacity:0}, {opacity:0.35, duration:0.600, ease:"none"}, 0.000);
+      tl.fromTo("#fg_0", {opacity:0, scale:1.02}, {opacity:1, scale:1.08, duration:8.494, ease:"none"}, 0.000);
+      tl.fromTo("#sub_0", {opacity:0, y:15}, {opacity:1, y:0, duration:0.3, ease:"power2.out"}, 0.000);
+      tl.to("#bg_0", {opacity:0, duration:0.500, ease:"none"}, 7.994);
+      tl.to("#fg_0", {opacity:0, duration:0.500, ease:"none"}, 7.994);
+      tl.to("#sub_0", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 7.744);
+      tl.fromTo("#bg_1", {opacity:0}, {opacity:0.35, duration:0.500, ease:"none"}, 7.994);
+      tl.fromTo("#fg_1", {opacity:0, scale:1.02}, {opacity:1, scale:1.08, duration:7.523, ease:"none"}, 7.994);
+      tl.fromTo("#sub_1", {opacity:0, y:15}, {opacity:1, y:0, duration:0.3, ease:"power2.out"}, 7.994);
+      tl.to("#bg_1", {opacity:0, duration:0.500, ease:"none"}, 15.017);
+      tl.to("#fg_1", {opacity:0, duration:0.500, ease:"none"}, 15.017);
+      tl.to("#sub_1", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 14.767);
+      tl.fromTo("#bg_2", {opacity:0}, {opacity:0.35, duration:0.500, ease:"none"}, 15.017);
+      tl.fromTo("#fg_2", {opacity:0, scale:1.02}, {opacity:1, scale:1.08, duration:7.555, ease:"none"}, 15.017);
+      tl.fromTo("#sub_2", {opacity:0, y:15}, {opacity:1, y:0, duration:0.3, ease:"power2.out"}, 15.017);
+      tl.to("#bg_2", {opacity:0, duration:0.500, ease:"none"}, 22.072);
+      tl.to("#fg_2", {opacity:0, duration:0.500, ease:"none"}, 22.072);
+      tl.to("#sub_2", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 21.822);
+      tl.fromTo("#bg_3", {opacity:0}, {opacity:0.35, duration:0.500, ease:"none"}, 22.072);
+      tl.fromTo("#fg_3", {opacity:0, scale:1.02}, {opacity:1, scale:1.08, duration:10.124, ease:"none"}, 22.072);
+      tl.fromTo("#sub_3", {opacity:0, y:15}, {opacity:1, y:0, duration:0.3, ease:"power2.out"}, 22.072);
+      tl.to("#bg_3", {opacity:0, duration:0.500, ease:"none"}, 31.696);
+      tl.to("#fg_3", {opacity:0, duration:0.500, ease:"none"}, 31.696);
+      tl.to("#sub_3", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 31.446);
+      tl.fromTo("#bg_4", {opacity:0}, {opacity:0.35, duration:0.500, ease:"none"}, 31.696);
+      tl.fromTo("#fg_4", {opacity:0, scale:1.02}, {opacity:1, scale:1.08, duration:7.630, ease:"none"}, 31.696);
+      tl.fromTo("#sub_4", {opacity:0, y:15}, {opacity:1, y:0, duration:0.3, ease:"power2.out"}, 31.696);
+      tl.to("#bg_4", {opacity:0, duration:0.500, ease:"none"}, 38.826);
+      tl.to("#fg_4", {opacity:0, duration:0.500, ease:"none"}, 38.826);
+      tl.to("#sub_4", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 38.576);
+      tl.fromTo("#bg_5", {opacity:0}, {opacity:0.35, duration:0.500, ease:"none"}, 38.826);
+      tl.fromTo("#fg_5", {opacity:0, scale:1.02}, {opacity:1, scale:1.08, duration:7.318, ease:"none"}, 38.826);
+      tl.fromTo("#sub_5", {opacity:0, y:15}, {opacity:1, y:0, duration:0.3, ease:"power2.out"}, 38.826);
+      tl.to("#bg_5", {opacity:0, duration:0.500, ease:"none"}, 45.644);
+      tl.to("#fg_5", {opacity:0, duration:0.500, ease:"none"}, 45.644);
+      tl.to("#sub_5", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 45.394);
+      tl.fromTo("#bg_6", {opacity:0}, {opacity:0.35, duration:0.500, ease:"none"}, 45.644);
+      tl.fromTo("#fg_6", {opacity:0, scale:1.02}, {opacity:1, scale:1.08, duration:5.967, ease:"none"}, 45.644);
+      tl.fromTo("#sub_6", {opacity:0, y:15}, {opacity:1, y:0, duration:0.3, ease:"power2.out"}, 45.644);
+      tl.to("#sub_6", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 51.361);
+      tl.fromTo("#pointer-card", {opacity:0, y:30}, {opacity:1, y:0, duration:0.6, ease:"back.out(1.5)"}, 45.611);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

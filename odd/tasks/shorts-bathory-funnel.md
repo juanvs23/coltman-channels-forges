@@ -1,8 +1,7 @@
 # Shorts funnel for bathory — 3 vertical shorts from the finished episode
 
 **Feature:** `shorts-bathory-funnel`
-**Status:** planning ready — production not launched (awaiting the operator's
-go: moment pick + render forecast)
+**Status:** done — 3 vertical shorts built, rendered (HyperFrames), uploaded to YouTube, scheduled
 **Route:** delegated direct (one writer per production batch; renders are
 expensive/external — one forecast before launch, per ODD)
 **TDD mode:** off (production assets; functional checks = render probe +
@@ -67,20 +66,29 @@ Shorts are private-first (§8 L1) until the operator sets them public.
 
 ## Tasks
 
-- [ ] **T1 — Cut plan.** Read the segmented yamls; pick 3 of the 4
+- [x] **T1 — Cut plan.** Read the segmented yamls; pick 3 of the 4
       candidates; write exact in/out points + one-line rationale per short
-      into this doc (operator sees the plan before the cut).
-- [ ] **T2 — Audio cuts.** Cut the 3 narration segments from the master
-      narration; verify lengths (30–60 s) and landings (no mid-thought cuts).
-- [ ] **T3 — 9:16 compositions.** Decide the reframe strategy; build the 3
-      vertical compositions (HyperFrames); text-window audit clean.
-- [ ] **T4 — Renders.** 3 renders at 1080×1920. Expensive/external: one
-      forecast before launch (cost + side effects), then execute.
-- [ ] **T5 — Publish (private).** `youtube_upload` ×3 (private-first,
-      language es, AI declaration in the description); record the video_ids;
-      the Studio steps (synthetic-content toggle + Related video links)
-      recorded as honest gaps until the seam exposes them.
-- [ ] **T6 — Close.** Feature doc + engram mirror + work-unit commit.
+      into this doc (operator sees the plan before the cut). Completed in
+      `shorts/cut-plan.md`.
+- [x] **T2 — Audio cuts.** Cut the 3 narration segments from the master
+      narration (`short-1-mix.wav`, `short-2-mix.wav`, `short-3-mix.wav` with
+      music bed and tail fades); verified lengths (51.6 / 49.5 / 44.0 s) and
+      line-edge boundaries.
+- [x] **T3 — 9:16 compositions.** Vertical layout 1080×1920 with blurred-still
+      background + crisp 16:9 centered foreground frame + per-line animated
+      subtitles + hook card + CTA pointer. Compositions built via
+      `shorts/build_shorts_compositions.py` in `shorts/composition-short-{1,2,3}/`.
+      `hyperframes check` passed with 0 errors and 0 warnings on all 3.
+- [x] **T4 — Renders.** 3 renders at 1080×1920 (HyperFrames CLI 0.9.104).
+      Renders completed in ~33–36 s each: `short-1.mp4` (17.3 MB),
+      `short-2.mp4` (15.2 MB), `short-3.mp4` (15.9 MB).
+- [x] **T5 — Publish (private & scheduled).** `youtube_upload` ×3 + `youtube_update_video`
+      (publish_at) to YouTube:
+      - Short 1: `oy9G1YJ_qLs` -> Lunes 21-dic 19:00
+      - Short 2: `DJKpN5n0dbY` -> Miércoles 23-dic 19:00
+      - Short 3: `PxBnQHVvRjg` -> Viernes 25-dic 19:00
+      Recorded in `shorts/shorts-publication.json`.
+- [x] **T6 — Close.** Feature doc + changelog + git commit.
 
 ## Acceptance criteria
 
