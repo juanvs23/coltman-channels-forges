@@ -1,0 +1,908 @@
+episode: pasado-oscuro/production-peste-negra-acto3
+lines:
+- scene: escalation
+  text: En el verano de mil trescientos cuarenta y ocho, la muerte cruzó las aguas
+    del canal de la Mancha.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Barco mercante cruzando las aguas picadas del canal de la Mancha bajo un
+      cielo gris
+    banner:
+      title: La peste en Inglaterra
+      date: '1348'
+      key_point: El puerto de Melcombe y la caída de Londres
+    ticker:
+    - date: '1348'
+      text: La plaga cruza el canal de la Mancha
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: Un barco procedente de Gascuña atracó en el puerto de Melcombe, en la costa
+    de Dorset.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Puerto pesquero inglés de Melcombe con chalupas de madera y cabañas de techos
+      de paja
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: Un marinero desembarcó con fiebre en el pecho, y antes de una semana el pueblo
+    entero estaba infectado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Camino de tierra entre campiñas inglesas donde un jinete tose sobre la crin
+      del caballo
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: Desde los muelles del sur, el avance hacia el interior de Inglaterra fue fulminante
+    e imparable.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Torre de Londres recortada contra un cielo oscuro sobre el río Támesis en
+      marea baja
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: En otoño la plaga penetró en Londres, una ciudad populosa con calles angostas
+    y barro acumulado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Calles empedradas de Londres medieval cubiertas de barro con carretas fúnebres
+      pasando
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: Excavaron inmensas fosas en Smithfield y en Spitalfields, donde enterraban
+    hasta doscientos cuerpos al día.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Fosa común gigante excavada en los campos de Smithfield con hileras de cuerpos
+      amortajados
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: El parlamento inglés suspendió sus sesiones de urgencia, y los tribunales
+    reales cerraron sus salas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Salón gótico de Westminster desierto con bancos de madera vacíos y vidrieras
+      apagadas
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: El rey Eduardo Tercero huyó de la capital con su corte, pero la peste alcanzó
+    incluso a su propia hija Juana.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Cortejo real de Eduardo III galopando apresuradamente por un bosque inglés
+      bajo la lluvia
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: La princesa murió en Burdeos de camino a su boda con el heredero de Castilla,
+    sin llegar a su destino.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Capilla ardiente en Burdeos con el ataúd de plomo de la princesa Juana de
+      Inglaterra
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: 'En París, la situación fue todavía más dramática: las crónicas estiman ochocientos
+    muertos diarios en el momento cumbre.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Puente de Notre Dame en París abarrotado de casas de madera y humo negro
+      de hogueras
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: El hospital del Hôtel-Dieu vio morir a todas sus religiosas enfermeras, reemplazadas
+    una y otra vez por voluntarias.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Sala abovedada del Hôtel-Dieu con camas corridas de madera y sábanas blancas
+      ensangrentadas
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: Con medio continente sepultado en el luto, la razón medieval comenzó a quebrarse
+    bajo el peso del espanto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Catedral gótica con las puertas cerradas y una muchedumbre arrodillada en
+      el atrio
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: Si la medicina no ofrecía respuestas y los rezos no detenían la mortandad,
+    la mente buscaba explicaciones desesperadas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Manuscrito iluminado con representaciones de la Danza de la Muerte y esqueletos
+      danzantes
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: 'Fue entonces cuando surgió por los caminos de Europa central un fenómeno
+    sombrío: la hermandad de los flagelantes.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Procesión de hombres con sayales de lino crudo y cruces rojas marchando
+      por un camino alemán
+    banner:
+      title: Los flagelantes
+      date: '1349'
+      key_point: La penitencia de sangre y la histeria colectiva
+  claims:
+  - c-rutas-1348
+- scene: escalation
+  text: Grupos de cientos de hombres, vestidos con sayales blancos, marchaban de ciudad
+    en ciudad cantando salmos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Cortejo de flagelantes entrando en una ciudad amurallada cantando con antorchas
+      encendidas
+  claims:
+  - c-creencias
+- scene: escalation
+  text: En las plazas públicas formaban círculos solemnes, se desnudaban el torso
+    y se azotaban con látigos de cuero y clavos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Plaza mayor de una villa alemana donde hombres semidesnudos se azotan con
+      disciplinas de hierro
+  claims:
+  - c-creencias
+- scene: escalation
+  text: Creían que su propia sangre derramada apaciguaría a Dios, tras una penitencia
+    rigurosa de treinta y tres días.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Detalle de espaldas ensangrentadas y látigos de cuero con nudos de metal
+      en el suelo
+  claims:
+  - c-creencias
+- scene: escalation
+  text: Al principio, las multitudes los recibían con veneración, besando sus hábitos
+    y recogiendo su sangre como reliquia.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Multitud de vecinos arrodillados tocando con fervor las ropas ensangrentadas
+      de los flagelantes
+  claims:
+  - c-creencias
+- scene: escalation
+  text: Pronto el fervor religioso degeneró, con rapidez, en una furia ciega contra
+    quienes no compartían su credo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.32
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Rostros fanáticos y antorchas encendidas iluminando una noche de disturbios
+      urbanos
+  claims:
+  - c-creencias
+- scene: escalation
+  text: Se extendió el rumor siniestro de que la peste no era un castigo natural,
+    sino una conspiración de veneno en los pozos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Pozo público de piedra en una plaza con una multitud enfurecida señalando
+      el brocal
+  claims:
+  - c-creencias
+- scene: escalation
+  text: Acusaron a las comunidades judías, falsamente, de verter sustancias tóxicas
+    en los manantiales de agua potable.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Guardias urbanos deteniendo a vecinos indefensos en una judería medieval
+    banner:
+      title: La búsqueda de culpables
+      date: '1349'
+      key_point: Los pogromos del Rin y las bulas de Clemente VI
+  claims:
+  - c-creencias
+- scene: escalation
+  text: Fue una de las mayores oleadas de violencia colectiva de la Edad Media, alimentada
+    por el miedo irracional a la muerte.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Grabado medieval de la quema de una judería en una ciudad del valle del
+      Rin
+  claims:
+  - c-creencias
+- scene: escalation
+  text: En Basilea, en Fráncfort y en Maguncia, turbas enfurecidas quemaron barrios
+    enteros sin escuchar ruegos ni razones.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.38
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Humo denso y llamas consumiendo casas de madera en los barrios medievales
+      de Maguncia
+  claims:
+  - c-creencias
+- scene: escalation
+  text: En febrero de mil trescientos cuarenta y nueve, en Estrasburgo, condujeron
+    a cerca de dos mil personas a una inmensa pira.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: La pira comunal de Estrasburgo ardiendo en las afueras de la muralla de
+      la ciudad
+  claims:
+  - c-creencias
+- scene: escalation
+  text: El papa Clemente Sexto promulgó dos bulas solemnes, defendiendo la inocencia
+    de los acusados con argumentos lógicos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.22
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: El papa Clemente VI sentado en su trono pontificio sellando una bula con
+      plomo
+  claims:
+  - c-creencias
+- scene: escalation
+  text: Recordó que la plaga golpeaba por igual a cristianos y judíos, y que en tierras
+    sin pozos morían igual.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Un pergamino papal abierto sobre un escritorio con el sello de Pedro y Pablo
+      colgando
+  claims:
+  - c-creencias
+- scene: escalation
+  text: 'Pero las bulas del pontífice apenas llegaron a tiempo: el pánico popular
+    pesaba mucho más que la palabra del vicario de Roma.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Mensajero papal a caballo cruzando un vado con la alforja de correos cerrada
+  claims:
+  - c-creencias
+- scene: escalation
+  text: En las regiones del Rin, la histeria consumió vidas inocentes mientras la
+    peste continuaba avanzando ajena a los odios humanos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso y la verdad
+  visual:
+    shot: Paisaje invernal del Rin con aldeas carbonizadas y nieve cubriendo los escombros
+  claims:
+  - c-creencias
+- scene: reveal
+  text: El verdadero causante de la catástrofe permanecía oculto a los ojos de todos,
+    en una escala microscópica inaccesible.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Primer plano macroscópico de una gota de sangre sobre una superficie de
+      madera vieja
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: Ni los médicos de la Sorbona, ni los flagelantes, ni los notarios llegaron
+    a sospechar jamás la verdad del fenómeno.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Médicos en la universidad de París examinando frascos de orina y cartas
+      astrales
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: No había veneno en los cubos, ni conspiraciones nocturnas, ni planetas colisionando
+    en el cielo invisible.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.12
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Cielo nocturno medieval con estrellas y constelaciones dibujadas con trazos
+      de tinta
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: 'Había un organismo vivo, una bacteria diminuta que la ciencia bautizaría
+    cinco siglos más tarde: Yersinia pestis.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Representación científica estilizada de la bacteria Yersinia pestis bajo
+      fondo oscuro
+    banner:
+      title: El enemigo invisible
+      date: Yersinia pestis
+      key_point: La bacteria, la rata negra y la pulga
+    ticker:
+    - date: ciencia
+      text: La verdadera causa permaneció oculta cinco siglos
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: Ese microorganismo habitaba en la sangre de las ratas negras, que anidaban
+    en graneros y en navíos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Rata negra medieval de cola larga escabulléndose entre fardos de grano en
+      una bodega
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: Las pulgas de las ratas se alimentaban de su sangre, multiplicando la bacteria
+    hasta bloquear por completo su tubo digestivo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Primer plano de una pulga Xenopsylla cheopis posada sobre el pelo de un
+      roedor
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: Cuando la rata moría por la infección, la pulga hambrienta saltaba al primer
+    ser vivo de sangre caliente a su alcance.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.26
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Rata muerta en el suelo de un almacén y pulgas saltando hacia la paja circundante
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: En los puertos medievales repletos de lana, grano y basura acumulada, el hombre
+    y la rata compartían el mismo espacio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Muelle de carga de lana y grano con marineros descansando junto a sacos
+      apilados
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: Al picar a un ser humano, la pulga regurgitaba millones de bacterias directamente
+    bajo la piel de la víctima.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Brazo humano descansando sobre una mesa de madera con una picadura roja
+      visible
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: El sistema linfático reaccionaba con violencia, inflamando los ganglios de
+    las ingles y del cuello en bubones dolorosos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Ganglio linfático inflamado formando un bubón oscuro en el cuello de un
+      paciente
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: En su forma pulmonar, la más mortífera de todas, la bacteria se transmitía
+    por el aire a través de una tos sanguinolenta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.34
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Médico medieval retrocediendo con horror ante un enfermo que tose sobre
+      una sábana
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: Un enfermo pulmonar podía contagiar a una habitación entera en cuestión de
+    minutos, sin necesidad de contacto físico alguno.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.32
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Habitación cerrada con chimenea donde varios miembros de una familia yacen
+      postrados
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: 'Los puertos cerrados no sirvieron de nada: las ratas trepaban por los cabos
+    de amarre en la noche.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Cabos de amarre de cáñamo atados a un noray de piedra con una rata trepando
+      en la noche
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: Los médicos empapados en vinagre caían igual, sin remedio, que los mendigos
+    a los que intentaban socorrer.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Médico con manto largo y capucha arrodillado junto a un moribundo en una
+      callejuela
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: Para el mundo medieval de mil trescientos cuarenta y ocho, la muerte era una
+    sombra todopoderosa y sin rostro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Silueta imponente de la Muerte a caballo con su guadaña sobre una colina
+      de Europa
+  claims:
+  - c-mecanismo-abierto
+- scene: reveal
+  text: Un juicio implacable dictado por fuerzas misteriosas, ante el cual solo quedaba
+    la resignación o la fuga desesperada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: suspense-dark
+    mood: el colapso y la verdad
+  visual:
+    shot: Crucero de caminos con un mojón de piedra y senderos desiertos en todas
+      direcciones
+  claims:
+  - c-mecanismo-abierto
+- scene: turn
+  text: Hacia finales de mil trescientos cuarenta y nueve, la ola alcanzó las tierras
+    heladas de Escandinavia y el mar Báltico.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: somber
+    mood: el colapso y la verdad
+  visual:
+    shot: Costa rocosa de Noruega con fiordos helados y un cielo invernal de tonos
+      cobrizos
+  claims:
+  - c-mecanismo-abierto
+- scene: turn
+  text: Un barco fantasma, con toda su tripulación muerta, encalló en las costas rocosas
+    del reino de Noruega.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: somber
+    mood: el colapso y la verdad
+  visual:
+    shot: Galera solitaria varada en los arrecifes noruegos con las velas desgarradas
+      por el viento
+    banner:
+      title: El barco fantasma de Noruega
+      date: '1349'
+      key_point: La peste alcanza el Báltico y Escandinavia
+  claims:
+  - c-mecanismo-abierto
+- scene: turn
+  text: Los pescadores locales subieron a bordo para saquear la carga, y llevaron
+    la peste hasta las aldeas de los fiordos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+  music:
+    type: somber
+    mood: el colapso y la verdad
+  visual:
+    shot: Pescadores noruegos empujando un bote de remos hacia la nave encallada en
+      el fiordo
+  claims:
+  - c-mecanismo-abierto
+- scene: turn
+  text: En las lejanas islas de Islandia y Groenlandia, el eco de la tragedia interrumpió
+    el contacto humano.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: somber
+    mood: el colapso y la verdad
+  visual:
+    shot: Aldea ártica en Islandia con cabañas de turba sepultadas bajo la nieve en
+      silencio
+  claims:
+  - c-mecanismo-abierto
+- scene: turn
+  text: Hacia mil trescientos cincuenta y uno, la marea de muerte comenzó a remitir
+    lentamente en las fronteras de Moscú.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: somber
+    mood: el colapso y la verdad
+  visual:
+    shot: Las murallas del Kremlin de madera de Moscú bajo una ventisca de nieve en
+      el horizonte
+  claims:
+  - c-mecanismo-abierto
+- scene: turn
+  text: La primera gran oleada se detenía, no por la acción del hombre, sino porque
+    se agotaban los cuerpos a los que infectar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.18
+  music:
+    type: somber
+    mood: el colapso y la verdad
+  visual:
+    shot: Bosque de coníferas cubierto de nieve con chimeneas apagadas en las cabañas
+      lejanas
+  claims:
+  - c-mecanismo-abierto
+- scene: turn
+  text: El fuego se apagaba tras consumir el bosque entero, dejando tras de sí un
+    paisaje irreconocible de cenizas y silencio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.2
+  music:
+    type: somber
+    mood: el colapso y la verdad
+  visual:
+    shot: Paisaje crepuscular de Europa central con campos vacíos y una cruz de piedra
+      en el centro
+  claims:
+  - c-mecanismo-abierto
+- scene: turn
+  text: Europa había sobrevivido a la tormenta, pero el continente que despertó en
+    mil trescientos cincuenta y dos era otro mundo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 2000
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: somber
+    mood: el colapso y la verdad
+  visual:
+    shot: Amanecer dorado sobre las llanuras europeas con los primeros brotes de la
+      primavera
+  claims:
+  - c-mecanismo-abierto

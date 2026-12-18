@@ -1,0 +1,1584 @@
+- n: 1
+  act: prologue
+  scene: hook
+  text: Mesina recibe tres galeras de Génova, en mil trescientos cuarenta y siete.
+    La mitad de la tripulación viene muerta o agonizando.
+  claims:
+  - c-mesina-1347
+- n: 2
+  act: prologue
+  scene: hook
+  text: ¿Cómo derriba un barco sin soldados a un mundo entero?
+  claims: []
+- n: 3
+  act: prologue
+  scene: hook
+  text: Para entenderlo, sigue ese barco. No trae soldados ni cañones. Trae hombres
+    enfermos y un puerto abierto.
+  claims: []
+- n: 4
+  act: prologue
+  scene: hook
+  text: 'La razón es simple: ese barco llega a otro puerto antes de que el primero
+    entienda el peligro.'
+  claims: []
+- n: 5
+  act: prologue
+  scene: escalation
+  text: Y entonces, la enfermedad sigue el mismo camino. Sale de Mesina y entra en
+    otros puertos del mar Mediterráneo.
+  claims:
+  - c-rutas
+- n: 6
+  act: prologue
+  scene: escalation
+  text: En varios puertos, cierran las puertas a los barcos nuevos. Nadie quiere recibir
+    hombres enfermos ni mercancía de un barco enfermo.
+  claims:
+  - c-puertos-cierran
+- n: 7
+  act: prologue
+  scene: escalation
+  text: En algunas casas, ya no queda nadie para abrir. Las mesas quedan puestas y
+    nadie vuelve a sentarse.
+  claims:
+  - c-puertos-cierran
+- n: 8
+  act: prologue
+  scene: escalation
+  text: Los mercados se quedan sin compradores, los talleres se quedan sin manos.
+    El hambre llega después.
+  claims:
+  - c-cronicas
+- n: 9
+  act: prologue
+  scene: escalation
+  text: La enfermedad no se queda en el mar. Sigue los carros y los caminos. Pueblo
+    tras pueblo, la noticia llega tarde.
+  claims:
+  - c-rutas
+- n: 10
+  act: prologue
+  scene: escalation
+  text: Muchas familias intentan huir de las ciudades enfermas, dejan casas y trabajo.
+    Caminan sin saber a dónde ir.
+  claims:
+  - c-rutas
+- n: 11
+  act: prologue
+  scene: escalation
+  text: Detrás de cada puerta cerrada, quedan familias enteras sin ayuda. Nadie entra.
+    Nadie sale. Esa gente importaba.
+  claims: []
+- n: 12
+  act: prologue
+  scene: escalation
+  text: 'Los señores cierran sus muros altos: guardan piedras y almacenes. No guardan
+    a nadie de lo ya entrado.'
+  claims: []
+- n: 13
+  act: prologue
+  scene: escalation
+  text: Los guardias miran el horizonte, con las manos vacías. Esperan banderas y
+    soldados. Ese enemigo no trae nada.
+  claims: []
+- n: 14
+  act: prologue
+  scene: escalation
+  text: 'Las crónicas guardan el camino de la enfermedad: puertos, años y casas vacías.
+    No guardan una explicación completa.'
+  claims:
+  - c-cronicas
+- n: 15
+  act: prologue
+  scene: escalation
+  text: Hablan de fiebre alta, y de muerte rápida. Hablan de callejas vacías y de
+    trabajo detenido.
+  claims:
+  - c-cronicas
+- n: 16
+  act: prologue
+  scene: escalation
+  text: Faltan manos para cuidar enfermos, faltan manos para enterrar muertos. Faltan
+    voces para rezar junto a las camas.
+  claims:
+  - c-cronicas
+- n: 17
+  act: prologue
+  scene: escalation
+  text: Pasan los años, y la enfermedad vuelve. Vuelve a puertos que ya habían abierto.
+    Vuelve a ciudades que creían haber terminado.
+  claims:
+  - c-olas
+- n: 18
+  act: prologue
+  scene: escalation
+  text: 'Ningún rey gana esa guerra con un ejército: el enemigo no espera en un campo.
+    Avanza con la gente que viaja.'
+  claims: []
+- n: 19
+  act: prologue
+  scene: escalation
+  text: Un barco rápido cruza el mar en semanas, un mensajero a pie tarda mucho más
+    en tierra.
+  claims:
+  - c-rutas
+- n: 20
+  act: prologue
+  scene: escalation
+  text: Por eso, muchos puertos cierran tarde. Cierran cuando el barco ya descargó
+    y los hombres ya entraron.
+  claims:
+  - c-puertos-cierran
+- n: 21
+  act: prologue
+  scene: escalation
+  text: Y ahora, escucha otra vez el puerto de Mesina. Tres galeras entran despacio.
+    La mitad de la tripulación viene muerta o agonizando.
+  claims:
+  - c-mesina-1347
+- n: 22
+  act: prologue
+  scene: escalation
+  text: Para entender qué mataba, sigue ese camino desde Mesina. El camino ya muestra
+    dónde golpeó primero.
+  claims: []
+- n: 23
+  act: prologue
+  scene: escalation
+  text: ¿Qué mataba de verdad a esa gente, y por qué avanzaba más rápido que cualquier
+    ejército?
+  claims: []
+- n: 24
+  act: act 1 (context)
+  scene: context
+  text: Para entender el golpe de mil trescientos cuarenta y siete, primero hay que
+    mirar el mar.
+  claims:
+  - c-red-comercio
+- n: 25
+  act: act 1 (context)
+  scene: context
+  text: 'En aquel siglo, el Mediterráneo no era una frontera: era una autopista de
+    madera y lona.'
+  claims:
+  - c-red-comercio
+- n: 26
+  act: act 1 (context)
+  scene: context
+  text: 'Dos ciudades dominaban cada ruta y cada puerto: Génova y Venecia.'
+  claims:
+  - c-red-comercio
+- n: 27
+  act: act 1 (context)
+  scene: context
+  text: Sus barcos navegaban sin descanso, cruzando aguas conocidas para buscar grano,
+    especias y seda fina.
+  claims:
+  - c-red-comercio
+- n: 28
+  act: act 1 (context)
+  scene: context
+  text: Génova había empujado sus almacenes muy lejos, más allá del estrecho del Bósforo.
+  claims:
+  - c-red-comercio
+- n: 29
+  act: act 1 (context)
+  scene: context
+  text: En la península de Crimea, junto al mar Negro, levantaron una plaza fuerte
+    de piedra llamada Caffa.
+  claims:
+  - c-red-comercio
+- n: 30
+  act: act 1 (context)
+  scene: context
+  text: Caffa era un nudo comercial decisivo, donde terminaban las caravanas que venían
+    del oriente lejano.
+  claims:
+  - c-red-comercio
+- n: 31
+  act: act 1 (context)
+  scene: context
+  text: 'Allí se tocaban dos mundos distintos: los mercaderes italianos y los jinetes
+    del Imperio mongol.'
+  claims:
+  - c-red-comercio
+- n: 32
+  act: act 1 (context)
+  scene: context
+  text: Durante décadas, las dos partes negociaron y acumularon plata sin mirar demasiado
+    a quién pertenecía la tierra.
+  claims:
+  - c-red-comercio
+- n: 33
+  act: act 1 (context)
+  scene: context
+  text: Pero la paz entre mercaderes y tártaros era frágil, y en cualquier momento
+    un desacuerdo encendía la chispa.
+  claims:
+  - c-red-comercio
+- n: 34
+  act: act 1 (context)
+  scene: context
+  text: En mil trescientos cuarenta y seis, las tensiones estallaron, y el ejército
+    mongol puso sitio a Caffa.
+  claims:
+  - c-red-comercio
+- n: 35
+  act: act 1 (context)
+  scene: context
+  text: Los jinetes rodearon los muros cristianos, cortando los suministros y esperando
+    una rendición rápida.
+  claims:
+  - c-red-comercio
+- n: 36
+  act: act 1 (context)
+  scene: context
+  text: Pero dentro del campamento de los sitiadores, apareció de pronto un enemigo
+    invisible que nadie esperaba.
+  claims:
+  - c-red-comercio
+- n: 37
+  act: act 1 (context)
+  scene: context
+  text: Entre las tiendas de campaña, los soldados empezaron a caer con fiebres altísimas
+    y manchas oscuras.
+  claims:
+  - c-red-comercio
+- n: 38
+  act: act 1 (context)
+  scene: context
+  text: Morían por miles cada semana, y los comandantes tártaros comprendieron que
+    el asedio estaba perdido.
+  claims:
+  - c-red-comercio
+- n: 39
+  act: act 1 (context)
+  scene: context
+  text: Fue entonces cuando el cronista Gabriel de Mussis recogió, en sus escritos,
+    un hecho que pasó a la leyenda.
+  claims:
+  - c-mesina-oct1347
+- n: 40
+  act: act 1 (context)
+  scene: context
+  text: Antes de levantar el cerco, los atacantes colocaron los cadáveres de sus propios
+    hombres en las catapultas.
+  claims:
+  - c-mesina-oct1347
+- n: 41
+  act: act 1 (context)
+  scene: context
+  text: Lanzaron los cuerpos por encima de las murallas, para que el hedor pudriera
+    el aire de la ciudad.
+  claims:
+  - c-mesina-oct1347
+- n: 42
+  act: act 1 (context)
+  scene: context
+  text: Los defensores arrojaron los restos al mar, pero el aire de Caffa ya estaba
+    cargado de muerte.
+  claims:
+  - c-mesina-oct1347
+- n: 43
+  act: act 1 (context)
+  scene: context
+  text: Hoy la ciencia duda si aquello propagó el mal, pero los genoveses supieron
+    que debían escapar deprisa.
+  claims:
+  - c-mesina-oct1347
+- n: 44
+  act: act 1 (context)
+  scene: context
+  text: Los marineros cargaron sus bodegas apresuradamente, soltaron las amarras y
+    salieron a mar abierto.
+  claims:
+  - c-mesina-oct1347
+- n: 45
+  act: act 1 (context)
+  scene: context
+  text: Doce galeras enfilaron el viaje de regreso, buscando el camino seguro hacia
+    los puertos de Italia.
+  claims:
+  - c-mesina-oct1347
+- n: 46
+  act: act 1 (context)
+  scene: context
+  text: Navegaban rumbo a occidente, pero en el vientre de los barcos viajaba algo
+    más que grano y telas.
+  claims:
+  - c-mesina-oct1347
+- n: 47
+  act: act 1 (context)
+  scene: context
+  text: En la madera oscura de las bodegas, el contagio ya estaba vivo, pasando de
+    hombre a hombre en silencio.
+  claims:
+  - c-mesina-oct1347
+- n: 48
+  act: act 1 (context)
+  scene: context
+  text: Primero cayó Constantinopla, la gran capital del imperio bizantino donde aquellas
+    naves hicieron escala.
+  claims:
+  - c-mesina-oct1347
+- n: 49
+  act: act 1 (context)
+  scene: context
+  text: En las tabernas del puerto y en los muelles de descarga, la fiebre se encendió
+    como yesca seca.
+  claims:
+  - c-mesina-oct1347
+- n: 50
+  act: act 1 (context)
+  scene: context
+  text: El hijo del propio emperador murió a los pocos días, demostrando que las coronas
+    de oro no servían de nada.
+  claims:
+  - c-mesina-oct1347
+- n: 51
+  act: act 1 (context)
+  scene: context
+  text: Las galeras genovesas continuaron su travesía, ajenas al rastro de destrucción
+    que iban sembrando detrás.
+  claims:
+  - c-mesina-oct1347
+- n: 52
+  act: act 1 (context)
+  scene: context
+  text: Cruzaron el mar Egeo bajo el sol de verano, mientras la tripulación menguaba
+    jornada tras jornada.
+  claims:
+  - c-mesina-oct1347
+- n: 53
+  act: act 1 (context)
+  scene: context
+  text: Cuando los marineros caían sin fuerzas, los que aún quedaban en pie arrojaban
+    sus cuerpos por la borda.
+  claims:
+  - c-mesina-oct1347
+- n: 54
+  act: act 1 (context)
+  scene: context
+  text: Los remos pesaban cada vez más, y el hedor en cubierta avisaba del desastre
+    a cualquier vigía.
+  claims:
+  - c-mesina-oct1347
+- n: 55
+  act: act 1 (context)
+  scene: context
+  text: En octubre de mil trescientos cuarenta y siete, las primeras naves avistaron
+    por fin la costa de Sicilia.
+  claims:
+  - c-mesina-oct1347
+- n: 56
+  act: act 1 (context)
+  scene: context
+  text: Entraron en el puerto de Mesina buscando refugio, agua fresca y un lugar donde
+    enterrar a sus muertos.
+  claims:
+  - c-mesina-oct1347
+- n: 57
+  act: act 1 (context)
+  scene: context
+  text: Los habitantes de la ciudad se acercaron a los muelles, atraídos por la llegada
+    de mercancías valiosas.
+  claims:
+  - c-mesina-oct1347
+- n: 58
+  act: act 1 (context)
+  scene: context
+  text: 'Lo que encontraron a bordo fue una pesadilla: hombres con dolores intolerables
+    y bubones negros en las axilas.'
+  claims:
+  - c-mesina-oct1347
+- n: 59
+  act: act 1 (context)
+  scene: escalation
+  text: Muchos expiraban mientras intentaban hablar, y otros deliraban con la piel
+    ardiendo por la fiebre.
+  claims:
+  - c-mesina-oct1347
+- n: 60
+  act: act 1 (context)
+  scene: escalation
+  text: El cronista Michele da Piazza lo dejó anotado con espanto, describiendo cómo
+    el aliento ajeno parecía transmitir la muerte.
+  claims:
+  - c-mesina-oct1347
+- n: 61
+  act: act 1 (context)
+  scene: escalation
+  text: Los magistrados de Mesina tardaron pocos días en comprender, con horror, que
+    la desgracia había desembarcado.
+  claims:
+  - c-mesina-oct1347
+- n: 62
+  act: act 1 (context)
+  scene: escalation
+  text: Ordenaron expulsar inmediatamente las galeras del puerto, bajo pena de quemarlas
+    con fuego si no partían.
+  claims:
+  - c-mesina-oct1347
+- n: 63
+  act: act 1 (context)
+  scene: escalation
+  text: 'Pero la orden llegó demasiado tarde: los marineros ya habían caminado por
+    las tabernas y las plazas.'
+  claims:
+  - c-mesina-oct1347
+- n: 64
+  act: act 1 (context)
+  scene: escalation
+  text: El veneno invisible ya estaba dentro de las casas de Mesina, y los primeros
+    vecinos empezaban a toser.
+  claims:
+  - c-medidas-puertos
+- n: 65
+  act: act 1 (context)
+  scene: escalation
+  text: El pánico quebró la ciudad en cuestión de horas, y quienes podían caminar
+    huyeron hacia los campos.
+  claims:
+  - c-medidas-puertos
+- n: 66
+  act: act 1 (context)
+  scene: escalation
+  text: Llevaron consigo sus ropas, sus miedos y, sin sospecharlo, la semilla de la
+    destrucción a cada aldea vecina.
+  claims:
+  - c-medidas-puertos
+- n: 67
+  act: act 1 (context)
+  scene: escalation
+  text: En Catania y en Palermo cerraron los portones de piedra, pero los refugiados
+    infectados ya rodeaban las murallas.
+  claims:
+  - c-medidas-puertos
+- n: 68
+  act: act 1 (context)
+  scene: escalation
+  text: 'Las galeras expulsadas de Mesina no se detuvieron allí: necesitaban un muelle
+    donde no las recibieran con ballestas.'
+  claims:
+  - c-medidas-puertos
+- n: 69
+  act: act 1 (context)
+  scene: escalation
+  text: Navegaron hacia el norte buscando Génova, tocando los puertos de Cerdeña y
+    la costa de Córcega en su huida.
+  claims:
+  - c-medidas-puertos
+- n: 70
+  act: act 1 (context)
+  scene: escalation
+  text: En cada escala que intentaron, dejaron tras de sí la misma estela de fosas
+    abiertas y calles vacías.
+  claims:
+  - c-medidas-puertos
+- n: 71
+  act: act 1 (context)
+  scene: escalation
+  text: A finales de año, los barcos llegaron ante las murallas de Génova, la ciudad
+    natal de aquellos marineros moribundos.
+  claims:
+  - c-medidas-puertos
+- n: 72
+  act: act 1 (context)
+  scene: escalation
+  text: Los genoveses, avisados por mensajeros terrestres, dispararon flechas incendiarias
+    para impedir que atracaran.
+  claims:
+  - c-medidas-puertos
+- n: 73
+  act: act 1 (context)
+  scene: escalation
+  text: Rechazadas con violencia, las naves viraron hacia el oeste, rumbo a Marsella
+    y las costas del reino de Francia.
+  claims:
+  - c-medidas-puertos
+- n: 74
+  act: act 1 (context)
+  scene: escalation
+  text: El candado medieval había saltado por los aires, y las puertas de Europa quedaban
+    abiertas de par en par.
+  claims:
+  - c-medidas-puertos
+- n: 75
+  act: act 2 (runway)
+  scene: context
+  text: A principios de mil trescientos cuarenta y ocho, la plaga saltó de los puertos
+    a la tierra firme.
+  claims:
+  - c-rutas-1348
+- n: 76
+  act: act 2 (runway)
+  scene: context
+  text: Marsella fue la primera en recibir el golpe en el reino de Francia, con una
+    furia desconocida.
+  claims:
+  - c-rutas-1348
+- n: 77
+  act: act 2 (runway)
+  scene: context
+  text: En pocas semanas, la ciudad portuaria perdió a más de la mitad de sus habitantes
+    entre lamentos.
+  claims:
+  - c-rutas-1348
+- n: 78
+  act: act 2 (runway)
+  scene: context
+  text: Desde allí, la muerte remontó el curso del río Ródano, entrando en Aviñón
+    con paso firme.
+  claims:
+  - c-rutas-1348
+- n: 79
+  act: act 2 (runway)
+  scene: context
+  text: 'Aviñón no era una villa cualquiera: era la sede del papado, repleta de cardenales
+    y riquezas.'
+  claims:
+  - c-rutas-1348
+- n: 80
+  act: act 2 (runway)
+  scene: context
+  text: El papa Clemente Sexto se encerró en sus aposentos, rodeado por grandes hogueras
+    encendidas día y noche.
+  claims:
+  - c-rutas-1348
+- n: 81
+  act: act 2 (runway)
+  scene: context
+  text: Sus médicos creían, firmemente, que el calor del fuego purificaba el aire
+    corrompido que traía la enfermedad.
+  claims:
+  - c-rutas-1348
+- n: 82
+  act: act 2 (runway)
+  scene: context
+  text: Mientras el pontífice sobrevivía entre llamas, en las calles de la ciudad
+    los muertos no cabían en las iglesias.
+  claims:
+  - c-rutas-1348
+- n: 83
+  act: act 2 (runway)
+  scene: context
+  text: Compraron un campo entero junto al río, y lo consagraron para arrojar cuerpos
+    en fosas comunes.
+  claims:
+  - c-rutas-1348
+- n: 84
+  act: act 2 (runway)
+  scene: context
+  text: El médico del papa, Guy de Chauliac, contrajo la peste, pero logró sobrevivir
+    para dejar constancia escrita.
+  claims:
+  - c-rutas-1348
+- n: 85
+  act: act 2 (runway)
+  scene: context
+  text: Anotó con amargura que los médicos no sabían qué hacer, y que sentían vergüenza
+    de su propia impotencia.
+  claims:
+  - c-rutas-1348
+- n: 86
+  act: act 2 (runway)
+  scene: context
+  text: 'Nadie conocía el origen del mal: unos culpaban a la alineación de Saturno
+    y Marte, otros a la cólera divina.'
+  claims:
+  - c-rutas-1348
+- n: 87
+  act: act 2 (runway)
+  scene: context
+  text: En las universidades más prestigiosas de Europa, los sabios debatían sobre
+    vapores pestilentes que salían de la tierra.
+  claims:
+  - c-rutas-1348
+- n: 88
+  act: act 2 (runway)
+  scene: context
+  text: La teoría médica dominante decía que el miasma entraba por los poros, y recomendaban
+    evitar los baños calientes.
+  claims:
+  - c-rutas-1348
+- n: 89
+  act: act 2 (runway)
+  scene: context
+  text: Aconsejaban oler flores secas, quemar hierbas aromáticas y taparse la boca
+    con telas empapadas en vinagre.
+  claims:
+  - c-rutas-1348
+- n: 90
+  act: act 2 (runway)
+  scene: context
+  text: 'Pero las hierbas y el vinagre no detenían nada: el contagio seguía cobrándose
+    cientos de vidas por jornada.'
+  claims:
+  - c-fe-medicina
+- n: 91
+  act: act 2 (runway)
+  scene: context
+  text: Al norte de Italia, las ricas ciudades de la Toscana vieron llegar el horror
+    a través de los caminos comerciales.
+  claims:
+  - c-fe-medicina
+- n: 92
+  act: act 2 (runway)
+  scene: context
+  text: Pisa, Siena y Lucca cayeron casi al mismo tiempo, con calles desiertas donde
+    solo resonaban las campanas de difuntos.
+  claims:
+  - c-fe-medicina
+- n: 93
+  act: act 2 (runway)
+  scene: context
+  text: En Florencia, la metrópoli más refinada y poblada del momento, la tragedia
+    golpeó con una fuerza aterradora.
+  claims:
+  - c-fe-medicina
+- n: 94
+  act: act 2 (runway)
+  scene: context
+  text: El escritor Giovanni Boccaccio fue testigo directo del desastre, y lo describió
+    en las primeras páginas del Decamerón.
+  claims:
+  - c-fe-medicina
+- n: 95
+  act: act 2 (runway)
+  scene: escalation
+  text: Escribió que las personas comían con sus parientes al mediodía, y cenaban
+    ya en el otro mundo con sus antepasados.
+  claims:
+  - c-fe-medicina
+- n: 96
+  act: act 2 (runway)
+  scene: escalation
+  text: Los lazos de la sangre se disolvieron, sepultados bajo el pánico general que
+    dominaba la ciudad.
+  claims:
+  - c-fe-medicina
+- n: 97
+  act: act 2 (runway)
+  scene: escalation
+  text: Los hermanos abandonaban a los hermanos, los tíos a los sobrinos, y muchas
+    madres se negaban a cuidar a sus hijos.
+  claims:
+  - c-fe-medicina
+- n: 98
+  act: act 2 (runway)
+  scene: escalation
+  text: Nadie quería entrar en una casa donde alguien tosía sangre, por temor a no
+    salir vivo de allí.
+  claims:
+  - c-fe-medicina
+- n: 99
+  act: act 2 (runway)
+  scene: escalation
+  text: Los enfermos morían solos en sus camas, sin consuelo espiritual ni una mano
+    que les alcanzara un jarro de agua.
+  claims:
+  - c-fe-medicina
+- n: 100
+  act: act 2 (runway)
+  scene: escalation
+  text: Los sacerdotes huían de sus parroquias, y los notarios se negaban a redactar
+    los testamentos de los moribundos.
+  claims:
+  - c-fe-medicina
+- n: 101
+  act: act 2 (runway)
+  scene: escalation
+  text: Quienes aceptaban retirar los cadáveres eran hombres desesperados, presos
+    sacados de las cárceles a cambio de dinero.
+  claims:
+  - c-fe-medicina
+- n: 102
+  act: act 2 (runway)
+  scene: escalation
+  text: Cargaban carretas por las noches, apilando los cuerpos como fardos de tela
+    para llevarlos fuera de los muros.
+  claims:
+  - c-fe-medicina
+- n: 103
+  act: act 2 (runway)
+  scene: escalation
+  text: En Venecia, el gobierno de la república comprendió que las murallas no servían
+    para frenar este enemigo.
+  claims:
+  - c-medidas-puertos
+- n: 104
+  act: act 2 (runway)
+  scene: escalation
+  text: El Gran Consejo nombró a tres magistrados extraordinarios, con plenos poderes
+    para contener el avance del mal.
+  claims:
+  - c-medidas-puertos
+- n: 105
+  act: act 2 (runway)
+  scene: escalation
+  text: 'Fue allí donde nació una de las instituciones más duraderas de la historia
+    sanitaria: la cuarentena.'
+  claims:
+  - c-medidas-puertos
+- n: 106
+  act: act 2 (runway)
+  scene: escalation
+  text: Todo barco que llegaba a la laguna debía fondear en islas aisladas, durante
+    cuarenta días completos antes de desembarcar.
+  claims:
+  - c-medidas-puertos
+- n: 107
+  act: act 2 (runway)
+  scene: escalation
+  text: Crearon el primer lazareto del mundo en la isla de Santa María de Nazaret,
+    para aislar a tripulaciones sospechosas.
+  claims:
+  - c-medidas-puertos
+- n: 108
+  act: act 2 (runway)
+  scene: escalation
+  text: 'Pero la cuarentena veneciana llegó tarde: la ciudad de los canales ya albergaba
+    la peste dentro de sus barrios.'
+  claims:
+  - c-medidas-puertos
+- n: 109
+  act: act 2 (runway)
+  scene: escalation
+  text: En el fango y en los puentes, la plaga se extendió con la misma rapidez que
+    en las ciudades del interior.
+  claims:
+  - c-medidas-puertos
+- n: 110
+  act: act 2 (runway)
+  scene: escalation
+  text: Otras villas intentaron medidas más brutales, buscando salvarse del destino
+    de sus vecinos más próximos.
+  claims:
+  - c-medidas-puertos
+- n: 111
+  act: act 2 (runway)
+  scene: escalation
+  text: En Pistoya prohibieron a los ciudadanos recibir a parientes, si venían de
+    Florencia o de Pisa.
+  claims:
+  - c-medidas-puertos
+- n: 112
+  act: act 2 (runway)
+  scene: escalation
+  text: Guardias armados vigilaban las puertas día y noche, expulsando a pedradas
+    a cualquier forastero que pidiera entrar.
+  claims:
+  - c-medidas-puertos
+- n: 113
+  act: act 2 (runway)
+  scene: escalation
+  text: En Milán, el señor Bernabò Visconti ordenó emparedar vivas a las familias
+    enteras donde se detectara un contagio.
+  claims:
+  - c-medidas-puertos
+- n: 114
+  act: act 2 (runway)
+  scene: escalation
+  text: Sellaban puertas y ventanas con ladrillos y argamasa, dejando que sanos y
+    enfermos perecieran juntos en la oscuridad.
+  claims:
+  - c-medidas-puertos
+- n: 115
+  act: act 2 (runway)
+  scene: escalation
+  text: Aquella crueldad implacable libró a Milán de la primera embestida, pero no
+    pudo evitar que el mal regresara después.
+  claims:
+  - c-medidas-puertos
+- n: 116
+  act: act 2 (runway)
+  scene: escalation
+  text: En los campos abiertos, los campesinos morían sobre los surcos de trigo sin
+    que nadie recogiera las cosechas.
+  claims:
+  - c-medidas-puertos
+- n: 117
+  act: act 2 (runway)
+  scene: escalation
+  text: El ganado vagaba sin rumbo por las colinas, y las ovejas perecían devoradas
+    por los lobos en los caminos desiertos.
+  claims:
+  - c-medidas-puertos
+- n: 118
+  act: act 2 (runway)
+  scene: escalation
+  text: 'Los monasterios quedaron vacíos: comunidades enteras de monjes desaparecieron
+    en cuestión de diez días.'
+  claims:
+  - c-medidas-puertos
+- n: 119
+  act: act 2 (runway)
+  scene: escalation
+  text: Al no haber campanas para tantos entierros, las autoridades prohibieron los
+    toques de difuntos para no enloquecer a la gente.
+  claims:
+  - c-medidas-puertos
+- n: 120
+  act: act 2 (runway)
+  scene: escalation
+  text: El silencio que siguió fue más aterrador, incluso, que el estruendo de los
+    carros mortuorios sobre el empedrado.
+  claims:
+  - c-medidas-puertos
+- n: 121
+  act: act 2 (runway)
+  scene: escalation
+  text: La primavera avanzaba, pero Europa ya no parecía un continente de hombres
+    vivos y mercados prósperos.
+  claims:
+  - c-medidas-puertos
+- n: 122
+  act: act 2 (runway)
+  scene: escalation
+  text: Parecía una inmensa antesala del juicio final, donde cada amanecer amanecía
+    con menos rostros conocidos.
+  claims:
+  - c-medidas-puertos
+- n: 123
+  act: act 2 (runway)
+  scene: escalation
+  text: Y sin embargo, la peste apenas estaba empezando a recorrer la mitad de su
+    camino geográfico.
+  claims:
+  - c-medidas-puertos
+- n: 124
+  act: act 2 (runway)
+  scene: escalation
+  text: Hacia el norte y hacia el oeste, grandes reinos enteros aún ignoraban lo que
+    cabalgaba hacia sus fronteras.
+  claims:
+  - c-medidas-puertos
+- n: 125
+  act: act 2 (runway)
+  scene: escalation
+  text: En las islas británicas y en las tierras del Rin, el invierno aún mantenía
+    un engañoso espejismo de seguridad.
+  claims:
+  - c-medidas-puertos
+- n: 126
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: En el verano de mil trescientos cuarenta y ocho, la muerte cruzó las aguas
+    del canal de la Mancha.
+  claims:
+  - c-rutas-1348
+- n: 127
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Un barco procedente de Gascuña atracó en el puerto de Melcombe, en la costa
+    de Dorset.
+  claims:
+  - c-rutas-1348
+- n: 128
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Un marinero desembarcó con fiebre en el pecho, y antes de una semana el pueblo
+    entero estaba infectado.
+  claims:
+  - c-rutas-1348
+- n: 129
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Desde los muelles del sur, el avance hacia el interior de Inglaterra fue fulminante
+    e imparable.
+  claims:
+  - c-rutas-1348
+- n: 130
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: En otoño la plaga penetró en Londres, una ciudad populosa con calles angostas
+    y barro acumulado.
+  claims:
+  - c-rutas-1348
+- n: 131
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Excavaron inmensas fosas en Smithfield y en Spitalfields, donde enterraban
+    hasta doscientos cuerpos al día.
+  claims:
+  - c-rutas-1348
+- n: 132
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: El parlamento inglés suspendió sus sesiones de urgencia, y los tribunales
+    reales cerraron sus salas.
+  claims:
+  - c-rutas-1348
+- n: 133
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: El rey Eduardo Tercero huyó de la capital con su corte, pero la peste alcanzó
+    incluso a su propia hija Juana.
+  claims:
+  - c-rutas-1348
+- n: 134
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: La princesa murió en Burdeos de camino a su boda con el heredero de Castilla,
+    sin llegar a su destino.
+  claims:
+  - c-rutas-1348
+- n: 135
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: 'En París, la situación fue todavía más dramática: las crónicas estiman ochocientos
+    muertos diarios en el momento cumbre.'
+  claims:
+  - c-rutas-1348
+- n: 136
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: El hospital del Hôtel-Dieu vio morir a todas sus religiosas enfermeras, reemplazadas
+    una y otra vez por voluntarias.
+  claims:
+  - c-rutas-1348
+- n: 137
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Con medio continente sepultado en el luto, la razón medieval comenzó a quebrarse
+    bajo el peso del espanto.
+  claims:
+  - c-rutas-1348
+- n: 138
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Si la medicina no ofrecía respuestas y los rezos no detenían la mortandad,
+    la mente buscaba explicaciones desesperadas.
+  claims:
+  - c-rutas-1348
+- n: 139
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: 'Fue entonces cuando surgió por los caminos de Europa central un fenómeno
+    sombrío: la hermandad de los flagelantes.'
+  claims:
+  - c-rutas-1348
+- n: 140
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Grupos de cientos de hombres, vestidos con sayales blancos, marchaban de ciudad
+    en ciudad cantando salmos.
+  claims:
+  - c-creencias
+- n: 141
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: En las plazas públicas formaban círculos solemnes, se desnudaban el torso
+    y se azotaban con látigos de cuero y clavos.
+  claims:
+  - c-creencias
+- n: 142
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Creían que su propia sangre derramada apaciguaría a Dios, tras una penitencia
+    rigurosa de treinta y tres días.
+  claims:
+  - c-creencias
+- n: 143
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Al principio, las multitudes los recibían con veneración, besando sus hábitos
+    y recogiendo su sangre como reliquia.
+  claims:
+  - c-creencias
+- n: 144
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Pronto el fervor religioso degeneró, con rapidez, en una furia ciega contra
+    quienes no compartían su credo.
+  claims:
+  - c-creencias
+- n: 145
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Se extendió el rumor siniestro de que la peste no era un castigo natural,
+    sino una conspiración de veneno en los pozos.
+  claims:
+  - c-creencias
+- n: 146
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Acusaron a las comunidades judías, falsamente, de verter sustancias tóxicas
+    en los manantiales de agua potable.
+  claims:
+  - c-creencias
+- n: 147
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Fue una de las mayores oleadas de violencia colectiva de la Edad Media, alimentada
+    por el miedo irracional a la muerte.
+  claims:
+  - c-creencias
+- n: 148
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: En Basilea, en Fráncfort y en Maguncia, turbas enfurecidas quemaron barrios
+    enteros sin escuchar ruegos ni razones.
+  claims:
+  - c-creencias
+- n: 149
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: En febrero de mil trescientos cuarenta y nueve, en Estrasburgo, condujeron
+    a cerca de dos mil personas a una inmensa pira.
+  claims:
+  - c-creencias
+- n: 150
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: El papa Clemente Sexto promulgó dos bulas solemnes, defendiendo la inocencia
+    de los acusados con argumentos lógicos.
+  claims:
+  - c-creencias
+- n: 151
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: Recordó que la plaga golpeaba por igual a cristianos y judíos, y que en tierras
+    sin pozos morían igual.
+  claims:
+  - c-creencias
+- n: 152
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: 'Pero las bulas del pontífice apenas llegaron a tiempo: el pánico popular
+    pesaba mucho más que la palabra del vicario de Roma.'
+  claims:
+  - c-creencias
+- n: 153
+  act: act 3 (conflict/payoff)
+  scene: escalation
+  text: En las regiones del Rin, la histeria consumió vidas inocentes mientras la
+    peste continuaba avanzando ajena a los odios humanos.
+  claims:
+  - c-creencias
+- n: 154
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: El verdadero causante de la catástrofe permanecía oculto a los ojos de todos,
+    en una escala microscópica inaccesible.
+  claims:
+  - c-mecanismo-abierto
+- n: 155
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: Ni los médicos de la Sorbona, ni los flagelantes, ni los notarios llegaron
+    a sospechar jamás la verdad del fenómeno.
+  claims:
+  - c-mecanismo-abierto
+- n: 156
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: No había veneno en los cubos, ni conspiraciones nocturnas, ni planetas colisionando
+    en el cielo invisible.
+  claims:
+  - c-mecanismo-abierto
+- n: 157
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: 'Había un organismo vivo, una bacteria diminuta que la ciencia bautizaría
+    cinco siglos más tarde: Yersinia pestis.'
+  claims:
+  - c-mecanismo-abierto
+- n: 158
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: Ese microorganismo habitaba en la sangre de las ratas negras, que anidaban
+    en graneros y en navíos.
+  claims:
+  - c-mecanismo-abierto
+- n: 159
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: Las pulgas de las ratas se alimentaban de su sangre, multiplicando la bacteria
+    hasta bloquear por completo su tubo digestivo.
+  claims:
+  - c-mecanismo-abierto
+- n: 160
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: Cuando la rata moría por la infección, la pulga hambrienta saltaba al primer
+    ser vivo de sangre caliente a su alcance.
+  claims:
+  - c-mecanismo-abierto
+- n: 161
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: En los puertos medievales repletos de lana, grano y basura acumulada, el hombre
+    y la rata compartían el mismo espacio.
+  claims:
+  - c-mecanismo-abierto
+- n: 162
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: Al picar a un ser humano, la pulga regurgitaba millones de bacterias directamente
+    bajo la piel de la víctima.
+  claims:
+  - c-mecanismo-abierto
+- n: 163
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: El sistema linfático reaccionaba con violencia, inflamando los ganglios de
+    las ingles y del cuello en bubones dolorosos.
+  claims:
+  - c-mecanismo-abierto
+- n: 164
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: En su forma pulmonar, la más mortífera de todas, la bacteria se transmitía
+    por el aire a través de una tos sanguinolenta.
+  claims:
+  - c-mecanismo-abierto
+- n: 165
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: Un enfermo pulmonar podía contagiar a una habitación entera en cuestión de
+    minutos, sin necesidad de contacto físico alguno.
+  claims:
+  - c-mecanismo-abierto
+- n: 166
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: 'Los puertos cerrados no sirvieron de nada: las ratas trepaban por los cabos
+    de amarre en la noche.'
+  claims:
+  - c-mecanismo-abierto
+- n: 167
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: Los médicos empapados en vinagre caían igual, sin remedio, que los mendigos
+    a los que intentaban socorrer.
+  claims:
+  - c-mecanismo-abierto
+- n: 168
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: Para el mundo medieval de mil trescientos cuarenta y ocho, la muerte era una
+    sombra todopoderosa y sin rostro.
+  claims:
+  - c-mecanismo-abierto
+- n: 169
+  act: act 3 (conflict/payoff)
+  scene: reveal
+  text: Un juicio implacable dictado por fuerzas misteriosas, ante el cual solo quedaba
+    la resignación o la fuga desesperada.
+  claims:
+  - c-mecanismo-abierto
+- n: 170
+  act: act 3 (conflict/payoff)
+  scene: turn
+  text: Hacia finales de mil trescientos cuarenta y nueve, la ola alcanzó las tierras
+    heladas de Escandinavia y el mar Báltico.
+  claims:
+  - c-mecanismo-abierto
+- n: 171
+  act: act 3 (conflict/payoff)
+  scene: turn
+  text: Un barco fantasma, con toda su tripulación muerta, encalló en las costas rocosas
+    del reino de Noruega.
+  claims:
+  - c-mecanismo-abierto
+- n: 172
+  act: act 3 (conflict/payoff)
+  scene: turn
+  text: Los pescadores locales subieron a bordo para saquear la carga, y llevaron
+    la peste hasta las aldeas de los fiordos.
+  claims:
+  - c-mecanismo-abierto
+- n: 173
+  act: act 3 (conflict/payoff)
+  scene: turn
+  text: En las lejanas islas de Islandia y Groenlandia, el eco de la tragedia interrumpió
+    el contacto humano.
+  claims:
+  - c-mecanismo-abierto
+- n: 174
+  act: act 3 (conflict/payoff)
+  scene: turn
+  text: Hacia mil trescientos cincuenta y uno, la marea de muerte comenzó a remitir
+    lentamente en las fronteras de Moscú.
+  claims:
+  - c-mecanismo-abierto
+- n: 175
+  act: act 3 (conflict/payoff)
+  scene: turn
+  text: La primera gran oleada se detenía, no por la acción del hombre, sino porque
+    se agotaban los cuerpos a los que infectar.
+  claims:
+  - c-mecanismo-abierto
+- n: 176
+  act: act 3 (conflict/payoff)
+  scene: turn
+  text: El fuego se apagaba tras consumir el bosque entero, dejando tras de sí un
+    paisaje irreconocible de cenizas y silencio.
+  claims:
+  - c-mecanismo-abierto
+- n: 177
+  act: act 3 (conflict/payoff)
+  scene: turn
+  text: Europa había sobrevivido a la tormenta, pero el continente que despertó en
+    mil trescientos cincuenta y dos era otro mundo.
+  claims:
+  - c-mecanismo-abierto
+- n: 178
+  act: epilogue (consequences)
+  scene: context
+  text: Cuando el polvo de la mortandad se asentó por fin, el recuento de las ausencias
+    dejó sin aliento a los cronistas.
+  claims:
+  - c-mortalidad-1347-1351
+- n: 179
+  act: epilogue (consequences)
+  scene: context
+  text: En apenas cuatro años, entre mil trescientos cuarenta y siete y mil trescientos
+    cincuenta y uno, Europa cambió para siempre.
+  claims:
+  - c-mortalidad-1347-1351
+- n: 180
+  act: epilogue (consequences)
+  scene: context
+  text: Los historiadores calculan, con datos firmes, que entre un tercio y la mitad
+    de la población pereció.
+  claims:
+  - c-mortalidad-1347-1351
+- n: 181
+  act: epilogue (consequences)
+  scene: context
+  text: De los cerca de ochenta millones de almas que habitaban Europa, más de treinta
+    millones desaparecieron en fosas sin nombre.
+  claims:
+  - c-mortalidad-1347-1351
+- n: 182
+  act: epilogue (consequences)
+  scene: context
+  text: 'Regiones enteras quedaron desiertas: en la Toscana, en Provenza y en el sur
+    de Inglaterra, aldeas completas se extinguieron.'
+  claims:
+  - c-mortalidad-1347-1351
+- n: 183
+  act: epilogue (consequences)
+  scene: context
+  text: En los censos parroquiales posteriores, los nombres de familias enteras figuran
+    tachados con una simple raya negra.
+  claims:
+  - c-mortalidad-1347-1351
+- n: 184
+  act: epilogue (consequences)
+  scene: context
+  text: Casas solariegas de piedra quedaron abiertas al viento, con los tejados hundidos
+    y la maleza creciendo en los patios.
+  claims:
+  - c-mortalidad-1347-1351
+- n: 185
+  act: epilogue (consequences)
+  scene: context
+  text: La muerte masiva trajo consigo, sin embargo, una consecuencia económica que
+    ningún rey había previsto.
+  claims:
+  - c-mortalidad-1347-1351
+- n: 186
+  act: epilogue (consequences)
+  scene: context
+  text: De pronto, la tierra que antes sobraba se quedó sin manos campesinas que empuñaran
+    el arado y la hoz.
+  claims:
+  - c-consecuencias
+- n: 187
+  act: epilogue (consequences)
+  scene: context
+  text: Los señores feudales, dueños de inmensos latifundios, vieron pudrirse sus
+    cosechas al no encontrar quien las segara.
+  claims:
+  - c-consecuencias
+- n: 188
+  act: epilogue (consequences)
+  scene: context
+  text: Por primera vez en la historia medieval, los campesinos supervivientes descubrieron
+    que su trabajo valía oro.
+  claims:
+  - c-consecuencias
+- n: 189
+  act: epilogue (consequences)
+  scene: context
+  text: Si un señor se negaba a pagarles un salario digno, los siervos recogían sus
+    pertenencias y se marchaban al feudo vecino.
+  claims:
+  - c-consecuencias
+- n: 190
+  act: epilogue (consequences)
+  scene: context
+  text: La servidumbre de la gleba, que durante siglos había encadenado al hombre
+    pobre a la tierra, comenzó a resquebrajarse.
+  claims:
+  - c-consecuencias
+- n: 191
+  act: epilogue (consequences)
+  scene: context
+  text: Los reyes intentaron frenar la subida de jornales, promulgando leyes severas
+    para obligar a trabajar barato.
+  claims:
+  - c-consecuencias
+- n: 192
+  act: epilogue (consequences)
+  scene: context
+  text: En Inglaterra, el Estatuto de los Trabajadores intentó fijar los salarios
+    por decreto real, bajo amenaza de cárcel.
+  claims:
+  - c-consecuencias
+- n: 193
+  act: epilogue (consequences)
+  scene: context
+  text: 'Pero las leyes no podían doblegar la ley implacable de la escasez: nadie
+    arriesgaba la vida en el campo por monedas miserables.'
+  claims:
+  - c-consecuencias
+- n: 194
+  act: epilogue (consequences)
+  scene: context
+  text: La tensión entre señores y campesinos creció durante décadas, estallando en
+    rebeliones que sacudieron los cimientos del poder.
+  claims:
+  - c-consecuencias
+- n: 195
+  act: epilogue (consequences)
+  scene: context
+  text: La Jacquerie francesa y la gran rebelión de Wat Tyler, en Inglaterra, nacieron
+    de aquella fractura social.
+  claims:
+  - c-consecuencias
+- n: 196
+  act: epilogue (consequences)
+  scene: context
+  text: La plaga había roto el viejo pacto feudal, y la servidumbre medieval jamás
+    volvería a tener la misma fuerza de antes.
+  claims:
+  - c-consecuencias
+- n: 197
+  act: epilogue (consequences)
+  scene: context
+  text: En las ciudades, los gremios de artesanos tuvieron que abrir sus puertas a
+    nuevos aprendices para no desaparecer.
+  claims:
+  - c-consecuencias
+- n: 198
+  act: epilogue (consequences)
+  scene: context
+  text: Aumentaron los salarios urbanos, mejoró la alimentación de las clases populares
+    y comenzó a formarse una incipiente clase media.
+  claims:
+  - c-consecuencias
+- n: 199
+  act: epilogue (consequences)
+  scene: context
+  text: El impacto en la mente de los supervivientes fue, si cabe, más profundo que
+    las transformaciones económicas.
+  claims:
+  - c-consecuencias
+- n: 200
+  act: epilogue (consequences)
+  scene: closure
+  text: La Iglesia, que durante siglos había sido el refugio supremo ante la angustia
+    del hombre, vio tambalearse su prestigio.
+  claims:
+  - c-mecanismo-abierto
+- n: 201
+  act: epilogue (consequences)
+  scene: closure
+  text: Los clérigos habían muerto al mismo ritmo que los laicos, y las oraciones
+    no habían salvado ni a conventos ni a cardenales.
+  claims:
+  - c-mecanismo-abierto
+- n: 202
+  act: epilogue (consequences)
+  scene: closure
+  text: Muchos puestos eclesiásticos vacantes fueron ocupados a toda prisa por hombres
+    ignorantes, que apenas sabían leer el latín.
+  claims:
+  - c-mecanismo-abierto
+- n: 203
+  act: epilogue (consequences)
+  scene: closure
+  text: La devoción popular se volvió más personal, más directa y, al mismo tiempo,
+    más desconfiada de la jerarquía establecida.
+  claims:
+  - c-mecanismo-abierto
+- n: 204
+  act: epilogue (consequences)
+  scene: closure
+  text: Aquella grieta espiritual sembró las dudas que, dos siglos más tarde, abrirían
+    el camino a la Reforma protestante.
+  claims:
+  - c-mecanismo-abierto
+- n: 205
+  act: epilogue (consequences)
+  scene: closure
+  text: En el arte y la literatura, la muerte dejó de ser lejana para convertirse
+    en una obsesión visible.
+  claims:
+  - c-mecanismo-abierto
+- n: 206
+  act: epilogue (consequences)
+  scene: closure
+  text: Apareció el género de la Danza Macabra, donde reyes, papas, mendigos y campesinos
+    bailan cogidos de la mano con esqueletos sonrientes.
+  claims:
+  - c-mecanismo-abierto
+- n: 207
+  act: epilogue (consequences)
+  scene: closure
+  text: 'Una lección gráfica y democrática grabada en los muros de las iglesias: ante
+    el sepulcro, ninguna jerarquía terrenal conserva valor.'
+  claims:
+  - c-mecanismo-abierto
+- n: 208
+  act: epilogue (consequences)
+  scene: closure
+  text: En los cementerios y en los libros de horas, el recordatorio del memento mori
+    se grabó en la memoria de varias generaciones.
+  claims:
+  - c-mecanismo-abierto
+- n: 209
+  act: epilogue (consequences)
+  scene: closure
+  text: La medicina se vio forzada, tras un fracaso evidente, a una dolorosa revolución
+    en sus métodos prácticos.
+  claims:
+  - c-mecanismo-abierto
+- n: 210
+  act: epilogue (consequences)
+  scene: closure
+  text: Los tratados antiguos de Galeno y Aristóteles perdieron, ante el desastre,
+    su autoridad indiscutible de siglos.
+  claims:
+  - c-mecanismo-abierto
+- n: 211
+  act: epilogue (consequences)
+  scene: closure
+  text: Comenzó a valorarse la observación directa, la disección anatómica y la experiencia
+    práctica por encima de las doctrinas teóricas.
+  claims:
+  - c-mecanismo-abierto
+- n: 212
+  act: epilogue (consequences)
+  scene: closure
+  text: 'La peste negra no fue solo un episodio cerrado en el calendario: regresó
+    en oleadas sucesivas durante más de tres siglos.'
+  claims:
+  - c-mecanismo-abierto
+- n: 213
+  act: epilogue (consequences)
+  scene: closure
+  text: Regresó en mil trescientos sesenta y uno, y siguió golpeando a Europa en oleadas
+    sucesivas posteriores.
+  claims:
+  - c-mecanismo-abierto
+- n: 214
+  act: epilogue (consequences)
+  scene: closure
+  text: Pero ninguna oleada posterior alcanzó, jamás, la violencia universal de aquella
+    primera sacudida.
+  claims:
+  - c-mecanismo-abierto
+- n: 215
+  act: epilogue (consequences)
+  scene: closure
+  text: Antes de cerrar el relato, conviene apartar por un momento las cifras frías
+    y las interpretaciones sociológicas abstractas.
+  claims:
+  - c-mecanismo-abierto
+- n: 216
+  act: epilogue (consequences)
+  scene: closure
+  text: Bajo aquellos millones de muertos hubo seres humanos con nombres, oficios,
+    amores y temores que quedaron truncados.
+  claims:
+  - c-mecanismo-abierto
+- n: 217
+  act: epilogue (consequences)
+  scene: closure
+  text: Madres que no consolaron a sus niños, artesanos sin obra y campesinos que
+    no recogieron su siembra.
+  claims:
+  - c-mecanismo-abierto
+- n: 218
+  act: epilogue (consequences)
+  scene: closure
+  text: La historia suele recordar las coronas de los monarcas y las firmas de los
+    tratados, olvidando a quienes sostienen el mundo.
+  claims:
+  - c-mecanismo-abierto
+- n: 219
+  act: epilogue (consequences)
+  scene: closure
+  text: Esta narración deja constancia de su memoria, devolviéndoles el lugar que
+    el silencio de las fosas comunes les arrebató.
+  claims:
+  - c-mecanismo-abierto
+- n: 220
+  act: epilogue (consequences)
+  scene: closure
+  text: Ahora las piezas fundamentales han quedado colocadas sobre la mesa, y el testimonio
+    del expediente se cierra ante tus ojos.
+  claims:
+  - c-mecanismo-abierto
+- n: 221
+  act: epilogue (consequences)
+  scene: cta
+  text: 'Permanecen los hechos demostrados: la llegada en los barcos genoveses, la
+    incomprensión médica y la muerte de medio continente.'
+  claims:
+  - c-mecanismo-abierto
+- n: 222
+  act: epilogue (consequences)
+  scene: cta
+  text: Y permanece también una pregunta de fondo, que los historiadores continúan
+    debatiendo sin alcanzar un acuerdo definitivo.
+  claims:
+  - c-mecanismo-abierto
+- n: 223
+  act: epilogue (consequences)
+  scene: cta
+  text: ¿Fue la peste negra únicamente una catástrofe biológica ciega, un horror desprovisto
+    de cualquier sentido humano?
+  claims:
+  - c-mecanismo-abierto
+- n: 224
+  act: epilogue (consequences)
+  scene: cta
+  text: ¿O fue el martillazo brutal que rompió el viejo orden medieval, abriendo paso
+    a la modernidad?
+  claims:
+  - c-mecanismo-abierto
+- n: 225
+  act: epilogue (consequences)
+  scene: cta
+  text: Las crónicas de la época registraron el sufrimiento, pero dejaron la respuesta
+    final abierta para las generaciones venideras.
+  claims:
+  - c-mecanismo-abierto
+- n: 226
+  act: epilogue (consequences)
+  scene: cta
+  text: El archivo conserva los documentos de los escribanos, pero el juicio sobre
+    su significado te corresponde ahora a ti.
+  claims:
+  - c-mecanismo-abierto
+- n: 227
+  act: epilogue (consequences)
+  scene: cta
+  text: Tú decides si aquel desastre fue el fin de un mundo, o el doloroso parto que
+    alumbró la civilización que hoy habitamos.
+  claims:
+  - c-mecanismo-abierto
+- n: 228
+  act: epilogue (consequences)
+  scene: cta
+  text: El expediente de la gran plaga se cierra aquí, y la última conclusión queda
+    para siempre en tus propias manos.
+  claims:
+  - c-mecanismo-abierto

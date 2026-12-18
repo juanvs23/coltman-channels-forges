@@ -1,0 +1,868 @@
+episode: pasado-oscuro/production-peste-negra-acto1
+lines:
+- scene: context
+  text: Para entender el golpe de mil trescientos cuarenta y siete, primero hay que
+    mirar el mar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.1
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Mapa antiguo del Mediterráneo con rutas marítimas iluminadas entre Génova
+      y el oriente
+    banner:
+      title: El mundo antes de la peste
+      date: '1347'
+      key_point: Las rutas marítimas del Mediterráneo
+    ticker:
+    - date: '1347'
+      text: Génova domina el comercio marítimo
+  claims:
+  - c-red-comercio
+- scene: context
+  text: 'En aquel siglo, el Mediterráneo no era una frontera: era una autopista de
+    madera y lona.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.12
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Flota de galeras comerciales navegando en mar abierto bajo cielo despejado
+  claims:
+  - c-red-comercio
+- scene: context
+  text: 'Dos ciudades dominaban cada ruta y cada puerto: Génova y Venecia.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: El puerto medieval de Génova abarrotado de mástiles, muelles de piedra y
+      fardos
+  claims:
+  - c-red-comercio
+- scene: context
+  text: Sus barcos navegaban sin descanso, cruzando aguas conocidas para buscar grano,
+    especias y seda fina.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Bodega de un barco mercante con sacos de grano, fardos de seda y barriles
+  claims:
+  - c-red-comercio
+- scene: context
+  text: Génova había empujado sus almacenes muy lejos, más allá del estrecho del Bósforo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Estrecho del Bósforo con naves cruzando frente a las colinas de Constantinopla
+  claims:
+  - c-red-comercio
+- scene: context
+  text: En la península de Crimea, junto al mar Negro, levantaron una plaza fuerte
+    de piedra llamada Caffa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.22
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: La fortaleza genovesa de Caffa sobre los acantilados del mar Negro al atardecer
+    banner:
+      title: La factoría de Caffa
+      date: '1346'
+      key_point: El nudo comercial del Mar Negro
+  claims:
+  - c-red-comercio
+- scene: context
+  text: Caffa era un nudo comercial decisivo, donde terminaban las caravanas que venían
+    del oriente lejano.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Mercaderes genoveses con ropas de lana examinando telas junto a comerciantes
+      orientales
+  claims:
+  - c-red-comercio
+- scene: context
+  text: 'Allí se tocaban dos mundos distintos: los mercaderes italianos y los jinetes
+    del Imperio mongol.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.22
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Caravana de camellos llegando a las puertas de piedra de la colonia genovesa
+  claims:
+  - c-red-comercio
+- scene: context
+  text: Durante décadas, las dos partes negociaron y acumularon plata sin mirar demasiado
+    a quién pertenecía la tierra.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Mesa de cambio con monedas de plata, libros de contabilidad y balanzas mercantiles
+  claims:
+  - c-red-comercio
+- scene: context
+  text: Pero la paz entre mercaderes y tártaros era frágil, y en cualquier momento
+    un desacuerdo encendía la chispa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.2
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Jinetes tártaros a caballo observando las murallas de Caffa desde una colina
+      yerma
+  claims:
+  - c-red-comercio
+- scene: context
+  text: En mil trescientos cuarenta y seis, las tensiones estallaron, y el ejército
+    mongol puso sitio a Caffa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.25
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Campamento del ejército mongol rodeando la ciudad amurallada de Caffa
+  claims:
+  - c-red-comercio
+- scene: context
+  text: Los jinetes rodearon los muros cristianos, cortando los suministros y esperando
+    una rendición rápida.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Guerreros con arcos y tiendas de campaña cercando los accesos terrestres
+      a la plaza
+  claims:
+  - c-red-comercio
+- scene: context
+  text: Pero dentro del campamento de los sitiadores, apareció de pronto un enemigo
+    invisible que nadie esperaba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.22
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Niebla densa bajando sobre las tiendas del campamento tártaro al amanecer
+  claims:
+  - c-red-comercio
+- scene: context
+  text: Entre las tiendas de campaña, los soldados empezaron a caer con fiebres altísimas
+    y manchas oscuras.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Soldados mongoles postrados en esteras de paja con fiebre y rostros oscurecidos
+  claims:
+  - c-red-comercio
+- scene: context
+  text: Morían por miles cada semana, y los comandantes tártaros comprendieron que
+    el asedio estaba perdido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Comandante tártaro a caballo mirando las piras funerarias improvisadas en
+      el asedio
+  claims:
+  - c-red-comercio
+- scene: context
+  text: Fue entonces cuando el cronista Gabriel de Mussis recogió, en sus escritos,
+    un hecho que pasó a la leyenda.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Escribano medieval en su celda redactando un manuscrito a la luz de una
+      vela
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Antes de levantar el cerco, los atacantes colocaron los cadáveres de sus propios
+    hombres en las catapultas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Catapultas de madera gigantes apuntando hacia las murallas almenadas de
+      Caffa
+    banner:
+      title: El asedio de Caffa
+      date: '1346'
+      key_point: Los mongoles y el misterio de las catapultas
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Lanzaron los cuerpos por encima de las murallas, para que el hedor pudriera
+    el aire de la ciudad.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Proyectil siniestro cruzando el cielo gris hacia el interior de la ciudad
+      fortificada
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Los defensores arrojaron los restos al mar, pero el aire de Caffa ya estaba
+    cargado de muerte.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.32
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Defensores genoveses empujando restos humanos al mar desde los parapetos
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Hoy la ciencia duda si aquello propagó el mal, pero los genoveses supieron
+    que debían escapar deprisa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: suspense-dark
+    mood: la plaga se extiende
+  visual:
+    shot: Embarcadero de Caffa con marineros zarpando apresuradamente en la noche
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Los marineros cargaron sus bodegas apresuradamente, soltaron las amarras y
+    salieron a mar abierto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.22
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Marineros izando velas triangulares en el puerto mientras suben las últimas
+      escalas
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Doce galeras enfilaron el viaje de regreso, buscando el camino seguro hacia
+    los puertos de Italia.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.2
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Doce galeras genovesas navegando en línea hacia el horizonte del mar Negro
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Navegaban rumbo a occidente, pero en el vientre de los barcos viajaba algo
+    más que grano y telas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: El sol poniente recortando la silueta de los barcos en la inmensidad del
+      agua
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: En la madera oscura de las bodegas, el contagio ya estaba vivo, pasando de
+    hombre a hombre en silencio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.25
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Interior húmedo y oscuro de una galera, marineros descansando junto a los
+      remos
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Primero cayó Constantinopla, la gran capital del imperio bizantino donde aquellas
+    naves hicieron escala.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Las murallas monumentales y cúpulas doradas de Constantinopla desde el Cuerno
+      de Oro
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: En las tabernas del puerto y en los muelles de descarga, la fiebre se encendió
+    como yesca seca.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Calles bulliciosas de Constantinopla con gente desplomándose en las esquinas
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: El hijo del propio emperador murió a los pocos días, demostrando que las coronas
+    de oro no servían de nada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Palacio imperial con velatorios solemnes y cirios encendidos junto a un
+      catafalco
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Las galeras genovesas continuaron su travesía, ajenas al rastro de destrucción
+    que iban sembrando detrás.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Galera solitaria cruzando un mar plomizo con las velas a media asta
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Cruzaron el mar Egeo bajo el sol de verano, mientras la tripulación menguaba
+    jornada tras jornada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Remeros extenuados remando bajo un cielo abrasador en las islas griegas
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Cuando los marineros caían sin fuerzas, los que aún quedaban en pie arrojaban
+    sus cuerpos por la borda.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Silueta de dos marineros arrojando un cuerpo envuelto en tela al agua
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Los remos pesaban cada vez más, y el hedor en cubierta avisaba del desastre
+    a cualquier vigía.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.26
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Cubierta desierta de una galera con remos rotos y jarcias abandonadas
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: En octubre de mil trescientos cuarenta y siete, las primeras naves avistaron
+    por fin la costa de Sicilia.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Costa montañosa de Sicilia emergiendo entre la bruma matinal de octubre
+    banner:
+      title: Llegada a Sicilia
+      date: oct 1347
+      key_point: Las galeras infectadas entran en Mesina
+    ticker:
+    - date: oct 1347
+      text: Mesina recibe los barcos de Génova
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Entraron en el puerto de Mesina buscando refugio, agua fresca y un lugar donde
+    enterrar a sus muertos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Entrada del puerto de Mesina con barcos detenidos y muelles en calma tensa
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: Los habitantes de la ciudad se acercaron a los muelles, atraídos por la llegada
+    de mercancías valiosas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Comerciantes y curiosos sicilianos apiñados en el muelle mirando las naves
+      genovesas
+  claims:
+  - c-mesina-oct1347
+- scene: context
+  text: 'Lo que encontraron a bordo fue una pesadilla: hombres con dolores intolerables
+    y bubones negros en las axilas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Primer plano de un marinero desvanecido con marcas oscuras visibles en el
+      cuello
+  claims:
+  - c-mesina-oct1347
+- scene: escalation
+  text: Muchos expiraban mientras intentaban hablar, y otros deliraban con la piel
+    ardiendo por la fiebre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.32
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Médico o clérigo examinando a un enfermo moribundo con la mano sobre la
+      frente
+  claims:
+  - c-mesina-oct1347
+- scene: escalation
+  text: El cronista Michele da Piazza lo dejó anotado con espanto, describiendo cómo
+    el aliento ajeno parecía transmitir la muerte.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Michele da Piazza sentado ante un pergamino mojado en tinta narrando la
+      tragedia
+  claims:
+  - c-mesina-oct1347
+- scene: escalation
+  text: Los magistrados de Mesina tardaron pocos días en comprender, con horror, que
+    la desgracia había desembarcado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Magistrados vestidos de terciopelo reunidos de urgencia en el ayuntamiento
+      de Mesina
+  claims:
+  - c-mesina-oct1347
+- scene: escalation
+  text: Ordenaron expulsar inmediatamente las galeras del puerto, bajo pena de quemarlas
+    con fuego si no partían.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.32
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Guardias armados con antorchas y picas ordenando a las galeras desamarrar
+      del muelle
+  claims:
+  - c-mesina-oct1347
+- scene: escalation
+  text: 'Pero la orden llegó demasiado tarde: los marineros ya habían caminado por
+    las tabernas y las plazas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Calles estrechas de Mesina donde marineros genoveses beben en una taberna
+      abierta
+  claims:
+  - c-mesina-oct1347
+- scene: escalation
+  text: El veneno invisible ya estaba dentro de las casas de Mesina, y los primeros
+    vecinos empezaban a toser.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.32
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Ventanas cerradas con maderas en el barrio portuario de Mesina
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: El pánico quebró la ciudad en cuestión de horas, y quienes podían caminar
+    huyeron hacia los campos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.34
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Multitud de familias sicilianas huyendo con fardos a pie por un camino de
+      tierra
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Llevaron consigo sus ropas, sus miedos y, sin sospecharlo, la semilla de la
+    destrucción a cada aldea vecina.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Caminantes cruzando olivares secos hacia las montañas del interior de Sicilia
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: En Catania y en Palermo cerraron los portones de piedra, pero los refugiados
+    infectados ya rodeaban las murallas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.26
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Portones de roble claveteados cerrándose con fuerza en las murallas de Catania
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: 'Las galeras expulsadas de Mesina no se detuvieron allí: necesitaban un muelle
+    donde no las recibieran con ballestas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Galera expulsada navegando sola hacia el norte contra el viento del mar
+      Tirreno
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Navegaron hacia el norte buscando Génova, tocando los puertos de Cerdeña y
+    la costa de Córcega en su huida.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Costa rocosa de Córcega con una torre vigía encendiendo señales de humo
+      de alarma
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: En cada escala que intentaron, dejaron tras de sí la misma estela de fosas
+    abiertas y calles vacías.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Cementerio de una aldea costera con cruces de madera recién clavadas en
+      la arena
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: A finales de año, los barcos llegaron ante las murallas de Génova, la ciudad
+    natal de aquellos marineros moribundos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.26
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: El puerto amurallado de Génova con la linterna del faro iluminando el muelle
+    banner:
+      title: Rechazadas en Génova
+      date: dic 1347
+      key_point: Las naves huyen hacia Marsella
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Los genoveses, avisados por mensajeros terrestres, dispararon flechas incendiarias
+    para impedir que atracaran.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Defensores en las murallas de Génova disparando flechas con fuego hacia
+      el agua
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Rechazadas con violencia, las naves viraron hacia el oeste, rumbo a Marsella
+    y las costas del reino de Francia.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.32
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Galeras genovesas virando en el mar hacia la puesta de sol con rumbo a Provenza
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: El candado medieval había saltado por los aires, y las puertas de Europa quedaban
+    abiertas de par en par.
+  voice: narration
+  speaker: null
+  pause_after_ms: 2000
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: tension
+    mood: la plaga se extiende
+  visual:
+    shot: Costa de Marsella abriéndose hacia las llanuras infinitas de Europa occidental
+  claims:
+  - c-medidas-puertos

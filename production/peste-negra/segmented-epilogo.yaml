@@ -1,0 +1,882 @@
+episode: pasado-oscuro/production-peste-negra-epilogo
+lines:
+- scene: context
+  text: Cuando el polvo de la mortandad se asentó por fin, el recuento de las ausencias
+    dejó sin aliento a los cronistas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Cementerio medieval con cruces de madera desgastadas por la lluvia y colinas
+      vacías al fondo
+    banner:
+      title: El saldo demográfico
+      date: 1347-1351
+      key_point: Entre un tercio y la mitad de Europa pereció
+    ticker:
+    - date: 1347-1351
+      text: Más de treinta millones de muertos en cuatro años
+  claims:
+  - c-mortalidad-1347-1351
+- scene: context
+  text: En apenas cuatro años, entre mil trescientos cuarenta y siete y mil trescientos
+    cincuenta y uno, Europa cambió para siempre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Mapa de Europa del siglo XIV con los reinos desgarrados y fronteras vacías
+  claims:
+  - c-mortalidad-1347-1351
+- scene: context
+  text: Los historiadores calculan, con datos firmes, que entre un tercio y la mitad
+    de la población pereció.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Campo de cultivo abandonado con una aldea de piedra desierta en la ladera
+      de una colina
+  claims:
+  - c-mortalidad-1347-1351
+- scene: context
+  text: De los cerca de ochenta millones de almas que habitaban Europa, más de treinta
+    millones desaparecieron en fosas sin nombre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Monolito de piedra medieval con inscripciones funerarias cubiertas de líquenes
+      y musgo
+  claims:
+  - c-mortalidad-1347-1351
+- scene: context
+  text: 'Regiones enteras quedaron desiertas: en la Toscana, en Provenza y en el sur
+    de Inglaterra, aldeas completas se extinguieron.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.26
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Casas de madera con vigas caídas y puertas abiertas en un pueblo deshabitado
+      de la Toscana
+  claims:
+  - c-mortalidad-1347-1351
+- scene: context
+  text: En los censos parroquiales posteriores, los nombres de familias enteras figuran
+    tachados con una simple raya negra.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Libro de registro parroquial abierto con nombres tachados con tinta negra
+      descolorida
+  claims:
+  - c-mortalidad-1347-1351
+- scene: context
+  text: Casas solariegas de piedra quedaron abiertas al viento, con los tejados hundidos
+    y la maleza creciendo en los patios.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Patio interior de una casa solariega donde la hiedra cubre los muros de
+      piedra y los arcos
+  claims:
+  - c-mortalidad-1347-1351
+- scene: context
+  text: La muerte masiva trajo consigo, sin embargo, una consecuencia económica que
+    ningún rey había previsto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Monedas de oro y plata sobre una mesa rústica junto a una hoz de hierro
+      forjado
+  claims:
+  - c-mortalidad-1347-1351
+- scene: context
+  text: De pronto, la tierra que antes sobraba se quedó sin manos campesinas que empuñaran
+    el arado y la hoz.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.18
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Campo de trigo maduro ondeando al viento sin segadores a la vista bajo un
+      cielo azul
+  claims:
+  - c-consecuencias
+- scene: context
+  text: Los señores feudales, dueños de inmensos latifundios, vieron pudrirse sus
+    cosechas al no encontrar quien las segara.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Señor feudal a caballo observando sus tierras baldías con expresión de impotencia
+  claims:
+  - c-consecuencias
+- scene: context
+  text: Por primera vez en la historia medieval, los campesinos supervivientes descubrieron
+    que su trabajo valía oro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Campesino medieval de pie en un camino con su azada al hombro mirando hacia
+      el horizonte
+    banner:
+      title: La quiebra del feudalismo
+      date: siglo XIV
+      key_point: Escasez de mano de obra y el fin de la servidumbre
+  claims:
+  - c-consecuencias
+- scene: context
+  text: Si un señor se negaba a pagarles un salario digno, los siervos recogían sus
+    pertenencias y se marchaban al feudo vecino.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.22
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Familia campesina con sus bultos caminando libremente por un camino real
+      sin cadenas
+  claims:
+  - c-consecuencias
+- scene: context
+  text: La servidumbre de la gleba, que durante siglos había encadenado al hombre
+    pobre a la tierra, comenzó a resquebrajarse.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.24
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Maza de hierro rompiendo un grillete de siervo sobre un tocón de madera
+  claims:
+  - c-consecuencias
+- scene: context
+  text: Los reyes intentaron frenar la subida de jornales, promulgando leyes severas
+    para obligar a trabajar barato.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.22
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Pergamino real con el sello del monarca inglés colocado sobre un tapete
+      de terciopelo
+  claims:
+  - c-consecuencias
+- scene: context
+  text: En Inglaterra, el Estatuto de los Trabajadores intentó fijar los salarios
+    por decreto real, bajo amenaza de cárcel.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.25
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Cámara del parlamento de Westminster con rollos de leyes apilados en los
+      estantes
+  claims:
+  - c-consecuencias
+- scene: context
+  text: 'Pero las leyes no podían doblegar la ley implacable de la escasez: nadie
+    arriesgaba la vida en el campo por monedas miserables.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Mercaderes de grano discutiendo precios en una plaza con bolsas de trigo
+      abiertas
+  claims:
+  - c-consecuencias
+- scene: context
+  text: La tensión entre señores y campesinos creció durante décadas, estallando en
+    rebeliones que sacudieron los cimientos del poder.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.26
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Campesinos franceses armados con guadañas y horcas reunidos en un claro
+      del bosque
+  claims:
+  - c-consecuencias
+- scene: context
+  text: La Jacquerie francesa y la gran rebelión de Wat Tyler, en Inglaterra, nacieron
+    de aquella fractura social.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Torre de Londres con los campesinos de Wat Tyler ondeando estandartes en
+      el puente
+    banner:
+      title: Las rebeliones campesinas
+      date: 1358-1381
+      key_point: La Jacquerie y la revuelta de Wat Tyler
+  claims:
+  - c-consecuencias
+- scene: context
+  text: La plaga había roto el viejo pacto feudal, y la servidumbre medieval jamás
+    volvería a tener la misma fuerza de antes.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Castillo feudal con las almenas dañadas y la bandera señorial arriada
+  claims:
+  - c-consecuencias
+- scene: context
+  text: En las ciudades, los gremios de artesanos tuvieron que abrir sus puertas a
+    nuevos aprendices para no desaparecer.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Taller de herrero medieval con el fuelle encendido y aprendices jóvenes
+      trabajando el hierro
+  claims:
+  - c-consecuencias
+- scene: context
+  text: Aumentaron los salarios urbanos, mejoró la alimentación de las clases populares
+    y comenzó a formarse una incipiente clase media.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.18
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Mesa de taberna urbana con pan blanco, carne y jarras de barro servidas
+      a artesanos
+  claims:
+  - c-consecuencias
+- scene: context
+  text: El impacto en la mente de los supervivientes fue, si cabe, más profundo que
+    las transformaciones económicas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: somber
+    mood: el mundo que quedó
+  visual:
+    shot: Monje copista mirando pensativo a través de la ventana de su celda claustral
+  claims:
+  - c-consecuencias
+- scene: closure
+  text: La Iglesia, que durante siglos había sido el refugio supremo ante la angustia
+    del hombre, vio tambalearse su prestigio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Catedral gótica con las grandes naves en penumbra y bancos desiertos iluminados
+      por cirios
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Los clérigos habían muerto al mismo ritmo que los laicos, y las oraciones
+    no habían salvado ni a conventos ni a cardenales.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Sagrario abierto con cálices de oro abandonados en el altar de una abadía
+      desierta
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Muchos puestos eclesiásticos vacantes fueron ocupados a toda prisa por hombres
+    ignorantes, que apenas sabían leer el latín.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Sacerdote joven leyendo con dificultad un misal en latín frente a un púlpito
+      de piedra
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: La devoción popular se volvió más personal, más directa y, al mismo tiempo,
+    más desconfiada de la jerarquía establecida.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Grupo de fieles rezando en una ermita solitaria sin intermediarios eclesiásticos
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Aquella grieta espiritual sembró las dudas que, dos siglos más tarde, abrirían
+    el camino a la Reforma protestante.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.22
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Retablo de altar con pinturas de santos humildes y escenas de sufrimiento
+      humano
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: En el arte y la literatura, la muerte dejó de ser lejana para convertirse
+    en una obsesión visible.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Fresco mural medieval de la Danza Macabra con reyes y mendigos tomados de
+      la mano de esqueletos
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Apareció el género de la Danza Macabra, donde reyes, papas, mendigos y campesinos
+    bailan cogidos de la mano con esqueletos sonrientes.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Esqueleto con guadaña bailando junto a un obispo coronado de mitra en un
+      relieve de piedra
+    banner:
+      title: La Danza Macabra
+      date: arte medieval
+      key_point: La muerte democrática como lección visual
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: 'Una lección gráfica y democrática grabada en los muros de las iglesias: ante
+    el sepulcro, ninguna jerarquía terrenal conserva valor.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Tumba gótica de mármol con una figura yacente serena bajo la luz de una
+      vidriera
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: En los cementerios y en los libros de horas, el recordatorio del memento mori
+    se grabó en la memoria de varias generaciones.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Calavera humana sobre un libro de horas abierto junto a una vela consumida
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: La medicina se vio forzada, tras un fracaso evidente, a una dolorosa revolución
+    en sus métodos prácticos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Sala de disección médica con instrumental de hierro quirúrgico y tratados
+      anatómicos
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Los tratados antiguos de Galeno y Aristóteles perdieron, ante el desastre,
+    su autoridad indiscutible de siglos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.18
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Médico renacentista dibujando la estructura de un músculo en un pliego de
+      papel
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Comenzó a valorarse la observación directa, la disección anatómica y la experiencia
+    práctica por encima de las doctrinas teóricas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Herbolario medieval con plantas medicinales secándose colgadas de vigas
+      de madera
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: 'La peste negra no fue solo un episodio cerrado en el calendario: regresó
+    en oleadas sucesivas durante más de tres siglos.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Grabado alegórico de las cuatro plagas cabalgando sobre ciudades amuralladas
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Regresó en mil trescientos sesenta y uno, y siguió golpeando a Europa en oleadas
+    sucesivas posteriores.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Murallas de una ciudad europea con banderas amarillas de aviso de peste
+      en los torreones
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Pero ninguna oleada posterior alcanzó, jamás, la violencia universal de aquella
+    primera sacudida.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Plaza medieval en primavera con niños corriendo entre las fuentes y los
+      carros
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Antes de cerrar el relato, conviene apartar por un momento las cifras frías
+    y las interpretaciones sociológicas abstractas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Retrato realista de un rostro humano sereno de un campesino del siglo XIV
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Bajo aquellos millones de muertos hubo seres humanos con nombres, oficios,
+    amores y temores que quedaron truncados.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.26
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Manos encallecidas de una mujer campesina sosteniendo un cuenco de cerámica
+      cocida
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Madres que no consolaron a sus niños, artesanos sin obra y campesinos que
+    no recogieron su siembra.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Taller de zapatero artesano con herramientas de cuero y botas a medio confeccionar
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: La historia suele recordar las coronas de los monarcas y las firmas de los
+    tratados, olvidando a quienes sostienen el mundo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Corona dorada de rey descansando sobre un cojín de terciopelo junto a una
+      tumba sencilla
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Esta narración deja constancia de su memoria, devolviéndoles el lugar que
+    el silencio de las fosas comunes les arrebató.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Pradera verde salpicada de flores silvestres con un crucero de piedra en
+      el centro
+  claims:
+  - c-mecanismo-abierto
+- scene: closure
+  text: Ahora las piezas fundamentales han quedado colocadas sobre la mesa, y el testimonio
+    del expediente se cierra ante tus ojos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.18
+  music:
+    type: calm
+    mood: el mundo que quedó
+  visual:
+    shot: Mesa de trabajo de un historiador con pergaminos, lupa y luz cálida de atardecer
+  claims:
+  - c-mecanismo-abierto
+- scene: cta
+  text: 'Permanecen los hechos demostrados: la llegada en los barcos genoveses, la
+    incomprensión médica y la muerte de medio continente.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.16
+  music:
+    type: suspense-dark
+    mood: el mundo que quedó
+  visual:
+    shot: Galera genovesa navegando en mar calmo recortada contra un sol poniente
+  claims:
+  - c-mecanismo-abierto
+- scene: cta
+  text: Y permanece también una pregunta de fondo, que los historiadores continúan
+    debatiendo sin alcanzar un acuerdo definitivo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: el mundo que quedó
+  visual:
+    shot: Libro antiguo de actas notariales cerrado con broches de bronce sobre una
+      madera noble
+  claims:
+  - c-mecanismo-abierto
+- scene: cta
+  text: ¿Fue la peste negra únicamente una catástrofe biológica ciega, un horror desprovisto
+    de cualquier sentido humano?
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.22
+  music:
+    type: suspense-dark
+    mood: el mundo que quedó
+  visual:
+    shot: Silueta de un caminante solitario en la cima de una colina mirando el horizonte
+      infinito
+    banner:
+      title: El juicio de la historia
+      date: memoria
+      key_point: ¿Catástrofe biológica o inicio de la modernidad?
+    ticker:
+    - date: reflexión
+      text: El expediente de la gran plaga se cierra en tus manos
+  claims:
+  - c-mecanismo-abierto
+- scene: cta
+  text: ¿O fue el martillazo brutal que rompió el viejo orden medieval, abriendo paso
+    a la modernidad?
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music:
+    type: suspense-dark
+    mood: el mundo que quedó
+  visual:
+    shot: Muralla medieval en ruinas donde la naturaleza abre paso a un sendero florecido
+  claims:
+  - c-mecanismo-abierto
+- scene: cta
+  text: Las crónicas de la época registraron el sufrimiento, pero dejaron la respuesta
+    final abierta para las generaciones venideras.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: el mundo que quedó
+  visual:
+    shot: Manuscrito abierto con la última línea escrita y la pluma de ave descansando
+      al lado
+  claims:
+  - c-mecanismo-abierto
+- scene: cta
+  text: El archivo conserva los documentos de los escribanos, pero el juicio sobre
+    su significado te corresponde ahora a ti.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.16
+  music:
+    type: suspense-dark
+    mood: el mundo que quedó
+  visual:
+    shot: El estuche de cuero de los documentos sellados cerrado en el centro de la
+      mesa
+  claims:
+  - c-mecanismo-abierto
+- scene: cta
+  text: Tú decides si aquel desastre fue el fin de un mundo, o el doloroso parto que
+    alumbró la civilización que hoy habitamos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.14
+  music:
+    type: suspense-dark
+    mood: el mundo que quedó
+  visual:
+    shot: El espectador frente a la mesa donde reposa el expediente cerrado de la
+      historia
+  claims:
+  - c-mecanismo-abierto
+- scene: cta
+  text: El expediente de la gran plaga se cierra aquí, y la última conclusión queda
+    para siempre en tus propias manos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion:
+    emotion: calm
+    intensity: 0.12
+  music:
+    type: suspense-dark
+    mood: el mundo que quedó
+  visual:
+    shot: Plano general en penumbra del archivo histórico con la última luz apagándose
+      despacio
+  claims:
+  - c-mecanismo-abierto

@@ -52,12 +52,11 @@ returned `video_id`/URL is recorded back into `publication.json`
 
 **Post-upload, mandatory (until the seam covers it).** Two platform steps
 the current yt-studio tools do not expose, both required by AGENTS.md §8:
-the **synthetic-content declaration** — the API carries
-`status.containsSyntheticMedia`, but the installed tools preserve the field
-and never set it, so the toggle is flipped in Studio, on every upload, by
-default (operator rule 2026-12-18) — and the **Related video link** on every
-short (Studio → Content → the short → Related video → the long-form it was
-cut from). Both are honest gaps until a tool exposes them; the description's
+the synthetic-content declaration — the API carries the status property
+containsSyntheticMedia, but the installed tools preserve the field and never set
+it, so the toggle is flipped in Studio, on every upload, by default (operator
+rule 2026-12-18) — and the **Related video link** on every short (Studio →
+Content → the short → Related video → the long-form it was cut from). Both are honest gaps until a tool exposes them; the description's
 AI-authorship line and `publication.json`'s `uses_ai: true` travel with the
 package in the meantime.
 

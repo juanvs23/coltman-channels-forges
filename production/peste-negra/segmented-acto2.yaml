@@ -1,0 +1,889 @@
+episode: pasado-oscuro/production-peste-negra-acto2
+lines:
+- scene: context
+  text: A principios de mil trescientos cuarenta y ocho, la plaga saltó de los puertos
+    a la tierra firme.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Carretas comerciales cruzando un puente medieval hacia las puertas de una
+      ciudad amurallada
+    banner:
+      title: '1348: La plaga en tierra firme'
+      date: '1348'
+      key_point: Marsella, Aviñón y el valle del Ródano
+    ticker:
+    - date: '1348'
+      text: La peste entra en el reino de Francia
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: Marsella fue la primera en recibir el golpe en el reino de Francia, con una
+    furia desconocida.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: El puerto viejo de Marsella con barcos amarrados y muelles desiertos bajo
+      un cielo plomizo
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: En pocas semanas, la ciudad portuaria perdió a más de la mitad de sus habitantes
+    entre lamentos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Calles empedradas de Marsella con puertas marcadas con cruces blancas y
+      silencio sepulcral
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: Desde allí, la muerte remontó el curso del río Ródano, entrando en Aviñón
+    con paso firme.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: El río Ródano serpenteando entre colinas provenzales hacia la ciudadela
+      papal de Aviñón
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: 'Aviñón no era una villa cualquiera: era la sede del papado, repleta de cardenales
+    y riquezas.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.22
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Vista monumental del Palacio de los Papas en Aviñón con sus torres macizas
+      de piedra
+    banner:
+      title: Aviñón y el Papa
+      date: '1348'
+      key_point: Clemente VI entre las hogueras purificadoras
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: El papa Clemente Sexto se encerró en sus aposentos, rodeado por grandes hogueras
+    encendidas día y noche.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.25
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Aposentos pontificios con grandes chimeneas y braseros ardiendo día y noche
+      en la penumbra
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: Sus médicos creían, firmemente, que el calor del fuego purificaba el aire
+    corrompido que traía la enfermedad.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Médicos con túnicas largas de lana observando las llamas de los braseros
+      en el palacio
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: Mientras el pontífice sobrevivía entre llamas, en las calles de la ciudad
+    los muertos no cabían en las iglesias.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.26
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Fosa común excavada en las afueras de Aviñón con cadáveres cubiertos con
+      cal viva
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: Compraron un campo entero junto al río, y lo consagraron para arrojar cuerpos
+    en fosas comunes.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Campesinos y sacerdotes arrojando cuerpos desde carretas a una zanja junto
+      a las murallas
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: El médico del papa, Guy de Chauliac, contrajo la peste, pero logró sobrevivir
+    para dejar constancia escrita.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Guy de Chauliac examinándose el cuello frente a un espejo de plata con expresión
+      grave
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: Anotó con amargura que los médicos no sabían qué hacer, y que sentían vergüenza
+    de su propia impotencia.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Página de pergamino con notas médicas en latín y tachaduras apresuradas
+      del médico papal
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: 'Nadie conocía el origen del mal: unos culpaban a la alineación de Saturno
+    y Marte, otros a la cólera divina.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Astrolabio medieval y mapa celeste mostrando la conjunción de planetas sobre
+      una mesa de madera
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: En las universidades más prestigiosas de Europa, los sabios debatían sobre
+    vapores pestilentes que salían de la tierra.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Aula universitaria medieval con doctores en teología discutiendo con libros
+      abiertos
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: La teoría médica dominante decía que el miasma entraba por los poros, y recomendaban
+    evitar los baños calientes.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.18
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Médico medieval vertiendo vinagre sobre telas blancas en una botica repleta
+      de frascos
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: Aconsejaban oler flores secas, quemar hierbas aromáticas y taparse la boca
+    con telas empapadas en vinagre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music:
+    type: suspense-dark
+    mood: el colapso de las ciudades
+  visual:
+    shot: Ramillete de flores secas y hierbas aromáticas ardiendo en un cuenco de
+      cerámica
+  claims:
+  - c-rutas-1348
+- scene: context
+  text: 'Pero las hierbas y el vinagre no detenían nada: el contagio seguía cobrándose
+    cientos de vidas por jornada.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.2
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Plaza de una villa toscana con vecinos huyendo con pañuelos apretados contra
+      la nariz
+  claims:
+  - c-fe-medicina
+- scene: context
+  text: Al norte de Italia, las ricas ciudades de la Toscana vieron llegar el horror
+    a través de los caminos comerciales.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Las murallas almenadas de Lucca vistas desde los campos de olivos desiertos
+  claims:
+  - c-fe-medicina
+- scene: context
+  text: Pisa, Siena y Lucca cayeron casi al mismo tiempo, con calles desiertas donde
+    solo resonaban las campanas de difuntos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: La torre inclinada de Pisa bajo un cielo nublado y la plaza del Duomo sin
+      un alma
+  claims:
+  - c-fe-medicina
+- scene: context
+  text: En Florencia, la metrópoli más refinada y poblada del momento, la tragedia
+    golpeó con una fuerza aterradora.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Vista panorámica de Florencia con la cúpula y el campanario recortados contra
+      el ocaso
+    banner:
+      title: Florencia y Boccaccio
+      date: '1348'
+      key_point: El testimonio del Decamerón sobre el desastre
+    ticker:
+    - date: '1348'
+      text: Florencia pierde más de la mitad de sus vecinos
+  claims:
+  - c-fe-medicina
+- scene: context
+  text: El escritor Giovanni Boccaccio fue testigo directo del desastre, y lo describió
+    en las primeras páginas del Decamerón.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Giovanni Boccaccio sentado en una villa campestre escribiendo en un cuaderno
+      de hojas sueltas
+  claims:
+  - c-fe-medicina
+- scene: escalation
+  text: Escribió que las personas comían con sus parientes al mediodía, y cenaban
+    ya en el otro mundo con sus antepasados.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Salón de un palacio florentino con una mesa servida a medio comer y sillas
+      volcadas
+  claims:
+  - c-fe-medicina
+- scene: escalation
+  text: Los lazos de la sangre se disolvieron, sepultados bajo el pánico general que
+    dominaba la ciudad.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Calles estrechas de Florencia donde una puerta entreabierta deja ver una
+      casa abandonada
+  claims:
+  - c-fe-medicina
+- scene: escalation
+  text: Los hermanos abandonaban a los hermanos, los tíos a los sobrinos, y muchas
+    madres se negaban a cuidar a sus hijos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Un niño sentado solo en los escalones de piedra de una iglesia florentina
+  claims:
+  - c-fe-medicina
+- scene: escalation
+  text: Nadie quería entrar en una casa donde alguien tosía sangre, por temor a no
+    salir vivo de allí.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Ventana enrejada de una casa noble donde alguien tose en la oscuridad interior
+  claims:
+  - c-fe-medicina
+- scene: escalation
+  text: Los enfermos morían solos en sus camas, sin consuelo espiritual ni una mano
+    que les alcanzara un jarro de agua.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Dormitorio medieval con un lecho de madera deshecho y una jarra rota en
+      el suelo
+  claims:
+  - c-fe-medicina
+- scene: escalation
+  text: Los sacerdotes huían de sus parroquias, y los notarios se negaban a redactar
+    los testamentos de los moribundos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Monasterio franciscano con el claustro desierto y las puertas del sagrario
+      abiertas
+  claims:
+  - c-fe-medicina
+- scene: escalation
+  text: Quienes aceptaban retirar los cadáveres eran hombres desesperados, presos
+    sacados de las cárceles a cambio de dinero.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Hombres con harapos y rostros tapados empujando una carreta de dos ruedas
+      por un callejón
+  claims:
+  - c-fe-medicina
+- scene: escalation
+  text: Cargaban carretas por las noches, apilando los cuerpos como fardos de tela
+    para llevarlos fuera de los muros.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Carreta mortuoria saliendo por la puerta de San Frediano hacia las colinas
+      de noche
+  claims:
+  - c-fe-medicina
+- scene: escalation
+  text: En Venecia, el gobierno de la república comprendió que las murallas no servían
+    para frenar este enemigo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.25
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: La plaza de San Marcos en Venecia con las góndolas cabeceando solas en el
+      agua turbia
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: El Gran Consejo nombró a tres magistrados extraordinarios, con plenos poderes
+    para contener el avance del mal.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: El Gran Consejo de Venecia reunido en silencio en la gran sala del Palacio
+      Ducal
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: 'Fue allí donde nació una de las instituciones más duraderas de la historia
+    sanitaria: la cuarentena.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Galera solitaria anclada a gran distancia en la laguna de Venecia con bandera
+      de aviso
+    banner:
+      title: Nace la cuarentena
+      date: '1348'
+      key_point: Venecia y el aislamiento de cuarenta días en el lazareto
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Todo barco que llegaba a la laguna debía fondear en islas aisladas, durante
+    cuarenta días completos antes de desembarcar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.25
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Reloj de arena sobre un atril de madera marcando el paso de las semanas
+      de aislamiento
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Crearon el primer lazareto del mundo en la isla de Santa María de Nazaret,
+    para aislar a tripulaciones sospechosas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: La pequeña isla de Santa María de Nazaret en la laguna veneciana rodeada
+      de juncos
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: 'Pero la cuarentena veneciana llegó tarde: la ciudad de los canales ya albergaba
+    la peste dentro de sus barrios.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Góndola fúnebre avanzando despacio por un canal secundario cubierto por
+      la niebla
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: En el fango y en los puentes, la plaga se extendió con la misma rapidez que
+    en las ciudades del interior.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Puente de piedra veneciano donde nadie cruza y las persianas de madera están
+      cerradas
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Otras villas intentaron medidas más brutales, buscando salvarse del destino
+    de sus vecinos más próximos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Camino de montaña hacia Pistoya cortado por una empalizada de troncos afilados
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: En Pistoya prohibieron a los ciudadanos recibir a parientes, si venían de
+    Florencia o de Pisa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Guardias con ballestas apuntando desde lo alto de una torre hacia unos viajeros
+      cansados
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Guardias armados vigilaban las puertas día y noche, expulsando a pedradas
+    a cualquier forastero que pidiera entrar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Viajeros arrodillados en el polvo suplicando entrar mientras los centinelas
+      niegan con la cabeza
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: En Milán, el señor Bernabò Visconti ordenó emparedar vivas a las familias
+    enteras donde se detectara un contagio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Albaniles en Milán levantando un muro de ladrillo fresco en el vano de una
+      puerta señorial
+    banner:
+      title: El cerco de Milán
+      date: '1348'
+      key_point: Bernabò Visconti empareda casas enteras
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Sellaban puertas y ventanas con ladrillos y argamasa, dejando que sanos y
+    enfermos perecieran juntos en la oscuridad.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.32
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Ventana sellada con argamasa húmeda desde donde asoma una mano que busca
+      luz
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Aquella crueldad implacable libró a Milán de la primera embestida, pero no
+    pudo evitar que el mal regresara después.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Las puertas macizas de la catedral de Milán vigiladas por soldados del señor
+      Visconti
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: En los campos abiertos, los campesinos morían sobre los surcos de trigo sin
+    que nadie recogiera las cosechas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Campo de trigo maduro pudriéndose al sol sin segar, con una hoz olvidada
+      en la tierra
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: El ganado vagaba sin rumbo por las colinas, y las ovejas perecían devoradas
+    por los lobos en los caminos desiertos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.24
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Rebaño de ovejas disperso por una colina yerma sin pastores ni perros de
+      guardia
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: 'Los monasterios quedaron vacíos: comunidades enteras de monjes desaparecieron
+    en cuestión de diez días.'
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Coro de una abadía con los libros de salmos abiertos en los atriles y bancos
+      vacíos
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Al no haber campanas para tantos entierros, las autoridades prohibieron los
+    toques de difuntos para no enloquecer a la gente.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Campanario de pueblo con la campana inmóvil atada con una soga de cáñamo
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: El silencio que siguió fue más aterrador, incluso, que el estruendo de los
+    carros mortuorios sobre el empedrado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Calle empedrada desierta en perspectiva con la luz dorada del atardecer
+      cayendo sobre el polvo
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: La primavera avanzaba, pero Europa ya no parecía un continente de hombres
+    vivos y mercados prósperos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.26
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Mercado cubierto medieval con los puestos de madera vacíos y tablones rotos
+      en el suelo
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Parecía una inmensa antesala del juicio final, donde cada amanecer amanecía
+    con menos rostros conocidos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Camino real bordeado de cruces de piedra que se pierde hacia el horizonte
+      solitario
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Y sin embargo, la peste apenas estaba empezando a recorrer la mitad de su
+    camino geográfico.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Frontera boscosa entre Francia y los Países Bajos con un puesto de guardia
+      desierto
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: Hacia el norte y hacia el oeste, grandes reinos enteros aún ignoraban lo que
+    cabalgaba hacia sus fronteras.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.24
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Puerto de Londres en el río Támesis con naves ancladas en la bruma matinal
+  claims:
+  - c-medidas-puertos
+- scene: escalation
+  text: En las islas británicas y en las tierras del Rin, el invierno aún mantenía
+    un engañoso espejismo de seguridad.
+  voice: narration
+  speaker: null
+  pause_after_ms: 2000
+  emotion:
+    emotion: melancholic
+    intensity: 0.22
+  music:
+    type: tension
+    mood: el colapso de las ciudades
+  visual:
+    shot: Río Rin con fortalezas en las colinas iluminadas por las últimas luces del
+      invierno
+  claims:
+  - c-medidas-puertos

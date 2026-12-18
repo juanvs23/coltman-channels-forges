@@ -100,12 +100,15 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
 
 ## La Peste Negra — pipeline (after Bathory)
 
-- [ ] **P1 — Expand to ~27+ min.** The 82-line/12-min script expands to chapter
-  length (point 1). Research/claims for the expansion: the existing script's
-  record + new located claims as needed (the script was loved; expansion keeps
-  its spine, deepens the acts). Prose in v3 style.
-- [ ] **P2–P6 — same pipeline** (segmenter → narration qw-a → music rule v2 →
-  images → composition → render).
+- [x] **P1 — Expand to ~27+ min.** The 82-line/12-min script expanded to full
+  chapter length (228 lines, 4,080 words, 29.99 min estimated duration):
+  - Prólogo: 23 lines (approved v3 prologue, `c-mesina-1347`)
+  - Acto 1 (context): 51 lines (`segmented-acto1.yaml`) — Caffa, las rutas genovesas, el asedio tártaro y el viaje de las galeras.
+  - Acto 2 (runway): 51 lines (`segmented-acto2.yaml`) — 1348, Marsella, Aviñón (Clemente VI y Guy de Chauliac), Boccaccio en Florencia, y el nacimiento de la cuarentena en Venecia.
+  - Acto 3 (conflict/payoff): 52 lines (`segmented-acto3.yaml`) — Inglaterra y París, los flagelantes, los pogromos y la revelación biológica de Yersinia pestis.
+  - Epílogo (consequences): 51 lines (`segmented-epilogo.yaml`) — Saldo demográfico (30+ millones de muertos), la quiebra del feudalismo, la Danza Macabra y la pregunta abierta al espectador.
+  - Verified: `narration_lint` passed with 0 violations across all checks; `guion.py` exit 0 (all 228 lines bound to `narrador-qw-a`); suite 233 OK.
+- [ ] **P2–P6 — same pipeline** (narration qw-a → music rule v2 → images → composition → render).
 
 ## Constraints
 
