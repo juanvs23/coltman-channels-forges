@@ -14,13 +14,11 @@ rendering are replaceable sockets behind it.
 ```
 channels/<id>/profile.yaml        the channel: identity, research regime,
                                   narrator, image law, SEO bounds, publication
-channels/<id>/<episode>-<date>/   a finished episode: the video, its audio,
-                                  images, composition and manifest — the date
-                                  is the publication date (operator rule
-                                  2026-12-18)
-production/                       staging for work in progress; it holds no
-                                  finished episode — those live under their
-                                  channel, named with the publication date
+channels/<id>/<episode>-<date>/   an episode: every video and its assets —
+                                  guion, audio, images, composition,
+                                  manifest — the date is the publication
+                                  date; before publication the folder
+                                  carries no date (operator rule 2026-12-18)
 catalogs/                        the taste: styles, voices, deliveries,
                                   directions, structures, music, transitions,
                                   media, research regimes, intensity instruments

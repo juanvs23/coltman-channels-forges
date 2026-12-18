@@ -108,11 +108,15 @@ own, and the manifest loader refuses it.
 `channels/profile.guide.yaml` is the only surface a new channel ever sees. If
 creating a channel needs a developer, this project is wrong.
 
-A finished episode lives under its channel:
+Every video and its assets live under its channel:
 `channels/<id>/<episode>-<YYYY-MM-DD>/`, the date being its publication date.
-`production/` is staging for work in progress and holds no finished episode —
-an episode moves into its channel at publication and takes the date then
-(operator rule, 2026-12-18).
+An episode's assets — guion, narration, music, images, composition, renders —
+are born in the channel folder and stay there through every production stage;
+nothing episode-related lives outside its channel. Before publication the
+folder carries no date (`channels/<id>/<episode>/`); at publication it takes
+the date. `production/` is no staging area for episodes — it was removed on
+2026-12-18, the day the rule was generalized from finished videos to every
+asset (operator rule).
 
 ```
 python3 tools/validate.py <id>     # every NAME resolves

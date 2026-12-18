@@ -24,13 +24,13 @@ HEADER = """\
 # (conflict/payoff) -> epilogue (consequences).
 # Sources:
 #   tests/e2e/prueba-prologo/hechos/a-peste-negra/segmented.yaml (approved v3 prologue)
-#   production/peste-negra/segmented-acto1.yaml                  (v3 production)
-#   production/peste-negra/segmented-acto2.yaml                  (v3 production)
-#   production/peste-negra/segmented-acto3.yaml                  (v3 production)
-#   production/peste-negra/segmented-epilogo.yaml                (v3 production)
+#   channels/pasado-oscuro/peste-negra/segmented-acto1.yaml      (v3 production)
+#   channels/pasado-oscuro/peste-negra/segmented-acto2.yaml      (v3 production)
+#   channels/pasado-oscuro/peste-negra/segmented-acto3.yaml      (v3 production)
+#   channels/pasado-oscuro/peste-negra/segmented-epilogo.yaml    (v3 production)
 #
 # Boundary pauses at act transitions are set to 2000 ms; ordinary pauses intact.
-# Regenerate with: python3 production/peste-negra/merge_chapter.py
+# Regenerate with: python3 channels/pasado-oscuro/peste-negra/merge_chapter.py
 # Source of truth for narration; lines-capitulo.yaml is the review index.
 # =============================================================================
 """

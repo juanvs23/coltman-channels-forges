@@ -130,6 +130,15 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
 
 ## Progress log
 
+- 2026-12-18 (placement fix): operator ruled the placement rule binds every
+  asset, not only finished videos («cada video y sus assets deben quedar en el
+  canal correspondiente»). Moved `production/peste-negra/` →
+  `channels/pasado-oscuro/peste-negra/` (no date until publication; it takes
+  the publication date then); `production/` removed. AGENTS.md §5 + README +
+  context.md + changelog updated; merge_chapter.py usage comments converted on
+  touch. Historical records (generated headers, earlier log entries) keep the
+  old paths on purpose — bathory precedent. Canonical locator from now on:
+  `channels/pasado-oscuro/peste-negra/`.
 - 2026-12-18 (peste P2 done): narration verified. 228/228 fragments (all
   narrador-qw-a, contiguous indices), 1767.8 s speech + 189.0 s authored
   pauses → joined 1955.58 s (32.6 min) 48 kHz mono. −18.1 LUFS (target −18

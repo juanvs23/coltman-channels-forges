@@ -2,6 +2,18 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-18 · The placement rule generalized: every video and its assets live under their channel
+
+Operator correction (2026-12-18): «se esta violando una regla de orden — cada
+video y sus assets deben quedar en el canal correspondiente». The rule
+codified this morning bound finished videos; La Peste Negra's assets (guion,
+narration, fragments — P2 complete) had been staged in `production/peste-negra/`.
+The rule now binds every asset from birth: moved to
+`channels/pasado-oscuro/peste-negra/` (no date until publication; it takes the
+publication date then). `production/` is removed — episode assets are never
+staged outside their channel. Codified in AGENTS.md §5, README and
+docs/context.md.
+
 ## 2026-12-18 · Bathory & 3 Shorts scheduled on YouTube; ready for La Peste Negra
 
 Operator command («colocalos a la fecha por defecto», «sube los shorts y pasa
