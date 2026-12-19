@@ -133,7 +133,12 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
   Generator committed earlier (`generate_images.py`, walk-up root). PNGs
   gitignored (Bathory precedent). Visual spot-check pending operator review
   (this model has no image vision); no known defect flagged by generation.
-- [ ] **P5–P6 — composition → render.**
+- [x] **P5 — Composition.** Built with `composition/build_composition.py`
+  (adapted from Bathory, walk-up root). 228 lines/stills, 23 banners (0
+  overlaps, 0 shifts), 5 act-boundary tickers+timeline windows. HyperFrames
+  check: 0 errors, 0 warnings. Total 1956.785 s, audio 1955.581 s.
+- [~] **P6 — Render (IN PROGRESS).** `hyperframes@0.9.104 render --workers 2`
+  → `peste-negra.mp4` (background). Verify duration/streams on completion.
 - [ ] **P7 — Publish + shorts (operator decision).** Proposal (2026-12-18):
   long **Sun 2026-12-27 19:00:00 America/Bogota (−05:00)**, then 3 shorts
   staggered: **Mon 2026-12-28 19:00**, **Wed 2026-12-30 19:00**, **Fri

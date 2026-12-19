@@ -1,0 +1,1119 @@
+<!doctype html>
+<html lang="es" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1280, height=720" />
+    <script src="gsap.min.js"></script>
+    <style>
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1280px; height:720px; overflow:hidden; background:#0b0a09; }
+      #root { width:100%; height:100%; position:relative; }
+      .still { position:absolute; inset:0; width:1280px; height:720px; object-fit:cover; }
+      .banner { position:absolute; left:64px; bottom:92px; width:800px; display:flex; gap:18px;
+                 align-items:center; padding:18px 22px; background:rgba(12,10,8,0.84);
+                 border-left:3px solid #c8a86a; }
+      .banner-date { font-family:Georgia, serif; font-size:19px; letter-spacing:3px;
+                      text-transform:uppercase; color:#c8a86a; }
+      .banner-title { font-family:Georgia, serif; font-size:31px; line-height:1.15; color:#f0e6d2; margin-top:2px; }
+      .banner-key { font-family:Georgia, serif; font-style:italic; font-size:19px; color:#cdbfa4; margin-top:4px; }
+      .ticker { position:absolute; top:0; left:0; width:1280px; height:40px; overflow:hidden;
+                 background:rgba(10,8,6,0.88); border-bottom:1px solid rgba(200,168,106,0.55);
+                 display:flex; align-items:center; }
+      .ticker-track { width:max-content; display:flex; white-space:nowrap; }
+      .tick { margin-right:56px; font-family:Georgia, serif; font-size:19px; color:#ddd0b8; }
+      .tick b { color:#c8a86a; font-weight:normal; letter-spacing:1px; margin-right:10px; }
+      #svg-overlay { position:absolute; inset:0; pointer-events:none; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="1956.785" data-width="1280" data-height="720">
+      <img id="ln0" class="clip still" src="line-001.png" data-start="0.000" data-duration="10.295" data-track-index="0" />
+      <img id="ln1" class="clip still" src="line-002.png" data-start="9.695" data-duration="6.023" data-track-index="1" />
+      <img id="ln2" class="clip still" src="line-003.png" data-start="15.118" data-duration="8.898" data-track-index="2" />
+      <img id="ln3" class="clip still" src="line-004.png" data-start="23.416" data-duration="7.544" data-track-index="3" />
+      <img id="ln4" class="clip still" src="line-005.png" data-start="30.360" data-duration="9.474" data-track-index="4" />
+      <img id="ln5" class="clip still" src="line-006.png" data-start="39.234" data-duration="11.469" data-track-index="5" />
+      <img id="ln6" class="clip still" src="line-007.png" data-start="50.103" data-duration="8.910" data-track-index="6" />
+      <img id="ln7" class="clip still" src="line-008.png" data-start="58.413" data-duration="8.638" data-track-index="7" />
+      <img id="ln8" class="clip still" src="line-009.png" data-start="66.451" data-duration="8.905" data-track-index="8" />
+      <img id="ln9" class="clip still" src="line-010.png" data-start="74.756" data-duration="9.261" data-track-index="9" />
+      <img id="ln10" class="clip still" src="line-011.png" data-start="83.417" data-duration="10.803" data-track-index="10" />
+      <img id="ln11" class="clip still" src="line-012.png" data-start="93.620" data-duration="8.776" data-track-index="11" />
+      <img id="ln12" class="clip still" src="line-013.png" data-start="101.796" data-duration="10.013" data-track-index="12" />
+      <img id="ln13" class="clip still" src="line-014.png" data-start="111.209" data-duration="10.214" data-track-index="13" />
+      <img id="ln14" class="clip still" src="line-015.png" data-start="120.823" data-duration="7.535" data-track-index="14" />
+      <img id="ln15" class="clip still" src="line-016.png" data-start="127.758" data-duration="10.553" data-track-index="15" />
+      <img id="ln16" class="clip still" src="line-017.png" data-start="137.711" data-duration="10.791" data-track-index="16" />
+      <img id="ln17" class="clip still" src="line-018.png" data-start="147.902" data-duration="10.545" data-track-index="17" />
+      <img id="ln18" class="clip still" src="line-019.png" data-start="157.847" data-duration="8.029" data-track-index="18" />
+      <img id="ln19" class="clip still" src="line-020.png" data-start="165.276" data-duration="8.660" data-track-index="19" />
+      <img id="ln20" class="clip still" src="line-021.png" data-start="173.336" data-duration="11.292" data-track-index="20" />
+      <img id="ln21" class="clip still" src="line-022.png" data-start="184.028" data-duration="9.716" data-track-index="21" />
+      <img id="ln22" class="clip still" src="line-023.png" data-start="193.144" data-duration="8.677" data-track-index="22" />
+      <img id="ln23" class="clip still" src="line-024.png" data-start="201.221" data-duration="7.031" data-track-index="23" />
+      <img id="ln24" class="clip still" src="line-025.png" data-start="207.652" data-duration="8.343" data-track-index="24" />
+      <img id="ln25" class="clip still" src="line-026.png" data-start="215.395" data-duration="6.392" data-track-index="25" />
+      <img id="ln26" class="clip still" src="line-027.png" data-start="221.187" data-duration="8.939" data-track-index="26" />
+      <img id="ln27" class="clip still" src="line-028.png" data-start="229.526" data-duration="7.247" data-track-index="27" />
+      <img id="ln28" class="clip still" src="line-029.png" data-start="236.173" data-duration="7.474" data-track-index="28" />
+      <img id="ln29" class="clip still" src="line-030.png" data-start="243.047" data-duration="8.424" data-track-index="29" />
+      <img id="ln30" class="clip still" src="line-031.png" data-start="250.871" data-duration="8.520" data-track-index="30" />
+      <img id="ln31" class="clip still" src="line-032.png" data-start="258.791" data-duration="8.678" data-track-index="31" />
+      <img id="ln32" class="clip still" src="line-033.png" data-start="266.869" data-duration="9.085" data-track-index="32" />
+      <img id="ln33" class="clip still" src="line-034.png" data-start="275.354" data-duration="8.647" data-track-index="33" />
+      <img id="ln34" class="clip still" src="line-035.png" data-start="283.401" data-duration="8.362" data-track-index="34" />
+      <img id="ln35" class="clip still" src="line-036.png" data-start="291.163" data-duration="9.098" data-track-index="35" />
+      <img id="ln36" class="clip still" src="line-037.png" data-start="299.661" data-duration="7.730" data-track-index="36" />
+      <img id="ln37" class="clip still" src="line-038.png" data-start="306.791" data-duration="8.370" data-track-index="37" />
+      <img id="ln38" class="clip still" src="line-039.png" data-start="314.561" data-duration="9.105" data-track-index="38" />
+      <img id="ln39" class="clip still" src="line-040.png" data-start="323.066" data-duration="9.718" data-track-index="39" />
+      <img id="ln40" class="clip still" src="line-041.png" data-start="332.184" data-duration="8.230" data-track-index="40" />
+      <img id="ln41" class="clip still" src="line-042.png" data-start="339.814" data-duration="8.284" data-track-index="41" />
+      <img id="ln42" class="clip still" src="line-043.png" data-start="347.498" data-duration="8.235" data-track-index="42" />
+      <img id="ln43" class="clip still" src="line-044.png" data-start="355.133" data-duration="7.981" data-track-index="43" />
+      <img id="ln44" class="clip still" src="line-045.png" data-start="362.514" data-duration="8.005" data-track-index="44" />
+      <img id="ln45" class="clip still" src="line-046.png" data-start="369.919" data-duration="8.559" data-track-index="45" />
+      <img id="ln46" class="clip still" src="line-047.png" data-start="377.878" data-duration="8.315" data-track-index="46" />
+      <img id="ln47" class="clip still" src="line-048.png" data-start="385.593" data-duration="9.105" data-track-index="47" />
+      <img id="ln48" class="clip still" src="line-049.png" data-start="394.098" data-duration="7.948" data-track-index="48" />
+      <img id="ln49" class="clip still" src="line-050.png" data-start="401.446" data-duration="8.980" data-track-index="49" />
+      <img id="ln50" class="clip still" src="line-051.png" data-start="409.826" data-duration="8.949" data-track-index="50" />
+      <img id="ln51" class="clip still" src="line-052.png" data-start="418.175" data-duration="8.169" data-track-index="51" />
+      <img id="ln52" class="clip still" src="line-053.png" data-start="425.744" data-duration="8.859" data-track-index="52" />
+      <img id="ln53" class="clip still" src="line-054.png" data-start="434.003" data-duration="7.787" data-track-index="53" />
+      <img id="ln54" class="clip still" src="line-055.png" data-start="441.190" data-duration="8.344" data-track-index="54" />
+      <img id="ln55" class="clip still" src="line-056.png" data-start="448.934" data-duration="9.423" data-track-index="55" />
+      <img id="ln56" class="clip still" src="line-057.png" data-start="457.757" data-duration="8.254" data-track-index="56" />
+      <img id="ln57" class="clip still" src="line-058.png" data-start="465.411" data-duration="9.523" data-track-index="57" />
+      <img id="ln58" class="clip still" src="line-059.png" data-start="474.334" data-duration="7.134" data-track-index="58" />
+      <img id="ln59" class="clip still" src="line-060.png" data-start="480.868" data-duration="11.025" data-track-index="59" />
+      <img id="ln60" class="clip still" src="line-061.png" data-start="491.293" data-duration="9.150" data-track-index="60" />
+      <img id="ln61" class="clip still" src="line-062.png" data-start="499.843" data-duration="9.745" data-track-index="61" />
+      <img id="ln62" class="clip still" src="line-063.png" data-start="508.988" data-duration="9.174" data-track-index="62" />
+      <img id="ln63" class="clip still" src="line-064.png" data-start="517.562" data-duration="8.924" data-track-index="63" />
+      <img id="ln64" class="clip still" src="line-065.png" data-start="525.886" data-duration="7.659" data-track-index="64" />
+      <img id="ln65" class="clip still" src="line-066.png" data-start="532.945" data-duration="10.560" data-track-index="65" />
+      <img id="ln66" class="clip still" src="line-067.png" data-start="542.905" data-duration="9.289" data-track-index="66" />
+      <img id="ln67" class="clip still" src="line-068.png" data-start="551.594" data-duration="9.738" data-track-index="67" />
+      <img id="ln68" class="clip still" src="line-069.png" data-start="560.732" data-duration="8.872" data-track-index="68" />
+      <img id="ln69" class="clip still" src="line-070.png" data-start="569.004" data-duration="8.879" data-track-index="69" />
+      <img id="ln70" class="clip still" src="line-071.png" data-start="577.283" data-duration="8.946" data-track-index="70" />
+      <img id="ln71" class="clip still" src="line-072.png" data-start="585.629" data-duration="10.663" data-track-index="71" />
+      <img id="ln72" class="clip still" src="line-073.png" data-start="595.692" data-duration="8.934" data-track-index="72" />
+      <img id="ln73" class="clip still" src="line-074.png" data-start="604.026" data-duration="9.623" data-track-index="73" />
+      <img id="ln74" class="clip still" src="line-075.png" data-start="613.049" data-duration="7.536" data-track-index="74" />
+      <img id="ln75" class="clip still" src="line-076.png" data-start="619.985" data-duration="8.040" data-track-index="75" />
+      <img id="ln76" class="clip still" src="line-077.png" data-start="627.425" data-duration="7.852" data-track-index="76" />
+      <img id="ln77" class="clip still" src="line-078.png" data-start="634.677" data-duration="7.947" data-track-index="77" />
+      <img id="ln78" class="clip still" src="line-079.png" data-start="642.024" data-duration="8.119" data-track-index="78" />
+      <img id="ln79" class="clip still" src="line-080.png" data-start="649.543" data-duration="8.991" data-track-index="79" />
+      <img id="ln80" class="clip still" src="line-081.png" data-start="657.934" data-duration="9.198" data-track-index="80" />
+      <img id="ln81" class="clip still" src="line-082.png" data-start="666.532" data-duration="10.032" data-track-index="81" />
+      <img id="ln82" class="clip still" src="line-083.png" data-start="675.964" data-duration="7.667" data-track-index="82" />
+      <img id="ln83" class="clip still" src="line-084.png" data-start="683.031" data-duration="9.039" data-track-index="83" />
+      <img id="ln84" class="clip still" src="line-085.png" data-start="691.470" data-duration="9.362" data-track-index="84" />
+      <img id="ln85" class="clip still" src="line-086.png" data-start="700.232" data-duration="9.723" data-track-index="85" />
+      <img id="ln86" class="clip still" src="line-087.png" data-start="709.355" data-duration="8.839" data-track-index="86" />
+      <img id="ln87" class="clip still" src="line-088.png" data-start="717.594" data-duration="8.697" data-track-index="87" />
+      <img id="ln88" class="clip still" src="line-089.png" data-start="725.691" data-duration="9.219" data-track-index="88" />
+      <img id="ln89" class="clip still" src="line-090.png" data-start="734.310" data-duration="8.745" data-track-index="89" />
+      <img id="ln90" class="clip still" src="line-091.png" data-start="742.455" data-duration="9.014" data-track-index="90" />
+      <img id="ln91" class="clip still" src="line-092.png" data-start="750.869" data-duration="11.475" data-track-index="91" />
+      <img id="ln92" class="clip still" src="line-093.png" data-start="761.744" data-duration="9.962" data-track-index="92" />
+      <img id="ln93" class="clip still" src="line-094.png" data-start="771.106" data-duration="10.511" data-track-index="93" />
+      <img id="ln94" class="clip still" src="line-095.png" data-start="781.017" data-duration="9.449" data-track-index="94" />
+      <img id="ln95" class="clip still" src="line-096.png" data-start="789.866" data-duration="7.740" data-track-index="95" />
+      <img id="ln96" class="clip still" src="line-097.png" data-start="797.006" data-duration="9.258" data-track-index="96" />
+      <img id="ln97" class="clip still" src="line-098.png" data-start="805.664" data-duration="8.402" data-track-index="97" />
+      <img id="ln98" class="clip still" src="line-099.png" data-start="813.466" data-duration="9.273" data-track-index="98" />
+      <img id="ln99" class="clip still" src="line-100.png" data-start="822.139" data-duration="9.382" data-track-index="99" />
+      <img id="ln100" class="clip still" src="line-101.png" data-start="830.921" data-duration="10.816" data-track-index="100" />
+      <img id="ln101" class="clip still" src="line-102.png" data-start="841.137" data-duration="8.942" data-track-index="101" />
+      <img id="ln102" class="clip still" src="line-103.png" data-start="849.479" data-duration="8.117" data-track-index="102" />
+      <img id="ln103" class="clip still" src="line-104.png" data-start="856.996" data-duration="9.525" data-track-index="103" />
+      <img id="ln104" class="clip still" src="line-105.png" data-start="865.921" data-duration="8.067" data-track-index="104" />
+      <img id="ln105" class="clip still" src="line-106.png" data-start="873.388" data-duration="9.713" data-track-index="105" />
+      <img id="ln106" class="clip still" src="line-107.png" data-start="882.501" data-duration="9.470" data-track-index="106" />
+      <img id="ln107" class="clip still" src="line-108.png" data-start="891.371" data-duration="8.690" data-track-index="107" />
+      <img id="ln108" class="clip still" src="line-109.png" data-start="899.461" data-duration="7.986" data-track-index="108" />
+      <img id="ln109" class="clip still" src="line-110.png" data-start="906.847" data-duration="9.482" data-track-index="109" />
+      <img id="ln110" class="clip still" src="line-111.png" data-start="915.729" data-duration="7.928" data-track-index="110" />
+      <img id="ln111" class="clip still" src="line-112.png" data-start="923.057" data-duration="9.806" data-track-index="111" />
+      <img id="ln112" class="clip still" src="line-113.png" data-start="932.263" data-duration="10.280" data-track-index="112" />
+      <img id="ln113" class="clip still" src="line-114.png" data-start="941.943" data-duration="9.433" data-track-index="113" />
+      <img id="ln114" class="clip still" src="line-115.png" data-start="950.776" data-duration="8.877" data-track-index="114" />
+      <img id="ln115" class="clip still" src="line-116.png" data-start="959.053" data-duration="8.435" data-track-index="115" />
+      <img id="ln116" class="clip still" src="line-117.png" data-start="966.888" data-duration="9.939" data-track-index="116" />
+      <img id="ln117" class="clip still" src="line-118.png" data-start="976.227" data-duration="8.731" data-track-index="117" />
+      <img id="ln118" class="clip still" src="line-119.png" data-start="984.358" data-duration="9.596" data-track-index="118" />
+      <img id="ln119" class="clip still" src="line-120.png" data-start="993.354" data-duration="9.665" data-track-index="119" />
+      <img id="ln120" class="clip still" src="line-121.png" data-start="1002.419" data-duration="8.230" data-track-index="120" />
+      <img id="ln121" class="clip still" src="line-122.png" data-start="1010.049" data-duration="9.755" data-track-index="121" />
+      <img id="ln122" class="clip still" src="line-123.png" data-start="1019.204" data-duration="8.036" data-track-index="122" />
+      <img id="ln123" class="clip still" src="line-124.png" data-start="1026.640" data-duration="8.963" data-track-index="123" />
+      <img id="ln124" class="clip still" src="line-125.png" data-start="1035.003" data-duration="10.963" data-track-index="124" />
+      <img id="ln125" class="clip still" src="line-126.png" data-start="1045.366" data-duration="7.900" data-track-index="125" />
+      <img id="ln126" class="clip still" src="line-127.png" data-start="1052.666" data-duration="7.474" data-track-index="126" />
+      <img id="ln127" class="clip still" src="line-128.png" data-start="1059.540" data-duration="7.627" data-track-index="127" />
+      <img id="ln128" class="clip still" src="line-129.png" data-start="1066.567" data-duration="8.018" data-track-index="128" />
+      <img id="ln129" class="clip still" src="line-130.png" data-start="1073.985" data-duration="9.396" data-track-index="129" />
+      <img id="ln130" class="clip still" src="line-131.png" data-start="1082.781" data-duration="10.534" data-track-index="130" />
+      <img id="ln131" class="clip still" src="line-132.png" data-start="1092.715" data-duration="8.054" data-track-index="131" />
+      <img id="ln132" class="clip still" src="line-133.png" data-start="1100.169" data-duration="9.856" data-track-index="132" />
+      <img id="ln133" class="clip still" src="line-134.png" data-start="1109.425" data-duration="8.281" data-track-index="133" />
+      <img id="ln134" class="clip still" src="line-135.png" data-start="1117.106" data-duration="9.831" data-track-index="134" />
+      <img id="ln135" class="clip still" src="line-136.png" data-start="1126.337" data-duration="9.667" data-track-index="135" />
+      <img id="ln136" class="clip still" src="line-137.png" data-start="1135.404" data-duration="9.893" data-track-index="136" />
+      <img id="ln137" class="clip still" src="line-138.png" data-start="1144.697" data-duration="10.558" data-track-index="137" />
+      <img id="ln138" class="clip still" src="line-139.png" data-start="1154.655" data-duration="8.939" data-track-index="138" />
+      <img id="ln139" class="clip still" src="line-140.png" data-start="1162.994" data-duration="9.741" data-track-index="139" />
+      <img id="ln140" class="clip still" src="line-141.png" data-start="1172.135" data-duration="10.444" data-track-index="140" />
+      <img id="ln141" class="clip still" src="line-142.png" data-start="1181.979" data-duration="8.804" data-track-index="141" />
+      <img id="ln142" class="clip still" src="line-143.png" data-start="1190.183" data-duration="10.124" data-track-index="142" />
+      <img id="ln143" class="clip still" src="line-144.png" data-start="1199.707" data-duration="8.547" data-track-index="143" />
+      <img id="ln144" class="clip still" src="line-145.png" data-start="1207.654" data-duration="9.539" data-track-index="144" />
+      <img id="ln145" class="clip still" src="line-146.png" data-start="1216.593" data-duration="10.407" data-track-index="145" />
+      <img id="ln146" class="clip still" src="line-147.png" data-start="1226.400" data-duration="9.604" data-track-index="146" />
+      <img id="ln147" class="clip still" src="line-148.png" data-start="1235.404" data-duration="11.401" data-track-index="147" />
+      <img id="ln148" class="clip still" src="line-149.png" data-start="1246.205" data-duration="10.778" data-track-index="148" />
+      <img id="ln149" class="clip still" src="line-150.png" data-start="1256.383" data-duration="9.686" data-track-index="149" />
+      <img id="ln150" class="clip still" src="line-151.png" data-start="1265.469" data-duration="8.513" data-track-index="150" />
+      <img id="ln151" class="clip still" src="line-152.png" data-start="1273.382" data-duration="9.275" data-track-index="151" />
+      <img id="ln152" class="clip still" src="line-153.png" data-start="1282.057" data-duration="11.403" data-track-index="152" />
+      <img id="ln153" class="clip still" src="line-154.png" data-start="1292.860" data-duration="9.600" data-track-index="153" />
+      <img id="ln154" class="clip still" src="line-155.png" data-start="1301.860" data-duration="9.089" data-track-index="154" />
+      <img id="ln155" class="clip still" src="line-156.png" data-start="1310.349" data-duration="9.132" data-track-index="155" />
+      <img id="ln156" class="clip still" src="line-157.png" data-start="1318.881" data-duration="9.676" data-track-index="156" />
+      <img id="ln157" class="clip still" src="line-158.png" data-start="1327.957" data-duration="8.721" data-track-index="157" />
+      <img id="ln158" class="clip still" src="line-159.png" data-start="1336.078" data-duration="9.684" data-track-index="158" />
+      <img id="ln159" class="clip still" src="line-160.png" data-start="1345.162" data-duration="8.685" data-track-index="159" />
+      <img id="ln160" class="clip still" src="line-161.png" data-start="1353.247" data-duration="10.070" data-track-index="160" />
+      <img id="ln161" class="clip still" src="line-162.png" data-start="1362.717" data-duration="9.260" data-track-index="161" />
+      <img id="ln162" class="clip still" src="line-163.png" data-start="1371.377" data-duration="10.024" data-track-index="162" />
+      <img id="ln163" class="clip still" src="line-164.png" data-start="1380.801" data-duration="9.974" data-track-index="163" />
+      <img id="ln164" class="clip still" src="line-165.png" data-start="1390.175" data-duration="10.732" data-track-index="164" />
+      <img id="ln165" class="clip still" src="line-166.png" data-start="1400.307" data-duration="7.681" data-track-index="165" />
+      <img id="ln166" class="clip still" src="line-167.png" data-start="1407.388" data-duration="9.792" data-track-index="166" />
+      <img id="ln167" class="clip still" src="line-168.png" data-start="1416.580" data-duration="9.427" data-track-index="167" />
+      <img id="ln168" class="clip still" src="line-169.png" data-start="1425.407" data-duration="9.027" data-track-index="168" />
+      <img id="ln169" class="clip still" src="line-170.png" data-start="1433.834" data-duration="9.640" data-track-index="169" />
+      <img id="ln170" class="clip still" src="line-171.png" data-start="1442.874" data-duration="8.310" data-track-index="170" />
+      <img id="ln171" class="clip still" src="line-172.png" data-start="1450.584" data-duration="9.256" data-track-index="171" />
+      <img id="ln172" class="clip still" src="line-173.png" data-start="1459.240" data-duration="8.560" data-track-index="172" />
+      <img id="ln173" class="clip still" src="line-174.png" data-start="1467.200" data-duration="9.246" data-track-index="173" />
+      <img id="ln174" class="clip still" src="line-175.png" data-start="1475.846" data-duration="8.905" data-track-index="174" />
+      <img id="ln175" class="clip still" src="line-176.png" data-start="1484.151" data-duration="10.033" data-track-index="175" />
+      <img id="ln176" class="clip still" src="line-177.png" data-start="1493.584" data-duration="10.564" data-track-index="176" />
+      <img id="ln177" class="clip still" src="line-178.png" data-start="1503.548" data-duration="9.204" data-track-index="177" />
+      <img id="ln178" class="clip still" src="line-179.png" data-start="1512.152" data-duration="10.691" data-track-index="178" />
+      <img id="ln179" class="clip still" src="line-180.png" data-start="1522.243" data-duration="8.107" data-track-index="179" />
+      <img id="ln180" class="clip still" src="line-181.png" data-start="1529.750" data-duration="9.368" data-track-index="180" />
+      <img id="ln181" class="clip still" src="line-182.png" data-start="1538.518" data-duration="11.435" data-track-index="181" />
+      <img id="ln182" class="clip still" src="line-183.png" data-start="1549.353" data-duration="9.783" data-track-index="182" />
+      <img id="ln183" class="clip still" src="line-184.png" data-start="1558.536" data-duration="9.755" data-track-index="183" />
+      <img id="ln184" class="clip still" src="line-185.png" data-start="1567.691" data-duration="8.519" data-track-index="184" />
+      <img id="ln185" class="clip still" src="line-186.png" data-start="1575.610" data-duration="8.065" data-track-index="185" />
+      <img id="ln186" class="clip still" src="line-187.png" data-start="1583.075" data-duration="10.085" data-track-index="186" />
+      <img id="ln187" class="clip still" src="line-188.png" data-start="1592.560" data-duration="9.083" data-track-index="187" />
+      <img id="ln188" class="clip still" src="line-189.png" data-start="1601.043" data-duration="9.442" data-track-index="188" />
+      <img id="ln189" class="clip still" src="line-190.png" data-start="1609.885" data-duration="8.295" data-track-index="189" />
+      <img id="ln190" class="clip still" src="line-191.png" data-start="1617.580" data-duration="9.539" data-track-index="190" />
+      <img id="ln191" class="clip still" src="line-192.png" data-start="1626.519" data-duration="9.182" data-track-index="191" />
+      <img id="ln192" class="clip still" src="line-193.png" data-start="1635.101" data-duration="10.060" data-track-index="192" />
+      <img id="ln193" class="clip still" src="line-194.png" data-start="1644.561" data-duration="10.502" data-track-index="193" />
+      <img id="ln194" class="clip still" src="line-195.png" data-start="1654.463" data-duration="8.940" data-track-index="194" />
+      <img id="ln195" class="clip still" src="line-196.png" data-start="1662.803" data-duration="9.381" data-track-index="195" />
+      <img id="ln196" class="clip still" src="line-197.png" data-start="1671.584" data-duration="8.670" data-track-index="196" />
+      <img id="ln197" class="clip still" src="line-198.png" data-start="1679.654" data-duration="9.837" data-track-index="197" />
+      <img id="ln198" class="clip still" src="line-199.png" data-start="1688.891" data-duration="9.053" data-track-index="198" />
+      <img id="ln199" class="clip still" src="line-200.png" data-start="1697.344" data-duration="9.948" data-track-index="199" />
+      <img id="ln200" class="clip still" src="line-201.png" data-start="1706.692" data-duration="9.798" data-track-index="200" />
+      <img id="ln201" class="clip still" src="line-202.png" data-start="1715.890" data-duration="10.965" data-track-index="201" />
+      <img id="ln202" class="clip still" src="line-203.png" data-start="1726.255" data-duration="9.192" data-track-index="202" />
+      <img id="ln203" class="clip still" src="line-204.png" data-start="1734.847" data-duration="9.359" data-track-index="203" />
+      <img id="ln204" class="clip still" src="line-205.png" data-start="1743.606" data-duration="9.147" data-track-index="204" />
+      <img id="ln205" class="clip still" src="line-206.png" data-start="1752.153" data-duration="11.122" data-track-index="205" />
+      <img id="ln206" class="clip still" src="line-207.png" data-start="1762.675" data-duration="11.307" data-track-index="206" />
+      <img id="ln207" class="clip still" src="line-208.png" data-start="1773.382" data-duration="8.553" data-track-index="207" />
+      <img id="ln208" class="clip still" src="line-209.png" data-start="1781.335" data-duration="8.619" data-track-index="208" />
+      <img id="ln209" class="clip still" src="line-210.png" data-start="1789.354" data-duration="9.442" data-track-index="209" />
+      <img id="ln210" class="clip still" src="line-211.png" data-start="1798.196" data-duration="9.585" data-track-index="210" />
+      <img id="ln211" class="clip still" src="line-212.png" data-start="1807.181" data-duration="9.666" data-track-index="211" />
+      <img id="ln212" class="clip still" src="line-213.png" data-start="1816.247" data-duration="9.307" data-track-index="212" />
+      <img id="ln213" class="clip still" src="line-214.png" data-start="1824.954" data-duration="8.782" data-track-index="213" />
+      <img id="ln214" class="clip still" src="line-215.png" data-start="1833.136" data-duration="9.399" data-track-index="214" />
+      <img id="ln215" class="clip still" src="line-216.png" data-start="1841.935" data-duration="9.999" data-track-index="215" />
+      <img id="ln216" class="clip still" src="line-217.png" data-start="1851.334" data-duration="9.032" data-track-index="216" />
+      <img id="ln217" class="clip still" src="line-218.png" data-start="1859.766" data-duration="9.429" data-track-index="217" />
+      <img id="ln218" class="clip still" src="line-219.png" data-start="1868.595" data-duration="9.736" data-track-index="218" />
+      <img id="ln219" class="clip still" src="line-220.png" data-start="1877.731" data-duration="9.540" data-track-index="219" />
+      <img id="ln220" class="clip still" src="line-221.png" data-start="1886.671" data-duration="11.025" data-track-index="220" />
+      <img id="ln221" class="clip still" src="line-222.png" data-start="1897.096" data-duration="9.563" data-track-index="221" />
+      <img id="ln222" class="clip still" src="line-223.png" data-start="1906.059" data-duration="9.954" data-track-index="222" />
+      <img id="ln223" class="clip still" src="line-224.png" data-start="1915.413" data-duration="7.118" data-track-index="223" />
+      <img id="ln224" class="clip still" src="line-225.png" data-start="1921.931" data-duration="9.500" data-track-index="224" />
+      <img id="ln225" class="clip still" src="line-226.png" data-start="1930.831" data-duration="8.908" data-track-index="225" />
+      <img id="ln226" class="clip still" src="line-227.png" data-start="1939.139" data-duration="9.503" data-track-index="226" />
+      <img id="ln227" class="clip still" src="line-228.png" data-start="1948.042" data-duration="8.743" data-track-index="227" />
+      <div id="bnr1" class="clip banner" style="opacity:0" data-start="0.500" data-duration="7.300" data-track-index="301">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1347</text></svg>
+        <div class="banner-body"><div class="banner-date">1347</div><div class="banner-title">La llegada a Mesina</div><div class="banner-key">Galeras de Génova con tripulación muerta o agonizando</div></div>
+      </div>
+      <div id="bnr6" class="clip banner" style="opacity:0" data-start="39.734" data-duration="7.300" data-track-index="306">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1347</text></svg>
+        <div class="banner-body"><div class="banner-date">1347</div><div class="banner-title">Puertos que cierran</div><div class="banner-key">Varios puertos cierran sus puertas a barcos nuevos</div></div>
+      </div>
+      <div id="bnr23" class="clip banner" style="opacity:0" data-start="193.644" data-duration="7.300" data-track-index="323">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1347</text></svg>
+        <div class="banner-body"><div class="banner-date">1347</div><div class="banner-title">El barco de Mesina</div><div class="banner-key">Un barco sin ejército abre la pregunta del episodio</div></div>
+      </div>
+      <div id="bnr24" class="clip banner" style="opacity:0" data-start="201.721" data-duration="6.431" data-track-index="324">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1347</text></svg>
+        <div class="banner-body"><div class="banner-date">1347</div><div class="banner-title">El mundo antes de la peste</div><div class="banner-key">Las rutas marítimas del Mediterráneo</div></div>
+      </div>
+      <div id="bnr29" class="clip banner" style="opacity:0" data-start="236.673" data-duration="6.874" data-track-index="329">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1346</text></svg>
+        <div class="banner-body"><div class="banner-date">1346</div><div class="banner-title">La factoría de Caffa</div><div class="banner-key">El nudo comercial del Mar Negro</div></div>
+      </div>
+      <div id="bnr40" class="clip banner" style="opacity:0" data-start="323.566" data-duration="7.300" data-track-index="340">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1346</text></svg>
+        <div class="banner-body"><div class="banner-date">1346</div><div class="banner-title">El asedio de Caffa</div><div class="banner-key">Los mongoles y el misterio de las catapultas</div></div>
+      </div>
+      <div id="bnr55" class="clip banner" style="opacity:0" data-start="441.690" data-duration="7.300" data-track-index="355">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>oct 1347</text></svg>
+        <div class="banner-body"><div class="banner-date">oct 1347</div><div class="banner-title">Llegada a Sicilia</div><div class="banner-key">Las galeras infectadas entran en Mesina</div></div>
+      </div>
+      <div id="bnr71" class="clip banner" style="opacity:0" data-start="577.783" data-duration="7.300" data-track-index="371">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>dic 1347</text></svg>
+        <div class="banner-body"><div class="banner-date">dic 1347</div><div class="banner-title">Rechazadas en Génova</div><div class="banner-key">Las naves huyen hacia Marsella</div></div>
+      </div>
+      <div id="bnr75" class="clip banner" style="opacity:0" data-start="613.549" data-duration="6.936" data-track-index="375">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1348</text></svg>
+        <div class="banner-body"><div class="banner-date">1348</div><div class="banner-title">1348: La plaga en tierra firme</div><div class="banner-key">Marsella, Aviñón y el valle del Ródano</div></div>
+      </div>
+      <div id="bnr79" class="clip banner" style="opacity:0" data-start="642.524" data-duration="7.300" data-track-index="379">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1348</text></svg>
+        <div class="banner-body"><div class="banner-date">1348</div><div class="banner-title">Aviñón y el Papa</div><div class="banner-key">Clemente VI entre las hogueras purificadoras</div></div>
+      </div>
+      <div id="bnr93" class="clip banner" style="opacity:0" data-start="762.244" data-duration="7.300" data-track-index="393">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1348</text></svg>
+        <div class="banner-body"><div class="banner-date">1348</div><div class="banner-title">Florencia y Boccaccio</div><div class="banner-key">El testimonio del Decamerón sobre el desastre</div></div>
+      </div>
+      <div id="bnr105" class="clip banner" style="opacity:0" data-start="866.421" data-duration="7.300" data-track-index="405">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1348</text></svg>
+        <div class="banner-body"><div class="banner-date">1348</div><div class="banner-title">Nace la cuarentena</div><div class="banner-key">Venecia y el aislamiento de cuarenta días en el lazareto</div></div>
+      </div>
+      <div id="bnr113" class="clip banner" style="opacity:0" data-start="932.763" data-duration="7.300" data-track-index="413">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1348</text></svg>
+        <div class="banner-body"><div class="banner-date">1348</div><div class="banner-title">El cerco de Milán</div><div class="banner-key">Bernabò Visconti empareda casas enteras</div></div>
+      </div>
+      <div id="bnr126" class="clip banner" style="opacity:0" data-start="1045.866" data-duration="7.300" data-track-index="426">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1348</text></svg>
+        <div class="banner-body"><div class="banner-date">1348</div><div class="banner-title">La peste en Inglaterra</div><div class="banner-key">El puerto de Melcombe y la caída de Londres</div></div>
+      </div>
+      <div id="bnr139" class="clip banner" style="opacity:0" data-start="1155.155" data-duration="7.300" data-track-index="439">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1349</text></svg>
+        <div class="banner-body"><div class="banner-date">1349</div><div class="banner-title">Los flagelantes</div><div class="banner-key">La penitencia de sangre y la histeria colectiva</div></div>
+      </div>
+      <div id="bnr146" class="clip banner" style="opacity:0" data-start="1217.093" data-duration="7.300" data-track-index="446">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1349</text></svg>
+        <div class="banner-body"><div class="banner-date">1349</div><div class="banner-title">La búsqueda de culpables</div><div class="banner-key">Los pogromos del Rin y las bulas de Clemente VI</div></div>
+      </div>
+      <div id="bnr157" class="clip banner" style="opacity:0" data-start="1319.381" data-duration="7.300" data-track-index="457">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>Yersinia pestis</text></svg>
+        <div class="banner-body"><div class="banner-date">Yersinia pestis</div><div class="banner-title">El enemigo invisible</div><div class="banner-key">La bacteria, la rata negra y la pulga</div></div>
+      </div>
+      <div id="bnr171" class="clip banner" style="opacity:0" data-start="1443.374" data-duration="7.300" data-track-index="471">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1349</text></svg>
+        <div class="banner-body"><div class="banner-date">1349</div><div class="banner-title">El barco fantasma de Noruega</div><div class="banner-key">La peste alcanza el Báltico y Escandinavia</div></div>
+      </div>
+      <div id="bnr178" class="clip banner" style="opacity:0" data-start="1504.048" data-duration="7.300" data-track-index="478">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1347-1351</text></svg>
+        <div class="banner-body"><div class="banner-date">1347-1351</div><div class="banner-title">El saldo demográfico</div><div class="banner-key">Entre un tercio y la mitad de Europa pereció</div></div>
+      </div>
+      <div id="bnr188" class="clip banner" style="opacity:0" data-start="1593.060" data-duration="7.300" data-track-index="488">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>siglo XIV</text></svg>
+        <div class="banner-body"><div class="banner-date">siglo XIV</div><div class="banner-title">La quiebra del feudalismo</div><div class="banner-key">Escasez de mano de obra y el fin de la servidumbre</div></div>
+      </div>
+      <div id="bnr195" class="clip banner" style="opacity:0" data-start="1654.963" data-duration="7.300" data-track-index="495">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>1358-1381</text></svg>
+        <div class="banner-body"><div class="banner-date">1358-1381</div><div class="banner-title">Las rebeliones campesinas</div><div class="banner-key">La Jacquerie y la revuelta de Wat Tyler</div></div>
+      </div>
+      <div id="bnr206" class="clip banner" style="opacity:0" data-start="1752.653" data-duration="7.300" data-track-index="506">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>arte medieval</text></svg>
+        <div class="banner-body"><div class="banner-date">arte medieval</div><div class="banner-title">La Danza Macabra</div><div class="banner-key">La muerte democrática como lección visual</div></div>
+      </div>
+      <div id="bnr223" class="clip banner" style="opacity:0" data-start="1906.559" data-duration="7.300" data-track-index="523">
+        <svg class="medallion" viewBox="0 0 128 64" width="128" height="64"><ellipse cx="64" cy="32" rx="62" ry="29" fill="rgba(200,168,106,0.08)" stroke="#c8a86a" stroke-width="1.5"/><ellipse cx="64" cy="32" rx="54" ry="23" fill="none" stroke="#c8a86a" stroke-width="0.75" opacity="0.7"/><text x="64" y="37" text-anchor="middle" font-size="10" fill="#e8ddc9" data-layout-ignore>memoria</text></svg>
+        <div class="banner-body"><div class="banner-date">memoria</div><div class="banner-title">El juicio de la historia</div><div class="banner-key">¿Catástrofe biológica o inicio de la modernidad?</div></div>
+      </div>
+      <div id="tkr0" class="clip ticker" data-start="0.000" data-duration="18.000" data-track-index="400"><div class="ticker-track" id="tkr-track0"><span class="tick"><b>1347</b> Mesina recibe las galeras</span><span class="tick"><b>1347</b> La enfermedad sigue las rutas del mar</span><span class="tick"><b>1350</b> La enfermedad vuelve en años siguientes</span><span class="tick"><b>1347</b> Mesina recibe las galeras</span><span class="tick"><b>1347</b> La enfermedad sigue las rutas del mar</span><span class="tick"><b>1350</b> La enfermedad vuelve en años siguientes</span></div></div>
+      <div id="tkr1" class="clip ticker" data-start="201.221" data-duration="18.000" data-track-index="400"><div class="ticker-track" id="tkr-track1"><span class="tick"><b>1347</b> Génova domina el comercio marítimo</span><span class="tick"><b>oct 1347</b> Mesina recibe los barcos de Génova</span><span class="tick"><b>1347</b> Génova domina el comercio marítimo</span><span class="tick"><b>oct 1347</b> Mesina recibe los barcos de Génova</span></div></div>
+      <div id="tkr2" class="clip ticker" data-start="613.049" data-duration="18.000" data-track-index="400"><div class="ticker-track" id="tkr-track2"><span class="tick"><b>1348</b> La peste entra en el reino de Francia</span><span class="tick"><b>1348</b> Florencia pierde más de la mitad de sus vecinos</span><span class="tick"><b>1348</b> La peste entra en el reino de Francia</span><span class="tick"><b>1348</b> Florencia pierde más de la mitad de sus vecinos</span></div></div>
+      <div id="tkr3" class="clip ticker" data-start="1045.366" data-duration="18.000" data-track-index="400"><div class="ticker-track" id="tkr-track3"><span class="tick"><b>1348</b> La plaga cruza el canal de la Mancha</span><span class="tick"><b>ciencia</b> La verdadera causa permaneció oculta cinco siglos</span><span class="tick"><b>1348</b> La plaga cruza el canal de la Mancha</span><span class="tick"><b>ciencia</b> La verdadera causa permaneció oculta cinco siglos</span></div></div>
+      <div id="tkr4" class="clip ticker" data-start="1503.548" data-duration="18.000" data-track-index="400"><div class="ticker-track" id="tkr-track4"><span class="tick"><b>1347-1351</b> Más de treinta millones de muertos en cuatro años</span><span class="tick"><b>reflexión</b> El expediente de la gran plaga se cierra en tus manos</span><span class="tick"><b>1347-1351</b> Más de treinta millones de muertos en cuatro años</span><span class="tick"><b>reflexión</b> El expediente de la gran plaga se cierra en tus manos</span></div></div>
+      <div id="svg-overlay" class="clip" data-start="0" data-duration="1956.785" data-track-index="500"><svg viewBox="0 0 1280 720" width="1280" height="720"><g id="tl-progress-group" opacity="0"><line x1="80" y1="690" x2="1200" y2="690" stroke="#c8a86a" stroke-width="1" opacity="0.45"/></g><g id="tl-labels" opacity="0"><g fill="none" stroke="#c8a86a" stroke-width="2" opacity="0.85"><path d="M28 68 V28 H68"/><path d="M1212 28 H1252 V68"/><path d="M28 652 V692 H68"/><path d="M1212 692 H1252 V652"/></g><line x1="80.0" y1="684" x2="80.0" y2="696" stroke="#c8a86a" stroke-width="1.5"/><circle cx="80.0" cy="690" r="3.5" fill="#c8a86a"/><text x="80.0" y="678" text-anchor="middle" font-size="11" fill="#c8a86a" data-layout-ignore>1</text><line x1="195.2" y1="684" x2="195.2" y2="696" stroke="#c8a86a" stroke-width="1.5"/><circle cx="195.2" cy="690" r="3.5" fill="#c8a86a"/><text x="195.2" y="678" text-anchor="middle" font-size="11" fill="#c8a86a" data-layout-ignore>2</text><line x1="430.9" y1="684" x2="430.9" y2="696" stroke="#c8a86a" stroke-width="1.5"/><circle cx="430.9" cy="690" r="3.5" fill="#c8a86a"/><text x="430.9" y="678" text-anchor="middle" font-size="11" fill="#c8a86a" data-layout-ignore>3</text><line x1="678.3" y1="684" x2="678.3" y2="696" stroke="#c8a86a" stroke-width="1.5"/><circle cx="678.3" cy="690" r="3.5" fill="#c8a86a"/><text x="678.3" y="678" text-anchor="middle" font-size="11" fill="#c8a86a" data-layout-ignore>4</text><line x1="940.6" y1="684" x2="940.6" y2="696" stroke="#c8a86a" stroke-width="1.5"/><circle cx="940.6" cy="690" r="3.5" fill="#c8a86a"/><text x="940.6" y="678" text-anchor="middle" font-size="11" fill="#c8a86a" data-layout-ignore>5</text><line x1="1200.0" y1="684" x2="1200.0" y2="696" stroke="#c8a86a" stroke-width="1.5"/></g></svg></div>
+      <audio id="a-roll-audio" src="mix.wav" data-start="0" data-duration="1955.581" data-track-index="600" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#ln0", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:10.295, ease:"none"}, 0.000);
+      tl.fromTo("#ln0", {opacity:0}, {opacity:1, duration:0.8, ease:"none"}, 0.000);
+      tl.to("#ln0", {opacity:0, duration:0.6, ease:"none"}, 9.695);
+      tl.fromTo("#ln1", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:6.023, ease:"none"}, 9.695);
+      tl.fromTo("#ln1", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 9.695);
+      tl.to("#ln1", {opacity:0, duration:0.6, ease:"none"}, 15.118);
+      tl.fromTo("#ln2", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.898, ease:"none"}, 15.118);
+      tl.fromTo("#ln2", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 15.118);
+      tl.to("#ln2", {opacity:0, duration:0.6, ease:"none"}, 23.416);
+      tl.fromTo("#ln3", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:7.544, ease:"none"}, 23.416);
+      tl.fromTo("#ln3", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 23.416);
+      tl.to("#ln3", {opacity:0, duration:0.6, ease:"none"}, 30.360);
+      tl.fromTo("#ln4", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.474, ease:"none"}, 30.360);
+      tl.fromTo("#ln4", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 30.360);
+      tl.to("#ln4", {opacity:0, duration:0.6, ease:"none"}, 39.234);
+      tl.fromTo("#ln5", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:11.469, ease:"none"}, 39.234);
+      tl.fromTo("#ln5", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 39.234);
+      tl.to("#ln5", {opacity:0, duration:0.6, ease:"none"}, 50.103);
+      tl.fromTo("#ln6", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.910, ease:"none"}, 50.103);
+      tl.fromTo("#ln6", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 50.103);
+      tl.to("#ln6", {opacity:0, duration:0.6, ease:"none"}, 58.413);
+      tl.fromTo("#ln7", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.638, ease:"none"}, 58.413);
+      tl.fromTo("#ln7", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 58.413);
+      tl.to("#ln7", {opacity:0, duration:0.6, ease:"none"}, 66.451);
+      tl.fromTo("#ln8", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.905, ease:"none"}, 66.451);
+      tl.fromTo("#ln8", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 66.451);
+      tl.to("#ln8", {opacity:0, duration:0.6, ease:"none"}, 74.756);
+      tl.fromTo("#ln9", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.261, ease:"none"}, 74.756);
+      tl.fromTo("#ln9", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 74.756);
+      tl.to("#ln9", {opacity:0, duration:0.6, ease:"none"}, 83.417);
+      tl.fromTo("#ln10", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:10.803, ease:"none"}, 83.417);
+      tl.fromTo("#ln10", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 83.417);
+      tl.to("#ln10", {opacity:0, duration:0.6, ease:"none"}, 93.620);
+      tl.fromTo("#ln11", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.776, ease:"none"}, 93.620);
+      tl.fromTo("#ln11", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 93.620);
+      tl.to("#ln11", {opacity:0, duration:0.6, ease:"none"}, 101.796);
+      tl.fromTo("#ln12", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:10.013, ease:"none"}, 101.796);
+      tl.fromTo("#ln12", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 101.796);
+      tl.to("#ln12", {opacity:0, duration:0.6, ease:"none"}, 111.209);
+      tl.fromTo("#ln13", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:10.214, ease:"none"}, 111.209);
+      tl.fromTo("#ln13", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 111.209);
+      tl.to("#ln13", {opacity:0, duration:0.6, ease:"none"}, 120.823);
+      tl.fromTo("#ln14", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:7.535, ease:"none"}, 120.823);
+      tl.fromTo("#ln14", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 120.823);
+      tl.to("#ln14", {opacity:0, duration:0.6, ease:"none"}, 127.758);
+      tl.fromTo("#ln15", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:10.553, ease:"none"}, 127.758);
+      tl.fromTo("#ln15", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 127.758);
+      tl.to("#ln15", {opacity:0, duration:0.6, ease:"none"}, 137.711);
+      tl.fromTo("#ln16", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:10.791, ease:"none"}, 137.711);
+      tl.fromTo("#ln16", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 137.711);
+      tl.to("#ln16", {opacity:0, duration:0.6, ease:"none"}, 147.902);
+      tl.fromTo("#ln17", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:10.545, ease:"none"}, 147.902);
+      tl.fromTo("#ln17", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 147.902);
+      tl.to("#ln17", {opacity:0, duration:0.6, ease:"none"}, 157.847);
+      tl.fromTo("#ln18", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.029, ease:"none"}, 157.847);
+      tl.fromTo("#ln18", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 157.847);
+      tl.to("#ln18", {opacity:0, duration:0.6, ease:"none"}, 165.276);
+      tl.fromTo("#ln19", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.660, ease:"none"}, 165.276);
+      tl.fromTo("#ln19", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 165.276);
+      tl.to("#ln19", {opacity:0, duration:0.6, ease:"none"}, 173.336);
+      tl.fromTo("#ln20", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:11.292, ease:"none"}, 173.336);
+      tl.fromTo("#ln20", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 173.336);
+      tl.to("#ln20", {opacity:0, duration:0.6, ease:"none"}, 184.028);
+      tl.fromTo("#ln21", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.716, ease:"none"}, 184.028);
+      tl.fromTo("#ln21", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 184.028);
+      tl.to("#ln21", {opacity:0, duration:0.6, ease:"none"}, 193.144);
+      tl.fromTo("#ln22", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.677, ease:"none"}, 193.144);
+      tl.fromTo("#ln22", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 193.144);
+      tl.to("#ln22", {opacity:0, duration:0.6, ease:"none"}, 201.221);
+      tl.fromTo("#ln23", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:7.031, ease:"none"}, 201.221);
+      tl.fromTo("#ln23", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 201.221);
+      tl.to("#ln23", {opacity:0, duration:0.6, ease:"none"}, 207.652);
+      tl.fromTo("#ln24", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.343, ease:"none"}, 207.652);
+      tl.fromTo("#ln24", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 207.652);
+      tl.to("#ln24", {opacity:0, duration:0.6, ease:"none"}, 215.395);
+      tl.fromTo("#ln25", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:6.392, ease:"none"}, 215.395);
+      tl.fromTo("#ln25", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 215.395);
+      tl.to("#ln25", {opacity:0, duration:0.6, ease:"none"}, 221.187);
+      tl.fromTo("#ln26", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.939, ease:"none"}, 221.187);
+      tl.fromTo("#ln26", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 221.187);
+      tl.to("#ln26", {opacity:0, duration:0.6, ease:"none"}, 229.526);
+      tl.fromTo("#ln27", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:7.247, ease:"none"}, 229.526);
+      tl.fromTo("#ln27", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 229.526);
+      tl.to("#ln27", {opacity:0, duration:0.6, ease:"none"}, 236.173);
+      tl.fromTo("#ln28", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:7.474, ease:"none"}, 236.173);
+      tl.fromTo("#ln28", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 236.173);
+      tl.to("#ln28", {opacity:0, duration:0.6, ease:"none"}, 243.047);
+      tl.fromTo("#ln29", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.424, ease:"none"}, 243.047);
+      tl.fromTo("#ln29", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 243.047);
+      tl.to("#ln29", {opacity:0, duration:0.6, ease:"none"}, 250.871);
+      tl.fromTo("#ln30", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.520, ease:"none"}, 250.871);
+      tl.fromTo("#ln30", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 250.871);
+      tl.to("#ln30", {opacity:0, duration:0.6, ease:"none"}, 258.791);
+      tl.fromTo("#ln31", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.678, ease:"none"}, 258.791);
+      tl.fromTo("#ln31", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 258.791);
+      tl.to("#ln31", {opacity:0, duration:0.6, ease:"none"}, 266.869);
+      tl.fromTo("#ln32", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.085, ease:"none"}, 266.869);
+      tl.fromTo("#ln32", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 266.869);
+      tl.to("#ln32", {opacity:0, duration:0.6, ease:"none"}, 275.354);
+      tl.fromTo("#ln33", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.647, ease:"none"}, 275.354);
+      tl.fromTo("#ln33", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 275.354);
+      tl.to("#ln33", {opacity:0, duration:0.6, ease:"none"}, 283.401);
+      tl.fromTo("#ln34", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.362, ease:"none"}, 283.401);
+      tl.fromTo("#ln34", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 283.401);
+      tl.to("#ln34", {opacity:0, duration:0.6, ease:"none"}, 291.163);
+      tl.fromTo("#ln35", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.098, ease:"none"}, 291.163);
+      tl.fromTo("#ln35", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 291.163);
+      tl.to("#ln35", {opacity:0, duration:0.6, ease:"none"}, 299.661);
+      tl.fromTo("#ln36", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:7.730, ease:"none"}, 299.661);
+      tl.fromTo("#ln36", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 299.661);
+      tl.to("#ln36", {opacity:0, duration:0.6, ease:"none"}, 306.791);
+      tl.fromTo("#ln37", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.370, ease:"none"}, 306.791);
+      tl.fromTo("#ln37", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 306.791);
+      tl.to("#ln37", {opacity:0, duration:0.6, ease:"none"}, 314.561);
+      tl.fromTo("#ln38", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.105, ease:"none"}, 314.561);
+      tl.fromTo("#ln38", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 314.561);
+      tl.to("#ln38", {opacity:0, duration:0.6, ease:"none"}, 323.066);
+      tl.fromTo("#ln39", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.718, ease:"none"}, 323.066);
+      tl.fromTo("#ln39", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 323.066);
+      tl.to("#ln39", {opacity:0, duration:0.6, ease:"none"}, 332.184);
+      tl.fromTo("#ln40", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.230, ease:"none"}, 332.184);
+      tl.fromTo("#ln40", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 332.184);
+      tl.to("#ln40", {opacity:0, duration:0.6, ease:"none"}, 339.814);
+      tl.fromTo("#ln41", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.284, ease:"none"}, 339.814);
+      tl.fromTo("#ln41", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 339.814);
+      tl.to("#ln41", {opacity:0, duration:0.6, ease:"none"}, 347.498);
+      tl.fromTo("#ln42", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.235, ease:"none"}, 347.498);
+      tl.fromTo("#ln42", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 347.498);
+      tl.to("#ln42", {opacity:0, duration:0.6, ease:"none"}, 355.133);
+      tl.fromTo("#ln43", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:7.981, ease:"none"}, 355.133);
+      tl.fromTo("#ln43", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 355.133);
+      tl.to("#ln43", {opacity:0, duration:0.6, ease:"none"}, 362.514);
+      tl.fromTo("#ln44", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.005, ease:"none"}, 362.514);
+      tl.fromTo("#ln44", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 362.514);
+      tl.to("#ln44", {opacity:0, duration:0.6, ease:"none"}, 369.919);
+      tl.fromTo("#ln45", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.559, ease:"none"}, 369.919);
+      tl.fromTo("#ln45", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 369.919);
+      tl.to("#ln45", {opacity:0, duration:0.6, ease:"none"}, 377.878);
+      tl.fromTo("#ln46", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.315, ease:"none"}, 377.878);
+      tl.fromTo("#ln46", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 377.878);
+      tl.to("#ln46", {opacity:0, duration:0.6, ease:"none"}, 385.593);
+      tl.fromTo("#ln47", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.105, ease:"none"}, 385.593);
+      tl.fromTo("#ln47", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 385.593);
+      tl.to("#ln47", {opacity:0, duration:0.6, ease:"none"}, 394.098);
+      tl.fromTo("#ln48", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:7.948, ease:"none"}, 394.098);
+      tl.fromTo("#ln48", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 394.098);
+      tl.to("#ln48", {opacity:0, duration:0.6, ease:"none"}, 401.446);
+      tl.fromTo("#ln49", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.980, ease:"none"}, 401.446);
+      tl.fromTo("#ln49", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 401.446);
+      tl.to("#ln49", {opacity:0, duration:0.6, ease:"none"}, 409.826);
+      tl.fromTo("#ln50", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.949, ease:"none"}, 409.826);
+      tl.fromTo("#ln50", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 409.826);
+      tl.to("#ln50", {opacity:0, duration:0.6, ease:"none"}, 418.175);
+      tl.fromTo("#ln51", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.169, ease:"none"}, 418.175);
+      tl.fromTo("#ln51", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 418.175);
+      tl.to("#ln51", {opacity:0, duration:0.6, ease:"none"}, 425.744);
+      tl.fromTo("#ln52", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.859, ease:"none"}, 425.744);
+      tl.fromTo("#ln52", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 425.744);
+      tl.to("#ln52", {opacity:0, duration:0.6, ease:"none"}, 434.003);
+      tl.fromTo("#ln53", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:7.787, ease:"none"}, 434.003);
+      tl.fromTo("#ln53", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 434.003);
+      tl.to("#ln53", {opacity:0, duration:0.6, ease:"none"}, 441.190);
+      tl.fromTo("#ln54", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.344, ease:"none"}, 441.190);
+      tl.fromTo("#ln54", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 441.190);
+      tl.to("#ln54", {opacity:0, duration:0.6, ease:"none"}, 448.934);
+      tl.fromTo("#ln55", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.423, ease:"none"}, 448.934);
+      tl.fromTo("#ln55", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 448.934);
+      tl.to("#ln55", {opacity:0, duration:0.6, ease:"none"}, 457.757);
+      tl.fromTo("#ln56", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.254, ease:"none"}, 457.757);
+      tl.fromTo("#ln56", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 457.757);
+      tl.to("#ln56", {opacity:0, duration:0.6, ease:"none"}, 465.411);
+      tl.fromTo("#ln57", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.523, ease:"none"}, 465.411);
+      tl.fromTo("#ln57", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 465.411);
+      tl.to("#ln57", {opacity:0, duration:0.6, ease:"none"}, 474.334);
+      tl.fromTo("#ln58", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:7.134, ease:"none"}, 474.334);
+      tl.fromTo("#ln58", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 474.334);
+      tl.to("#ln58", {opacity:0, duration:0.6, ease:"none"}, 480.868);
+      tl.fromTo("#ln59", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:11.025, ease:"none"}, 480.868);
+      tl.fromTo("#ln59", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 480.868);
+      tl.to("#ln59", {opacity:0, duration:0.6, ease:"none"}, 491.293);
+      tl.fromTo("#ln60", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.150, ease:"none"}, 491.293);
+      tl.fromTo("#ln60", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 491.293);
+      tl.to("#ln60", {opacity:0, duration:0.6, ease:"none"}, 499.843);
+      tl.fromTo("#ln61", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.745, ease:"none"}, 499.843);
+      tl.fromTo("#ln61", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 499.843);
+      tl.to("#ln61", {opacity:0, duration:0.6, ease:"none"}, 508.988);
+      tl.fromTo("#ln62", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.174, ease:"none"}, 508.988);
+      tl.fromTo("#ln62", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 508.988);
+      tl.to("#ln62", {opacity:0, duration:0.6, ease:"none"}, 517.562);
+      tl.fromTo("#ln63", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.924, ease:"none"}, 517.562);
+      tl.fromTo("#ln63", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 517.562);
+      tl.to("#ln63", {opacity:0, duration:0.6, ease:"none"}, 525.886);
+      tl.fromTo("#ln64", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:7.659, ease:"none"}, 525.886);
+      tl.fromTo("#ln64", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 525.886);
+      tl.to("#ln64", {opacity:0, duration:0.6, ease:"none"}, 532.945);
+      tl.fromTo("#ln65", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:10.560, ease:"none"}, 532.945);
+      tl.fromTo("#ln65", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 532.945);
+      tl.to("#ln65", {opacity:0, duration:0.6, ease:"none"}, 542.905);
+      tl.fromTo("#ln66", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.289, ease:"none"}, 542.905);
+      tl.fromTo("#ln66", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 542.905);
+      tl.to("#ln66", {opacity:0, duration:0.6, ease:"none"}, 551.594);
+      tl.fromTo("#ln67", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.738, ease:"none"}, 551.594);
+      tl.fromTo("#ln67", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 551.594);
+      tl.to("#ln67", {opacity:0, duration:0.6, ease:"none"}, 560.732);
+      tl.fromTo("#ln68", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.872, ease:"none"}, 560.732);
+      tl.fromTo("#ln68", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 560.732);
+      tl.to("#ln68", {opacity:0, duration:0.6, ease:"none"}, 569.004);
+      tl.fromTo("#ln69", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.879, ease:"none"}, 569.004);
+      tl.fromTo("#ln69", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 569.004);
+      tl.to("#ln69", {opacity:0, duration:0.6, ease:"none"}, 577.283);
+      tl.fromTo("#ln70", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.946, ease:"none"}, 577.283);
+      tl.fromTo("#ln70", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 577.283);
+      tl.to("#ln70", {opacity:0, duration:0.6, ease:"none"}, 585.629);
+      tl.fromTo("#ln71", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:10.663, ease:"none"}, 585.629);
+      tl.fromTo("#ln71", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 585.629);
+      tl.to("#ln71", {opacity:0, duration:0.6, ease:"none"}, 595.692);
+      tl.fromTo("#ln72", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.934, ease:"none"}, 595.692);
+      tl.fromTo("#ln72", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 595.692);
+      tl.to("#ln72", {opacity:0, duration:0.6, ease:"none"}, 604.026);
+      tl.fromTo("#ln73", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.623, ease:"none"}, 604.026);
+      tl.fromTo("#ln73", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 604.026);
+      tl.to("#ln73", {opacity:0, duration:0.6, ease:"none"}, 613.049);
+      tl.fromTo("#ln74", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:7.536, ease:"none"}, 613.049);
+      tl.fromTo("#ln74", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 613.049);
+      tl.to("#ln74", {opacity:0, duration:0.6, ease:"none"}, 619.985);
+      tl.fromTo("#ln75", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.040, ease:"none"}, 619.985);
+      tl.fromTo("#ln75", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 619.985);
+      tl.to("#ln75", {opacity:0, duration:0.6, ease:"none"}, 627.425);
+      tl.fromTo("#ln76", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:7.852, ease:"none"}, 627.425);
+      tl.fromTo("#ln76", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 627.425);
+      tl.to("#ln76", {opacity:0, duration:0.6, ease:"none"}, 634.677);
+      tl.fromTo("#ln77", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:7.947, ease:"none"}, 634.677);
+      tl.fromTo("#ln77", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 634.677);
+      tl.to("#ln77", {opacity:0, duration:0.6, ease:"none"}, 642.024);
+      tl.fromTo("#ln78", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.119, ease:"none"}, 642.024);
+      tl.fromTo("#ln78", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 642.024);
+      tl.to("#ln78", {opacity:0, duration:0.6, ease:"none"}, 649.543);
+      tl.fromTo("#ln79", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.991, ease:"none"}, 649.543);
+      tl.fromTo("#ln79", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 649.543);
+      tl.to("#ln79", {opacity:0, duration:0.6, ease:"none"}, 657.934);
+      tl.fromTo("#ln80", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.198, ease:"none"}, 657.934);
+      tl.fromTo("#ln80", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 657.934);
+      tl.to("#ln80", {opacity:0, duration:0.6, ease:"none"}, 666.532);
+      tl.fromTo("#ln81", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:10.032, ease:"none"}, 666.532);
+      tl.fromTo("#ln81", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 666.532);
+      tl.to("#ln81", {opacity:0, duration:0.6, ease:"none"}, 675.964);
+      tl.fromTo("#ln82", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:7.667, ease:"none"}, 675.964);
+      tl.fromTo("#ln82", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 675.964);
+      tl.to("#ln82", {opacity:0, duration:0.6, ease:"none"}, 683.031);
+      tl.fromTo("#ln83", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.039, ease:"none"}, 683.031);
+      tl.fromTo("#ln83", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 683.031);
+      tl.to("#ln83", {opacity:0, duration:0.6, ease:"none"}, 691.470);
+      tl.fromTo("#ln84", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.362, ease:"none"}, 691.470);
+      tl.fromTo("#ln84", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 691.470);
+      tl.to("#ln84", {opacity:0, duration:0.6, ease:"none"}, 700.232);
+      tl.fromTo("#ln85", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.723, ease:"none"}, 700.232);
+      tl.fromTo("#ln85", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 700.232);
+      tl.to("#ln85", {opacity:0, duration:0.6, ease:"none"}, 709.355);
+      tl.fromTo("#ln86", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.839, ease:"none"}, 709.355);
+      tl.fromTo("#ln86", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 709.355);
+      tl.to("#ln86", {opacity:0, duration:0.6, ease:"none"}, 717.594);
+      tl.fromTo("#ln87", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.697, ease:"none"}, 717.594);
+      tl.fromTo("#ln87", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 717.594);
+      tl.to("#ln87", {opacity:0, duration:0.6, ease:"none"}, 725.691);
+      tl.fromTo("#ln88", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.219, ease:"none"}, 725.691);
+      tl.fromTo("#ln88", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 725.691);
+      tl.to("#ln88", {opacity:0, duration:0.6, ease:"none"}, 734.310);
+      tl.fromTo("#ln89", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.745, ease:"none"}, 734.310);
+      tl.fromTo("#ln89", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 734.310);
+      tl.to("#ln89", {opacity:0, duration:0.6, ease:"none"}, 742.455);
+      tl.fromTo("#ln90", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.014, ease:"none"}, 742.455);
+      tl.fromTo("#ln90", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 742.455);
+      tl.to("#ln90", {opacity:0, duration:0.6, ease:"none"}, 750.869);
+      tl.fromTo("#ln91", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:11.475, ease:"none"}, 750.869);
+      tl.fromTo("#ln91", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 750.869);
+      tl.to("#ln91", {opacity:0, duration:0.6, ease:"none"}, 761.744);
+      tl.fromTo("#ln92", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.962, ease:"none"}, 761.744);
+      tl.fromTo("#ln92", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 761.744);
+      tl.to("#ln92", {opacity:0, duration:0.6, ease:"none"}, 771.106);
+      tl.fromTo("#ln93", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:10.511, ease:"none"}, 771.106);
+      tl.fromTo("#ln93", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 771.106);
+      tl.to("#ln93", {opacity:0, duration:0.6, ease:"none"}, 781.017);
+      tl.fromTo("#ln94", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.449, ease:"none"}, 781.017);
+      tl.fromTo("#ln94", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 781.017);
+      tl.to("#ln94", {opacity:0, duration:0.6, ease:"none"}, 789.866);
+      tl.fromTo("#ln95", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:7.740, ease:"none"}, 789.866);
+      tl.fromTo("#ln95", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 789.866);
+      tl.to("#ln95", {opacity:0, duration:0.6, ease:"none"}, 797.006);
+      tl.fromTo("#ln96", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.258, ease:"none"}, 797.006);
+      tl.fromTo("#ln96", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 797.006);
+      tl.to("#ln96", {opacity:0, duration:0.6, ease:"none"}, 805.664);
+      tl.fromTo("#ln97", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.402, ease:"none"}, 805.664);
+      tl.fromTo("#ln97", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 805.664);
+      tl.to("#ln97", {opacity:0, duration:0.6, ease:"none"}, 813.466);
+      tl.fromTo("#ln98", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.273, ease:"none"}, 813.466);
+      tl.fromTo("#ln98", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 813.466);
+      tl.to("#ln98", {opacity:0, duration:0.6, ease:"none"}, 822.139);
+      tl.fromTo("#ln99", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.382, ease:"none"}, 822.139);
+      tl.fromTo("#ln99", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 822.139);
+      tl.to("#ln99", {opacity:0, duration:0.6, ease:"none"}, 830.921);
+      tl.fromTo("#ln100", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:10.816, ease:"none"}, 830.921);
+      tl.fromTo("#ln100", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 830.921);
+      tl.to("#ln100", {opacity:0, duration:0.6, ease:"none"}, 841.137);
+      tl.fromTo("#ln101", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.942, ease:"none"}, 841.137);
+      tl.fromTo("#ln101", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 841.137);
+      tl.to("#ln101", {opacity:0, duration:0.6, ease:"none"}, 849.479);
+      tl.fromTo("#ln102", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.117, ease:"none"}, 849.479);
+      tl.fromTo("#ln102", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 849.479);
+      tl.to("#ln102", {opacity:0, duration:0.6, ease:"none"}, 856.996);
+      tl.fromTo("#ln103", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.525, ease:"none"}, 856.996);
+      tl.fromTo("#ln103", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 856.996);
+      tl.to("#ln103", {opacity:0, duration:0.6, ease:"none"}, 865.921);
+      tl.fromTo("#ln104", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.067, ease:"none"}, 865.921);
+      tl.fromTo("#ln104", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 865.921);
+      tl.to("#ln104", {opacity:0, duration:0.6, ease:"none"}, 873.388);
+      tl.fromTo("#ln105", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.713, ease:"none"}, 873.388);
+      tl.fromTo("#ln105", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 873.388);
+      tl.to("#ln105", {opacity:0, duration:0.6, ease:"none"}, 882.501);
+      tl.fromTo("#ln106", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.470, ease:"none"}, 882.501);
+      tl.fromTo("#ln106", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 882.501);
+      tl.to("#ln106", {opacity:0, duration:0.6, ease:"none"}, 891.371);
+      tl.fromTo("#ln107", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.690, ease:"none"}, 891.371);
+      tl.fromTo("#ln107", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 891.371);
+      tl.to("#ln107", {opacity:0, duration:0.6, ease:"none"}, 899.461);
+      tl.fromTo("#ln108", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:7.986, ease:"none"}, 899.461);
+      tl.fromTo("#ln108", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 899.461);
+      tl.to("#ln108", {opacity:0, duration:0.6, ease:"none"}, 906.847);
+      tl.fromTo("#ln109", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.482, ease:"none"}, 906.847);
+      tl.fromTo("#ln109", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 906.847);
+      tl.to("#ln109", {opacity:0, duration:0.6, ease:"none"}, 915.729);
+      tl.fromTo("#ln110", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:7.928, ease:"none"}, 915.729);
+      tl.fromTo("#ln110", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 915.729);
+      tl.to("#ln110", {opacity:0, duration:0.6, ease:"none"}, 923.057);
+      tl.fromTo("#ln111", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.806, ease:"none"}, 923.057);
+      tl.fromTo("#ln111", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 923.057);
+      tl.to("#ln111", {opacity:0, duration:0.6, ease:"none"}, 932.263);
+      tl.fromTo("#ln112", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:10.280, ease:"none"}, 932.263);
+      tl.fromTo("#ln112", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 932.263);
+      tl.to("#ln112", {opacity:0, duration:0.6, ease:"none"}, 941.943);
+      tl.fromTo("#ln113", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.433, ease:"none"}, 941.943);
+      tl.fromTo("#ln113", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 941.943);
+      tl.to("#ln113", {opacity:0, duration:0.6, ease:"none"}, 950.776);
+      tl.fromTo("#ln114", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.877, ease:"none"}, 950.776);
+      tl.fromTo("#ln114", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 950.776);
+      tl.to("#ln114", {opacity:0, duration:0.6, ease:"none"}, 959.053);
+      tl.fromTo("#ln115", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.435, ease:"none"}, 959.053);
+      tl.fromTo("#ln115", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 959.053);
+      tl.to("#ln115", {opacity:0, duration:0.6, ease:"none"}, 966.888);
+      tl.fromTo("#ln116", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.939, ease:"none"}, 966.888);
+      tl.fromTo("#ln116", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 966.888);
+      tl.to("#ln116", {opacity:0, duration:0.6, ease:"none"}, 976.227);
+      tl.fromTo("#ln117", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.731, ease:"none"}, 976.227);
+      tl.fromTo("#ln117", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 976.227);
+      tl.to("#ln117", {opacity:0, duration:0.6, ease:"none"}, 984.358);
+      tl.fromTo("#ln118", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.596, ease:"none"}, 984.358);
+      tl.fromTo("#ln118", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 984.358);
+      tl.to("#ln118", {opacity:0, duration:0.6, ease:"none"}, 993.354);
+      tl.fromTo("#ln119", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.665, ease:"none"}, 993.354);
+      tl.fromTo("#ln119", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 993.354);
+      tl.to("#ln119", {opacity:0, duration:0.6, ease:"none"}, 1002.419);
+      tl.fromTo("#ln120", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.230, ease:"none"}, 1002.419);
+      tl.fromTo("#ln120", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1002.419);
+      tl.to("#ln120", {opacity:0, duration:0.6, ease:"none"}, 1010.049);
+      tl.fromTo("#ln121", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.755, ease:"none"}, 1010.049);
+      tl.fromTo("#ln121", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1010.049);
+      tl.to("#ln121", {opacity:0, duration:0.6, ease:"none"}, 1019.204);
+      tl.fromTo("#ln122", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.036, ease:"none"}, 1019.204);
+      tl.fromTo("#ln122", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1019.204);
+      tl.to("#ln122", {opacity:0, duration:0.6, ease:"none"}, 1026.640);
+      tl.fromTo("#ln123", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.963, ease:"none"}, 1026.640);
+      tl.fromTo("#ln123", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1026.640);
+      tl.to("#ln123", {opacity:0, duration:0.6, ease:"none"}, 1035.003);
+      tl.fromTo("#ln124", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:10.963, ease:"none"}, 1035.003);
+      tl.fromTo("#ln124", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1035.003);
+      tl.to("#ln124", {opacity:0, duration:0.6, ease:"none"}, 1045.366);
+      tl.fromTo("#ln125", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:7.900, ease:"none"}, 1045.366);
+      tl.fromTo("#ln125", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1045.366);
+      tl.to("#ln125", {opacity:0, duration:0.6, ease:"none"}, 1052.666);
+      tl.fromTo("#ln126", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:7.474, ease:"none"}, 1052.666);
+      tl.fromTo("#ln126", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1052.666);
+      tl.to("#ln126", {opacity:0, duration:0.6, ease:"none"}, 1059.540);
+      tl.fromTo("#ln127", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:7.627, ease:"none"}, 1059.540);
+      tl.fromTo("#ln127", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1059.540);
+      tl.to("#ln127", {opacity:0, duration:0.6, ease:"none"}, 1066.567);
+      tl.fromTo("#ln128", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.018, ease:"none"}, 1066.567);
+      tl.fromTo("#ln128", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1066.567);
+      tl.to("#ln128", {opacity:0, duration:0.6, ease:"none"}, 1073.985);
+      tl.fromTo("#ln129", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.396, ease:"none"}, 1073.985);
+      tl.fromTo("#ln129", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1073.985);
+      tl.to("#ln129", {opacity:0, duration:0.6, ease:"none"}, 1082.781);
+      tl.fromTo("#ln130", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:10.534, ease:"none"}, 1082.781);
+      tl.fromTo("#ln130", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1082.781);
+      tl.to("#ln130", {opacity:0, duration:0.6, ease:"none"}, 1092.715);
+      tl.fromTo("#ln131", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.054, ease:"none"}, 1092.715);
+      tl.fromTo("#ln131", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1092.715);
+      tl.to("#ln131", {opacity:0, duration:0.6, ease:"none"}, 1100.169);
+      tl.fromTo("#ln132", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.856, ease:"none"}, 1100.169);
+      tl.fromTo("#ln132", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1100.169);
+      tl.to("#ln132", {opacity:0, duration:0.6, ease:"none"}, 1109.425);
+      tl.fromTo("#ln133", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.281, ease:"none"}, 1109.425);
+      tl.fromTo("#ln133", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1109.425);
+      tl.to("#ln133", {opacity:0, duration:0.6, ease:"none"}, 1117.106);
+      tl.fromTo("#ln134", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.831, ease:"none"}, 1117.106);
+      tl.fromTo("#ln134", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1117.106);
+      tl.to("#ln134", {opacity:0, duration:0.6, ease:"none"}, 1126.337);
+      tl.fromTo("#ln135", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.667, ease:"none"}, 1126.337);
+      tl.fromTo("#ln135", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1126.337);
+      tl.to("#ln135", {opacity:0, duration:0.6, ease:"none"}, 1135.404);
+      tl.fromTo("#ln136", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.893, ease:"none"}, 1135.404);
+      tl.fromTo("#ln136", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1135.404);
+      tl.to("#ln136", {opacity:0, duration:0.6, ease:"none"}, 1144.697);
+      tl.fromTo("#ln137", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:10.558, ease:"none"}, 1144.697);
+      tl.fromTo("#ln137", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1144.697);
+      tl.to("#ln137", {opacity:0, duration:0.6, ease:"none"}, 1154.655);
+      tl.fromTo("#ln138", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.939, ease:"none"}, 1154.655);
+      tl.fromTo("#ln138", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1154.655);
+      tl.to("#ln138", {opacity:0, duration:0.6, ease:"none"}, 1162.994);
+      tl.fromTo("#ln139", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.741, ease:"none"}, 1162.994);
+      tl.fromTo("#ln139", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1162.994);
+      tl.to("#ln139", {opacity:0, duration:0.6, ease:"none"}, 1172.135);
+      tl.fromTo("#ln140", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:10.444, ease:"none"}, 1172.135);
+      tl.fromTo("#ln140", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1172.135);
+      tl.to("#ln140", {opacity:0, duration:0.6, ease:"none"}, 1181.979);
+      tl.fromTo("#ln141", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.804, ease:"none"}, 1181.979);
+      tl.fromTo("#ln141", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1181.979);
+      tl.to("#ln141", {opacity:0, duration:0.6, ease:"none"}, 1190.183);
+      tl.fromTo("#ln142", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:10.124, ease:"none"}, 1190.183);
+      tl.fromTo("#ln142", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1190.183);
+      tl.to("#ln142", {opacity:0, duration:0.6, ease:"none"}, 1199.707);
+      tl.fromTo("#ln143", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.547, ease:"none"}, 1199.707);
+      tl.fromTo("#ln143", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1199.707);
+      tl.to("#ln143", {opacity:0, duration:0.6, ease:"none"}, 1207.654);
+      tl.fromTo("#ln144", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.539, ease:"none"}, 1207.654);
+      tl.fromTo("#ln144", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1207.654);
+      tl.to("#ln144", {opacity:0, duration:0.6, ease:"none"}, 1216.593);
+      tl.fromTo("#ln145", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:10.407, ease:"none"}, 1216.593);
+      tl.fromTo("#ln145", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1216.593);
+      tl.to("#ln145", {opacity:0, duration:0.6, ease:"none"}, 1226.400);
+      tl.fromTo("#ln146", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.604, ease:"none"}, 1226.400);
+      tl.fromTo("#ln146", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1226.400);
+      tl.to("#ln146", {opacity:0, duration:0.6, ease:"none"}, 1235.404);
+      tl.fromTo("#ln147", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:11.401, ease:"none"}, 1235.404);
+      tl.fromTo("#ln147", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1235.404);
+      tl.to("#ln147", {opacity:0, duration:0.6, ease:"none"}, 1246.205);
+      tl.fromTo("#ln148", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:10.778, ease:"none"}, 1246.205);
+      tl.fromTo("#ln148", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1246.205);
+      tl.to("#ln148", {opacity:0, duration:0.6, ease:"none"}, 1256.383);
+      tl.fromTo("#ln149", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.686, ease:"none"}, 1256.383);
+      tl.fromTo("#ln149", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1256.383);
+      tl.to("#ln149", {opacity:0, duration:0.6, ease:"none"}, 1265.469);
+      tl.fromTo("#ln150", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.513, ease:"none"}, 1265.469);
+      tl.fromTo("#ln150", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1265.469);
+      tl.to("#ln150", {opacity:0, duration:0.6, ease:"none"}, 1273.382);
+      tl.fromTo("#ln151", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.275, ease:"none"}, 1273.382);
+      tl.fromTo("#ln151", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1273.382);
+      tl.to("#ln151", {opacity:0, duration:0.6, ease:"none"}, 1282.057);
+      tl.fromTo("#ln152", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:11.403, ease:"none"}, 1282.057);
+      tl.fromTo("#ln152", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1282.057);
+      tl.to("#ln152", {opacity:0, duration:0.6, ease:"none"}, 1292.860);
+      tl.fromTo("#ln153", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.600, ease:"none"}, 1292.860);
+      tl.fromTo("#ln153", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1292.860);
+      tl.to("#ln153", {opacity:0, duration:0.6, ease:"none"}, 1301.860);
+      tl.fromTo("#ln154", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.089, ease:"none"}, 1301.860);
+      tl.fromTo("#ln154", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1301.860);
+      tl.to("#ln154", {opacity:0, duration:0.6, ease:"none"}, 1310.349);
+      tl.fromTo("#ln155", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.132, ease:"none"}, 1310.349);
+      tl.fromTo("#ln155", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1310.349);
+      tl.to("#ln155", {opacity:0, duration:0.6, ease:"none"}, 1318.881);
+      tl.fromTo("#ln156", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.676, ease:"none"}, 1318.881);
+      tl.fromTo("#ln156", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1318.881);
+      tl.to("#ln156", {opacity:0, duration:0.6, ease:"none"}, 1327.957);
+      tl.fromTo("#ln157", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.721, ease:"none"}, 1327.957);
+      tl.fromTo("#ln157", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1327.957);
+      tl.to("#ln157", {opacity:0, duration:0.6, ease:"none"}, 1336.078);
+      tl.fromTo("#ln158", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.684, ease:"none"}, 1336.078);
+      tl.fromTo("#ln158", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1336.078);
+      tl.to("#ln158", {opacity:0, duration:0.6, ease:"none"}, 1345.162);
+      tl.fromTo("#ln159", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.685, ease:"none"}, 1345.162);
+      tl.fromTo("#ln159", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1345.162);
+      tl.to("#ln159", {opacity:0, duration:0.6, ease:"none"}, 1353.247);
+      tl.fromTo("#ln160", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:10.070, ease:"none"}, 1353.247);
+      tl.fromTo("#ln160", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1353.247);
+      tl.to("#ln160", {opacity:0, duration:0.6, ease:"none"}, 1362.717);
+      tl.fromTo("#ln161", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.260, ease:"none"}, 1362.717);
+      tl.fromTo("#ln161", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1362.717);
+      tl.to("#ln161", {opacity:0, duration:0.6, ease:"none"}, 1371.377);
+      tl.fromTo("#ln162", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:10.024, ease:"none"}, 1371.377);
+      tl.fromTo("#ln162", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1371.377);
+      tl.to("#ln162", {opacity:0, duration:0.6, ease:"none"}, 1380.801);
+      tl.fromTo("#ln163", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.974, ease:"none"}, 1380.801);
+      tl.fromTo("#ln163", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1380.801);
+      tl.to("#ln163", {opacity:0, duration:0.6, ease:"none"}, 1390.175);
+      tl.fromTo("#ln164", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:10.732, ease:"none"}, 1390.175);
+      tl.fromTo("#ln164", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1390.175);
+      tl.to("#ln164", {opacity:0, duration:0.6, ease:"none"}, 1400.307);
+      tl.fromTo("#ln165", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:7.681, ease:"none"}, 1400.307);
+      tl.fromTo("#ln165", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1400.307);
+      tl.to("#ln165", {opacity:0, duration:0.6, ease:"none"}, 1407.388);
+      tl.fromTo("#ln166", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.792, ease:"none"}, 1407.388);
+      tl.fromTo("#ln166", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1407.388);
+      tl.to("#ln166", {opacity:0, duration:0.6, ease:"none"}, 1416.580);
+      tl.fromTo("#ln167", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.427, ease:"none"}, 1416.580);
+      tl.fromTo("#ln167", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1416.580);
+      tl.to("#ln167", {opacity:0, duration:0.6, ease:"none"}, 1425.407);
+      tl.fromTo("#ln168", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.027, ease:"none"}, 1425.407);
+      tl.fromTo("#ln168", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1425.407);
+      tl.to("#ln168", {opacity:0, duration:0.6, ease:"none"}, 1433.834);
+      tl.fromTo("#ln169", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.640, ease:"none"}, 1433.834);
+      tl.fromTo("#ln169", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1433.834);
+      tl.to("#ln169", {opacity:0, duration:0.6, ease:"none"}, 1442.874);
+      tl.fromTo("#ln170", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.310, ease:"none"}, 1442.874);
+      tl.fromTo("#ln170", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1442.874);
+      tl.to("#ln170", {opacity:0, duration:0.6, ease:"none"}, 1450.584);
+      tl.fromTo("#ln171", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.256, ease:"none"}, 1450.584);
+      tl.fromTo("#ln171", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1450.584);
+      tl.to("#ln171", {opacity:0, duration:0.6, ease:"none"}, 1459.240);
+      tl.fromTo("#ln172", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.560, ease:"none"}, 1459.240);
+      tl.fromTo("#ln172", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1459.240);
+      tl.to("#ln172", {opacity:0, duration:0.6, ease:"none"}, 1467.200);
+      tl.fromTo("#ln173", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.246, ease:"none"}, 1467.200);
+      tl.fromTo("#ln173", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1467.200);
+      tl.to("#ln173", {opacity:0, duration:0.6, ease:"none"}, 1475.846);
+      tl.fromTo("#ln174", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.905, ease:"none"}, 1475.846);
+      tl.fromTo("#ln174", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1475.846);
+      tl.to("#ln174", {opacity:0, duration:0.6, ease:"none"}, 1484.151);
+      tl.fromTo("#ln175", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:10.033, ease:"none"}, 1484.151);
+      tl.fromTo("#ln175", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1484.151);
+      tl.to("#ln175", {opacity:0, duration:0.6, ease:"none"}, 1493.584);
+      tl.fromTo("#ln176", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:10.564, ease:"none"}, 1493.584);
+      tl.fromTo("#ln176", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1493.584);
+      tl.to("#ln176", {opacity:0, duration:0.6, ease:"none"}, 1503.548);
+      tl.fromTo("#ln177", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.204, ease:"none"}, 1503.548);
+      tl.fromTo("#ln177", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1503.548);
+      tl.to("#ln177", {opacity:0, duration:0.6, ease:"none"}, 1512.152);
+      tl.fromTo("#ln178", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:10.691, ease:"none"}, 1512.152);
+      tl.fromTo("#ln178", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1512.152);
+      tl.to("#ln178", {opacity:0, duration:0.6, ease:"none"}, 1522.243);
+      tl.fromTo("#ln179", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.107, ease:"none"}, 1522.243);
+      tl.fromTo("#ln179", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1522.243);
+      tl.to("#ln179", {opacity:0, duration:0.6, ease:"none"}, 1529.750);
+      tl.fromTo("#ln180", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.368, ease:"none"}, 1529.750);
+      tl.fromTo("#ln180", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1529.750);
+      tl.to("#ln180", {opacity:0, duration:0.6, ease:"none"}, 1538.518);
+      tl.fromTo("#ln181", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:11.435, ease:"none"}, 1538.518);
+      tl.fromTo("#ln181", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1538.518);
+      tl.to("#ln181", {opacity:0, duration:0.6, ease:"none"}, 1549.353);
+      tl.fromTo("#ln182", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.783, ease:"none"}, 1549.353);
+      tl.fromTo("#ln182", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1549.353);
+      tl.to("#ln182", {opacity:0, duration:0.6, ease:"none"}, 1558.536);
+      tl.fromTo("#ln183", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.755, ease:"none"}, 1558.536);
+      tl.fromTo("#ln183", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1558.536);
+      tl.to("#ln183", {opacity:0, duration:0.6, ease:"none"}, 1567.691);
+      tl.fromTo("#ln184", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.519, ease:"none"}, 1567.691);
+      tl.fromTo("#ln184", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1567.691);
+      tl.to("#ln184", {opacity:0, duration:0.6, ease:"none"}, 1575.610);
+      tl.fromTo("#ln185", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.065, ease:"none"}, 1575.610);
+      tl.fromTo("#ln185", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1575.610);
+      tl.to("#ln185", {opacity:0, duration:0.6, ease:"none"}, 1583.075);
+      tl.fromTo("#ln186", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:10.085, ease:"none"}, 1583.075);
+      tl.fromTo("#ln186", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1583.075);
+      tl.to("#ln186", {opacity:0, duration:0.6, ease:"none"}, 1592.560);
+      tl.fromTo("#ln187", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.083, ease:"none"}, 1592.560);
+      tl.fromTo("#ln187", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1592.560);
+      tl.to("#ln187", {opacity:0, duration:0.6, ease:"none"}, 1601.043);
+      tl.fromTo("#ln188", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.442, ease:"none"}, 1601.043);
+      tl.fromTo("#ln188", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1601.043);
+      tl.to("#ln188", {opacity:0, duration:0.6, ease:"none"}, 1609.885);
+      tl.fromTo("#ln189", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.295, ease:"none"}, 1609.885);
+      tl.fromTo("#ln189", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1609.885);
+      tl.to("#ln189", {opacity:0, duration:0.6, ease:"none"}, 1617.580);
+      tl.fromTo("#ln190", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.539, ease:"none"}, 1617.580);
+      tl.fromTo("#ln190", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1617.580);
+      tl.to("#ln190", {opacity:0, duration:0.6, ease:"none"}, 1626.519);
+      tl.fromTo("#ln191", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.182, ease:"none"}, 1626.519);
+      tl.fromTo("#ln191", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1626.519);
+      tl.to("#ln191", {opacity:0, duration:0.6, ease:"none"}, 1635.101);
+      tl.fromTo("#ln192", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:10.060, ease:"none"}, 1635.101);
+      tl.fromTo("#ln192", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1635.101);
+      tl.to("#ln192", {opacity:0, duration:0.6, ease:"none"}, 1644.561);
+      tl.fromTo("#ln193", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:10.502, ease:"none"}, 1644.561);
+      tl.fromTo("#ln193", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1644.561);
+      tl.to("#ln193", {opacity:0, duration:0.6, ease:"none"}, 1654.463);
+      tl.fromTo("#ln194", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:8.940, ease:"none"}, 1654.463);
+      tl.fromTo("#ln194", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1654.463);
+      tl.to("#ln194", {opacity:0, duration:0.6, ease:"none"}, 1662.803);
+      tl.fromTo("#ln195", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.381, ease:"none"}, 1662.803);
+      tl.fromTo("#ln195", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1662.803);
+      tl.to("#ln195", {opacity:0, duration:0.6, ease:"none"}, 1671.584);
+      tl.fromTo("#ln196", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.670, ease:"none"}, 1671.584);
+      tl.fromTo("#ln196", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1671.584);
+      tl.to("#ln196", {opacity:0, duration:0.6, ease:"none"}, 1679.654);
+      tl.fromTo("#ln197", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.837, ease:"none"}, 1679.654);
+      tl.fromTo("#ln197", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1679.654);
+      tl.to("#ln197", {opacity:0, duration:0.6, ease:"none"}, 1688.891);
+      tl.fromTo("#ln198", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.053, ease:"none"}, 1688.891);
+      tl.fromTo("#ln198", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1688.891);
+      tl.to("#ln198", {opacity:0, duration:0.6, ease:"none"}, 1697.344);
+      tl.fromTo("#ln199", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.948, ease:"none"}, 1697.344);
+      tl.fromTo("#ln199", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1697.344);
+      tl.to("#ln199", {opacity:0, duration:0.6, ease:"none"}, 1706.692);
+      tl.fromTo("#ln200", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.798, ease:"none"}, 1706.692);
+      tl.fromTo("#ln200", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1706.692);
+      tl.to("#ln200", {opacity:0, duration:0.6, ease:"none"}, 1715.890);
+      tl.fromTo("#ln201", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:10.965, ease:"none"}, 1715.890);
+      tl.fromTo("#ln201", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1715.890);
+      tl.to("#ln201", {opacity:0, duration:0.6, ease:"none"}, 1726.255);
+      tl.fromTo("#ln202", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.192, ease:"none"}, 1726.255);
+      tl.fromTo("#ln202", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1726.255);
+      tl.to("#ln202", {opacity:0, duration:0.6, ease:"none"}, 1734.847);
+      tl.fromTo("#ln203", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.359, ease:"none"}, 1734.847);
+      tl.fromTo("#ln203", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1734.847);
+      tl.to("#ln203", {opacity:0, duration:0.6, ease:"none"}, 1743.606);
+      tl.fromTo("#ln204", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.147, ease:"none"}, 1743.606);
+      tl.fromTo("#ln204", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1743.606);
+      tl.to("#ln204", {opacity:0, duration:0.6, ease:"none"}, 1752.153);
+      tl.fromTo("#ln205", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:11.122, ease:"none"}, 1752.153);
+      tl.fromTo("#ln205", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1752.153);
+      tl.to("#ln205", {opacity:0, duration:0.6, ease:"none"}, 1762.675);
+      tl.fromTo("#ln206", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:11.307, ease:"none"}, 1762.675);
+      tl.fromTo("#ln206", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1762.675);
+      tl.to("#ln206", {opacity:0, duration:0.6, ease:"none"}, 1773.382);
+      tl.fromTo("#ln207", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.553, ease:"none"}, 1773.382);
+      tl.fromTo("#ln207", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1773.382);
+      tl.to("#ln207", {opacity:0, duration:0.6, ease:"none"}, 1781.335);
+      tl.fromTo("#ln208", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:8.619, ease:"none"}, 1781.335);
+      tl.fromTo("#ln208", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1781.335);
+      tl.to("#ln208", {opacity:0, duration:0.6, ease:"none"}, 1789.354);
+      tl.fromTo("#ln209", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.442, ease:"none"}, 1789.354);
+      tl.fromTo("#ln209", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1789.354);
+      tl.to("#ln209", {opacity:0, duration:0.6, ease:"none"}, 1798.196);
+      tl.fromTo("#ln210", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.585, ease:"none"}, 1798.196);
+      tl.fromTo("#ln210", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1798.196);
+      tl.to("#ln210", {opacity:0, duration:0.6, ease:"none"}, 1807.181);
+      tl.fromTo("#ln211", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.666, ease:"none"}, 1807.181);
+      tl.fromTo("#ln211", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1807.181);
+      tl.to("#ln211", {opacity:0, duration:0.6, ease:"none"}, 1816.247);
+      tl.fromTo("#ln212", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.307, ease:"none"}, 1816.247);
+      tl.fromTo("#ln212", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1816.247);
+      tl.to("#ln212", {opacity:0, duration:0.6, ease:"none"}, 1824.954);
+      tl.fromTo("#ln213", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.782, ease:"none"}, 1824.954);
+      tl.fromTo("#ln213", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1824.954);
+      tl.to("#ln213", {opacity:0, duration:0.6, ease:"none"}, 1833.136);
+      tl.fromTo("#ln214", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.399, ease:"none"}, 1833.136);
+      tl.fromTo("#ln214", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1833.136);
+      tl.to("#ln214", {opacity:0, duration:0.6, ease:"none"}, 1841.935);
+      tl.fromTo("#ln215", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.999, ease:"none"}, 1841.935);
+      tl.fromTo("#ln215", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1841.935);
+      tl.to("#ln215", {opacity:0, duration:0.6, ease:"none"}, 1851.334);
+      tl.fromTo("#ln216", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.032, ease:"none"}, 1851.334);
+      tl.fromTo("#ln216", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1851.334);
+      tl.to("#ln216", {opacity:0, duration:0.6, ease:"none"}, 1859.766);
+      tl.fromTo("#ln217", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.429, ease:"none"}, 1859.766);
+      tl.fromTo("#ln217", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1859.766);
+      tl.to("#ln217", {opacity:0, duration:0.6, ease:"none"}, 1868.595);
+      tl.fromTo("#ln218", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.736, ease:"none"}, 1868.595);
+      tl.fromTo("#ln218", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1868.595);
+      tl.to("#ln218", {opacity:0, duration:0.6, ease:"none"}, 1877.731);
+      tl.fromTo("#ln219", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:9.540, ease:"none"}, 1877.731);
+      tl.fromTo("#ln219", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1877.731);
+      tl.to("#ln219", {opacity:0, duration:0.6, ease:"none"}, 1886.671);
+      tl.fromTo("#ln220", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:11.025, ease:"none"}, 1886.671);
+      tl.fromTo("#ln220", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1886.671);
+      tl.to("#ln220", {opacity:0, duration:0.6, ease:"none"}, 1897.096);
+      tl.fromTo("#ln221", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:9.563, ease:"none"}, 1897.096);
+      tl.fromTo("#ln221", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1897.096);
+      tl.to("#ln221", {opacity:0, duration:0.6, ease:"none"}, 1906.059);
+      tl.fromTo("#ln222", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.954, ease:"none"}, 1906.059);
+      tl.fromTo("#ln222", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1906.059);
+      tl.to("#ln222", {opacity:0, duration:0.6, ease:"none"}, 1915.413);
+      tl.fromTo("#ln223", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:7.118, ease:"none"}, 1915.413);
+      tl.fromTo("#ln223", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1915.413);
+      tl.to("#ln223", {opacity:0, duration:0.6, ease:"none"}, 1921.931);
+      tl.fromTo("#ln224", {scale:1.05, x:0, y:0}, {scale:1.16, x:0, y:0, duration:9.500, ease:"none"}, 1921.931);
+      tl.fromTo("#ln224", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1921.931);
+      tl.to("#ln224", {opacity:0, duration:0.6, ease:"none"}, 1930.831);
+      tl.fromTo("#ln225", {scale:1.16, x:0, y:0}, {scale:1.05, x:0, y:0, duration:8.908, ease:"none"}, 1930.831);
+      tl.fromTo("#ln225", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1930.831);
+      tl.to("#ln225", {opacity:0, duration:0.6, ease:"none"}, 1939.139);
+      tl.fromTo("#ln226", {scale:1.12, x:-22, y:0}, {scale:1.12, x:22, y:0, duration:9.503, ease:"none"}, 1939.139);
+      tl.fromTo("#ln226", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1939.139);
+      tl.to("#ln226", {opacity:0, duration:0.6, ease:"none"}, 1948.042);
+      tl.fromTo("#ln227", {scale:1.12, x:0, y:-14}, {scale:1.12, x:0, y:14, duration:8.743, ease:"none"}, 1948.042);
+      tl.fromTo("#ln227", {opacity:0}, {opacity:1, duration:0.6, ease:"none"}, 1948.042);
+      tl.fromTo("#bnr1", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 0.500);
+      tl.to("#bnr1", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 7.200);
+      tl.fromTo("#bnr6", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 39.734);
+      tl.to("#bnr6", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 46.434);
+      tl.fromTo("#bnr23", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 193.644);
+      tl.to("#bnr23", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 200.344);
+      tl.fromTo("#bnr24", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 201.721);
+      tl.to("#bnr24", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 207.552);
+      tl.fromTo("#bnr29", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 236.673);
+      tl.to("#bnr29", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 242.947);
+      tl.fromTo("#bnr40", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 323.566);
+      tl.to("#bnr40", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 330.266);
+      tl.fromTo("#bnr55", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 441.690);
+      tl.to("#bnr55", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 448.390);
+      tl.fromTo("#bnr71", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 577.783);
+      tl.to("#bnr71", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 584.483);
+      tl.fromTo("#bnr75", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 613.549);
+      tl.to("#bnr75", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 619.885);
+      tl.fromTo("#bnr79", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 642.524);
+      tl.to("#bnr79", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 649.224);
+      tl.fromTo("#bnr93", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 762.244);
+      tl.to("#bnr93", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 768.944);
+      tl.fromTo("#bnr105", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 866.421);
+      tl.to("#bnr105", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 873.121);
+      tl.fromTo("#bnr113", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 932.763);
+      tl.to("#bnr113", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 939.463);
+      tl.fromTo("#bnr126", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 1045.866);
+      tl.to("#bnr126", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 1052.566);
+      tl.fromTo("#bnr139", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 1155.155);
+      tl.to("#bnr139", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 1161.855);
+      tl.fromTo("#bnr146", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 1217.093);
+      tl.to("#bnr146", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 1223.793);
+      tl.fromTo("#bnr157", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 1319.381);
+      tl.to("#bnr157", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 1326.081);
+      tl.fromTo("#bnr171", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 1443.374);
+      tl.to("#bnr171", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 1450.074);
+      tl.fromTo("#bnr178", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 1504.048);
+      tl.to("#bnr178", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 1510.748);
+      tl.fromTo("#bnr188", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 1593.060);
+      tl.to("#bnr188", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 1599.760);
+      tl.fromTo("#bnr195", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 1654.963);
+      tl.to("#bnr195", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 1661.663);
+      tl.fromTo("#bnr206", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 1752.653);
+      tl.to("#bnr206", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 1759.353);
+      tl.fromTo("#bnr223", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 1906.559);
+      tl.to("#bnr223", {opacity:0, y:12, duration:0.6, ease:"power2.in"}, 1913.259);
+      tl.fromTo("#tkr-track0", {xPercent:0}, {xPercent:-4.4727, duration:18.000, ease:"none"}, 0.000);
+      tl.fromTo("#tkr-track1", {xPercent:0}, {xPercent:-2.1854, duration:18.000, ease:"none"}, 201.221);
+      tl.fromTo("#tkr-track2", {xPercent:0}, {xPercent:-2.0818, duration:18.000, ease:"none"}, 613.049);
+      tl.fromTo("#tkr-track3", {xPercent:0}, {xPercent:-1.9643, duration:18.000, ease:"none"}, 1045.366);
+      tl.fromTo("#tkr-track4", {xPercent:0}, {xPercent:-1.9857, duration:18.000, ease:"none"}, 1503.548);
+      tl.to("#tl-labels", {opacity:1, duration:0.6, ease:"none"}, 0.300);
+      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 7.500);
+      tl.to("#tl-progress-group", {opacity:1, duration:0.6, ease:"none"}, 0.300);
+      tl.to("#tl-progress-group", {opacity:0, duration:0.6, ease:"none"}, 7.500);
+      tl.to("#tl-labels", {opacity:1, duration:0.6, ease:"none"}, 201.521);
+      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 208.721);
+      tl.to("#tl-progress-group", {opacity:1, duration:0.6, ease:"none"}, 201.521);
+      tl.to("#tl-progress-group", {opacity:0, duration:0.6, ease:"none"}, 208.721);
+      tl.to("#tl-labels", {opacity:1, duration:0.6, ease:"none"}, 613.349);
+      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 620.549);
+      tl.to("#tl-progress-group", {opacity:1, duration:0.6, ease:"none"}, 613.349);
+      tl.to("#tl-progress-group", {opacity:0, duration:0.6, ease:"none"}, 620.549);
+      tl.to("#tl-labels", {opacity:1, duration:0.6, ease:"none"}, 1045.666);
+      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 1052.866);
+      tl.to("#tl-progress-group", {opacity:1, duration:0.6, ease:"none"}, 1045.666);
+      tl.to("#tl-progress-group", {opacity:0, duration:0.6, ease:"none"}, 1052.866);
+      tl.to("#tl-labels", {opacity:1, duration:0.6, ease:"none"}, 1503.848);
+      tl.to("#tl-labels", {opacity:0, duration:0.6, ease:"none"}, 1511.048);
+      tl.to("#tl-progress-group", {opacity:1, duration:0.6, ease:"none"}, 1503.848);
+      tl.to("#tl-progress-group", {opacity:0, duration:0.6, ease:"none"}, 1511.048);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
