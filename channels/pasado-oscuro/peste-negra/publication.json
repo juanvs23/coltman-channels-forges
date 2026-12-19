@@ -1,0 +1,21 @@
+{
+  "agent": "upload",
+  "stage": "publish",
+  "run": "pasado-oscuro/peste-negra",
+  "channel_alias": "pasado-oscuro",
+  "channel_id": "UC5XoxEZfIXD2g43AUcztMYw",
+  "video_id": "Z6Dpqg66VuU",
+  "url": "https://www.youtube.com/watch?v=Z6Dpqg66VuU",
+  "studio_url": "https://studio.youtube.com/video/Z6Dpqg66VuU/edit",
+  "title": "La Peste Negra (1347-1353): el barco que trajo la muerte a Europa | Documental",
+  "status": "scheduled",
+  "privacy": "private",
+  "publish_at": "2026-12-27T19:00:00-05:00",
+  "category_id": "27",
+  "language": "es",
+  "uses_ai": true,
+  "synthetic_media_declared": true,
+  "ai_disclosure_note": "Description includes AI disclosure; YouTube Studio synthetic-content toggle must be confirmed manually (API field set via mcyt synthetic_media=true).",
+  "render": "channels/pasado-oscuro/peste-negra/peste-negra.mp4",
+  "duration_s": 1956.8
+}

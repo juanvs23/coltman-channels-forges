@@ -1,0 +1,48 @@
+{
+  "agent": "upload",
+  "stage": "publish-shorts",
+  "run": "pasado-oscuro/peste-negra-shorts",
+  "parent_video_id": "Z6Dpqg66VuU",
+  "parent_url": "https://www.youtube.com/watch?v=Z6Dpqg66VuU",
+  "uses_ai": true,
+  "synthetic_media_declared": true,
+  "shorts": [
+    {
+      "short": 1,
+      "title": "El barco que trajo la muerte a Europa | La Peste Negra #Shorts",
+      "video_id": "AZi24_wZouw",
+      "url": "https://www.youtube.com/watch?v=AZi24_wZouw",
+      "studio_url": "https://studio.youtube.com/video/AZi24_wZouw/edit",
+      "status": "scheduled",
+      "privacy": "private",
+      "publish_at": "2026-12-28T19:00:00-05:00",
+      "duration_s": 50.1,
+      "render": "channels/pasado-oscuro/peste-negra/shorts/renders/short-1.mp4"
+    },
+    {
+      "short": 2,
+      "title": "Génova cerró las puertas... y la peste entró igual | La Peste Negra #Shorts",
+      "video_id": "t0zmIuIhqTg",
+      "url": "https://www.youtube.com/watch?v=t0zmIuIhqTg",
+      "studio_url": "https://studio.youtube.com/video/t0zmIuIhqTg/edit",
+      "status": "scheduled",
+      "privacy": "private",
+      "publish_at": "2026-12-30T19:00:00-05:00",
+      "duration_s": 50.1,
+      "render": "channels/pasado-oscuro/peste-negra/shorts/renders/short-2.mp4"
+    },
+    {
+      "short": 3,
+      "title": "Cuando la gente abandonó a los suyos en la peste | Boccaccio #Shorts",
+      "video_id": "egn7U-6NtOc",
+      "url": "https://www.youtube.com/watch?v=egn7U-6NtOc",
+      "studio_url": "https://studio.youtube.com/video/egn7U-6NtOc/edit",
+      "status": "scheduled",
+      "privacy": "private",
+      "publish_at": "2027-01-01T19:00:00-05:00",
+      "duration_s": 49.9,
+      "render": "channels/pasado-oscuro/peste-negra/shorts/renders/short-3.mp4"
+    }
+  ],
+  "notes": "Related-video Studio link (long-form) should be set manually per short in YouTube Studio; descriptions include the long-form URL. Synthetic-content toggle: confirm in Studio."
+}
