@@ -137,15 +137,20 @@ epilogue (prose REWRITTEN in v3 style over the saved structure).
   (adapted from Bathory, walk-up root). 228 lines/stills, 23 banners (0
   overlaps, 0 shifts), 5 act-boundary tickers+timeline windows. HyperFrames
   check: 0 errors, 0 warnings. Total 1956.785 s, audio 1955.581 s.
-- [~] **P6 — Render (IN PROGRESS).** `hyperframes@0.9.104 render --workers 2`
-  → `peste-negra.mp4` (background). Verify duration/streams on completion.
-- [ ] **P7 — Publish + shorts (operator decision).** Proposal (2026-12-18):
-  long **Sun 2026-12-27 19:00:00 America/Bogota (−05:00)**, then 3 shorts
-  staggered: **Mon 2026-12-28 19:00**, **Wed 2026-12-30 19:00**, **Fri
-  2027-01-01 19:00** (slot 19:00, buffer 24h, ratio 1:3, long first). Holds
-  the weekly Sunday rhythm and does not collide with Bathory (Sun 20 + shorts
-  21/23/25). Do not execute without operator go-ahead + explicit remote
-  authorization; AI disclosure required on every upload.
+- [x] **P6 — Render.** `hyperframes@0.9.104 render --workers 2` completed.
+  `peste-negra.mp4`: 32.6 min (1956.8 s), 1280x720 h264 30fps, aac 48kHz stereo,
+  830 MB. 0 errors, 31 lint warnings (non-blocking).
+- [~] **P7 — shorts cut/rendered; publish PENDING explicit operator authorization.**
+  Shorts (1:3, long-form first) cut and rendered (1080x1920, 50.1/50.1/49.9s):
+  - Short 1 `lines 001-006` (0.00-50.10s) "El barco que trajo la muerte" — Mesina hook + mecanismo.
+  - Short 2 `lines 071-076` (577.28-627.42s) "Cuando Génova cerró las puertas" — Génova dispara, Marsella cae.
+  - Short 3 `lines 095-100` (781.02-830.92s) "La gente abandonó a los suyos" — Boccaccio/Florencia colapso social.
+  Assets: `shorts/cut-plan.md`, `shorts/build_shorts.py`, `shorts/audio/*`, `shorts/composition-short-{1,2,3}/`, `shorts/renders/short-{1,2,3}.mp4` (renders gitignored).
+  Pointer: on-screen only (last ~6s) + Related video link at publish (no spoken CTA; no TTS). AI disclosure required.
+  PUBLISH (NOT EXECUTED — needs explicit operator authorization per remote action):
+  - Destination: Pasado Oscuro (UC5XoxEZfIXD2g43AUcztMYw, alias `pasado-oscuro`, channel-studio youtube-multi/yt-studio).
+  - Proposed schedule (America/Bogota -05:00): long Sun 2026-12-27 19:00:00; Short 1 Mon 2026-12-28 19:00:00; Short 2 Wed 2026-12-30 19:00:00; Short 3 Fri 2027-01-01 19:00:00.
+  - Pre-publish gates: operator visual spot-check of stills/render, metadata/description + AI declaration, privacy=schedule/unlisted per operator choice, synthetic-content toggle manual step.
 
 ## Constraints
 
