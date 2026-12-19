@@ -1,0 +1,3 @@
+# Local state / caches — never commit
+.env
+*.log
