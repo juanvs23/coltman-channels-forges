@@ -18,12 +18,12 @@ Fecha base: 2026-12-20.
 
 ## Pendientes (siguientes)
 
-- [ ] **Crear canal en YouTube + alias `youtube-multi`** (fundamental; prerequisito de publicación/M5).
-- [ ] **Configuración del canal (SEO/setup, fundamental)**:
-  - [ ] Nombre/handle (@) claro, buscable y consistente (marca + tema).
-  - [ ] Avatar/logo (cuadrado, legible a 98px) y banner (>=2048x1152, safe area 1235x338; promesa + cadencia).
-  - [ ] Descripción/About (primeras 2 líneas: para quién / qué obtiene / por qué confiar) + temas, cadencia, CTA; enlaces (web/redes/landing) con el principal primero; email de contacto.
-  - [ ] Palabras clave de canal (YouTube Studio > Ajustes > Canal) + país + idioma; nombre/descripción coherentes con keywords.
+- [x] **Canal YouTube creado/verificado + alias `youtube-multi`** (canal_id `UCrTqmNjwyq_OyQ2FPeCImnA`, alias `el-umbral`, handle `@el-Umbral-desconocido`). (Fundamental)
+- [x] **Configuración base por API (PA/es, descripción, keywords, playlists)**. Falta en Studio: avatar/banner/marca de agua, links/email, trailer, secciones Home, defaults.
+  - [x] Nombre/handle definido (El Umbral / @el-Umbral-desconocido).
+  - [ ] Avatar/logo y banner (pendiente Studio).
+  - [x] Descripción/About cargada (por API). Pendiente: enlaces/email en Studio.
+  - [x] Palabras clave + país PA + idioma es (por API).
   - [ ] Marca de agua de video; trailer para no suscritos + video destacado para suscritos; secciones/playlists en Home ("empieza aquí"/pilares).
   - [ ] Defaults de subida (plantilla descripción/hashtags/categoría), audiencia (no infantil salvo aplique), verificación teléfono (features).
 1. **Personalidad del narrador (cerrar en datos).** Endurecer `narrator.instruct` / `narrative.tone` con reglas concretas (2ª persona medida; nunca explica el giro; cierra con eco; no sermonea; no informa como boletín). Confirmar `arc` por episodio-tipo (terror / "qué pasaría si" / mito recontado).
