@@ -400,11 +400,11 @@ Tests: 146, all passing.
 
 Objetivo: pasar de "pipeline probado en 1 caso" a "sistema repetible por régimen/canal".
 
-- [ ] **M1 — Pilotos E2E por régimen.** 1 episodio piloto real por régimen faltante: `fiction-original` (El Umbral), `curious-facts` (Dato a Dato), `current-affairs` (En Contexto), `lore-canon` (Desde el Inmaterium), `technical-documentation`. `dramatic-history` ya probado (Peste Negra).
+- [ ] **M1 — Pilotos E2E por régimen.** 1 episodio piloto real por régimen faltante: `fiction-original` (El Umbral), `curious-facts` (Dato vs Dato), `current-affairs` (En Contexto), `lore-canon` (Desde el Inmaterium), `technical-documentation`. `dramatic-history` ya probado (Peste Negra).
 - [ ] **M2 — Bases de canal completas (activos).** Por canal activo: voz real diseñada+slug, estilo musical propio (muestra ACE aprobada), identidad visual/animación definida, biblia narrativa y formato fijo (ángulo/promesa/plantilla) cerrados.
 - [ ] **M3 — Plantillas por tipo.** Formalizar plantillas: narrativa 5-actos (narrativos), `modular-blocks` (curiosidades), analítica `current-affairs` (gancho-noticia→qué pasó→cómo funciona→resultado/qué puede venir), procedural `technical-documentation`. Alinear kind/template/arc.
 - [ ] **M4 — Calidad/medida.** Criterios de aceptación por etapa + checks automatizados (guion/claims/pacing/brand_limits) + bucle de evaluación de agentes de escritura (probar/cambiar si no convence) con métricas.
 - [ ] **M5 — Operación publicable.** Canal YouTube real+alias por canal activo, convención de gemelo de idioma (reuso manual de assets agnósticos), checklist publicación/AI-disclosure/shorts/cards, flujo de correcciones (`current-affairs`).
 - [ ] **M6 — Gobierno de datos.** Catálogos completos (moods/estilos música/visual, voces de reparto), trazabilidad de decisiones, tests de validación para nuevos catálogos.
 
-Orden: M1 (Dato a Dato) → M1 (En Contexto) → M2/M3 en paralelo → M4 → M5.
+Orden: M1 (Dato vs Dato) → M1 (En Contexto) → M2/M3 en paralelo → M4 → M5.

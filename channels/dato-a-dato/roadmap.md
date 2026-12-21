@@ -1,11 +1,11 @@
-# Roadmap — Dato a Dato (`dato-a-dato`)
+# Roadmap — Dato vs Dato (`dato-a-dato`)
 
 Estado: ACTIVO (base plantada). Los otros 2 canales de curiosidades (`la-historia-rara`, `mente-en-corto`) están creados y PAUSADOS.
 Fecha base: 2026-12-20.
 
 ## Estrategia
 
-- Empezar por Dato a Dato; pausar los otros 2 y abrirlos solo cuando haya hueco/validación.
+- Empezar por Dato vs Dato; pausar los otros 2 y abrirlos solo cuando haya hueco/validación.
 - Plantar bases → preparar flujo → probar agentes de escritura actuales; si no convencen, cambiar.
 - **Estructura base de este régimen:** modular (NO 5-actos dramáticos). Plantilla `modular-blocks` (hook + bloques + cierre), con micro-gancho por bloque.
 
@@ -13,12 +13,12 @@ Fecha base: 2026-12-20.
 
 Referencia observada: **Ambos Bandos** (ES, historia/conflictos) — no es "otro canal de historia": tiene ángulo claro ("desde ambos bandos / el por qué"), formato consistente ("Explicación Animada") y promesa repetible en el título. La lección: ángulo + formato fijo + promesa explícita > volumen genérico.
 
-**Posición de Dato a Dato (a defender):**
+**Posición de Dato vs Dato (a defender):**
 - Promesa: "un dato que de verdad no sabías, explicado con su **por qué**" (no lista inflada).
 - Formato fijo: **N datos por episodio** (número fijo a definir; 10/12/15), 1 bloque = 1 dato = (gancho + dato + mecanismo/causa + cierre). Duración estable.
 - Regla de verdad: cada dato verificable; si la fuente no cierra, se marca la duda. Sin cifras infladas, sin mito vendido como hecho.
 - Tono: curioso, claro, ágil, sobrio (nunca sensacionalista, nunca "500 DATOS IMPRESIONANTES").
-- Identidad: nombre "Dato a Dato" + ritmo/voz/visual consistentes (marca de canal, no compilación anónima).
+- Identidad: nombre "Dato vs Dato" + ritmo/voz/visual consistentes (marca de canal, no compilación anónima).
 
 **Anti-patrón (mar rojo a evitar):** compilaciones de 1-3 h "400/900 datos" genéricos, sin fuente, miniatura grito, mismo molde que todos.
 
@@ -59,7 +59,7 @@ Referencia observada: **Ambos Bandos** (ES, historia/conflictos) — no es "otro
 
 - Deriva a "genérico de compilación" → se contrarresta con formato fijo + regla de verdad.
 - Datos falsos/virales → research obligatorio (curious-facts) + marcar duda.
-- Solapamiento con "La Historia Rara" → Dato a Dato es mix; Historia Rara es solo historia puntual (y está pausada).
+- Solapamiento con "La Historia Rara" → Dato vs Dato es mix; Historia Rara es solo historia puntual (y está pausada).
 
 ## Notas
 
