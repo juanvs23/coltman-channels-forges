@@ -30,7 +30,9 @@ Régimen: `technical-documentation`. Idioma: `es`. Un canal = un idioma (versió
 ## Pendientes (orden)
 
 - [x] **Canal YouTube creado/verificado + alias `youtube-multi`** (canal_id `UCoUIoCazce33j4OPs5TY-9Q`, alias `tecnologia-sin-humo`, @tecnologia-sinhumo). (Fundamental)
-- [x] **Configuración base por API (PA/es, descripción, keywords, playlists)**. Falta en Studio: avatar/banner/marca de agua, links/email, trailer, secciones Home, defaults.
+- [x] **Configuración base (verificada API)**: PA/es, descripción, keywords, playlists, banner/avatar cargados.
+  - [x] Sección Home: Subidas recientes (API).
+  - [ ] Pendiente Studio: enlaces/email contacto, marca de agua, trailer, secciones por playlist cuando haya actividad (API limita `channelNotActive`), defaults.
   - [ ] Nombre/handle (@) claro, buscable y consistente (marca + tema).
   - [ ] Avatar/logo (cuadrado, legible a 98px) y banner (>=2048x1152, safe area 1235x338; promesa + cadencia).
   - [ ] Descripción/About (primeras 2 líneas: para quién / qué obtiene / por qué confiar) + temas, cadencia, CTA; enlaces (web/redes/landing) con el principal primero; email de contacto.
