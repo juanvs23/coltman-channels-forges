@@ -1,0 +1,7 @@
+# modular-blocks — a hook, N self-contained blocks, and a close. Built for
+# curious-facts / list-like episodes where each block carries one idea and the
+# episode has no single dramatic arc to force across chapters. The channel's
+# `narrative.arc` defines the tone of hook/close and what a "block" means;
+# the count of blocks is the episode's, never fixed here.
+segments: [hook, blocks, close]
+scene_functions: [hook, context, reveal, turn, closure, cta]

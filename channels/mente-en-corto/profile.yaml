@@ -1,0 +1,120 @@
+# =============================================================================
+# mente-en-corto/profile.yaml — psicología/comportamiento en bloques claros
+#
+# STATUS: PAUSED (base creada 2026-12-20; no producir hasta validar hueco).
+# Arranque previsto después de Dato a Dato. Riesgo clave: veracidad (psicología
+# se exagera fácil) — la investigación es obligatoria.
+# =============================================================================
+
+profile_version: 4
+
+id: mente-en-corto
+name: "Mente en Corto"
+domain: psychology
+focus: curiosities
+
+language: es
+
+structure:
+  kind: actos
+  template: modular-blocks
+  formats: ["16:9", "9:16"]
+  delivery:
+    ratio: { long: 1, short: 3 }
+    shorts_are: "the funnel for the long-form channel"
+    cut_from: "the long-form episode's measured blocks"
+
+research:
+  profile: curious-facts
+
+narrative:
+  register: documentary
+  tone: "Directo, didáctico y cercano. Explica cómo funciona la mente sin humo ni autoayuda vacía."
+  arc:
+    prologue: "Abre con una conducta reconocible y la pregunta de por qué ocurre."
+    act1: "Primer bloque: el fenómeno y la explicación (mecanismo)."
+    act2: "Bloques: evidencia/matices; qué se sabe y qué no."
+    act3: "El matiz más contraintuitivo, bien sostenido."
+    epilogue: "Cierra con una idea práctica y honesta; invita al siguiente."
+  hooks_min: 3
+  moods: [curious, calm]
+
+narrator:
+  voice: mente-corto-narrador
+  delivery: documentary
+  instruct: >-
+    Hablas directo y cercano, como quien explica algo útil sin exagerar. Distingue
+    estudio de mito, correlación de causa. Nunca vendes autoayuda ni afirmaciones
+    absolutas sin evidencia.
+  reading_rate_wpm: 155
+
+retention:
+  cta:
+    style: "Invita al siguiente dato de la mente; nunca exijas."
+    protected_first_s: 15
+    keep_watching_every_min: 10
+    gap_ms: 1200
+    kinds: [keep_watching, subscribe, end_screen]
+
+image:
+  direction: observational
+  default_style: sepia-recorded
+  styles_available: [sepia-recorded, noir-photo, charcoal]
+  style_palette: default
+  representation:
+    scope: image
+    instruments:
+      - violence-implied
+
+audio:
+  sfx_volume: 0.4
+  output_gain_db: 0.0
+  ducking:
+    threshold: 0.05
+    ratio: 5.0
+    attack: 15
+    release: 600
+  music:
+    default_style: epica-estridente
+    styles_available: [epica-estridente]
+    bed_db: -4
+    status: proposed
+
+seo:
+  intents: [educational]
+  keyword_lexicon: ["psicologia datos curiosos", "sesgos cognitivos", "como funciona la mente", "datos de psicologia", "por que hacemos lo que hacemos"]
+  description_contrast: "Psicología explicada con evidencia, no autoayuda ni mitos."
+  hashtags: ["#psicologia", "#curiosidades"]
+  max_hashtags: 2
+  representation:
+    scope: narration
+    instruments:
+      - aftermath-not-act
+      - body-as-presence
+      - injury-as-consequence
+  brand_limits: >-
+    Nada de autoayuda vacía ni afirmaciones absolutas. Distinguir evidencia, correlación
+    y mito. Sin diagnósticos, sin promesas de cambio.
+
+publication:
+  default_destination: youtube-main
+  destinations:
+    - id: youtube-main
+      medium: youtube
+      category: education
+      video_language: es
+      made_for_kids: false
+      paid_promotion: false
+      uses_ai: true
+      default_visibility: private
+  schedule:
+    slots: ["19:00", "21:00"]
+    timezone: "America/Bogota"
+    review_buffer_hours: 24
+    days: [mon]
+
+analytics:
+  targets:
+    ctr: 0.05
+    average_view_duration_pct: 0.45
+    retention_30s: 0.60

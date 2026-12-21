@@ -1,0 +1,8 @@
+# bibliotecario-negro — narrador presente de Desde el Inmaterium: un custodio
+# que cuenta desde la Biblioteca Negra, fuera del tiempo lineal. La identidad
+# pide un matiz metálico (frío, profundo); la entrega real se calibra en el
+# motor de voz. Identidad solamente; cómo habla lo define `deliveries/`.
+# Provisional hasta validación contra el motor de voz (P4/V9).
+language: es
+pitch: low
+timbre: [deep, metallic, cold]

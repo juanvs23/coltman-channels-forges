@@ -1,0 +1,5 @@
+# dato-narrador — Dato a Dato. Voz FEMENINA. Curiosa, clara, ritmo ágil; sobria (no teatral).
+# Identidad provisional (sin voz diseñada aún); la entrega la define `deliveries/`.
+language: es
+pitch: mid
+timbre: [clear, warm, curious, female]

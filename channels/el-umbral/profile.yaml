@@ -1,0 +1,205 @@
+# =============================================================================
+# el-umbral/profile.yaml — antología de ficción original contada desde El Umbral
+#
+# A channel exists because this file does (contract 1, L1). The key structure
+# is the one in `channels/profile.guide.yaml`; every VALUE is this channel's
+# own taste, in its declared language.
+#
+# WHAT THIS CHANNEL IS: una antología de historias autoconclusivas (terror,
+# "¿qué pasaría si?", mito/folclore reimaginado). Cada capítulo cierra en sí
+# mismo; el narrador-marco es el mismo. No es un serial continuo: es un
+# umbral distinto por episodio, con la misma voz que invita a cruzar.
+#
+# SOUL (operator, 2026-12-20): narrador-marco fijo (personaje presente) +
+# cast opcional por episodio; un solo estilo narrativo y visual. Capítulos
+# autoconclusivos con giro/moraleja. Historias originales; el folclore/mito se
+# re-narra con palabras propias.
+# =============================================================================
+
+profile_version: 4                    # [wired]  contract 1
+
+# -----------------------------------------------------------------------------
+# IDENTITY — literal; no catalog. `id` equals the directory name (kebab-case).
+# -----------------------------------------------------------------------------
+id: el-umbral                         # [wired]
+name: "El Umbral"                     # [wired]  language: channel
+domain: fiction                       # [planned]
+focus: storytelling                   # [planned]
+
+# -----------------------------------------------------------------------------
+# LANGUAGE — a definition, not a knob. One channel speaks ONE language:
+# one voice, one craft, one SEO voice. Two languages = two channels.
+# -----------------------------------------------------------------------------
+language: es                          # [wired]  ISO 639-1
+
+# -----------------------------------------------------------------------------
+# CONTRACT 2 — STRUCTURE
+# Why:        the channel declares a SHAPE — how the story is built — never a
+#             layout. The editor resolves; the timeline records.
+# -----------------------------------------------------------------------------
+structure:
+  kind: actos                         # [planned] a name from the structures catalog
+  template: narrative-history         # [planned] a name from the structures catalog
+  formats: ["16:9", "9:16"]           # [planned]
+  delivery:                           # the ratio is a delivery policy, not a content one
+    ratio: { long: 1, short: 3 }      # per long-form episode
+    shorts_are: "the funnel for the long-form channel"
+    cut_from: "the long-form episode's measured chapters"
+
+# -----------------------------------------------------------------------------
+# CONTRACT 11 — RESEARCH
+# Why:        even fiction owes internal coherence: a fact, a myth source or a
+#             real reference used in a story must be traceable.
+# Philosophy: the narration may imagine freely; when it leans on a real source
+#             (mito, dato, lugar), that source is cited and the invention is named.
+# -----------------------------------------------------------------------------
+research:
+  profile: fiction-original           # [planned] a name from catalogs/research/
+
+# -----------------------------------------------------------------------------
+# CONTRACT 2 — NARRATIVE CRAFT
+# Why:        this is where a channel sounds like itself — as data, not a prompt.
+# Philosophy: each chapter is self-contained. The frame stays; the story changes.
+#             A quiet stretch is retained only by a GAP: they want something, you
+#             promise to give it back, you do not give it yet.
+# -----------------------------------------------------------------------------
+narrative:
+  register: dramatic                  # [wired]  a slug, never prose
+  tone: "Enigmático y cercano, como quien abre una puerta y te invita a pasar sabiendo lo que hay del otro lado."  # [planned] language: channel
+  arc:                                # [wired] language: channel — per-act mandate
+    prologue: "Abre el umbral: presenta la regla del mundo y la grieta que la rompe."
+    act1: "Planta lo cotidiano; algo pequeño ya no encaja."
+    act2: "Sube la tensión; la elección o el misterio cuesta más."
+    act3: "Entrega el giro; la consecuencia cae sobre el personaje."
+    epilogue: "Cierra con moraleja o eco; el Guardián devuelve al oyente al umbral."
+  hooks_min: 3                        # [planned] the channel's floor of strong hooks
+  moods: [somber, tense]              # [wired]  first mood seeds the bed (catalog: P1)
+
+# -----------------------------------------------------------------------------
+# CONTRACT 6 — VOICE IDENTITY AND DELIVERY
+# Why:        the voice is the channel's most recognizable asset.
+# Philosophy: identity (WHO speaks) and delivery (HOW) are separate contracts.
+#             A stop is intensity, not velocity: `mystery` is more intense than
+#             `documentary` while being slower. A stop never invents a character
+#             the asset does not have.
+# -----------------------------------------------------------------------------
+narrator:
+  voice: guardian-del-umbral          # [wired]  read into the manifest; catalog P1
+  delivery: dramatic                  # [wired]  read into the manifest; catalog P1
+  instruct: >-                        # language: channel
+    Hablas como el Guardián del Umbral: un narrador presente que abre cada historia
+    y devuelve al oyente al final. Enigmático y cercano, grave, con calma tensa.
+    Plantea la regla, deja sentir la grieta y entrega el giro con peso. Nunca
+    informes como un boletín, nunca apures una tragedia.
+  reading_rate_wpm: 150               # [planned] the GLOBAL pace of the finished piece, silences included
+                                      # articulation_wpm: not declared; this channel's voice has not been measured
+
+# -----------------------------------------------------------------------------
+# CONTRACT 3 — RETENTION
+# -----------------------------------------------------------------------------
+retention:
+  cta:                                # the CTA policy: `retention` reads the finished
+                                      # script and writes and places the CTAs; the
+                                      # count grows with the length of the video
+    style: "Invita a cruzar el siguiente umbral; nunca exijas."   # [planned] language: channel
+    protected_first_s: 15             # [planned] no CTA in the first 15 seconds
+    keep_watching_every_min: 10       # [planned] at most one keep-watching CTA per
+                                      # 10 min, right after a resolution
+    gap_ms: 1200                      # [planned] a narrator's breath around a CTA line, 1000-2800 ms
+    kinds: [keep_watching, subscribe, end_screen]   # [planned] add `community` only
+                                      # with a `community: {say, url}` block below
+
+# -----------------------------------------------------------------------------
+# CONTRACT 5 — IMAGE
+# Philosophy: direction decides HOW the shot is built; style decides how the
+#             FRAME looks. The dark look is the channel's signature, not a
+#             filter.
+# -----------------------------------------------------------------------------
+image:
+  direction: dramatic                 # [wired]  read into the manifest; catalog P1
+  default_style: dark-fantasy-animated  # [wired]  read into the manifest
+  styles_available: [dark-fantasy-animated, gothic-ink-wash, hard-shadows]
+                                      # [planned] roster the visual pass may draw from
+  style_palette: default              # [wired]  read into the manifest
+  representation:
+    scope: image
+    instruments:
+      - violence-implied              # threat is the setting's air, never a spectacle
+
+# -----------------------------------------------------------------------------
+# CONTRACT 6 — AUDIO MIX
+# Philosophy: music and SFX sit UNDER the narration by construction (ducking).
+# -----------------------------------------------------------------------------
+audio:
+  sfx_volume: 0.4                     # [planned]
+  output_gain_db: 0.0                 # [planned] 0.0 = identity
+  ducking:                            # [wired]  read into the manifest
+    threshold: 0.05
+    ratio: 5.0
+    attack: 15                        # 1-1000 ms
+    release: 600                      # 1-5000 ms
+  music:                              # [planned] bed typology — pending operator listen
+    default_style: epica-estridente   # [planned] catalogs/music-styles/; placeholder, pending dedicated style
+    styles_available: [epica-estridente]
+    bed_db: -4                        # [proposed] starting value only, pending operator
+    status: proposed                  # pending operator listen of a generated sample
+
+# -----------------------------------------------------------------------------
+# CONTRACT 4 — SEO
+# Why:        discovery is a channel decision; the network must not spread one
+#             channel's keywords across another.
+# Philosophy: the profile owns the vocabulary and the bounds. A title may
+#             promise mystery; it may never promise a fact the story does not carry.
+# -----------------------------------------------------------------------------
+seo:
+  intents: [storytelling, mystery]    # [planned] closed list (schema enum)
+  keyword_lexicon: ["relatos de terror en español", "historias de ciencia ficcion", "que pasaria si historias", "mitos y leyendas recontados", "cuentos cortos de misterio"]
+                                      # language: channel
+  description_contrast: "La puerta se ve igual; lo que hay detrás no."   # language: channel
+  hashtags: ["#relatos", "#misterio"]   # language: channel
+  max_hashtags: 2                     # [wired]
+  representation:
+    scope: narration
+    instruments:
+      - aftermath-not-act
+      - body-as-presence
+      - injury-as-consequence
+  brand_limits: >-                    # [planned] language: channel — narration content law
+    La amenaza y el horror pueden narrarse con intensidad. Sin morbo gratuito,
+    sin detalle sádico explícito, y sin presentar como real un hecho ficticio:
+    la ficción es marco, no engaño.
+
+# -----------------------------------------------------------------------------
+# CONTRACT 8 — PUBLICATION
+# Why:        publishing is a human decision; the schedule only proposes WHEN.
+# Philosophy: the network ALWAYS delivers private. The schedule is a proposal;
+#             a public push is a human decision.
+# -----------------------------------------------------------------------------
+publication:
+  default_destination: youtube-main   # [wired]  must be one of the ids below
+  destinations:                       # [wired]  a channel may publish to several
+    - id: youtube-main                #            media; a run may target ONE or
+                                      #            MORE (multi-destination — the
+                                      #            publish gate asks, defaults here).
+      medium: youtube                 # resolves in catalogs/media/<medium>.yaml
+      category: entertainment
+      video_language: es              # language: channel (declared to the platform)
+      made_for_kids: false
+      paid_promotion: false
+      uses_ai: true
+      default_visibility: private
+  schedule:                           # [planned]
+    slots: ["19:00", "21:00"]         # candidate times, HH:MM
+    timezone: "America/Bogota"        # IANA zone
+    review_buffer_hours: 24           # never schedule before now + buffer
+    days: [fri, sun]
+
+# -----------------------------------------------------------------------------
+# CONTRACT 9 — ANALYTICS FEEDBACK
+# Why:        the next episode is informed by the last one's measurement.
+# -----------------------------------------------------------------------------
+analytics:
+  targets:                            # [planned]
+    ctr: 0.05
+    average_view_duration_pct: 0.45
+    retention_30s: 0.60

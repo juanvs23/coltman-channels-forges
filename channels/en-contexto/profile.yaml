@@ -1,0 +1,163 @@
+# =============================================================================
+# en-contexto/profile.yaml — actualidad/efeméride explicada (mecanismo y consecuencia)
+#
+# Canal ACTIVO. Régimen: current-affairs.
+#
+# QUÉ ES: un canal de historia, geopolítica y economía que usa una noticia (de
+# hoy o de una fecha que se conmemora, histórica o de investigación) como gancho
+# para explicar cómo ocurrió y cómo funciona. No es noticiero de minuto a minuto.
+# La noticia ancla; la explicación queda viva.
+#
+# PROMESA (repetible): "Tomamos una noticia (de hoy o de una fecha que se
+# conmemora) y te explicamos qué pasó, cómo funciona y qué puede venir."
+#
+# FORMATO FIJO (analítico, modular): gancho-noticia → qué pasó (hechos) →
+# cómo funciona (mecanismo) → resultado / qué puede ocurrir / qué vigilar.
+# Sin 5 actos. Cada episodio responde: ¿cómo ocurrió? y ¿cómo funciona?
+#
+# VOCES (opción 1): voz principal MASCULINA (narrador, identidad del canal) =
+# en-contexto-narrador. Voz secundaria canon FEMENINA (matiz/contraparte cuando
+# se defiende un punto) = en-contexto-contraparte; entra como voz de
+# dialogue/cast por episodio (nunca reemplaza al narrador).
+#
+# DISCIPLINA (current-affairs): separar record/afirmación, locators (url+posición
+# +sha256), ancla temporal clara ("hoy..." / fecha del hecho). Si es efeméride,
+# el hecho es histórico pero el gancho es "hoy se conmemora". Corrección visible
+# cuando aplique. Sin sensacionalismo.
+# =============================================================================
+
+profile_version: 4
+
+# -----------------------------------------------------------------------------
+# IDENTITY
+# -----------------------------------------------------------------------------
+id: en-contexto
+name: "En Contexto"
+domain: current-affairs
+focus: explanation
+
+# -----------------------------------------------------------------------------
+# LANGUAGE — one channel, one language.
+# -----------------------------------------------------------------------------
+language: es
+
+# -----------------------------------------------------------------------------
+# STRUCTURE
+# -----------------------------------------------------------------------------
+structure:
+  kind: actos
+  template: modular-blocks
+  formats: ["16:9", "9:16"]
+  delivery:
+    ratio: { long: 1, short: 3 }
+    shorts_are: "el embudo hacia el episodio largo"
+    cut_from: "los bloques medidos del episodio largo"
+
+# -----------------------------------------------------------------------------
+# RESEARCH
+# -----------------------------------------------------------------------------
+research:
+  profile: current-affairs
+  question_template: "¿Qué pasó, cómo funciona y qué puede venir de este hecho/noticia?"
+
+# -----------------------------------------------------------------------------
+# NARRATIVE
+# -----------------------------------------------------------------------------
+narrative:
+  register: documentary
+  tone: "Sobrio y analítico, cercano y claro. Explica el mecanismo sin sensacionalismo; separa hecho de afirmación y marca la duda cuando no hay fuente."
+  arc:
+    prologue: "Gancho-noticia: ancla temporal clara (hoy/fecha) y la pregunta. Qué pasó, de entrada."
+    act1: "Qué pasó: los hechos verificables, en orden, con contexto mínimo."
+    act2: "Cómo funciona: el mecanismo, la causa, la estructura detrás del hecho."
+    act3: "Resultado y qué puede venir: consecuencias, escenarios y qué vigilar (sin inventar)."
+    epilogue: "Cierre: síntesis sobria y una pregunta abierta; invita a seguir el contexto."
+  hooks_min: 3
+  moods: [tense, calm]
+
+# -----------------------------------------------------------------------------
+# NARRATOR (principal, masculina; secundaria canon = en-contexto-contraparte via cast)
+# -----------------------------------------------------------------------------
+narrator:
+  voice: en-contexto-narrador
+  delivery: documentary
+  instruct: >-
+    Hablas como un analista sobrio y claro: ritmo firme, frases concretas.
+    Explicas qué pasó, cómo funciona y qué puede venir, sin sensacionalismo.
+    Separa hecho de afirmación; si algo no está verificado, lo marcas.
+    Nunca inventas, nunca exageras, nunca rellenas.
+  reading_rate_wpm: 150
+
+retention:
+  cta:
+    style: "Invita a seguir el contexto; nunca exijas."
+    protected_first_s: 15
+    keep_watching_every_min: 10
+    gap_ms: 1200
+    kinds: [keep_watching, subscribe, end_screen]
+
+image:
+  direction: observational
+  default_style: hard-shadows
+  styles_available: [hard-shadows, sepia-documentary, sepia-recorded]
+  style_palette: default
+  representation:
+    scope: image
+    instruments:
+      - violence-implied
+
+audio:
+  sfx_volume: 0.4
+  output_gain_db: 0.0
+  ducking:
+    threshold: 0.05
+    ratio: 5.0
+    attack: 15
+    release: 600
+  music:
+    default_style: epica-estridente
+    styles_available: [epica-estridente]
+    bed_db: -4
+    status: proposed
+
+# -----------------------------------------------------------------------------
+# SEO
+# -----------------------------------------------------------------------------
+seo:
+  intents: [educational]
+  keyword_lexicon: ["geopolítica explicada", "economía explicada", "qué pasó y por qué", "contexto internacional", "conflicto explicado"]
+  description_contrast: "No es noticiero ni rumor: toma un hecho/noticia y explica qué pasó, cómo funciona y qué puede venir, con fuentes."
+  hashtags: ["#EnContexto", "#Geopolitica"]
+  max_hashtags: 3
+  representation:
+    scope: narration
+    instruments:
+      - aftermath-not-act
+      - body-as-presence
+      - injury-as-consequence
+  brand_limits: >-
+    Sin sensacionalismo ni desinformación. Separar hecho de afirmación; ancla temporal clara.
+    Sin locator no se afirma como hecho. Tono sobrio, no alarmista; firme pero respetuoso.
+
+publication:
+  default_destination: youtube-main
+  destinations:
+    - id: youtube-main
+      medium: youtube
+      category: news
+      video_language: es
+      made_for_kids: false
+      paid_promotion: false
+      uses_ai: true
+      default_visibility: private
+  schedule:
+    slots: ["19:00", "21:00"]
+    timezone: "America/Bogota"
+    review_buffer_hours: 24
+    days: [tue, thu]
+
+analytics:
+  targets:
+    ctr: 0.05
+    average_view_duration_pct: 0.45
+    retention_30s: 0.60

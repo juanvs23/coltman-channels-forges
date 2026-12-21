@@ -1,0 +1,160 @@
+# =============================================================================
+# tecnologia-sin-humo/profile.yaml — tecnología explicada por dentro, sin humo
+#
+# Canal ACTIVO. Régimen: technical-documentation.
+#
+# QUÉ ES: un canal que toma herramientas y tecnología (no solo IA: también git,
+# VPN, protocolos, sistemas, software) y explica cómo funcionan por dentro y
+# para qué te sirven de verdad en el día a día. Sin FOMO, sin humo.
+#
+# PROMESA (repetible): "Tomamos una herramienta o sistema y te mostramos cómo
+# funciona por dentro y para qué te sirve de verdad. Sin FOMO, sin humo."
+#
+# FORMATO FIJO (modular/procedural): gancho (el mito/humo vs realidad) →
+# qué es / cómo funciona por dentro (doc/spec/versión) → para qué te sirve
+# (tarea real, demostrada) → límites/costo real → cierre claro.
+#
+# REGLA DURA (régimen): 1 episodio = 1 herramienta/sistema con nombre + versión
+# (o spec/RFC). Comportamiento documentado; locator url+versión+sha256. "Sin humo"
+# es tono sustentado en evidencia, no opinión. Sin noticia/hype sin ancla a doc.
+#
+# VOZ: masculina, clara, directa, escéptico-sana/anti-humo, con gracia y sarcasmo
+# leve (sin burlas). Cercana: el tema es denso y la distancia fría aleja.
+# =============================================================================
+
+profile_version: 4
+
+# -----------------------------------------------------------------------------
+# IDENTITY
+# -----------------------------------------------------------------------------
+id: tecnologia-sin-humo
+name: "Tecnología Sin Humo"
+domain: technology
+focus: explanation
+
+# -----------------------------------------------------------------------------
+# LANGUAGE — one channel, one language.
+# -----------------------------------------------------------------------------
+language: es
+
+# -----------------------------------------------------------------------------
+# STRUCTURE
+# -----------------------------------------------------------------------------
+structure:
+  kind: actos
+  template: modular-blocks
+  formats: ["16:9", "9:16"]
+  delivery:
+    ratio: { long: 1, short: 3 }
+    shorts_are: "el embudo hacia el episodio largo"
+    cut_from: "los bloques medidos del episodio largo"
+
+# -----------------------------------------------------------------------------
+# RESEARCH
+# -----------------------------------------------------------------------------
+research:
+  profile: technical-documentation
+  question_template: "¿Cómo funciona este sistema/herramienta (versión nombrada) y para qué tarea real sirve?"
+
+# -----------------------------------------------------------------------------
+# NARRATIVE
+# -----------------------------------------------------------------------------
+narrative:
+  register: documentary
+  tone: "Directo, claro y cercano, con ingenio y sarcasmo leve (sin burlas). Escéptico sano: corta el FOMO y el humo, pero explica con rigor. El tema es denso; la voz no se vuelve fría ni distante."
+  arc:
+    prologue: "Gancho: el mito/humo ('todos dicen que...') vs la pregunta real. Promete mostrar cómo funciona de verdad."
+    act1: "Qué es y cómo funciona por dentro: mecanismo según doc/spec/versión, paso a paso claro."
+    act2: "Para qué te sirve de verdad: tarea concreta demostrada en pantalla, sin promesas infladas."
+    act3: "Límites y costo real: dónde no sirve, qué trade-offs tiene, qué no dice el humo."
+    epilogue: "Cierre claro: lo que sí vale, lo que no, y el siguiente tema a desarmar sin humo."
+  hooks_min: 3
+  moods: [curious, calm]
+
+# -----------------------------------------------------------------------------
+# NARRATOR
+# -----------------------------------------------------------------------------
+narrator:
+  voice: tecnologia-sin-humo-narrador
+  delivery: documentary
+  instruct: >-
+    Hablas claro y directo, como quien sabe del tema y no te quiere vender nada.
+    Escéptico sano, anti-humo: si algo es marketing, lo marcas; si funciona, lo muestras.
+    Usa algo de gracia y sarcasmo leve, nunca burlas ni desprecio.
+    El tema es denso: mantén cercanía y ritmo, no te pongas frío ni distante.
+    Ancla cada afirmación a la versión/doc del sistema; no inventas, no exageras.
+  reading_rate_wpm: 155
+
+retention:
+  cta:
+    style: "Invita al siguiente tema sin humo; nunca exijas."
+    protected_first_s: 15
+    keep_watching_every_min: 10
+    gap_ms: 1200
+    kinds: [keep_watching, subscribe, end_screen]
+
+image:
+  direction: observational
+  default_style: charcoal
+  styles_available: [charcoal, hard-shadows, realistic]
+  style_palette: default
+  representation:
+    scope: image
+    instruments:
+      - violence-implied
+
+audio:
+  sfx_volume: 0.4
+  output_gain_db: 0.0
+  ducking:
+    threshold: 0.05
+    ratio: 5.0
+    attack: 15
+    release: 600
+  music:
+    default_style: epica-estridente
+    styles_available: [epica-estridente]
+    bed_db: -4
+    status: proposed
+
+# -----------------------------------------------------------------------------
+# SEO
+# -----------------------------------------------------------------------------
+seo:
+  intents: [educational]
+  keyword_lexicon: ["como funciona", "para que sirve", "tutorial", "guia", "sin humo", "explicado", "herramientas tecnologia", "git explicado", "vpn como funciona", "ia sin humo"]
+  description_contrast: "No es hype ni lista de herramientas: explica cómo funciona por dentro (versión/doc) y para qué te sirve de verdad, sin humo."
+  hashtags: ["#TecnologiaSinHumo", "#TechEnEspanol"]
+  max_hashtags: 3
+  representation:
+    scope: narration
+    instruments:
+      - aftermath-not-act
+      - body-as-presence
+      - injury-as-consequence
+  brand_limits: >-
+    Sin FOMO, sin humo, sin marketing disfrazado. Cada afirmación anclada a versión/doc.
+    Sarcasmo leve, nunca burla ni desprecio al oyente. No prometer lo que la herramienta no hace.
+
+publication:
+  default_destination: youtube-main
+  destinations:
+    - id: youtube-main
+      medium: youtube
+      category: science
+      video_language: es
+      made_for_kids: false
+      paid_promotion: false
+      uses_ai: true
+      default_visibility: private
+  schedule:
+    slots: ["19:00", "21:00"]
+    timezone: "America/Bogota"
+    review_buffer_hours: 24
+    days: [tue, thu]
+
+analytics:
+  targets:
+    ctr: 0.05
+    average_view_duration_pct: 0.45
+    retention_30s: 0.60

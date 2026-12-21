@@ -1,0 +1,61 @@
+# Roadmap — Dato a Dato (`dato-a-dato`)
+
+Estado: ACTIVO (base plantada). Los otros 2 canales de curiosidades (`la-historia-rara`, `mente-en-corto`) están creados y PAUSADOS.
+Fecha base: 2026-12-20.
+
+## Estrategia
+
+- Empezar por Dato a Dato; pausar los otros 2 y abrirlos solo cuando haya hueco/validación.
+- Plantar bases → preparar flujo → probar agentes de escritura actuales; si no convencen, cambiar.
+- **Estructura base de este régimen:** modular (NO 5-actos dramáticos). Plantilla `modular-blocks` (hook + bloques + cierre), con micro-gancho por bloque.
+
+## Cómo NO ser genérico (posición de canal)
+
+Referencia observada: **Ambos Bandos** (ES, historia/conflictos) — no es "otro canal de historia": tiene ángulo claro ("desde ambos bandos / el por qué"), formato consistente ("Explicación Animada") y promesa repetible en el título. La lección: ángulo + formato fijo + promesa explícita > volumen genérico.
+
+**Posición de Dato a Dato (a defender):**
+- Promesa: "un dato que de verdad no sabías, explicado con su **por qué**" (no lista inflada).
+- Formato fijo: **N datos por episodio** (número fijo a definir; 10/12/15), 1 bloque = 1 dato = (gancho + dato + mecanismo/causa + cierre). Duración estable.
+- Regla de verdad: cada dato verificable; si la fuente no cierra, se marca la duda. Sin cifras infladas, sin mito vendido como hecho.
+- Tono: curioso, claro, ágil, sobrio (nunca sensacionalista, nunca "500 DATOS IMPRESIONANTES").
+- Identidad: nombre "Dato a Dato" + ritmo/voz/visual consistentes (marca de canal, no compilación anónima).
+
+**Anti-patrón (mar rojo a evitar):** compilaciones de 1-3 h "400/900 datos" genéricos, sin fuente, miniatura grito, mismo molde que todos.
+
+## Proyecto (fases)
+
+### Fase A — Base del canal (ahora)
+- [x] Perfil creado y validado (`channels/dato-a-dato/profile.yaml`, régimen `curious-facts`).
+- [x] Estructura modular `modular-blocks` creada.
+- [x] Identidad de voz `dato-narrador` creada (provisional, **femenina**). Slug/voz real pendiente.
+- [ ] **Definir ángulo, formato fijo y promesa explícita** (posición no genérica; decisión de canal).
+- [ ] **Definir voz femenina** (timbre/edad/actitud) y diseñar voz real (voice-forge) + mapear slug.
+- [ ] **Buscar/definir animación** (estilo de animación del canal, lenguaje visual, pipeline) y confirmar identidad visual/roster.
+- [ ] Definir música propia (mood/estilo curiosidad-ligera) + muestra ACE.
+
+### Fase B — Formato y SEO (antes del 1er episodio)
+- [ ] Fijar formato: N datos por episodio, duración objetivo, plantilla de guion por bloque.
+- [ ] Investigación SEO real: 20-30 títulos con autocompletado/People Also Ask (clusters: ciencia, cuerpo, historia rara, espacio, mente) + número fijo ganador.
+- [ ] Definir línea editorial: qué entra / qué no (salud/psico sin evidencia, política, etc.).
+- [ ] Plantilla de bloque (guion): hook → dato → por qué (mecanismo/fuente) → micro-cierre/puente.
+
+### Fase C — Prueba de producción
+- [ ] Episodio piloto (1 tema, N datos) con flujo completo curious-facts.
+- [ ] Evaluar agentes de escritura actuales (claridad, veracidad, ritmo, gancho por bloque). Cambiar si no convence.
+- [ ] Ajustar pacing/retención (CTA policy ya definida; medir).
+
+### Fase D — Publicación
+- [ ] Canal YouTube real + alias `tools/youtube-multi` + verificación.
+- [ ] Primer lote (3-5 episodios) y cadencia.
+
+## Riesgos
+
+- Deriva a "genérico de compilación" → se contrarresta con formato fijo + regla de verdad.
+- Datos falsos/virales → research obligatorio (curious-facts) + marcar duda.
+- Solapamiento con "La Historia Rara" → Dato a Dato es mix; Historia Rara es solo historia puntual (y está pausada).
+
+## Notas
+
+- 1 canal = 1 idioma, 1 voz, 1 oficio, 1 voz SEO.
+- Publicación siempre privada por defecto; subir/publicar es decisión humana.
+- Cambios de voz real = voice-forge + `workers/voice-slugs.yaml`; personalidad = perfil.

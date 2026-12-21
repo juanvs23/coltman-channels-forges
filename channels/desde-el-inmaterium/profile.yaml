@@ -75,7 +75,7 @@ research:
 # -----------------------------------------------------------------------------
 narrative:
   register: dramatic                  # [wired]  a slug, never prose
-  tone: "Grave y cercano, con el peso de lo que el Immaterium ya vio."  # [planned] language: channel
+  tone: "Grave y cercano, desde la Biblioteca Negra: la voz presente de quien ha visto la historia desde fuera del tiempo."  # [planned] language: channel
   arc:                                # [wired] language: channel — per-act mandate
     prologue: "Abre fuera del tiempo: el oyente ya está dentro antes de saber qué siglo pisa."
     act1: "Planta el mundo y la grieta que lo va a romper; el tiempo avanza en el relato, no en la fecha."
@@ -89,15 +89,19 @@ narrative:
 # CONTRACT 6 — VOICE IDENTITY AND DELIVERY
 # Why:        the voice is the channel's most recognizable asset.
 # Philosophy: identity (WHO speaks) and delivery (HOW) are separate contracts.
-#             The only Spanish voice this project catalogs is lucia_grave.
+#             A stop is intensity, not velocity: `mystery` is more intense than
+#             `documentary` while being slower. A stop never invents a character
+#             the asset does not have.
 # -----------------------------------------------------------------------------
 narrator:
-  voice: lucia_grave                  # [wired]  read into the manifest; catalog P1
+  voice: bibliotecario-negro          # [wired]  read into the manifest; catalog P1
   delivery: dramatic                  # [wired]  read into the manifest; catalog P1
   instruct: >-                        # language: channel
-    Peso grave y cercano al micrófono. El tiempo se declara, no se comenta.
-    Baja la voz antes de cada revelación y deja que el silencio la sostenga;
-    nunca informes como un boletín, nunca apures una tragedia.
+    Hablas como un custodio de la Biblioteca Negra: un narrador presente que cuenta
+    lo que ha visto desde fuera del tiempo, con el peso de secretos que no deberían
+    saberse. Grave y cercano, con un filo metálico en la voz. Vende la maravilla
+    sombría sin disculpas. Mantén la tensión; nunca informes como un boletín,
+    nunca apures una tragedia.
   reading_rate_wpm: 150               # [planned] the GLOBAL pace of the finished piece, silences included
                                       # articulation_wpm: not declared; this channel's voice has not been measured
 

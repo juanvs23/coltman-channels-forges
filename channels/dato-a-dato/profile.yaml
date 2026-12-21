@@ -1,0 +1,119 @@
+# =============================================================================
+# dato-a-dato/profile.yaml — curiosidades verificables, contadas dato a dato
+#
+# ACTIVE (base plantada 2026-12-20). Primer canal de curious-facts a preparar.
+# Un canal = 1 idioma, 1 voz, 1 oficio, 1 voz SEO. No es compilación genérica.
+# =============================================================================
+
+profile_version: 4
+
+id: dato-a-dato
+name: "Dato a Dato"
+domain: knowledge
+focus: curiosities
+
+language: es
+
+structure:
+  kind: actos
+  template: modular-blocks
+  formats: ["16:9", "9:16"]
+  delivery:
+    ratio: { long: 1, short: 3 }
+    shorts_are: "the funnel for the long-form channel"
+    cut_from: "the long-form episode's measured blocks"
+
+research:
+  profile: curious-facts
+
+narrative:
+  register: documentary
+  tone: "Curioso y claro, como quien te cuenta algo que de verdad no sabías y te explica por qué es así. Nunca grita, nunca infla."
+  arc:
+    prologue: "Abre con la pregunta o el dato que rompe la intuición; promete la explicación."
+    act1: "Desarrolla el primer bloque: dato + por qué (mecanismo/causa)."
+    act2: "Suma bloques que suben en sorpresa, cada uno cerrado y verificable."
+    act3: "Remata con el dato más fuerte y lo conecta con lo anterior."
+    epilogue: "Cierra con la idea que se queda; invita al siguiente dato, sin exigir."
+  hooks_min: 3
+  moods: [curious, calm]
+
+narrator:
+  voice: dato-narrador
+  delivery: documentary
+  instruct: >-
+    Hablas como una narradora curiosa y sobria: clara, ritmo ágil. Cuentas el dato
+    y explicas por qué es así. Nunca sensacionalista, nunca gritas, nunca rellenas.
+    Si un dato es dudoso, lo marcas; no lo vendes como seguro.
+  reading_rate_wpm: 155
+
+retention:
+  cta:
+    style: "Invita al siguiente dato; nunca exijas."
+    protected_first_s: 15
+    keep_watching_every_min: 10
+    gap_ms: 1200
+    kinds: [keep_watching, subscribe, end_screen]
+
+image:
+  direction: observational
+  default_style: sepia-recorded
+  styles_available: [sepia-recorded, noir-photo, charcoal]
+  style_palette: default
+  representation:
+    scope: image
+    instruments:
+      - violence-implied
+
+audio:
+  sfx_volume: 0.4
+  output_gain_db: 0.0
+  ducking:
+    threshold: 0.05
+    ratio: 5.0
+    attack: 15
+    release: 600
+  music:
+    default_style: epica-estridente
+    styles_available: [epica-estridente]
+    bed_db: -4
+    status: proposed
+
+seo:
+  intents: [educational]
+  keyword_lexicon: ["datos curiosos", "cosas que no sabias", "curiosidades del mundo", "datos interesantes", "sabias que"]
+  description_contrast: "No es una lista de datos inflados: cada dato viene con su por qué."
+  hashtags: ["#datoscuriosos", "#curiosidades"]
+  max_hashtags: 2
+  representation:
+    scope: narration
+    instruments:
+      - aftermath-not-act
+      - body-as-presence
+      - injury-as-consequence
+  brand_limits: >-
+    Curiosidad real, no clickbait. Ningún dato sin fuente o sin marcar la duda.
+    No exagerar, no inventar cifras, no presentar mito como hecho.
+
+publication:
+  default_destination: youtube-main
+  destinations:
+    - id: youtube-main
+      medium: youtube
+      category: education
+      video_language: es
+      made_for_kids: false
+      paid_promotion: false
+      uses_ai: true
+      default_visibility: private
+  schedule:
+    slots: ["19:00", "21:00"]
+    timezone: "America/Bogota"
+    review_buffer_hours: 24
+    days: [tue, thu]
+
+analytics:
+  targets:
+    ctr: 0.05
+    average_view_duration_pct: 0.45
+    retention_30s: 0.60
