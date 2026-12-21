@@ -45,7 +45,7 @@ Referencia observada: **Ambos Bandos** (ES, historia/conflictos) — no es "otro
 - [ ] Ajustar pacing/retención (CTA policy ya definida; medir).
 
 ### Fase D — Publicación
-- [ ] **Crear canal en YouTube + alias `youtube-multi`** (fundamental; prerequisito de publicación/M5).
+- [x] **Canal YouTube creado/verificado + alias `youtube-multi`** (canal_id `UCEkX9kpk9QY8WRvDxEmUwqw`, alias `dato-a-dato`, nombre "Dato vs Dato"). (Fundamental)
 - [ ] **Configuración del canal (SEO/setup, fundamental)**:
   - [ ] Nombre/handle (@) claro, buscable y consistente (marca + tema).
   - [ ] Avatar/logo (cuadrado, legible a 98px) y banner (>=2048x1152, safe area 1235x338; promesa + cadencia).
