@@ -46,11 +46,11 @@ Referencia observada: **Ambos Bandos** (ES, historia/conflictos) — no es "otro
 
 ### Fase D — Publicación
 - [x] **Canal YouTube creado/verificado + alias `youtube-multi`** (canal_id `UCEkX9kpk9QY8WRvDxEmUwqw`, alias `dato-a-dato`, nombre "Dato vs Dato"). (Fundamental)
-- [ ] **Configuración del canal (SEO/setup, fundamental)**:
-  - [ ] Nombre/handle (@) claro, buscable y consistente (marca + tema).
-  - [ ] Avatar/logo (cuadrado, legible a 98px) y banner (>=2048x1152, safe area 1235x338; promesa + cadencia).
-  - [ ] Descripción/About (primeras 2 líneas: para quién / qué obtiene / por qué confiar) + temas, cadencia, CTA; enlaces (web/redes/landing) con el principal primero; email de contacto.
-  - [ ] Palabras clave de canal (YouTube Studio > Ajustes > Canal) + país + idioma; nombre/descripción coherentes con keywords.
+- [x] **Configuración del canal (SEO/setup, fundamental)** (completada en Studio):
+  - [x] Nombre/handle (@) claro, buscable y consistente (marca + tema).
+  - [x] Avatar/logo y banner cargados.
+  - [x] Descripción/About + enlaces + email de contacto (provisional).
+  - [x] Palabras clave de canal + país PA + idioma es.
   - [ ] Marca de agua de video; trailer para no suscritos + video destacado para suscritos; secciones/playlists en Home ("empieza aquí"/pilares).
   - [ ] Defaults de subida (plantilla descripción/hashtags/categoría), audiencia (no infantil salvo aplique), verificación teléfono (features).
 - [ ] Primer lote (3-5 episodios) y cadencia.
@@ -66,6 +66,9 @@ Referencia observada: **Ambos Bandos** (ES, historia/conflictos) — no es "otro
 - 1 canal = 1 idioma, 1 voz, 1 oficio, 1 voz SEO.
 - Publicación siempre privada por defecto; subir/publicar es decisión humana.
 - Cambios de voz real = voice-forge + `workers/voice-slugs.yaml`; personalidad = perfil.
+
+## Contacto (provisional)
+- Email de contacto: `juanvs23@gmail.com` (temporal; cambiar luego por correo de marca).
 
 ## Pendientes
 
