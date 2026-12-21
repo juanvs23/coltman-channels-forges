@@ -30,6 +30,7 @@ replaceable socket — catalogs never name the tool.
 **Shared pool:** nano2.1 + nano2-lite = **400/day combined** (not 400 each). nano3 = **150/day** separate.
 
 Routing (goal: MOSS = 0): `nano2-lite` (bulk) → `nano2.1` → `nano3` (hero/retry) → MOSS only on exhaustion/failure. Log model per image in manifest. 1 image/scene; no regen unless defect.
+- **Branding de canal (avatar/banner/portada):** usar **nano3** (alta calidad) cuando haya cuota; no usar lite para estos assets.
 
 ## Image budget per video (policy)
 
