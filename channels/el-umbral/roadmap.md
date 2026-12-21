@@ -1,4 +1,4 @@
-# Roadmap — El Umbral (`el-umbral`)
+# Roadmap — El Umbral Desconocido (`el-umbral`)
 
 Estado: base plantada (perfil + voz). Canal en preparación; sin primer episodio producido.
 Fecha base: 2026-12-20.
@@ -43,7 +43,7 @@ Base evaluada: **prólogo + 3 capítulos + epílogo** (arco dramático con escal
 |---|---|---|---|
 | `dramatic-history` | Sí | Bajo. La escalada histórica (contexto → tensión → clímax → consecuencia) mapea natural. | 5 actos o 3 actos con epílogo. |
 | `lore-canon` | Sí | Bajo-medio. Funciona para relatos; puede quedar forzado si el episodio es "explicación de lore/sistema" (enciclopédico) más que historia. | 5 actos para relato; bloques temáticos para lore expositivo. |
-| `fiction-original` | Sí | Bajo. Autoconclusivo con giro: planteo → escalada → crisis → giro/consecuencia → eco. (Caso El Umbral). | 5 actos / beat de cuento corto. |
+| `fiction-original` | Sí | Bajo. Autoconclusivo con giro: planteo → escalada → crisis → giro/consecuencia → eco. (Caso El Umbral Desconocido). | 5 actos / beat de cuento corto. |
 | `curious-facts` | **Falla a menudo** | Alto. Contenido modular/lista ("N hechos") no tiene arco dramático único; forzar 3 capítulos crea relleno, transiciones falsas y diluye cada dato. | Hook + bloques temáticos independientes + cierre/recap (o "top N" con micro-ganchos por ítem). |
 | `current-affairs` | **Falla a menudo** | Alto. La actualidad pide claridad y jerarquía (qué pasó / por qué importa / qué sigue), no escalada dramática artificial; además envejece rápido. | Pirámide invertida o contexto → hechos → implicaciones → qué vigilar/cierre. |
 | `technical-documentation` | **Falla** | Muy alto. Lo procedimental (cómo hacer) es secuencial por pasos, no por tensión dramática; 3 "capítulos" dramáticos rompen la tarea. | Problema → prerrequisitos → pasos → verificación/troubleshooting → resumen. |
