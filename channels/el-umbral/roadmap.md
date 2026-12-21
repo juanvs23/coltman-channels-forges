@@ -19,10 +19,10 @@ Fecha base: 2026-12-20.
 ## Pendientes (siguientes)
 
 - [x] **Canal YouTube creado/verificado + alias `youtube-multi`** (canal_id `UCrTqmNjwyq_OyQ2FPeCImnA`, alias `el-umbral`, handle `@el-Umbral-desconocido`). (Fundamental)
-- [x] **Configuración base por API (PA/es, descripción, keywords, playlists)**. Falta en Studio: avatar/banner/marca de agua, links/email, trailer, secciones Home, defaults.
+- [x] **Configuración del canal (SEO/setup, fundamental)** (completada):
   - [x] Nombre/handle definido (El Umbral / @el-Umbral-desconocido).
-  - [ ] Avatar/logo y banner (pendiente Studio).
-  - [x] Descripción/About cargada (por API). Pendiente: enlaces/email en Studio.
+  - [x] Avatar/logo y banner cargados.
+  - [x] Descripción/About + keywords cargados. Pendiente: enlaces/email en Studio.
   - [x] Palabras clave + país PA + idioma es (por API).
   - [ ] Marca de agua de video; trailer para no suscritos + video destacado para suscritos; secciones/playlists en Home ("empieza aquí"/pilares).
   - [ ] Defaults de subida (plantilla descripción/hashtags/categoría), audiencia (no infantil salvo aplique), verificación teléfono (features).
