@@ -19,6 +19,13 @@ Fecha base: 2026-12-20.
 ## Pendientes (siguientes)
 
 - [ ] **Crear canal en YouTube + alias `youtube-multi`** (fundamental; prerequisito de publicación/M5).
+- [ ] **Configuración del canal (SEO/setup, fundamental)**:
+  - [ ] Nombre/handle (@) claro, buscable y consistente (marca + tema).
+  - [ ] Avatar/logo (cuadrado, legible a 98px) y banner (>=2048x1152, safe area 1235x338; promesa + cadencia).
+  - [ ] Descripción/About (primeras 2 líneas: para quién / qué obtiene / por qué confiar) + temas, cadencia, CTA; enlaces (web/redes/landing) con el principal primero; email de contacto.
+  - [ ] Palabras clave de canal (YouTube Studio > Ajustes > Canal) + país + idioma; nombre/descripción coherentes con keywords.
+  - [ ] Marca de agua de video; trailer para no suscritos + video destacado para suscritos; secciones/playlists en Home ("empieza aquí"/pilares).
+  - [ ] Defaults de subida (plantilla descripción/hashtags/categoría), audiencia (no infantil salvo aplique), verificación teléfono (features).
 1. **Personalidad del narrador (cerrar en datos).** Endurecer `narrator.instruct` / `narrative.tone` con reglas concretas (2ª persona medida; nunca explica el giro; cierra con eco; no sermonea; no informa como boletín). Confirmar `arc` por episodio-tipo (terror / "qué pasaría si" / mito recontado).
 2. **Biblia narrativa del canal.** Reglas de giro/moraleja, umbrales de intensidad, qué cuenta como "historia autoconclusiva", manejo de mito/folclore (re-narrar con palabras propias, anclar fuente cuando exista).
 3. **Estilo musical propio.** Hoy placeholder `epica-estridente` (proposed). Definir estilo "umbral/misterio" (instrumentación, BPM, curva de tensión, prohibidos) + muestra ACE y escucha del operador.

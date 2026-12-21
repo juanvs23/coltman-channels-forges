@@ -30,6 +30,13 @@ Régimen: `technical-documentation`. Idioma: `es`. Un canal = un idioma (versió
 ## Pendientes (orden)
 
 - [ ] **Crear canal en YouTube + alias `youtube-multi`** (fundamental; prerequisito de publicación/M5).
+- [ ] **Configuración del canal (SEO/setup, fundamental)**:
+  - [ ] Nombre/handle (@) claro, buscable y consistente (marca + tema).
+  - [ ] Avatar/logo (cuadrado, legible a 98px) y banner (>=2048x1152, safe area 1235x338; promesa + cadencia).
+  - [ ] Descripción/About (primeras 2 líneas: para quién / qué obtiene / por qué confiar) + temas, cadencia, CTA; enlaces (web/redes/landing) con el principal primero; email de contacto.
+  - [ ] Palabras clave de canal (YouTube Studio > Ajustes > Canal) + país + idioma; nombre/descripción coherentes con keywords.
+  - [ ] Marca de agua de video; trailer para no suscritos + video destacado para suscritos; secciones/playlists en Home ("empieza aquí"/pilares).
+  - [ ] Defaults de subida (plantilla descripción/hashtags/categoría), audiencia (no infantil salvo aplique), verificación teléfono (features).
 - [ ] **Acotar nicho de arranque** (para no volver genérico): elegir 1–2 carriles iniciales (ej. herramientas IA en práctica + dev-tools como git/docker) y criterio de selección.
 - [ ] **Plantilla formal technical-documentation** (M3): gancho-mito → cómo funciona (doc) → demo/tarea → límites → cierre.
 - [ ] **Flujo de verificación de fuentes**: captura doc/spec + versión + sha256 + fecha; regla de “expira con versión”.

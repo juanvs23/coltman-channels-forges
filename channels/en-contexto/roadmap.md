@@ -25,6 +25,13 @@ Régimen: `current-affairs`. Idioma: `es`. Un canal = un idioma (versión EN ser
 ## Pendientes (orden)
 
 - [ ] **Crear canal en YouTube + alias `youtube-multi`** (fundamental; prerequisito de publicación/M5).
+- [ ] **Configuración del canal (SEO/setup, fundamental)**:
+  - [ ] Nombre/handle (@) claro, buscable y consistente (marca + tema).
+  - [ ] Avatar/logo (cuadrado, legible a 98px) y banner (>=2048x1152, safe area 1235x338; promesa + cadencia).
+  - [ ] Descripción/About (primeras 2 líneas: para quién / qué obtiene / por qué confiar) + temas, cadencia, CTA; enlaces (web/redes/landing) con el principal primero; email de contacto.
+  - [ ] Palabras clave de canal (YouTube Studio > Ajustes > Canal) + país + idioma; nombre/descripción coherentes con keywords.
+  - [ ] Marca de agua de video; trailer para no suscritos + video destacado para suscritos; secciones/playlists en Home ("empieza aquí"/pilares).
+  - [ ] Defaults de subida (plantilla descripción/hashtags/categoría), audiencia (no infantil salvo aplique), verificación teléfono (features).
 - [ ] **Ángulo preciso** (regla de selección de noticias): eje "poder/dinero/conflicto: el mecanismo detrás de un hecho" + criterio de qué entra/no entra.
 - [ ] **Plantilla analítica formal** (M3): cerrar plantilla `current-affairs` (gancho-noticia→qué pasó→cómo funciona→resultado/qué puede venir) como pieza de estructura reutilizable; alinear kind/template/arc.
 - [ ] **Disciplina de fuentes (current-affairs):** separar record vs afirmación; locator (url+posición+sha256); ancla temporal; corrección visible. Definir flujo de verificación/corrección operativo.
