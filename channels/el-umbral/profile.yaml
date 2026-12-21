@@ -1,5 +1,5 @@
 # =============================================================================
-# el-umbral/profile.yaml — antología de ficción original contada desde El Umbral Desconocido
+# el-umbral/profile.yaml — antología de ficción original contada desde El Umbral
 #
 # A channel exists because this file does (contract 1, L1). The key structure
 # is the one in `channels/profile.guide.yaml`; every VALUE is this channel's
@@ -22,7 +22,7 @@ profile_version: 4                    # [wired]  contract 1
 # IDENTITY — literal; no catalog. `id` equals the directory name (kebab-case).
 # -----------------------------------------------------------------------------
 id: el-umbral                         # [wired]
-name: "El Umbral Desconocido"        # [wired]  language: channel
+name: "El Umbral"                     # [wired]  language: channel
 domain: fiction                       # [planned]
 focus: storytelling                   # [planned]
 
