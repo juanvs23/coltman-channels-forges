@@ -45,7 +45,7 @@ Referencia observada: **Ambos Bandos** (ES, historia/conflictos) — no es "otro
 - [ ] Ajustar pacing/retención (CTA policy ya definida; medir).
 
 ### Fase D — Publicación
-- [ ] Canal YouTube real + alias `tools/youtube-multi` + verificación.
+- [ ] **Crear canal en YouTube + alias `youtube-multi`** (fundamental; prerequisito de publicación/M5).
 - [ ] Primer lote (3-5 episodios) y cadencia.
 
 ## Riesgos
@@ -59,3 +59,6 @@ Referencia observada: **Ambos Bandos** (ES, historia/conflictos) — no es "otro
 - 1 canal = 1 idioma, 1 voz, 1 oficio, 1 voz SEO.
 - Publicación siempre privada por defecto; subir/publicar es decisión humana.
 - Cambios de voz real = voice-forge + `workers/voice-slugs.yaml`; personalidad = perfil.
+
+## Pendientes
+

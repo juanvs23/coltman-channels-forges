@@ -24,6 +24,7 @@ Régimen: `current-affairs`. Idioma: `es`. Un canal = un idioma (versión EN ser
 
 ## Pendientes (orden)
 
+- [ ] **Crear canal en YouTube + alias `youtube-multi`** (fundamental; prerequisito de publicación/M5).
 - [ ] **Ángulo preciso** (regla de selección de noticias): eje "poder/dinero/conflicto: el mecanismo detrás de un hecho" + criterio de qué entra/no entra.
 - [ ] **Plantilla analítica formal** (M3): cerrar plantilla `current-affairs` (gancho-noticia→qué pasó→cómo funciona→resultado/qué puede venir) como pieza de estructura reutilizable; alinear kind/template/arc.
 - [ ] **Disciplina de fuentes (current-affairs):** separar record vs afirmación; locator (url+posición+sha256); ancla temporal; corrección visible. Definir flujo de verificación/corrección operativo.
@@ -32,7 +33,6 @@ Régimen: `current-affairs`. Idioma: `es`. Un canal = un idioma (versión EN ser
 - [ ] **Estilo visual/animación**: paleta/línea (mapas, cronologías, gráficos, documentos) y decisión de motion graphics (HyperFrames/Blender) vs imagen generada; respetar presupuesto ≤180 imgs/ep.
 - [ ] **Música**: muestra ACE-Step aprobada (mood tenso/sobrio) y loop.
 - [ ] **Piloto E2E (M1)**: 1 episodio (ej. efeméride o noticia actual) corriendo cadena completa; probar agentes de escritura y cambiar si no convencen.
-- [ ] **Canal YouTube real + alias** (M5): crear/verificar canal, alias en `youtube-multi`.
 - [ ] **Convención gemelo de idioma** (M5): cuando exista versión EN, canal gemelo separado; reusar assets agnósticos (imagen/música/timeline) y regenerar solo texto+voz.
 
 ## Notas

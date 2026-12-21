@@ -29,6 +29,7 @@ Régimen: `technical-documentation`. Idioma: `es`. Un canal = un idioma (versió
 
 ## Pendientes (orden)
 
+- [ ] **Crear canal en YouTube + alias `youtube-multi`** (fundamental; prerequisito de publicación/M5).
 - [ ] **Acotar nicho de arranque** (para no volver genérico): elegir 1–2 carriles iniciales (ej. herramientas IA en práctica + dev-tools como git/docker) y criterio de selección.
 - [ ] **Plantilla formal technical-documentation** (M3): gancho-mito → cómo funciona (doc) → demo/tarea → límites → cierre.
 - [ ] **Flujo de verificación de fuentes**: captura doc/spec + versión + sha256 + fecha; regla de “expira con versión”.
@@ -36,7 +37,6 @@ Régimen: `technical-documentation`. Idioma: `es`. Un canal = un idioma (versió
 - [ ] **Estilo visual/animación**: capturas/diagramas/HTML (HyperFrames) para flujos y “por dentro”; presupuesto ≤180 imgs/ep.
 - [ ] **Música**: muestra ACE-Step aprobada (curious/calm) y loop.
 - [ ] **Piloto E2E (M1)**: 1 episodio (ej. “cómo funciona git por dentro” o “VPN: cómo funciona realmente”) corriendo cadena completa.
-- [ ] **Canal YouTube real + alias** (M5).
 - [ ] **Convención gemelo de idioma** (M5).
 
 ## Notas

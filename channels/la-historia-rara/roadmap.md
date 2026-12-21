@@ -9,6 +9,7 @@ Estado: **PAUSADO** (base plantada; no preparar hasta reactivar). Régimen: `cur
 - Principal: `historia-rara-narrador` (provisional, femenina/definir real). Voz real pendiente.
 
 ## Pendientes (cuando se reactive)
+- [ ] **Crear canal en YouTube + alias `youtube-multi`** (fundamental; prerequisito de publicación/M5).
 - [ ] Definir ángulo + formato fijo + promesa explícita (no genérico).
 - [ ] Voz real + registro/slug.
 - [ ] Música/estilo visual propios.

@@ -18,6 +18,7 @@ Fecha base: 2026-12-20.
 
 ## Pendientes (siguientes)
 
+- [ ] **Crear canal en YouTube + alias `youtube-multi`** (fundamental; prerequisito de publicación/M5).
 1. **Personalidad del narrador (cerrar en datos).** Endurecer `narrator.instruct` / `narrative.tone` con reglas concretas (2ª persona medida; nunca explica el giro; cierra con eco; no sermonea; no informa como boletín). Confirmar `arc` por episodio-tipo (terror / "qué pasaría si" / mito recontado).
 2. **Biblia narrativa del canal.** Reglas de giro/moraleja, umbrales de intensidad, qué cuenta como "historia autoconclusiva", manejo de mito/folclore (re-narrar con palabras propias, anclar fuente cuando exista).
 3. **Estilo musical propio.** Hoy placeholder `epica-estridente` (proposed). Definir estilo "umbral/misterio" (instrumentación, BPM, curva de tensión, prohibidos) + muestra ACE y escucha del operador.
@@ -26,7 +27,6 @@ Fecha base: 2026-12-20.
 6. **Plantilla de estructura (alinear).** `structure.template` = `narrative-history` (3 segmentos: prologue/timeline/resolution) pero el arco es de 5 actos; decidir si se crea template `narrative-anthology-5` o se mantiene la desalineación consciente (template grueso + arco fino).
 7. **Primer episodio de prueba.** Elegir premisa (terror / "qué pasaría si" / mito recontado), correr flujo completo con agentes actuales, evaluar: voz, guion, pacing, giro, retención.
 8. **Evaluación de agentes de escritura.** Si el guion no convence (tono, giro, voz del Guardián, ritmo), probar oficio alternativo/ajuste de brief; registrar criterio de aceptación.
-9. **Publicación/canal real.** Crear/verificar canal YouTube de El Umbral, alias en `tools/youtube-multi`, política de publicación/metadata final.
 
 ## Análisis: ¿dónde puede fallar la estructura base de 5 secciones?
 
