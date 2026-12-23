@@ -212,9 +212,10 @@ marker names the shortcut; the resolution is a step here, not a wish.
   `adapters:` key (the swap point towards paid tools), slugs for `alex_deep` and
   `iris_warm` once heard, then mood-to-music parameters, listened to before
   trusted, and delivery to emotion and speed.
-- [ ] **Audio montage in this repository** (next, from `docs/locutor-norms.md` §5). A tool that reads
-  voice-forge's fragments manifest (file, real duration, `pause_after_ms`) and the profile's `gap_ms`,
-  and returns the global timings a video needs (today estimated). The join itself is `voice-forge join`.
+- [~] **Audio montage in this repository** (next, from `docs/locutor-norms.md` §5). `tools/montage_timings.py`
+  reads voice-forge's fragments manifest (file, real duration, `pause_after_ms`) and returns global timings
+  (per-line start/end/total) for montage/subtitles; `--gap-ms` is a fallback when pause is missing. The join
+  itself remains `voice-forge join`.
 - [x] **Split lines at sense groups** in the segmenter (2026-12-13, ordinary narration): lines break
   where the writer's punctuation closes a sense group, ordinary pauses land in the 500–800 ms band
   (target ~600 ms), forecasting ~155 wpm global at the fixed ~198 articulation. Still open: doing

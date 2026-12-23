@@ -2,6 +2,11 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-23 · Montage timings from voice-forge fragments manifest
+
+- Added `tools/montage_timings.py` to compute assembled-audio global timings (per-line start/end/total) from a voice-forge fragments manifest.
+- Added `tests/test_montage_timings.py`.
+
 ## 2026-12-23 · narration_lint checks global rate against delivery band
 
 - `tools/narration_lint.py` now checks a script's global pace (words/min, silences
