@@ -76,10 +76,13 @@ marker names the shortcut; the resolution is a step here, not a wish.
 
 ## Next
 
-- [ ] **Chapter 2 rendered with the ratified voice.** The brief is complete;
-  the decoration engine's output has the defects `docs/narration-engine.md`
-  measures, so the chapter is written by the strong model through the
-  instrument and the prose it earns is kept line by line.
+- [ ] **Chapter 2 rendered with the ratified voice — verify/re-scope.** The
+  operator confirmed on 2026-12-23 that Pasado Oscuro videos were uploaded;
+  verify whether this chapter-specific render work is still needed or should be
+  re-scoped. Historical note: the brief is complete; the decoration engine's
+  output has the defects `docs/narration-engine.md` measures, so the chapter is
+  written by the strong model through the instrument and the prose it earns is
+  kept line by line.
 - [ ] **The two similar tests** the operator set: one chapter of Báthory, one
   regime of the catalog, both through the instrument —to know whether the
   register travels or was one episode's luck.
@@ -274,12 +277,16 @@ marker names the shortcut; the resolution is a step here, not a wish.
 
 ## Debts
 
-### [DEBT] PROSE-LINT — there is no checker for the prose
+### [DEBT] PROSE-LINT — brief-vs-text invariant checker still missing
 
 **What was shortcut:** the narration engine's four invariables are verified
-by eye. **Why it is justified:** the prompt reached its ceiling (measured,
-five runs, four of the engine's six documented defects) and the invariables
-are a verification problem. **Target:** `tools/prose-lint.py`, the sibling of
+by eye. **Current reality:** `tools/narration_lint.py` already covers
+breathing/sentence-ceiling, hook claim, repetition, chapter floor
+(`seo.chapter_floor_min`), and plan/CTA checks (`--plan`, `--ctas`), but it is
+not the brief-vs-text invariant checker this debt named. **Why it is
+justified:** the prompt reached its ceiling (measured, five runs, four of the
+engine's six documented defects) and the invariables are a verification
+problem. **Target (still missing):** `tools/prose-lint.py`, the sibling of
 `gate.sh`: it reads a brief's exact block and a produced text, and reports
 names and figures that do not match, statuses stated as documented where the
 brief declares unknown, clauses with words outside the brief's material and

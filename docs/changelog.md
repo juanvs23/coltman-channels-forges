@@ -2,6 +2,17 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-23 · Docs synced to verified repo state
+
+- Synced documentation to the verified state: `tools/narration_lint.py` exists
+  (with `tests/test_narration_lint.py`) and covers breathing/sentence-ceiling,
+  hook claim, repetition, chapter floor, and plan/CTA checks; the originally
+  specified `tools/prose-lint.py` brief-vs-text invariant checker remains
+  unimplemented.
+- Corrected Pasado Oscuro upload status per operator confirmation (2026-12-23):
+  videos were uploaded; prior chapter-structure notes are kept only as
+  historical/unverified context, not current upload status.
+
 ## 2026-12-18 · The placement rule generalized: every video and its assets live under their channel
 
 Operator correction (2026-12-18): «se esta violando una regla de orden — cada

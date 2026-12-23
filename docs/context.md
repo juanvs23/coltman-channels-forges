@@ -85,17 +85,25 @@ addition of 2026-12-03, not a ported catalog.
    `current-affairs` do not. The prose hygiene/register split and the rule
    refusing a style that contradicts a ceiling are still unimplemented. See
    roadmap debts `REGIME-REGISTRY` and `CEILING-PER-REGIME`.
-2. **No prose checker.** The narration engine's invariables (names, figures,
-   statuses, length) are verified by the operator's eye. See roadmap debt
-   `PROSE-LINT`.
+2. **Prose checking is partial.** `tools/narration_lint.py` exists (with
+   `tests/test_narration_lint.py`) and enforces sentence ceiling, breath marks,
+   hook claim, repetition, chapter floor (`seo.chapter_floor_min`), and
+   plan/CTA checks (`--plan`, `--ctas`). It is not the brief-vs-text invariant
+   checker described by `PROSE-LINT`: the originally specified
+   `tools/prose-lint.py` (names/figures matching the brief, `DESCONOCIDO`
+   assertions, out-of-vocabulary content words, length out of range) is still
+   unimplemented, and global-rate-vs-delivery-band checking remains open. See
+   roadmap debt `PROSE-LINT`.
 3. **`docs/contracts.md` is the origin project's registry.** It predates
    `craft/scenes.md` and `craft/platform.md`, and most of the 26 guards it
    names are not in this repository (contract 1's profile-shape guard landed
    2026-12-12 as `tests/test_profile_shape.py`); the crafts are authoritative.
    See roadmap debt `CONTRACT-GUARDS`.
-4. **The chapter's second half is unwritten.** Chapter 1 exists (18 lines,
-   798 words, ~6:27). Chapters 2–8 are briefs and beats; the 650's birth is
-   briefed in `channels/pasado-oscuro/assets/guion/cap2-brief-completo.md`.
+4. **Pasado Oscuro videos were uploaded (operator-confirmed, 2026-12-23).**
+   Historical/unverified chapter-structure note (not current upload status):
+   chapter 1 existed as 18 lines (798 words, ~6:27); chapters 2–8 were briefs
+   and beats, and the 650's birth was briefed in
+   `channels/pasado-oscuro/assets/guion/cap2-brief-completo.md`.
 5. **Generated tool state stays out of the repository.** `.atl/` is a
    tool-generated skill registry and is deliberately not part of this
    repository's content; it remains ignored and out of the tree.
