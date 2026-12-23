@@ -18,3 +18,8 @@ No upstream git commit metadata was present in the local skill folders; versions
 Requested but not found locally: `blender` (no skill folder in ~/.agents/skills or ~/.claude/skills).
 
 Note: vendored here as project reference; they are not auto-registered in OpenCode/Claude runtime unless installed/registered.
+
+## Blender (added 2026-12-23)
+- `blender-text-to-blender/SKILL.md` — vendored from https://github.com/roble3/cc-blender-skill (plugin/skills/text-to-blender/SKILL.md), fetched 2026-12-23. Full plugin has companion skills/references; see upstream.
+- Other relevant skills found: `picazo-star/finn-x-blender-mcp` (single-file 4K animation workflow), `dcc-mcp/dcc-mcp-blender` (animation/rigging/pose skills), `i-smiling-buddha/ai-blender-animation-skill`, `scenario-labs/skills` (blender animation/rules).
+- Local Blender: `/usr/bin/blender` (5.2.4 LTS). Blender Lab MCP documented in `workers/blender.md` / `workers/README.md` (not registered in harness).
