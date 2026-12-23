@@ -21,5 +21,8 @@ Note: vendored here as project reference; they are not auto-registered in OpenCo
 
 ## Blender (added 2026-12-23)
 - `blender-text-to-blender/SKILL.md` — vendored from https://github.com/roble3/cc-blender-skill (plugin/skills/text-to-blender/SKILL.md), fetched 2026-12-23. Full plugin has companion skills/references; see upstream.
-- Other relevant skills found: `picazo-star/finn-x-blender-mcp` (single-file 4K animation workflow), `dcc-mcp/dcc-mcp-blender` (animation/rigging/pose skills), `i-smiling-buddha/ai-blender-animation-skill`, `scenario-labs/skills` (blender animation/rules).
-- Local Blender: `/usr/bin/blender` (5.2.4 LTS). Blender Lab MCP documented in `workers/blender.md` / `workers/README.md` (not registered in harness).
+- `finn-x-blender-mcp/SKILL.md` — vendored from https://github.com/picazo-star/finn-x-blender-mcp (commit `e6f5fb2`), fetched 2026-12-23.
+- `blender-animation/SKILL.md` — vendored from https://github.com/dcc-mcp/dcc-mcp-blender (commit `f2680f2`, `src/dcc_mcp_blender/skills/blender-animation/SKILL.md`), fetched 2026-12-23.
+- `scenario-blender-animation/SKILL.md` — vendored from https://github.com/scenario-labs/skills (commit `2089362`, `skills/dcc/blender/scenario-blender-animation/SKILL.md`), fetched 2026-12-23.
+- Other relevant skills found: `i-smiling-buddha/ai-blender-animation-skill`, `sandraschi/blender-mcp` blender-expert.
+- Local Blender: `/usr/bin/blender` (5.2.4 LTS). Blender Lab MCP registered in OpenCode config (`blender` MCP) and documented in `workers/blender.md`.
