@@ -2,6 +2,12 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-23 · Shorts safe-zone rules and contact-sheet sampler
+
+- Added 9:16 Shorts safe-zone derivation rules in `craft/platform.md` (re-authored, not cropped).
+- Added `tools/contact_sheet.py` to sample poster/midpoint review timestamps from fragment manifests.
+- Added `tests/test_contact_sheet.py`.
+
 ## 2026-12-23 · PROSE-LINT first slice (brief-vs-text)
 
 - Added `tools/prose_lint.py` (`tools/prose-lint.py` symlink) first slice: detects same-length 1-edit token corruptions vs brief and `no consta` -> `no hubo` status shifts.

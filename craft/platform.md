@@ -69,3 +69,12 @@ Community Guidelines can still be age-restricted, which hides it from under-18
 and signed-out viewers and generally limits monetization. The operator decides
 per episode; the script's job is to make the decision unnecessary where the
 craft allows it.
+## Shorts 9:16 derivations (safe zone)
+
+Shorts are re-authored per scene, never cropped from the 16:9 master.
+
+- Canvas: 1080x1920 (9:16). Keep action and text inside 90% action-safe; key text inside 80% title-safe.
+- Respect platform UI overlays (bottom/right controls, top channel area): keep captions/lower-thirds in the vertical safe band, never on edges.
+- Hook/headline and CTA must remain readable on mobile; no critical face/action under UI zones.
+- If a 16:9 shot is reused, place it as a deliberate framed element (e.g. centered/letterboxed or blurred background) with the story re-authored for vertical reading.
+- Validate with `npx hyperframes check --json` and snapshots at entry/exit and at least one mid-frame in 9:16.
