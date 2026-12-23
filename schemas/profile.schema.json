@@ -1181,6 +1181,30 @@
           }
         }
       }
+    },
+    "adapters": {
+      "type": "object",
+      "additionalProperties": false,
+      "x-status": "planned",
+      "x-why": "Swap point for external tool adapters (voice/music/image/render). Absent means local defaults.",
+      "properties": {
+        "voice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "music": {
+          "type": "string",
+          "minLength": 1
+        },
+        "image": {
+          "type": "string",
+          "minLength": 1
+        },
+        "render": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
     }
   }
 }
