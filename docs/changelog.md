@@ -2,7 +2,12 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
-## 2026-12-23 · Montage timings from voice-forge fragments manifest
+## 2026-12-23 · SRT sidecar export from fragment timings
+
+- Added `tools/fragments_to_srt.py` to export SRT subtitles from authoritative voice-forge fragment timings.
+- Added `tests/test_fragments_to_srt.py`.
+
+## 2026-12-23 · Montage timings from voice-forge fragment manifests
 
 - Added `tools/montage_timings.py` to compute assembled-audio global timings (per-line start/end/total) from a voice-forge fragments manifest.
 - Added `tests/test_montage_timings.py`.
