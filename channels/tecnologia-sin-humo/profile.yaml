@@ -84,6 +84,11 @@ narrator:
     El tema es denso: mantén cercanía y ritmo, no te pongas frío ni distante.
     Ancla cada afirmación a la versión/doc del sistema; no inventas, no exageras.
   reading_rate_wpm: 155
+  pace_band:                          # [wired] global WPM guardrail + per-scene exaggerated-speed ceiling
+    slow: [62, 126]
+    measured: [126, 160]
+    brisk: [160, 185]
+    scene_max_wpm: 185
 
 retention:
   cta:

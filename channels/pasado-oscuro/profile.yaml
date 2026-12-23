@@ -130,6 +130,11 @@ narrator:
                                       # matches the original reference-MP3 global (~140 wpm,
                                       # measured 2026-12-13). The gap to articulation below is
                                       # SPACING (`pause_after_ms` between lines), never `tempo`.
+  pace_band:                          # [wired] global WPM guardrail + per-scene exaggerated-speed ceiling
+    slow: [62, 126]
+    measured: [126, 160]
+    brisk: [160, 185]
+    scene_max_wpm: 185
   articulation_wpm: 152               # [planned] this voice's measured rate in this engine (no silences):
                                       # IndexTTS-2.5 measured 2026-12-15 — full-chapter groups
                                       # 149-165 wpm, prologue groups 146-160 wpm, declared 152.

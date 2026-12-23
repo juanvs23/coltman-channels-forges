@@ -307,12 +307,24 @@
             "base": {
               "type": "object",
               "additionalProperties": false,
-              "required": ["emotion", "intensity"],
+              "required": [
+                "emotion",
+                "intensity"
+              ],
               "x-status": "wired",
               "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
               "properties": {
                 "emotion": {
-                  "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                  "enum": [
+                    "happy",
+                    "angry",
+                    "sad",
+                    "afraid",
+                    "disgusted",
+                    "melancholic",
+                    "surprised",
+                    "calm"
+                  ],
                   "x-status": "wired",
                   "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
                 },
@@ -341,12 +353,24 @@
                 "hook": {
                   "type": "object",
                   "additionalProperties": false,
-                  "required": ["emotion", "intensity"],
+                  "required": [
+                    "emotion",
+                    "intensity"
+                  ],
                   "x-status": "wired",
                   "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
                   "properties": {
                     "emotion": {
-                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "enum": [
+                        "happy",
+                        "angry",
+                        "sad",
+                        "afraid",
+                        "disgusted",
+                        "melancholic",
+                        "surprised",
+                        "calm"
+                      ],
                       "x-status": "wired",
                       "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
                     },
@@ -362,12 +386,24 @@
                 "context": {
                   "type": "object",
                   "additionalProperties": false,
-                  "required": ["emotion", "intensity"],
+                  "required": [
+                    "emotion",
+                    "intensity"
+                  ],
                   "x-status": "wired",
                   "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
                   "properties": {
                     "emotion": {
-                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "enum": [
+                        "happy",
+                        "angry",
+                        "sad",
+                        "afraid",
+                        "disgusted",
+                        "melancholic",
+                        "surprised",
+                        "calm"
+                      ],
                       "x-status": "wired",
                       "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
                     },
@@ -383,12 +419,24 @@
                 "escalation": {
                   "type": "object",
                   "additionalProperties": false,
-                  "required": ["emotion", "intensity"],
+                  "required": [
+                    "emotion",
+                    "intensity"
+                  ],
                   "x-status": "wired",
                   "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
                   "properties": {
                     "emotion": {
-                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "enum": [
+                        "happy",
+                        "angry",
+                        "sad",
+                        "afraid",
+                        "disgusted",
+                        "melancholic",
+                        "surprised",
+                        "calm"
+                      ],
                       "x-status": "wired",
                       "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
                     },
@@ -404,12 +452,24 @@
                 "reveal": {
                   "type": "object",
                   "additionalProperties": false,
-                  "required": ["emotion", "intensity"],
+                  "required": [
+                    "emotion",
+                    "intensity"
+                  ],
                   "x-status": "wired",
                   "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
                   "properties": {
                     "emotion": {
-                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "enum": [
+                        "happy",
+                        "angry",
+                        "sad",
+                        "afraid",
+                        "disgusted",
+                        "melancholic",
+                        "surprised",
+                        "calm"
+                      ],
                       "x-status": "wired",
                       "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
                     },
@@ -425,12 +485,24 @@
                 "turn": {
                   "type": "object",
                   "additionalProperties": false,
-                  "required": ["emotion", "intensity"],
+                  "required": [
+                    "emotion",
+                    "intensity"
+                  ],
                   "x-status": "wired",
                   "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
                   "properties": {
                     "emotion": {
-                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "enum": [
+                        "happy",
+                        "angry",
+                        "sad",
+                        "afraid",
+                        "disgusted",
+                        "melancholic",
+                        "surprised",
+                        "calm"
+                      ],
                       "x-status": "wired",
                       "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
                     },
@@ -446,12 +518,24 @@
                 "closure": {
                   "type": "object",
                   "additionalProperties": false,
-                  "required": ["emotion", "intensity"],
+                  "required": [
+                    "emotion",
+                    "intensity"
+                  ],
                   "x-status": "wired",
                   "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
                   "properties": {
                     "emotion": {
-                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "enum": [
+                        "happy",
+                        "angry",
+                        "sad",
+                        "afraid",
+                        "disgusted",
+                        "melancholic",
+                        "surprised",
+                        "calm"
+                      ],
                       "x-status": "wired",
                       "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
                     },
@@ -467,12 +551,24 @@
                 "cta": {
                   "type": "object",
                   "additionalProperties": false,
-                  "required": ["emotion", "intensity"],
+                  "required": [
+                    "emotion",
+                    "intensity"
+                  ],
                   "x-status": "wired",
                   "x-why": "One axis from the closed eight, at one intensity (0..1). Intensity becomes the voice socket's global emotion strength (emo_alpha downstream); the axis is selected at full vector weight. There is no second dial.",
                   "properties": {
                     "emotion": {
-                      "enum": ["happy", "angry", "sad", "afraid", "disgusted", "melancholic", "surprised", "calm"],
+                      "enum": [
+                        "happy",
+                        "angry",
+                        "sad",
+                        "afraid",
+                        "disgusted",
+                        "melancholic",
+                        "surprised",
+                        "calm"
+                      ],
                       "x-status": "wired",
                       "x-why": "A voice-forge Emotion axis name, verbatim (domain EmotionAxis). A name outside the eight has no reader downstream and is refused here."
                     },
@@ -486,6 +582,55 @@
                   }
                 }
               }
+            }
+          }
+        },
+        "pace_band": {
+          "type": "object",
+          "additionalProperties": false,
+          "x-status": "wired",
+          "x-why": "Per-channel global-pace guardrail bands (words/min, silences included) and per-scene exaggerated-speed ceiling. Default mirrors the repo's measured reference (Pasado Oscuro ~140 wpm global; reference MP3 ~140 wpm).",
+          "required": [
+            "slow",
+            "measured",
+            "brisk",
+            "scene_max_wpm"
+          ],
+          "properties": {
+            "slow": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "integer",
+                "minimum": 40,
+                "maximum": 260
+              }
+            },
+            "measured": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "integer",
+                "minimum": 40,
+                "maximum": 260
+              }
+            },
+            "brisk": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "integer",
+                "minimum": 40,
+                "maximum": 260
+              }
+            },
+            "scene_max_wpm": {
+              "type": "integer",
+              "minimum": 120,
+              "maximum": 260
             }
           }
         }
@@ -763,7 +908,10 @@
             },
             "status": {
               "type": "string",
-              "enum": ["approved", "proposed"],
+              "enum": [
+                "approved",
+                "proposed"
+              ],
               "x-status": "planned",
               "x-why": "approved = operator-confirmed typology; proposed = derived from the channel's identity, awaiting operator confirmation. Declared per channel, never inherited; the style's own approval word lives in its catalog entry."
             }

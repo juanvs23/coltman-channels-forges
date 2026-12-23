@@ -2,6 +2,17 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-23 · narration_lint checks global rate against delivery band
+
+- `tools/narration_lint.py` now checks a script's global pace (words/min, silences
+  included) against the delivery pace band when `--channel` is provided.
+- Bands anchored to own/reference measurements (Pasado Oscuro global ~140 wpm,
+  delivered ~132-139 wpm; reference MP3 global ~140 wpm; Wainschenker sanity):
+  slow 62-126, measured 126-160, brisk 160-185 wpm (no exaggerated speed).
+- Adds a per-scene local pace guard (`lint_scene_pace`) that flags moments above
+  the exaggerated-speed ceiling (185 wpm) using declared scene grouping.
+- Added unit tests for delivery-band and scene-pace checks; narration_lint suite green.
+
 ## 2026-12-23 · Docs synced to verified repo state
 
 - Synced documentation to the verified state: `tools/narration_lint.py` exists

@@ -378,6 +378,54 @@ class TheSpokenWordsCase(unittest.TestCase):
         self.assertEqual(narration_lint.spoken_words(text), 6)
         self.assertEqual(narration_lint.spoken_words("Sin marcas aqui."), 3)
 
+class TheDeliveryBandCase(unittest.TestCase):
+    def _lines(self, words_per_line: int, count: int, pause_ms: int = 600) -> list:
+        lines = [line(" ".join(["palabra"] * words_per_line) + ".") for _ in range(count)]
+        for item in lines:
+            item["pause_after_ms"] = pause_ms
+        return lines
+
+    def test_global_rate_inside_measured_band_passes(self) -> None:
+        # 300 words, 128.6s speech at 140wpm articulation + 0 pauses = 128.6s => 140 wpm global
+        lines = self._lines(10, 30, pause_ms=0)
+        self.assertEqual(narration_lint.lint_delivery_band(lines, "measured", articulation_wpm=140, reading_rate_wpm=140), [])
+
+    def test_global_rate_outside_measured_band_is_found(self) -> None:
+        # 300 words, 120s speech at 150wpm + 0 pauses = 120s => 150 wpm global but with huge pauses -> slow
+        lines = self._lines(10, 30, pause_ms=10000)
+        found = narration_lint.lint_delivery_band(lines, "measured", articulation_wpm=150, reading_rate_wpm=140)
+        self.assertTrue(any("outside the 'measured' delivery band" in f for f in found), found)
+
+    def test_fast_global_rate_outside_measured_band_is_found(self) -> None:
+        # 300 words at 300wpm articulation, no pauses => 300 wpm
+        lines = self._lines(10, 30, pause_ms=0)
+        found = narration_lint.lint_delivery_band(lines, "measured", articulation_wpm=300, reading_rate_wpm=140)
+        self.assertTrue(any("outside the 'measured' delivery band" in f for f in found), found)
+
+    def test_unknown_pace_token_is_reported(self) -> None:
+        lines = self._lines(10, 10)
+        found = narration_lint.lint_delivery_band(lines, "frantic", articulation_wpm=150)
+        self.assertTrue(any("no calibrated global-rate band" in f for f in found), found)
+
+    def test_missing_pace_token_is_reported(self) -> None:
+        lines = self._lines(10, 10)
+        found = narration_lint.lint_delivery_band(lines, None, articulation_wpm=150)
+        self.assertTrue(any("no delivery pace token" in f for f in found), found)
+
+    def test_scene_pace_flags_exaggerated_local_speed(self) -> None:
+        # fast scene: 100 words at 300wpm, no pauses => 300 wpm
+        fast = [line(" ".join(["palabra"] * 10) + ".", scene="hook") for _ in range(10)]
+        for item in fast:
+            item["pause_after_ms"] = 0
+        # normal scene: 100 words at 150wpm articulation, 1000ms pauses => 100/(40s+10s)=120 wpm
+        normal = [line(" ".join(["palabra"] * 10) + ".", scene="context") for _ in range(10)]
+        for item in normal:
+            item["pause_after_ms"] = 1000
+        found = narration_lint.lint_scene_pace(fast, articulation_wpm=300, reading_rate_wpm=140)
+        found += narration_lint.lint_scene_pace(normal, articulation_wpm=150, reading_rate_wpm=140)
+        self.assertTrue(any("scene 'hook'" in f and "exaggerated-speed ceiling" in f for f in found), found)
+        self.assertFalse(any("scene 'context'" in f for f in found), found)
+
     def test_the_cap2_script_is_2868_spoken_words_not_3176(self) -> None:
         script = json.loads((ROOT / "tests" / "e2e" / "cta-cap2" / "evidence" / "script.json").read_text(encoding="utf-8"))
         self.assertEqual(sum(narration_lint.spoken_words(s["narration"]) for s in script["scenes"]), 2868)

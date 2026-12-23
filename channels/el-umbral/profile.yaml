@@ -93,6 +93,11 @@ narrator:
     informes como un boletín, nunca apures una tragedia.
   reading_rate_wpm: 150               # [planned] the GLOBAL pace of the finished piece, silences included
                                       # articulation_wpm: not declared; this channel's voice has not been measured
+  pace_band:                          # [wired] global WPM guardrail + per-scene exaggerated-speed ceiling
+    slow: [62, 126]
+    measured: [126, 160]
+    brisk: [160, 185]
+    scene_max_wpm: 185
 
 # -----------------------------------------------------------------------------
 # CONTRACT 3 — RETENTION

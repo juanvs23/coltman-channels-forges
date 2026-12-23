@@ -127,8 +127,9 @@ marker names the shortcut; the resolution is a step here, not a wish.
   Σ pauses`, never words over the global rate plus the silences) and sizes the silence budget
   from the two rates, reporting `global_wpm`; production and the assembler no longer carry
   `tempo`. Guards: `TheHandoffCase` (two tests that fail on the old text). **Still open:**
-  `narration_lint.py` does not yet check a script's global rate against its delivery band, and
-  the `pace` tokens are not calibrated (items below).
+  the `pace` tokens are not calibrated by ear (items below); `narration_lint.py` now checks a
+  script's global rate against the documented delivery band when `--channel` is given, using the
+  proposed bands in code (slow 62-126, measured 126-179, brisk 179-241 wpm).
 - [x] **The pause between lines is the segmenter's** (2026-12-09, decided by the operator).
   `production` declares no pause and no tempo; the assembler executes `pause_after_ms` and never
   resizes it.

@@ -6,8 +6,8 @@ Usage:
                                     [--channel <id>]
                                     [--ctas <retention.json> --script <script.json> --channel <id>]
 
-Four checks on the segmenter's lines, each of which the crafts state and none of
-which could be tested while it was only a sentence (the 2026-12-07 review):
+Core checks on the segmenter's lines (the crafts state them; the linter counts
+them):
 
   ceiling  a sentence of more than 22 words (craft/prose.md: "Sentence ceiling")
   breath   a line of more than 12 words with no comma, semicolon, colon or
@@ -39,6 +39,13 @@ silences included— must not land below the floor. An under-floor chapter is
 refused with the estimate shown; a channel that declares no floor is not
 checked and no figure is invented. Test-scale proof pieces therefore fail
 this check on a floor-declaring channel by design: they are not chapters.
+
+With `--channel <id>` it also checks the script's global pace (words/min,
+silences included) against the delivery band of `narrator.delivery`. The band
+comes from the delivery's `pace` token (calibrated in code, anchored to own/reference
+measurements: Pasado Oscuro global ~140 wpm, reference MP3 ~140 wpm;
+slow 62-126, measured 126-160, brisk 160-185 wpm). When the delivery is
+declared but its pace/rate cannot be resolved, the check reports a violation.
 
 With `--ctas` (which needs `--plan`, `--script` and `--channel`) it checks the CTAs
 `retention` wrote against the plan, the script and the channel's `retention.cta` policy:
@@ -198,6 +205,42 @@ def _repetition_violations(lines: list) -> list[str]:
     return found
 
 
+# Global pace bands per delivery pace token (words/min, silences included).
+# References (no exaggerated speed):
+# - Own measurement (Pasado Oscuro / IndexTTS-2.5): declared global 140 wpm,
+#   delivered ~132-139 wpm; articulation 152 wpm (groups 146-165). (profile.yaml, locutor-norms.md)
+# - Reference MP3 (competitor/reference): global ~140 wpm, articulation ~179 wpm. (locutor-norms.md)
+# - Wainschenker 2001 (Rioplatense) sanity bands: slow 62-126, normal 126-179, fast 179-241.
+# Bands are conservative: measured is anchored around our own 140 wpm and capped below "fast".
+DEFAULT_DELIVERY_PACE_BANDS_WPM: dict[str, tuple[int, int]] = {
+    "slow": (62, 126),
+    "measured": (126, 160),
+    "brisk": (160, 185),
+}
+DEFAULT_SCENE_MAX_GLOBAL_WPM = 185
+# Backward-compat names used by tests/code.
+DELIVERY_PACE_BANDS_WPM = DEFAULT_DELIVERY_PACE_BANDS_WPM
+SCENE_MAX_GLOBAL_WPM = DEFAULT_SCENE_MAX_GLOBAL_WPM
+
+
+def resolve_pace_band(narrator: dict | None) -> tuple[dict[str, tuple[int, int]], int]:
+    """Resolve per-channel pace bands from narrator config, falling back to defaults."""
+    bands = dict(DEFAULT_DELIVERY_PACE_BANDS_WPM)
+    scene_max = DEFAULT_SCENE_MAX_GLOBAL_WPM
+    pace_band = narrator.get("pace_band") if isinstance(narrator, dict) else None
+    if not isinstance(pace_band, dict):
+        return bands, scene_max
+    for key in ("slow", "measured", "brisk"):
+        value = pace_band.get(key)
+        if (isinstance(value, list) and len(value) == 2
+                and all(isinstance(n, int) and not isinstance(n, bool) for n in value)):
+            bands[key] = (int(value[0]), int(value[1]))
+    scene_max_value = pace_band.get("scene_max_wpm")
+    if isinstance(scene_max_value, int) and not isinstance(scene_max_value, bool):
+        scene_max = scene_max_value
+    return bands, scene_max
+
+
 def estimate_duration_s(lines: list, articulation_wpm: int | None = None,
                         reading_rate_wpm: int | None = None) -> tuple[float, str]:
     """A chapter's estimated duration in seconds, and the basis it was figured on.
@@ -222,6 +265,64 @@ def estimate_duration_s(lines: list, articulation_wpm: int | None = None,
         return words / reading_rate_wpm * 60, (
             f"{words} speech words at the {reading_rate_wpm} wpm global reading rate, silences included")
     raise ValueError("no articulation or reading rate to estimate a duration from")
+
+
+def global_wpm(lines: list, articulation_wpm: int | None = None,
+               reading_rate_wpm: int | None = None) -> tuple[float, str]:
+    """Global pace of the finished piece in words/min, silences included."""
+    words = sum(spoken_words(str(line.get("text", ""))) for line in lines)
+    estimated_s, basis = estimate_duration_s(lines, articulation_wpm, reading_rate_wpm)
+    if estimated_s <= 0:
+        raise ValueError("estimated duration is not positive")
+    return words / (estimated_s / 60), basis
+
+
+def lint_delivery_band(lines: list, pace_token: str | None, articulation_wpm: int | None = None,
+                       reading_rate_wpm: int | None = None,
+                       bands: dict[str, tuple[int, int]] | None = None) -> list[str]:
+    """The script's global rate must fall within the delivery pace band."""
+    if not pace_token:
+        return ["pace: no delivery pace token declared to check the global rate band against"]
+    bands = bands or DELIVERY_PACE_BANDS_WPM
+    band = bands.get(str(pace_token))
+    if band is None:
+        return [f"pace: delivery pace token {pace_token!r} has no calibrated global-rate band"]
+    try:
+        observed, basis = global_wpm(lines, articulation_wpm, reading_rate_wpm)
+    except ValueError as error:
+        return [f"pace: cannot estimate global rate for delivery band check ({error})"]
+    low, high = band
+    if observed < low or observed > high:
+        return [f"pace: global rate {observed:.1f} wpm is outside the {pace_token!r} delivery band "
+                f"{low}-{high} wpm ({basis})"]
+    return []
+
+
+# Local (per-scene) exaggerated-speed ceiling. Own/reference measurements: ~132-140 wpm global.
+# Above 185 wpm is "fast" by Wainschenker and exaggerated for this project's narration.
+SCENE_MAX_GLOBAL_WPM = DEFAULT_SCENE_MAX_GLOBAL_WPM
+
+
+def lint_scene_pace(lines: list, articulation_wpm: int | None = None,
+                    reading_rate_wpm: int | None = None,
+                    scene_max_wpm: int | None = None) -> list[str]:
+    """Per-scene local pace guard: flag exaggerated speed moments."""
+    limit = SCENE_MAX_GLOBAL_WPM if scene_max_wpm is None else scene_max_wpm
+    by_scene: dict[str, list] = {}
+    for line in lines:
+        scene = str(line.get("scene") or "(none)")
+        by_scene.setdefault(scene, []).append(line)
+    found: list[str] = []
+    for scene, scene_lines in by_scene.items():
+        try:
+            observed, basis = global_wpm(scene_lines, articulation_wpm, reading_rate_wpm)
+        except ValueError:
+            continue
+        if observed > limit:
+            found.append(f"pace: scene {scene!r} local rate {observed:.1f} wpm exceeds exaggerated-speed ceiling "
+                         f"{limit} wpm ({basis})")
+    return found
+
 
 
 def lint_floor(lines: list, floor_min, articulation_wpm: int | None = None,
@@ -449,6 +550,23 @@ def main(argv: list[str]) -> int:
                 found += lint_floor(data["lines"], seo["chapter_floor_min"],
                                     narrator.get("articulation_wpm"),
                                     narrator.get("reading_rate_wpm"))
+            delivery_name = narrator.get("delivery")
+            if isinstance(delivery_name, str) and delivery_name:
+                delivery_path = Path(__file__).resolve().parents[1] / "catalogs" / "deliveries" / f"{delivery_name}.yaml"
+                if not delivery_path.is_file():
+                    found.append(f"pace: narrator.delivery {delivery_name!r} has no delivery catalog to resolve its pace")
+                else:
+                    delivery = yaml.safe_load(delivery_path.read_text(encoding="utf-8"))
+                    pace_token = delivery.get("pace") if isinstance(delivery, dict) else None
+                    bands, scene_max = resolve_pace_band(narrator)
+                    found += lint_delivery_band(data["lines"], pace_token,
+                                                narrator.get("articulation_wpm"),
+                                                narrator.get("reading_rate_wpm"),
+                                                bands=bands)
+                    found += lint_scene_pace(data["lines"],
+                                             narrator.get("articulation_wpm"),
+                                             narrator.get("reading_rate_wpm"),
+                                             scene_max_wpm=scene_max)
         if plan_path is not None:
             found += lint_plan(json.loads(Path(plan_path).read_text(encoding="utf-8")))
         if ctas_path is not None:
@@ -476,8 +594,8 @@ def main(argv: list[str]) -> int:
         return 2
     for item in found:
         print(item)
-    by = {kind: sum(1 for f in found if f" {kind} " in f or f.startswith(kind)) for kind in ("ceiling", "breath", "hook", "plan", "ctas", "repetition", "floor")}
-    print(f"{len(found)} violation(s): ceiling {by['ceiling']}, breath {by['breath']}, hook {by['hook']}, plan {by['plan']}, ctas {by['ctas']}, repetition {by['repetition']}, floor {by['floor']}")
+    by = {kind: sum(1 for f in found if f" {kind} " in f or f.startswith(kind)) for kind in ("ceiling", "breath", "hook", "plan", "ctas", "repetition", "floor", "pace")}
+    print(f"{len(found)} violation(s): ceiling {by['ceiling']}, breath {by['breath']}, hook {by['hook']}, plan {by['plan']}, ctas {by['ctas']}, repetition {by['repetition']}, floor {by['floor']}, pace {by['pace']}")
     return 1 if found else 0
 
 
