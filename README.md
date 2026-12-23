@@ -66,6 +66,12 @@ python3 tools/brief.py pasado-oscuro      # the plan an agent can holds
 python3 tools/load.py research lore-canon # one file, or a refusal
 ```
 
+## Vendored reference tools
+
+Cinema reference skills are vendored under `tools/cinema-skills/` (see
+`tools/cinema-skills/README.md` for sources and pinned revisions). They are
+included in the repo; no extra download step is required after clone.
+
 ## The honest record
 
 This repository documents its own failures. `docs/narration-engine.md` records
