@@ -279,25 +279,20 @@ marker names the shortcut; the resolution is a step here, not a wish.
 
 ## Debts
 
-### [DEBT] PROSE-LINT — brief-vs-text invariant checker still missing
+### [DEBT] PROSE-LINT — brief-vs-text invariant checker (first slice landed)
 
 **What was shortcut:** the narration engine's four invariables are verified
 by eye. **Current reality:** `tools/narration_lint.py` already covers
 breathing/sentence-ceiling, hook claim, repetition, chapter floor
 (`seo.chapter_floor_min`), and plan/CTA checks (`--plan`, `--ctas`), but it is
-not the brief-vs-text invariant checker this debt named. **Why it is
-justified:** the prompt reached its ceiling (measured, five runs, four of the
-engine's six documented defects) and the invariables are a verification
-problem. **Target (still missing):** `tools/prose-lint.py`, the sibling of
-`gate.sh`: it reads a brief's exact block and a produced text, and reports
-names and figures that do not match, statuses stated as documented where the
-brief declares unknown, clauses with words outside the brief's material and
-palette, and length out of range. **Steps:** (1) parse the brief's exact
-block; (2) fuzzy-match every proper noun and figure against it, flag the
-diff; (3) flag assertions on DESCONOCIDO lines; (4) flag out-of-vocabulary
-content words; (5) `prose-lint <guion> <brief>` prints a report, exit 2 on
-any invariant. **Guard:** a test in `tests/` with the corrupted run D text
-must fail the lint by exactly the two findings named.
+not the full brief-vs-text invariant checker this debt named. **First slice
+landed:** `tools/prose_lint.py` (`tools/prose-lint.py` symlink) checks
+same-length 1-edit token corruptions against brief tokens and status shifts
+from unknown (`no consta`) to asserted absence (`no hubo`). Guard:
+`tests/test_prose_lint.py` fails on the corrupted run D text with exactly the
+two named findings. **Still missing:** full brief exact-block parsing, robust
+name/figure mismatch detection, DESCONOCIDO assertion coverage beyond the
+first case, out-of-vocabulary content words, and length-out-of-range checks.
 
 ### [DEBT] REGIME-REGISTRY — six regimes have no narration register
 

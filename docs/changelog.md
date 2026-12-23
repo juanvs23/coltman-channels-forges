@@ -2,6 +2,12 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-23 · PROSE-LINT first slice (brief-vs-text)
+
+- Added `tools/prose_lint.py` (`tools/prose-lint.py` symlink) first slice: detects same-length 1-edit token corruptions vs brief and `no consta` -> `no hubo` status shifts.
+- Added `tests/test_prose_lint.py` with the corrupted run D guard (exactly two findings).
+- Debt remains open for full brief-exact-block/name-figure/vocab/length checks.
+
 ## 2026-12-23 · SRT sidecar export from fragment timings
 
 - Added `tools/fragments_to_srt.py` to export SRT subtitles from authoritative voice-forge fragment timings.
