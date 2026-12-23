@@ -19,3 +19,4 @@ storyteller_grave: storyteller-grave   # 2026-12-08: the operator's ear, Chatter
 narrador_qw_a: narrador-qw-a           # 2026-12-17: the operator's ear, IndexTTS-2.5 cloning a Qwen-designed
                                        # reference (voz-qwen take A; evidence tests/e2e/voz-qwen/)
 guardian-del-umbral: guardian-del-umbral  # 2026-12-20: El Umbral narrator-marco; Qwen-designed, IndexTTS-cloned (pending operator listen)
+bibliotecario-negro: bibliotecario-negro-v3  # 2026-12-22: Desde el Inmaterium (Inquisidor); storyteller-grave -2st, v3 approved (grave ok, less metallic)

@@ -26,3 +26,4 @@ measurements/
 
 # e2e run products: committed README, gitignored evidence (rule 11)
 tests/e2e/*/evidence/
+tools/youtube-multi/config/tokens/

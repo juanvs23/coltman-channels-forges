@@ -89,3 +89,11 @@ the environment and a cost per character.
 **Retire when:** the ~6,9 s silence on short texts is not fixed upstream, or
 another throat serves `catalogs/voices/` with the same instruct. Retiring is
 deleting this entry; nothing under `catalogs/` or `agents/` names the tool.
+
+**Hook timing (transversal, todos los regímenes/canales).** La narración no
+espera a una intro. Inicio de voz a `0.5–0.8s` (máx. 3 s). Música/cama a `0.2s`
+(bajo la voz, nunca música sola al arranque). La promesa/gancho del episodio
+debe quedar clara entre `3–7s`. Los primeros 15 s definen retención (medir
+15s/30s): no hay cáratula bloqueante, no hay silencio muerto, no hay saludo
+largo antes de la promesa. El título/logo va como overlay corto o lower-third,
+no como parada.

@@ -31,6 +31,7 @@ replaceable socket — catalogs never name the tool.
 
 Routing (goal: MOSS = 0): `nano2-lite` (bulk) → `nano2.1` → `nano3` (hero/retry) → MOSS only on exhaustion/failure. Log model per image in manifest. 1 image/scene; no regen unless defect.
 - **Branding de canal (avatar/banner/portada):** usar **nano3** (alta calidad) cuando haya cuota; no usar lite para estos assets.
+- **Thumbnails (siempre):** pedirlos siempre a **nano3** (Nano Banana 3). Nunca usar nano2-lite/nano2.1 para thumbnails; son pieza de CTR y deben salir en máxima calidad. Regla transversal a todos los canales.
 
 ## Image budget per video (policy)
 

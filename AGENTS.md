@@ -158,3 +158,21 @@ carries the declaration, `publication.json` carries `uses_ai: true`, and the
 platform's synthetic-content toggle is a mandatory post-upload step until
 the push seam exposes it (the API has `status.containsSyntheticMedia`; the
 current yt-studio tools preserve it but never set it).
+## 9. Guardarrailes de producción (comportamiento)
+
+- **No entregar por entregar.** Un video no está "listo" si falta un elemento requerido: se completa antes de render/subir.
+- **Conteo real antes de cierre.** Antes de declarar listo, reportar conteos verificables: imágenes usadas/plan (objetivo 80–100, máx 100), CTAs (largo ≥3, short cierre explícito), marquesinas por bloque, duración (largo 28–32 min; short 2:35–3:00), nivel de música/voz.
+- **Cero improvisación silenciosa.** No sustituir formato/estructura (9x16 cover+paneo, arco+CTA propio del short, hook 0/0.2/0.5s) por atajos sin declararlo y corregirlo.
+- **Faltante = siguiente acción.** Si un conteo no cumple, el siguiente paso es producir el faltante (no renderizar ni subir).
+
+## 10. Skills de producción (cargar bajo demanda)
+
+Cargar solo cuando aplique (herramienta `skill`):
+
+- **Video/HyFrames (montaje/render):** `hyperframes`, `hyperframes-cli`, `hyperframes-registry`.
+- **Media (imagen/audio/voz/SFX/música):** `media-use`.
+- **Dirección audiovisual/cinemática:** leer local `tools/cinema-skills/shot-speak/SKILL.md`, `tools/cinema-skills/cinematic-video-skill/SKILL.md`, `tools/cinema-skills/cinematography-director/SKILL.md`, `tools/cinema-skills/cinematic-shots/cinematic-shots/SKILL.md`, `tools/cinema-skills/cinema-skill/SKILL.md`, `tools/cinema-skills/cinematographer/skills/cinematographer/SKILL.md` según necesidad.
+- **Diseño visual/motion/calidad:** `impeccable`, `frontend-design-deslop`, `design-motion`, `design-consultation`, `design-taste`, `ui-ux-pro-max`.
+
+Regla: no cargar todo; cargar el mínimo para la fase actual.
+- **Calidad por encima del tiempo.** Antes de improvisar, usar las herramientas/referencias en `tools/cinema-skills/` (shot-list, color-script, cinematografía, QA) para la fase actual. La velocidad nunca justifica saltar calidad o estructura.

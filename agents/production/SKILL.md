@@ -49,6 +49,12 @@ the channel did not choose.
   honoured as the shot to resolve a style against, never replaced here.
 - **Montage**: shot length rhythm, transitions, where the cut accelerates and
   where it holds.
+- **Hook timing (transversal, todos los regímenes/canales)**: los primeros 15 s
+  no se desperdician. Visual ya en pantalla en `0s` (nunca negro/cáratula
+  bloqueante). Música inicia a `0.2s` (cama bajo voz, no solo música). Voz
+  inicia a `0.5–0.8s` (máx. 3 s). La promesa/gancho queda clara entre `3–7s`.
+  Título/logo como overlay corto (no bloqueante) o lower-third; nunca antes de la
+  promesa. Regla medida por retención 15s/30s, no por gusto.
 
 ## Guard
 
