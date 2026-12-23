@@ -1205,6 +1205,30 @@
           "minLength": 1
         }
       }
+    },
+    "branding": {
+      "type": "object",
+      "additionalProperties": false,
+      "x-status": "planned",
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "palette": {
+          "type": "string",
+          "minLength": 1
+        },
+        "marquesinas": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "format": {
+      "type": "object",
+      "additionalProperties": true,
+      "x-status": "planned"
     }
   }
 }
