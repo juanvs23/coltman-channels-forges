@@ -49,7 +49,8 @@ for something.
 
 | The operator asks for | Read, through the door |
 | --- | --- |
-| the script | the regime's writer: `oficio screenwriter` (dramatic-history), `canon-writer` (lore-canon), `documentary-writer` (technical-documentation, current-affairs), `facts-writer` (curious-facts), `storytelling` (fiction-original, provisional) |
+| verifying research | `oficio verifier` (mandatory after `research`, all regimes — validity, traceability, gaps, audited `fixes[]`) |
+| the script | the regime's writer: `oficio screenwriter` (dramatic-history), `canon-writer` (lore-canon), `documentary-writer` (technical-documentation, current-affairs), `facts-writer` / `facts-dual-writer` (curious-facts), `storytelling` (fiction-original, provisional), then `oficio humanizer` (mandatory pass, all regimes) |
 | the calls to action | `oficio retention` |
 | producing it | `oficio production` |
 | discovering it | `oficio seo` |
@@ -151,19 +152,34 @@ its destination to exist — then the shorts stagger across the following days
 empirically neutral (3,953 uploads studied, ~1.00x median), so the order
 follows the link, not algorithm folklore. Each short: one self-contained
 moment, the payoff in its first seconds, one spoken pointer in the last 5,
-one destination.
+one destination. **Universal short-form duration (operator rule, 2026-12-25):**
+target **`85–88 s` (`≤ 90 s` max)** self-contained Shorts across all channels so a
+single 9:16 export fits Facebook Reels API (`≤ 90 s`), qualifies for TikTok
+Creator Rewards (`> 60 s`), stays inside YouTube/Instagram non-follower
+discovery (`≤ 180 s`), and clears Threads (`≤ 300 s`) and X limits.
 
 **Every upload declares its AI authorship by default**: the description
-carries the declaration, `publication.json` carries `uses_ai: true`, and the
-platform's synthetic-content toggle is a mandatory post-upload step until
-the push seam exposes it (the API has `status.containsSyntheticMedia`; the
-current yt-studio tools preserve it but never set it).
+carries the declaration, `publication.json` carries `uses_ai: true`, and
+`tools/publish_episode.py` now sets `status.containsSyntheticMedia` from that
+flag at upload time (the Data API accepts it in `videos.insert`/`videos.update`
+since 2024-10-30; it is optional and silent, so omitting it ships the video
+undeclared — the write response is the record, `videos.list` does not echo it).
+The yt-studio MCP tools still preserve-but-never-set it: for uploads through
+those, the Studio synthetic-content toggle remains a manual post-upload step.
 ## 9. Guardarrailes de producción (comportamiento)
 
 - **No entregar por entregar.** Un video no está "listo" si falta un elemento requerido: se completa antes de render/subir.
 - **Conteo real antes de cierre.** Antes de declarar listo, reportar conteos verificables: imágenes usadas/plan (objetivo 80–100, máx 100), CTAs (largo ≥3, short cierre explícito), marquesinas por bloque, duración (largo 28–32 min; short 2:35–3:00), nivel de música/voz.
 - **Cero improvisación silenciosa.** No sustituir formato/estructura (9x16 cover+paneo, arco+CTA propio del short, hook 0/0.2/0.5s) por atajos sin declararlo y corregirlo.
 - **Faltante = siguiente acción.** Si un conteo no cumple, el siguiente paso es producir el faltante (no renderizar ni subir).
+- **`researcher` y `verifier` sin memoria (transversal, todos los regímenes).** Ningún dato, cifra, fecha, nombre, cita ni URL sale de memoria — ni en `research` (`researcher` solo usa `source_notes`/fuentes reales suministradas; si falta un dato, declara `gap` o falla) ni en `verify` (`python3 tools/load.py oficio verifier`, obligatorio antes de `write`): audita validez y trazabilidad (locator específico vivo, cita literal real, cifras exactas), detecta huecos y aplica solo **correcciones de trazabilidad auditadas** (`fixes[]`). Si falta una fuente entera, emite `research_requests[]` para adquisición + `researcher` y vuelve a correr `verifier` (máx. 1 reintento). No redacta ni opina.
+- **`humanizer` obligatorio en todo guion (transversal, todos los regímenes y canales).** Antes de entregar o segmentar cualquier guion (de cualquier régimen), cargar `python3 tools/load.py oficio humanizer` y ejecutar pasada en modo `rewrite` sin alterar hechos, `claims`, locators, `gap`, estructura ni roles. Eliminar calcos IA y frases rígidas que nadie dice al hablar (p. ej. *«matiz honesto»* → *«allí está el detalle»* / *«pero ojo con este caso»*).
+- **Emoción semántica contextual por línea (transversal, todos los regímenes y canales).** Nunca aplicar una emoción plana por canal ni por bloque, ni decidir solo por palabra clave: cada línea elige su emoción desde **evento + perspectiva/contexto** (`emotion_context`: *¿desde qué punto de vista se cuenta?*, p. ej. la muerte de un villano puede ser alivio para sus víctimas y duelo para su familia). Ejes cerrados: `happy`, `angry`, `sad`, `afraid`, `disgusted`, `melancholic`, `surprised`, `calm` o `null` (neutral; no existe eje `doubt` nativo: `surprised` = intriga/pregunta abierta, `calm` = duda seria/reflexiva). Aplica a `narration` y a `dialogue` (contraparte/personajes), con rampa por hablante (`max_step ≤ 0.25`, puente `≤ 0.15` al cambiar de eje). Validar antes de sintetizar con `python3 tools/emotion_lint.py <segmented.yaml>`: toda incoherencia aparente (p. ej. `happy` sobre pérdidas/tragedia) se rechaza **solo** si falta `emotion_context` que justifique la perspectiva.
+- **Música de fondo alineada al contexto semántico (transversal, todos los regímenes y canales).** La misma regla de perspectiva aplica a la cama musical: nunca mantener una base brillante/alegre sobre tramos de pérdidas de vidas, tragedia o riesgo grave. Hacer *crossfade* (`2.0–2.5 s`) hacia una cama sobria/mínima o atenuar/bajar el filtro de brillo en esos tramos exactos (`music_context` coherente con el evento y punto de vista).
+- **Kit visual animado con controles flotantes antes de componer episodios (transversal, todos los canales).** Todo canal mantiene sus componentes reutilizables en `channels/<id>/templates/components/` (`tokens.css`, `components.css`, diagramas SVG/HTML deterministas con `progress 0..1` aptos para `hf-seek`) junto a un `preview.html` interactivo con **barra flotante (`position: fixed`) de `▶ Play/Pausa` + slider de progreso** para aprobar diseño y movimiento sin gastar GPU ni rehacer plantillas por episodio. Los módulos compartidos se consumen por copia o hardlink local (`ln`) dentro de `<episodio>/composition/assets/` (nunca symlinks externos en `hyperframes render`).
+- **Peso de exportación: pipeline 8M → H.265 NVENC (transversal, todo video).** Tres pasos serializados, un video a la vez: (1) render **master** con tope `--video-bitrate 8M` (H.264, ~1.75 GB/30 min, valor recomendado por YouTube para fuente 1080p); (2) **recode a H.265 con GPU NVENC**: `tools/recode_h265_nvenc.sh <master.mp4> <delivery.mp4> [cq]` (default `cq 23`; ~31% menos peso, grano fiel con `tune hq`, ~6x tiempo real en RTX 4060); (3) **subir el delivery H.265** (YouTube lo acepta). No usar `-q looks`/CRF16 ni "delivery" sin tope en contenido con grano de film —el grano es ruido de alta frecuencia y el encoder infla el bitrate (medido 2026-12-24: delivery ~10.9 Mbps → 2.3 GB; master 8M → 1.75 GB; +NVENC cq23 → ~1.2 GB; looks/CRF16 ~13.2 Mbps → peor). `cq`: más fiel/sube a 22, más chico/baja a 24 (revisar el grano del primer video). Nunca bajar la resolución.
+- **Nunca publicar directo.** Toda subida queda privada/programada para revisión del operador; `publish_at` jamás puede ser una fecha pasada (eso publica al instante). `tools/publish_episode.py` rechaza fechas pasadas salvo orden explícita. Entre video largo y video largo hay ≥7 días, salvo que el operador diga lo contrario.
+- **Filtro determinista anti-fatiga en diseño de voces (transversal, todos los canales).** Antes de audición humana, pasar toda tanda de `VoiceDesign` por `voice-forge voice-screen <carpeta>` (basado en sensibilidad auditiva ISO 226 en `2–5 kHz`): descarta tomas chillonas/metálicas (`metal_db` `2.5–6 kHz / 200–1000 Hz > -14.0 dB` en voces masculinas; en femeninas se mide y reporta hasta calibrar su línea base). No forzar ultra-grave artificial; el oído aprueba carácter/prosodia y las voces válidas no usadas pasan a reserva.
 
 ## 10. Skills de producción (cargar bajo demanda)
 

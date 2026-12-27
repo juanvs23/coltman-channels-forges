@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecnología Sin Humo — Infografías Pro (HTML/CSS/SVG)</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--tsh-bg-deep); color: var(--tsh-ink); font-family: var(--tsh-font-body);
+    min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 20px 20px 110px;
+  }
+  .top {
+    width: 100%; max-width: 1120px; display: flex; flex-wrap: wrap; align-items: center;
+    justify-content: space-between; gap: 10px; margin-bottom: 12px;
+  }
+  .top h1 { font-size: 17px; letter-spacing: -0.02em; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tab {
+    background: var(--tsh-surface); color: var(--tsh-ink-soft);
+    border: 1px solid var(--tsh-border-strong); border-radius: var(--tsh-r-sm);
+    padding: 5px 10px; font-size: 11.5px; font-weight: 600; cursor: pointer;
+  }
+  .tab:hover { color: var(--tsh-ink); border-color: var(--tsh-lime); }
+  .tab.active { background: var(--tsh-lime); color: #0B0F0A; border-color: var(--tsh-lime); }
+  .stage-wrap { width: 100%; max-width: 1120px; }
+  .scene { position: absolute; inset: 0; display: none; padding: 42px 54px; }
+  .scene.active { display: flex; flex-direction: column; justify-content: center; }
+  .demo-title { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; margin: 10px 0 6px; }
+  .demo-sub { color: var(--tsh-ink-soft); font-size: 15px; margin-bottom: 18px; }
+
+  /* 1. Stack layers */
+  .stack { display: flex; flex-direction: column; gap: 10px; max-width: 820px; }
+  .layer {
+    display: grid; grid-template-columns: 44px 180px 1fr; align-items: center; gap: 14px;
+    background: var(--tsh-surface); border: 1px solid var(--tsh-border-strong);
+    border-left: 4px solid var(--tsh-lime); border-radius: var(--tsh-r-sm); padding: 14px 18px;
+  }
+  .layer.hw { border-left-color: var(--tsh-amber); }
+  .layer svg { width: 24px; height: 24px; color: var(--tsh-lime); }
+  .layer.hw svg { color: var(--tsh-amber); }
+  .layer strong { font-size: 15px; }
+  .layer span { color: var(--tsh-ink-soft); font-size: 13.5px; font-family: var(--tsh-font-mono); }
+
+  /* 2. Memory map */
+  .mem-bar {
+    height: 78px; border-radius: var(--tsh-r-md); overflow: hidden; display: flex;
+    border: 1px solid var(--tsh-border-strong); background: var(--tsh-surface); margin: 12px 0 18px;
+  }
+  .mem-seg {
+    height: 100%; display: flex; flex-direction: column; justify-content: center; padding: 0 12px;
+    font-family: var(--tsh-font-mono); font-size: 12px; font-weight: 700; overflow: hidden; white-space: nowrap;
+  }
+  .mem-seg small { font-weight: 500; opacity: 0.85; font-size: 10.5px; }
+  .mem-legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--tsh-ink-soft); }
+  .mem-legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: middle; }
+
+  /* 3. Diff panel */
+  .diff-line { padding: 4px 12px; font-family: var(--tsh-font-mono); font-size: 14.5px; border-radius: 4px; white-space: pre; }
+  .diff-del { background: var(--tsh-red-soft); color: #FF9C8F; border-left: 3px solid var(--tsh-red); }
+  .diff-add { background: var(--tsh-lime-soft); color: #C5F58E; border-left: 3px solid var(--tsh-lime); }
+  .diff-ctx { color: var(--tsh-ink-soft); }
+
+  /* 4. Side-by-side compare */
+  .cmp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .cmp-card {
+    background: var(--tsh-surface); border: 1px solid var(--tsh-border-strong);
+    border-radius: var(--tsh-r-md); padding: 20px 22px;
+  }
+  .cmp-card.win { border-color: rgba(139,224,44,0.55); }
+  .cmp-card h3 { display: flex; align-items: center; gap: 10px; font-size: 19px; margin-bottom: 12px; }
+  .cmp-card ul { list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 14px; color: #C7D1CC; }
+  .cmp-card li b { color: var(--tsh-ink); }
+  .ok { color: var(--tsh-lime); font-weight: 800; margin-right: 6px; }
+  .warn { color: var(--tsh-amber); font-weight: 800; margin-right: 6px; }
+  .no { color: var(--tsh-red); font-weight: 800; margin-right: 6px; }
+
+  /* Floating dock */
+  .dock {
+    position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); z-index: 100;
+    background: rgba(20, 26, 31, 0.94); backdrop-filter: blur(12px);
+    border: 1px solid var(--tsh-border-strong); border-radius: 999px;
+    padding: 8px 14px; display: flex; align-items: center; gap: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.55); width: min(740px, calc(100vw - 24px));
+  }
+  .dock button {
+    background: var(--tsh-surface-alt); color: var(--tsh-ink);
+    border: 1px solid var(--tsh-border-strong); border-radius: 999px;
+    padding: 6px 12px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .dock button.primary { background: var(--tsh-lime); color: #0B0F0A; border-color: var(--tsh-lime); }
+  .dock input[type="range"] { flex: 1; accent-color: var(--tsh-lime); cursor: pointer; }
+  .dock .time { font-family: var(--tsh-font-mono); font-size: 11px; color: var(--tsh-ink-soft); min-width: 82px; text-align: right; }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <h1>Tecnología Sin Humo — Infografías Pro (100% HTML/CSS/SVG)</h1>
+  <div class="tabs">
+    <button class="tab active" data-scene="stack">Stack por capas</button>
+    <button class="tab" data-scene="vram">Mapa VRAM / RAM</button>
+    <button class="tab" data-scene="seq">Secuencia / Protocolo</button>
+    <button class="tab" data-scene="diff">Diff (- / +)</button>
+    <button class="tab" data-scene="compare">Local vs Cloud</button>
+    <button class="tab" data-scene="curve">Curva SVG</button>
+  </div>
+</div>
+
+<div class="stage-wrap">
+  <div class="tsh-stage">
+    <div class="tsh-grid-bg"></div>
+
+    <!-- 1. STACK POR CAPAS -->
+    <div class="scene active" id="scene-stack">
+      <div class="tsh-pillar-bar"><span class="tsh-pillar-badge">02 · Cómo funciona</span><span class="tsh-version-pill">arquitectura por capas</span></div>
+      <div class="demo-title">Qué ocurre por debajo cuando ejecutas un comando</div>
+      <div class="stack" id="stackList">
+        <div class="layer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>
+          <strong>01 · Cliente / CLI</strong><span>prompt · flags · HTTP / gRPC</span>
+        </div>
+        <div class="layer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          <strong>02 · Runtime / API</strong><span>scheduler · queue · validación</span>
+        </div>
+        <div class="layer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="9" cy="9" r="1.5"/><circle cx="15" cy="15" r="1.5"/><path d="M10.5 9h3.5v3.5"/></svg>
+          <strong>03 · Motor / Kernel</strong><span>namespaces · cgroups · syscalls</span>
+        </div>
+        <div class="layer hw">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>
+          <strong>04 · Hardware</strong><span>CPU · GPU / VRAM · NVMe SSD</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. MAPA VRAM / RAM -->
+    <div class="scene" id="scene-vram">
+      <div class="tsh-pillar-bar"><span class="tsh-pillar-badge amber">03 · Costo real</span><span class="tsh-version-pill">GPU ejemplo · 8.0 GB VRAM</span></div>
+      <div class="demo-title">Dónde se va realmente tu memoria (8 GB VRAM)</div>
+      <div class="demo-sub">Bloques proporcionales animados: ideal para IA local, contenedores o bases de datos.</div>
+      <div class="mem-bar" id="memBar">
+        <div class="mem-seg" data-w="58" style="background:#8BE02C;color:#0B0F0A;">4.6 GB<small>Pesos Q4</small></div>
+        <div class="mem-seg" data-w="20" style="background:#F5B841;color:#0B0F0A;">1.6 GB<small>Contexto KV</small></div>
+        <div class="mem-seg" data-w="12" style="background:#E85D4A;color:#F2F5F3;">1.0<small>OS/CUDA</small></div>
+        <div class="mem-seg" data-w="10" style="background:#2A343B;color:#9AA6A0;">0.8<small>Libre</small></div>
+      </div>
+      <div class="mem-legend">
+        <span><i style="background:#8BE02C"></i>Modelo cuantizado Q4 (58%)</span>
+        <span><i style="background:#F5B841"></i>Caché de contexto (20%)</span>
+        <span><i style="background:#E85D4A"></i>Overhead runtime/display (12%)</span>
+        <span><i style="background:#2A343B"></i>Margen libre (10%)</span>
+      </div>
+    </div>
+
+    <!-- 3. SECUENCIA / PROTOCOLO -->
+    <div class="scene" id="scene-seq">
+      <div class="tsh-pillar-bar"><span class="tsh-pillar-badge">02 · Cómo funciona</span><span class="tsh-version-pill">diagrama de secuencia SVG</span></div>
+      <div class="demo-title">Protocolo paso a paso (Cliente ↔ Servidor)</div>
+      <svg viewBox="0 0 880 300" style="width:100%;max-width:880px;margin:10px auto 0;display:block;" id="seqSvg">
+        <!-- Lifelines -->
+        <rect x="90" y="18" width="160" height="44" rx="8" fill="#141A1F" stroke="#F2F5F3" stroke-width="2"/>
+        <text x="170" y="46" text-anchor="middle" fill="#F2F5F3" font-size="16" font-weight="700">Cliente</text>
+        <rect x="630" y="18" width="160" height="44" rx="8" fill="#141A1F" stroke="#8BE02C" stroke-width="2"/>
+        <text x="710" y="46" text-anchor="middle" fill="#8BE02C" font-size="16" font-weight="700">Servidor</text>
+        <line x1="170" y1="62" x2="170" y2="280" stroke="rgba(255,255,255,0.18)" stroke-width="2" stroke-dasharray="6 6"/>
+        <line x1="710" y1="62" x2="710" y2="280" stroke="rgba(139,224,44,0.28)" stroke-width="2" stroke-dasharray="6 6"/>
+        <!-- Messages -->
+        <g id="sq0">
+          <line x1="170" y1="110" x2="704" y2="110" stroke="#8BE02C" stroke-width="3"/>
+          <polygon points="710,110 698,103 698,117" fill="#8BE02C"/>
+          <text x="440" y="99" text-anchor="middle" fill="#8BE02C" font-family="monospace" font-size="14" font-weight="700">1. SYN (inicia conexión)</text>
+        </g>
+        <g id="sq1">
+          <line x1="710" y1="170" x2="176" y2="170" stroke="#F5B841" stroke-width="3"/>
+          <polygon points="170,170 182,163 182,177" fill="#F5B841"/>
+          <text x="440" y="159" text-anchor="middle" fill="#F5B841" font-family="monospace" font-size="14" font-weight="700">2. SYN-ACK (acepta)</text>
+        </g>
+        <g id="sq2">
+          <line x1="170" y1="230" x2="704" y2="230" stroke="#F2F5F3" stroke-width="3"/>
+          <polygon points="710,230 698,223 698,237" fill="#F2F5F3"/>
+          <text x="440" y="219" text-anchor="middle" fill="#F2F5F3" font-family="monospace" font-size="14" font-weight="700">3. ACK (canal listo)</text>
+        </g>
+      </svg>
+    </div>
+
+    <!-- 4. DIFF -->
+    <div class="scene" id="scene-diff">
+      <div class="tsh-pillar-bar" style="margin-bottom:14px;"><span class="tsh-pillar-badge">02 · Cómo funciona</span><span class="tsh-version-pill">diff v1 → v2</span></div>
+      <div class="demo-title" style="margin-bottom:14px;">Qué cambió exactamente (sin adivinar)</div>
+      <div class="tsh-code-panel" id="diffPanel">
+        <div class="tsh-code-head"><div class="tsh-dots"><i></i><i></i><i></i></div><span>config.yaml · cambio real de versión</span></div>
+        <div class="tsh-code-body">
+          <div class="diff-line diff-ctx">  engine: runtime-x</div>
+          <div class="diff-line diff-del">- timeout_s: 30          # cortaba trabajos largos</div>
+          <div class="diff-line diff-add">+ timeout_s: 120         # soporta carga real en GPU local</div>
+          <div class="diff-line diff-del">- telemetry: enabled     # enviaba uso por defecto</div>
+          <div class="diff-line diff-add">+ telemetry: disabled    # modo local / privado</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. COMPARE -->
+    <div class="scene" id="scene-compare">
+      <div class="tsh-pillar-bar" style="margin-bottom:14px;"><span class="tsh-pillar-badge neutral">04 · Uso e impacto</span><span class="tsh-version-pill">comparativa directa</span></div>
+      <div class="demo-title" style="margin-bottom:16px;">Local vs Cloud: ¿cuándo te conviene cada uno?</div>
+      <div class="cmp-grid" id="cmpGrid">
+        <div class="cmp-card win">
+          <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8BE02C" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/></svg>Local</h3>
+          <ul>
+            <li><span class="ok">✓</span><b>Privacidad:</b> tus datos no salen del equipo.</li>
+            <li><span class="ok">✓</span><b>Costo fijo:</b> cero factura por token o consulta.</li>
+            <li><span class="warn">!</span><b>Límite:</b> requiere RAM/VRAM y mantenimiento.</li>
+          </ul>
+        </div>
+        <div class="cmp-card">
+          <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F5B841" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>Cloud</h3>
+          <ul>
+            <li><span class="ok">✓</span><b>Cero hardware:</b> escala al instante desde el navegador.</li>
+            <li><span class="warn">!</span><b>Costo variable:</b> sube con el volumen de uso.</li>
+            <li><span class="no">×</span><b>Lock-in:</b> dependes de precios y términos externos.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. CURVA SVG -->
+    <div class="scene" id="scene-curve">
+      <div class="tsh-pillar-bar"><span class="tsh-pillar-badge amber">03 · Costo real</span><span class="tsh-version-pill">curva de tendencia SVG</span></div>
+      <div class="demo-title">Costo acumulado en el tiempo (ejemplo)</div>
+      <svg viewBox="0 0 880 280" style="width:100%;max-width:880px;margin:14px auto 0;display:block;" id="curveSvg">
+        <!-- Axes -->
+        <line x1="70" y1="230" x2="820" y2="230" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+        <line x1="70" y1="30" x2="70" y2="230" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+        <text x="820" y="256" text-anchor="end" fill="#9AA6A0" font-family="monospace" font-size="12">Meses de uso →</text>
+        <text x="58" y="38" text-anchor="end" fill="#9AA6A0" font-family="monospace" font-size="12">$</text>
+        <!-- Cloud rising curve -->
+        <path id="cvCloud" d="M 70 220 C 260 198, 490 128, 810 46" fill="none" stroke="#E85D4A" stroke-width="4.5" stroke-linecap="round"/>
+        <!-- Local flat-ish curve -->
+        <path id="cvLocal" d="M 70 155 C 260 148, 520 142, 810 134" fill="none" stroke="#8BE02C" stroke-width="4.5" stroke-linecap="round"/>
+        <!-- Break-even marker -->
+        <g id="cvMark" opacity="0">
+          <circle cx="480" cy="144" r="8" fill="#F5B841" stroke="#0D1114" stroke-width="3"/>
+          <line x1="480" y1="144" x2="480" y2="230" stroke="#F5B841" stroke-width="1.5" stroke-dasharray="5 5"/>
+          <text x="480" y="126" text-anchor="middle" fill="#F5B841" font-family="monospace" font-size="13" font-weight="700">Punto de equilibrio</text>
+        </g>
+        <text x="810" y="38" text-anchor="end" fill="#E85D4A" font-family="monospace" font-size="12" font-weight="700">Cloud (por uso)</text>
+        <text x="810" y="124" text-anchor="end" fill="#8BE02C" font-family="monospace" font-size="12" font-weight="700">Local (inversión inicial)</text>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<div class="dock">
+  <button class="primary" id="playBtn">⏸ Pausa</button>
+  <button id="replayBtn">↺</button>
+  <input type="range" id="scrubber" min="0" max="1" step="0.001" value="0">
+  <span class="time" id="timeLabel">0.00 / 2.60s</span>
+</div>
+
+<script src="svg-kits.js"></script>
+<script>
+  const { clamp, seg, easeOut } = window.TSHVisuals;
+  const DUR = 2.6;
+  let active = 'stack', progress = 0, playing = true, lastTs = null;
+  const tabs = document.querySelectorAll('.tab');
+  const scenes = document.querySelectorAll('.scene');
+  const scrubber = document.getElementById('scrubber');
+  const timeLabel = document.getElementById('timeLabel');
+  const playBtn = document.getElementById('playBtn');
+  const replayBtn = document.getElementById('replayBtn');
+
+  function render(p) {
+    p = clamp(p);
+    if (active === 'stack') {
+      document.querySelectorAll('#stackList .layer').forEach((el, i) => {
+        const t = easeOut(seg(p, i * 0.16, i * 0.16 + 0.34));
+        el.style.opacity = t.toFixed(3);
+        el.style.transform = `translateX(${((1 - t) * -28).toFixed(1)}px)`;
+      });
+    } else if (active === 'vram') {
+      document.querySelectorAll('#memBar .mem-seg').forEach((el, i) => {
+        const w = parseFloat(el.dataset.w);
+        const t = easeOut(seg(p, i * 0.12, i * 0.12 + 0.44));
+        el.style.width = `${(w * t).toFixed(2)}%`;
+        el.style.opacity = t > 0.05 ? '1' : '0';
+      });
+    } else if (active === 'seq') {
+      [0, 1, 2].forEach(i => {
+        const el = document.getElementById('sq' + i);
+        const t = easeOut(seg(p, i * 0.28, i * 0.28 + 0.32));
+        el.style.opacity = t.toFixed(3);
+        el.setAttribute('transform', `translate(0, ${((1 - t) * 8).toFixed(1)})`);
+      });
+    } else if (active === 'diff') {
+      document.querySelectorAll('#diffPanel .diff-line').forEach((ln, i) => {
+        const t = easeOut(seg(p, i * 0.14, i * 0.14 + 0.26));
+        ln.style.opacity = t.toFixed(3);
+        ln.style.transform = `translateX(${((1 - t) * -12).toFixed(1)}px)`;
+      });
+    } else if (active === 'compare') {
+      document.querySelectorAll('#cmpGrid .cmp-card').forEach((c, i) => {
+        const t = easeOut(seg(p, i * 0.22, i * 0.22 + 0.42));
+        c.style.opacity = t.toFixed(3);
+        c.style.transform = `translateY(${((1 - t) * 16).toFixed(1)}px)`;
+      });
+    } else if (active === 'curve') {
+      const len = 820;
+      const t = easeOut(seg(p, 0.05, 0.72));
+      ['cvCloud', 'cvLocal'].forEach(id => {
+        const path = document.getElementById(id);
+        path.setAttribute('stroke-dasharray', len);
+        path.setAttribute('stroke-dashoffset', (len * (1 - t)).toFixed(1));
+      });
+      document.getElementById('cvMark').style.opacity = easeOut(seg(p, 0.65, 0.88)).toFixed(3);
+    }
+    scrubber.value = p.toFixed(3);
+    timeLabel.textContent = `${(p * DUR).toFixed(2)} / ${DUR.toFixed(2)}s`;
+  }
+
+  function tick(ts) {
+    if (lastTs === null) lastTs = ts;
+    const dt = (ts - lastTs) / 1000;
+    lastTs = ts;
+    if (playing) {
+      progress += dt / DUR;
+      if (progress >= 1) { progress = 1; playing = false; playBtn.textContent = '▶ Play'; }
+      render(progress);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  tabs.forEach(tab => tab.addEventListener('click', () => {
+    active = tab.dataset.scene;
+    tabs.forEach(t => t.classList.toggle('active', t === tab));
+    scenes.forEach(s => s.classList.toggle('active', s.id === 'scene-' + active));
+    progress = 0; playing = true; playBtn.textContent = '⏸ Pausa'; render(0);
+  }));
+  playBtn.addEventListener('click', () => {
+    if (progress >= 1) progress = 0;
+    playing = !playing; playBtn.textContent = playing ? '⏸ Pausa' : '▶ Play';
+  });
+  replayBtn.addEventListener('click', () => { progress = 0; playing = true; playBtn.textContent = '⏸ Pausa'; render(0); });
+  scrubber.addEventListener('input', () => { playing = false; playBtn.textContent = '▶ Play'; progress = parseFloat(scrubber.value); render(progress); });
+  render(0);
+  requestAnimationFrame(tick);
+</script>
+</body>
+</html>

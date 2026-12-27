@@ -1,0 +1,24 @@
+# tech-pulse-clean — Tecnologia Sin Humo approved default bed (A, operator 2026-12-27).
+# Tightest measured loudness range (LRA 3.1) for crisp voiceover clarity over infographics.
+# RULES only: model prompts and exact captions live outside `catalogs/`.
+status: approved
+character: clean modern software engineering electronic underscore with steady minimalist groove
+anchor: focused analytical workbench energy inspired by calm downtempo, leaving wide midrange for spoken narration
+instrumentation:
+  - soft muted minimalist kick drum
+  - crisp subtle closed hi-hat
+  - warm plucked analog synth ostinato
+  - airy dark-mode synthesizer chords
+  - light digital arpeggio
+bpm_band: [108, 120]
+key_family: minor
+dynamics: ultra-even constant floor under voiceover, always kept low (bed_db -6, music_gain_db -10.46)
+forbidden:
+  - vocals
+  - lyrics
+  - heavy drops
+  - harsh treble
+  - acoustic folk
+  - orchestral brass
+  - choir
+  - horror drone

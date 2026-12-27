@@ -1,0 +1,38 @@
+[
+  {
+    "take": 0,
+    "wav": "candidates-v2/take-0.wav",
+    "dur_s": 24.4,
+    "sec": 22.5
+  },
+  {
+    "take": 1,
+    "wav": "candidates-v2/take-1.wav",
+    "dur_s": 23.28,
+    "sec": 20.9
+  },
+  {
+    "take": 2,
+    "wav": "candidates-v2/take-2.wav",
+    "dur_s": 25.6,
+    "sec": 22.9
+  },
+  {
+    "take": 3,
+    "wav": "candidates-v2/take-3.wav",
+    "dur_s": 30.64,
+    "sec": 27.1
+  },
+  {
+    "take": 4,
+    "wav": "candidates-v2/take-4.wav",
+    "dur_s": 23.12,
+    "sec": 19.8
+  },
+  {
+    "take": 5,
+    "wav": "candidates-v2/take-5.wav",
+    "dur_s": 23.92,
+    "sec": 21.3
+  }
+]

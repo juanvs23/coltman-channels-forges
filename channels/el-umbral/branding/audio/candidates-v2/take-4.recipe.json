@@ -1,0 +1,7 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "instruct": "Hombre maduro de 60 años hablando muy cerca de un micrófono dinámico de radio clásica. Voz masculina grave, profunda y muy oscura, barítono bajo con fuerte resonancia en el pecho y textura aterciopelada opaca. Timbre oscuro y cálido sin ningún brillo en agudos, cero sibilancia, cero sonido metálico, cero nasalidad. Narrador clásico de relatos de misterio nocturno: ritmo pausado, solemne, enigmático y contenido, con autoridad serena y pausas profundas. Español neutro latinoamericano.",
+  "preview_text": "Esta noche la puerta no lleva a la historia de siempre. Cuando el llano se queda en silencio y el viento deja de mover los árboles, dicen que un silbido largo cruza la oscuridad. Parece lejano... pero quienes saben escucharlo entienden la regla demasiado tarde: si suena cerca, no hay peligro. Si suena lejos... ya está detrás de ti.",
+  "language": "Spanish",
+  "seed": null
+}

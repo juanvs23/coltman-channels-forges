@@ -1,0 +1,23 @@
+{
+  "channel": "el-umbral",
+  "date": "2026-12-27",
+  "status": "completed",
+  "selected": {
+    "take": "v2/take-2-radio-dark",
+    "wav": "selected/take-2-radio-dark.wav",
+    "raw_wav": "selected/take-2.wav",
+    "eq_chain": "lowshelf=f=180:g=2.5,highshelf=f=2400:g=-6.0,lowpass=f=7200",
+    "f0_med_hz": 106.2,
+    "f0_p10_hz": 87.4,
+    "metal_db": -19.6,
+    "sibilance_db": -24.3,
+    "cent_hz": 1409,
+    "note": "Approved by operator ear in context over dark ambient bed (demo-terror-dark.wav)."
+  },
+  "reference_profile_learned": {
+    "clean_refs": ["NIU (Huevo)", "Casa Poseida Maracaibo", "Demonios Invierno (Krampus)"],
+    "metal_db_range": [-25.1, -19.2],
+    "cent_hz_range": [1017, 1861],
+    "f0_p10_range_hz": [82.9, 105.4]
+  }
+}

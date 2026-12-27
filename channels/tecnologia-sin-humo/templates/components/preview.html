@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecnología Sin Humo — Kit Infográfico («Banco Técnico»)</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--tsh-bg-deep);
+    color: var(--tsh-ink);
+    font-family: var(--tsh-font-body);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 20px 110px;
+  }
+  .top {
+    width: 100%; max-width: 1120px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 10px; margin-bottom: 12px;
+  }
+  .top h1 { font-size: 17px; letter-spacing: -0.02em; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tab {
+    background: var(--tsh-surface); color: var(--tsh-ink-soft);
+    border: 1px solid var(--tsh-border-strong); border-radius: var(--tsh-r-sm);
+    padding: 5px 10px; font-size: 11.5px; font-weight: 600; cursor: pointer;
+  }
+  .tab:hover { color: var(--tsh-ink); border-color: var(--tsh-lime); }
+  .tab.active { background: var(--tsh-lime); color: #0B0F0A; border-color: var(--tsh-lime); }
+
+  .stage-wrap { width: 100%; max-width: 1120px; }
+  .scene { position: absolute; inset: 0; display: none; padding: 44px 56px; }
+  .scene.active { display: flex; flex-direction: column; justify-content: center; }
+
+  .center-lock { align-items: center; justify-content: center; gap: 16px; }
+  .logo-box { width: clamp(180px, 23vw, 250px); height: clamp(180px, 23vw, 250px); }
+  .logo-box svg { width: 100%; height: 100%; display: block; overflow: visible; }
+  .scanline {
+    position: absolute; left: 0; right: 0; top: 50%; height: 2.5px;
+    background: var(--tsh-lime); box-shadow: 0 0 18px var(--tsh-lime); opacity: 0; pointer-events: none;
+  }
+  .crt-dot {
+    position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px;
+    border-radius: 50%; background: #F2F5F3; box-shadow: 0 0 24px #8BE02C; opacity: 0; pointer-events: none;
+  }
+  .wordmark { text-align: center; }
+  .wm-eyebrow { font-family: var(--tsh-font-mono); font-size: 12px; letter-spacing: 0.2em; color: var(--tsh-lime); margin-bottom: 4px; }
+  .wm-title { font-size: clamp(24px, 3.2vw, 42px); font-weight: 800; letter-spacing: -0.025em; }
+  .wm-title span { color: var(--tsh-lime); }
+
+  .demo-title { font-size: 30px; font-weight: 800; letter-spacing: -0.02em; margin: 12px 0 8px; }
+  .demo-sub { color: var(--tsh-ink-soft); font-size: 16px; max-width: 760px; }
+  .stamp-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+  .svg-box { width: 100%; max-width: 920px; margin: 16px auto 0; }
+  .svg-box svg { width: 100%; height: auto; display: block; }
+  .lt-slot { position: absolute; left: 52px; bottom: 112px; }
+  .cap-slot { position: absolute; left: 0; right: 0; bottom: 38px; display: flex; justify-content: center; }
+
+  .dock {
+    position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); z-index: 100;
+    background: rgba(20, 26, 31, 0.94); backdrop-filter: blur(12px);
+    border: 1px solid var(--tsh-border-strong); border-radius: 999px;
+    padding: 8px 14px; display: flex; align-items: center; gap: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.55); width: min(740px, calc(100vw - 24px));
+  }
+  .dock button {
+    background: var(--tsh-surface-alt); color: var(--tsh-ink);
+    border: 1px solid var(--tsh-border-strong); border-radius: 999px;
+    padding: 6px 12px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .dock button.primary { background: var(--tsh-lime); color: #0B0F0A; border-color: var(--tsh-lime); }
+  .dock input[type="range"] { flex: 1; accent-color: var(--tsh-lime); cursor: pointer; }
+  .dock .time { font-family: var(--tsh-font-mono); font-size: 11px; color: var(--tsh-ink-soft); min-width: 82px; text-align: right; }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <h1>Tecnología Sin Humo — Kit Infográfico («Banco Técnico»)</h1>
+  <div class="tabs">
+    <button class="tab active" data-scene="intro">Intro CRT</button>
+    <button class="tab" data-scene="outro">Cierre (reverso)</button>
+    <button class="tab" data-scene="ink">Trazo &amp; Tachadura</button>
+    <button class="tab" data-scene="timeline">Timeline</button>
+    <button class="tab" data-scene="donut">Porcentajes %</button>
+    <button class="tab" data-scene="bench">Benchmarks</button>
+    <button class="tab" data-scene="flow">Flujo SVG</button>
+    <button class="tab" data-scene="code">Código / Spec</button>
+    <button class="tab" data-scene="cost">Costo</button>
+    <button class="tab" data-scene="lower">Lower-third</button>
+  </div>
+</div>
+
+<div class="stage-wrap">
+  <div class="tsh-stage">
+    <div class="tsh-grid-bg" id="gridBg"></div>
+
+    <!-- INTRO -->
+    <div class="scene center-lock active" id="scene-intro">
+      <div class="scanline" id="inScan"></div>
+      <div class="logo-box">
+        <svg viewBox="-20 -20 296 296">
+          <circle id="inTrack" cx="128" cy="128" r="128" fill="none" stroke="rgba(139,224,44,0.14)" stroke-width="6"/>
+          <circle id="inFill" cx="128" cy="128" r="128" fill="none" stroke="#8BE02C" stroke-width="6" stroke-linecap="round"
+                  stroke-dasharray="804.25" stroke-dashoffset="804.25" transform="rotate(-90 128 128)"/>
+          <g id="inTop" fill="#8BE02C"><rect x="92" y="34" width="22" height="22" rx="5"/><rect x="142" y="34" width="22" height="22" rx="5"/></g>
+          <g id="inRight" fill="#8BE02C"><rect x="200" y="92" width="22" height="22" rx="5"/><rect x="200" y="142" width="22" height="22" rx="5"/></g>
+          <g id="inBottom" fill="#8BE02C"><rect x="92" y="200" width="22" height="22" rx="5"/><rect x="142" y="200" width="22" height="22" rx="5"/></g>
+          <g id="inLeft" fill="#8BE02C"><rect x="34" y="92" width="22" height="22" rx="5"/><rect x="34" y="142" width="22" height="22" rx="5"/></g>
+          <g id="inCore">
+            <rect x="58" y="58" width="140" height="140" rx="28" fill="#F2F5F3" stroke="#000000" stroke-width="2.5"/>
+            <circle cx="90" cy="86" r="6.5" fill="#0D1114"/><circle cx="111" cy="86" r="6.5" fill="#5A6660"/>
+            <rect x="132" y="164" width="42" height="13" rx="5" fill="#0D1114"/>
+          </g>
+          <g id="inCheck">
+            <path d="M88 128 L118 158 L206 66" fill="none" stroke="#0D1114" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M88 128 L118 158 L206 66" fill="none" stroke="#8BE02C" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </svg>
+      </div>
+      <div class="wordmark" id="inWm">
+        <div class="wm-eyebrow">// DOC · VERSIÓN · SIN HYPE</div>
+        <div class="wm-title">TECNOLOGÍA <span>SIN HUMO</span></div>
+      </div>
+    </div>
+
+    <!-- OUTRO (piece-by-piece reverse of intro -> CRT power-off) -->
+    <div class="scene center-lock" id="scene-outro">
+      <div class="scanline" id="outScan"></div>
+      <div class="crt-dot" id="outDot"></div>
+      <div class="logo-box">
+        <svg viewBox="-20 -20 296 296">
+          <circle id="outTrack" cx="128" cy="128" r="128" fill="none" stroke="rgba(139,224,44,0.14)" stroke-width="6"/>
+          <circle id="outFill" cx="128" cy="128" r="128" fill="none" stroke="#8BE02C" stroke-width="6" stroke-linecap="round"
+                  stroke-dasharray="804.25" stroke-dashoffset="0" transform="rotate(-90 128 128)"/>
+          <g id="outTop" fill="#8BE02C"><rect x="92" y="34" width="22" height="22" rx="5"/><rect x="142" y="34" width="22" height="22" rx="5"/></g>
+          <g id="outRight" fill="#8BE02C"><rect x="200" y="92" width="22" height="22" rx="5"/><rect x="200" y="142" width="22" height="22" rx="5"/></g>
+          <g id="outBottom" fill="#8BE02C"><rect x="92" y="200" width="22" height="22" rx="5"/><rect x="142" y="200" width="22" height="22" rx="5"/></g>
+          <g id="outLeft" fill="#8BE02C"><rect x="34" y="92" width="22" height="22" rx="5"/><rect x="34" y="142" width="22" height="22" rx="5"/></g>
+          <g id="outCore">
+            <rect x="58" y="58" width="140" height="140" rx="28" fill="#F2F5F3" stroke="#000000" stroke-width="2.5"/>
+            <circle cx="90" cy="86" r="6.5" fill="#0D1114"/><circle cx="111" cy="86" r="6.5" fill="#5A6660"/>
+            <rect x="132" y="164" width="42" height="13" rx="5" fill="#0D1114"/>
+          </g>
+          <g id="outCheck">
+            <path d="M88 128 L118 158 L206 66" fill="none" stroke="#0D1114" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M88 128 L118 158 L206 66" fill="none" stroke="#8BE02C" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </svg>
+      </div>
+      <div class="wordmark" id="outWm">
+        <div class="wm-eyebrow">// PRÓXIMA HERRAMIENTA · MAR Y JUE</div>
+        <div class="wm-title">TECNOLOGÍA <span>SIN HUMO</span></div>
+      </div>
+    </div>
+
+    <!-- INK DRAW + STRIKETHROUGH -->
+    <div class="scene" id="scene-ink">
+      <div class="tsh-pillar-bar" style="margin-bottom:18px;">
+        <span class="tsh-pillar-badge">01 · Qué es</span>
+        <span class="tsh-stamp humo" style="padding:4px 10px;font-size:11px;">× Humo tachado</span>
+      </div>
+      <div class="demo-title">Conectores tipo tinta + tachadura de mitos</div>
+      <div class="tsh-ink-board" style="margin-top:20px;">
+        <div class="tsh-concept myth">
+          <div class="lbl">Afirmación de marketing</div>
+          <div class="txt">"Reemplaza al programador"<span class="tsh-strike" id="strikeBar"></span></div>
+        </div>
+        <svg viewBox="0 0 120 80" id="inkSvg" style="width:100%;height:auto;">
+          <path id="inkPath" d="M8 42 C 36 16, 76 62, 108 38" fill="none" stroke="#8BE02C" stroke-width="4" stroke-linecap="round"/>
+          <path id="inkHead" d="M96 32 L110 38 L100 50" fill="none" stroke="#8BE02C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+        </svg>
+        <div class="tsh-concept fact" id="factBox">
+          <div class="lbl">Lo que dice la doc / prueba</div>
+          <div class="txt">Acelera tareas repetitivas bajo revisión</div>
+        </div>
+      </div>
+      <div class="stamp-row">
+        <span class="tsh-logo-badge"><strong>[Logo proyecto]</strong> · solo logos oficiales (GitHub, Qwen, Docker…), cero fotos de personas</span>
+      </div>
+    </div>
+
+    <!-- TIMELINE -->
+    <div class="scene" id="scene-timeline">
+      <div class="tsh-pillar-bar">
+        <span class="tsh-pillar-badge">01 · Qué es</span>
+        <span class="tsh-version-pill">evolución por versión</span>
+      </div>
+      <div class="demo-title">Timeline de versiones y cambios clave</div>
+      <div class="svg-box" style="margin-top:34px;">
+        <svg viewBox="0 0 900 220" id="tlSvg">
+          <line x1="70" y1="110" x2="830" y2="110" stroke="rgba(255,255,255,0.12)" stroke-width="4"/>
+          <line id="tlLine" x1="70" y1="110" x2="830" y2="110" stroke="#8BE02C" stroke-width="4" stroke-linecap="round"/>
+          <g id="tlNode0">
+            <circle cx="110" cy="110" r="11" fill="#0D1114" stroke="#8BE02C" stroke-width="4"/>
+            <text x="110" y="76" text-anchor="middle" fill="#8BE02C" font-family="monospace" font-size="14" font-weight="700">v1.0</text>
+            <text x="110" y="150" text-anchor="middle" fill="#F2F5F3" font-size="15" font-weight="700">Origen</text>
+            <text x="110" y="170" text-anchor="middle" fill="#9AA6A0" font-size="12">Lanzamiento base</text>
+          </g>
+          <g id="tlNode1">
+            <circle cx="340" cy="110" r="11" fill="#0D1114" stroke="#8BE02C" stroke-width="4"/>
+            <text x="340" y="76" text-anchor="middle" fill="#8BE02C" font-family="monospace" font-size="14" font-weight="700">v2.0</text>
+            <text x="340" y="150" text-anchor="middle" fill="#F2F5F3" font-size="15" font-weight="700">Salto clave</text>
+            <text x="340" y="170" text-anchor="middle" fill="#9AA6A0" font-size="12">Nueva arquitectura</text>
+          </g>
+          <g id="tlNode2">
+            <circle cx="570" cy="110" r="11" fill="#0D1114" stroke="#F5B841" stroke-width="4"/>
+            <text x="570" y="76" text-anchor="middle" fill="#F5B841" font-family="monospace" font-size="14" font-weight="700">v2.4</text>
+            <text x="570" y="150" text-anchor="middle" fill="#F2F5F3" font-size="15" font-weight="700">Cambio licencia</text>
+            <text x="570" y="170" text-anchor="middle" fill="#9AA6A0" font-size="12">Impacto en costos</text>
+          </g>
+          <g id="tlNode3">
+            <circle cx="800" cy="110" r="12" fill="#8BE02C" stroke="#0D1114" stroke-width="3"/>
+            <text x="800" y="76" text-anchor="middle" fill="#8BE02C" font-family="monospace" font-size="14" font-weight="700">HOY</text>
+            <text x="800" y="150" text-anchor="middle" fill="#F2F5F3" font-size="15" font-weight="700">Versión actual</text>
+            <text x="800" y="170" text-anchor="middle" fill="#9AA6A0" font-size="12">Base del episodio</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- DONUT PERCENTAGES -->
+    <div class="scene" id="scene-donut">
+      <div class="tsh-pillar-bar">
+        <span class="tsh-pillar-badge">02 · Cómo funciona</span>
+        <span class="tsh-version-pill">porcentajes SVG deterministas</span>
+      </div>
+      <div class="demo-title">Desglose rápido en cifras</div>
+      <div class="tsh-donut-grid" id="donutGrid">
+        <div class="tsh-donut-card" data-pct="78">
+          <svg viewBox="0 0 132 132" width="132" height="132">
+            <circle cx="66" cy="66" r="52" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="11"/>
+            <circle class="donut-arc" cx="66" cy="66" r="52" fill="none" stroke="#8BE02C" stroke-width="11" stroke-linecap="round" transform="rotate(-90 66 66)"/>
+            <text class="donut-num" x="66" y="74" text-anchor="middle" fill="#F2F5F3" font-family="monospace" font-size="26" font-weight="800">0%</text>
+          </svg>
+          <div class="tsh-donut-label">Precisión en tarea real</div>
+        </div>
+        <div class="tsh-donut-card" data-pct="42">
+          <svg viewBox="0 0 132 132" width="132" height="132">
+            <circle cx="66" cy="66" r="52" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="11"/>
+            <circle class="donut-arc" cx="66" cy="66" r="52" fill="none" stroke="#F5B841" stroke-width="11" stroke-linecap="round" transform="rotate(-90 66 66)"/>
+            <text class="donut-num" x="66" y="74" text-anchor="middle" fill="#F2F5F3" font-family="monospace" font-size="26" font-weight="800">0%</text>
+          </svg>
+          <div class="tsh-donut-label">Ahorro real vs prometido</div>
+        </div>
+        <div class="tsh-donut-card" data-pct="91">
+          <svg viewBox="0 0 132 132" width="132" height="132">
+            <circle cx="66" cy="66" r="52" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="11"/>
+            <circle class="donut-arc" cx="66" cy="66" r="52" fill="none" stroke="#8BE02C" stroke-width="11" stroke-linecap="round" transform="rotate(-90 66 66)"/>
+            <text class="donut-num" x="66" y="74" text-anchor="middle" fill="#F2F5F3" font-family="monospace" font-size="26" font-weight="800">0%</text>
+          </svg>
+          <div class="tsh-donut-label">Cobertura en doc oficial</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BENCHMARKS -->
+    <div class="scene" id="scene-bench">
+      <div class="tsh-pillar-bar" style="margin-bottom:16px;">
+        <span class="tsh-pillar-badge">02 · Cómo funciona</span>
+        <span class="tsh-version-pill">benchmark público · SWE-bench / MMLU / Throughput</span>
+      </div>
+      <div class="tsh-bench-card" id="benchCard">
+        <div class="tsh-bench-head">
+          <span><strong>BENCHMARK REFERENCIA</strong> (ejemplo de layout)</span>
+          <span>mayor = mejor · fuente en pie</span>
+        </div>
+        <div class="tsh-bench-row" data-pct="84">
+          <span class="tsh-bench-name">Herramienta A</span>
+          <div class="tsh-bench-track"><div class="tsh-bench-fill winner"></div></div>
+          <span class="tsh-bench-val">84.0</span>
+        </div>
+        <div class="tsh-bench-row" data-pct="72">
+          <span class="tsh-bench-name">Herramienta B</span>
+          <div class="tsh-bench-track"><div class="tsh-bench-fill"></div></div>
+          <span class="tsh-bench-val">72.1</span>
+        </div>
+        <div class="tsh-bench-row" data-pct="61">
+          <span class="tsh-bench-name">Herramienta C</span>
+          <div class="tsh-bench-track"><div class="tsh-bench-fill"></div></div>
+          <span class="tsh-bench-val">61.4</span>
+        </div>
+        <div class="tsh-bench-row" data-pct="49">
+          <span class="tsh-bench-name">Baseline</span>
+          <div class="tsh-bench-track"><div class="tsh-bench-fill"></div></div>
+          <span class="tsh-bench-val">49.0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FLOW DIAGRAM SVG -->
+    <div class="scene" id="scene-flow">
+      <div class="tsh-pillar-bar">
+        <span class="tsh-pillar-badge">02 · Cómo funciona</span>
+        <span class="tsh-version-pill">diagrama determinista SVG</span>
+      </div>
+      <div class="demo-title">Flujo interno paso a paso</div>
+      <div class="svg-box">
+        <svg viewBox="0 0 900 220" id="flowSvg">
+          <line id="fe1" x1="250" y1="110" x2="360" y2="110" stroke="#8BE02C" stroke-width="4"/>
+          <line id="fe2" x1="540" y1="110" x2="650" y2="110" stroke="#8BE02C" stroke-width="4"/>
+          <circle id="fPulse" cx="160" cy="110" r="8" fill="#8BE02C" opacity="0"/>
+          <g id="fn1">
+            <rect x="60" y="60" width="190" height="100" rx="12" fill="#141A1F" stroke="#F2F5F3" stroke-width="2"/>
+            <text x="155" y="102" text-anchor="middle" fill="#8BE02C" font-family="monospace" font-size="14" font-weight="700">01 INPUT</text>
+            <text x="155" y="128" text-anchor="middle" fill="#F2F5F3" font-size="18" font-weight="700">Comando / CLI</text>
+          </g>
+          <g id="fn2">
+            <rect x="360" y="60" width="180" height="100" rx="12" fill="#141A1F" stroke="#8BE02C" stroke-width="2.5"/>
+            <text x="450" y="102" text-anchor="middle" fill="#8BE02C" font-family="monospace" font-size="14" font-weight="700">02 MOTOR</text>
+            <text x="450" y="128" text-anchor="middle" fill="#F2F5F3" font-size="18" font-weight="700">Hash / Índice</text>
+          </g>
+          <g id="fn3">
+            <rect x="650" y="60" width="190" height="100" rx="12" fill="#141A1F" stroke="#F5B841" stroke-width="2"/>
+            <text x="745" y="102" text-anchor="middle" fill="#F5B841" font-family="monospace" font-size="14" font-weight="700">03 SALIDA</text>
+            <text x="745" y="128" text-anchor="middle" fill="#F2F5F3" font-size="18" font-weight="700">Estado / Disco</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- CODE PANEL -->
+    <div class="scene" id="scene-code">
+      <div class="tsh-pillar-bar" style="margin-bottom:18px;">
+        <span class="tsh-pillar-badge">02 · Cómo funciona</span>
+        <span class="tsh-version-pill">spec / terminal real</span>
+      </div>
+      <div class="tsh-code-panel">
+        <div class="tsh-code-head"><div class="tsh-dots"><i></i><i></i><i></i></div><span>terminal · doc oficial</span></div>
+        <div class="tsh-code-body" id="codeBody">
+          <div class="tsh-code-line"><span class="cmt"># Verificación real, sin opinión</span></div>
+          <div class="tsh-code-line"><span class="key">$ tool</span> --version   <span class="cmt"># versión nombrada en el episodio</span></div>
+          <div class="tsh-code-line"><span class="key">cost:</span> <span class="val">"open source / hardware local"</span></div>
+          <div class="tsh-code-line"><span class="key">limits:</span> <span class="val">"curva media · 8 GB VRAM"</span></div>
+          <div class="tsh-code-line"><span class="key">verdict:</span> <span class="cmt">"útil si resuelves X; innecesaria para Y"</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COST MATRIX -->
+    <div class="scene" id="scene-cost">
+      <div class="tsh-pillar-bar" style="margin-bottom:18px;">
+        <span class="tsh-pillar-badge amber">03 · Costo real</span>
+        <span class="tsh-version-pill">qué te cuesta implementarlo</span>
+      </div>
+      <div class="tsh-cost-card" id="costCard">
+        <div class="tsh-cost-row" data-pct="18"><span class="tsh-cost-label">Licencia / dinero</span><div class="tsh-meter-track"><div class="tsh-meter-fill"></div></div><span class="tsh-cost-val">Bajo / OSS</span></div>
+        <div class="tsh-cost-row" data-pct="62"><span class="tsh-cost-label">Hardware</span><div class="tsh-meter-track"><div class="tsh-meter-fill amber"></div></div><span class="tsh-cost-val">Medio</span></div>
+        <div class="tsh-cost-row" data-pct="48"><span class="tsh-cost-label">Curva aprendizaje</span><div class="tsh-meter-track"><div class="tsh-meter-fill amber"></div></div><span class="tsh-cost-val">Media</span></div>
+        <div class="tsh-cost-row" data-pct="80"><span class="tsh-cost-label">Dependencia / lock-in</span><div class="tsh-meter-track"><div class="tsh-meter-fill red"></div></div><span class="tsh-cost-val">Alta</span></div>
+      </div>
+    </div>
+
+    <!-- LOWER THIRD -->
+    <div class="scene" id="scene-lower">
+      <div class="demo-sub" style="margin-bottom:80px;text-align:center;max-width:100%;">Zona superior libre para infografías o logos de proyecto.</div>
+      <div class="lt-slot" id="ltBox">
+        <div class="tsh-lower-third">
+          <div class="tsh-lt-title">Docker Engine · v27.3</div>
+          <div class="tsh-lt-meta">§ 02 cómo funciona · docs.docker.com</div>
+        </div>
+      </div>
+      <div class="cap-slot" id="capBox">
+        <div class="tsh-caption">No es magia: son <mark>namespaces</mark> y <mark>cgroups</mark> del kernel.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="dock">
+  <button class="primary" id="playBtn">⏸ Pausa</button>
+  <button id="replayBtn">↺</button>
+  <input type="range" id="scrubber" min="0" max="1" step="0.001" value="0">
+  <span class="time" id="timeLabel">0.00 / 3.20s</span>
+</div>
+
+<script src="svg-kits.js"></script>
+<script>
+  const { clamp, seg, easeOut } = window.TSHVisuals;
+  const easeOutBack = t => { const c1 = 1.9, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); };
+  const DURATIONS = { intro: 3.2, outro: 3.0, ink: 2.8, timeline: 3.0, donut: 2.6, bench: 2.6, flow: 3.2, code: 3.2, cost: 2.6, lower: 2.4 };
+  const CIRC = 804.25;
+
+  let active = 'intro', progress = 0, playing = true, lastTs = null;
+  const tabs = document.querySelectorAll('.tab');
+  const scenes = document.querySelectorAll('.scene');
+  const scrubber = document.getElementById('scrubber');
+  const timeLabel = document.getElementById('timeLabel');
+  const playBtn = document.getElementById('playBtn');
+  const replayBtn = document.getElementById('replayBtn');
+  const gridBg = document.getElementById('gridBg');
+
+  function renderIntro(p) {
+    gridBg.style.opacity = easeOut(seg(p, 0.06, 0.24));
+    const pSlit = seg(p, 0.00, 0.10), pOpen = seg(p, 0.07, 0.22);
+    const inScan = document.getElementById('inScan');
+    inScan.style.opacity = p < 0.09 ? Math.sin(pSlit * Math.PI * 0.5) * 0.85 : (1 - easeOut(seg(p, 0.09, 0.20))) * 0.85;
+    inScan.style.transform = `scaleX(${easeOut(pSlit)})`;
+
+    const sx = 0.08 + 0.92 * easeOut(seg(p, 0.00, 0.13));
+    const sy = 0.04 + 0.96 * easeOut(pOpen);
+    const inCore = document.getElementById('inCore');
+    inCore.style.opacity = easeOut(seg(p, 0.00, 0.14));
+    inCore.setAttribute('transform', `translate(128,128) scale(${sx.toFixed(4)},${sy.toFixed(4)}) translate(-128,-128)`);
+
+    [['inTop', 0.22, 0.34, 0, 20], ['inRight', 0.26, 0.38, -20, 0], ['inBottom', 0.30, 0.42, 0, -20], ['inLeft', 0.34, 0.46, 20, 0]]
+      .forEach(([id, a, b, dx, dy]) => {
+        const el = document.getElementById(id);
+        const t = easeOutBack(seg(p, a, b));
+        el.style.opacity = clamp(seg(p, a, a + 0.04));
+        el.setAttribute('transform', `translate(${dx * (1 - clamp(t, 0, 1.15))},${dy * (1 - clamp(t, 0, 1.15))})`);
+      });
+
+    const pCheck = seg(p, 0.46, 0.68);
+    const ch = document.getElementById('inCheck');
+    ch.style.opacity = pCheck > 0 ? 1 : 0;
+    ch.setAttribute('transform', `translate(132,126) scale(${pCheck <= 0 ? 0 : easeOutBack(pCheck)}) translate(-132,-126)`);
+
+    const pRing = easeOut(seg(p, 0.68, 0.92));
+    document.getElementById('inTrack').style.opacity = seg(p, 0.62, 0.72);
+    const fill = document.getElementById('inFill');
+    fill.style.opacity = p > 0.68 ? 1 : 0;
+    fill.setAttribute('stroke-dashoffset', (CIRC * (1 - pRing)).toFixed(2));
+
+    const pWm = easeOut(seg(p, 0.62, 0.86));
+    document.getElementById('inWm').style.opacity = pWm;
+    document.getElementById('inWm').style.transform = `translateY(${(1 - pWm) * 10}px)`;
+  }
+
+  function renderOutro(p) {
+    // Exact piece-by-piece REVERSE of the intro:
+    // 0.00-0.22: Wordmark fades down + outer ring un-fills (100% -> 0%)
+    const pRingOut = easeOut(seg(p, 0.00, 0.24));
+    document.getElementById('outFill').setAttribute('stroke-dashoffset', (CIRC * pRingOut).toFixed(2));
+    document.getElementById('outTrack').style.opacity = 1 - seg(p, 0.16, 0.30);
+    const pWmOut = easeOut(seg(p, 0.00, 0.22));
+    document.getElementById('outWm').style.opacity = 1 - pWmOut;
+    document.getElementById('outWm').style.transform = `translateY(${pWmOut * 10}px)`;
+
+    // 0.22-0.44: Checkmark shrinks out cleanly
+    const pCheckOut = easeOut(seg(p, 0.22, 0.44));
+    const ch = document.getElementById('outCheck');
+    const cScale = Math.max(0, 1 - pCheckOut);
+    ch.style.opacity = cScale > 0.02 ? 1 : 0;
+    ch.setAttribute('transform', `translate(132,126) scale(${cScale.toFixed(4)}) translate(-132,-126)`);
+
+    // 0.42-0.68: 8 pads retract back into core (reverse order: left -> bottom -> right -> top)
+    [['outLeft', 0.42, 0.54, 20, 0], ['outBottom', 0.46, 0.58, 0, -20], ['outRight', 0.50, 0.62, -20, 0], ['outTop', 0.54, 0.66, 0, 20]]
+      .forEach(([id, a, b, dx, dy]) => {
+        const el = document.getElementById(id);
+        const t = easeOut(seg(p, a, b));
+        el.style.opacity = (1 - t).toFixed(3);
+        el.setAttribute('transform', `translate(${(dx * t).toFixed(2)},${(dy * t).toFixed(2)})`);
+      });
+
+    // 0.68-0.95: Core collapses CRT-style into horizontal line -> dot -> off
+    const pY = easeOut(seg(p, 0.68, 0.84));
+    const pX = easeOut(seg(p, 0.82, 0.96));
+    const core = document.getElementById('outCore');
+    core.setAttribute('transform', `translate(128,128) scale(${Math.max(0.02, 1 - pX).toFixed(4)},${Math.max(0.03, 1 - pY).toFixed(4)}) translate(-128,-128)`);
+    core.style.opacity = 1 - seg(p, 0.86, 0.96);
+
+    gridBg.style.opacity = 1 - easeOut(seg(p, 0.68, 0.94));
+    const scan = document.getElementById('outScan');
+    scan.style.opacity = (p > 0.78 && p < 0.96) ? Math.sin(seg(p, 0.78, 0.96) * Math.PI) * 0.9 : 0;
+    scan.style.transform = `scaleX(${Math.max(0.02, 1 - easeOut(seg(p, 0.82, 0.96)))})`;
+    const dot = document.getElementById('outDot');
+    dot.style.opacity = (p > 0.86 && p < 0.99) ? (1 - seg(p, 0.90, 0.99)) : 0;
+  }
+
+  function render(p) {
+    p = clamp(p);
+    gridBg.style.opacity = 1;
+    if (active === 'intro') renderIntro(p);
+    else if (active === 'outro') renderOutro(p);
+    else if (active === 'ink') {
+      const strike = easeOut(seg(p, 0.14, 0.42));
+      document.getElementById('strikeBar').style.transform = `scaleX(${strike.toFixed(3)})`;
+      window.TSHVisuals.renderInkConnector(document.getElementById('inkSvg'), p);
+      const fb = document.getElementById('factBox');
+      const tf = easeOut(seg(p, 0.56, 0.84));
+      fb.style.opacity = tf;
+      fb.style.transform = `translateY(${((1 - tf) * 10).toFixed(1)}px)`;
+    } else if (active === 'timeline') {
+      window.TSHVisuals.renderTimeline(document.getElementById('tlSvg'), p);
+    } else if (active === 'donut') {
+      window.TSHVisuals.renderDonuts(document.getElementById('donutGrid'), p);
+    } else if (active === 'bench') {
+      document.querySelectorAll('#benchCard .tsh-bench-row').forEach((row, i) => {
+        const pct = parseFloat(row.dataset.pct);
+        const t = easeOut(seg(p, i * 0.12, i * 0.12 + 0.42));
+        row.querySelector('.tsh-bench-fill').style.width = `${(pct * t).toFixed(1)}%`;
+        row.style.opacity = clamp(seg(p, i * 0.10, i * 0.10 + 0.14));
+      });
+    } else if (active === 'flow') {
+      window.TSHVisuals.renderFlowDiagram(document.getElementById('flowSvg'), p);
+    } else if (active === 'code') {
+      const lines = document.querySelectorAll('#codeBody .tsh-code-line');
+      const idx = Math.min(lines.length - 1, Math.floor(p * lines.length));
+      lines.forEach((ln, i) => {
+        ln.style.opacity = easeOut(seg(p, i * 0.16, i * 0.16 + 0.18));
+        ln.classList.toggle('active', p > 0.05 && i === idx);
+      });
+    } else if (active === 'cost') {
+      document.querySelectorAll('#costCard .tsh-cost-row').forEach((row, i) => {
+        const pct = parseFloat(row.dataset.pct);
+        const t = easeOut(seg(p, i * 0.14, i * 0.14 + 0.36));
+        row.querySelector('.tsh-meter-fill').style.width = `${(pct * t).toFixed(1)}%`;
+        row.style.opacity = clamp(seg(p, i * 0.10, i * 0.10 + 0.14));
+      });
+    } else if (active === 'lower') {
+      const t1 = easeOut(seg(p, 0.05, 0.35));
+      document.getElementById('ltBox').style.opacity = t1;
+      document.getElementById('ltBox').style.transform = `translateX(${((1 - t1) * -28).toFixed(1)}px)`;
+      const t2 = easeOut(seg(p, 0.25, 0.55));
+      document.getElementById('capBox').style.opacity = t2;
+      document.getElementById('capBox').style.transform = `translateY(${((1 - t2) * 14).toFixed(1)}px)`;
+    }
+    const dur = DURATIONS[active];
+    scrubber.value = p.toFixed(3);
+    timeLabel.textContent = `${(p * dur).toFixed(2)} / ${dur.toFixed(2)}s`;
+  }
+
+  function tick(ts) {
+    if (lastTs === null) lastTs = ts;
+    const dt = (ts - lastTs) / 1000;
+    lastTs = ts;
+    if (playing) {
+      progress += dt / DURATIONS[active];
+      if (progress >= 1) { progress = 1; playing = false; playBtn.textContent = '▶ Play'; }
+      render(progress);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  tabs.forEach(tab => tab.addEventListener('click', () => {
+    active = tab.dataset.scene;
+    tabs.forEach(t => t.classList.toggle('active', t === tab));
+    scenes.forEach(s => s.classList.toggle('active', s.id === 'scene-' + active));
+    progress = 0; playing = true; playBtn.textContent = '⏸ Pausa';
+    render(0);
+  }));
+  playBtn.addEventListener('click', () => {
+    if (progress >= 1) progress = 0;
+    playing = !playing;
+    playBtn.textContent = playing ? '⏸ Pausa' : '▶ Play';
+  });
+  replayBtn.addEventListener('click', () => {
+    progress = 0; playing = true; playBtn.textContent = '⏸ Pausa';
+    render(0);
+  });
+  scrubber.addEventListener('input', () => {
+    playing = false; playBtn.textContent = '▶ Play';
+    progress = parseFloat(scrubber.value);
+    render(progress);
+  });
+
+  window.seekTSH = (sceneId, p) => {
+    if (sceneId && sceneId !== active) {
+      active = sceneId;
+      scenes.forEach(s => s.classList.toggle('active', s.id === 'scene-' + active));
+    }
+    playing = false; progress = clamp(p); render(progress);
+  };
+  render(0);
+  requestAnimationFrame(tick);
+</script>
+</body>
+</html>

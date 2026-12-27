@@ -1,0 +1,134 @@
+[
+  {
+    "slug": "tsh-tech-pulse-a",
+    "label": "A — Tech Pulse Clean (ByteByteGo × downtempo, 114 BPM, A minor)",
+    "library_wav": "/mnt/1TB/IA/music-library/2026-12-27/clean-modern-software-engineering-explai-c5f88711/audio.wav",
+    "copied_wav": "/mnt/1TB/IA/video-channels/channel-studio/channels/tecnologia-sin-humo/branding/audio/music/tsh-tech-pulse-a-60s.wav",
+    "elapsed_s": 23.3,
+    "bpm": 114,
+    "key_scale": "A minor",
+    "seed": null,
+    "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+        "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-15.91:measured_TP=-0.80:measured_LRA=3.10:measured_thresh=-26.04:offset=0.39:linear=true",
+        "afade=t=in:st=0:d=0.500",
+        "afade=t=out:st=58.500:d=1.500"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": -0.04,
+      "measured_before": {
+        "integrated_lufs": -15.91,
+        "lra": 3.1,
+        "true_peak_dbtp": -0.8
+      },
+      "measured_after": {
+        "integrated_lufs": -18.04,
+        "lra": 3.1,
+        "true_peak_dbtp": -2.9
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.5,
+      "duration_seconds": 60.0,
+      "size_bytes": 11520078,
+      "elapsed_seconds": 3.01,
+      "warning": null
+    },
+    "prompt": "clean modern software engineering explainer underscore, steady minimalist electronic groove inspired by calm downtempo, soft muted kick drum and crisp subtle closed hi-hat, warm plucked analog synth ostinato, airy dark-mode synthesizer chords, light sparkling digital arpeggio, focused analytical workbench mood, spacious midrange leaving room for spoken narration, even steady volume under voiceover, instrumental background music only, no vocals, no lyrics, no heavy drops, no harsh treble, no acoustic folk, no orchestral brass, no choir, no horror drone"
+  },
+  {
+    "slug": "tsh-synth-dry-b",
+    "label": "B — Dry Synth Minimal (Fireship sobrio × downtempo, 118 BPM, E minor)",
+    "library_wav": "/mnt/1TB/IA/music-library/2026-12-27/sleek-minimal-tech-documentary-electroni-e7ed4817/audio.wav",
+    "copied_wav": "/mnt/1TB/IA/video-channels/channel-studio/channels/tecnologia-sin-humo/branding/audio/music/tsh-synth-dry-b-60s.wav",
+    "elapsed_s": 19.3,
+    "bpm": 118,
+    "key_scale": "E minor",
+    "seed": null,
+    "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+        "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-15.58:measured_TP=-1.00:measured_LRA=4.80:measured_thresh=-25.69:offset=-0.75:linear=true",
+        "afade=t=in:st=0:d=0.500",
+        "afade=t=out:st=58.500:d=1.500"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": 0.01,
+      "measured_before": {
+        "integrated_lufs": -15.58,
+        "lra": 4.8,
+        "true_peak_dbtp": -1.0
+      },
+      "measured_after": {
+        "integrated_lufs": -17.99,
+        "lra": 4.9,
+        "true_peak_dbtp": -3.42
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.5,
+      "duration_seconds": 60.0,
+      "size_bytes": 11520078,
+      "elapsed_seconds": 3.06,
+      "warning": null
+    },
+    "prompt": "sleek minimal tech documentary electronic underscore, tight dry muted bass synth pulse, crisp restrained drum machine beat with soft kick and delicate snare tick, subtle muted retro-modern synthwave arpeggio, cool witty smart energy without being frantic, clean dark studio atmosphere, wide open midrange for voiceover clarity, even unobtrusive dynamics, instrumental background music only, no vocals, no lyrics, no aggressive EDM drops, no distortion, no heavy guitars, no orchestral strings, no brass, no choir"
+  },
+  {
+    "slug": "tsh-cost-sober-c",
+    "label": "C — Sobria Costo/Límites (contraparte analítica, 76 BPM, A minor)",
+    "library_wav": "/mnt/1TB/IA/music-library/2026-12-27/sober-minimal-dark-mode-tech-ambient-und-618763fd/audio.wav",
+    "copied_wav": "/mnt/1TB/IA/video-channels/channel-studio/channels/tecnologia-sin-humo/branding/audio/music/tsh-cost-sober-c-60s.wav",
+    "elapsed_s": 19.1,
+    "bpm": 76,
+    "key_scale": "A minor",
+    "seed": null,
+    "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+        "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-15.33:measured_TP=-1.00:measured_LRA=10.70:measured_thresh=-25.48:offset=-2.15:linear=true",
+        "afade=t=in:st=0:d=0.500",
+        "afade=t=out:st=58.500:d=1.500"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": 0.01,
+      "measured_before": {
+        "integrated_lufs": -15.33,
+        "lra": 10.7,
+        "true_peak_dbtp": -1.0
+      },
+      "measured_after": {
+        "integrated_lufs": -17.99,
+        "lra": 10.6,
+        "true_peak_dbtp": -3.67
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.5,
+      "duration_seconds": 60.0,
+      "size_bytes": 11520078,
+      "elapsed_seconds": 2.98,
+      "warning": null
+    },
+    "prompt": "sober minimal dark-mode tech ambient underscore, slow steady muted sub-bass pulse, gentle warm analog synthesizer pads, sparse clean electric piano notes, calm serious analytical weight for trade-offs and limitations sections, spacious midrange for clear spoken narration, even controlled dynamics, instrumental background music only, no vocals, no lyrics, no heavy drums, no horror dread, no orchestral brass, no choir, no harsh treble"
+  }
+]

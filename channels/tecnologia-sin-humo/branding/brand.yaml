@@ -1,0 +1,97 @@
+# =============================================================================
+# channels/tecnologia-sin-humo/branding/brand.yaml — v1 (official)
+# Visual identity: "Banco Técnico" (software, AI & hardware — doc-anchored)
+# =============================================================================
+
+version: 1
+status: approved
+approved_at: "2026-12-27"
+channel_id: tecnologia-sin-humo
+style: banco-tecnico
+
+scope: >-
+  Technology explained from the inside without hype: software, tools, languages,
+  AI and hardware. 1 episode = 1 tool/language/system (named version/spec):
+  que es -> como funciona y para que sirve -> cuanto te cuesta implementarlo ->
+  como puedes utilizarlo y como te afecta.
+
+logo:
+  variant: "bc4-8pads-breakout"
+  svg: "logos/logo-mark.svg"
+  svg_animated: "logos/logo-mark-animated.svg"
+  avatar_800: "logos/avatar-800.png"
+  language_agnostic: true
+  signature_elements:
+    - "Unified charcoal background (#0D1114)"
+    - "Solid high-contrast white rounded core (#F2F5F3)"
+    - "8 thick lime chip pads (2 per side — software, AI & hardware)"
+    - "Console header dots + underscore cursor bar"
+    - "Dynamic lime checkmark (#8BE02C) breaking out of top-right corner"
+    - "Outer dashed ring EXCLUDED from static logo; reserved for logo-mark-animated.svg / motion intros"
+
+banner:
+  svg: "logos/banner-2560x1440.svg"
+  file: "logos/banner-2560x1440.png"
+  safe_guide: "logos/banner-2560x1440-safe.png"
+  dimensions: [2560, 1440]
+  mobile_safe: [1235, 338]
+
+# Palette (zero collision across network)
+palette:
+  bg: "#0D1114"              # charcoal base (distinct from dato-a-dato #222326, en-contexto #F4F5F2, pasado-oscuro sepia)
+  surface: "#141A1F"         # cards, spec panels
+  surface_alt: "#1B2329"     # nested blocks, code boxes
+  border: "rgba(255,255,255,0.10)"
+  ink: "#F2F5F3"             # primary light ink
+  ink_soft: "#9AA6A0"        # metadata, versions, locators
+  lime: "#8BE02C"            # primary brand accent — verified / works / sin humo
+  lime_soft: "rgba(139,224,44,0.14)"
+  amber: "#F5B841"           # cost / trade-offs / hardware limits
+  amber_soft: "rgba(245,184,65,0.14)"
+  red_hype: "#E85D4A"        # hype / myth / discarded claim
+  red_soft: "rgba(232,93,74,0.14)"
+
+geometry:
+  radius_xs: "4px"
+  radius_sm: "6px"
+  radius_md: "10px"
+  radius_lg: "14px"
+  border_width: "1.5px"
+  grid_unit: "64px"
+
+typography:
+  display: "'Inter', 'Liberation Sans', sans-serif"
+  body: "'Inter', 'Liberation Sans', sans-serif"
+  mono: "'JetBrains Mono', 'IBM Plex Mono', 'Liberation Mono', monospace"
+
+marquesinas:
+  style: banco-tecnico
+  safe_area:
+    action_safe_pct: 90
+    title_safe_pct: 80
+  pillars:
+    - id: que_es
+      label: "01 · QUÉ ES"
+      accent: lime
+    - id: como_funciona
+      label: "02 · CÓMO FUNCIONA"
+      accent: lime
+    - id: costo
+      label: "03 · COSTO REAL"
+      accent: amber
+    - id: impacto
+      label: "04 · USO E IMPACTO"
+      accent: ink
+  version_badge: "mono pill: tool + version + doc date"
+  claim_stamp:
+    verificado: "lime (#8BE02C) — VERIFICADO EN DOC"
+    costo: "amber (#F5B841) — TRADE-OFF / COSTO"
+    humo: "red_hype (#E85D4A) — HUMO / MARKETING"
+
+image_policy:
+  no_people_photos: true
+  allowed_assets:
+    - "HTML + CSS + SVG deterministic infographics (flowcharts, timelines, donuts, benchmarks, ink-draw connectors, strikethroughs)"
+    - "Official project/product logos when naming a tool/model/platform (e.g., GitHub, Qwen, Docker, Linux)"
+    - "Terminal/spec/doc captures anchored to version"
+  outro_rule: "Reverse piece-by-piece intro (ring unfill -> check out -> pads retract -> CRT collapse), NO hardcoded YouTube end-screen cards"

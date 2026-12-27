@@ -1,0 +1,93 @@
+{
+  "target": "channels/el-umbral/branding/audio/candidates-v2",
+  "register": "male",
+  "max_metal_db": -15.0,
+  "warn_sibilance_db": -12.0,
+  "total": 6,
+  "passed": 0,
+  "rejected": 6,
+  "all_rejected": true,
+  "results": [
+    {
+      "file": "channels/el-umbral/branding/audio/candidates-v2/take-2.wav",
+      "sr": 24000,
+      "dur_s": 25.6,
+      "rms_db": -24.2,
+      "cent_hz": 2440.0,
+      "metal_db": -14.8,
+      "sibilance_db": -16.6,
+      "status": "REJECT_SHRILL",
+      "flags": [
+        "REJECT_SHRILL"
+      ]
+    },
+    {
+      "file": "channels/el-umbral/branding/audio/candidates-v2/take-4.wav",
+      "sr": 24000,
+      "dur_s": 23.12,
+      "rms_db": -21.2,
+      "cent_hz": 2767.0,
+      "metal_db": -12.3,
+      "sibilance_db": -13.0,
+      "status": "REJECT_SHRILL",
+      "flags": [
+        "REJECT_SHRILL"
+      ]
+    },
+    {
+      "file": "channels/el-umbral/branding/audio/candidates-v2/take-0.wav",
+      "sr": 24000,
+      "dur_s": 24.4,
+      "rms_db": -21.1,
+      "cent_hz": 2979.0,
+      "metal_db": -11.0,
+      "sibilance_db": -12.9,
+      "status": "REJECT_SHRILL",
+      "flags": [
+        "REJECT_SHRILL"
+      ]
+    },
+    {
+      "file": "channels/el-umbral/branding/audio/candidates-v2/take-5.wav",
+      "sr": 24000,
+      "dur_s": 23.92,
+      "rms_db": -27.5,
+      "cent_hz": 3102.0,
+      "metal_db": -9.3,
+      "sibilance_db": -11.4,
+      "status": "REJECT_SHRILL",
+      "flags": [
+        "REJECT_SHRILL",
+        "WARN_SIBILANT"
+      ]
+    },
+    {
+      "file": "channels/el-umbral/branding/audio/candidates-v2/take-3.wav",
+      "sr": 24000,
+      "dur_s": 30.64,
+      "rms_db": -25.8,
+      "cent_hz": 3103.0,
+      "metal_db": -8.2,
+      "sibilance_db": -10.9,
+      "status": "REJECT_SHRILL",
+      "flags": [
+        "REJECT_SHRILL",
+        "WARN_SIBILANT"
+      ]
+    },
+    {
+      "file": "channels/el-umbral/branding/audio/candidates-v2/take-1.wav",
+      "sr": 24000,
+      "dur_s": 23.28,
+      "rms_db": -20.5,
+      "cent_hz": 3286.0,
+      "metal_db": -8.0,
+      "sibilance_db": -10.9,
+      "status": "REJECT_SHRILL",
+      "flags": [
+        "REJECT_SHRILL",
+        "WARN_SIBILANT"
+      ]
+    }
+  ]
+}

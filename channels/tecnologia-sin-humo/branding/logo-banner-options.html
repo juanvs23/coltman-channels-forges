@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecnología Sin Humo — Opciones de Logo y Banner</title>
+<style>
+  :root {
+    --bg: #0D1114;
+    --surface: #141A1F;
+    --surface-2: #1B2329;
+    --line: rgba(255,255,255,0.09);
+    --line-strong: rgba(255,255,255,0.18);
+    --ink: #F2F5F3;
+    --ink-soft: #9AA6A0;
+    --lime: #8BE02C;
+    --lime-dim: rgba(139,224,44,0.14);
+    --lime-glow: rgba(139,224,44,0.28);
+    --amber: #F5B841;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #080B0D;
+    color: var(--ink);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.45;
+    padding-bottom: 80px;
+  }
+  .mono { font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+  /* Sticky control bar */
+  .dock {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(13,17,20,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line-strong);
+    padding: 12px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .dock-title { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 14px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 10px var(--lime); }
+  .dock-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn {
+    background: var(--surface-2);
+    color: var(--ink);
+    border: 1px solid var(--line-strong);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color .15s, background .15s, color .15s;
+  }
+  .btn:hover { border-color: var(--lime); }
+  .btn.active { background: var(--lime); color: #0B0F0A; border-color: var(--lime); }
+  .sep { width: 1px; height: 22px; background: var(--line-strong); margin: 0 4px; }
+
+  main { max-width: 1260px; margin: 0 auto; padding: 28px 24px 0; }
+  h1 { font-size: 26px; letter-spacing: -0.02em; margin-bottom: 6px; }
+  .sub { color: var(--ink-soft); font-size: 14px; margin-bottom: 28px; }
+  section { margin-bottom: 42px; }
+  h2 {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--lime);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  h2 span.count { color: var(--ink-soft); font-weight: 500; font-size: 12px; text-transform: none; letter-spacing: 0; }
+
+  /* Logo cards */
+  .logo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px;
+    transition: border-color .18s;
+  }
+  .card.selected { border-color: var(--lime); box-shadow: 0 0 0 1px var(--lime-glow); }
+  .card-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+  .card-head h3 { font-size: 15px; font-weight: 700; }
+  .badge {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 99px;
+    background: var(--lime-dim);
+    color: var(--lime);
+    font-weight: 600;
+  }
+  .badge.muted { background: rgba(255,255,255,0.06); color: var(--ink-soft); }
+  .logo-stage {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 14px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 12px;
+    margin-bottom: 12px;
+  }
+  .size-box { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .size-box small { font-size: 10px; color: var(--ink-soft); }
+  .circle { border-radius: 50%; overflow: hidden; display: grid; place-items: center; background: var(--bg); }
+  .circle.s140 { width: 132px; height: 132px; border: 1px solid rgba(255,255,255,0.08); }
+  .circle.s64 { width: 64px; height: 64px; border: 1px solid rgba(255,255,255,0.08); }
+  .circle.s36 { width: 36px; height: 36px; }
+  .circle svg { width: 100%; height: 100%; display: block; }
+  .notes { font-size: 12.5px; color: var(--ink-soft); }
+  .notes strong { color: var(--ink); }
+
+  /* Old reference strip */
+  .compare-row {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: var(--surface);
+    border: 1px dashed var(--line-strong);
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 18px;
+  }
+  .compare-row img { width: 68px; height: 68px; border-radius: 50%; border: 1px solid var(--line-strong); }
+
+  /* Banner previews (exact 16:9 ratio = 2560x1440) */
+  .banner-wrap { margin-bottom: 26px; }
+  .banner-meta {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 8px; font-size: 13px;
+  }
+  .banner-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: var(--bg);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--line-strong);
+  }
+  .banner-frame svg.bg-art { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+  /* Safe area overlay (hidden unless toggled) */
+  .safe-guide {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 48.242%;   /* 1235 / 2560 */
+    height: 23.472%;  /* 338 / 1440 */
+    transform: translate(-50%, -50%);
+    border: 2px dashed #FF4D4F;
+    pointer-events: none;
+    display: none;
+    z-index: 10;
+  }
+  .safe-guide::after {
+    content: "SAFE AREA MÓVIL 1235 × 338";
+    position: absolute;
+    top: -20px;
+    left: 0;
+    font-size: 10px;
+    font-weight: 700;
+    color: #FF4D4F;
+    background: rgba(0,0,0,0.75);
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-family: monospace;
+  }
+  .desktop-guide {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 29.375%;  /* 423 / 1440 */
+    transform: translateY(-50%);
+    border-top: 1px dashed rgba(245,184,65,0.65);
+    border-bottom: 1px dashed rgba(245,184,65,0.65);
+    pointer-events: none;
+    display: none;
+    z-index: 9;
+  }
+  body.show-safe .safe-guide,
+  body.show-safe .desktop-guide { display: block; }
+
+  /* Banner centered content inside safe area */
+  .banner-safe-content {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 48.242%;
+    height: 23.472%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3.2%;
+    padding: 0 2.5%;
+    z-index: 4;
+  }
+  .banner-logo-slot {
+    height: 74%;
+    aspect-ratio: 1 / 1;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+  }
+  .banner-logo-slot svg { width: 100%; height: 100%; display: block; }
+  .banner-text { display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+  .b-eyebrow {
+    font-size: clamp(8px, 0.85vw, 12px);
+    letter-spacing: 0.14em;
+    color: var(--lime);
+    margin-bottom: 0.35em;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  .b-title {
+    font-size: clamp(16px, 2.55vw, 34px);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.05;
+    white-space: nowrap;
+  }
+  .b-title .accent { color: var(--lime); }
+  .b-sub {
+    font-size: clamp(9px, 0.98vw, 13.5px);
+    color: #C7D1CC;
+    margin-top: 0.45em;
+    white-space: nowrap;
+  }
+  .b-sub b { color: var(--ink); font-weight: 600; }
+  .b-pill-row { display: flex; align-items: center; gap: 0.6em; margin-top: 0.55em; }
+  .b-pill {
+    font-size: clamp(7px, 0.72vw, 10px);
+    color: var(--lime);
+    background: rgba(139,224,44,0.12);
+    border: 1px solid rgba(139,224,44,0.35);
+    padding: 0.22em 0.65em;
+    border-radius: 4px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+  }
+  .b-note { font-size: clamp(7px, 0.72vw, 10px); color: var(--ink-soft); }
+
+  /* Palette strip */
+  .palette-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+  .swatch {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--surface);
+  }
+  .swatch-color { height: 52px; }
+  .swatch-info { padding: 8px 10px; font-size: 12px; }
+  .swatch-info code { color: var(--ink); font-weight: 700; display: block; }
+  .swatch-info span { color: var(--ink-soft); font-size: 11px; }
+
+  /* Network collision check */
+  .net-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+  .net-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px;
+    background: var(--surface);
+    font-size: 12px;
+  }
+  .net-dots { display: flex; gap: 6px; margin-top: 8px; }
+  .net-dot { width: 20px; height: 20px; border-radius: 5px; border: 1px solid rgba(255,255,255,0.16); }
+</style>
+</head>
+<body class="show-safe">
+
+<!-- Reusable SVG logo symbols -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <!-- Variant A: Chip Limpio (3 thick pins per side, crisp traces, integrated lime check) -->
+    <symbol id="logo-a" viewBox="0 0 256 256">
+      <rect width="256" height="256" fill="#0D1114"/>
+      <!-- Pins (3 per side, thick so they survive 36px) -->
+      <g fill="#F2F5F3">
+        <!-- Top -->
+        <rect x="86" y="34" width="12" height="26" rx="4"/>
+        <rect x="122" y="34" width="12" height="26" rx="4"/>
+        <rect x="158" y="34" width="12" height="26" rx="4"/>
+        <!-- Bottom -->
+        <rect x="86" y="196" width="12" height="26" rx="4"/>
+        <rect x="122" y="196" width="12" height="26" rx="4"/>
+        <rect x="158" y="196" width="12" height="26" rx="4"/>
+        <!-- Left -->
+        <rect x="34" y="86" width="26" height="12" rx="4"/>
+        <rect x="34" y="122" width="26" height="12" rx="4"/>
+        <rect x="34" y="158" width="26" height="12" rx="4"/>
+        <!-- Right -->
+        <rect x="196" y="122" width="26" height="12" rx="4"/>
+        <rect x="196" y="158" width="26" height="12" rx="4"/>
+      </g>
+      <!-- Outer chip frame open at top-right for check breakout -->
+      <path d="M174 62 H82 A20 20 0 0 0 62 82 V174 A20 20 0 0 0 82 194 H174 A20 20 0 0 0 194 174 V112"
+            fill="none" stroke="#F2F5F3" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Clean minimal internal traces -->
+      <path d="M64 108 H92 L106 94" fill="none" stroke="#8BE02C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="108" cy="92" r="7" fill="#0D1114" stroke="#8BE02C" stroke-width="6"/>
+      <path d="M128 192 V166" fill="none" stroke="#8BE02C" stroke-width="8" stroke-linecap="round"/>
+      <path d="M158 192 V170 L174 154" fill="none" stroke="#F2F5F3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Hero checkmark -->
+      <path d="M96 128 L122 154 L208 66" fill="none" stroke="#0D1114" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M96 128 L122 154 L208 66" fill="none" stroke="#8BE02C" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- Variant B: Terminal-Check (no tiny pins — crispest at 32-48px) -->
+    <symbol id="logo-b" viewBox="0 0 256 256">
+      <rect width="256" height="256" fill="#0D1114"/>
+      <!-- Thick chamfered chip/module housing -->
+      <rect x="44" y="44" width="168" height="168" rx="34" fill="#141A1F" stroke="#F2F5F3" stroke-width="12"/>
+      <!-- Subtle top bar dots (engineering console cue) -->
+      <circle cx="78" cy="76" r="6" fill="#8BE02C"/>
+      <circle cx="98" cy="76" r="6" fill="#3D4A44"/>
+      <!-- Prompt chevron transformed into check -->
+      <path d="M80 120 L114 154 L182 86" fill="none" stroke="#8BE02C" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Underscore cursor bar -->
+      <rect x="132" y="168" width="46" height="14" rx="5" fill="#F2F5F3"/>
+    </symbol>
+
+    <!-- Variant C: Blueprint Shield / Chip Minimalista (4 thick pads, double frame) -->
+    <symbol id="logo-c" viewBox="0 0 256 256">
+      <rect width="256" height="256" fill="#0D1114"/>
+      <!-- Subtle outer technical ring -->
+      <circle cx="128" cy="128" r="108" fill="none" stroke="rgba(139,224,44,0.32)" stroke-width="4" stroke-dasharray="12 10"/>
+      <!-- 2 thick pads per side -->
+      <g fill="#8BE02C">
+        <rect x="96" y="42" width="18" height="20" rx="4"/>
+        <rect x="142" y="42" width="18" height="20" rx="4"/>
+        <rect x="96" y="194" width="18" height="20" rx="4"/>
+        <rect x="142" y="194" width="18" height="20" rx="4"/>
+        <rect x="42" y="96" width="20" height="18" rx="4"/>
+        <rect x="42" y="142" width="20" height="18" rx="4"/>
+        <rect x="194" y="96" width="20" height="18" rx="4"/>
+        <rect x="194" y="142" width="20" height="18" rx="4"/>
+      </g>
+      <!-- Solid white chip core -->
+      <rect x="64" y="64" width="128" height="128" rx="22" fill="#F2F5F3"/>
+      <!-- Cutout check in dark charcoal + lime corner dot -->
+      <path d="M92 130 L118 156 L166 102" fill="none" stroke="#0D1114" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="166" cy="166" r="10" fill="#8BE02C"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="dock">
+  <div class="dock-title">
+    <span class="dot"></span>
+    <span>Tecnología Sin Humo — Revisión visual</span>
+  </div>
+  <div class="dock-controls">
+    <span style="font-size:12px;color:var(--ink-soft)">Logo en banners:</span>
+    <button class="btn active" data-logo="logo-a">A · Chip limpio</button>
+    <button class="btn" data-logo="logo-b">B · Terminal-check</button>
+    <button class="btn" data-logo="logo-c">C · Blueprint</button>
+    <div class="sep"></div>
+    <button class="btn active" id="toggleSafe">Guía safe area</button>
+  </div>
+</div>
+
+<main>
+  <h1>Limpieza de logo y rediseño de banner</h1>
+  <p class="sub">
+    Paleta propia conservada (<strong>carbón #0D1114 + blanco #F2F5F3 + lima #8BE02C</strong>).
+    Cero texto dentro del avatar (reutilizable si hay gemelo EN). Usa la barra superior para probar cada logo en los dos banners y activar/apagar la guía roja de <code>1235×338</code>.
+  </p>
+
+  <!-- 1. Logos -->
+  <section>
+    <h2>1. Opciones de logo <span class="count">prueba real de legibilidad a 132 / 64 / 36 px</span></h2>
+
+    <div class="compare-row">
+      <img src="../assets/branding/avatar-800.png" alt="Avatar actual">
+      <div>
+        <strong style="font-size:13px">Referencia actual (raster)</strong>
+        <p class="notes">6 pines finos por lado, trazos apretados y fondo <code>#15191c</code> (más claro que el banner). Abajo las 3 versiones limpias en SVG vector sobre <code>#0D1114</code> unificado.</p>
+      </div>
+    </div>
+
+    <div class="logo-grid">
+      <div class="card selected" data-card="logo-a">
+        <div class="card-head">
+          <h3>A · Chip limpio</h3>
+          <span class="badge">Más fiel al actual</span>
+        </div>
+        <div class="logo-stage">
+          <div class="size-box"><div class="circle s140"><svg><use href="#logo-a"/></svg></div><small>132 px</small></div>
+          <div class="size-box"><div class="circle s64"><svg><use href="#logo-a"/></svg></div><small>64 px</small></div>
+          <div class="size-box"><div class="circle s36"><svg><use href="#logo-a"/></svg></div><small>36 px</small></div>
+        </div>
+        <p class="notes"><strong>Conserva el ADN actual</strong> (chip + check verde que rompe el marco), pero pasa de 6 pines finos a 3 gruesos y simplifica los trazos internos. Muy buena legibilidad en móvil.</p>
+      </div>
+
+      <div class="card" data-card="logo-b">
+        <div class="card-head">
+          <h3>B · Terminal-check</h3>
+          <span class="badge muted">Más nítido en 36 px</span>
+        </div>
+        <div class="logo-stage">
+          <div class="size-box"><div class="circle s140"><svg><use href="#logo-b"/></svg></div><small>132 px</small></div>
+          <div class="size-box"><div class="circle s64"><svg><use href="#logo-b"/></svg></div><small>64 px</small></div>
+          <div class="size-box"><div class="circle s36"><svg><use href="#logo-b"/></svg></div><small>36 px</small></div>
+        </div>
+        <p class="notes"><strong>Cero pines pequeños.</strong> Cambia el chip clásico por un módulo/consola con check + cursor <code>_</code>. Ideal si quieres cubrir herramientas, lenguajes, CLI e IA sin caer en el cliché del chip.</p>
+      </div>
+
+      <div class="card" data-card="logo-c">
+        <div class="card-head">
+          <h3>C · Blueprint</h3>
+          <span class="badge muted">Más alto contraste</span>
+        </div>
+        <div class="logo-stage">
+          <div class="size-box"><div class="circle s140"><svg><use href="#logo-c"/></svg></div><small>132 px</small></div>
+          <div class="size-box"><div class="circle s64"><svg><use href="#logo-c"/></svg></div><small>64 px</small></div>
+          <div class="size-box"><div class="circle s36"><svg><use href="#logo-c"/></svg></div><small>36 px</small></div>
+        </div>
+        <p class="notes"><strong>Núcleo sólido blanco</strong> con check en negativo, pads gruesos lima y anillo técnico punteado. Destaca muchísimo en listas de suscripción y modo oscuro de YouTube.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Banners -->
+  <section>
+    <h2>2. Opciones de banner <span class="count">2560×1440 exacto · sin recuadro wireframe en el PNG final</span></h2>
+
+    <!-- Banner 1 -->
+    <div class="banner-wrap">
+      <div class="banner-meta">
+        <span><strong>Banner 1 · Banco Técnico</strong> <span class="badge" style="margin-left:6px">Recomendado</span></span>
+        <span class="mono" style="color:var(--ink-soft);font-size:11px">Grid desvanecido + nodos blueprint suaves + 4 pilares</span>
+      </div>
+      <div class="banner-frame">
+        <svg class="bg-art" viewBox="0 0 2560 1440" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <pattern id="grid1" width="64" height="64" patternUnits="userSpaceOnUse">
+              <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+            </pattern>
+            <radialGradient id="glow1" cx="50%" cy="50%" r="48%">
+              <stop offset="0%" stop-color="#8BE02C" stop-opacity="0.11"/>
+              <stop offset="55%" stop-color="#0D1114" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="vig1" cx="50%" cy="50%" r="65%">
+              <stop offset="55%" stop-color="transparent"/>
+              <stop offset="100%" stop-color="#050708" stop-opacity="0.72"/>
+            </radialGradient>
+          </defs>
+          <rect width="2560" height="1440" fill="#0D1114"/>
+          <rect width="2560" height="1440" fill="url(#grid1)"/>
+          <rect width="2560" height="1440" fill="url(#glow1)"/>
+          <!-- Subtle left architecture nodes (TV/Desktop atmosphere, outside safe box) -->
+          <g stroke="rgba(139,224,44,0.18)" stroke-width="2" fill="none">
+            <rect x="140" y="560" width="180" height="84" rx="10"/>
+            <rect x="240" y="720" width="210" height="76" rx="10"/>
+            <rect x="100" y="840" width="140" height="64" rx="10"/>
+            <path d="M320 602 H430 V720"/>
+            <path d="M170 644 V840"/>
+            <path d="M450 758 H585"/>
+            <circle cx="585" cy="758" r="6" fill="#8BE02C" fill-opacity="0.35"/>
+          </g>
+          <!-- Subtle right architecture nodes -->
+          <g stroke="rgba(255,255,255,0.13)" stroke-width="2" fill="none">
+            <rect x="2190" y="540" width="220" height="84" rx="10"/>
+            <rect x="2060" y="690" width="240" height="84" rx="10"/>
+            <rect x="2250" y="840" width="160" height="64" rx="10"/>
+            <path d="M2190 582 H2005 V732 H2060"/>
+            <path d="M2330 774 V840"/>
+            <path d="M2060 732 H1955"/>
+            <circle cx="1955" cy="732" r="6" fill="#F2F5F3" fill-opacity="0.3"/>
+          </g>
+          <!-- Thin accent hairline bottom/top only -->
+          <rect x="0" y="0" width="2560" height="5" fill="#8BE02C" opacity="0.75"/>
+          <rect x="0" y="1435" width="2560" height="5" fill="#8BE02C" opacity="0.35"/>
+          <rect width="2560" height="1440" fill="url(#vig1)"/>
+        </svg>
+
+        <div class="banner-safe-content">
+          <div class="banner-logo-slot"><svg><use class="banner-logo-use" href="#logo-a"/></svg></div>
+          <div class="banner-text">
+            <div class="b-eyebrow mono">// doc · versión · sin hype</div>
+            <div class="b-title">TECNOLOGÍA <span class="accent">SIN HUMO</span></div>
+            <div class="b-sub"><b>Qué es</b> · <b>Cómo funciona</b> · <b>Costo</b> · <b>Cómo te afecta</b></div>
+            <div class="b-pill-row">
+              <span class="b-pill mono">MAR Y JUE</span>
+              <span class="b-note">1 episodio · 1 herramienta o sistema</span>
+            </div>
+          </div>
+        </div>
+        <div class="desktop-guide"></div>
+        <div class="safe-guide"></div>
+      </div>
+    </div>
+
+    <!-- Banner 2 -->
+    <div class="banner-wrap">
+      <div class="banner-meta">
+        <span><strong>Banner 2 · Terminal Editorial</strong></span>
+        <span class="mono" style="color:var(--ink-soft);font-size:11px">Más sobrio · barra izquierda sutil · estética spec/manual</span>
+      </div>
+      <div class="banner-frame">
+        <svg class="bg-art" viewBox="0 0 2560 1440" preserveAspectRatio="xMidYMid slice">
+          <rect width="2560" height="1440" fill="#0B0E11"/>
+          <!-- Very faint horizontal scanlines -->
+          <g stroke="rgba(255,255,255,0.025)" stroke-width="1">
+            <line x1="0" y1="240" x2="2560" y2="240"/>
+            <line x1="0" y1="508" x2="2560" y2="508"/>
+            <line x1="0" y1="932" x2="2560" y2="932"/>
+            <line x1="0" y1="1200" x2="2560" y2="1200"/>
+          </g>
+          <!-- Faint background monospace spec texture outside safe area -->
+          <g fill="rgba(154,166,160,0.08)" font-family="monospace" font-size="22">
+            <text x="120" y="610">$ spec --verify version</text>
+            <text x="120" y="646">source: official-docs</text>
+            <text x="120" y="682">hype:   false</text>
+            <text x="2060" y="610">cost_check: enabled</text>
+            <text x="2060" y="646">demo:       real-task</text>
+            <text x="2060" y="682">status:     measured</text>
+          </g>
+          <rect x="0" y="0" width="12" height="1440" fill="#8BE02C"/>
+        </svg>
+
+        <div class="banner-safe-content">
+          <div class="banner-logo-slot"><svg><use class="banner-logo-use" href="#logo-a"/></svg></div>
+          <div class="banner-text" style="border-left:4px solid var(--lime); padding-left:18px;">
+            <div class="b-eyebrow mono">TECNOLOGÍA, HERRAMIENTAS Y SISTEMAS</div>
+            <div class="b-title">TECNOLOGÍA <span class="accent">SIN HUMO</span></div>
+            <div class="b-sub">Cómo funciona por dentro y qué te cuesta de verdad.</div>
+            <div class="b-pill-row">
+              <span class="b-pill mono">NUEVO VIDEO · MAR Y JUE</span>
+            </div>
+          </div>
+        </div>
+        <div class="desktop-guide"></div>
+        <div class="safe-guide"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Palette + network collision -->
+  <section>
+    <h2>3. Paleta base y no-colisión en la red</h2>
+    <div class="palette-grid" style="margin-bottom:16px">
+      <div class="swatch"><div class="swatch-color" style="background:#0D1114"></div><div class="swatch-info"><code>#0D1114</code><span>Carbón base</span></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#141A1F"></div><div class="swatch-info"><code>#141A1F</code><span>Superficie tarjeta</span></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#F2F5F3"></div><div class="swatch-info"><code>#F2F5F3</code><span>Tinta / blanco</span></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#8BE02C"></div><div class="swatch-info"><code>#8BE02C</code><span>Lima verificación</span></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#F5B841"></div><div class="swatch-info"><code>#F5B841</code><span>Ámbar costo/límite</span></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#E85D4A"></div><div class="swatch-info"><code>#E85D4A</code><span>Rojo humo/descarte</span></div></div>
+    </div>
+
+    <div class="net-grid">
+      <div class="net-card"><strong>Tecnología Sin Humo</strong><div class="net-dots"><div class="net-dot" style="background:#0D1114"></div><div class="net-dot" style="background:#F2F5F3"></div><div class="net-dot" style="background:#8BE02C"></div></div></div>
+      <div class="net-card"><strong>Dato vs Dato</strong><div class="net-dots"><div class="net-dot" style="background:#222326"></div><div class="net-dot" style="background:#03F7FD"></div><div class="net-dot" style="background:#FD8B03"></div></div></div>
+      <div class="net-card"><strong>En Contexto</strong><div class="net-dots"><div class="net-dot" style="background:#F4F5F2"></div><div class="net-dot" style="background:#1E5B84"></div><div class="net-dot" style="background:#F2C94C"></div></div></div>
+      <div class="net-card"><strong>Pasado Oscuro</strong><div class="net-dots"><div class="net-dot" style="background:#1A1410"></div><div class="net-dot" style="background:#F0E6D2"></div><div class="net-dot" style="background:#8C2F23"></div></div></div>
+    </div>
+  </section>
+</main>
+
+<script>
+  const buttons = document.querySelectorAll('[data-logo]');
+  const uses = document.querySelectorAll('.banner-logo-use');
+  const cards = document.querySelectorAll('[data-card]');
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.logo;
+      buttons.forEach(b => b.classList.toggle('active', b === btn));
+      cards.forEach(c => c.classList.toggle('selected', c.dataset.card === id));
+      uses.forEach(u => u.setAttribute('href', '#' + id));
+    });
+  });
+  const toggleSafe = document.getElementById('toggleSafe');
+  toggleSafe.addEventListener('click', () => {
+    document.body.classList.toggle('show-safe');
+    toggleSafe.classList.toggle('active', document.body.classList.contains('show-safe'));
+  });
+</script>
+</body>
+</html>

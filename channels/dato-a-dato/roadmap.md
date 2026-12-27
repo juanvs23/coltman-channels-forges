@@ -9,18 +9,27 @@ Fecha base: 2026-12-20.
 - Plantar bases → preparar flujo → probar agentes de escritura actuales; si no convencen, cambiar.
 - **Estructura base de este régimen:** modular (NO 5-actos dramáticos). Plantilla `modular-blocks` (hook + bloques + cierre), con micro-gancho por bloque.
 
-## Cómo NO ser genérico (posición de canal)
+## Posición y fórmula fijada (operador, 2026-12-24)
 
-Referencia observada: **Ambos Bandos** (ES, historia/conflictos) — no es "otro canal de historia": tiene ángulo claro ("desde ambos bandos / el por qué"), formato consistente ("Explicación Animada") y promesa repetible en el título. La lección: ángulo + formato fijo + promesa explícita > volumen genérico.
+- **Cadencia y duración fijadas (operador, 2026-12-27):** **`2 largos/sem` de `12–15 min`** (+ Shorts `85–88 s`).
 
-**Posición de Dato vs Dato (a defender):**
-- Promesa: "un dato que de verdad no sabías, explicado con su **por qué**" (no lista inflada).
-- Formato fijo: **N datos por episodio** (número fijo a definir; 10/12/15), 1 bloque = 1 dato = (gancho + dato + mecanismo/causa + cierre). Duración estable.
-- Regla de verdad: cada dato verificable; si la fuente no cierra, se marca la duda. Sin cifras infladas, sin mito vendido como hecho.
-- Tono: curioso, claro, ágil, sobrio (nunca sensacionalista, nunca "500 DATOS IMPRESIONANTES").
-- Identidad: nombre "Dato vs Dato" + ritmo/voz/visual consistentes (marca de canal, no compilación anónima).
+- **Categoría:** Educación con **interacción amena** (cercana, clara, inteligente; nunca lista inflada ni clickbait).
+- **Por qué NO somos genéricos:** el nicho muere por compilaciones repetitivas y sin alma. **Dato vs Dato** dedica **1 episodio = 1 tema educativo random profundo**, nunca una lista de 100 curiosidades sueltas.
+- **Fórmula narrativa:** **iniciar con un mito popular → someterlo a pruebas y datos científicos (con interacción amena) → cerrar explicando lo real.**
+  - *Ejemplo ilustrativo (no es el piloto fijado):* «El hombre no llegó a la Luna» → mostrar con datos verificables que sí ocurrió.
+- **Regla de selección de temas (SEO-first, no negociable, 2026-12-24):**
+  - **Sin demanda no hay oferta.** Oferta sin demanda = *AI slop*.
+  - Ningún episodio (ni el piloto) se elige por gusto ni al azar: **sale de demanda SEO real verificada** (búsquedas activas, brecha oferta/demanda, *People Also Ask*, tendencias).
+- **Stack visual propio (anti-genérico, actualizado 2026-12-25):**
+  - **Principal (85–90%):** **HTML + SVG** (GSAP) en HyperFrames (diagramas, comparativas, escalas, física visual, fuentes en pantalla).
+  - **3D y animaciones:** **Three.js + `THREE.Box3`** (+ `.glb` CC0, `RoundedBoxGeometry` y Rapier WASM bajo demanda) dentro de HyperFrames (`186×` más rápido que Blender en benchmark 1:1).
+  - **Excepcional:** **Blender 5.2** solo para modelado orgánico extremo o simulaciones pesadas; **Godot** fuera de momento.
+  - **Imágenes generadas:** **muy pocas** (solo soporte puntual; nada de slideshow de stills).
+- **Branding v3 (cerrado, 2026-12-24):** `channels/dato-a-dato/branding/brand.yaml` — **modo oscuro siempre** (`#222326` / `#15171A`), logo doble-D oficial (`logo-dd-transparent.png`, `avatar-800.png`), cyan **`#03F7FD`** (`DATO`) vs naranja **`#FD8B03`** (`MITO`), verde `VERIFICADO` (`#18A87A`), ámbar `¿TÚ QUÉ CREES?` (`#F5A623`), fuentes integradas `Outfit` + `IBM Plex Mono` + `Inter`. Banner `2560×1440` regenerado con el logo DD.
+- **Duración objetivo:** **8–14 min** (largo, habilita *mid-roll* sin fatiga) · **3 Shorts** por episodio (**`90 s` autoconclusivos**, 1 mito/prueba completa por Short → cierre que apunta al canal).
+- **Regla de verdad:** cada dato verificable; si la fuente tiene matiz o límite, se declara. Sin cifras infladas, sin burlarse de quien creyó el mito.
 
-**Anti-patrón (mar rojo a evitar):** compilaciones de 1-3 h "400/900 datos" genéricos, sin fuente, miniatura grito, mismo molde que todos.
+**Anti-patrón (mar rojo a evitar):** compilaciones de 1–3 h «400/900 datos» genéricos, listas sin fuente, miniatura grito, slideshow genérico de imágenes IA.
 
 ## Proyecto (fases)
 
@@ -28,19 +37,27 @@ Referencia observada: **Ambos Bandos** (ES, historia/conflictos) — no es "otro
 - [x] Perfil creado y validado (`channels/dato-a-dato/profile.yaml`, régimen `curious-facts`).
 - [x] Estructura modular `modular-blocks` creada.
 - [x] Identidad de voz `dato-narrador` creada (provisional, **femenina**). Slug/voz real pendiente.
-- [ ] **Definir ángulo, formato fijo y promesa explícita** (posición no genérica; decisión de canal).
-- [ ] **Definir voz femenina** (timbre/edad/actitud) y diseñar voz real (voice-forge) + mapear slug.
-- [ ] **Buscar/definir animación** (estilo de animación del canal, lenguaje visual, pipeline) y confirmar identidad visual/roster.
-- [ ] Definir música propia (mood/estilo curiosidad-ligera) + muestra ACE.
+- [x] **Definir ángulo, formato fijo y promesa explícita** (mito → datos científicos → lo real; 1 tema random educativo por episodio; interacción amena; 2026-12-24).
+- [x] **Definir stack visual y branding v3** (`branding/brand.yaml`: modo oscuro siempre `#222326`/`#15171A` — diferenciación total frente al papel claro de Pasado Oscuro —, logo DD oficial, banner `2560×1440` **aprobado por el operador**, fuentes `Outfit`+`IBM Plex Mono`+`Inter`; 2026-12-24).
+- [x] **Subir banner nuevo `2560×1440` (DD) a YouTube** *(completado vía YouTube Data API 2026-12-24, `UCEkX9kpk9QY8WRvDxEmUwqw`)*. Pendiente manual Studio: subir `avatar-800.png` (DD) si quieres reemplazar el avatar en vivo.
+- [x] **Voces aprobadas, registradas y validadas (2026-12-24):** dúo **`dato-narradora`** (femenina `DATO`, `v2/take-4`, `218.1 Hz`, `cent 2307 Hz`) + **`dato-mito`** (masculina `MITO`, `v1/take-3`, `149.0 Hz`, `11.14 st`, `cent 2252 Hz`, vía `--cast MITO=dato-mito`). Catalogadas en `catalogs/voices/`, mapeadas en `workers/voice-slugs.yaml` y en `profile.yaml` (`validate.py` OK). **6 voces extra** guardadas en reserva (`tag: reserve` en `voice-forge`, inventario en `branding/audio/voice-bank.md`).
+- [x] **Música electrónica suave aprobada (2026-12-24):** ambas pistas registradas en `catalogs/music-styles/` — **`electronica-downtempo`** (`E2`, `106 BPM`, `D major`, `LRA 7.9`, default) y **`electronica-suave-4x4`** (`E1`, `100 BPM`, `C major`, `LRA 12.9`, secundaria) — con `bed_db: -6`, `music_gain_db: -10.46`, `status: approved` en `profile.yaml` y captions documentados en `workers/music.md`.
+- [x] **Catálogo global de SFX promovido a la fábrica (2026-12-25):** 19 efectos reutilizables (Pixabay Content License) en `assets/sfx/` + `catalogs/sfx/` (`python3 tools/load.py sfx <name>`) + mezclador `tools/sfx_mix.py` + `workers/sfx.md`. En `dato-a-dato` queda solo el mapa semántico [`assets/sfx/sfx-map.yaml`](assets/sfx/sfx-map.yaml) (sin MP3s duplicados). Demo completa con SFX: `branding/audio/demo-final-con-sfx.wav`.
+- [x] **Agente escritor dual-voz creado (2026-12-24):** `agents/facts-dual-writer/SKILL.md` (`python3 tools/load.py oficio facts-dual-writer`) — sirve para **cualquier** contraste educativo de 2 voces (mito vs dato, intuición vs mecanismo, hipótesis A vs B, duda vs hecho), preservando `dramatisation: may_not` y dejando `facts-writer` intacto para canales de una sola voz.
+- [x] **Filtro `humanizer` obligatorio en guiones (2026-12-24):** conectado en `agents/facts-dual-writer/SKILL.md` y ampliado `agents/humanizer/SKILL.md` con calcos IA en español (p. ej. nunca *«matiz honesto»* → *«allí está el detalle»*).
 
 ### Fase B — Formato y SEO (antes del 1er episodio)
-- [ ] Fijar formato: N datos por episodio, duración objetivo, plantilla de guion por bloque.
-- [ ] Investigación SEO real: 20-30 títulos con autocompletado/People Also Ask (clusters: ciencia, cuerpo, historia rara, espacio, mente) + número fijo ganador.
-- [ ] Definir línea editorial: qué entra / qué no (salud/psico sin evidencia, política, etc.).
-- [ ] Plantilla de bloque (guion): hook → dato → por qué (mecanismo/fuente) → micro-cierre/puente.
+- [x] **Referentes analizados en vivo (2026-12-25):** `CuriosaMente`, `Te lo Pinto` (`@telopintofacil`), `Los Ecomonos` (`@ecomonos`) y `Ambos Bandos` (`@ambosbandos`) en [`branding/reference-channels-2026-12-25.md`](branding/reference-channels-2026-12-25.md).
+- [x] **Guía visual 3D y animaciones v2 aprobada (2026-12-25):** [`branding/visual-motion-spec.md`](branding/visual-motion-spec.md) — 1 tema, explicación lineal paso a paso, contrapunto dual-voz y **ambiente especial por episodio** (`AIRE` + `AMBIENTE` + `MOMENTO`); **Three.js + `THREE.Box3`** oficial (con herramientas bajo demanda), Blender solo casos extremos, Godot fuera; ritmo `145–160 wpm`, largos `8–12 min`, Shorts **`90 s` autoconclusivos** (apuntan al canal).
+- [x] **P0.1 `segmenter` alineado a dual-voz (2026-12-25):** `agents/segmenter/SKILL.md` admite `turns[]` con `speaker` de `facts-dual-writer` (incl. apertura de escena por contraparte de encuadre); `test_speaker_frontier.py` `5/5 OK`.
+- [x] **P0.2 Benchmark 3D 1:1 y smoke Three.js + `THREE.Box3` en HyperFrames (2026-12-25):** `templates/threejs/hf-smoke/renders/three-smoke.mp4` (`150 frames`, `5.6 s` render, `2.8 MB`, hex `L1 = 1`, `CLEAR 0.048m`) vs Blender 5.2 `bench_10/` (`6.95 s/frame`, `~17.4 min` / 150 frames, `~186×` más lento). Kit `templates/blender/` queda archivado para casos extremos.
+- [x] **P0.3 Plantilla HyperFrames (`templates/components/`, 2026-12-25):** `tokens.css`, `components.css`, `svg-kits.js` (`drawTimeline`, `drawSeismicWaves`, `drawComparisonBars`, `drawDoorwaySection`), `box3-guard.js` (multi-instante `THREE.Box3`), `preview.html` (incl. miniatura `16:9 VS` y marco Short `9:16`).
+- [x] **Investigación SEO real (lote inicial, 2026-12-24):** 11 búsquedas YouTube Data API registradas en `channels/dato-a-dato/seo-research-2026-12-24.md`.
 
-### Fase C — Prueba de producción
-- [ ] Episodio piloto (1 tema, N datos) con flujo completo curious-facts.
+### Fase C — Prueba de producción (lote 1 fijado por SEO, 2026-12-24)
+- [x] **Episodio #1 (Piloto):** **Sismos — «Triángulo de la vida» vs realidad sísmica** (hueco azul ES: `162.8K`, solo 1 resultado fuerte; ondas P/S y geometría de derrumbe en SVG 16:9 v3). **SUBIDO Y PROGRAMADO (TRUE v3, 2026-12-25):** largo [`xPmJ3m1GUMc`](https://youtu.be/xPmJ3m1GUMc) (`2026-12-26 17:00 Panamá`, reemplazó a `agOSzI4dogc`), Shorts [`cbhTklq1vRI`](https://youtu.be/cbhTklq1vRI) (`27-dic`), [`ot_hIxZr60Y`](https://youtu.be/ot_hIxZr60Y) (`28-dic`), [`uzL_c5wYNDc`](https://youtu.be/uzL_c5wYNDc) (`30-dic`).
+- [x] **Episodio #2:** **Triángulo de las Bermudas** — **SUBIDO Y PROGRAMADO (2026-12-25, privado, `uses_ai: true`, `containsSyntheticMedia: true`, `category_id: "27"`):** largo [`vknMX7FyWn0`](https://youtu.be/vknMX7FyWn0) (`124 MB` HEVC, `497.63 s` / `8:17.6`, `thumb-1280x720.png`, `2027-01-02T22:00:00Z`), Shorts [`lXa6KPk2tUs`](https://youtu.be/lXa6KPk2tUs) (`03-ene`, `78.90 s`), [`3h6P-4x6yL4`](https://youtu.be/3h6P-4x6yL4) (`04-ene`, `70.70 s`), [`-a93q3JsoR0`](https://youtu.be/-a93q3JsoR0) (`06-ene`, `78.27 s`) — todos `17:00 Panamá` y enlazados al largo en descripción. Pendiente manual Studio: selector **«Video relacionado»** en los 3 Shorts → `vknMX7FyWn0`. *(Alternativas en reserva: Pirámides / Orión, Microondas / aluminio.)*
+- [ ] **Episodio #3:** **Tierra plana vs esférica** (clásico evergreen: `1.94M` en 2024-12; curvatura, Eratóstenes y bóveda celeste en SVG + Blender).
 - [ ] Evaluar agentes de escritura actuales (claridad, veracidad, ritmo, gancho por bloque). Cambiar si no convence.
 - [ ] Ajustar pacing/retención (CTA policy ya definida; medir).
 

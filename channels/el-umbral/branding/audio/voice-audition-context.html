@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Umbral — Demo en Contexto Real (Voz + Cama)</title>
+<style>
+  :root { --bg:#080808; --surface:#121110; --line:rgba(255,149,0,0.22); --ink:#F4EFE6; --soft:#A69B8D; --amber:#FF9500; --blue:#38BDF8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; padding:28px 22px 60px; }
+  main { max-width:920px; margin:0 auto; }
+  h1 { font-family:Georgia,serif; font-size:24px; margin-bottom:6px; letter-spacing:0.03em; }
+  p.sub { color:var(--soft); font-size:13.5px; margin-bottom:22px; }
+  .take { background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:12px; display:flex; flex-direction:column; gap:10px; }
+  .take.rec { border-color:rgba(255,149,0,0.68); }
+  .take.scifi { border-color:rgba(56,189,248,0.45); }
+  .head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .tag { font-family:monospace; font-size:11px; color:var(--amber); background:rgba(255,149,0,0.14); padding:2px 8px; border-radius:99px; }
+  .tag.blue { color:var(--blue); background:rgba(56,189,248,0.14); }
+  audio { width:100%; height:36px; }
+  .meta { font-size:12.5px; color:var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <h1>EL UMBRAL — Voz en contexto real (con cama y ducking)</h1>
+  <p class="sub">Mezcladas con <code>tools/music_mix.py</code> (<code>--duck-db 6 --music-gain-db -10.46</code>, <code>-18 LUFS</code>). Juzga la voz <strong>en ambiente</strong>, no en seco.</p>
+
+  <div class="take rec">
+    <div class="head"><strong>1 · Terror / Mitos · <code>take-2-radio-dark</code> + cama oscura</strong><span class="tag">F0 106 Hz · metal -19.6 dB · cent 1409 Hz</span></div>
+    <div class="meta">La que cae exactamente entre REF 3 (Casa Poseída) y REF 4 (Krampus) en oscuridad espectral.</div>
+    <audio controls preload="metadata" src="demos/demo-terror-dark.wav"></audio>
+  </div>
+
+  <div class="take scifi">
+    <div class="head"><strong>2 · Sci-Fi · <code>take-2-radio-dark</code> + cama ambient fría</strong><span class="tag blue">A minor · minimalista · -18 LUFS</span></div>
+    <div class="meta">La misma voz sobre un fondo frío/tecnológico para probar su versatilidad en Ciencia Ficción.</div>
+    <audio controls preload="metadata" src="demos/demo-scifi-dark.wav"></audio>
+  </div>
+
+  <div class="take">
+    <div class="head"><strong>3 · Comparación · <code>take-2-radio-bal</code> + cama oscura</strong><span class="tag">metal -17.5 dB · cent 1802 Hz</span></div>
+    <div class="meta">Un poco más de aire/dicción (más cercana a REF 1 <em>Nuestro Insólito Universo</em>).</div>
+    <audio controls preload="metadata" src="demos/demo-terror-bal.wav"></audio>
+  </div>
+</main>
+</body>
+</html>

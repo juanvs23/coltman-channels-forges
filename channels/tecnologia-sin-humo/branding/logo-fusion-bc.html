@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecnología Sin Humo — Fusiones B + C</title>
+<style>
+  :root {
+    --bg: #0D1114;
+    --surface: #141A1F;
+    --surface-2: #1B2329;
+    --line: rgba(255,255,255,0.09);
+    --line-strong: rgba(255,255,255,0.18);
+    --ink: #F2F5F3;
+    --ink-soft: #9AA6A0;
+    --lime: #8BE02C;
+    --lime-dim: rgba(139,224,44,0.14);
+    --lime-glow: rgba(139,224,44,0.28);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #080B0D;
+    color: var(--ink);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.45;
+    padding-bottom: 80px;
+  }
+  .mono { font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+  .dock {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(13,17,20,0.92); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line-strong);
+    padding: 12px 24px;
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+  }
+  .dock-title { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 14px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 10px var(--lime); }
+  .dock-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn {
+    background: var(--surface-2); color: var(--ink); border: 1px solid var(--line-strong);
+    padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer;
+    transition: border-color .15s, background .15s, color .15s;
+  }
+  .btn:hover { border-color: var(--lime); }
+  .btn.active { background: var(--lime); color: #0B0F0A; border-color: var(--lime); }
+  .sep { width: 1px; height: 22px; background: var(--line-strong); margin: 0 4px; }
+
+  main { max-width: 1260px; margin: 0 auto; padding: 28px 24px 0; }
+  h1 { font-size: 26px; letter-spacing: -0.02em; margin-bottom: 6px; }
+  .sub { color: var(--ink-soft); font-size: 14px; margin-bottom: 26px; }
+  section { margin-bottom: 40px; }
+  h2 {
+    font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--lime); margin-bottom: 14px; display: flex; align-items: center; gap: 10px;
+  }
+  h2 span.count { color: var(--ink-soft); font-weight: 500; font-size: 12px; text-transform: none; letter-spacing: 0; }
+
+  .logo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px; cursor: pointer; transition: border-color .18s, transform .15s;
+  }
+  .card:hover { border-color: rgba(139,224,44,0.5); }
+  .card.selected { border-color: var(--lime); box-shadow: 0 0 0 1px var(--lime-glow); }
+  .card-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+  .card-head h3 { font-size: 15px; font-weight: 700; }
+  .badge { font-size: 10.5px; padding: 2px 8px; border-radius: 99px; background: var(--lime-dim); color: var(--lime); font-weight: 600; }
+  .badge.muted { background: rgba(255,255,255,0.06); color: var(--ink-soft); }
+  .logo-stage {
+    display: flex; align-items: center; justify-content: space-around; gap: 10px;
+    background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 10px; margin-bottom: 12px;
+  }
+  .size-box { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .size-box small { font-size: 10px; color: var(--ink-soft); }
+  .circle { border-radius: 50%; overflow: hidden; display: grid; place-items: center; background: var(--bg); }
+  .circle.s132 { width: 126px; height: 126px; border: 1px solid rgba(255,255,255,0.08); }
+  .circle.s64 { width: 64px; height: 64px; border: 1px solid rgba(255,255,255,0.08); }
+  .circle.s36 { width: 36px; height: 36px; }
+  .circle svg { width: 100%; height: 100%; display: block; }
+  .notes { font-size: 12.5px; color: var(--ink-soft); }
+  .notes strong { color: var(--ink); }
+
+  /* Banners */
+  .banner-wrap { margin-bottom: 24px; }
+  .banner-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 13px; }
+  .banner-frame {
+    position: relative; width: 100%; aspect-ratio: 16 / 9;
+    background: var(--bg); border-radius: 10px; overflow: hidden; border: 1px solid var(--line-strong);
+  }
+  .banner-frame svg.bg-art { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .safe-guide {
+    position: absolute; left: 50%; top: 50%;
+    width: 48.242%; height: 23.472%; transform: translate(-50%, -50%);
+    border: 2px dashed #FF4D4F; pointer-events: none; display: none; z-index: 10;
+  }
+  .safe-guide::after {
+    content: "SAFE AREA MÓVIL 1235 × 338";
+    position: absolute; top: -20px; left: 0; font-size: 10px; font-weight: 700;
+    color: #FF4D4F; background: rgba(0,0,0,0.75); padding: 1px 6px; border-radius: 3px; font-family: monospace;
+  }
+  body.show-safe .safe-guide { display: block; }
+
+  .banner-safe-content {
+    position: absolute; left: 50%; top: 50%;
+    width: 48.242%; height: 23.472%; transform: translate(-50%, -50%);
+    display: flex; align-items: center; justify-content: center;
+    gap: 3.2%; padding: 0 2.5%; z-index: 4;
+  }
+  .banner-logo-slot { height: 78%; aspect-ratio: 1 / 1; flex-shrink: 0; }
+  .banner-logo-slot svg { width: 100%; height: 100%; display: block; }
+  .banner-text { display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+  .b-eyebrow { font-size: clamp(8px, 0.85vw, 12px); letter-spacing: 0.14em; color: var(--lime); margin-bottom: 0.35em; text-transform: uppercase; font-weight: 600; }
+  .b-title { font-size: clamp(16px, 2.55vw, 34px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.05; white-space: nowrap; }
+  .b-title .accent { color: var(--lime); }
+  .b-sub { font-size: clamp(9px, 0.98vw, 13.5px); color: #C7D1CC; margin-top: 0.45em; white-space: nowrap; }
+  .b-sub b { color: var(--ink); font-weight: 600; }
+  .b-pill-row { display: flex; align-items: center; gap: 0.6em; margin-top: 0.55em; }
+  .b-pill { font-size: clamp(7px, 0.72vw, 10px); color: var(--lime); background: rgba(139,224,44,0.12); border: 1px solid rgba(139,224,44,0.35); padding: 0.22em 0.65em; border-radius: 4px; font-weight: 600; letter-spacing: 0.05em; }
+  .b-note { font-size: clamp(7px, 0.72vw, 10px); color: var(--ink-soft); }
+
+  /* Contrast test strip on YouTube light + dark */
+  .yt-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .yt-box {
+    border-radius: 10px; padding: 14px 18px; display: flex; align-items: center; gap: 14px;
+    border: 1px solid var(--line);
+  }
+  .yt-dark { background: #0F0F0F; color: #F1F1F1; }
+  .yt-light { background: #FFFFFF; color: #0F0F0F; border-color: #DCDCDC; }
+  .yt-av { width: 44px; height: 44px; border-radius: 50%; overflow: hidden; flex-shrink: 0; }
+  .yt-av svg { width: 100%; height: 100%; display: block; }
+</style>
+</head>
+<body class="show-safe">
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <!-- BC-1: Consola Blueprint (dark housing + dashed lime ring + terminal dots + check + cursor) -->
+    <symbol id="bc-1" viewBox="0 0 256 256">
+      <rect width="256" height="256" fill="#0D1114"/>
+      <circle cx="128" cy="128" r="108" fill="none" stroke="rgba(139,224,44,0.42)" stroke-width="5" stroke-dasharray="14 10"/>
+      <rect x="60" y="60" width="136" height="136" rx="28" fill="#141A1F" stroke="#F2F5F3" stroke-width="11"/>
+      <circle cx="90" cy="88" r="5.5" fill="#8BE02C"/>
+      <circle cx="108" cy="88" r="5.5" fill="#47554E"/>
+      <path d="M90 124 L118 152 L170 98" fill="none" stroke="#8BE02C" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="132" y="160" width="38" height="12" rx="5" fill="#F2F5F3"/>
+    </symbol>
+
+    <!-- BC-2: Núcleo Terminal (solid white core from C + terminal check/cursor from B + dashed lime ring) -->
+    <symbol id="bc-2" viewBox="0 0 256 256">
+      <rect width="256" height="256" fill="#0D1114"/>
+      <circle cx="128" cy="128" r="108" fill="none" stroke="rgba(139,224,44,0.46)" stroke-width="5" stroke-dasharray="14 10"/>
+      <rect x="62" y="62" width="132" height="132" rx="26" fill="#F2F5F3"/>
+      <!-- Top console dots -->
+      <circle cx="92" cy="88" r="6" fill="#0D1114"/>
+      <circle cx="112" cy="88" r="6" fill="#8BE02C"/>
+      <!-- Check cutout in dark charcoal -->
+      <path d="M90 128 L116 154 L168 98" fill="none" stroke="#0D1114" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Lime cursor bar -->
+      <rect x="130" y="162" width="40" height="13" rx="5" fill="#8BE02C"/>
+    </symbol>
+
+    <!-- BC-3: Módulo con Pads (dark console B + 4 thick lime pads from C + check + cursor) -->
+    <symbol id="bc-3" viewBox="0 0 256 256">
+      <rect width="256" height="256" fill="#0D1114"/>
+      <circle cx="128" cy="128" r="110" fill="none" stroke="rgba(242,245,243,0.12)" stroke-width="3"/>
+      <!-- Thick lime pads (2 per side) -->
+      <g fill="#8BE02C">
+        <rect x="94" y="34" width="20" height="22" rx="5"/>
+        <rect x="142" y="34" width="20" height="22" rx="5"/>
+        <rect x="94" y="200" width="20" height="22" rx="5"/>
+        <rect x="142" y="200" width="20" height="22" rx="5"/>
+        <rect x="34" y="94" width="22" height="20" rx="5"/>
+        <rect x="34" y="142" width="22" height="20" rx="5"/>
+        <rect x="200" y="94" width="22" height="20" rx="5"/>
+        <rect x="200" y="142" width="22" height="20" rx="5"/>
+      </g>
+      <rect x="60" y="60" width="136" height="136" rx="26" fill="#141A1F" stroke="#F2F5F3" stroke-width="11"/>
+      <circle cx="90" cy="88" r="5.5" fill="#8BE02C"/>
+      <circle cx="108" cy="88" r="5.5" fill="#47554E"/>
+      <path d="M90 124 L118 152 L170 98" fill="none" stroke="#8BE02C" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="132" y="160" width="38" height="12" rx="5" fill="#F2F5F3"/>
+    </symbol>
+
+    <!-- BC-4: Insignia Breakout (solid white core + open technical ring + dynamic lime check breaking out) -->
+    <symbol id="bc-4" viewBox="0 0 256 256">
+      <rect width="256" height="256" fill="#0D1114"/>
+      <!-- Open blueprint arc (gap at top-right for check) -->
+      <path d="M180 42 A106 106 0 1 0 226 112" fill="none" stroke="rgba(139,224,44,0.52)" stroke-width="6" stroke-dasharray="14 9" stroke-linecap="round"/>
+      <!-- 4 cardinal lime pads -->
+      <g fill="#8BE02C">
+        <rect x="116" y="42" width="24" height="16" rx="4"/>
+        <rect x="116" y="198" width="24" height="16" rx="4"/>
+        <rect x="42" y="116" width="16" height="24" rx="4"/>
+        <rect x="198" y="116" width="16" height="24" rx="4"/>
+      </g>
+      <!-- Solid white rounded square -->
+      <rect x="64" y="64" width="128" height="128" rx="26" fill="#F2F5F3"/>
+      <!-- Console dot pair -->
+      <circle cx="94" cy="90" r="6" fill="#0D1114"/>
+      <circle cx="114" cy="90" r="6" fill="#5A6660"/>
+      <!-- Cursor bar -->
+      <rect x="130" y="162" width="38" height="12" rx="5" fill="#0D1114"/>
+      <!-- Dynamic lime check breaking out of the square -->
+      <path d="M90 128 L118 156 L196 74" fill="none" stroke="#0D1114" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M90 128 L118 156 L196 74" fill="none" stroke="#8BE02C" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="dock">
+  <div class="dock-title">
+    <span class="dot"></span>
+    <span>Tecnología Sin Humo — Fusiones B + C</span>
+  </div>
+  <div class="dock-controls">
+    <span style="font-size:12px;color:var(--ink-soft)">Probar en banners:</span>
+    <button class="btn active" data-logo="bc-1">BC-1 · Consola</button>
+    <button class="btn" data-logo="bc-2">BC-2 · Núcleo</button>
+    <button class="btn" data-logo="bc-3">BC-3 · Pads</button>
+    <button class="btn" data-logo="bc-4">BC-4 · Breakout</button>
+    <div class="sep"></div>
+    <button class="btn active" id="toggleSafe">Guía safe area</button>
+  </div>
+</div>
+
+<main>
+  <h1>Fusiones de B (Terminal-check) + C (Blueprint)</h1>
+  <p class="sub">Haz clic en cualquier tarjeta o en la barra superior para verla en vivo en los dos banners y en la prueba de comentarios de YouTube (modo oscuro y claro).</p>
+
+  <section>
+    <h2>1. Cuatro fusiones <span class="count">legibilidad a 126 / 64 / 36 px</span></h2>
+    <div class="logo-grid">
+      <div class="card selected" data-card="bc-1">
+        <div class="card-head"><h3>BC-1 · Consola Blueprint</h3><span class="badge muted">Sobrio</span></div>
+        <div class="logo-stage">
+          <div class="size-box"><div class="circle s132"><svg><use href="#bc-1"/></svg></div><small>126 px</small></div>
+          <div class="size-box"><div class="circle s64"><svg><use href="#bc-1"/></svg></div><small>64 px</small></div>
+          <div class="size-box"><div class="circle s36"><svg><use href="#bc-1"/></svg></div><small>36 px</small></div>
+        </div>
+        <p class="notes">Carcasa oscura de <strong>B</strong> + anillo técnico punteado lima de <strong>C</strong>. Muy limpio, cero pads.</p>
+      </div>
+
+      <div class="card" data-card="bc-2">
+        <div class="card-head"><h3>BC-2 · Núcleo Terminal</h3><span class="badge">Más contraste</span></div>
+        <div class="logo-stage">
+          <div class="size-box"><div class="circle s132"><svg><use href="#bc-2"/></svg></div><small>126 px</small></div>
+          <div class="size-box"><div class="circle s64"><svg><use href="#bc-2"/></svg></div><small>64 px</small></div>
+          <div class="size-box"><div class="circle s36"><svg><use href="#bc-2"/></svg></div><small>36 px</small></div>
+        </div>
+        <p class="notes">Núcleo sólido blanco + anillo de <strong>C</strong>, con los dos dots, check y cursor <code>_</code> lima de <strong>B</strong>.</p>
+      </div>
+
+      <div class="card" data-card="bc-3">
+        <div class="card-head"><h3>BC-3 · Módulo con Pads</h3><span class="badge muted">50 / 50</span></div>
+        <div class="logo-stage">
+          <div class="size-box"><div class="circle s132"><svg><use href="#bc-3"/></svg></div><small>126 px</small></div>
+          <div class="size-box"><div class="circle s64"><svg><use href="#bc-3"/></svg></div><small>64 px</small></div>
+          <div class="size-box"><div class="circle s36"><svg><use href="#bc-3"/></svg></div><small>36 px</small></div>
+        </div>
+        <p class="notes">Consola oscura de <strong>B</strong> con los 8 pads gruesos lima de <strong>C</strong> (sin el anillo punteado para no recargar).</p>
+      </div>
+
+      <div class="card" data-card="bc-4">
+        <div class="card-head"><h3>BC-4 · Insignia Breakout</h3><span class="badge">Más dinámica</span></div>
+        <div class="logo-stage">
+          <div class="size-box"><div class="circle s132"><svg><use href="#bc-4"/></svg></div><small>126 px</small></div>
+          <div class="size-box"><div class="circle s64"><svg><use href="#bc-4"/></svg></div><small>64 px</small></div>
+          <div class="size-box"><div class="circle s36"><svg><use href="#bc-4"/></svg></div><small>36 px</small></div>
+        </div>
+        <p class="notes">Núcleo blanco + anillo abierto de <strong>C</strong>, 4 pads cardinales y el check lima de <strong>B</strong> rompiendo el marco.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Prueba en comentarios de YouTube <span class="count">modo oscuro y claro</span></h2>
+    <div class="yt-strip">
+      <div class="yt-box yt-dark">
+        <div class="yt-av"><svg><use class="banner-logo-use" href="#bc-1"/></svg></div>
+        <div><div style="font-size:13px;font-weight:700">@tecnologia-sinhumo</div><div style="font-size:12px;color:#AAAAAA">Cómo funciona por dentro y cuánto te cuesta implementarlo.</div></div>
+      </div>
+      <div class="yt-box yt-light">
+        <div class="yt-av"><svg><use class="banner-logo-use" href="#bc-1"/></svg></div>
+        <div><div style="font-size:13px;font-weight:700">@tecnologia-sinhumo</div><div style="font-size:12px;color:#606060">Cómo funciona por dentro y cuánto te cuesta implementarlo.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Vista en banners <span class="count">2560×1440 exacto</span></h2>
+    <div class="banner-wrap">
+      <div class="banner-meta"><span><strong>Banner 1 · Banco Técnico</strong> <span class="badge" style="margin-left:6px">Recomendado</span></span></div>
+      <div class="banner-frame">
+        <svg class="bg-art" viewBox="0 0 2560 1440" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <pattern id="grid1" width="64" height="64" patternUnits="userSpaceOnUse">
+              <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+            </pattern>
+            <radialGradient id="glow1" cx="50%" cy="50%" r="48%">
+              <stop offset="0%" stop-color="#8BE02C" stop-opacity="0.11"/>
+              <stop offset="55%" stop-color="#0D1114" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="vig1" cx="50%" cy="50%" r="65%">
+              <stop offset="55%" stop-color="transparent"/>
+              <stop offset="100%" stop-color="#050708" stop-opacity="0.72"/>
+            </radialGradient>
+          </defs>
+          <rect width="2560" height="1440" fill="#0D1114"/>
+          <rect width="2560" height="1440" fill="url(#grid1)"/>
+          <rect width="2560" height="1440" fill="url(#glow1)"/>
+          <g stroke="rgba(139,224,44,0.18)" stroke-width="2" fill="none">
+            <rect x="140" y="560" width="180" height="84" rx="10"/>
+            <rect x="240" y="720" width="210" height="76" rx="10"/>
+            <rect x="100" y="840" width="140" height="64" rx="10"/>
+            <path d="M320 602 H430 V720"/><path d="M170 644 V840"/><path d="M450 758 H585"/>
+            <circle cx="585" cy="758" r="6" fill="#8BE02C" fill-opacity="0.35"/>
+          </g>
+          <g stroke="rgba(255,255,255,0.13)" stroke-width="2" fill="none">
+            <rect x="2190" y="540" width="220" height="84" rx="10"/>
+            <rect x="2060" y="690" width="240" height="84" rx="10"/>
+            <rect x="2250" y="840" width="160" height="64" rx="10"/>
+            <path d="M2190 582 H2005 V732 H2060"/><path d="M2330 774 V840"/><path d="M2060 732 H1955"/>
+            <circle cx="1955" cy="732" r="6" fill="#F2F5F3" fill-opacity="0.3"/>
+          </g>
+          <rect x="0" y="0" width="2560" height="5" fill="#8BE02C" opacity="0.75"/>
+          <rect x="0" y="1435" width="2560" height="5" fill="#8BE02C" opacity="0.35"/>
+          <rect width="2560" height="1440" fill="url(#vig1)"/>
+        </svg>
+        <div class="banner-safe-content">
+          <div class="banner-logo-slot"><svg><use class="banner-logo-use" href="#bc-1"/></svg></div>
+          <div class="banner-text">
+            <div class="b-eyebrow mono">// doc · versión · sin hype</div>
+            <div class="b-title">TECNOLOGÍA <span class="accent">SIN HUMO</span></div>
+            <div class="b-sub"><b>Qué es</b> · <b>Cómo funciona</b> · <b>Costo</b> · <b>Cómo te afecta</b></div>
+            <div class="b-pill-row">
+              <span class="b-pill mono">MAR Y JUE</span>
+              <span class="b-note">1 episodio · 1 herramienta o sistema</span>
+            </div>
+          </div>
+        </div>
+        <div class="safe-guide"></div>
+      </div>
+    </div>
+
+    <div class="banner-wrap">
+      <div class="banner-meta"><span><strong>Banner 2 · Terminal Editorial</strong></span></div>
+      <div class="banner-frame">
+        <svg class="bg-art" viewBox="0 0 2560 1440" preserveAspectRatio="xMidYMid slice">
+          <rect width="2560" height="1440" fill="#0B0E11"/>
+          <g stroke="rgba(255,255,255,0.025)" stroke-width="1">
+            <line x1="0" y1="240" x2="2560" y2="240"/><line x1="0" y1="508" x2="2560" y2="508"/>
+            <line x1="0" y1="932" x2="2560" y2="932"/><line x1="0" y1="1200" x2="2560" y2="1200"/>
+          </g>
+          <g fill="rgba(154,166,160,0.08)" font-family="monospace" font-size="22">
+            <text x="120" y="610">$ spec --verify version</text>
+            <text x="120" y="646">source: official-docs</text>
+            <text x="120" y="682">hype:   false</text>
+            <text x="2060" y="610">cost_check: enabled</text>
+            <text x="2060" y="646">demo:       real-task</text>
+            <text x="2060" y="682">status:     measured</text>
+          </g>
+          <rect x="0" y="0" width="12" height="1440" fill="#8BE02C"/>
+        </svg>
+        <div class="banner-safe-content">
+          <div class="banner-logo-slot"><svg><use class="banner-logo-use" href="#bc-1"/></svg></div>
+          <div class="banner-text" style="border-left:4px solid var(--lime); padding-left:18px;">
+            <div class="b-eyebrow mono">TECNOLOGÍA, HERRAMIENTAS Y SISTEMAS</div>
+            <div class="b-title">TECNOLOGÍA <span class="accent">SIN HUMO</span></div>
+            <div class="b-sub">Cómo funciona por dentro y qué te cuesta de verdad.</div>
+            <div class="b-pill-row"><span class="b-pill mono">NUEVO VIDEO · MAR Y JUE</span></div>
+          </div>
+        </div>
+        <div class="safe-guide"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+  const buttons = document.querySelectorAll('[data-logo]');
+  const uses = document.querySelectorAll('.banner-logo-use');
+  const cards = document.querySelectorAll('[data-card]');
+  function selectLogo(id) {
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.logo === id));
+    cards.forEach(c => c.classList.toggle('selected', c.dataset.card === id));
+    uses.forEach(u => u.setAttribute('href', '#' + id));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => selectLogo(btn.dataset.logo)));
+  cards.forEach(card => card.addEventListener('click', () => selectLogo(card.dataset.card)));
+  const toggleSafe = document.getElementById('toggleSafe');
+  toggleSafe.addEventListener('click', () => {
+    document.body.classList.toggle('show-safe');
+    toggleSafe.classList.toggle('active', document.body.classList.contains('show-safe'));
+  });
+</script>
+</body>
+</html>

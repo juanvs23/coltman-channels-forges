@@ -1,0 +1,89 @@
+{
+  "target": "channels/el-umbral/branding/audio/candidates-v1",
+  "register": "male",
+  "max_metal_db": -14.0,
+  "warn_sibilance_db": -12.0,
+  "total": 6,
+  "passed": 2,
+  "rejected": 4,
+  "all_rejected": false,
+  "results": [
+    {
+      "file": "channels/el-umbral/branding/audio/candidates-v1/take-0.wav",
+      "sr": 24000,
+      "dur_s": 24.96,
+      "rms_db": -19.7,
+      "cent_hz": 2129.0,
+      "metal_db": -18.2,
+      "sibilance_db": -20.7,
+      "status": "PASS",
+      "flags": []
+    },
+    {
+      "file": "channels/el-umbral/branding/audio/candidates-v1/take-2.wav",
+      "sr": 24000,
+      "dur_s": 24.24,
+      "rms_db": -22.0,
+      "cent_hz": 2331.0,
+      "metal_db": -14.1,
+      "sibilance_db": -20.2,
+      "status": "PASS",
+      "flags": []
+    },
+    {
+      "file": "channels/el-umbral/branding/audio/candidates-v1/take-1.wav",
+      "sr": 24000,
+      "dur_s": 25.36,
+      "rms_db": -22.1,
+      "cent_hz": 2552.0,
+      "metal_db": -12.7,
+      "sibilance_db": -15.5,
+      "status": "REJECT_SHRILL",
+      "flags": [
+        "REJECT_SHRILL"
+      ]
+    },
+    {
+      "file": "channels/el-umbral/branding/audio/candidates-v1/take-4.wav",
+      "sr": 24000,
+      "dur_s": 25.28,
+      "rms_db": -24.3,
+      "cent_hz": 3114.0,
+      "metal_db": -9.6,
+      "sibilance_db": -9.9,
+      "status": "REJECT_SHRILL",
+      "flags": [
+        "REJECT_SHRILL",
+        "WARN_SIBILANT"
+      ]
+    },
+    {
+      "file": "channels/el-umbral/branding/audio/candidates-v1/take-3.wav",
+      "sr": 24000,
+      "dur_s": 26.0,
+      "rms_db": -21.6,
+      "cent_hz": 3222.0,
+      "metal_db": -8.9,
+      "sibilance_db": -9.8,
+      "status": "REJECT_SHRILL",
+      "flags": [
+        "REJECT_SHRILL",
+        "WARN_SIBILANT"
+      ]
+    },
+    {
+      "file": "channels/el-umbral/branding/audio/candidates-v1/take-5.wav",
+      "sr": 24000,
+      "dur_s": 23.12,
+      "rms_db": -22.9,
+      "cent_hz": 3416.0,
+      "metal_db": -7.8,
+      "sibilance_db": -7.5,
+      "status": "REJECT_SHRILL",
+      "flags": [
+        "REJECT_SHRILL",
+        "WARN_SIBILANT"
+      ]
+    }
+  ]
+}

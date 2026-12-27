@@ -1,0 +1,58 @@
+# Semantic SFX map — Tecnología Sin Humo (reuses global factory assets, zero duplicate MP3s)
+#   - Binaries: assets/sfx/ (Pixabay Content License, CREDITS.md)
+#   - Rules:    python3 tools/load.py sfx <name> (catalogs/sfx/)
+#   - Mixer:    python3 tools/sfx_mix.py
+
+channel: tecnologia-sin-humo
+catalog_root: catalogs/sfx
+assets_root: assets/sfx
+
+cues:
+  # Intro / Outro CRT choreography
+  crt_power_on:
+    sfx: ping
+    note: subtle monitor wake from center (no harsh glitch)
+  pad_grow:
+    sfx: click-soft
+    note: light tick as the 8 chip pads extend
+  check_bounce:
+    sfx: chime
+    note: clean confirmation when lime checkmark bounces in
+  ring_fill_done:
+    sfx: notification
+    note: crisp resolve when outer ring reaches 100%
+  crt_power_off:
+    sfx: whoosh-short
+    note: subtle reverse collapse to center dot
+
+  # Infographic motion grammar (1 effect = 1 meaning)
+  node_enter:
+    sfx: pop
+    note: default fade-in / grow for layers, nodes, bars, logos
+  data_pulse:
+    sfx: click
+    note: active packet/signal moving across sequence or flow diagram
+  code_reveal:
+    sfx: typing
+    note: brief subtle terminal reveal (max ~1.0s, never distracting)
+  code_step:
+    sfx: key-press
+    note: active line step inside code/diff panel
+  section_transition:
+    sfx: whoosh-short
+    note: pillar change (01 -> 02 -> 03 -> 04)
+  build_reveal:
+    sfx: riser
+    note: brief build before key benchmark or verdict reveal
+  verified_stamp:
+    sfx: chime
+    note: VERIFICADO EN DOC stamp
+  cost_warning:
+    sfx: notification
+    note: TRADE-OFF / COSTO matrix reveal
+  hype_strikethrough:
+    sfx: error
+    note: HUMO / MARKETING stamp or red strikethrough (used sparingly)
+  dry_punch_pause:
+    sfx: impact-bass-1
+    note: rare low accent on dry-humor reveal ("se rompe como una galleta")

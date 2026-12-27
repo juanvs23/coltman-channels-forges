@@ -1,0 +1,7 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "instruct": "Hombre de 35 años hablando frente a un micrófono de estudio cálido y cercano. Voz masculina clara, media-grave, con buen cuerpo natural en el pecho, timbre limpio y mate, cero sonido metálico, cero resonancia nasal o de lata, cero sibilancia brillante. Estilo de ingeniero senior pragmático explicando tecnología sin humo: seguro, ágil, conversacional y con un toque de humor seco e ironía fina sin exagerar ni perder seriedad. Dicción nítida, español neutro latinoamericano.",
+  "preview_text": "Vamos a ver cómo funciona este sistema por dentro, sin humo y con la documentación abierta. En líneas generales, la herramienta es excelente y resuelve el problema real en minutos. Pero ojo con este detalle: parece que esto se les cayó de la mesa porque simplemente no lo colocaron, y esta otra pieza, en cuanto la fuerzas un poco, se rompe como una galleta.",
+  "language": "Spanish",
+  "seed": null
+}

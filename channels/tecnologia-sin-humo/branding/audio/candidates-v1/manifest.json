@@ -1,0 +1,62 @@
+[
+  {
+    "take": 0,
+    "wav": "candidates-v1/take-0.wav",
+    "sec": 24.4,
+    "sr": 24000,
+    "dur_s": 24.4,
+    "rms_db": -20.2,
+    "cent_hz": 2156.0,
+    "metal_db": -16.8
+  },
+  {
+    "take": 1,
+    "wav": "candidates-v1/take-1.wav",
+    "sec": 20.7,
+    "sr": 24000,
+    "dur_s": 23.36,
+    "rms_db": -18.9,
+    "cent_hz": 2257.0,
+    "metal_db": -9.6
+  },
+  {
+    "take": 2,
+    "wav": "candidates-v1/take-2.wav",
+    "sec": 23.1,
+    "sr": 24000,
+    "dur_s": 25.84,
+    "rms_db": -20.5,
+    "cent_hz": 2222.0,
+    "metal_db": -11.2
+  },
+  {
+    "take": 3,
+    "wav": "candidates-v1/take-3.wav",
+    "sec": 23.5,
+    "sr": 24000,
+    "dur_s": 24.48,
+    "rms_db": -22.3,
+    "cent_hz": 2612.0,
+    "metal_db": -12.2
+  },
+  {
+    "take": 4,
+    "wav": "candidates-v1/take-4.wav",
+    "sec": 19.7,
+    "sr": 24000,
+    "dur_s": 21.28,
+    "rms_db": -22.2,
+    "cent_hz": 2054.0,
+    "metal_db": -14.2
+  },
+  {
+    "take": 5,
+    "wav": "candidates-v1/take-5.wav",
+    "sec": 17.5,
+    "sr": 24000,
+    "dur_s": 19.44,
+    "rms_db": -19.8,
+    "cent_hz": 2121.0,
+    "metal_db": -14.6
+  }
+]

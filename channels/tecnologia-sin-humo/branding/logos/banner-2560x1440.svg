@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1440" width="2560" height="1440">
+  <defs>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#8BE02C" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#0D1114" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="50%" cy="50%" r="65%">
+      <stop offset="55%" stop-color="transparent"/>
+      <stop offset="100%" stop-color="#050708" stop-opacity="0.72"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Unified charcoal background + subtle grid + glow -->
+  <rect width="2560" height="1440" fill="#0D1114"/>
+  <rect width="2560" height="1440" fill="url(#grid)"/>
+  <rect width="2560" height="1440" fill="url(#glow)"/>
+
+  <!-- Left blueprint nodes (TV/Desktop atmosphere, outside mobile safe zone) -->
+  <g stroke="rgba(139,224,44,0.20)" stroke-width="2" fill="none">
+    <rect x="140" y="560" width="180" height="84" rx="10"/>
+    <rect x="240" y="720" width="210" height="76" rx="10"/>
+    <rect x="100" y="840" width="140" height="64" rx="10"/>
+    <path d="M320 602 H430 V720"/>
+    <path d="M170 644 V840"/>
+    <path d="M450 758 H585"/>
+    <circle cx="585" cy="758" r="6" fill="#8BE02C" fill-opacity="0.4"/>
+  </g>
+
+  <!-- Right blueprint nodes -->
+  <g stroke="rgba(255,255,255,0.14)" stroke-width="2" fill="none">
+    <rect x="2190" y="540" width="220" height="84" rx="10"/>
+    <rect x="2060" y="690" width="240" height="84" rx="10"/>
+    <rect x="2250" y="840" width="160" height="64" rx="10"/>
+    <path d="M2190 582 H2005 V732 H2060"/>
+    <path d="M2330 774 V840"/>
+    <path d="M2060 732 H1955"/>
+    <circle cx="1955" cy="732" r="6" fill="#F2F5F3" fill-opacity="0.32"/>
+  </g>
+
+  <!-- Subtle top & bottom accent hairlines (no thick side neon bars) -->
+  <rect x="0" y="0" width="2560" height="6" fill="#8BE02C" opacity="0.78"/>
+  <rect x="0" y="1434" width="2560" height="6" fill="#8BE02C" opacity="0.38"/>
+
+  <!-- Centered lockup inside mobile safe area (1235x338: x=662..1897, y=551..889) -->
+  <g transform="translate(708, 594)">
+    <!-- Official bc4-8pads-breakout mark scaled to 252x252 -->
+    <g transform="scale(0.984375)">
+      <g fill="#8BE02C">
+        <rect x="92" y="34" width="22" height="22" rx="5"/>
+        <rect x="142" y="34" width="22" height="22" rx="5"/>
+        <rect x="92" y="200" width="22" height="22" rx="5"/>
+        <rect x="142" y="200" width="22" height="22" rx="5"/>
+        <rect x="34" y="92" width="22" height="22" rx="5"/>
+        <rect x="34" y="142" width="22" height="22" rx="5"/>
+        <rect x="200" y="92" width="22" height="22" rx="5"/>
+        <rect x="200" y="142" width="22" height="22" rx="5"/>
+      </g>
+      <rect x="58" y="58" width="140" height="140" rx="28" fill="#F2F5F3" stroke="#000000" stroke-width="2.5"/>
+      <circle cx="90" cy="86" r="6.5" fill="#0D1114"/>
+      <circle cx="111" cy="86" r="6.5" fill="#5A6660"/>
+      <rect x="132" y="164" width="42" height="13" rx="5" fill="#0D1114"/>
+      <path d="M88 128 L118 158 L206 66" fill="none" stroke="#0D1114" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M88 128 L118 158 L206 66" fill="none" stroke="#8BE02C" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Text lockup -->
+    <g transform="translate(280, 38)">
+      <text x="0" y="24" fill="#8BE02C" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="22" font-weight="700" letter-spacing="3">// DOC · VERSIÓN · SIN HYPE</text>
+      <text x="0" y="96" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="63" font-weight="800" letter-spacing="-1.2">
+        <tspan fill="#F2F5F3">TECNOLOGÍA </tspan><tspan fill="#8BE02C">SIN HUMO</tspan>
+      </text>
+      <text x="0" y="142" fill="#C7D1CC" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="27" font-weight="500">
+        Qué es · Cómo funciona · Costo · Cómo te afecta
+      </text>
+      <!-- Pill + cadence -->
+      <rect x="0" y="168" width="168" height="36" rx="6" fill="rgba(139,224,44,0.14)" stroke="rgba(139,224,44,0.45)" stroke-width="2"/>
+      <text x="84" y="193" text-anchor="middle" fill="#8BE02C" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="19" font-weight="700" letter-spacing="1.5">MAR Y JUE</text>
+      <text x="190" y="193" fill="#9AA6A0" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22">1 episodio · 1 herramienta, lenguaje o sistema</text>
+    </g>
+  </g>
+
+  <rect width="2560" height="1440" fill="url(#vig)"/>
+</svg>

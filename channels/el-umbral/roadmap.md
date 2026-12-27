@@ -7,12 +7,21 @@ Fecha base: 2026-12-20.
 
 - Plantar las bases hoy; preparar cada canal por etapas.
 - Probar con los agentes de escritura actuales; si no convencen, se cambian por otros.
+- **3 categorías fijadas (2026-12-27):**
+  1. **Mitos:** cuentos basados en personajes populares/folclore (ej. *El Silbón*). **NO mitología griega.**
+  2. **Sci-Fi:** ciencia ficción en general (anomalías, futuro, espacio, *«¿qué pasaría si?»*).
+  3. **Terror / Suspense:** relatos oscuros autoconclusivos con giro y eco.
+- **Voz (decisión operador, 2026-12-27):** basada en modificación/inspiración de la cadencia y timbre de `Nuestro Insólito Universo — Huevo y el equinoccio.wav` (filtrada con `voice-forge voice-screen`, `metal_db <= -14 dB`).
+- **Música:** variada según la ambientación de cada episodio/categoría (folclore nocturno oscuro, synth sci-fi atmosférico, terror/suspense contenido).
 - **Estructura base principal:** 5 secciones = **prólogo + 3 capítulos + epílogo** (arco `prologue/act1/act2/act3/epilogue` ya definido en el perfil). Es la base, no una camisa de fuerza: se valida por régimen.
 
 ## Bases ya plantadas
 
 - [x] Perfil de canal creado (`channels/el-umbral/profile.yaml`, validado).
 - [x] Voz del narrador creada y registrada (`catalogs/voices/guardian-del-umbral.yaml` + voice-forge `guardian-del-umbral`, slug mapeado). Smoke test IndexTTS OK.
+- [x] **Voz v2 aprobada en contexto (oído operador, 2026-12-27):** **`take-2-radio-dark`** (`F0_med 106.2 Hz`, `F0_p10 87.4 Hz`, `metal -19.6 dB`, `sib -24.3 dB`, `cent 1409 Hz`, curva mic dinámico SM7B) en `branding/audio/selected/`. Pendiente: importar/registrar slug definitivo en `voice-forge` + `workers/voice-slugs.yaml`.
+- [x] **Identidad visual v1 aprobada (2026-12-27):** avatar arco ámbar conservado, banner `2560×1440` (`Mitos · Sci-Fi · Terror & Suspense`, `VIE Y DOM`) en `branding/brand.yaml`, y demo parallax 2.5D (`templates/components/preview.html`).
+- [x] **Excepción multi-voz teatral habilitada** en `agents/segmenter/SKILL.md` solo para `fiction-original` con `planning.anchors` + `--cast` explícito.
 - [x] Régimen resuelto: `fiction-original` (flujo: research/storytelling → write/screenwriter → retention → segmentation → produce → montage → seo → publish).
 - [x] Narrador-marco fijo decidido (El Guardián del Umbral) + cast de diálogo opcional por episodio.
 

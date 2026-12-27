@@ -1,0 +1,17 @@
+/* El Umbral — Design Tokens (source of truth: branding/brand.yaml) */
+:root {
+  --eu-bg: #080808;
+  --eu-bg-deep: #040404;
+  --eu-surface: #121110;
+  --eu-border: rgba(255, 149, 0, 0.20);
+  --eu-ink: #F4EFE6;
+  --eu-ink-soft: #A69B8D;
+  --eu-amber: #FF9500;
+  --eu-amber-soft: rgba(255, 149, 0, 0.14);
+  --eu-cat-mitos: #D97706;
+  --eu-cat-scifi: #38BDF8;
+  --eu-cat-terror: #B91C1C;
+  --eu-font-display: 'Georgia', 'Liberation Serif', serif;
+  --eu-font-body: 'Inter', 'Liberation Sans', sans-serif;
+  --eu-font-mono: 'JetBrains Mono', 'Liberation Mono', monospace;
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2560 1440" width="2560" height="1440">
+  <defs>
+    <radialGradient id="amberHalo" cx="50%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#FF9500" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#D97706" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="50%" cy="50%" r="68%">
+      <stop offset="52%" stop-color="transparent"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.82"/>
+    </radialGradient>
+    <clipPath id="avClip">
+      <circle cx="132" cy="132" r="128"/>
+    </clipPath>
+  </defs>
+
+  <rect width="2560" height="1440" fill="#080808"/>
+  <rect width="2560" height="1440" fill="url(#amberHalo)"/>
+
+  <!-- Subtle atmospheric arched doorway silhouettes on far sides (TV/Desktop depth, outside mobile safe zone) -->
+  <g stroke="rgba(255,149,0,0.14)" stroke-width="2" fill="none">
+    <path d="M220 980 V600 A130 130 0 0 1 480 600 V980"/>
+    <path d="M265 980 V615 A85 85 0 0 1 435 615 V980" stroke="rgba(255,149,0,0.08)"/>
+    <path d="M2080 980 V600 A130 130 0 0 1 2340 600 V980"/>
+    <path d="M2125 980 V615 A85 85 0 0 1 2295 615 V980" stroke="rgba(255,149,0,0.08)"/>
+  </g>
+
+  <!-- Subtle top & bottom amber hairlines -->
+  <rect x="0" y="0" width="2560" height="4" fill="#FF9500" opacity="0.55"/>
+  <rect x="0" y="1436" width="2560" height="4" fill="#FF9500" opacity="0.35"/>
+
+  <!-- Centered lockup inside mobile safe area (1235x338: x=662..1897, y=551..889) -->
+  <g transform="translate(792, 588)">
+    <!-- Existing iconic amber archway avatar -->
+    <g clip-path="url(#avClip)">
+      <image href="../../assets/branding/avatar-800.png" x="4" y="4" width="256" height="256" preserveAspectRatio="xMidYMid slice"/>
+    </g>
+    <circle cx="132" cy="132" r="128" fill="none" stroke="rgba(255,149,0,0.45)" stroke-width="3"/>
+
+    <!-- Text lockup -->
+    <g transform="translate(304, 42)">
+      <text x="0" y="22" fill="#FF9500" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="21" font-weight="700" letter-spacing="4">ANTOLOGÍA DE RELATOS</text>
+      <text x="0" y="100" fill="#F4EFE6" font-family="Georgia, Liberation Serif, serif" font-size="78" font-weight="700" letter-spacing="3">EL UMBRAL</text>
+      <text x="0" y="146" fill="#C9BEB0" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="27" font-weight="500">
+        Mitos · Sci-Fi · Terror &amp; Suspense
+      </text>
+      <!-- Pill + cadence -->
+      <rect x="0" y="172" width="168" height="36" rx="6" fill="rgba(255,149,0,0.14)" stroke="rgba(255,149,0,0.48)" stroke-width="2"/>
+      <text x="84" y="197" text-anchor="middle" fill="#FF9500" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="19" font-weight="700" letter-spacing="1.5">VIE Y DOM</text>
+      <text x="190" y="197" fill="#A69B8D" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22">Cada episodio cierra su propia puerta</text>
+    </g>
+  </g>
+
+  <rect width="2560" height="1440" fill="url(#vig)"/>
+</svg>

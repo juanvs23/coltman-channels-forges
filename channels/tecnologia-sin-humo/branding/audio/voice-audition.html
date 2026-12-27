@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecnología Sin Humo — Audición de Voz (6 tomas nuevas)</title>
+<style>
+  :root { --bg:#080B0D; --surface:#141A1F; --line:rgba(255,255,255,0.12); --ink:#F2F5F3; --soft:#9AA6A0; --lime:#8BE02C; --amber:#F5B841; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; padding:28px 22px 60px; }
+  main { max-width:960px; margin:0 auto; }
+  h1 { font-size:22px; margin-bottom:6px; }
+  p.sub { color:var(--soft); font-size:13.5px; margin-bottom:18px; }
+  .script-box {
+    background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--lime);
+    padding:12px 16px; border-radius:6px; font-size:13px; color:#C7D1CC; margin-bottom:22px;
+  }
+  .take {
+    background:var(--surface); border:1px solid var(--line); border-radius:10px;
+    padding:14px 16px; margin-bottom:10px; display:flex; flex-direction:column; gap:8px;
+  }
+  .take.best { border-color:rgba(139,224,44,0.6); }
+  .head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .head strong { font-size:15px; }
+  .tag { font-family:monospace; font-size:11px; color:var(--lime); background:rgba(139,224,44,0.12); padding:2px 8px; border-radius:99px; }
+  .tag.muted { color:var(--soft); background:rgba(255,255,255,0.06); }
+  .tag.amber { color:var(--amber); background:rgba(245,184,65,0.12); }
+  audio { width:100%; height:36px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tecnología Sin Humo — 6 tomas masculinas nuevas (Qwen3-TTS)</h1>
+  <p class="sub">Diseñadas desde cero: ingeniero senior pragmático, media-grave, humor seco dosificado, cero sonido metálico. Ordenadas de menor a mayor índice metálico (<code>metal_db</code>).</p>
+
+  <div class="script-box">
+    «Vamos a ver cómo funciona este sistema por dentro, sin humo y con la documentación abierta. En líneas generales, la herramienta es excelente y resuelve el problema real en minutos. Pero ojo con este detalle: parece que esto se les cayó de la mesa porque simplemente no lo colocaron, y esta otra pieza, en cuanto la fuerzas un poco, se rompe como una galleta.»
+  </div>
+
+  <div class="take best">
+    <div class="head"><strong>Take 0</strong><span class="tag">metal -16.8 dB (más limpia/cálida) · 2156 Hz · 24.4s</span></div>
+    <audio controls preload="metadata" src="candidates-v1/take-0.wav"></audio>
+  </div>
+
+  <div class="take">
+    <div class="head"><strong>Take 5</strong><span class="tag">metal -14.6 dB · 2121 Hz · 19.4s</span></div>
+    <audio controls preload="metadata" src="candidates-v1/take-5.wav"></audio>
+  </div>
+
+  <div class="take">
+    <div class="head"><strong>Take 4</strong><span class="tag">metal -14.2 dB · 2054 Hz · 21.3s</span></div>
+    <audio controls preload="metadata" src="candidates-v1/take-4.wav"></audio>
+  </div>
+
+  <div class="take">
+    <div class="head"><strong>Take 3</strong><span class="tag muted">metal -12.2 dB · 2612 Hz · 24.5s</span></div>
+    <audio controls preload="metadata" src="candidates-v1/take-3.wav"></audio>
+  </div>
+
+  <div class="take">
+    <div class="head"><strong>Take 2</strong><span class="tag muted">metal -11.2 dB · 2222 Hz · 25.8s</span></div>
+    <audio controls preload="metadata" src="candidates-v1/take-2.wav"></audio>
+  </div>
+
+  <div class="take">
+    <div class="head"><strong>Take 1</strong><span class="tag amber">metal -9.6 dB (más brillante) · 2257 Hz · 23.4s</span></div>
+    <audio controls preload="metadata" src="candidates-v1/take-1.wav"></audio>
+  </div>
+</main>
+</body>
+</html>

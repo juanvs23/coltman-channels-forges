@@ -1,0 +1,22 @@
+{
+  "channel": "tecnologia-sin-humo",
+  "date": "2026-12-27",
+  "status": "completed",
+  "selected": {
+    "take": 0,
+    "wav": "candidates-v1/take-0.wav",
+    "metal_db": -16.8,
+    "cent_hz": 2156,
+    "dur_s": 24.4,
+    "note": "Approved by operator ear for Tecnologia Sin Humo (warm, clear, zero shrillness)"
+  },
+  "labels": {
+    "0": "approved — Tecnologia Sin Humo main narrator",
+    "1": "unlabeled (brightest, metal_db -9.6 dB)",
+    "2": "rejected — too shrill (chillona, metal_db -11.2 dB)",
+    "3": "rejected — disliked (metal_db -12.2 dB)",
+    "4": "reserve — casual tone, usable for another channel (metal_db -14.2 dB)",
+    "5": "rejected — boxing commentator feel / shrill (metal_db -14.6 dB)"
+  },
+  "rule_learned": "Avoid shrill/metallic energy in 2-5 kHz (ISO 226 peak ear sensitivity / listener fatigue); prefer metal_db <= -14 dB as pre-filter."
+}

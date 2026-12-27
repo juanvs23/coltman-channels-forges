@@ -1,0 +1,7 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "instruct": "Hombre de 48 años narrando frente a un micrófono de estudio cálido, cercano y aterciopelado. Voz masculina grave-media, serena, redonda y con excelente cuerpo natural en el pecho, timbre mate y profundo, cero sonido metálico, cero chillidez, cero resonancia nasal o de lata, cero sibilancia brillante. Estilo clásico de narrador de relatos de misterio nocturno en español: pausado, enigmático, contenido y con peso en cada silencio, como quien abre una puerta antigua y te cuenta un mito popular, una anomalía de ciencia ficción o un relato de suspenso sin gritar ni exagerar. Dicción impecable, español neutro latinoamericano.",
+  "preview_text": "Esta noche la puerta no lleva a la historia de siempre. Cuando el llano se queda en silencio y el viento deja de mover los árboles, dicen que un silbido largo cruza la oscuridad. Parece lejano... pero quienes saben escucharlo entienden la regla demasiado tarde: si suena cerca, no hay peligro. Si suena lejos... ya está detrás de ti.",
+  "language": "Spanish",
+  "seed": null
+}

@@ -6,9 +6,13 @@ Régimen: `technical-documentation`. Idioma: `es`. Un canal = un idioma (versió
 ## Concepto (fijado)
 
 - **Promesa (repetible):** "Tomamos una herramienta o sistema y te mostramos cómo funciona por dentro y para qué te sirve de verdad. Sin FOMO, sin humo."
-- **Alcance:** tecnología y herramientas (no solo IA): IA/modelos, git, VPN, protocolos, sistemas, software, etc.
-- **Ángulo:** "cómo funciona por dentro" + "para qué te sirve en tu día a día" — reduciendo FOMO y humo (ej.: "todos dicen que Qwen4 es lo mejor; aquí te lo contamos sin humo").
-- **Formato fijo (modular/procedural):** gancho (mito/humo vs realidad) → qué es / cómo funciona por dentro (doc/spec/versión) → para qué te sirve (tarea real demostrada) → límites/costo real → cierre claro.
+- **Alcance:** tecnología en general (no solo IA): herramientas, lenguajes, protocolos, sistemas, dev-tools y software.
+- **Ángulo:** "cómo funciona por dentro" + "para qué te sirve en tu día a día" — reduciendo FOMO y humo.
+- **Formato fijo largo (1 episodio = 1 herramienta/lenguaje/sistema):** qué es → cómo funciona y para qué sirve → cuánto te cuesta implementarlo → cómo puedes utilizarlo y cómo te afecta.
+- **Formato fijo Shorts (1:3, `85–88 s`, máx `90 s`):**
+  - **Short 1:** qué es `<herramienta>`.
+  - **Short 2:** cómo funciona `<herramienta>` (con referencia breve de qué es).
+  - **Short 3:** cómo puedes utilizarla y cómo te afecta (con referencia breve de qué es + costo/límite clave si aplica).
 
 ## Regla dura (régimen technical-documentation)
 
@@ -40,11 +44,14 @@ Régimen: `technical-documentation`. Idioma: `es`. Un canal = un idioma (versió
   - [ ] Marca de agua de video; trailer para no suscritos + video destacado para suscritos; secciones/playlists en Home ("empieza aquí"/pilares).
   - [ ] Defaults de subida (plantilla descripción/hashtags/categoría), audiencia (no infantil salvo aplique), verificación teléfono (features).
 - [ ] **Acotar nicho de arranque** (para no volver genérico): elegir 1–2 carriles iniciales (ej. herramientas IA en práctica + dev-tools como git/docker) y criterio de selección.
-- [ ] **Plantilla formal technical-documentation** (M3): gancho-mito → cómo funciona (doc) → demo/tarea → límites → cierre.
+- [ ] **Plantilla formal technical-documentation** (M3): qué es → cómo funciona y para qué sirve → cuánto te cuesta implementarlo → cómo puedes utilizarlo y cómo te afecta (+ 3 Shorts fijados).
 - [ ] **Flujo de verificación de fuentes**: captura doc/spec + versión + sha256 + fecha; regla de “expira con versión”.
-- [ ] **Voz real (masculina)**: diseñar (VoiceDesign) + registrar en voice-forge + `workers/voice-slugs.yaml` + muestra aprobada.
-- [ ] **Estilo visual/animación**: capturas/diagramas/HTML (HyperFrames) para flujos y “por dentro”; presupuesto ≤180 imgs/ep.
-- [ ] **Música**: muestra ACE-Step aprobada (curious/calm) y loop.
+- [x] **Voz diseñada (oído operador, 2026-12-27):** **`Take 0`** aprobada (`metal_db -16.8 dB`, `2156 Hz`, `24.4 s`, `branding/audio/selected/`). `Take 4` en reserva casual. Pendiente: importar/registrar slug en `voice-forge` + `workers/voice-slugs.yaml`.
+- [x] **Identidad visual oficial v1 (`branding/brand.yaml`):** logo `bc4-8pads-breakout` (núcleo blanco `#F2F5F3` con borde negro `2.5px`, 8 pads lima gruesos, check breakout `#8BE02C`, sin anillo en estático), banner **Banco Técnico** `2560×1440` limpio (`safe area 1235×338` verificada), e **intro CRT** aceptados. **Cierre** = reverso por partes del intro (anillo se vacía → check sale → 8 patas se retraen → colapso CRT), sin tarjetas fijas de YouTube.
+- [x] **Kit visual animado (`templates/components/`):** aprobado (pilares, sellos, flujo SVG, timeline, donut %, trazo/tachadura, benchmarks, código/spec, matriz de costo, lower-third). Muestra Pro extra: `preview-infografias-pro.html` (stack por capas, mapa VRAM/RAM, secuencia, diff, comparativa, curva SVG).
+- **Política visual fijada:** **cero fotos de personas**; canal principalmente infográfico (HTML/CSS/SVG animado) + **logos oficiales de proyectos/productos** cuando se nombren (GitHub, Qwen, etc.).
+- [x] **Música aprobada (2026-12-27):** `tech-pulse-clean` (A, default, `114 BPM`, `LRA 3.1`) + `synth-dry-minimal` (B, `118 BPM`, `LRA 4.9`), nivel bajo fijo (`bed_db -6`, `music_gain_db -10.46`).
+- [x] **SFX mapeados (reutilización global, cero duplicados):** `channels/tecnologia-sin-humo/assets/sfx/sfx-map.yaml` apunta a `assets/sfx/` (Pixabay CC) alineado al intro/cierre CRT y a la gramática de infografías (`pop`, `chime`, `click`, `typing`, `key-press`, `whoosh-short`, `riser`, `error`, `impact-bass-1`).
 - [ ] **Piloto E2E (M1)**: 1 episodio (ej. “cómo funciona git por dentro” o “VPN: cómo funciona realmente”) corriendo cadena completa.
 - [ ] **Convención gemelo de idioma** (M5).
 

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecnología Sin Humo — Audición de Músicas Nuevas</title>
+<style>
+  :root { --bg:#080B0D; --surface:#141A1F; --line:rgba(255,255,255,0.12); --ink:#F2F5F3; --soft:#9AA6A0; --lime:#8BE02C; --amber:#F5B841; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; padding:28px 22px 60px; }
+  main { max-width:960px; margin:0 auto; }
+  h1 { font-size:22px; margin-bottom:6px; }
+  p.sub { color:var(--soft); font-size:13.5px; margin-bottom:22px; }
+  h2 { font-size:12px; letter-spacing:0.1em; text-transform:uppercase; color:var(--lime); margin:24px 0 10px; }
+  .track {
+    background:var(--surface); border:1px solid var(--line); border-radius:10px;
+    padding:14px 16px; margin-bottom:10px; display:flex; flex-direction:column; gap:8px;
+  }
+  .track.new { border-color:rgba(139,224,44,0.55); }
+  .head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .head strong { font-size:15px; }
+  .tag { font-family:monospace; font-size:11px; color:var(--lime); background:rgba(139,224,44,0.12); padding:2px 8px; border-radius:99px; }
+  .tag.amber { color:var(--amber); background:rgba(245,184,65,0.12); }
+  .tag.muted { color:var(--soft); background:rgba(255,255,255,0.06); }
+  .meta { font-size:12.5px; color:var(--soft); }
+  audio { width:100%; height:36px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tecnología Sin Humo — 3 muestras propias recién generadas</h1>
+  <p class="sub">Normalizadas a <code>-18.0 LUFS</code>, 60 s, sin voces. GPU ya liberada (<code>7.5 GB</code> libres).</p>
+
+  <h2>Nuevas candidatas para Tecnología Sin Humo</h2>
+
+  <div class="track new">
+    <div class="head"><strong>A · tsh-tech-pulse-a</strong><span class="tag">114 BPM · A minor · LRA 3.1 LU · -18.04 LUFS</span></div>
+    <div class="meta">ByteByteGo × downtempo — pulso electrónico limpio, analítico y ultra-parejo bajo voz.</div>
+    <audio controls preload="metadata" src="music/tsh-tech-pulse-a-60s.wav"></audio>
+  </div>
+
+  <div class="track new">
+    <div class="head"><strong>B · tsh-synth-dry-b</strong><span class="tag">118 BPM · E minor · LRA 4.9 LU · -17.99 LUFS</span></div>
+    <div class="meta">Fireship sobrio × downtempo — synth seco, ágil e inteligente (sin drops agresivos).</div>
+    <audio controls preload="metadata" src="music/tsh-synth-dry-b-60s.wav"></audio>
+  </div>
+
+  <div class="track new">
+    <div class="head"><strong>C · tsh-cost-sober-c</strong><span class="tag amber">76 BPM · A minor · LRA 10.6 LU · -17.99 LUFS</span></div>
+    <div class="meta">Contraparte sobria para <strong>03 · Costo real / límites / fallos</strong> (misma tonalidad que A).</div>
+    <audio controls preload="metadata" src="music/tsh-cost-sober-c-60s.wav"></audio>
+  </div>
+
+  <h2>Referencia A/B (ya usada en Dato vs Dato y En Contexto)</h2>
+
+  <div class="track">
+    <div class="head"><strong>electronica-downtempo (E2)</strong><span class="tag muted">106 BPM · D major · LRA 7.9</span></div>
+    <div class="meta">Comparación directa contra las 3 muestras nuevas (épicas ya descartadas).</div>
+    <audio controls preload="metadata" src="../../../dato-a-dato/branding/audio/music/electronica-suave-b-60s.wav"></audio>
+  </div>
+
+  <div class="track">
+    <div class="head"><strong>electronica-sobria</strong><span class="tag muted">72 BPM · D minor</span></div>
+    <div class="meta">Referencia sobria existente para comparar contra C.</div>
+    <audio controls preload="metadata" src="../../../dato-a-dato/branding/audio/music/electronica-sobria-60s.wav"></audio>
+  </div>
+</main>
+</body>
+</html>

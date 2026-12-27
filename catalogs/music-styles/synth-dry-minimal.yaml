@@ -1,0 +1,22 @@
+# synth-dry-minimal — Tecnologia Sin Humo approved secondary bed (B, operator 2026-12-27).
+# Crisp dry minimal synthwave-influenced pulse for agile segments and dry-humor turns (LRA 4.9).
+# RULES only: model prompts and exact captions live outside `catalogs/`.
+status: approved
+character: sleek minimal tech documentary electronic underscore with tight dry muted pulse
+anchor: cool smart engineering energy without frantic speed, wide open midrange for voiceover clarity
+instrumentation:
+  - tight dry muted bass synth pulse
+  - crisp restrained drum machine beat with soft kick and delicate snare tick
+  - subtle muted retro-modern synth arpeggio
+bpm_band: [112, 124]
+key_family: minor
+dynamics: steady even unobtrusive bed under narration, always kept low (bed_db -6, music_gain_db -10.46)
+forbidden:
+  - vocals
+  - lyrics
+  - aggressive drops
+  - distortion
+  - heavy guitars
+  - orchestral strings
+  - brass
+  - choir

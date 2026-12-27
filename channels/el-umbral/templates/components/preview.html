@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Umbral — Banner Oficial &amp; Demo Parallax 2.5D</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--eu-bg-deep); color: var(--eu-ink); font-family: var(--eu-font-body);
+    padding: 22px 20px 110px; display: flex; flex-direction: column; align-items: center;
+  }
+  main { width: 100%; max-width: 1120px; }
+  .head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+  h1 { font-family: var(--eu-font-display); font-size: 24px; letter-spacing: 0.04em; color: var(--eu-ink); }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tab {
+    background: var(--eu-surface); color: var(--eu-ink-soft); border: 1px solid var(--eu-border);
+    padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .tab.active { background: var(--eu-amber); color: #090704; border-color: var(--eu-amber); }
+  .view { display: none; }
+  .view.active { display: block; }
+
+  /* Banner showcase */
+  .banner-box { border: 1px solid var(--eu-border); border-radius: 10px; overflow: hidden; background: var(--eu-bg); }
+  .banner-box img { width: 100%; height: auto; display: block; }
+  .row { display: flex; justify-content: space-between; align-items: center; margin: 12px 0; }
+  .btn-sm { background: var(--eu-surface); color: var(--eu-ink); border: 1px solid var(--eu-border); padding: 6px 12px; border-radius: 6px; font-size: 12px; cursor: pointer; }
+  .btn-sm.active { background: var(--eu-amber); color: #090704; border-color: var(--eu-amber); }
+
+  /* 2.5D Parallax Demo Stage */
+  .stage {
+    position: relative; width: 100%; aspect-ratio: 16 / 9; background: #050505;
+    border: 1px solid var(--eu-border); border-radius: 12px; overflow: hidden;
+  }
+  .layer { position: absolute; inset: -6%; width: 112%; height: 112%; will-change: transform, opacity; }
+  .cat-bar {
+    position: absolute; top: 28px; left: 36px; z-index: 20;
+    font-family: var(--eu-font-mono); font-size: 12px; letter-spacing: 0.14em;
+    padding: 6px 12px; border-radius: 4px; border: 1px solid currentColor;
+    background: rgba(8,8,8,0.82); color: var(--eu-amber); text-transform: uppercase;
+  }
+  .title-overlay {
+    position: absolute; inset: 0; z-index: 18; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center; pointer-events: none;
+  }
+  .title-overlay h2 {
+    font-family: var(--eu-font-display); font-size: clamp(28px, 4.4vw, 60px);
+    letter-spacing: 0.1em; text-shadow: 0 6px 32px #000;
+  }
+  .title-overlay p { font-size: clamp(13px, 1.3vw, 18px); color: #D7CBB9; margin-top: 8px; text-shadow: 0 2px 14px #000; }
+  .vignette {
+    position: absolute; inset: 0; z-index: 15; pointer-events: none;
+    background: radial-gradient(circle at 50% 48%, transparent 34%, rgba(0,0,0,0.86) 100%);
+  }
+
+  /* Floating Play/Pause + Slider dock */
+  .dock {
+    position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); z-index: 100;
+    background: rgba(18,17,16,0.95); backdrop-filter: blur(12px);
+    border: 1px solid var(--eu-border); border-radius: 999px;
+    padding: 8px 14px; display: flex; align-items: center; gap: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6); width: min(740px, calc(100vw - 24px));
+  }
+  .dock button {
+    background: #1C1A18; color: var(--eu-ink); border: 1px solid var(--eu-border);
+    border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .dock button.primary { background: var(--eu-amber); color: #090704; border-color: var(--eu-amber); }
+  .dock input[type="range"] { flex: 1; accent-color: var(--eu-amber); cursor: pointer; }
+  .dock .time { font-family: var(--eu-font-mono); font-size: 11px; color: var(--eu-ink-soft); min-width: 78px; text-align: right; }
+</style>
+</head>
+<body>
+<main>
+  <div class="head">
+    <h1>EL UMBRAL — Visual &amp; Parallax 2.5D</h1>
+    <div class="tabs">
+      <button class="tab active" data-view="parallax">Demo Parallax 2.5D</button>
+      <button class="tab" data-view="banner">Banner Oficial (2560×1440)</button>
+    </div>
+  </div>
+
+  <!-- VIEW 1: 2.5D PARALLAX DEMO -->
+  <div class="view active" id="view-parallax">
+    <div class="stage">
+      <!-- Layer 1: Distant sky & horizon (moves slowest) -->
+      <svg class="layer" id="lBg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="sky" cx="50%" cy="46%" r="60%">
+            <stop offset="0%" stop-color="#3A2208" id="skyCore"/>
+            <stop offset="55%" stop-color="#120C06"/>
+            <stop offset="100%" stop-color="#040404"/>
+          </radialGradient>
+        </defs>
+        <rect width="1280" height="720" fill="url(#sky)"/>
+        <circle cx="640" cy="310" r="120" fill="#FF9500" opacity="0.16" id="glowMoon"/>
+        <path d="M0 540 Q320 490 640 530 T1280 510 V720 H0 Z" fill="#0B0907"/>
+      </svg>
+
+      <!-- Layer 2: Midground stone archway (scales toward camera) -->
+      <svg class="layer" id="lMid" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+        <path d="M510 580 V300 A130 130 0 0 1 770 300 V580" fill="none" stroke="#FF9500" stroke-width="6" opacity="0.85" id="archGlow"/>
+        <path d="M526 580 V306 A114 114 0 0 1 754 306 V580" fill="#050404" opacity="0.92"/>
+        <!-- Distant trees / pillars -->
+        <rect x="210" y="210" width="28" height="390" fill="#090705"/>
+        <rect x="1040" y="190" width="32" height="410" fill="#090705"/>
+      </svg>
+
+      <!-- Layer 3: Drifting fog -->
+      <svg class="layer" id="lFog" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+        <ellipse cx="420" cy="540" rx="460" ry="90" fill="#C9A87C" opacity="0.09"/>
+        <ellipse cx="860" cy="560" rx="520" ry="96" fill="#C9A87C" opacity="0.08"/>
+      </svg>
+
+      <!-- Layer 4: Foreground silhouette cutout (moves fastest for 2.5D depth) -->
+      <svg class="layer" id="lFg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+        <path d="M0 720 V180 L90 220 L130 420 L175 720 Z" fill="#030303"/>
+        <path d="M1280 720 V140 L1180 260 L1130 460 L1085 720 Z" fill="#030303"/>
+      </svg>
+
+      <div class="vignette"></div>
+      <div class="cat-bar" id="catBadge">MITOS · FOLCLORE</div>
+      <div class="title-overlay" id="titleOv">
+        <h2>EL SILBÓN</h2>
+        <p>Ejemplo de parallax en 4 capas (fondo · arco · niebla · primer plano)</p>
+      </div>
+    </div>
+    <div class="row">
+      <span style="font-size:12.5px;color:var(--eu-ink-soft)">Prueba acento por categoría:</span>
+      <div class="tabs">
+        <button class="btn-sm active" data-cat="mitos">Mitos</button>
+        <button class="btn-sm" data-cat="scifi">Sci-Fi</button>
+        <button class="btn-sm" data-cat="terror">Terror / Suspense</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIEW 2: BANNER -->
+  <div class="view" id="view-banner">
+    <div class="row">
+      <span style="font-size:13px;color:var(--eu-ink-soft)">Avatar actual conservado + banner <code>2560×1440</code> centrado en <code>1235×338</code></span>
+      <button class="btn-sm" id="toggleSafe">Mostrar guía safe area</button>
+    </div>
+    <div class="banner-box">
+      <img id="bannerImg" src="../../branding/logos/banner-2560x1440.png" alt="Banner El Umbral">
+    </div>
+  </div>
+</main>
+
+<div class="dock">
+  <button class="primary" id="playBtn">⏸ Pausa</button>
+  <button id="replayBtn">↺</button>
+  <input type="range" id="scrubber" min="0" max="1" step="0.001" value="0">
+  <span class="time" id="timeLabel">0.00 / 5.00s</span>
+</div>
+
+<script>
+  const CATS = {
+    mitos:  { label: 'MITOS · FOLCLORE', title: 'EL SILBÓN', accent: '#FF9500', sky: '#3A2208' },
+    scifi:  { label: 'SCI-FI · ANOMALÍA', title: 'SEÑAL CERO', accent: '#38BDF8', sky: '#0B273A' },
+    terror: { label: 'TERROR · SUSPENSE', title: 'LA PUERTA 4', accent: '#B91C1C', sky: '#320B0B' },
+  };
+  const DUR = 5.0;
+  let progress = 0, playing = true, lastTs = null;
+
+  const lBg = document.getElementById('lBg');
+  const lMid = document.getElementById('lMid');
+  const lFog = document.getElementById('lFog');
+  const lFg = document.getElementById('lFg');
+  const titleOv = document.getElementById('titleOv');
+  const scrubber = document.getElementById('scrubber');
+  const timeLabel = document.getElementById('timeLabel');
+  const playBtn = document.getElementById('playBtn');
+
+  function render(p) {
+    const e = p * p * (3 - 2 * p); // smoothstep
+    // Distinct depth speeds create genuine 2.5D camera push-in
+    lBg.style.transform  = `scale(${(1 + e * 0.03).toFixed(4)}) translate3d(0, ${(e * -4).toFixed(1)}px, 0)`;
+    lMid.style.transform = `scale(${(1 + e * 0.14).toFixed(4)}) translate3d(0, ${(e * 8).toFixed(1)}px, 0)`;
+    lFog.style.transform = `translate3d(${(e * -58).toFixed(1)}px, 0, 0) scale(${(1 + e * 0.06).toFixed(4)})`;
+    lFg.style.transform  = `scale(${(1 + e * 0.24).toFixed(4)}) translate3d(0, ${(e * 12).toFixed(1)}px, 0)`;
+    const opT = Math.min(1, Math.max(0, (p - 0.12) / 0.28));
+    titleOv.style.opacity = opT.toFixed(3);
+    titleOv.style.transform = `translateY(${((1 - opT) * 14).toFixed(1)}px)`;
+    scrubber.value = p.toFixed(3);
+    timeLabel.textContent = `${(p * DUR).toFixed(2)} / ${DUR.toFixed(2)}s`;
+  }
+
+  function tick(ts) {
+    if (lastTs === null) lastTs = ts;
+    const dt = (ts - lastTs) / 1000; lastTs = ts;
+    if (playing) {
+      progress += dt / DUR;
+      if (progress >= 1) { progress = 1; playing = false; playBtn.textContent = '▶ Play'; }
+      render(progress);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  document.querySelectorAll('.tab').forEach(tab => tab.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t === tab));
+    document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === 'view-' + tab.dataset.view));
+  }));
+  document.querySelectorAll('[data-cat]').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('[data-cat]').forEach(b => b.classList.toggle('active', b === btn));
+    const c = CATS[btn.dataset.cat];
+    document.getElementById('catBadge').textContent = c.label;
+    document.getElementById('catBadge').style.color = c.accent;
+    document.getElementById('archGlow').setAttribute('stroke', c.accent);
+    document.getElementById('glowMoon').setAttribute('fill', c.accent);
+    document.getElementById('skyCore').setAttribute('stop-color', c.sky);
+    titleOv.querySelector('h2').textContent = c.title;
+  }));
+  let safe = false;
+  document.getElementById('toggleSafe').addEventListener('click', (e) => {
+    safe = !safe;
+    document.getElementById('bannerImg').src = safe ? '../../branding/logos/banner-2560x1440-safe.png' : '../../branding/logos/banner-2560x1440.png';
+    e.target.classList.toggle('active', safe);
+    e.target.textContent = safe ? 'Ocultar guía safe area' : 'Mostrar guía safe area';
+  });
+  playBtn.addEventListener('click', () => { if (progress >= 1) progress = 0; playing = !playing; playBtn.textContent = playing ? '⏸ Pausa' : '▶ Play'; });
+  document.getElementById('replayBtn').addEventListener('click', () => { progress = 0; playing = true; playBtn.textContent = '⏸ Pausa'; render(0); });
+  scrubber.addEventListener('input', () => { playing = false; playBtn.textContent = '▶ Play'; progress = parseFloat(scrubber.value); render(progress); });
+  render(0);
+  requestAnimationFrame(tick);
+</script>
+</body>
+</html>

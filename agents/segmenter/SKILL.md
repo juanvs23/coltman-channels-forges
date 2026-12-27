@@ -37,7 +37,7 @@ You receive, and only receive:
 
 | Input | From | Contains |
 | --- | --- | --- |
-| `narration` | any writer | the complete spoken prose, in the channel's language, with its claims and gaps declared; spoken lines arrive marked `NARRADOR (VO):` / `PERSONAJE (id):`, and `id` is the character whose voice anchor the writer declared in `planning.anchors`; the scenes carry the writer's per-scene creative intent (`emotion`/`music`/`visual`, `craft/scenes.md` § *Per-scene creative intent*) when the writer authored it |
+| `narration` | any writer | the complete spoken prose, in the channel's language, with its claims and gaps declared; spoken lines arrive marked `NARRADOR (VO):` / `PERSONAJE (id):` (or `turns[]` with explicit `role` and `speaker` from `facts-dual-writer`), and `id` is the character whose voice anchor the writer declared in `planning.anchors` (or the framing counterpart declared in `cast.counterpart.speaker`); the scenes carry the writer's per-scene creative intent (`emotion`/`music`/`visual`, `craft/scenes.md` § *Per-scene creative intent*) when the writer authored it |
 | `retention` | `agents/retention` | each CTA's **text**, its placement (`ctas` in `retention.json`: the scene it follows and the silence around it), and nothing else —the text is retention's, the line it lands on is yours |
 | `planning` | the writer | the declared scene order, the function each scene carries, and its `hooks`, `resolutions` and `peak` |
 | `profile` | the channel manifest | `narrator.reading_rate_wpm` (global, silences included), `narrator.articulation_wpm` (the voice without silences, when measured), `narrator.emotion_policy` (the guardrail bounds and omission defaults for writer emotion intent, when declared — read here, from the profile directly, exactly as the rates are; the brief deliberately excludes rates and policy alike), the voice roles, the language, the register |
@@ -123,11 +123,12 @@ Yours to decide:
     you validate the arc, not only each line in isolation. Effective
     intensity per narration line: the writer's authored value, else the
     omission default (below), else neutral —an omitted/null emotion counts
-    as intensity 0. Consecutive **narration** lines (dialogue lines carry
-    `emotion: null` and are skipped: they neither break nor reset the
-    narrator's arc) must satisfy both checks, or the pair is **flagged and
-    refused back to the writer by name** (both line numbers, both axes and
-    intensities, the delta, the bound broken) —never clamped in silence:
+    as intensity 0. Consecutive lines of the **same speaker** (narration arc
+    checked separately from each dialogue speaker; a dialogue line's own
+    explicitly authored semantic emotion never breaks the narrator's arc) must
+    satisfy both checks, or the pair is **flagged and refused back to the
+    writer by name** (both line numbers, both axes and intensities, the delta,
+    the bound broken) —never clamped in silence:
     1. **the `max_step` cap** —`|intensity[n] − intensity[n−1]|` ≤
        `narrator.emotion_policy.max_step` (read from the profile; default
        **0.25** when the profile declares none). A step switch between
@@ -156,12 +157,13 @@ Yours to decide:
     `emotion_policy` at all supplies no default. Omitted `music`/`visual`
     likewise stay absent on the line; channel defaults are the assembler's
     business at translation time, never invented here.
-  - **Dialogue carries no narration intent.** Dialogue lines carry
-    `emotion: null` always, and no `music`/`visual` intent from the
-    narration policy: the policy and the writer's narration intent govern
-    the narrator's voice and the scene's bed and shot, and a character's
-    delivery is not the narrator's to direct. You transmit; `tools/guion.py`
-    materialises what you transmitted for the downstream sockets.
+  - **Dialogue carries its own semantic emotion only when authored — never
+    narration `music`/`visual` intent.** Dialogue lines carry `emotion: null`
+    when omitted, or the writer's explicitly authored semantic per-line
+    `emotion` (validated per speaker with `emotion_context` perspective checks),
+    and never narration `music`/`visual` intent from the narration policy.
+    You transmit; `tools/guion.py` materialises what you transmitted for the
+    downstream sockets.
 
 **You cut at line boundaries and nowhere else.** A line you emit is a whole
 unit of the narration —a sentence or a paragraph the writer already closed, or a
@@ -297,7 +299,13 @@ not an annotation:
   in the 500–800 ms band (target ~600 ms), and any longer pause is the explicit,
   rare reveal, question, scene-boundary or CTA case —never routine;
 - **two voices at most** —a second voice exists only where the writer put a
-  mouth, and never opens a scene;
+  mouth (or a declared framing counterpart in `facts-dual-writer` `turns[]`,
+  carrying explicit `speaker`), and dramatised character dialogue never opens a
+  scene (a framing counterpart turn may open a contrast scene). **Exception for
+  theatrical `fiction-original` anthology episodes (e.g. `el-umbral`):** more
+  than two voices are permitted when every additional speaker is explicitly
+  declared in `planning.anchors` and mapped via `--cast <speaker>=<voice>` in
+  `tools/guion.py`, with each voice screened anti-fatigue (`voice-screen`);
 - **intent transmitted and validated, never invented** —every non-null
   `emotion`/`music`/`visual` on a narration line is the writer's intent
   carried unchanged (`music`/`visual` per scene, `emotion` per line as the

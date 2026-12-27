@@ -10,9 +10,14 @@
 # PROMESA (repetible): "Tomamos una herramienta o sistema y te mostramos cómo
 # funciona por dentro y para qué te sirve de verdad. Sin FOMO, sin humo."
 #
-# FORMATO FIJO (modular/procedural): gancho (el mito/humo vs realidad) →
-# qué es / cómo funciona por dentro (doc/spec/versión) → para qué te sirve
-# (tarea real, demostrada) → límites/costo real → cierre claro.
+# FORMATO FIJO (modular/procedural): qué es → cómo funciona y para qué sirve →
+# cuánto te cuesta implementarlo → cómo puedes utilizarlo y cómo te afecta.
+# 1 episodio = 1 herramienta, lenguaje o sistema (no solo IA).
+#
+# SHORTS (ratio 1:3, 85–88 s, <= 90 s max):
+#   Short 1: qué es <herramienta>
+#   Short 2: cómo funciona (con referencia breve de qué es)
+#   Short 3: cómo puedes utilizarla y cómo te afecta (ref. breve + costo clave)
 #
 # REGLA DURA (régimen): 1 episodio = 1 herramienta/sistema con nombre + versión
 # (o spec/RFC). Comportamiento documentado; locator url+versión+sha256. "Sin humo"
@@ -46,7 +51,7 @@ structure:
   formats: ["16:9", "9:16"]
   delivery:
     ratio: { long: 1, short: 3 }
-    shorts_are: "el embudo hacia el episodio largo"
+    shorts_are: "Short 1: qué es <herramienta>; Short 2: cómo funciona (ref. breve); Short 3: cómo usarla y cómo te afecta (ref. breve y costo clave)"
     cut_from: "los bloques medidos del episodio largo"
 
 # -----------------------------------------------------------------------------
@@ -61,13 +66,13 @@ research:
 # -----------------------------------------------------------------------------
 narrative:
   register: documentary
-  tone: "Directo, claro y cercano, con ingenio y sarcasmo leve (sin burlas). Escéptico sano: corta el FOMO y el humo, pero explica con rigor. El tema es denso; la voz no se vuelve fría ni distante."
+  tone: "Directo, claro y cercano, estilo ByteByteGo + toque Fireship dosificado: humor seco y sarcasmo leve que aligera temas profundos sin matar la seriedad ni caer en burlas. Elogia lo bueno y señala los fallos con naturalidad y evidencia ('es excelente, pero esto se les cayó de la mesa')."
   arc:
-    prologue: "Gancho: el mito/humo ('todos dicen que...') vs la pregunta real. Promete mostrar cómo funciona de verdad."
-    act1: "Qué es y cómo funciona por dentro: mecanismo según doc/spec/versión, paso a paso claro."
-    act2: "Para qué te sirve de verdad: tarea concreta demostrada en pantalla, sin promesas infladas."
-    act3: "Límites y costo real: dónde no sirve, qué trade-offs tiene, qué no dice el humo."
-    epilogue: "Cierre claro: lo que sí vale, lo que no, y el siguiente tema a desarmar sin humo."
+    prologue: "Gancho + qué es <herramienta/lenguaje/sistema> (versión nombrada), sin humo ni FOMO."
+    act1: "Cómo funciona por dentro y para qué sirve (doc/spec/versión, paso a paso claro)."
+    act2: "Cuánto te cuesta implementarlo: dinero, licencias, hardware, curva de aprendizaje y límites."
+    act3: "Cómo puedes utilizarlo en un caso real y cómo te afecta en tu flujo o trabajo."
+    epilogue: "Cierre claro: veredicto basado en evidencia y siguiente herramienta a desarmar sin humo."
   hooks_min: 3
   moods: [curious, calm]
 
@@ -80,7 +85,9 @@ narrator:
   instruct: >-
     Hablas claro y directo, como quien sabe del tema y no te quiere vender nada.
     Escéptico sano, anti-humo: si algo es marketing, lo marcas; si funciona, lo muestras.
-    Usa algo de gracia y sarcasmo leve, nunca burlas ni desprecio.
+    Usa humor seco y sarcasmo leve para aliviar temas densos, sin exagerar ni matar la seriedad.
+    Elogia lo que funciona y señala huecos con naturalidad (ej.: 'es excelente, pero esto se les cayó de la mesa').
+    Nunca burlas ni desprecio.
     El tema es denso: mantén cercanía y ritmo, no te pongas frío ni distante.
     Ancla cada afirmación a la versión/doc del sistema; no inventas, no exageras.
   reading_rate_wpm: 155
@@ -117,10 +124,11 @@ audio:
     attack: 15
     release: 600
   music:
-    default_style: epica-estridente
-    styles_available: [epica-estridente]
-    bed_db: -4
-    status: proposed
+    default_style: tech-pulse-clean
+    styles_available: [tech-pulse-clean, synth-dry-minimal]
+    bed_db: -6
+    music_gain_db: -10.46
+    status: approved
 
 # -----------------------------------------------------------------------------
 # SEO

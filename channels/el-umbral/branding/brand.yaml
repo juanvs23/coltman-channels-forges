@@ -1,0 +1,61 @@
+# =============================================================================
+# channels/el-umbral/branding/brand.yaml — v1 (official)
+# Visual identity: "El Umbral" (obsidian + amber archway anthology)
+# Categories: Mitos (folklore, NO Greek) · Sci-Fi · Terror / Suspense
+# =============================================================================
+
+version: 1
+status: approved
+approved_at: "2026-12-27"
+channel_id: el-umbral
+style: umbral-nocturno
+
+scope: >-
+  Self-contained theatrical anthology across 3 categories:
+  Mitos (popular/folklore characters like El Silbon — NO Greek mythology),
+  Sci-Fi (anomalies, future, what-if), and Terror / Suspense.
+
+logo:
+  avatar_800: "../assets/branding/avatar-800.png"
+  keep_existing: true
+  language_agnostic: true
+  signature_elements:
+    - "Obsidian pure-dark background (#080808)"
+    - "Weathered stone archway framing the unknown"
+    - "Warm amber-gold backlight (#FF9500 / #F59E0B)"
+
+banner:
+  svg: "logos/banner-2560x1440.svg"
+  file: "logos/banner-2560x1440.png"
+  safe_guide: "logos/banner-2560x1440-safe.png"
+  dimensions: [2560, 1440]
+  mobile_safe: [1235, 338]
+
+palette:
+  bg: "#080808"              # obsidian dark
+  surface: "#121110"         # warm charcoal card
+  ink: "#F4EFE6"             # warm parchment-white text
+  ink_soft: "#A69B8D"        # muted stone metadata
+  amber: "#FF9500"           # signature doorway glow (brand anchor)
+  amber_soft: "rgba(255,149,0,0.14)"
+  # Subtle category accents (keep obsidian + amber frame constant)
+  cat_mitos: "#D97706"       # warm ember / folklore
+  cat_scifi: "#38BDF8"       # cold anomaly blue (used sparingly inside Sci-Fi episodes)
+  cat_terror: "#B91C1C"      # deep blood-rust (used sparingly inside Terror episodes)
+
+typography:
+  display: "'Georgia', 'Liberation Serif', serif"
+  body: "'Inter', 'Liberation Sans', sans-serif"
+  mono: "'JetBrains Mono', 'Liberation Mono', monospace"
+
+visual_stack:
+  images: "PRIMARY — atmospheric illustrations + foreground/background cutout layers for 2.5D parallax"
+  video: "1 hero clip per episode via Google Flow (Veo) — highest-impact turn or opening hook only"
+  motion: "HTML/CSS/SVG deterministic overlays (title cards, chapter gates, fog drift, parallax camera moves in HyperFrames)"
+  image_budget: "120-160 target, 180 hard max per episode; reuse key background layers with parallax/crops"
+  thumbnails: "Always highest quality tier (never lite)"
+
+audio_direction:
+  voice_base: "Original voice inspired by classic warm mysterious Spanish storytelling (reference screened at metal_db -15.8 dB)"
+  cast_policy: "Theatrical anthology — requires lifting the 2-voice cap in agents/segmenter/SKILL.md for fiction-original episodes with declared --cast"
+  music: "Atmosphere-driven per category (dark folklore / atmospheric sci-fi / restrained terror-suspense)"

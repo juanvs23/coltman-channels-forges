@@ -5,10 +5,13 @@
 # is the one in `channels/profile.guide.yaml`; every VALUE is this channel's
 # own taste, in its declared language.
 #
-# WHAT THIS CHANNEL IS: una antología de historias autoconclusivas (terror,
-# "¿qué pasaría si?", mito/folclore reimaginado). Cada capítulo cierra en sí
-# mismo; el narrador-marco es el mismo. No es un serial continuo: es un
-# umbral distinto por episodio, con la misma voz que invita a cruzar.
+# WHAT THIS CHANNEL IS: una antología de historias autoconclusivas en 3 categorías:
+#   1. Mitos (folclore/personajes populares, ej. El Silbón — NO mitología griega)
+#   2. Sci-Fi (ciencia ficción, anomalías, "¿qué pasaría si?")
+#   3. Terror / Suspense (relatos oscuros con giro y eco)
+# Cada capítulo cierra en sí mismo; el narrador-marco es el mismo. La música
+# varía según la ambientación del episodio (folclore nocturno, sci-fi atmosférico
+# o suspense/terror contenido).
 #
 # SOUL (operator, 2026-12-20): narrador-marco fijo (personaje presente) +
 # cast opcional por episodio; un solo estilo narrativo y visual. Capítulos
@@ -158,7 +161,7 @@ audio:
 # -----------------------------------------------------------------------------
 seo:
   intents: [storytelling, mystery]    # [planned] closed list (schema enum)
-  keyword_lexicon: ["relatos de terror en español", "historias de ciencia ficcion", "que pasaria si historias", "mitos y leyendas recontados", "cuentos cortos de misterio"]
+  keyword_lexicon: ["mitos y leyendas latinoamericanas", "el silbon relato", "historias de ciencia ficcion", "relatos de terror en español", "cuentos de suspenso", "misterio nocturno"]
                                       # language: channel
   description_contrast: "La puerta se ve igual; lo que hay detrás no."   # language: channel
   hashtags: ["#relatos", "#misterio"]   # language: channel
