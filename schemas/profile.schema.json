@@ -1227,8 +1227,24 @@
     },
     "format": {
       "type": "object",
-      "additionalProperties": true,
-      "x-status": "planned"
+      "additionalProperties": false,
+      "x-status": "planned",
+      "properties": {
+        "one_story_per_chapter": { "type": "boolean" },
+        "arc": { "type": "string", "minLength": 1 },
+        "structure": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "duration_target_min": { "type": "number", "minimum": 0 },
+        "duration_range_min": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "type": "number", "minimum": 0 }
+        },
+        "image_budget_max": { "type": "integer", "minimum": 1 }
+      }
     }
   }
 }

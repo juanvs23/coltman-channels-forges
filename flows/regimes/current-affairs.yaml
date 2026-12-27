@@ -7,10 +7,20 @@ stages:
   research:
     actor: oficio:researcher
     transitions:
+      stage.succeeded: verify
+      stage.failed: end
+  verify:
+    actor: oficio:verifier
+    transitions:
       stage.succeeded: write
       stage.failed: end
   write:
     actor: oficio:documentary-writer
+    transitions:
+      stage.succeeded: humanize
+      stage.failed: end
+  humanize:
+    actor: oficio:humanizer
     transitions:
       stage.succeeded: retention
       stage.failed: end

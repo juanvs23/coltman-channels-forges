@@ -9,6 +9,7 @@ with no test is a wish.
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 import unittest
@@ -82,8 +83,17 @@ class TheBriefCase(unittest.TestCase):
 class TheRubricCase(unittest.TestCase):
     """Law: one rubric, one owner, one reader: the writer. Retention is not a reader."""
 
+    VENDORED = (
+        ROOT / "tools" / "cinema-skills",
+        ROOT / "tools" / "agent-skills",
+        ROOT / "tools" / "humanizer",
+    )
+
     def test_there_is_exactly_one_rubric(self) -> None:
-        copies = list(ROOT.rglob("rubric.md"))
+        copies = [
+            p for p in ROOT.rglob("rubric.md")
+            if not any(p.is_relative_to(v) for v in self.VENDORED)
+        ]
         self.assertEqual(len(copies), 1, f"found {[str(c) for c in copies]}")
 
     def test_the_writers_read_it_and_retention_does_not(self) -> None:
@@ -123,13 +133,17 @@ class TheOriginResidueCase(unittest.TestCase):
     SURFACES = ("channels", "agents", "craft", "tools", "workers", "flows")
     ROOT_FILES = ("README.md", "AGENTS.md")
     RESIDUE = ("src/network", "network.tools", "profiles/research", "assets/catalogs")
+    PRUNE_DIRS = {"__pycache__", ".venv", "models", "cache", "node_modules"}
 
     def test_no_live_surface_names_the_origin(self) -> None:
         paths = [ROOT / f for f in self.ROOT_FILES]
         for surface in self.SURFACES:
-            paths += [p for p in (ROOT / surface).rglob("*")
-                      if p.is_file() and p.suffix in {".md", ".yaml", ".py", ".sh"}
-                      and "__pycache__" not in p.parts]
+            for dirpath, dirnames, filenames in os.walk(ROOT / surface):
+                dirnames[:] = [d for d in dirnames if d not in self.PRUNE_DIRS]
+                for fname in filenames:
+                    p = Path(dirpath) / fname
+                    if p.suffix in {".md", ".yaml", ".py", ".sh"}:
+                        paths.append(p)
         for path in paths:
             for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
                 for token in self.RESIDUE:

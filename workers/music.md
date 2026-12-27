@@ -145,8 +145,17 @@ declared per channel in the profile).
 |---|---|---|---|---|---|
 | pasado-oscuro | epica-estridente | **approved** (operator, G direction 2026-12-16/17) | 84–104 (sample at 96) | strong from the first second; whisper-quiet↔fortissimo swings; soft only epilogue/closure | medieval instruments, hurdy-gurdy, folk instruments, soft pads at peaks, vocals |
 | desde-el-inmaterium | imperium-sacro-industrial | **PROPOSED** — operator-directed 2026-12-17: sacred church (chants+organs) fused with technological/industrial sound; sample listen pending | 54–68 (sample at 60) | slow relentless build; cathedral-and-machine pressure; soft only in brief lulls | medieval folk instruments, bright adventure lift, pop/lyrical vocals (sacred wordless chants allowed) |
+| dato-a-dato | electronica-downtempo (default) | **approved** (operator, E2 2026-12-24) | 100–112 (sample at 106) | even calm downtempo groove (`LRA 7.9`), steady under dual-voice narration | vocals, lyrics, heavy drops, harsh treble, folk, brass, choirs, horror dread |
+| dato-a-dato | electronica-suave-4x4 (secondary) | **approved** (operator, E1 2026-12-24) | 96–106 (sample at 100) | steady simple 4/4 gentle pulse (`LRA 12.9`), engaging explainer energy | vocals, lyrics, bass drops, distortion, orchestral strings, guitars, heavy brass, horror drone |
+| en-contexto | electronica-downtempo, electronica-suave-4x4, electronica-sobria (editorial) | **approved** (operator, 2026-12-26) | 68–112 | 3 editorial beds reused from dato-a-dato (zero duplicate WAVs): bright/steady/sober electronic | vocals, lyrics, TV fanfare, heavy drops, horror |
+| en-contexto | marcha-editorial-crisis + epica-estridente (crisis/war/conflict) | **approved** (operator, 2026-12-26) | 90–112 (samples 96, 108) | strong heavy epic orchestral drive from second 1 (`LRA 5.6` / `8.1` + epica-estridente ref) | vocals, lyrics, cheerful triumph, soft ambient pads alone, pop beats |
 
 **Captions (verbatim as generated).**
+
+- electronica-suave-4x4 (= E1, `channels/dato-a-dato/branding/audio/music/electronica-suave-a-60s.wav`, operator-approved 2026-12-24):
+  "soft minimal electronic background music, simple steady four-on-the-floor gentle kick drum and light crisp shaker, warm rounded synth pad chords, delicate mellow analog synth pluck melody, clean modern relaxed science explainer feel, steady unobtrusive energy, spacious midrange leaving room for spoken narration, instrumental only, no vocals, no lyrics, no drops, no aggressive bass, no distortion, no orchestral strings, no guitars" — 100 BPM, C major, −17.99 LUFS-I, LRA 12.9.
+- electronica-downtempo (= E2, `channels/dato-a-dato/branding/audio/music/electronica-suave-b-60s.wav`, operator-approved 2026-12-24):
+  "calm downtempo soft electronic underscore, simple minimalist drum machine beat with soft muted kick and subtle closed hi-hat, airy warm analog synthesizer chords, light sparkling bell-like synth arpeggio, sleek dark-mode modern laboratory atmosphere, gentle hypnotic steady groove, even volume under voiceover, instrumental background music, no vocals, no lyrics, no heavy drops, no harsh treble, no acoustic folk, no brass, no choir" — 106 BPM, D major, −17.99 LUFS-I, LRA 7.9.
 
 - epica-estridente (= cue G, tests/e2e/prueba-prologo, operator-approved):
   "epic strident striking emotional cinematic underscore, piercing high
@@ -163,6 +172,10 @@ declared per channel in the profile).
   vast cathedral-and-machinery dread, slow relentless build, sacred wordless
   choral voices allowed, no lyrics, no pop vocals, no medieval folk
   instruments, no hurdy-gurdy, no bright adventure lift" — 60 BPM, D minor.
+- epica-crisis-a (`channels/en-contexto/branding/audio/music/epica-crisis-a-60s.wav`, operator-approved 2026-12-26):
+  "strong epic dark cinematic war march underscore, intense geopolitical conflict documentary music, heavy pounding taiko war drums and deep booming timpani, fierce driving low string staccato ostinato, bold powerful low brass horn swells and dramatic hits, serious imposing urgency from the very first second, tense dark dramatic orchestra, high impact news crisis energy, instrumental orchestral music only, no vocals, no lyrics, no soft ambient pads, no electronic chill beat, no cheerful major triumph, no pop" — 96 BPM, D minor, −18.0 LUFS-I, LRA 5.6.
+- epica-crisis-b (`channels/en-contexto/branding/audio/music/epica-crisis-b-60s.wav`, operator-approved 2026-12-26):
+  "powerful urgent epic orchestral crisis underscore, dramatic breaking war news documentary tension, relentless heavy cinematic percussion hits and rhythmic snare march, aggressive fast string ensemble ostinato, soaring tense violin motif over dark massive brass stabs, sub-bass cinematic weight, strong commanding energy right from the start, serious high-stakes atmosphere, instrumental background music only, no vocals, no lyrics, no soft synth chill, no upbeat happy fanfare, no acoustic guitar" — 108 BPM, C minor, −18.0 LUFS-I, LRA 8.1.
 
 **Reference-bed analysis behind the typology**
 (tests/e2e/voz-canal-v2/README.md § T3): the reference MP3's bed is a

@@ -22,6 +22,7 @@ AGENTS = sorted(p for p in (ROOT / "agents").iterdir() if p.is_dir())
 # here with its reason; an unexplained orphan fails.
 OUTSIDE_FLOW = {
     "analyst": "runs after publication, on measured performance — no regime stage",
+    "facts-dual-writer": "alternate dual-voice curious-facts writer selected by channel format (e.g. dato-a-dato) without altering single-voice channels",
 }
 
 REQUIRED_SECTIONS = ("Identity", "World", "Output", "Guard")
@@ -334,8 +335,9 @@ class TheHandoffCase(unittest.TestCase):
         # writer authors per-scene intent; the segmenter transmits it unchanged
         # after validating emotion against the profile policy bounds, applies
         # policy defaults only when the writer omitted, and flags/refuses
-        # out-of-policy intent instead of silently rewriting it. Dialogue
-        # carries no narration music/visual intent.
+        # out-of-policy intent instead of silently rewriting it. Dialogue may
+        # carry its own authored semantic emotion (with emotion_context), never
+        # narration music/visual intent.
         body = read(ROOT / "agents" / "segmenter")[1]
         flat = " ".join(body.split())
         self.assertIn("narrator.emotion_policy", body)
@@ -345,8 +347,8 @@ class TheHandoffCase(unittest.TestCase):
         self.assertIn("policy defaults apply only when the writer omitted", flat)
         self.assertIn("never silently rewrite", flat)
         self.assertIn("flagged and refused back to the writer by name", flat)
-        self.assertIn("Dialogue carries no narration intent", flat)
-        self.assertIn("no `music`/`visual` intent from the", flat)
+        self.assertIn("Dialogue carries its own semantic emotion only when authored", flat)
+        self.assertIn("never narration `music`/`visual` intent from the", flat)
         self.assertNotIn("assigned —never invented— from", flat)
         self.assertNotIn("You assign the direction", flat)
 

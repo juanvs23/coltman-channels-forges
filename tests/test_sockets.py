@@ -46,9 +46,16 @@ BANNED: tuple[str, ...] = (
     "ace-step",
     "ace-step-1.5",  # the engine under the music wrapper
     "ace-step-mcp",  # the wrapper itself
+    "blender",  # optional 3D worker (workers/blender.md)
+    "blender-mcp",  # its MCP wrapper
     "coltman-images",  # the binary of the images service
     "coltman-images-service",
+    "gflow",  # google-flow CLI/MCP wrapper (workers/google-flow.md)
     "hyperframes",
+    "hyperframes-cli",
+    "hyperframes-registry",
+    "nano2-lite",  # google-flow model alias
+    "nano2.1",  # google-flow model alias
     "voice-forge",
     "verify-lines",  # its command that checks each fragment against its text
     # named in the README table without backticks, and the discarded history

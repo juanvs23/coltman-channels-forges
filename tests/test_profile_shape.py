@@ -64,6 +64,32 @@ OPTIONAL_COMMENTED = {
     "narrator.emotion_policy.scenes.cta",
     "narrator.emotion_policy.scenes.cta.emotion",
     "narrator.emotion_policy.scenes.cta.intensity",
+    "narrator.pace_band",  # [wired, optional] commented in the guide
+    "narrator.pace_band.slow",
+    "narrator.pace_band.slow[]",
+    "narrator.pace_band.measured",
+    "narrator.pace_band.measured[]",
+    "narrator.pace_band.brisk",
+    "narrator.pace_band.brisk[]",
+    "narrator.pace_band.scene_max_wpm",
+    "branding",  # [planned, optional] commented in the guide
+    "branding.path",
+    "branding.palette",
+    "branding.marquesinas",
+    "adapters",  # [planned, optional] commented in the guide
+    "adapters.voice",
+    "adapters.music",
+    "adapters.image",
+    "adapters.render",
+    "format",  # [planned, optional] commented in the guide
+    "format.one_story_per_chapter",
+    "format.arc",
+    "format.structure",
+    "format.structure[]",
+    "format.duration_target_min",
+    "format.duration_range_min",
+    "format.duration_range_min[]",
+    "format.image_budget_max",
 }
 
 # Dotted literals that are not profile paths.

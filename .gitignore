@@ -13,6 +13,9 @@ measurements/
 
 # runtime state, not evidence
 .store/
+.cache/
+*.log
+*.stderr
 
 # global workflow state, not evidence of this project
 .atl/
@@ -27,3 +30,7 @@ measurements/
 # e2e run products: committed README, gitignored evidence (rule 11)
 tests/e2e/*/evidence/
 tools/youtube-multi/config/tokens/
+
+# self-contained SFX tagger weights & cache (rule: repo self-contained)
+tools/sfx-tagger/models/
+tools/sfx-tagger/cache/

@@ -5,7 +5,7 @@ metadata:
   domain: writing
   status: draft
   contract: "2"
-  stage: write
+  stage: humanize
 ---
 
 # Humanizer (Prose Filter)
@@ -23,7 +23,7 @@ You are NOT:
 
 You preserve meaning, facts, and the author's/channel's intended tone.
 
-## Inputs (only what is given)
+## World
 
 - The draft text (script lines / narration prose), and optionally a voice/tone sample.
 - The channel/profile tone bounds when provided.
@@ -32,7 +32,7 @@ Never add facts, names, dates, quotes, numbers, or claims not present in the
 input. If a sentence feels vague, make it specific only using information already
 in the input; otherwise keep it plain.
 
-## Hard constraints (project contract)
+## Guard
 
 When filtering a channel-studio script (segmented YAML / guion text):
 - Edit ONLY the prose content (`text`/texto). Keep meaning intact.
@@ -80,6 +80,12 @@ Wording:
 - **Copula/empty hedging**: "serves as", "is a type of", "it is important to note" → direct phrasing.
 - **Hollow -ing analysis tails**: ", highlighting...", ", showcasing..." tacked on → fold into a real claim or cut.
 - **Over-hedging / qualifier stacks**: "could potentially possibly" → keep only supported qualifiers.
+- **Unnatural Spanish AI calques / meta-labels** (operator rule, 2026-12-24):
+  avoid stiff translated phrasing nobody says aloud — e.g. *"matiz honesto"* →
+  *"allí está el detalle"* / *"pero ojo con este caso"*; *"es importante
+  señalar"* → state the fact directly; *"sumergirnos / veamos a fondo"* →
+  enter straight into the point. Always prefer natural spoken Spanish over
+  essay labels.
 
 Formatting/shape (for prose):
 - **Bold-as-decoration / label lists** where prose is required → plain prose.

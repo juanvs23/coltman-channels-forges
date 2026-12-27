@@ -221,7 +221,9 @@ class TheSixFlowsCase(TheFlowsCase):
         out = run("flows.py", regime)
         self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
         self.assertIn(f"OK {regime}", out.stdout)
-        self.assertIn("8 stages", out.stdout)
+        self.assertIn("10 stages", out.stdout)
+        self.assertIn("verify", out.stdout)
+        self.assertIn("humanize", out.stdout)
         self.assertIn("retention", out.stdout)
         self.assertIn("segmentation", out.stdout)
         self.assertIn("montage", out.stdout)
@@ -288,11 +290,11 @@ class TheToolCase(TheFlowsCase):
         self.assertEqual(out.returncode, 0, out.stderr)
         plan = json.loads(out.stdout)
         self.assertEqual(plan["regime"], "dramatic-history")
-        self.assertEqual(len(plan["stages"]), 8)
+        self.assertEqual(len(plan["stages"]), 10)
         self.assertEqual(
             [s["id"] for s in plan["stages"]],
-            ["research", "write", "retention", "segmentation", "produce",
-             "montage", "seo", "publish"],
+            ["research", "verify", "write", "humanize", "retention", "segmentation",
+             "produce", "montage", "seo", "publish"],
         )
         self.assertEqual(plan["gate"]["verdict"], "accepted")
         self.assertEqual(plan["exit"], 0)

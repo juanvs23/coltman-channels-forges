@@ -143,6 +143,11 @@ narrator:
   reading_rate_wpm: 150               # [planned] the GLOBAL pace of the finished piece, silences included;
                                       # the complete script (all chapters) is measured against it;
                                       # never a quota a single chapter must fill
+  # pace_band:                        # [wired, optional] global WPM guardrail + per-scene ceiling
+  #   slow: [62, 126]                 #   slow band [min, max] wpm
+  #   measured: [126, 160]            #   measured band [min, max] wpm
+  #   brisk: [160, 185]               #   brisk band [min, max] wpm
+  #   scene_max_wpm: 185              #   per-scene ceiling (120..260)
   articulation_wpm: 198               # [planned, optional] how fast THIS voice speaks without silences,
                                       # measured; the gap to reading_rate_wpm is closed by spacing
                                       # between lines, never by `tempo` (it sounds robotic)
@@ -306,6 +311,28 @@ analytics:
     ctr: 0.05
     average_view_duration_pct: 0.45
     retention_30s: 0.60
+
+# -----------------------------------------------------------------------------
+# OPTIONAL EXTENSIONS (commented out — declare only when a channel uses them)
+# -----------------------------------------------------------------------------
+# branding:                           # [planned, optional] local branding asset pointers
+#   path: "channels/example/branding"
+#   palette: "channels/example/branding/palette.yaml"
+#   marquesinas: "channels/example/branding/marquesinas.yaml"
+#
+# adapters:                           # [planned, optional] swap point for external adapters
+#   voice: "<voice-adapter>"
+#   music: "<music-adapter>"
+#   image: "<image-adapter>"
+#   render: "<render-adapter>"
+#
+# format:                             # [planned, optional] episode format policy
+#   one_story_per_chapter: true
+#   arc: "setup -> conflict -> payoff"
+#   structure: [prologo, acto_1, epilogo]
+#   duration_target_min: 30
+#   duration_range_min: [28, 32]
+#   image_budget_max: 100
 
 # =============================================================================
 # REFERENCE CATALOGS — where every NAME above resolves.
