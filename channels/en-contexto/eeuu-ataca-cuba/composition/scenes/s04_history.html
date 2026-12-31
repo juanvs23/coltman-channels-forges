@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>S04 Historia — En Contexto</title>
+<style>
+  :root{
+    --ec-bg:#F4F5F2; --ec-bg-grid:rgba(20,25,31,0.06); --ec-surface:#FFFFFF; --ec-surface-alt:#E8ECEF;
+    --ec-ink:#14191F; --ec-ink-soft:#4A5563; --ec-blue:#1E5B84; --ec-blue-soft:#D6E7F2;
+    --ec-red:#D63B2F; --ec-red-bg:#FDEAE8; --ec-green:#167A5B; --ec-green-bg:#E3F4EE; --ec-yellow:#F2C94C;
+    --ec-font-display:'Montserrat','Liberation Sans','Arial Black',sans-serif;
+    --ec-font-body:'Inter','Liberation Sans','Arial',sans-serif;
+    --ec-font-mono:'JetBrains Mono','Liberation Mono','Courier New',monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:var(--ec-bg);font-family:var(--ec-font-body);color:var(--ec-ink)}
+  #stage{position:relative;width:1920px;height:1080px;overflow:hidden;background-color:var(--ec-bg);
+    background-image:linear-gradient(to right,var(--ec-bg-grid) 1.5px,transparent 1.5px),linear-gradient(to bottom,var(--ec-bg-grid) 1.5px,transparent 1.5px);
+    background-size:64px 64px;}
+  .edge-l{position:absolute;left:0;top:0;bottom:0;width:14px;background:var(--ec-blue);z-index:30}
+  .edge-r{position:absolute;right:0;top:0;bottom:0;width:14px;background:var(--ec-red);z-index:30}
+  .progress-rail{position:absolute;top:0;left:14px;right:14px;height:7px;background:rgba(20,25,31,.1);z-index:35}
+  .progress-fill{height:100%;width:0%;background:var(--ec-yellow)}
+  .topbar{position:absolute;top:34px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center;z-index:20}
+  .brand{position:relative;display:inline-flex;align-items:center;gap:14px;background:var(--ec-ink);color:#fff;font-family:var(--ec-font-display);font-weight:900;font-size:24px;letter-spacing:.04em;padding:10px 22px 10px 12px;border-radius:14px;box-shadow:6px 6px 0 var(--ec-blue)}
+  .brand::after{content:"";position:absolute;top:-6px;right:-6px;width:15px;height:15px;border-radius:50%;background:var(--ec-red);border:3px solid var(--ec-bg)}
+  .brand-mark{width:38px;height:38px}
+  .sec-pill{background:var(--ec-surface);color:var(--ec-ink);border:3px solid var(--ec-ink);border-radius:14px;box-shadow:5px 5px 0 var(--ec-ink);padding:10px 20px;font-family:var(--ec-font-mono);font-weight:800;font-size:20px;letter-spacing:.04em;text-transform:uppercase}
+  .main{position:absolute;left:60px;right:60px;top:120px;bottom:140px;display:flex;flex-direction:column}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--ec-font-mono);font-weight:800;font-size:20px;color:var(--ec-red);text-transform:uppercase;letter-spacing:.06em}
+  .kicker i{width:14px;height:14px;border-radius:4px;background:var(--ec-red);display:inline-block}
+  .headline{font-family:var(--ec-font-display);font-weight:900;font-size:54px;line-height:1.05;letter-spacing:-.03em;margin-top:10px;margin-bottom:10px}
+  .hl{display:inline;padding:0 10px 3px;background-image:linear-gradient(to bottom,transparent 10%,var(--ec-yellow) 10%,var(--ec-yellow) 93%,transparent 93%);background-repeat:no-repeat;background-size:calc(var(--p-hl,0)*100%) 100%;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:8px}
+  .timeline-wrap{flex:1;min-height:0;position:relative;margin-top:8px}
+  .timeline-wrap svg{width:100%;height:100%;display:block}
+  .source{position:absolute;right:0;bottom:-2px;display:inline-flex;align-items:center;gap:12px;font-family:var(--ec-font-mono);font-size:16px;color:var(--ec-ink-soft)}
+  .source-pill{background:var(--ec-blue);color:#fff;font-weight:800;padding:5px 12px;border-radius:8px;font-size:14px}
+  .cap-wrap{position:absolute;left:86px;right:86px;bottom:34px;display:flex;justify-content:center;z-index:25}
+  .cap-box{background:rgba(20,25,31,.96);color:#fff;border:3px solid rgba(255,255,255,.16);border-radius:16px;box-shadow:0 10px 28px rgba(0,0,0,.28);padding:16px 30px;font-size:30px;font-weight:700;line-height:1.25;text-align:center;max-width:1700px}
+  .cap-box .kw{color:var(--ec-ink);background:var(--ec-yellow);border-radius:6px;padding:0 8px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="edge-l"></div><div class="edge-r"></div>
+  <div class="progress-rail"><div class="progress-fill" id="pfill"></div></div>
+  <div class="topbar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 460 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="26" y="26" width="408" height="408" rx="64" fill="#14191F"/>
+        <rect x="78" y="274" width="268" height="58" rx="14" fill="#F2C94C"/>
+        <circle cx="204" cy="212" r="96" fill="#14191F" stroke="#FFFFFF" stroke-width="30"/>
+        <circle cx="204" cy="212" r="32" fill="#F2C94C"/>
+        <line x1="274" y1="282" x2="342" y2="350" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+        <circle cx="386" y="74" r="44" fill="#D63B2F" stroke="#F4F5F2" stroke-width="14"/>
+      </svg>
+      EN CONTEXTO
+    </div>
+    <div class="sec-pill">04 · RESEÑA HISTÓRICA</div>
+  </div>
+
+  <div class="main">
+    <div>
+      <div class="kicker"><i></i>1898 → 2026 · CÓMO SE LLEGÓ AQUÍ</div>
+      <div class="headline">128 años de tensión: <span class="hl" id="hl1">la historia detrás</span></div>
+    </div>
+    <div class="timeline-wrap">
+      <svg viewBox="0 0 1800 640" xmlns="http://www.w3.org/2000/svg" id="tl">
+        <defs>
+          <style>
+            .yr{font-family:'Montserrat','Liberation Sans',Arial Black,sans-serif;font-weight:900;font-size:30px;fill:#14191F}
+            .lbl{font-family:'Inter','Liberation Sans',Arial,sans-serif;font-weight:700;font-size:18px;fill:#14191F}
+            .sub{font-family:'Inter','Liberation Sans',Arial,sans-serif;font-weight:500;font-size:15px;fill:#4A5563}
+            .mono{font-family:'JetBrains Mono','Liberation Mono',monospace;font-weight:800;font-size:12px;fill:#4A5563;letter-spacing:.03em}
+          </style>
+        </defs>
+        <!-- baseline -->
+        <line x1="70" y1="340" x2="1730" y2="340" stroke="#14191F" stroke-width="5" stroke-linecap="round"/>
+        <line id="progressLine" x1="70" y1="340" x2="70" y2="340" stroke="#D63B2F" stroke-width="6" stroke-linecap="round"/>
+
+        <!-- 1898 (top) -->
+        <g id="e1898">
+          <line x1="150" y1="340" x2="150" y2="210" stroke="#1E5B84" stroke-width="3" stroke-dasharray="6 5"/>
+          <circle cx="150" cy="340" r="13" fill="#F2C94C" stroke="#14191F" stroke-width="3"/>
+          <g transform="translate(60,60)">
+            <rect x="0" y="0" width="200" height="130" rx="14" fill="#FFFFFF" stroke="#14191F" stroke-width="3"/>
+            <rect x="0" y="0" width="200" height="8" rx="4" fill="#1E5B84"/>
+            <text x="16" y="42" class="yr">1898</text>
+            <text x="16" y="68" class="lbl">Guerra EE.UU.-España</text>
+            <text x="16" y="90" class="sub">Intervención y control</text>
+            <text x="16" y="110" class="sub">Enmienda Platt</text>
+            <!-- small icon: ship (top-right, clear of title) -->
+            <g transform="translate(160,22) scale(0.65)">
+              <path d="M0 22 l18 0 -4 14 -28 0 z" fill="#D6E7F2" stroke="#14191F" stroke-width="2.2"/>
+              <line x1="9" y1="22" x2="9" y2="6" stroke="#14191F" stroke-width="2.2"/>
+              <path d="M9 6 l12 9 -12 0 z" fill="#F2C94C" stroke="#14191F" stroke-width="1.8"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- 1959 (bottom) -->
+        <g id="e1959">
+          <line x1="420" y1="340" x2="420" y2="455" stroke="#1E5B84" stroke-width="3" stroke-dasharray="6 5"/>
+          <circle cx="420" cy="340" r="13" fill="#FFFFFF" stroke="#14191F" stroke-width="3"/>
+          <g transform="translate(320,455)">
+            <rect x="0" y="0" width="210" height="130" rx="14" fill="#FFFFFF" stroke="#14191F" stroke-width="3"/>
+            <rect x="0" y="0" width="210" height="8" rx="4" fill="#1E5B84"/>
+            <text x="16" y="42" class="yr">1959</text>
+            <text x="16" y="68" class="lbl">Revolución cubana</text>
+            <text x="16" y="90" class="sub">Castro derroca a Batista</text>
+            <text x="16" y="110" class="sub">Choque ideológico</text>
+            <!-- small icon: flag (top-right, clear of title) -->
+            <g transform="translate(172,22) scale(0.62)">
+              <path d="M8 42 L8 0 M8 0 L25 8 L8 16" fill="none" stroke="#D63B2F" stroke-width="3.2" stroke-linecap="round"/>
+              <line x1="0" y1="42" x2="25" y2="42" stroke="#14191F" stroke-width="2.2"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- 1961 (top) -->
+        <g id="e1961">
+          <line x1="690" y1="340" x2="690" y2="210" stroke="#D63B2F" stroke-width="3" stroke-dasharray="6 5"/>
+          <circle cx="690" cy="340" r="13" fill="#D63B2F" stroke="#14191F" stroke-width="3"/>
+          <g transform="translate(590,50)">
+            <rect x="0" y="0" width="220" height="140" rx="14" fill="#FDEAE8" stroke="#D63B2F" stroke-width="3"/>
+            <rect x="0" y="0" width="220" height="8" rx="4" fill="#D63B2F"/>
+            <text x="16" y="42" class="yr">1961</text>
+            <text x="16" y="68" class="lbl">Ruptura total</text>
+            <text x="16" y="90" class="sub">Ene: se cortan relaciones</text>
+            <text x="16" y="110" class="sub">Abr: Bahía de Cochinos</text>
+            <text x="16" y="130" class="mono">INVASIÓN FALLIDA (CIA)</text>
+          </g>
+        </g>
+
+        <!-- 1962 (bottom) -->
+        <g id="e1962">
+          <line x1="960" y1="340" x2="960" y2="455" stroke="#D63B2F" stroke-width="3" stroke-dasharray="6 5"/>
+          <circle cx="960" cy="340" r="13" fill="#D63B2F" stroke="#14191F" stroke-width="3"/>
+          <g transform="translate(855,455)">
+            <rect x="0" y="0" width="230" height="140" rx="14" fill="#FDEAE8" stroke="#D63B2F" stroke-width="3"/>
+            <rect x="0" y="0" width="230" height="8" rx="4" fill="#D63B2F"/>
+            <text x="16" y="42" class="yr">1962</text>
+            <text x="16" y="68" class="lbl">Embargo + Misiles</text>
+            <text x="16" y="90" class="sub">Feb: embargo comercial total</text>
+            <text x="16" y="110" class="sub">Oct: Crisis de los Misiles</text>
+            <text x="16" y="130" class="mono">13 DÍAS AL BORDE NUCLEAR</text>
+          </g>
+        </g>
+
+        <!-- 2014 (top) -->
+        <g id="e2014">
+          <line x1="1230" y1="340" x2="1230" y2="210" stroke="#167A5B" stroke-width="3" stroke-dasharray="6 5"/>
+          <circle cx="1230" cy="340" r="13" fill="#E3F4EE" stroke="#167A5B" stroke-width="3"/>
+          <g transform="translate(1125,70)">
+            <rect x="0" y="0" width="220" height="120" rx="14" fill="#E3F4EE" stroke="#167A5B" stroke-width="3"/>
+            <rect x="0" y="0" width="220" height="8" rx="4" fill="#167A5B"/>
+            <text x="16" y="42" class="yr" style="fill:#124D3A">2014</text>
+            <text x="16" y="68" class="lbl" style="fill:#124D3A">Deshielo</text>
+            <text x="16" y="90" class="sub">Obama–Raúl Castro</text>
+            <text x="16" y="110" class="sub">Reapertura de embajadas</text>
+          </g>
+        </g>
+
+        <!-- 2026 (bottom/right) -->
+        <g id="e2026">
+          <line x1="1520" y1="340" x2="1520" y2="430" stroke="#D63B2F" stroke-width="3" stroke-dasharray="6 5"/>
+          <circle cx="1520" cy="340" r="16" fill="#D63B2F" stroke="#14191F" stroke-width="3"/>
+          <circle cx="1520" cy="340" r="6" fill="#FFFFFF"/>
+          <g transform="translate(1400,430)">
+            <rect x="0" y="0" width="330" height="165" rx="14" fill="#FFFFFF" stroke="#D63B2F" stroke-width="3.5"/>
+            <rect x="0" y="0" width="330" height="8" rx="4" fill="#D63B2F"/>
+            <text x="16" y="42" class="yr" style="fill:#D63B2F">2026</text>
+            <text x="16" y="68" class="lbl">Escalada al límite</text>
+            <text x="16" y="92" class="sub">Intervención EE. UU. en Venezuela</text>
+            <text x="16" y="114" class="sub">Corte de petróleo a Cuba / bloqueo</text>
+            <rect x="14" y="126" width="270" height="28" rx="6" fill="#F2C94C"/>
+            <text x="24" y="146" font-family="JetBrains Mono, monospace" font-weight="800" font-size="14" fill="#14191F">28 DIC: BOMBARDEO EN LA HABANA</text>
+          </g>
+        </g>
+
+        <!-- arrow end -->
+        <polygon points="1735,340 1715,330 1715,350" fill="#14191F"/>
+      </svg>
+      <div class="source"><span class="source-pill">FUENTE</span> PBS · CFR · FIU · WEF · AP News · The Guardian</div>
+    </div>
+  </div>
+
+  <div class="cap-wrap">
+    <div class="cap-box" id="caption">De 1898 a 2026: una relación marcada por <span class="kw">intervención, ruptura y presión</span>.</div>
+  </div>
+</div>
+
+<script>
+  const DURATION=14;
+  const pfill=document.getElementById('pfill');
+  const hl1=document.getElementById('hl1');
+  const caption=document.getElementById('caption');
+  const progressLine=document.getElementById('progressLine');
+  const ids=['e1898','e1959','e1961','e1962','e2014','e2026'];
+  const xs=[150,420,690,960,1230,1520];
+  function clamp01(v){return Math.max(0,Math.min(1,v));}
+  function easeOut(t){t=clamp01(t);return 1-Math.pow(1-t,3);}
+  function render(t){
+    t=Math.max(0,Math.min(DURATION,Number(t)||0));
+    pfill.style.width=((t/DURATION)*100).toFixed(2)+'%';
+    hl1.style.setProperty('--p-hl', easeOut((t-0.4)/1.0).toFixed(3));
+    // progressive reveal of events
+    const total=12.5;
+    const prog=clamp01(t/total);
+    const currentX=70 + (1520-70)*easeOut(prog);
+    progressLine.setAttribute('x2', currentX.toFixed(1));
+    ids.forEach((id,i)=>{
+      const el=document.getElementById(id);
+      const threshold = 0.5 + i*1.8;
+      const p=easeOut((t-threshold)/0.7);
+      el.style.opacity = (0.08 + 0.92*p).toFixed(3);
+      el.style.transform = `translateY(${((1-p)*(i%2===0?-18:18)).toFixed(1)}px)`;
+    });
+    if(t<3.5) caption.innerHTML='De 1898 a 2026: una relación marcada por <span class="kw">intervención, ruptura y presión</span>.';
+    else if(t<7.0) caption.innerHTML='1961–1962: ruptura diplomática, <span class="kw">Bahía de Cochinos</span>, embargo y Crisis de los Misiles.';
+    else if(t<10.5) caption.innerHTML='2014 hubo deshielo. Pero en 2026 volvió la presión máxima: <span class="kw">petróleo y bloqueo</span>.';
+    else caption.innerHTML='El bombardeo del 28 de diciembre es el eslabón <span class="kw">militar</span> de una escalada de todo un año.';
+  }
+  window.__hfSetTime=render; window.addEventListener('message',(e)=>{const d=e.data||{}; if(typeof d.t==='number') render(d.t);});
+  const t0=parseFloat(new URLSearchParams(location.search).get('t')); render(isNaN(t0)?0:t0);
+</script>
+</body>
+</html>

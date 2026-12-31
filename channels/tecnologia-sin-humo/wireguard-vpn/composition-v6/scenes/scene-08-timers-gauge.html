@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=1920,height=1080">
+<title>scene-08-timers-gauge</title>
+<style>
+:root{--bg:#090D10;--surface:#10161B;--pass:#85E639;--tech:#5EEAD4;--warn:#F5A623;--fail:#F87171;--text:#F4F6F8;--muted:#8B98A5;--grid:#182128;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;}
+.scene{position:relative;width:1920px;height:1080px;background:var(--bg);overflow:hidden;}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px;opacity:.25;}
+.tag{font:700 15px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+.panel{background:rgba(16,22,27,.72);border:1px solid #22303A;border-radius:18px;}
+</style>
+</head>
+<body>
+<div class="scene">
+  <div class="grid-bg"></div>
+  <div style="position:absolute;top:48px;left:84px;display:flex;align-items:center;gap:18px;">
+    <div style="width:10px;height:40px;background:var(--warn);border-radius:4px;"></div>
+    <div>
+      <div class="tag">02 · TEMPORIZADORES OFICIALES</div>
+      <div style="font:800 44px/1.1 Inter,system-ui,sans-serif;margin-top:6px;">La sesión no vive para siempre</div>
+    </div>
+  </div>
+  <div style="position:absolute;top:58px;right:84px;font:600 16px Inter,system-ui,sans-serif;color:var(--muted);">Fuente: WireGuard paper / tabla de timers</div>
+
+  <!-- Main timeline -->
+  <div class="panel" style="position:absolute;left:84px;top:160px;width:1752px;height:420px;padding:30px 36px;">
+    <div style="font:800 24px Inter,system-ui,sans-serif;margin-bottom:6px;">Ciclo de vida de una clave de sesión</div>
+    <div style="font:500 16px Inter,system-ui,sans-serif;color:var(--muted);margin-bottom:20px;">Playhead animado sobre la regla de tiempo.</div>
+    <svg viewBox="0 0 1680 300" width="1680" height="300">
+      <defs>
+        <linearGradient id="tlG" x1="0" x2="1"><stop offset="0%" stop-color="#85E639"/><stop offset="35%" stop-color="#F5A623"/><stop offset="60%" stop-color="#F87171"/><stop offset="100%" stop-color="#6B2A2A"/></linearGradient>
+      </defs>
+      <!-- base ruler -->
+      <rect x="80" y="140" width="1500" height="16" rx="8" fill="#182028"/>
+      <rect id="tlFill" x="80" y="140" width="0" height="16" rx="8" fill="url(#tlG)"/>
+      <!-- ticks / markers -->
+      <!-- 0s -->
+      <g transform="translate(80,140)">
+        <line x1="0" y1="-20" x2="0" y2="40" stroke="#5EEAD4" stroke-width="2"/>
+        <text x="0" y="-30" text-anchor="middle" fill="#5EEAD4" font-size="16" font-weight="800" font-family="ui-monospace,Menlo,monospace">0s</text>
+        <text x="0" y="70" text-anchor="middle" fill="#A7C99A" font-size="14" font-family="Inter,system-ui,sans-serif">handshake OK</text>
+      </g>
+      <!-- 105s -->
+      <g transform="translate(372,140)">
+        <line x1="0" y1="-20" x2="0" y2="40" stroke="#F5A623" stroke-width="2"/>
+        <text x="0" y="-30" text-anchor="middle" fill="#F5A623" font-size="16" font-weight="800" font-family="ui-monospace,Menlo,monospace">105s</text>
+        <text x="0" y="70" text-anchor="middle" fill="#E8C98A" font-size="14" font-family="Inter,system-ui,sans-serif">iniciador pide rekey</text>
+        <text x="0" y="90" text-anchor="middle" fill="#8B98A5" font-size="12" font-family="Inter,system-ui,sans-serif">(si recibe datos, 120-15)</text>
+      </g>
+      <!-- 120s -->
+      <g transform="translate(413,140)">
+        <line x1="0" y1="-60" x2="0" y2="40" stroke="#F5A623" stroke-width="2.5"/>
+        <text x="0" y="-70" text-anchor="middle" fill="#F5A623" font-size="18" font-weight="900" font-family="ui-monospace,Menlo,monospace">120s</text>
+        <text x="10" y="-92" text-anchor="start" fill="#FFD38A" font-size="14" font-weight="700" font-family="Inter,system-ui,sans-serif">REKEY (nueva llave)</text>
+      </g>
+      <!-- 180s -->
+      <g transform="translate(580,140)">
+        <line x1="0" y1="-20" x2="0" y2="40" stroke="#F87171" stroke-width="2.5"/>
+        <text x="0" y="-30" text-anchor="middle" fill="#F87171" font-size="18" font-weight="900" font-family="ui-monospace,Menlo,monospace">180s</text>
+        <text x="0" y="70" text-anchor="middle" fill="#FCA5A5" font-size="14" font-family="Inter,system-ui,sans-serif">REJECT: descarta paquetes</text>
+        <text x="0" y="90" text-anchor="middle" fill="#8B6A6A" font-size="12" font-family="Inter,system-ui,sans-serif">(sin llave renovada)</text>
+      </g>
+      <!-- 540s -->
+      <g transform="translate(1580,140)">
+        <line x1="0" y1="-20" x2="0" y2="40" stroke="#9CA3AF" stroke-width="2.5"/>
+        <text x="0" y="-30" text-anchor="middle" fill="#E5E7EB" font-size="18" font-weight="900" font-family="ui-monospace,Menlo,monospace">540s (9m)</text>
+        <text x="0" y="70" text-anchor="end" fill="#C9D1D9" font-size="14" font-family="Inter,system-ui,sans-serif">borra claves efímeras/sesión de RAM</text>
+      </g>
+
+      <!-- playhead -->
+      <g id="playhead" transform="translate(80,140)">
+        <line x1="0" y1="-90" x2="0" y2="55" stroke="#F4F6F8" stroke-width="2" stroke-dasharray="5 4"/>
+        <polygon points="0,55 -10,38 10,38" fill="#F4F6F8"/>
+        <rect x="-34" y="-118" width="68" height="28" rx="8" fill="#F4F6F8"/>
+        <text id="playheadText" x="0" y="-99" text-anchor="middle" fill="#090D10" font-size="13" font-weight="800" font-family="ui-monospace,Menlo,monospace">0s</text>
+      </g>
+
+      <!-- zone labels -->
+      <text x="240" y="200" text-anchor="middle" fill="#85E639" font-size="13" font-weight="700" font-family="ui-monospace,Menlo,monospace">SESIÓN VÁLIDA</text>
+      <text x="496" y="200" text-anchor="middle" fill="#F5A623" font-size="13" font-weight="700" font-family="ui-monospace,Menlo,monospace">ZONA REKEY</text>
+      <text x="1080" y="200" text-anchor="middle" fill="#F87171" font-size="13" font-weight="700" font-family="ui-monospace,Menlo,monospace">SIN REKEY → PAQUETES DESCARTADOS / LUEGO PURGA</text>
+    </svg>
+  </div>
+
+  <!-- Bottom left: retry micro-loop -->
+  <div class="panel" style="position:absolute;left:84px;top:610px;width:860px;height:390px;padding:28px;">
+    <div class="tag" style="color:var(--tech);">REINTENTO DE HANDSHAKE</div>
+    <div style="font:800 26px Inter,system-ui,sans-serif;margin-top:10px;">Backoff controlado (no bombardea)</div>
+    <svg viewBox="0 0 800 260" width="800" height="260" style="margin-top:16px;">
+      <!-- timeline -->
+      <line x1="60" y1="120" x2="740" y2="120" stroke="#2A3440" stroke-width="3"/>
+      <!-- retry ticks every 5s visualized as 6 ticks then give up at 90s -->
+      <g id="retries">
+        <g transform="translate(120,120)"><line y1="-30" y2="30" stroke="#5EEAD4" stroke-width="2"/><text y="-40" text-anchor="middle" fill="#5EEAD4" font-size="13" font-family="ui-monospace,Menlo,monospace">5s</text></g>
+        <g transform="translate(200,120)"><line y1="-30" y2="30" stroke="#5EEAD4" stroke-width="2"/><text y="-40" text-anchor="middle" fill="#5EEAD4" font-size="13" font-family="ui-monospace,Menlo,monospace">10s</text></g>
+        <g transform="translate(280,120)"><line y1="-30" y2="30" stroke="#5EEAD4" stroke-width="2"/><text y="-40" text-anchor="middle" fill="#5EEAD4" font-size="13" font-family="ui-monospace,Menlo,monospace">15s</text></g>
+        <g transform="translate(360,120)"><line y1="-20" y2="20" stroke="#5A7A78" stroke-width="2"/><text y="-30" text-anchor="middle" fill="#6B8A88" font-size="13" font-family="ui-monospace,Menlo,monospace">…</text></g>
+        <g transform="translate(560,120)"><line y1="-30" y2="30" stroke="#F87171" stroke-width="2.5"/><text y="-40" text-anchor="middle" fill="#F87171" font-size="14" font-weight="800" font-family="ui-monospace,Menlo,monospace">90s</text><text y="58" text-anchor="middle" fill="#FCA5A5" font-size="13" font-family="Inter,system-ui,sans-serif">se rinde</text></g>
+      </g>
+      <!-- jitter note -->
+      <rect x="90" y="170" width="310" height="56" rx="10" fill="#101A1A" stroke="#264A48" stroke-width="1.5"/>
+      <text x="245" y="195" text-anchor="middle" fill="#5EEAD4" font-size="15" font-weight="700" font-family="Inter,system-ui,sans-serif">cada 5s ± 333ms jitter</text>
+      <text x="245" y="216" text-anchor="middle" fill="#8B98A5" font-size="12" font-family="Inter,system-ui,sans-serif">evita sincronización/thundering herd</text>
+      <!-- pulse dot -->
+      <circle id="retryDot" cx="120" cy="120" r="8" fill="#5EEAD4"/>
+    </svg>
+  </div>
+
+  <!-- Bottom right: volume ceilings -->
+  <div class="panel" style="position:absolute;left:974px;top:610px;width:862px;height:390px;padding:28px;">
+    <div class="tag" style="color:var(--fail);">TECHO POR VOLUMEN (HARD LIMIT)</div>
+    <div style="font:800 26px Inter,system-ui,sans-serif;margin-top:10px;">Aunque no pase el tiempo, hay límites</div>
+    <div style="display:flex;gap:24px;margin-top:28px;">
+      <div id="ceil1" style="flex:1;background:#141A16;border:1px solid #2A4A2A;border-radius:16px;padding:24px;opacity:0;transform:translateY(10px);">
+        <div style="font:700 14px ui-monospace,Menlo,monospace;color:#8B98A5;letter-spacing:.08em;">REKEY FORZADO</div>
+        <div style="font:900 58px/1 Inter,system-ui,sans-serif;color:var(--warn);margin-top:14px;">2<tspan style="font-size:36px">^60</tspan></div>
+        <div style="font:600 20px Inter,system-ui,sans-serif;color:#F4F6F8;margin-top:8px;">mensajes</div>
+        <div style="font:500 15px/1.4 Inter,system-ui,sans-serif;color:var(--muted);margin-top:12px;">Con la misma clave → fuerza rotación.</div>
+      </div>
+      <div id="ceil2" style="flex:1;background:#1A1214;border:1px solid #4A2022;border-radius:16px;padding:24px;opacity:0;transform:translateY(10px);">
+        <div style="font:700 14px ui-monospace,Menlo,monospace;color:#8B98A5;letter-spacing:.08em;">REJECT COUNTER</div>
+        <div style="font:900 46px/1 Inter,system-ui,sans-serif;color:var(--fail);margin-top:18px;">2<tspan style="font-size:30px">^64</tspan>−8192</div>
+        <div style="font:600 20px Inter,system-ui,sans-serif;color:#F4F6F8;margin-top:12px;">mensajes (tope duro)</div>
+        <div style="font:500 15px/1.4 Inter,system-ui,sans-serif;color:var(--muted);margin-top:12px;">Llegado ahí: no pasa ni un paquete más.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+const DURATION = 12;
+window.__SCENE_DURATION__ = DURATION;
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function lerp(a,b,p){return a+(b-a)*p;}
+function easeOut(x){return 1-Math.pow(1-x,3);}
+function inv(a,b,v){return clamp((v-a)/(b-a||1),0,1);}
+function render(t){
+  t=clamp(t,0,DURATION);
+  // map t (0..12) to timeline 0..560s for visual drama
+  const sim = lerp(0,560, easeOut(inv(0.5,10.5,t)));
+  // x mapping: 0->80, 105->372, 120->413, 180->580, 540->1580
+  function xFor(s){
+    if(s<=120) return 80 + (s/120)*(413-80);
+    if(s<=180) return 413 + ((s-120)/60)*(580-413);
+    return 580 + ((s-180)/360)*(1580-580);
+  }
+  const x = xFor(sim);
+  document.getElementById('tlFill').setAttribute('width', Math.max(0,x-80));
+  document.getElementById('playhead').setAttribute('transform',`translate(${x},140)`);
+  document.getElementById('playheadText').textContent = Math.round(sim)+'s';
+
+  // retry dot
+  const rp = (t%2)/2;
+  const rx = 120 + rp*(560-120);
+  const dot=document.getElementById('retryDot');
+  dot.setAttribute('cx', rp<0.88?rx:120);
+  dot.style.opacity = inv(6.5,7.2,t);
+
+  const c1=easeOut(inv(7.0,7.8,t)), c2=easeOut(inv(7.8,8.6,t));
+  document.getElementById('ceil1').style.opacity=c1; document.getElementById('ceil1').style.transform=`translateY(${lerp(10,0,c1)}px)`;
+  document.getElementById('ceil2').style.opacity=c2; document.getElementById('ceil2').style.transform=`translateY(${lerp(10,0,c2)}px)`;
+}
+window.__hfSetTime = function(nt){ render(nt); };
+window.addEventListener('message',(e)=>{ if(e.data&&(e.data.type==='hf-seek'||e.data.type==='setTime')) window.__hfSetTime(e.data.t); });
+function getTFromUrl(){ try{const u=new URL(location.href); const v=parseFloat(u.searchParams.get('t')); if(!isNaN(v)) return v;}catch(e){} return 0; }
+window.__hfSetTime(getTFromUrl());
+</script>
+</body>
+</html>

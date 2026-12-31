@@ -1,0 +1,677 @@
+episode: triangulo-de-las-bermudas
+title: ¿El Triángulo de las Bermudas realmente traga más barcos? Lo que dicen los datos
+channel: dato-a-dato
+regime: curious-facts
+dramatisation: may_not
+lines:
+- n: 1
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: ¡Hola! Yo soy Mito.
+  pause_after_ms: 260
+  emotion:
+    emotion: happy
+    intensity: 0.5
+  emotion_context: saludo breve y enérgico del presentador
+- n: 2
+  scene: s1
+  voice: narration
+  text: '¡Y yo Dato! Hoy te hablaremos del Triángulo de las Bermudas. Spoiler: no vamos a necesitar casco de aluminio.'
+  pause_after_ms: 340
+  emotion:
+    emotion: happy
+    intensity: 0.52
+  emotion_context: saludo breve y entrada directa al tema
+- n: 3
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: En el Triángulo de las Bermudas desaparecen más barcos y aviones que en cualquier otro mar del mundo.
+  pause_after_ms: 480
+  emotion:
+    emotion: surprised
+    intensity: 0.4
+  emotion_context: creencia popular fuerte planteada al inicio
+  claims:
+  - c-no-oficial-noaa
+- n: 4
+  scene: s1
+  voice: narration
+  text: Eso nos repitieron durante décadas en libros, revistas y documentales.
+  pause_after_ms: 450
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  emotion_context: tono cercano abriendo el análisis
+  claims:
+  - c-origen-mito
+- n: 5
+  scene: s1
+  voice: narration
+  text: Sin embargo, cuando revisas los registros oficiales de la Guardia Costera y de la agencia oceánica de Estados Unidos, el dato choca de frente.
+  pause_after_ms: 480
+  emotion:
+    emotion: surprised
+    intensity: 0.42
+  emotion_context: giro con datos oficiales frente al mito
+  claims:
+  - c-no-oficial-noaa
+  - c-uscg-causas-fisicas
+- n: 6
+  scene: s1
+  voice: narration
+  text: No solo no hay pruebas de nada paranormal. Ni siquiera existe el Triángulo en un mapa geográfico oficial.
+  pause_after_ms: 520
+  emotion:
+    emotion: surprised
+    intensity: 0.4
+  emotion_context: revelación concreta de la NOAA
+  claims:
+  - c-no-oficial-noaa
+- n: 7
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: Espera. Si no existe, ¿por qué tanta gente conoce desapariciones famosas justo ahí?
+  pause_after_ms: 500
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+  emotion_context: pregunta razonable del interlocutor
+- n: 8
+  scene: s1
+  voice: narration
+  text: Buena pregunta. Antes de revisar los expedientes, dime qué piensas tú.
+  pause_after_ms: 450
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  emotion_context: invitación amena a participar
+- n: 9
+  scene: s1
+  voice: narration
+  text: Opción A, una anomalía todavía sin explicación. Opción B, tráfico enorme, clima duro y errores humanos.
+  pause_after_ms: 1400
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  emotion_context: pausa interactiva A o B
+- n: 10
+  scene: s1
+  voice: narration
+  text: Vamos por partes, empezando por el día en que alguien inventó ese nombre.
+  pause_after_ms: 550
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  emotion_context: puente limpio hacia el origen
+- n: 11
+  scene: s2
+  voice: narration
+  text: El término Triángulo de las Bermudas no viene de marinos antiguos ni de mapas militares.
+  pause_after_ms: 460
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-origen-mito
+- n: 12
+  scene: s2
+  voice: narration
+  text: Nació en febrero de mil novecientos sesenta y cuatro, en un artículo de la revista Argosy escrito por Vincent Gaddis.
+  pause_after_ms: 500
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-origen-mito
+- n: 13
+  scene: s2
+  voice: narration
+  text: Gaddis trazó una línea entre Miami, Bermudas y San Juan de Puerto Rico, y agrupó allí accidentes de épocas muy distintas.
+  pause_after_ms: 500
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-origen-mito
+  - c-no-oficial-noaa
+- n: 14
+  scene: s2
+  voice: narration
+  text: Diez años después, en mil novecientos setenta y cuatro, Charles Berlitz lanzó un éxito de ventas que mezcló esos casos con la Atlántida y ovnis. Básicamente, el combo completo de sobremesa.
+  pause_after_ms: 520
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+  emotion_context: escalada mediática del mito
+  claims:
+  - c-origen-mito
+- n: 15
+  scene: s2
+  voice: dialogue
+  speaker: MITO
+  text: Bueno, pero aunque lo bautizaran tarde, un libro famoso no inventa barcos perdidos.
+  pause_after_ms: 500
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  emotion_context: objeción sensata sobre los hechos históricos
+- n: 16
+  scene: s2
+  voice: narration
+  text: Exacto, los accidentes fueron reales. El problema estaba en cómo se contaron.
+  pause_after_ms: 460
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-origen-mito
+- n: 17
+  scene: s2
+  voice: narration
+  text: En mil novecientos setenta y cinco, el bibliotecario Larry Kusche revisó periódicos, bitácoras y partes del clima de cada fecha.
+  pause_after_ms: 500
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-origen-mito
+- n: 18
+  scene: s2
+  voice: narration
+  text: Encontró tormentas omitidas en los libros, citas retocadas y hasta casos que ni siquiera ocurrieron dentro del supuesto triángulo.
+  pause_after_ms: 580
+  emotion:
+    emotion: surprised
+    intensity: 0.4
+  emotion_context: hallazgo concreto de revisión documental
+  claims:
+  - c-origen-mito
+- n: 19
+  scene: s3
+  voice: narration
+  text: Ahora mira el dato más frío de todos, el mapa global de accidentes marítimos.
+  pause_after_ms: 450
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-wwf-2013-no-top10
+- n: 20
+  scene: s3
+  voice: narration
+  text: En dos mil trece, un informe del Fondo Mundial para la Naturaleza revisó quince años de siniestros en los océanos.
+  pause_after_ms: 500
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-wwf-2013-no-top10
+- n: 21
+  scene: s3
+  voice: narration
+  text: El resultado sorprendió a más de uno. El Triángulo de las Bermudas ni siquiera entró en los diez mares más peligrosos del planeta.
+  pause_after_ms: 540
+  emotion:
+    emotion: surprised
+    intensity: 0.44
+  emotion_context: dato central que rompe el mito
+  claims:
+  - c-wwf-2013-no-top10
+- n: 22
+  scene: s3
+  voice: dialogue
+  speaker: MITO
+  text: ¿En serio? Entonces, ¿dónde se concentran de verdad los accidentes de barcos?
+  pause_after_ms: 480
+  emotion:
+    emotion: surprised
+    intensity: 0.4
+  emotion_context: curiosidad genuina ante el ranking real
+- n: 23
+  scene: s3
+  voice: narration
+  text: En el mar de China Meridional y las Indias Orientales, el Mediterráneo Oriental con el mar Negro, y el mar del Norte.
+  pause_after_ms: 500
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-wwf-2013-no-top10
+- n: 24
+  scene: s3
+  voice: narration
+  text: Solo el mar del Norte y las islas británicas superan los ciento veinte mil tránsitos de barcos al año.
+  pause_after_ms: 500
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-wwf-2013-no-top10
+- n: 25
+  scene: s3
+  voice: narration
+  text: Piénsalo como una autopista congestionada. Hay más choques en número total porque pasan miles de vehículos cada día, no porque el asfalto esté embrujado ni cobre peaje en almas.
+  pause_after_ms: 520
+  emotion:
+    emotion: happy
+    intensity: 0.45
+  emotion_context: analogía clara cotidiana
+  claims:
+  - c-no-oficial-noaa
+- n: 26
+  scene: s3
+  voice: narration
+  text: Y la Guardia Costera de Estados Unidos lo resume sin rodeos. No halló nada que apunte a causas distintas de las físicas.
+  pause_after_ms: 580
+  emotion:
+    emotion: calm
+    intensity: 0.22
+  emotion_context: cierre sobrio con postura oficial
+  claims:
+  - c-uscg-causas-fisicas
+- n: 27
+  scene: s4
+  voice: dialogue
+  speaker: MITO
+  text: De acuerdo con la estadística. Pero el caso del Vuelo diecinueve sí da escalofríos, ¿no?
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.22
+  emotion_context: transición respetuosa a tragedia aérea real
+  claims:
+  - c-flight-19
+- n: 28
+  scene: s4
+  voice: narration
+  text: Sí, y allí murieron personas reales. Conviene contarlo con rigor y sin adornos.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: puente emocional sobrio hacia pérdida de vidas
+  claims:
+  - c-flight-19
+- n: 29
+  scene: s4
+  voice: narration
+  text: El cinco de diciembre de mil novecientos cuarenta y cinco, cinco bombarderos navales salieron de Fort Lauderdale en una práctica de navegación.
+  pause_after_ms: 500
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: relato histórico objetivo de tragedia
+  claims:
+  - c-flight-19
+- n: 30
+  scene: s4
+  voice: narration
+  text: Iban catorce hombres al mando del teniente Charles Taylor. En el segundo tramo, la escuadrilla perdió el rumbo y reportó fallos en sus brújulas.
+  pause_after_ms: 520
+  emotion:
+    emotion: sad
+    intensity: 0.28
+  emotion_context: desorientación real previa a pérdida fatal
+  claims:
+  - c-flight-19
+- n: 31
+  scene: s4
+  voice: narration
+  text: Por la radio, Taylor creyó estar sobre los Cayos de Florida, cuando en realidad estaban desviándose hacia mar abierto.
+  pause_after_ms: 520
+  emotion:
+    emotion: sad
+    intensity: 0.34
+  emotion_context: error de posición que agravó el desenlace
+  claims:
+  - c-flight-19
+- n: 32
+  scene: s4
+  voice: narration
+  text: Con la noche encima y el combustible agotándose, el contacto se cortó.
+  pause_after_ms: 540
+  emotion:
+    emotion: sad
+    intensity: 0.38
+  emotion_context: pérdida de la escuadrilla
+  claims:
+  - c-flight-19
+- n: 33
+  scene: s4
+  voice: narration
+  text: Durante la búsqueda desapareció además un hidroavión de rescate con trece tripulantes, probablemente por una explosión en vuelo.
+  pause_after_ms: 560
+  emotion:
+    emotion: sad
+    intensity: 0.4
+  emotion_context: pérdida total de 27 personas en misión real
+  claims:
+  - c-flight-19
+- n: 34
+  scene: s4
+  voice: narration
+  text: En total, veintisiete vidas perdidas. Una tragedia humana causada por desorientación, mal tiempo y límites técnicos de la época, no por un portal.
+  pause_after_ms: 620
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: respeto y cierre sereno del caso Flight 19
+  claims:
+  - c-flight-19
+- n: 35
+  scene: s5
+  voice: dialogue
+  speaker: MITO
+  text: ¿Y qué pasó con el barco enorme que se esfumó sin lanzar ni una señal de auxilio?
+  pause_after_ms: 500
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: consulta sobria sobre el caso Cyclops
+  claims:
+  - c-uss-cyclops
+- n: 36
+  scene: s5
+  voice: narration
+  text: Hablas del carguero naval Cyclops, desaparecido en marzo de mil novecientos dieciocho.
+  pause_after_ms: 480
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: presentación histórica respetuosa
+  claims:
+  - c-uss-cyclops
+- n: 37
+  scene: s5
+  voice: narration
+  text: Medía casi quinientos cincuenta pies de largo y transportaba mineral pesado de manganeso desde Brasil, pasando por Barbados, hacia Baltimore.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: datos navales verificados
+  claims:
+  - c-uss-cyclops
+- n: 38
+  scene: s5
+  voice: narration
+  text: Según el registro oficial de la Armada de Estados Unidos, iban trescientas seis personas a bordo. No dejó restos ni señal de socorro.
+  pause_after_ms: 560
+  emotion:
+    emotion: sad
+    intensity: 0.34
+  emotion_context: mayor pérdida no bélica de la Armada
+  claims:
+  - c-uss-cyclops
+- n: 39
+  scene: s5
+  voice: narration
+  text: Sigue siendo la mayor pérdida de vidas de la Armada estadounidense fuera de combate.
+  pause_after_ms: 500
+  emotion:
+    emotion: sad
+    intensity: 0.34
+  emotion_context: peso histórico del naufragio
+  claims:
+  - c-uss-cyclops
+- n: 40
+  scene: s5
+  voice: narration
+  text: Allí está el detalle. Hoy nadie sabe con certeza dónde está el casco ni qué lo hundió exactamente.
+  pause_after_ms: 500
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: honestidad sobre el límite de evidencia
+  claims:
+  - c-uss-cyclops
+- n: 41
+  scene: s5
+  voice: narration
+  text: Se discuten fallos estructurales, corrimiento de la carga pesada o una tormenta severa. Que falten pruebas no nos obliga a inventar extraterrestres.
+  pause_after_ms: 580
+  emotion:
+    emotion: calm
+    intensity: 0.24
+  emotion_context: postura científica serena frente a lo desconocido
+  claims:
+  - c-uss-cyclops
+- n: 42
+  scene: s6
+  voice: dialogue
+  speaker: MITO
+  text: Pero si un barco así de grande se hunde en minutos, ¿qué fuerza natural logra partirlo?
+  pause_after_ms: 480
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+  emotion_context: transición a explicación física
+- n: 43
+  scene: s6
+  voice: narration
+  text: Durante siglos, los marineros hablaron de paredes de agua gigantes, y muchos ingenieros creían que eran exageraciones.
+  pause_after_ms: 480
+  emotion:
+    emotion: happy
+    intensity: 0.45
+  claims:
+  - c-olas-vagabundas
+- n: 44
+  scene: s6
+  voice: narration
+  text: Hasta el primero de enero de mil novecientos noventa y cinco. En el mar del Norte, un láser en la plataforma Draupner registró una ola real de veinticinco coma seis metros.
+  pause_after_ms: 540
+  emotion:
+    emotion: surprised
+    intensity: 0.44
+  emotion_context: primera prueba instrumental de olas vagabundas
+  claims:
+  - c-olas-vagabundas
+- n: 45
+  scene: s6
+  voice: narration
+  text: Eso demostró que las olas vagabundas existen, y que nacen cuando varios sistemas de olas suman su energía en el mismo punto.
+  pause_after_ms: 500
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-olas-vagabundas
+- n: 46
+  scene: s6
+  voice: narration
+  text: En dos mil dieciocho, un equipo de la Universidad de Southampton probó una maqueta del Cyclops en un tanque de olas para un documental.
+  pause_after_ms: 500
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  claims:
+  - c-olas-vagabundas
+- n: 47
+  scene: s6
+  voice: narration
+  text: Cuando convergían tormentas desde distintas direcciones, el modelo mostró olas cercanas a treinta metros capaces de suspender y partir un barco de fondo plano.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: mecanismo físico de riesgo extremo
+  claims:
+  - c-olas-vagabundas
+- n: 48
+  scene: s6
+  voice: narration
+  text: Ojo, eso no prueba que una ola así hundiera al Cyclops. Solo demuestra que la física del océano alcanza de sobra, sin magia.
+  pause_after_ms: 500
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  emotion_context: distinción clara entre demo e hipótesis histórica
+  claims:
+  - c-olas-vagabundas
+- n: 49
+  scene: s6
+  voice: narration
+  text: Súmale huracanes, la corriente del Golfo que cambia el mar en minutos, y arrecifes poco profundos cerca del Caribe.
+  pause_after_ms: 500
+  emotion:
+    emotion: happy
+    intensity: 0.45
+  claims:
+  - c-factores-ambientales
+- n: 50
+  scene: s6
+  voice: narration
+  text: A veces también se mencionan burbujas de metano bajo el fondo marino. En teoría reducen la flotabilidad, pero no hay evidencia de que causen desapariciones frecuentes.
+  pause_after_ms: 560
+  emotion:
+    emotion: calm
+    intensity: 0.22
+  emotion_context: hipótesis no confirmada declarada con cautela
+  claims:
+  - c-hidratos-metano
+- n: 51
+  scene: s7
+  voice: dialogue
+  speaker: MITO
+  text: ¿Y eso de que las brújulas se vuelven locas y giran como ventilador en pleno agosto?
+  pause_after_ms: 480
+  emotion:
+    emotion: surprised
+    intensity: 0.4
+  emotion_context: duda clásica sobre magnetismo
+  claims:
+  - c-linea-agonica
+- n: 52
+  scene: s7
+  voice: narration
+  text: La brújula no gira loca. Lo que ocurre es más sutil y está medido por los observatorios geomagnéticos.
+  pause_after_ms: 480
+  emotion:
+    emotion: happy
+    intensity: 0.45
+  claims:
+  - c-linea-agonica
+- n: 53
+  scene: s7
+  voice: narration
+  text: En casi todo el planeta, el norte magnético y el norte geográfico no coinciden. Los navegantes deben corregir esa diferencia todo el tiempo.
+  pause_after_ms: 500
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-linea-agonica
+- n: 54
+  scene: s7
+  voice: narration
+  text: Pero existe una línea móvil, llamada línea agónica, donde esa diferencia cae a cero y la aguja apunta directo al norte real.
+  pause_after_ms: 520
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-linea-agonica
+- n: 55
+  scene: s7
+  voice: narration
+  text: Esa línea cruzó históricamente cerca del Atlántico occidental y hoy se desplaza poco a poco hacia el oeste.
+  pause_after_ms: 500
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-linea-agonica
+- n: 56
+  scene: s7
+  voice: narration
+  text: Si un piloto o capitán olvida ajustar su rumbo al cruzarla, puede desviarse kilómetros sin notarlo. No hace falta ningún campo misterioso.
+  pause_after_ms: 560
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-linea-agonica
+- n: 57
+  scene: cta
+  cta: cta1
+  voice: narration
+  text: Si te gusta desmontar mitos famosos con física y datos reales, suscríbete a Dato vs Dato para no perderte el próximo.
+  pause_after_ms: 700
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  emotion_context: invitación cordial sin presionar
+- n: 58
+  scene: s8
+  voice: narration
+  text: Entonces, ¿qué sí resiste la evidencia cuando quitamos el sensacionalismo?
+  pause_after_ms: 480
+  emotion:
+    emotion: happy
+    intensity: 0.48
+- n: 59
+  scene: s8
+  voice: narration
+  text: Primero, es una de las rutas con más tráfico del mundo, sin una tasa anormal de accidentes.
+  pause_after_ms: 480
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-no-oficial-noaa
+  - c-wwf-2013-no-top10
+- n: 60
+  scene: s8
+  voice: narration
+  text: Segundo, junta clima extremo, olas vagabundas reales y una corriente capaz de borrar rastros rápido.
+  pause_after_ms: 480
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-factores-ambientales
+  - c-olas-vagabundas
+- n: 61
+  scene: s8
+  voice: narration
+  text: Tercero, los casos históricos siguen siendo lecciones duras de navegación y seguridad, no portales a otra dimensión.
+  pause_after_ms: 520
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  claims:
+  - c-uscg-causas-fisicas
+  - c-linea-agonica
+- n: 62
+  scene: s8
+  voice: dialogue
+  speaker: MITO
+  text: O sea, el mar ya se sabe defender solo; no hace falta contratarle un guionista de terror.
+  pause_after_ms: 480
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  emotion_context: cierre ameno y respetuoso del contrapunto
+- n: 63
+  scene: s8
+  voice: narration
+  text: Justamente. Ahora cuéntame en los comentarios qué caso del Triángulo te intrigaba más de niño.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  emotion_context: pregunta abierta real
+- n: 64
+  scene: cta
+  cta: cta2
+  voice: narration
+  text: Y si quieres seguir poniendo a prueba creencias famosas, nos vemos en el siguiente episodio con las pirámides de Egipto y su supuesta alineación imposible.
+  pause_after_ms: 900
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  emotion_context: puente al episodio 3 (bucle de serie)

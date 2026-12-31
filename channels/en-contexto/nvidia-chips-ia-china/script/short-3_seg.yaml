@@ -1,0 +1,113 @@
+lines:
+- id: S3_01
+  voice: narration
+  text: Donald Trump amagó con vetar la ley de chips, y el Congreso votó trescientos treinta y uno a cero.
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: Hook C01/C07.
+  pause_after_ms: 380
+- id: S3_02
+  voice: narration
+  text: En Washington ya casi no se ponen de acuerdo ni en el clima, menos en comercio.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Dry irony C01.
+  pause_after_ms: 380
+- id: S3_03
+  voice: narration
+  text: Primero hubo consenso unánime en el Senado y después aplanadora total en la Cámara.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Factual C01.
+  pause_after_ms: 360
+- id: S3_04
+  voice: narration
+  text: Cuando ambos partidos cierran filas así, las matemáticas mandan y el veto pierde fuerza.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Dry irony C07.
+  pause_after_ms: 380
+- id: S3_05
+  voice: narration
+  text: Así que reculó y anunció que no la vetaría y que planea firmarla pese al temor comercial.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Accurate C07/G01.
+  pause_after_ms: 380
+- id: S3_06
+  voice: narration
+  text: 'El golpe inmediato se sintió en bolsa: Nvidia cayó cerca de cuatro coma seis por ciento.'
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Market reaction C11.
+  pause_after_ms: 360
+- id: S3_07
+  voice: narration
+  text: Cerró alrededor de ciento treinta y cuatro coma noventa y tres dólares el veintidós de diciembre.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Exact figure C11.
+  pause_after_ms: 380
+- id: S3_08
+  voice: narration
+  text: Aunque la empresa ya excluía ingresos directos de gama alta en China de su guía oficial.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Nuance C10.
+  pause_after_ms: 360
+- id: S3_09
+  voice: narration
+  text: China condenó la ley y advirtió represalias comerciales si entran estas restricciones.
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Factual C12.
+  pause_after_ms: 360
+- id: S3_10
+  voice: narration
+  text: Y Europa y Países Bajos también se molestaron por reglas extraterritoriales sobre equipos.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Factual C12.
+  pause_after_ms: 380
+- id: S3_11
+  voice: narration
+  text: Para centros de datos globales, esto significa más auditorías, más papeles y más costo.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Impact C04/C05.
+  pause_after_ms: 380
+- id: S3_12
+  voice: narration
+  text: Y esa factura siempre baja hasta los servicios de inteligencia artificial que pagas cada mes.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Everyday impact.
+  pause_after_ms: 380
+- id: S3_13
+  voice: narration
+  text: La pelea de titanes suena lejana, hasta que te llega en la suscripción de la nube.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Punchline.
+  pause_after_ms: 400
+- id: S3_14
+  voice: narration
+  text: El análisis completo con fuentes está publicado en el video largo del canal.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Short CTA.
+  pause_after_ms: 300

@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:05,779
+Donald Trump amagó con vetar la ley de chips, y el Congreso votó trescientos treinta y uno a cero.
+
+2
+00:00:06,158 --> 00:00:11,999
+En Washington ya casi no se ponen de acuerdo ni en el clima, menos en comercio.
+
+3
+00:00:12,378 --> 00:00:17,767
+Primero hubo consenso unánime en el Senado y después aplanadora total en la Cámara.
+
+4
+00:00:18,125 --> 00:00:23,686
+Cuando ambos partidos cierran filas así, las matemáticas mandan y el veto pierde fuerza.
+
+5
+00:00:24,065 --> 00:00:29,585
+Así que reculó y anunció que no la vetaría y que planea firmarla pese al temor comercial.
+
+6
+00:00:29,964 --> 00:00:35,674
+El golpe inmediato se sintió en bolsa: Nvidia cayó cerca de cuatro coma seis por ciento.
+
+7
+00:00:36,033 --> 00:00:41,493
+Cerró alrededor de ciento treinta y cuatro coma noventa y tres dólares el veintidós de diciembre.
+
+8
+00:00:41,872 --> 00:00:47,195
+Aunque la empresa ya excluía ingresos directos de gama alta en China de su guía oficial.
+
+9
+00:00:47,554 --> 00:00:53,092
+China condenó la ley y advirtió represalias comerciales si entran estas restricciones.
+
+10
+00:00:53,451 --> 00:00:59,186
+Y Europa y Países Bajos también se molestaron por reglas extraterritoriales sobre equipos.
+
+11
+00:00:59,565 --> 00:01:05,521
+Para centros de datos globales, esto significa más auditorías, más papeles y más costo.
+
+12
+00:01:05,899 --> 00:01:11,443
+Y esa factura siempre baja hasta los servicios de inteligencia artificial que pagas cada mes.
+
+13
+00:01:11,822 --> 00:01:16,643
+La pelea de titanes suena lejana, hasta que te llega en la suscripción de la nube.
+
+14
+00:01:17,041 --> 00:01:22,027
+El análisis completo con fuentes está publicado en el video largo del canal.

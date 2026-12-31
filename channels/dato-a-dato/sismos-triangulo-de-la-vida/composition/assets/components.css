@@ -1,0 +1,239 @@
+/* Dato vs Dato — Reusable laboratory-board components (16:9 and 9:16).
+ * Keep typography >= 19px in 1280×720 video frames so mobile viewers read cleanly.
+ */
+
+.dd-eyebrow {
+  font-family: var(--dd-font-mono);
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.dd-eyebrow::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+/* 1. Myth card — enters from LEFT, orange #FD8B03 left edge */
+.dd-mito-card {
+  background: var(--dd-surface-elev);
+  border: 1px solid var(--dd-border);
+  border-left: 5px solid var(--dd-mito);
+  border-radius: var(--dd-radius);
+  padding: 22px 26px;
+  color: var(--dd-ink);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.42);
+}
+.dd-mito-card .dd-eyebrow { color: var(--dd-mito); }
+.dd-mito-card .dd-quote {
+  font-family: var(--dd-font-title);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.24;
+  margin: 0;
+}
+
+/* 2. Data card — enters from RIGHT, cyan #03F7FD accent */
+.dd-dato-card {
+  background: var(--dd-surface-elev);
+  border: 1px solid var(--dd-border);
+  border-top: 4px solid var(--dd-dato);
+  border-radius: var(--dd-radius);
+  padding: 22px 26px;
+  color: var(--dd-ink);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.42);
+}
+.dd-dato-card .dd-eyebrow { color: var(--dd-dato); }
+.dd-dato-card .dd-stat {
+  font-family: var(--dd-font-mono);
+  font-size: 46px;
+  font-weight: 700;
+  color: var(--dd-dato);
+  line-height: 1.05;
+  margin: 2px 0 8px;
+}
+.dd-dato-card .dd-body {
+  font-family: var(--dd-font-body);
+  font-size: 21px;
+  line-height: 1.38;
+  color: var(--dd-ink);
+  margin: 0;
+}
+
+/* 3. Interactive pause — ¿TÚ QUÉ CREES? (#F5A623) */
+.dd-ab-prompt {
+  background: var(--dd-surface-elev);
+  border: 1px solid rgba(245, 166, 35, 0.36);
+  border-radius: var(--dd-radius);
+  padding: 22px 26px;
+  color: var(--dd-ink);
+}
+.dd-ab-prompt .dd-eyebrow { color: var(--dd-nuance); }
+.dd-ab-prompt .dd-q {
+  font-family: var(--dd-font-title);
+  font-size: 26px;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+.dd-ab-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.dd-ab-opt {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--dd-radius-sm);
+  border: 1px solid var(--dd-border-strong);
+  background: #17191d;
+  font-family: var(--dd-font-body);
+  font-size: 20px;
+}
+.dd-ab-opt b {
+  font-family: var(--dd-font-mono);
+  font-size: 20px;
+  width: 34px;
+  height: 34px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+.dd-ab-opt.a b { background: rgba(3, 247, 253, 0.14); color: var(--dd-dato); border: 1px solid rgba(3, 247, 253, 0.45); }
+.dd-ab-opt.b b { background: rgba(253, 139, 3, 0.14); color: var(--dd-mito); border: 1px solid rgba(253, 139, 3, 0.45); }
+.dd-ab-timer {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 99px;
+  margin-top: 16px;
+  overflow: hidden;
+}
+.dd-ab-timer > i {
+  display: block;
+  height: 100%;
+  width: 62%;
+  background: var(--dd-nuance);
+}
+
+/* 4. Evidence SVG plate */
+.dd-evidence-plate {
+  background: var(--dd-stage);
+  border: 1px solid var(--dd-border);
+  border-top: 3px solid var(--dd-dato);
+  border-radius: var(--dd-radius);
+  padding: 20px 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.dd-plate-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+.dd-plate-title {
+  font-family: var(--dd-font-title);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--dd-ink);
+  margin: 0;
+}
+.dd-plate-src {
+  font-family: var(--dd-font-mono);
+  font-size: 19px;
+  color: var(--dd-ink-soft);
+  border-top: 1px solid var(--dd-border);
+  padding-top: 10px;
+}
+
+/* 5. Verdict stamp (punch 140ms: scale 1.12 -> 1) */
+.dd-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-family: var(--dd-font-mono);
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 2px solid currentColor;
+  background: rgba(21, 23, 26, 0.92);
+}
+.dd-stamp.desmontado { color: var(--dd-mito-stamp); box-shadow: 0 0 24px rgba(255, 104, 29, 0.22); }
+.dd-stamp.verificado { color: var(--dd-verified); box-shadow: 0 0 24px rgba(24, 168, 122, 0.22); }
+.dd-stamp.matiz { color: var(--dd-nuance); box-shadow: 0 0 24px rgba(245, 166, 35, 0.20); }
+
+/* 6. Technical lower-third (never in first 15s) */
+.dd-lower-third {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 18px;
+  border-left: 4px solid var(--dd-dato);
+  background: rgba(21, 23, 26, 0.88);
+  border-radius: 0 6px 6px 0;
+}
+.dd-lower-third.mito { border-left-color: var(--dd-mito); }
+.dd-lower-third .k {
+  font-family: var(--dd-font-mono);
+  font-size: 19px;
+  color: var(--dd-ink-soft);
+}
+.dd-lower-third .v {
+  font-family: var(--dd-font-title);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--dd-ink);
+}
+
+/* 7. Step card (s8 closure: Agacharse · Cubrirse · Sujetarse) */
+.dd-step-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.dd-step-card {
+  background: var(--dd-surface-elev);
+  border: 1px solid var(--dd-border);
+  border-top: 4px solid var(--dd-verified);
+  border-radius: var(--dd-radius);
+  padding: 18px 20px;
+}
+.dd-step-card .num {
+  font-family: var(--dd-font-mono);
+  font-size: 20px;
+  color: var(--dd-verified);
+  margin-bottom: 6px;
+}
+.dd-step-card .lbl {
+  font-family: var(--dd-font-title);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--dd-ink);
+}
+
+/* 8. Subtitle bar (Inter 600, safe-zone centered) */
+.dd-caption {
+  font-family: var(--dd-font-body);
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--dd-ink);
+  text-align: center;
+  padding: 8px 18px;
+  background: rgba(15, 17, 20, 0.78);
+  border-radius: 8px;
+  display: inline-block;
+}

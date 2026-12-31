@@ -1,0 +1,34 @@
+episode: triangulo-de-las-bermudas
+channel: dato-a-dato
+status: research_seeded
+topic_rationale: "SEO winner from seo-research-2026-12-24.md (12.5M 2022, 4.3M 2024-03, 1.54M QuantumFracture 2023-10; 10/10 SVG/Three.js fit)"
+sources:
+  - id: src-noaa-bt
+    org: NOAA
+    title: "What is the Bermuda Triangle?"
+    url: "https://oceanservice.noaa.gov/"
+    status: live_search_confirmed_resolve_exact_path
+    notes: "Not recognized by U.S. Board of Geographic Names; no official maps. Attributes losses to tropical storms/hurricanes, Gulf Stream rapid weather changes, shallow Caribbean reefs, magnetic compass variation (true vs magnetic north), and heavy traffic volume. Notes methane hydrates are rare/unproven as frequent driver."
+  - id: src-usn-bt
+    org: "U.S. Navy / NHHC (citing U.S. Coast Guard)"
+    title: "Bermuda Triangle FAQ"
+    url: "https://www.history.navy.mil/"
+    status: live_search_confirmed_resolve_exact_path
+    notes: "USCG does not recognize Bermuda Triangle as a geographic area of specific hazard; reviews found nothing indicating anything other than physical causes."
+  - id: src-wiki-bt
+    org: "Wikipedia (citing Larry Kusche)"
+    title: "Bermuda Triangle"
+    url: "https://en.wikipedia.org/wiki/Bermuda_Triangle"
+    status: live_search_confirmed
+    notes: "Loose Miami–Bermuda–Puerto Rico region; Larry Kusche's historical check found incident rates no higher than other heavily traveled ocean regions."
+  - id: src-soton-rogue
+    org: "University of Southampton / Dr. Simon Boxall (2018)"
+    title: "The Bermuda Triangle Enigma (Channel 5 / BBC coverage via Live Science)"
+    url: "https://www.livescience.com/"
+    status: needs_exact_article_url_and_peer_review_check
+    notes: "Indoor wave tank scale-model test of USS Cyclops (1918, 309 aboard) showing converging storms can generate ~30 m rogue waves that snap flat-bottomed vessels. Also stresses human error & ill-equipped private boats. IMPORTANT: clearly distinguish documentary demo from peer-reviewed statistical study."
+gaps:
+  - "Direct primary URL for Lloyd's of London insurance-rate statement (currently cited via secondary news summaries)."
+  - "Direct Naval History and Heritage Command (NHHC) records for Flight 19 (1945) and USS Cyclops (1918) before quoting exact losses/dates/transcripts."
+  - "Exact NOAA NCEI magnetic declination / agonic line historical drift map URL for SVG overlay."
+  - "Direct Live Science / Southampton press release URL + peer-reviewed rogue-wave citation (Draupner 1995 / oceanography paper)."

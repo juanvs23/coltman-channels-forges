@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920,height=1080">
+<title>Acto I · La Maldición</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:#120b06;font-family:Georgia,'Times New Roman',serif}
+  #stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:#120b06}
+  .layer{position:absolute;inset:0;width:100%;height:100%;will-change:transform,opacity}
+  svg.layer{display:block}
+  .title-wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:0 0 92px 120px;z-index:30;pointer-events:none}
+  .eyebrow{font-family:Georgia,serif;font-size:20px;letter-spacing:0.55em;color:rgba(255,196,120,0.62);text-transform:uppercase;margin-bottom:18px;text-indent:0.55em}
+  .title{font-family:Georgia,serif;font-size:62px;font-weight:400;letter-spacing:0.22em;color:rgba(246,232,210,0.92);text-transform:uppercase;text-indent:0.22em;text-shadow:0 4px 40px rgba(0,0,0,0.9)}
+  .rule{width:220px;height:1px;background:linear-gradient(90deg,rgba(255,176,90,0.55),rgba(255,176,90,0.0));margin-top:24px}
+  .vignette{position:absolute;inset:0;z-index:25;pointer-events:none;background:
+    radial-gradient(ellipse 70% 65% at 55% 52%, rgba(0,0,0,0) 0%, rgba(0,0,0,0.18) 45%, rgba(0,0,0,0.72) 100%),
+    linear-gradient(180deg,rgba(0,0,0,0.35) 0%,rgba(0,0,0,0.0) 25%,rgba(0,0,0,0.1) 60%,rgba(0,0,0,0.65) 100%)}
+  .grain{position:absolute;inset:-50px;z-index:26;pointer-events:none;opacity:0.09;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="4" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.55"/></feComponentTransfer></filter><rect width="100%" height="100%" filter="url(%23n)"/></svg>');mix-blend-mode:overlay}
+</style>
+</head>
+<body>
+<div id="stage">
+  <!-- L0 Sky dusk -->
+  <svg class="layer" id="lSky" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="duskSky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#1a100a"/>
+        <stop offset="25%" stop-color="#5a2a12"/>
+        <stop offset="45%" stop-color="#b45a24"/>
+        <stop offset="60%" stop-color="#d47a3a"/>
+        <stop offset="75%" stop-color="#7a3a1e"/>
+        <stop offset="100%" stop-color="#2a160e"/>
+      </linearGradient>
+      <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ffcf8a" stop-opacity="0.55"/>
+        <stop offset="40%" stop-color="#ff9a42" stop-opacity="0.2"/>
+        <stop offset="100%" stop-color="#ff7a20" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="cloudBlur"><feGaussianBlur stdDeviation="6"/></filter>
+    </defs>
+    <rect width="1920" height="1080" fill="url(#duskSky)"/>
+    <ellipse id="sunGlow" cx="1180" cy="420" rx="320" ry="180" fill="url(#sunGlow)"/>
+    <g id="clouds" fill="#6a3218" opacity="0.35" filter="url(#cloudBlur)">
+      <ellipse cx="350" cy="260" rx="260" ry="40"/>
+      <ellipse cx="620" cy="230" rx="200" ry="32"/>
+      <ellipse cx="1500" cy="280" rx="300" ry="45"/>
+      <ellipse cx="1700" cy="240" rx="180" ry="30"/>
+    </g>
+    <!-- distant horizon land -->
+    <path d="M0 620 L0 560 L200 555 L450 545 L700 555 L980 540 L1250 552 L1500 542 L1750 555 L1920 548 L1920 620 Z" fill="#3a1e12" opacity="0.8"/>
+  </svg>
+
+  <!-- L1 Far savanna/yard -->
+  <svg class="layer" id="lFar" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="groundFar" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#3a2214"/>
+        <stop offset="100%" stop-color="#1a100b"/>
+      </linearGradient>
+    </defs>
+    <path d="M0 1080 L0 640 L220 630 L480 645 L760 625 L1040 640 L1320 628 L1600 642 L1920 630 L1920 1080 Z" fill="url(#groundFar)"/>
+    <!-- distant palm/moriche silhouettes -->
+    <g fill="#1a0f0a" opacity="0.9">
+      <g transform="translate(220,620)">
+        <rect x="-6" y="-120" width="12" height="130"/>
+        <path d="M0-120 C-60-150 -90-130 -120-110 C-80-125 -40-130 0-120 Z"/>
+        <path d="M0-120 C60-155 95-135 125-115 C85-128 40-132 0-120 Z"/>
+        <path d="M0-120 C-20-170 -30-190 -25-220 C-10-185 5-160 0-120 Z"/>
+        <path d="M0-120 C30-165 55-180 70-205 C55-175 25-155 0-120 Z"/>
+      </g>
+      <g transform="translate(1650,635) scale(0.9)">
+        <rect x="-5" y="-100" width="10" height="110"/>
+        <path d="M0-100 C-50-130 -80-115 -100-95 C-70-108 -35-112 0-100 Z"/>
+        <path d="M0-100 C50-130 80-115 105-95 C70-108 35-112 0-100 Z"/>
+        <path d="M0-100 C-15-145 -20-165 -15-190 C-5-160 5-140 0-100 Z"/>
+      </g>
+    </g>
+  </svg>
+
+  <!-- L2 The ranch porch (main scene) -->
+  <svg class="layer" id="lPorch" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="woodDark" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#3a2618"/>
+        <stop offset="100%" stop-color="#1a110c"/>
+      </linearGradient>
+      <linearGradient id="woodMid" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#5a3a24"/>
+        <stop offset="100%" stop-color="#2b1a12"/>
+      </linearGradient>
+      <linearGradient id="thatch" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#5a4028"/>
+        <stop offset="100%" stop-color="#2a1c12"/>
+      </linearGradient>
+      <linearGradient id="interiorDark" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#120c0a"/>
+        <stop offset="100%" stop-color="#050303"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Ground / porch floor -->
+    <path d="M0 1080 L0 760 L1920 760 L1920 1080 Z" fill="#1a120d"/>
+    <path d="M0 790 L1920 790 L1920 760 L0 760 Z" fill="#2a1c14" opacity="0.7"/>
+    <!-- floor plank lines -->
+    <g stroke="#120c08" stroke-width="2" opacity="0.5">
+      <line x1="0" y1="830" x2="1920" y2="830"/><line x1="0" y1="875" x2="1920" y2="875"/>
+      <line x1="0" y1="925" x2="1920" y2="925"/><line x1="0" y1="980" x2="1920" y2="980"/>
+      <line x1="0" y1="1040" x2="1920" y2="1040"/>
+    </g>
+
+    <!-- Ranch wall/back -->
+    <rect x="1050" y="280" width="870" height="500" fill="url(#woodDark)"/>
+    <!-- vertical planks on wall -->
+    <g stroke="#140e0a" stroke-width="3" opacity="0.35">
+      <line x1="1120" y1="280" x2="1120" y2="780"/><line x1="1200" y1="280" x2="1200" y2="780"/>
+      <line x1="1280" y1="280" x2="1280" y2="780"/><line x1="1360" y1="280" x2="1360" y2="780"/>
+      <line x1="1440" y1="280" x2="1440" y2="780"/><line x1="1520" y1="280" x2="1520" y2="780"/>
+      <line x1="1600" y1="280" x2="1600" y2="780"/><line x1="1680" y1="280" x2="1680" y2="780"/>
+      <line x1="1760" y1="280" x2="1760" y2="780"/><line x1="1840" y1="280" x2="1840" y2="780"/>
+    </g>
+
+    <!-- Dark doorway -->
+    <g id="doorway">
+      <rect x="1285" y="380" width="210" height="400" rx="4" fill="url(#interiorDark)"/>
+      <rect x="1285" y="380" width="210" height="400" rx="4" fill="none" stroke="#4a2e1a" stroke-width="10"/>
+      <rect x="1298" y="393" width="184" height="374" rx="2" fill="none" stroke="#2a1a10" stroke-width="3"/>
+      <!-- ominous shadow inside doorway -->
+      <path d="M1340 780 L1365 520 C1375 470 1415 470 1425 520 L1450 780 Z" fill="#0a0706" opacity="0.65"/>
+      <ellipse cx="1390" cy="500" rx="28" ry="35" fill="#0a0706" opacity="0.5"/>
+    </g>
+
+    <!-- Roof / thatch -->
+    <path d="M980 300 L1450 140 L1940 300 Z" fill="url(#thatch)"/>
+    <path d="M980 300 L1450 150 L1940 300 L1940 340 L980 340 Z" fill="#3a2818"/>
+    <!-- thatch texture -->
+    <g stroke="#2a1a10" stroke-width="2" opacity="0.5">
+      <line x1="1100" y1="310" x2="1330" y2="200"/><line x1="1200" y1="320" x2="1380" y2="210"/>
+      <line x1="1300" y1="325" x2="1430" y2="230"/><line x1="1500" y1="325" x2="1460" y2="230"/>
+      <line x1="1620" y1="320" x2="1520" y2="210"/><line x1="1750" y1="315" x2="1580" y2="200"/>
+    </g>
+    <!-- roof edge shadow -->
+    <path d="M960 300 L1450 130 L1960 300 L1960 320 L1450 155 L960 320 Z" fill="#1a120c" opacity="0.6"/>
+
+    <!-- Porch posts -->
+    <rect x="1020" y="300" width="42" height="500" fill="url(#woodMid)"/>
+    <rect x="1020" y="290" width="52" height="28" fill="#4a321e"/>
+    <rect x="1020" y="780" width="52" height="30" fill="#3a2618"/>
+    <rect x="700" y="340" width="36" height="460" fill="url(#woodMid)" opacity="0.9"/>
+    <rect x="695" y="330" width="46" height="24" fill="#4a321e"/>
+    <rect x="695" y="780" width="46" height="26" fill="#3a2618"/>
+
+    <!-- Beam -->
+    <rect x="680" y="320" width="1260" height="38" fill="#4a321e"/>
+    <rect x="680" y="352" width="1260" height="8" fill="#2a1a10" opacity="0.6"/>
+
+    <!-- Table -->
+    <g id="table">
+      <ellipse cx="860" cy="700" rx="170" ry="28" fill="#3a2618"/>
+      <rect x="700" y="700" width="320" height="22" fill="#4a3020"/>
+      <ellipse cx="860" cy="722" rx="170" ry="28" fill="#2a1c12"/>
+      <!-- legs -->
+      <path d="M740 722 L725 820 L745 820 L760 722 Z" fill="#2a1a10"/>
+      <path d="M960 722 L975 820 L995 820 L980 722 Z" fill="#2a1a10"/>
+      <!-- crossbar -->
+      <rect x="745" y="770" width="230" height="12" fill="#2a1a10"/>
+    </g>
+
+    <!-- Bench/stool -->
+    <g>
+      <rect x="560" y="740" width="120" height="16" rx="3" fill="#3a2618"/>
+      <rect x="575" y="756" width="14" height="70" fill="#2a1a10"/>
+      <rect x="650" y="756" width="14" height="70" fill="#2a1a10"/>
+    </g>
+  </svg>
+
+  <!-- L3 Lamp + warm light pool -->
+  <svg class="layer" id="lLamp" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ffdfa8" stop-opacity="0.95"/>
+        <stop offset="20%" stop-color="#ffb45a" stop-opacity="0.55"/>
+        <stop offset="55%" stop-color="#ff8a30" stop-opacity="0.18"/>
+        <stop offset="100%" stop-color="#ff7a20" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="lampGlowWide" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ffb45a" stop-opacity="0.28"/>
+        <stop offset="45%" stop-color="#ff7a28" stop-opacity="0.1"/>
+        <stop offset="100%" stop-color="#ff6a18" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="glowBlur"><feGaussianBlur stdDeviation="10"/></filter>
+      <filter id="glowBlurBig"><feGaussianBlur stdDeviation="28"/></filter>
+    </defs>
+
+    <!-- big warm pool on table/wall -->
+    <ellipse id="lightPool" cx="860" cy="640" rx="320" ry="220" fill="url(#lampGlowWide)" filter="url(#glowBlurBig)"/>
+    <ellipse id="lightPool2" cx="860" cy="620" rx="170" ry="130" fill="url(#lampGlow)" filter="url(#glowBlur)"/>
+
+    <!-- Oil lamp on table -->
+    <g id="lampObj" transform="translate(860,640)">
+      <!-- base -->
+      <ellipse cx="0" cy="52" rx="46" ry="10" fill="#6a4a2a"/>
+      <path d="M-30 52 L-20 18 L20 18 L30 52 Z" fill="#7a5632"/>
+      <ellipse cx="0" cy="18" rx="22" ry="7" fill="#8a6440"/>
+      <!-- glass chimney -->
+      <path d="M-18 18 L-22 -45 C-22 -70 22 -70 22 -45 L18 18 Z" fill="#d8c8a8" opacity="0.18" stroke="#c8b898" stroke-width="1.5"/>
+      <path d="M-14 10 L-16 -40 C-16 -60 16 -60 16 -40 L14 10 Z" fill="#ffe8b8" opacity="0.08"/>
+      <!-- flame -->
+      <g id="flame">
+        <ellipse cx="0" cy="-18" rx="10" ry="22" fill="#ffcc66" opacity="0.9"/>
+        <ellipse cx="0" cy="-22" rx="6" ry="16" fill="#fff2b0" opacity="0.95"/>
+        <ellipse cx="0" cy="-28" rx="3" ry="9" fill="#fffbe0"/>
+      </g>
+      <!-- handle -->
+      <path d="M30 35 C55 30 58 5 40 -5" fill="none" stroke="#6a4a2a" stroke-width="4"/>
+    </g>
+  </svg>
+
+  <!-- L4 Foreground shadow/frame -->
+  <svg class="layer" id="lFg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <!-- dark foreground post edge left -->
+    <path d="M0 0 L120 0 L160 1080 L0 1080 Z" fill="#0a0705" opacity="0.55"/>
+    <!-- hanging rope/item silhouette -->
+    <g fill="#120d0a" opacity="0.8">
+      <path d="M300 0 L304 180 L296 180 Z"/>
+      <path d="M280 180 C280 210 320 210 320 180 Z"/>
+    </g>
+    <!-- foreground shadow on floor -->
+    <ellipse cx="860" cy="860" rx="260" ry="50" fill="#000" opacity="0.2"/>
+  </svg>
+
+  <!-- L5 Dust motes in lamp light -->
+  <svg class="layer" id="lMotes" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <g id="motes" fill="#ffdca8">
+      <circle cx="780" cy="560" r="2.2" opacity="0.25"/><circle cx="840" cy="500" r="1.6" opacity="0.2"/>
+      <circle cx="920" cy="540" r="2.0" opacity="0.22"/><circle cx="900" cy="460" r="1.4" opacity="0.18"/>
+      <circle cx="760" cy="480" r="1.8" opacity="0.16"/><circle cx="980" cy="600" r="1.5" opacity="0.15"/>
+      <circle cx="820" cy="620" r="1.2" opacity="0.14"/><circle cx="700" cy="580" r="1.7" opacity="0.13"/>
+      <circle cx="950" cy="650" r="1.3" opacity="0.12"/><circle cx="870" cy="430" r="1.1" opacity="0.16"/>
+    </g>
+  </svg>
+
+  <div class="vignette"></div>
+  <div class="grain" id="grain"></div>
+  <div class="title-wrap" id="titleWrap">
+    <div class="eyebrow">Acto I</div>
+    <div class="title">La Maldición</div>
+    <div class="rule"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const DURATION = 15;
+  window.DURATION = DURATION;
+  window.__SCENE_DURATION__ = DURATION;
+
+  const lSky = document.getElementById('lSky');
+  const lFar = document.getElementById('lFar');
+  const lPorch = document.getElementById('lPorch');
+  const lLamp = document.getElementById('lLamp');
+  const lFg = document.getElementById('lFg');
+  const lMotes = document.getElementById('lMotes');
+  const flame = document.getElementById('flame');
+  const lightPool = document.getElementById('lightPool');
+  const lightPool2 = document.getElementById('lightPool2');
+  const sunGlow = document.getElementById('sunGlow');
+  const titleWrap = document.getElementById('titleWrap');
+  const grain = document.getElementById('grain');
+
+  let currentT = 0, playing = true, lastTs = null;
+  function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+  function lerp(a,b,t){return a+(b-a)*t;}
+  function smooth(t){return t*t*(3-2*t);}
+
+  function render(t){
+    currentT = clamp(t,0,DURATION);
+    const p = currentT / DURATION;
+    const e = smooth(p);
+
+    // slow push-in
+    lSky.style.transform   = `translate3d(${lerp(0,-10,p).toFixed(2)}px, ${lerp(0,-5,p).toFixed(2)}px,0) scale(${lerp(1,1.02,p).toFixed(5)})`;
+    lFar.style.transform   = `translate3d(${lerp(0,-22,p).toFixed(2)}px, ${lerp(0,-3,p).toFixed(2)}px,0) scale(${lerp(1,1.035,p).toFixed(5)})`;
+    lPorch.style.transform = `translate3d(${lerp(0,-35,p).toFixed(2)}px, ${lerp(0,4,p).toFixed(2)}px,0) scale(${lerp(1,1.05,p).toFixed(5)})`;
+    lLamp.style.transform  = `translate3d(${lerp(0,-35,p).toFixed(2)}px, ${lerp(0,4,p).toFixed(2)}px,0) scale(${lerp(1,1.05,p).toFixed(5)})`;
+    lFg.style.transform    = `translate3d(${lerp(0,-60,p).toFixed(2)}px, ${lerp(0,8,p).toFixed(2)}px,0) scale(${lerp(1,1.07,p).toFixed(5)})`;
+
+    // lamp flicker (deterministic)
+    const flick = 0.88 + Math.sin(currentT*9.3)*0.05 + Math.sin(currentT*23.7)*0.03 + Math.sin(currentT*5.1)*0.04;
+    const flick2 = 0.9 + Math.sin(currentT*8.1 + 0.5)*0.06 + Math.sin(currentT*17.3)*0.025;
+    flame.style.transform = `translate(0px, ${Math.sin(currentT*11)*1.5}px) scale(${(1 + Math.sin(currentT*10)*0.04).toFixed(3)}, ${(flick).toFixed(3)})`;
+    flame.style.opacity = flick2.toFixed(3);
+    lightPool.style.opacity = (0.75 * flick).toFixed(3);
+    lightPool2.style.opacity = (0.85 * flick2).toFixed(3);
+    lightPool.setAttribute('rx', (320 + Math.sin(currentT*6)*10).toFixed(1));
+    lightPool2.setAttribute('rx', (170 + Math.sin(currentT*7.5)*6).toFixed(1));
+
+    // sun glow dims slowly as dusk deepens
+    sunGlow.style.opacity = lerp(0.95, 0.55, p).toFixed(3);
+
+    // dust motes drift
+    const mx = Math.sin(currentT*0.22)*10;
+    const my = lerp(10,-25,p) + Math.sin(currentT*0.4)*4;
+    lMotes.style.transform = `translate3d(${mx.toFixed(2)}px, ${my.toFixed(2)}px,0)`;
+    lMotes.style.opacity = (0.7 + Math.sin(currentT*0.8)*0.15).toFixed(3);
+
+    // title
+    let tAlpha = 0;
+    if(p < 0.12) tAlpha = smooth(p/0.12);
+    else if(p < 0.78) tAlpha = 1;
+    else tAlpha = 1 - smooth((p-0.78)/0.22);
+    const tY = lerp(18,0,smooth(clamp(p/0.18,0,1)));
+    titleWrap.style.opacity = tAlpha.toFixed(3);
+    titleWrap.style.transform = `translate3d(0, ${tY.toFixed(2)}px, 0)`;
+
+    grain.style.transform = `translate3d(${(Math.sin(currentT*1.1)*7).toFixed(1)}px, ${(Math.cos(currentT*0.8)*5).toFixed(1)}px, 0)`;
+  }
+
+  window.__hfSetTime = function(t){ playing=false; lastTs=null; render(Number(t)||0); };
+  window.hfSeek = window.__hfSetTime;
+  window.addEventListener('message', (e)=>{
+    const d=e.data||{};
+    if(d && (d.type==='hf-seek'||d.type==='seek'||d.type==='setTime')){ playing=false; lastTs=null; render(Number(d.t??d.time??0)); }
+    else if(typeof d==='number'){ playing=false; lastTs=null; render(d); }
+  });
+
+  const params = new URLSearchParams(location.search);
+  if(params.has('t')){ playing=false; render(parseFloat(params.get('t'))||0); }
+  else {
+    function loop(ts){ if(lastTs==null) lastTs=ts; const dt=(ts-lastTs)/1000; lastTs=ts;
+      if(playing){ const nt=currentT+dt; if(nt>=DURATION){render(DURATION); playing=false;} else render(nt); }
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+  }
+  render(0);
+})();
+</script>
+</body>
+</html>

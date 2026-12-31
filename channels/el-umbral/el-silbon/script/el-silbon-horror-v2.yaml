@@ -1,0 +1,1479 @@
+title: El Silbón — El Umbral (guion terror inmersivo v2, ~30 min)
+voice_default: guardian-del-umbral-v2
+editorial:
+  version: 2
+  style: La Dimensión Desconocida × Noviembre Nocturno × Archivos del Más Allá
+  target_duration_min:
+  - 30
+  - 35
+  spoken_citations: false
+  music_policy: dark terror only (dark-ambient-llano, low-drone-tension, whistle-drone-bed, silence)
+  bumper_after: prologue
+  ending_mode: sentencia-cruel
+lines:
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: ¿Alguna vez caminaste de noche por un camino solo y sentiste cómo, de golpe, se callaron todos
+    los grillos?
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1130
+  music_context: low-drone-tension
+  sfx_cue: whoosh-short
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: No es el viento lo que te eriza la nuca. Es lo que se mete en ese silencio. Un silbido largo,
+    fino, quebrado en la punta.
+  emotion:
+    afraid: 0.3
+  pause_after_ms: 1030
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Si lo escuchas pegado al oído, tan fuerte que te vibra el pecho, todavía puedes rezar y seguir
+    andando. Porque entonces anda lejos.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1130
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: El peligro empieza cuando apenas te llega. Cuando suena como un hilo débil del otro lado de la
+    sabana.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Porque en esa tierra, lo que suena lejos no está lejos. Está parado detrás de tu hombro.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1850
+  music_context: whistle-drone-bed
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Imagina una noche sin postes, sin motores, sin una sola pared que detenga el horizonte. Solo polvo,
+    oscuridad y un saco lleno de huesos golpeando una espalda flaca.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Dicen que el miedo tiene muchas caras, pero en el llano antiguo tiene una sola voz. Y no te avisa
+    para que corras.
+  emotion:
+    melancholic: 0.3
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Te avisa para que te detengas.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Esta noche dejamos atrás las luces de tu cuarto. Hay puertas que parecen iguales por fuera y guardan
+    una sombra distinta por dentro.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1180
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Estás cruzando... El Umbral.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 2800
+  music_context: low-drone-tension
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Apaga por un instante todo lo que brilla en tu habitación. Quédate solo con la idea de una casa
+    de barro y palma perdida en mitad de la nada.
+  emotion:
+    calm: 0.2
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Afuera no hay carreteras ni faroles. Cuando el sol cae detrás de los moriches, la noche se traga
+    el camino entero en menos de diez minutos.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1130
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: En una casa así, la única defensa contra la oscuridad era el fuego del fogón y una lámpara de
+    querosene colgando de un horcón gastado.
+  emotion:
+    calm: 0.2
+  pause_after_ms: 1080
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Y adentro vivía un hombre llamado Ramón. Trabajaba la sabana antes de que cantara el primer gallo
+    y volvía cuando ya no se distinguía la cerca del monte.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1080
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Tenía las manos agrietadas como tierra seca, la espalda vencida por el lazo y una paciencia que
+    muchos confundían con debilidad.
+  emotion:
+    melancholic: 0.25
+  pause_after_ms: 1130
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: A su lado estaba su mujer, que conocía cada crujido de la madera y sabía leer el humor de su hijo
+    solo por la forma en que cerraba la puerta.
+  emotion:
+    calm: 0.2
+  pause_after_ms: 1550
+  music_context: dark-ambient-llano
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Porque el hijo era la única sombra que no salía del patio. Jacinto.
+  emotion:
+    melancholic: 0.3
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Desde niño lo criaron sin decirle nunca que no. Si lloraba por la noche, le daban el último pan.
+    Si rompía una tinaja, nadie levantaba la voz.
+  emotion:
+    calm: 0.2
+  pause_after_ms: 1030
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: En el llano viejo todos sabían que un árbol torcido desde tierno termina buscando el suelo. Pero
+    en aquella casa nadie quiso mirar cómo crecía la rama.
+  emotion:
+    melancholic: 0.3
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Una semana antes de que todo se rompiera, un viejo peón de paso pidió agua en el corral. No quiso
+    entrar al techo ni sentarse en la banca.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Mientras bebía del totumo, miró a Jacinto recostado del horcón con una sonrisa burlona. El viejo
+    bajó la mano y el agua se derramó en el polvo.
+  emotion:
+    afraid: 0.25
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: «Cuide al muchacho, don Ramón», le murmuró al oído cuando Jacinto se dio la vuelta. «A esa clase
+    de hambre no se le da comida. Se le da freno.»
+  emotion:
+    melancholic: 0.3
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Ramón solo asintió con tristeza. Nunca había sabido negarle nada al único hijo que le quedaba
+    vivo.
+  emotion:
+    sad: 0.3
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Dos noches después, sin fiebre ni mordida de culebra, amaneció muerta la mula mansa del corral.
+    Tenía los ojos abiertos y las patas rígidas apuntando hacia el monte.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Nadie escuchó un ladrido esa madrugada. Ninguna cerca apareció rota. Solo un hilo fino de ceniza
+    húmeda cruzando la puerta del patio.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Jacinto pateó el polvo con desprecio y dijo que había sido un animal viejo. Pero esa tarde ya
+    no se atrevió a salir solo después de las seis.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Cuando Jacinto cumplió los años suficientes para cargar un cuchillo y sostener la mirada, el capricho
+    ya no era de niño.
+  emotion:
+    angry: 0.2
+  pause_after_ms: 1130
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Era soberbia pura. Una hambre que nunca se llenaba y un desprecio silencioso por el hombre que
+    le daba techo.
+  emotion:
+    angry: 0.3
+  pause_after_ms: 1180
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Aquella tarde de octubre, el aire se quedó quieto desde las cuatro. Ni una hoja se movía en los
+    almendrones. Era un calor pesado, como de tormenta retenida.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1130
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Los perros del corral no ladraban. Estaban echados bajo la mesa de madera, pegando la quijada
+    a la tierra fría, mirando hacia el camino vacío.
+  emotion:
+    afraid: 0.25
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: A la hora de la cena, Jacinto entró sin quitarse el sombrero y se dejó caer en la silla junto
+    al fogón.
+  emotion:
+    angry: 0.2
+  pause_after_ms: 1550
+  music_context: dark-ambient-llano
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: 'La madre sirvió el plato de siempre: yuca tibia, caldo claro y un trozo pequeño de carne salada.'
+  emotion:
+    calm: 0.2
+  pause_after_ms: 1030
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Jacinto miró el plato un segundo. Luego lo empujó tan fuerte que el caldo rodó por las tablas
+    y cayó sobre el barro del suelo.
+  emotion:
+    angry: 0.35
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: «No quiero sobras», murmuró con los dientes apretados. «Hoy quiero asaduras de venado. Frescas.
+    Del monte.»
+  emotion:
+    angry: 0.4
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: La madre abrió la boca para pedirle calma, pero Ramón le puso una mano encima del brazo. Una mano
+    pesada y cansada.
+  emotion:
+    sad: 0.25
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Ya no quedaba casi luz en el cielo. Cazar a esa hora era meterse en la boca de la noche sin ver
+    ni los troncos caídos.
+  emotion:
+    melancholic: 0.3
+  pause_after_ms: 1130
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Aun así, Ramón tomó la escopeta vieja, revisó el morral, miró un instante la cara dura de su hijo
+    y cruzó el umbral hacia el pastizal.
+  emotion:
+    sad: 0.3
+  pause_after_ms: 1550
+  music_context: dark-ambient-llano
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Jacinto no esperó en la casa. Cuando la sombra de su padre se perdió en el camino de tierra, tomó
+    el cuchillo de monte y caminó detrás de él.
+  emotion:
+    afraid: 0.25
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Paso a paso. Sin hacer ruido entre la paja seca. Como alguien que ya lleva una decisión negra
+    dando vueltas en la cabeza.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Allá atrás, en el porche del hato, la lámpara de querosene empezó a temblar sola aunque no soplaba
+    ni un hilo de aire.
+  emotion:
+    afraid: 0.3
+  pause_after_ms: 1330
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: La madre se quedó mirando el camino oscuro hasta que los ojos le ardieron. De vez en cuando se
+    le escapaba el nombre de Ramón en voz baja.
+  emotion:
+    sad: 0.3
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Solo respondía el crujido remoto de una cerca y el golpe sordo de las ramas altas del monte.
+  emotion:
+    melancholic: 0.3
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: En el camino de cacería, la noche se hizo tan espesa que el hombre mayor apenas distinguía las
+    huellas del ganado.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1130
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Pasaron una hora. Dos. Ningún venado cruzó el claro. Solo un búho blanco pasó en silencio sobre
+    sus cabezas y se perdió entre los árboles torcidos.
+  emotion:
+    afraid: 0.25
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Ramón suspiró y se detuvo junto a un tronco retorcido para encender un fuego pequeño con ramas
+    húmedas. No quería volver todavía con las manos vacías.
+  emotion:
+    sad: 0.25
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: No se dio cuenta de que, a diez pasos entre la maleza, había un par de ojos fijos en su nuca.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: La leña chisporroteó. Una columna delgada de humo gris subió hacia las nubes oscuras.
+  emotion:
+    calm: 0.2
+  pause_after_ms: 1130
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Y fue entonces cuando se escuchó una rama quebrarse detrás de él.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1550
+  music_context: low-drone-tension
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Ramón se volvió despacio, esperando encontrar a un perro perdido o a un peón vecino. Pero el rostro
+    que alumbró el fogón era el de su propio hijo.
+  emotion:
+    surprised: 0.35
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Jacinto tenía la camisa empapada de sudor frío y los ojos brillantes de una fiebre que no venía
+    del cansancio.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: «¿Dónde está la presa?», preguntó en un susurro seco.
+  emotion:
+    angry: 0.35
+  pause_after_ms: 1600
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Ramón bajó los hombros. «Esta noche no salió nada, muchacho. Mañana volvemos con luz.»
+  emotion:
+    sad: 0.3
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Por un segundo, el mundo entero pareció encogerse alrededor de las brasas.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Jacinto miró el tronco torcido. Miró las manos vacías del padre. Y algo por dentro se terminó
+    de romper para siempre.
+  emotion:
+    angry: 0.45
+  pause_after_ms: 2400
+  music_context: low-drone-tension
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Lo que pasó bajo aquel árbol retorcido nadie lo vio con ojos vivos. Pero la sabana guarda las
+    cosas que los hombres quieren olvidar.
+  emotion:
+    melancholic: 0.35
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Hubo un grito corto que no alcanzó a cruzar la primera cerca. Después, el ruido sordo de una fogata
+    pisoteada con rabia.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Cuando el silencio volvió a caer sobre el monte, el viento arrastró humo helado hacia el oeste.
+    Y el cielo se cerró sin dejar ver ni una estrella.
+  emotion:
+    sad: 0.35
+  pause_after_ms: 1330
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Dos horas después, la puerta del hato se abrió despacio. Jacinto entró cargando un bulto envuelto
+    en tela oscura.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1550
+  music_context: low-drone-tension
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Lo dejó sobre la mesa de madera con un golpe húmedo. Ni una sola palabra. Solo tenía los dedos
+    manchados y la mirada perdida en la llama de la vela.
+  emotion:
+    disgusted: 0.3
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: La madre se acercó temblando. Pensó que el padre había logrado cazar a última hora y se había
+    quedado afuera amarrando el caballo.
+  emotion:
+    sad: 0.25
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: «¿Y tu papá?», preguntó con la voz apagada. Jacinto no levantó la cara. «Se quedó atrás», contestó.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: La olla hirvió en silencio. El olor llenó el cuarto de barro, pero no era el olor de siempre.
+    Había algo espeso, amargo, que se pegaba en la garganta.
+  emotion:
+    disgusted: 0.4
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Fue el abuelo —el viejo ciego que dormía en el rincón junto al fogón— el primero en entenderlo
+    sin ver nada.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Olfateó el aire. Sus dedos secos apretaron el borde de la banca. Y empezó a temblar como si el
+    invierno entero hubiera entrado por la ventana.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Cuando la madre buscó con la vista el pañuelo azul que Ramón llevaba siempre amarrado al cuello,
+    lo encontró caído entre los leños del patio.
+  emotion:
+    sad: 0.45
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: No gritó. El dolor verdadero, cuando te arranca el suelo de golpe, no siempre sale en grito. A
+    veces se queda clavado en el pecho como una espina helada.
+  emotion:
+    melancholic: 0.4
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Levantó los ojos hacia Jacinto. Y la cara de la mujer cambió de golpe, como si hubiera envejecido
+    veinte años en una sola respiración.
+  emotion:
+    angry: 0.4
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: El abuelo se puso de pie apoyado en la pared. Mandó buscar las cuerdas del corral y los látigos
+    de cuero.
+  emotion:
+    angry: 0.45
+  pause_after_ms: 1180
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Pero Jacinto no peleó. Ya no tenía rabia en los ojos. Solo una quietud rara, como si recién hubiera
+    entendido el tamaño de lo que había roto.
+  emotion:
+    melancholic: 0.35
+  pause_after_ms: 1280
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Lo ataron al horcón frente a la casa. Le lavaron las heridas con agua helada y ají picante, para
+    que el ardor no lo dejara dormir nunca más.
+  emotion:
+    angry: 0.4
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Y antes de soltarlo hacia la sabana vacía, el viejo se acercó tanto a su oreja que Jacinto sintió
+    su aliento frío.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: «Escúchame bien. Vas a cargar en la espalda los huesos de tu padre por toda la eternidad.»
+  emotion:
+    angry: 0.5
+  pause_after_ms: 1550
+  music_context: whistle-drone-bed
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: «No vas a encontrar casa que te reciba ni noche que te esconda. Y donde pares a descansar, que
+    no se te olvide por qué caminas.»
+  emotion:
+    angry: 0.45
+  pause_after_ms: 1430
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Luego soltaron al perro negro del patio —el flaco, el que casi no ladraba nunca—. Un perro tureco
+    de costillas marcadas y ojos amarillos.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: El animal se lanzó tras él entre la neblina. Jacinto corrió hacia los esteros sin mirar atrás,
+    con la espalda ardiendo y el saco golpeándole los hombros.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Primero perdió el sombrero y lo recogió hecho jirones. Después perdió el peso de la carne en las
+    mejillas y los brazos.
+  emotion:
+    melancholic: 0.35
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Pasaron las semanas. Pasaron los meses. La gente de los hatos vecinos dejó de buscar un cuerpo
+    en los caños.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1130
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Pero en las noches de luna baja empezaron a encontrar huellas demasiado largas en el barro fresco.
+    Pies descalzos que se hundían más de la cuenta.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Y junto a las huellas, el ruido seco de algo duro rozando la tela húmeda de un saco.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Clac. Clac. Clac.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Como huesos contándose uno por uno en la oscuridad.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1600
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Hasta que una madrugada, junto a una cruz de piedra en lo alto de la loma, un peón juró que lo
+    vio pasar sin tocar el pasto.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Demasiado alto para ser un hombre. Demasiado flaco para estar vivo.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Y cuando aquel bulto pasó frente al claro de luna, abrió la boca y soltó un silbido que heló el
+    agua del bebedero.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1750
+  music_context: whistle-drone-bed
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: No era el silbido alegre de un llanero volviendo a casa. Era una nota larga que subía despacio,
+    se quebraba arriba y caía hacia la nada.
+  emotion:
+    melancholic: 0.35
+  pause_after_ms: 1280
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: El primer pueblo que lo escuchó fue una aldea pequeña a tres leguas del río. Una viuda que velaba
+    el fuego escuchó el silbido justo cuando apagó la última brasa.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Pensó que era un borracho perdiendo la vereda y se acercó a la ventana de madera para pedirle
+    que siguiera de largo.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Cuando abrió la rendija apenas dos dedos, el aire que entró olía a tierra removida y a trapo mojado.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1550
+  music_context: low-drone-tension
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: No había nadie a la altura de sus ojos. El patio estaba vacío bajo la luna. Solo el viento moviendo
+    las hojas secas del almendrón.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Entonces levantó la mirada un poco más… hasta el borde del techo de palma. Y allí, agazapado sobre
+    el horcón, un rostro sin color la miraba hacia abajo.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1550
+  music_context: low-drone-tension
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Tenía un saco enorme doblado sobre la espalda y una mano larga, huesuda, apoyada en la madera
+    vieja sin hacer un solo ruido.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1380
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: La mujer soltó la madera, cerró el postigo de golpe y rezó de rodillas hasta que el primer canto
+    de los gallos partió la madrugada.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1550
+  music_context: dark-ambient-llano
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: A la mañana siguiente, cuando los vecinos subieron a ver si había sido un sueño, el horcón tenía
+    cinco arañazos profundos marcados en la palma seca.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Fue esa misma tarde cuando en cada puerta del camino aparecieron ristras de ajíes rojos atadas
+    con cabuya y un perro flaco amarrado junto al farol.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 1280
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Desde aquella noche, en toda la llanura que cruza el río y se abre hacia el otro lado, todos aprendieron
+    una sola lección.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Nunca le hagas caso a la distancia del silbido. Él no viene a avisarte que se acerca. Viene a
+    medir si todavía te queda aliento.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 2400
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Casi un siglo después, cuando la historia ya solo se contaba en voz baja junto a los fogones,
+    hubo un hombre que creyó que era un cuento para asustar niños.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Se llamaba Tomás. Arreaba ganado entre las dos orillas del Arauca y presumía de no haber corrido
+    jamás delante de una sombra.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1130
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Aquella madrugada de noviembre, la lluvia lo sorprendió antes de llegar al paso del río. El agua
+    bajaba negra y lenta, cubierta por una niebla tan espesa que borraba la otra orilla.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: En el embarcadero había una canoa vieja amarrada con un mecate podrido. Tomás dudó un instante.
+    La noche olía a barro mojado y a humo frío, aunque no había casa en dos leguas.
+  emotion:
+    afraid: 0.25
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Pero en el otro lado lo esperaba su mujer, sola en la casa de la loma con una vela encendida detrás
+    de la ventana. Así que encendió el farol y cruzó.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Del otro lado se abría el estero inundado. Un espejo oscuro donde la luna menguante parecía flotar
+    partida en dos entre los moriches.
+  emotion:
+    melancholic: 0.25
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: No había viento. Ni una rana cantaba en el juncal. Hasta las chicharras, que no se callan ni bajo
+    tormenta, estaban mudas.
+  emotion:
+    afraid: 0.3
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Tomás ajustó el sombrero y caminó con el farol pegado a la cintura. La luz ámbar apenas iluminaba
+    tres pasos de fango.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1130
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Fue entonces cuando lo escuchó por primera vez.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1600
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Un silbido clarito, pegado casi al agua. Sonaba tan alto y tan cerca que Tomás soltó un respiro
+    de alivio y hasta dejó escapar una media sonrisa nerviosa.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: «Si es el que dicen los viejos», pensó, «entonces todavía anda lejos.»
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Apretó el paso por la trocha estrecha de juncos. El agua le mojaba las botas. La llama del farol
+    temblaba dentro del vidrio sucio.
+  emotion:
+    afraid: 0.25
+  pause_after_ms: 1130
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Diez minutos después volvió a sonar. Pero esta vez fue distinto.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Ya no le sacudió el pecho. Llegó bajito. Muy lejos. Como si alguien estuviera silbando con los
+    labios apretados al otro lado de la laguna.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1430
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: A Tomás se le heló el estómago. El sombrero le pesó de repente en la frente.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: 'Recordó la voz de su abuelo en el porche, años atrás: «Cuando se escuche fino como un suspiro,
+    no mires para atrás. No corras. Porque correr solo lo despierta.»'
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Tomás intentó obligar a sus piernas a seguir adelante, pero detrás de su propio chapoteo en el
+    barro escuchó un segundo ruido.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Un sonido rítmico. Seco. Que no pertenecía al agua ni a la madera.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Clac. Clac. Clac.
+  emotion:
+    afraid: 0.55
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Cuando Tomás se detenía, el ruido se detenía.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1600
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Cuando daba un paso, el golpe seco de los huesos caía un instante después del suyo.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Levantó apenas el farol sin girar el cuello. La luz cayó sobre la cerca de alambre a su izquierda
+    y sobre los juncos altos a su derecha.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1180
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: No había nada frente a él. Nada más que el camino embarrado subiendo hacia la capilla vieja del
+    pueblo.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: La capilla llevaba años cerrada por la humedad y el salitre. Una sola vela temblaba detrás del
+    ventanal alto, como si alguien la dejara encendida cada noche por costumbre.
+  emotion:
+    melancholic: 0.3
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: En la plaza vacía no se movía ni el polvo. Tomás pasó pegado a la pared de barro, mirando de reojo
+    las tablas podridas de la entrada.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Allí fue donde el viejo sacristán había muerto tres inviernos antes. Decían que se negó a abrir
+    la puerta cuando alguien pidió posada pasada la medianoche.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: A la mañana siguiente lo encontraron sentado en la última banca, con el rosario apretado hasta
+    blanquear los dedos y las puertas del altar abiertas de par en par.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Nadie pudo explicar cómo había cedido la tranca desde afuera sin astillar ni una sola tabla.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Tomás aceleró el paso al escuchar su propia respiración rebotando contra los muros de la plaza.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1180
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Justo cuando dobló la esquina del callejón, la vela del ventanal de la capilla se apagó de golpe.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: whoosh-short
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Y en esa oscuridad nueva, algo demasiado largo se desprendió de la sombra de la cruz de piedra
+    y empezó a seguirlo por el barro.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1380
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: 'Tomás no corrió todavía. Se obligó a contar sus propios pasos para no perder la cabeza: diez,
+    veinte, treinta pasos hasta la cerca de su casa.'
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1230
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: En el paso veintisiete, el frío le atravesó la ruana como si el invierno entero le hubiera respirado
+    en la espalda.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: No quiso mirar. Pero la sombra de su propio farol se estiró sobre el suelo mojado… y junto a ella,
+    pegada al hombro, se estiró otra sombra el doble de alta.
+  emotion:
+    afraid: 0.55
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Con un sombrero ancho y un bulto deforme colgándole de la espalda.
+  emotion:
+    afraid: 0.55
+  pause_after_ms: 1430
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Pero al llegar a la esquina del poste torcido —el mismo donde los vecinos colgaban una ristra
+    de ajíes rojos y una lámpara de guardia—, el aire se volvió hielo.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Entonces el silbido no vino del estero. Vino pegado a la copa de su sombrero.
+  emotion:
+    afraid: 0.55
+  pause_after_ms: 1550
+  music_context: whistle-drone-bed
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Finísimo. Helado. Igual que un hilo de metal rozándole la nuca.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1330
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Tomás corrió sin pensar en el consejo de nadie. Saltó el corral, cruzó el patio oscuro y golpeó
+    la puerta de su casa con los puños cerrados.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1550
+  music_context: low-drone-tension
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Su mujer abrió de un tirón. Él entró sin aire, echó el pasador de hierro y apagó de un soplo la
+    vela de la mesa.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1550
+  music_context: low-drone-tension
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: En el cuarto no se escuchaba más que el corazón de los dos latiendo contra el silencio de madera.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Afuera, junto al poste de los ajíes, el perro negro de la casa se levantó con el pelo erizado
+    y enseñó los colmillos hacia la oscuridad.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Por la rendija de la ventana entró un haz azul de luna. Y allí, cortando la luz de la capilla
+    vacía, apareció la sombra.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1380
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Tan alta que la copa del sombrero rozaba el alero del techo. Tan delgada que la luz parecía atravesarle
+    el pecho.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Se quedó parada frente a la puerta trancada. Despacio, inclinó la cabeza y bajó el saco hacia
+    el suelo de barro.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: El perro gruñó una vez. Dos. Se lanzó hacia la cerca… y se frenó en seco, gimiendo como si hubiera
+    visto una pared invisible.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Tomás apretó los ojos esperando que la puerta cediera. Pasaron los minutos. Una hora entera que
+    pareció no acabarse nunca.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: En medio de esa oscuridad, sin poder evitarlo, le volvió una noche que llevaba diez años enterrando
+    debajo de la tierra.
+  emotion:
+    melancholic: 0.4
+  pause_after_ms: 1280
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: La noche en que su propio padre, ya enfermo y con la tos rota, le pidió que lo llevara en el caballo
+    al pueblo antes de la lluvia.
+  emotion:
+    sad: 0.35
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Y Tomás, joven y soberbio, le dijo que no tenía tiempo. Que se esperara al domingo. Que no iba
+    a perder la fiesta del río por un viejo que siempre exageraba.
+  emotion:
+    angry: 0.3
+  pause_after_ms: 1280
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Al domingo siguiente ya no hubo caballo que ensillar ni camino que hacer. Solo cuatro tablas sin
+    cepillar y un botón de nácar partido que el padre apretaba en el puño.
+  emotion:
+    sad: 0.45
+  pause_after_ms: 1480
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Tomás nunca le contó a su mujer por qué jamás volvía a pasar por la capilla de noche. Tampoco
+    le contó por qué dejaba una silla vacía en la mesa cada noviembre.
+  emotion:
+    melancholic: 0.4
+  pause_after_ms: 1330
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Y ahora, al otro lado de la madera, el peso del saco volvió a rozar el pasador de hierro. Como
+    alguien que no viene a pedir venganza… sino a contar los huesos.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1550
+  music_context: low-drone-tension
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Uno. Dos. Tres. Cuatro.
+  emotion:
+    afraid: 0.55
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: 'La voz de su mujer se quebró en un murmullo: «¿Cuántos años llevas cargando eso, Tomás?». Él
+    no pudo responder. Solo lloró sin hacer ruido.'
+  emotion:
+    sad: 0.45
+  pause_after_ms: 1430
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Afuera solo se escuchó una vez el chasquido lento del saco volviendo a subir sobre el hombro.
+  emotion:
+    melancholic: 0.35
+  pause_after_ms: 1330
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Y luego, el sonido de dos pies descalzos alejándose despacio por la sabana vacía.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 1430
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Cuando empezó a blanquear el cielo en el corredor abandonado, Tomás quitó el pasador con las manos
+    temblorosas.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1550
+  music_context: dark-ambient-llano
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: La niebla se estaba abriendo sobre el llano. No había nadie en el camino. El poste con los ajíes
+    seguía intacto.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1180
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Pero justo frente al umbral de su puerta, sobre la tabla húmeda, había una marca larga de polvo
+    blanco.
+  emotion:
+    surprised: 0.35
+  pause_after_ms: 1330
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Y al agacharse, Tomás encontró un solo botón de nácar partido por la mitad… el mismo que su propio
+    padre había perdido la noche en que discutieron sin volver a hablarse.
+  emotion:
+    melancholic: 0.45
+  pause_after_ms: 1800
+  music_context: null
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Comprendió entonces algo peor que haberlo visto.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1600
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: El Silbón no había tocado su puerta por el camino del estero. Se había detenido allí porque reconoció
+    lo que Tomás llevaba guardado en el pecho desde hacía diez años.
+  emotion:
+    melancholic: 0.45
+  pause_after_ms: 1480
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Y desde aquella madrugada, cada vez que baja el sol en los llanos, Tomás deja la lámpara encendida…
+    pero nunca cierra del todo el pasador.
+  emotion:
+    melancholic: 0.4
+  pause_after_ms: 2400
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: El amanecer termina llegando sobre cualquier sabana, por larga que haya sido la noche.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1280
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: "Porque El Silbón nunca ha salido a cazar inocentes. En los llanos se sabe bien a quién busca: al borracho que levanta la mano en su casa, al que traiciona sin mirar atrás, y sobre todo al hijo que le da la espalda a quien le dio la vida."
+  emotion:
+    melancholic: 0.35
+  pause_after_ms: 1500
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: "Y ahí está el verdadero horror de su condena: ninguno de los que hoy carga en su saco empezó siendo un monstruo. Empezaron siendo apenas un poco fríos, un poco egoístas… hasta que una noche descubrieron que no huían de Jacinto, sino de un espejo."
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1850
+  music_context: whistle-drone-bed
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: Puedes cerrar tus ventanas, apagar las luces y convencerte de que el llano queda demasiado lejos
+    de tu casa.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1230
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: Pero esta noche, cuando todo el ruido de tu calle se apague… presta atención al aire.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1750
+  music_context: null
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: Si escuchas un silbido muy lejos… no corras.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1600
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: Porque acabas de salir… de El Umbral.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 1950
+  music_context: low-drone-tension
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: "Esta noche la puerta se cierra tras el silencio… y otras historias volverán a encontrarte aquí, en El Umbral."
+  emotion: { calm: 0.25 }
+  pause_after_ms: 2200
+  music_context: low-drone-tension
+  sfx_cue: null

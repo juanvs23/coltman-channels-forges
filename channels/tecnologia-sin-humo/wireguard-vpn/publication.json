@@ -1,0 +1,56 @@
+{
+  "agent": "upload",
+  "stage": "publish",
+  "channel": "tecnologia-sin-humo",
+  "channel_alias": "tecnologia-sin-humo",
+  "channel_id": "UCoUIoCazce33j4OPs5TY-9Q",
+  "language": "es",
+  "category_id": "28",
+  "privacy": "private",
+  "uses_ai": true,
+  "long": {
+    "file": "renders/wireguard-v6-delivery.mp4",
+    "title": "WireGuard Explicado Por Dentro: Qué Es, Cómo Funciona, Costo Real y Configuración (Sin Humo)",
+    "description": "Una VPN no te vuelve invisible: solo le cambia el dueño a tus datos. En este episodio revisamos WireGuard con la documentación oficial encima (Linux 5.6, RFC 7539, NDSS 2017, man wg-quick(8)): qué es de verdad, cómo funciona por dentro (UDP, criptografía fija moderna, temporizadores, silencio ante escaneos, anti-DoS, MTU y AllowedIPs), cuánto te cuesta montarlo (VPS vs Mullvad vs casa/CGNAT) y cómo levantarlo paso a paso.\n\nCapítulos:\n00:00 Prólogo, intro y bases de red (IP, VPN, Firewall)\n00:35 Qué es WireGuard (Linux 5.6, menos de 4,000 líneas, vs Tor)\n03:02 Cómo funciona por dentro (UDP, cifrado, temporizadores, anti-DoS, MTU)\n07:45 Costo real, CGNAT y límites\n10:09 Configuración paso a paso (wg0.conf, wg show) y cuándo NO lo necesitas\n\nDeclaración de uso de IA: la locución y parte del apoyo de producción visual/guion utilizan herramientas de inteligencia artificial, verificadas y editadas por el equipo del canal.\n\n#TecnologiaSinHumo #WireGuard #TechEnEspanol",
+    "tags": [
+      "wireguard",
+      "vpn",
+      "como funciona wireguard",
+      "wireguard tutorial",
+      "linux",
+      "redes",
+      "ciberseguridad",
+      "tecnologia sin humo",
+      "self hosted"
+    ],
+    "publish_at": "2026-12-29T19:00:00-05:00",
+    "video_id": "CQgigpOeAUc",
+    "url": "https://youtu.be/CQgigpOeAUc"
+  },
+  "shorts": [
+    {
+      "id": "s1",
+      "file": "shorts/s1/wireguard-s1-que-es-delivery.mp4",
+      "linked_long": true,
+      "title": "WireGuard no es magia: es un túnel dentro del kernel #shorts #wireguard",
+      "description": "Menos de 4,000 líneas dentro del kernel de Linux 5.6: qué es WireGuard de verdad y qué no hace (no te vuelve invisible como Tor).\n\nVideo completo: https://youtu.be/CQgigpOeAUc",
+      "tags": ["WireGuard", "VPN", "Linux", "TecnologiaSinHumo", "shorts"]
+    },
+    {
+      "id": "s2",
+      "file": "shorts/s2/wireguard-s2-como-funciona-delivery.mp4",
+      "linked_long": true,
+      "title": "WireGuard por dentro: UDP, criptografía fija y silencio #shorts #wireguard",
+      "description": "Por qué WireGuard responde en silencio ante escaneos, usa UDP con criptografía fija moderna y protege contra DoS sin complicarte.\n\nVideo completo: https://youtu.be/CQgigpOeAUc",
+      "tags": ["WireGuard", "redes", "ciberseguridad", "TecnologiaSinHumo", "shorts"]
+    },
+    {
+      "id": "s3",
+      "file": "shorts/s3/wireguard-s3-costo-y-uso-delivery.mp4",
+      "linked_long": true,
+      "title": "¿Cuánto cuesta WireGuard? $0 de licencia, pero sí el extremo #shorts #wireguard",
+      "description": "WireGuard es software libre ($0), pero necesitas un extremo: comparativa real entre VPS propio, Mullvad y casa con CGNAT.\n\nVideo completo: https://youtu.be/CQgigpOeAUc",
+      "tags": ["WireGuard", "VPS", "selfhosted", "TecnologiaSinHumo", "shorts"]
+    }
+  ]
+}

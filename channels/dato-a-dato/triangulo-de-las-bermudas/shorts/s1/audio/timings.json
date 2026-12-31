@@ -1,0 +1,137 @@
+{
+  "title": "ep2-short-1-wwf",
+  "count": 13,
+  "total_s": 78.894,
+  "items": [
+    {
+      "index": 0,
+      "file": "line-0000.wav",
+      "voice": "dato-mito-v3",
+      "text": "¡Hola! Soy Mito. ¿Sabías que ahí desaparecen más barcos que en cualquier otro mar?",
+      "start_s": 0.0,
+      "end_s": 4.434,
+      "duration_s": 4.434,
+      "pause_after_ms": 280
+    },
+    {
+      "index": 1,
+      "file": "line-0001.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "¡Y yo Dato! Spoiler, ese mapa ni siquiera existe de forma oficial.",
+      "start_s": 4.714,
+      "end_s": 8.874,
+      "duration_s": 4.16,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 2,
+      "file": "line-0002.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La agencia oceánica de Estados Unidos confirma que ningún organismo geográfico reconoce al Triángulo de las Bermudas.",
+      "start_s": 9.174,
+      "end_s": 16.454,
+      "duration_s": 7.28,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 3,
+      "file": "line-0003.wav",
+      "voice": "dato-mito-v3",
+      "text": "Vale, pero aunque no esté en un mapa, ¿no se hunden más barcos ahí?",
+      "start_s": 16.754,
+      "end_s": 21.683,
+      "duration_s": 4.928,
+      "pause_after_ms": 320
+    },
+    {
+      "index": 4,
+      "file": "line-0004.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En dos mil trece, el Fondo Mundial para la Naturaleza analizó quince años de accidentes marítimos.",
+      "start_s": 22.003,
+      "end_s": 27.903,
+      "duration_s": 5.9,
+      "pause_after_ms": 280
+    },
+    {
+      "index": 5,
+      "file": "line-0005.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "¿El resultado? Ni siquiera entró en los diez mares más peligrosos del planeta.",
+      "start_s": 28.183,
+      "end_s": 33.913,
+      "duration_s": 5.73,
+      "pause_after_ms": 340
+    },
+    {
+      "index": 6,
+      "file": "line-0006.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Los verdaderos puntos críticos fueron el mar de China Meridional, el Mediterráneo Oriental y el mar del Norte.",
+      "start_s": 34.253,
+      "end_s": 40.103,
+      "duration_s": 5.85,
+      "pause_after_ms": 280
+    },
+    {
+      "index": 7,
+      "file": "line-0007.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Solo el mar del Norte supera los ciento veinte mil tránsitos de barcos al año.",
+      "start_s": 40.383,
+      "end_s": 44.883,
+      "duration_s": 4.5,
+      "pause_after_ms": 280
+    },
+    {
+      "index": 8,
+      "file": "line-0008.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Es como una autopista llena. Hay más choques en total porque pasan miles, no porque el asfalto cobre peaje en almas.",
+      "start_s": 45.163,
+      "end_s": 52.637,
+      "duration_s": 7.473,
+      "pause_after_ms": 320
+    },
+    {
+      "index": 9,
+      "file": "line-0009.wav",
+      "voice": "dato-mito-v3",
+      "text": "O sea, mucho tráfico y cero portales mágicos.",
+      "start_s": 52.957,
+      "end_s": 56.324,
+      "duration_s": 3.368,
+      "pause_after_ms": 320
+    },
+    {
+      "index": 10,
+      "file": "line-0010.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La Guardia Costera lo resume claro. No encontró nada distinto de causas físicas normales.",
+      "start_s": 56.644,
+      "end_s": 62.114,
+      "duration_s": 5.47,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 11,
+      "file": "line-0011.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "El mito nació en mil novecientos sesenta y cuatro en una revista, y un bibliotecario lo desmontó en el setenta y cinco revisando bitácoras reales.",
+      "start_s": 62.414,
+      "end_s": 71.014,
+      "duration_s": 8.6,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 12,
+      "file": "line-0012.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En el video completo del canal revisamos Vuelo diecinueve, el Cyclops y las olas gigantes. Pásate a verlo.",
+      "start_s": 71.314,
+      "end_s": 78.044,
+      "duration_s": 6.73,
+      "pause_after_ms": 850
+    }
+  ]
+}

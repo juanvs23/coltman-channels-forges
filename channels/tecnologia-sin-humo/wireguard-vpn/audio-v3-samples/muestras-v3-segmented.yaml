@@ -1,0 +1,94 @@
+channel: tecnologia-sin-humo
+episode: wireguard-v3-muestras
+language: es
+lines:
+  # ── MUESTRA 1 · GANCHO (0–12 s) ───────────────────────────────────────────
+  - scene: muestra_1_gancho
+    voice: narration
+    speaker: NARRADOR
+    text: "Una VPN no te vuelve invisible. Solo le cambia el dueño a tus datos."
+    emotion: {emotion: disgusted, intensity: 0.45}
+    emotion_context: "Desmonta el mito principal de marketing de las VPN con sequedad e ironía."
+    pause_after_ms: 850
+
+  - scene: muestra_1_gancho
+    voice: narration
+    speaker: NARRADOR
+    text: "Y aun así, medio internet paga suscripciones mensuales por algo que Linux ya trae gratis dentro del kernel."
+    emotion: {emotion: surprised, intensity: 0.15}
+    emotion_context: "Contraste entre pagar suscripción y tenerlo integrado en el kernel."
+    pause_after_ms: 750
+
+  - scene: muestra_1_gancho
+    voice: narration
+    speaker: NARRADOR
+    text: "Se llama WireGuard. Veamos qué hace de verdad, sin marketing."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Cierre firme del gancho abriendo paso al tema."
+    pause_after_ms: 1800
+
+  # ── MUESTRA 2 · TÉCNICA CON SARCASMO SECO ─────────────────────────────────
+  - scene: muestra_2_sarcasmo
+    voice: narration
+    speaker: NARRADOR
+    text: "Su código entero para Linux cabe en menos de cuatro mil líneas."
+    emotion: {emotion: surprised, intensity: 0.15}
+    emotion_context: "Cifra técnica llamativa comparada con stacks clásicos."
+    pause_after_ms: 700
+
+  - scene: muestra_2_sarcasmo
+    voice: narration
+    speaker: NARRADOR
+    text: "Para ponerlo en perspectiva: OpenVPN e IPsec son catedrales de código heredado."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Comparativa técnica clara antes del toque irónico."
+    pause_after_ms: 650
+
+  - scene: muestra_2_sarcasmo
+    voice: narration
+    speaker: NARRADOR
+    text: "Si un fallo tonto se esconde ahí, buena suerte encontrándolo antes que el atacante."
+    emotion: {emotion: disgusted, intensity: 0.15}
+    emotion_context: "Sarcasmo seco sobre la dificultad de auditar código enorme."
+    pause_after_ms: 1000
+
+  - scene: muestra_2_sarcasmo
+    voice: narration
+    speaker: NARRADOR
+    text: "WireGuard hace lo contrario: si no traes la llave correcta, ni te contesta. Como un portero que ni abre la mirilla."
+    emotion: {emotion: happy, intensity: 0.15}
+    emotion_context: "Aprecio ligero y analogía cercana por la elegancia del diseño silencioso."
+    pause_after_ms: 1800
+
+  # ── MUESTRA 3 · TRAMPA REAL (CGNAT + COSTO) ───────────────────────────────
+  - scene: muestra_3_cgnat
+    voice: narration
+    speaker: NARRADOR
+    text: "La licencia cuesta cero dólares. Punto para ellos."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Reconocimiento seco de la ventaja inicial antes de la trampa."
+    pause_after_ms: 650
+
+  - scene: muestra_3_cgnat
+    voice: narration
+    speaker: NARRADOR
+    text: "Pero aquí es donde a muchos se les cae el plan en casa: el CGNAT."
+    emotion: {emotion: afraid, intensity: 0.15}
+    emotion_context: "Alerta práctica ante el obstáculo doméstico más frecuente."
+    pause_after_ms: 950
+
+  - scene: muestra_3_cgnat
+    voice: narration
+    speaker: NARRADOR
+    text: "Tu proveedor te mete detrás de una IP compartida y, de repente, no puedes abrir un solo puerto."
+    emotion: {emotion: disgusted, intensity: 0.15}
+    emotion_context: "Frustración realista del límite impuesto por el proveedor."
+    pause_after_ms: 750
+
+  - scene: muestra_3_cgnat
+    voice: narration
+    speaker: NARRADOR
+    text: "Y tu servidor gratis acaba necesitando un VPS de cinco euros al mes."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Remate seco con el costo real."
+    pause_after_ms: 1200

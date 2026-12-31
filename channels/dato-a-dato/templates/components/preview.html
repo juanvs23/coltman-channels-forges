@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Dato vs Dato — Kit P0.3 (Componentes HTML/SVG + Miniatura + Short 9:16)</title>
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./components.css">
+<style>
+  body {
+    margin: 0;
+    background: #0f1114;
+    color: var(--dd-ink);
+    font-family: var(--dd-font-body);
+    padding: 28px;
+    max-width: 1260px;
+    margin-inline: auto;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    border-bottom: 1px solid var(--dd-border);
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+  }
+  header h1 { font-family: var(--dd-font-title); font-size: 26px; margin: 0 0 4px; }
+  header p { margin: 0; color: var(--dd-ink-soft); font-size: 14px; }
+  .ctrl {
+    position: fixed; bottom: 18px; right: 18px; z-index: 50;
+    display: flex; align-items: center; gap: 10px;
+    background: rgba(34, 35, 38, 0.96); border: 1px solid var(--dd-border-strong);
+    border-radius: 99px; padding: 10px 16px;
+    font-family: var(--dd-font-mono); font-size: 13px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(8px);
+  }
+  .ctrl input { width: 150px; accent-color: var(--dd-dato); }
+  .ctrl button {
+    background: rgba(3, 247, 253, 0.14); color: var(--dd-dato);
+    border: 1px solid rgba(3, 247, 253, 0.45); border-radius: 99px;
+    padding: 4px 12px; font-family: var(--dd-font-mono); font-size: 12px; cursor: pointer;
+  }
+  section { margin-bottom: 28px; }
+  section > h2 {
+    font-family: var(--dd-font-mono); font-size: 14px; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--dd-ink-soft); margin: 0 0 12px;
+  }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .stamps { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+  .thumb {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: linear-gradient(125deg, #1b1714 0%, #222326 49.6%, #03F7FD 49.6%, #03F7FD 50.4%, #101d22 50.4%, #15171A 100%);
+    border: 1px solid var(--dd-border-strong);
+    border-radius: 12px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 28px 34px;
+    gap: 24px;
+  }
+  .thumb-side h3 { font-family: var(--dd-font-title); font-size: 40px; line-height: 1.02; margin: 6px 0 0; }
+  .thumb-tag { font-family: var(--dd-font-mono); font-size: 19px; font-weight: 700; letter-spacing: 0.08em; }
+  .thumb-vs {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    background: var(--dd-stage); border: 3px solid var(--dd-ink); border-radius: 99px;
+    width: 66px; height: 66px; display: grid; place-items: center;
+    font-family: var(--dd-font-mono); font-weight: 700; font-size: 22px;
+  }
+  .short-wrap { display: flex; gap: 22px; flex-wrap: wrap; align-items: flex-start; }
+  .short-phone {
+    width: 270px; aspect-ratio: 9 / 16;
+    background: var(--dd-stage);
+    border: 2px solid var(--dd-border-strong);
+    border-radius: 24px;
+    padding: 28px 18px 46px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    position: relative;
+  }
+  .short-safe {
+    border: 1px dashed rgba(255,255,255,0.16);
+    border-radius: 12px;
+    padding: 14px;
+    display: flex; flex-direction: column; gap: 12px;
+    height: 100%; justify-content: space-between;
+  }
+  @media (max-width: 900px) { .grid2, .dd-step-row, .dd-ab-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Dato vs Dato — Kit visual P0.3 (`dark_always`)</h1>
+      <p>Componentes reutilizables HTML/SVG para el Piloto #1 (<em>Triángulo de la vida</em>) · piso tipográfico ≥ 19 px · cero GPU</p>
+    </div>
+  </header>
+  <div class="ctrl" aria-label="Controles flotantes de animación">
+    <button id="playBtn" type="button">▶ Play</button>
+    <span>Progreso:</span>
+    <input id="prog" type="range" min="0.05" max="1" step="0.01" value="0.78">
+    <span id="progVal">0.78</span>
+  </div>
+
+  <section>
+    <h2>1. Tarjetas base (MITO izq. · DATO der.) y Pausa interactiva</h2>
+    <div class="grid2" style="margin-bottom:16px">
+      <div class="dd-mito-card">
+        <div class="dd-eyebrow">MITO · s1</div>
+        <p class="dd-quote">«Si tiembla fuerte, nunca te metas bajo una mesa. Acuéstate al lado del sofá.»</p>
+      </div>
+      <div class="dd-dato-card">
+        <div class="dd-eyebrow">DATO · USGS OFR 2008-1160</div>
+        <div class="dd-stat">&gt; 75 %</div>
+        <p class="dd-body">de las muertes sísmicas globales provienen del colapso de estructuras (en Bam 2003, &gt; 90 %).</p>
+      </div>
+    </div>
+    <div class="dd-ab-prompt">
+      <div class="dd-eyebrow">¿TÚ QUÉ CREES?</div>
+      <p class="dd-q">Empieza un sismo ahora mismo. ¿Qué eliges?</p>
+      <div class="dd-ab-grid">
+        <div class="dd-ab-opt a"><b>A</b> Bajo una mesa firme</div>
+        <div class="dd-ab-opt b"><b>B</b> En el suelo junto al sofá</div>
+      </div>
+      <div class="dd-ab-timer"><i></i></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Sellos de veredicto · Lower-third · Cierre 3 pasos</h2>
+    <div class="stamps" style="margin-bottom:16px">
+      <span class="dd-stamp desmontado">✕ MITO DESMONTADO</span>
+      <span class="dd-stamp verificado">✓ VERIFICADO</span>
+      <span class="dd-stamp matiz">! CON MATIZ</span>
+      <div class="dd-lower-third">
+        <span class="k">§ PASO 2 · MBIE / NZSEE</span>
+        <span class="v">Edificios comerciales en Nueva Zelanda</span>
+      </div>
+    </div>
+    <div class="dd-step-row">
+      <div class="dd-step-card"><div class="num">01</div><div class="lbl">Agacharse</div></div>
+      <div class="dd-step-card"><div class="num">02</div><div class="lbl">Cubrirse</div></div>
+      <div class="dd-step-card"><div class="num">03</div><div class="lbl">Sujetarse</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Láminas SVG animables (mueve el slider de arriba)</h2>
+    <div class="grid2">
+      <div class="dd-evidence-plate">
+        <div class="dd-plate-head"><h3 class="dd-plate-title">Origen del mito (s2)</h3><span class="dd-eyebrow" style="color:var(--dd-dato);margin:0">SVG</span></div>
+        <svg id="svgTimeline"></svg>
+        <div class="dd-plate-src">Fuente: Wikipedia (Triangle of Life) · USGS</div>
+      </div>
+      <div class="dd-evidence-plate">
+        <div class="dd-plate-head"><h3 class="dd-plate-title">Ondas P vs S (s3)</h3><span class="dd-eyebrow" style="color:var(--dd-dato);margin:0">SVG</span></div>
+        <svg id="svgWaves"></svg>
+        <div class="dd-plate-src">Fuente: USGS Earthquake Early Warning / ShakeAlert</div>
+      </div>
+      <div class="dd-evidence-plate">
+        <div class="dd-plate-head"><h3 class="dd-plate-title">Lesiones vs muertes (s4)</h3><span class="dd-eyebrow" style="color:var(--dd-dato);margin:0">SVG</span></div>
+        <svg id="svgBars"></svg>
+        <div class="dd-plate-src">Fuentes: MBIE/NZSEE (comerciales NZ, ~90% leves) · USGS OFR 2008-1160</div>
+      </div>
+      <div class="dd-evidence-plate">
+        <div class="dd-plate-head"><h3 class="dd-plate-title">Marco de puerta vs mesa (s6)</h3><span class="dd-eyebrow" style="color:var(--dd-dato);margin:0">SVG</span></div>
+        <svg id="svgDoor"></svg>
+        <div class="dd-plate-src">Fuentes: USGS FAQ · Earthquake Country Alliance Step 5</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>4. Plantilla de miniatura (16:9 VS) y marco de Short (9:16)</h2>
+    <div class="short-wrap">
+      <div class="thumb" style="flex:1;min-width:480px">
+        <div class="thumb-side">
+          <div class="thumb-tag" style="color:var(--dd-mito)">MITO</div>
+          <h3 style="color:#fff">¿AL LADO DEL SOFÁ?</h3>
+        </div>
+        <div class="thumb-side" style="text-align:right">
+          <div class="thumb-tag" style="color:var(--dd-dato)">FÍSICA</div>
+          <h3 style="color:var(--dd-dato)">¿BAJO LA MESA?</h3>
+        </div>
+        <div class="thumb-vs">VS</div>
+      </div>
+
+      <div class="short-phone">
+        <div class="short-safe">
+          <div>
+            <div style="font-family:var(--dd-font-mono);font-size:11px;color:var(--dd-mito);letter-spacing:.08em">MITO · 90 s</div>
+            <div style="font-family:var(--dd-font-title);font-size:20px;font-weight:700;line-height:1.15;margin-top:6px">¿Sirve el triángulo de la vida?</div>
+          </div>
+          <div style="background:#222326;border:1px solid rgba(3,247,253,.35);border-radius:10px;padding:12px;text-align:center;font-family:var(--dd-font-mono);font-size:12px;color:var(--dd-dato)">[ THREE.JS / SVG<br>ZONA SEGURA 9:16 ]</div>
+          <div style="text-align:center">
+            <div style="display:inline-block;border:1.5px solid var(--dd-mito-stamp);color:var(--dd-mito-stamp);padding:5px 10px;border-radius:6px;font-family:var(--dd-font-mono);font-size:11px;font-weight:700">MITO DESMONTADO</div>
+            <div style="font-size:11px;color:var(--dd-ink-soft);margin-top:8px">Más mitos verificados en el canal ↓</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<script type="module">
+  import { drawTimeline, drawSeismicWaves, drawComparisonBars, drawDoorwaySection } from "./svg-kits.js";
+  const prog = document.getElementById("prog");
+  const progVal = document.getElementById("progVal");
+  const playBtn = document.getElementById("playBtn");
+  let rafId = null, startMs = 0;
+
+  const timelineEvents = [
+    { year: "FIN 90s", label: "Correos virales", tone: "mito" },
+    { year: "2000s", label: "Rechazo USGS/FEMA", tone: "dato" },
+    { year: "HOY", label: "Redes sociales", tone: "ok" },
+  ];
+  const barItems = [
+    { label: "NZ · No estructural (comercial)", pct: 61, display: "61 %", tone: "dato" },
+    { label: "NZ · Contenidos (~90 % leves)", pct: 42, display: "42 %", tone: "dato" },
+    { label: "Global · Muertes por colapso", pct: 75, display: "> 75 %", tone: "nuance" },
+    { label: "Bam 2003 · Adobe sin refuerzo", pct: 90, display: "> 90 %", tone: "mito" },
+  ];
+
+  function render(p) {
+    progVal.textContent = p.toFixed(2);
+    drawTimeline(document.getElementById("svgTimeline"), timelineEvents, p);
+    drawSeismicWaves(document.getElementById("svgWaves"), p);
+    drawComparisonBars(document.getElementById("svgBars"), barItems, p);
+    drawDoorwaySection(document.getElementById("svgDoor"), p);
+  }
+  prog.addEventListener("input", () => { stopPlay(); render(parseFloat(prog.value)); });
+  function stopPlay() {
+    if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
+    playBtn.textContent = "▶ Play";
+  }
+  function tick(now) {
+    const p = Math.min(1, 0.05 + ((now - startMs) / 2800) * 0.95);
+    prog.value = p.toFixed(2);
+    render(p);
+    if (p < 1) rafId = requestAnimationFrame(tick);
+    else stopPlay();
+  }
+  playBtn.addEventListener("click", () => {
+    if (rafId) { stopPlay(); return; }
+    startMs = performance.now();
+    playBtn.textContent = "❚❚ Pausa";
+    rafId = requestAnimationFrame(tick);
+  });
+  render(parseFloat(prog.value));
+</script>
+</body>
+</html>

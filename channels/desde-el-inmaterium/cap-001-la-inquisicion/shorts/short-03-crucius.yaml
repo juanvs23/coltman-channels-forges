@@ -1,0 +1,20 @@
+meta:
+  title: "Confió en una inocente... y condenó a miles de millones"
+  source_case: "Stefan Crucius / Greta Vern (The Watcher in the Rain, Alec Worley, 2019)"
+  duration_target_s: 60
+lines:
+  - voice: bibliotecario-negro-v3
+    text: "Un interrogador confió en una prisionera que parecía inocente. Ese fue su último error."
+    pause_after_ms: 700
+  - voice: bibliotecario-negro-v3
+    text: "Años antes había torturado a una mujer hasta matarla. Era inocente. Y era su madre. Desde entonces cargaba esa culpa."
+    pause_after_ms: 1000
+  - voice: bibliotecario-negro-v3
+    text: "En un mundo ahogado por la lluvia, atrapado con Greta Vern, decidió reparar su crimen: la vindicó en su último mensaje."
+    pause_after_ms: 1000
+  - voice: bibliotecario-negro-v3
+    text: "Greta sonrió y confesó la verdad: no había matado a mil personas. Había matado a miles de millones."
+    pause_after_ms: 1100
+  - voice: bibliotecario-negro-v3
+    text: "Moraleja: la inocencia no prueba nada. La historia completa está en el video largo del canal."
+    pause_after_ms: 500

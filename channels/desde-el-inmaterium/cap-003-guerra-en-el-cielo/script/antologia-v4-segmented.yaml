@@ -1,0 +1,2438 @@
+episode: desde-el-inmaterium/cap-003-guerra-en-el-cielo
+crafts:
+- suspense
+- analysis
+lenses:
+- scovell
+- lovecraft
+speech_words: 3789
+pause_total_ms: 183860
+reading_rate_wpm: 145
+voice_set:
+  narration: bibliotecario-negro-v3
+scene_order:
+- prologo
+- relato-1
+- relato-1-intervencion
+- relato-2
+- relato-2-intervencion
+- relato-3
+- relato-3-intervencion
+- epilogo
+lines:
+- index: 0
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Antes de que la humanidad encendiera su primer fuego, la galaxia ya conocía una guerra que no
+    dejó nombre para los vivos.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 1
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: No había Imperio.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 2
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: No había Terra.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 3
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: No había cruzadas ni primarcas ni legiones vestidas con ceramita.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 4
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Solo había un cielo viejo, habitado por razas que hoy son polvo entre nebulosas, y una herida
+    tan honda que sesenta millones de años después todavía sangra en cada planeta que tocas.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 5
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Escucha desde aquí.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 6
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Desde el Inmaterium el tiempo no corre como un río obediente.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 7
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Se dobla.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 8
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Se parte.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 9
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Vuelve una y otra vez sobre el mismo error, como un dedo buscando una espina que nunca terminó
+    de salir.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 10
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Desde esta orilla, las guerras que tú llamas historia son apenas chispas cayendo sobre cenizas
+    mucho más antiguas.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 11
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Esta es una antología sobre esa primera caída.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 12
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Tres testigos distintos.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 13
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Tres momentos en que la galaxia decidió cambiar lo que era por algo que ya no sabía detener.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 14
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Ninguno de los tres entendió el tamaño del incendio cuando encendió su primera cerilla.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 15
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Y aquí, en Desde el Inmaterium, no abrimos el pasado para admirar ruinas bonitas.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 16
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: 'Lo abrimos para recordar la pregunta que hoy vuelve a latir bajo cada trono y cada estrella muerta:
+    qué le ocurre a un pueblo cuando prefiere vencer a seguir siendo él mismo.'
+  pause_after_ms: 820
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 17
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: Quédate conmigo.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 18
+  voice: narration
+  speaker: null
+  scene: prologo
+  text: El primer relato ocurre bajo un sol que nunca aprendió a perdonar.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 19
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: El viento de aquella dinastía no traía lluvia.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 20
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Traía polvo metálico y el calor seco de una estrella que envenenaba la sangre de todo lo que respiraba
+    bajo su luz.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 21
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Sorekh tenía menos años que un árbol joven en cualquier mundo templado, pero ya conocía el peso
+    de una losa de obsidiana sobre el pecho de su hermano mayor.
+  pause_after_ms: 820
+  emotion:
+    emotion: sad
+    intensity: 0.28
+- index: 22
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: En los mundos necrontyr, la muerte no era una visita rara de la vejez.
+  pause_after_ms: 680
+  emotion:
+    emotion: sad
+    intensity: 0.42
+- index: 23
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Era una vecina puntual.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.2
+- index: 24
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Vivían en casas pensadas para no durar, escribían nombres sobre piedras que sí durarían y levantaban
+    necrópolis más grandes que las ciudades de los vivos.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 25
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Todo porque el sol que los alumbraba les había acortado la carne desde el principio.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 26
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Dicen los registros más antiguos que, antes de alzar un solo arma contra el cielo, los necrontyr
+    aprendieron a contar sus días como se cuenta el agua en un desierto.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 27
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Cada mañana tenía un precio.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 28
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Cada hijo nacido era un reloj empezando a descontar horas hacia el mismo destino.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 29
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Sorekh era escriba de los sepulcros bajos.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 30
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: No era un faerón ni un general con flotas bajo su mando.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 31
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Era el hombre que grababa en la roca la edad exacta de quienes caían, sus linajes y las promesas
+    que no habían alcanzado a cumplir.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 32
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Ese oficio le enseñó dos cosas antes de cumplir la mitad de su vida.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 33
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: La primera era que los ricos y los pobres morían con la misma rapidez cuando el sol apretaba el
+    verano.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 34
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: La segunda era que el orgullo crece más deprisa que la carne cuando sabes que te queda poco tiempo.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 35
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Un día llegó una caravana desde el borde exterior de la corte.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 36
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Con ella llegó una historia que hizo callar hasta a los guardias de la puerta de bronce.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 37
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Más allá de las estrellas enfermas existía otra estirpe.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 38
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Seres antiguos que no envejecían bajo el fuego estelar.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 39
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Caminaban entre los mundos usando puertas silenciosas que cruzaban el vacío sin esfuerzo, como
+    si el espacio entero fuera el patio de su casa.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 40
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Los llamaban los Ancestrales.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 41
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Cuando los reyes necrontyr escucharon aquella noticia, no pidieron primero una flota ni un ejército.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 42
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Lo que pidieron fue un remedio.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 43
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: O eso contaban los emisarios que salieron hacia la oscuridad con copas vacías y títulos grabados
+    en oro frío.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 44
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Sorekh observó partir aquella embajada desde la terraza de la necrópolis.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 45
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: 'Al lado de su mesa de piedra había una jarra de ceniza sellada: los restos de su hermana, muerta
+    antes de ver pasar tres estaciones completas.'
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 46
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Mientras miraba el cielo pálido donde se perdían las naves, sintió algo peligroso.
+  pause_after_ms: 680
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 47
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: No sintió esperanza limpia.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 48
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Sintió rabia disfrazada de justicia.
+  pause_after_ms: 520
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 49
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Porque si allá arriba alguien poseía la llave de una vida larga y ellos morían jóvenes por culpa
+    del azar de una estrella, entonces la calma de los cielos dejaba de ser orden.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.44
+- index: 50
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Se volvía una burla.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.22
+- index: 51
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Los meses pasaron.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 52
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: La corte esperaba una respuesta que nunca llegaba como debía.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 53
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Algunos nobles juraron que los Ancestrales habían escuchado la súplica en silencio y se habían
+    marchado sin bajar los ojos.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 54
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: 'Otros aseguraban que el rechazo fue claro, breve y sin crueldad: el universo no entregaba eternidad
+    a cualquiera, y mucho menos a una especie dividida por guerras civiles constantes.'
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 55
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: La tarde en que regresó la nave emisaria, Sorekh bajó a la plaza central sin soltar su cincel.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 56
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: El heraldo no trajo un frasco de medicina ni un tratado de paz.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 57
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Trajo una orden real.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 58
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Y la voz del faerón resonó desde el balcón más alto, encima de las tumbas abiertas de quienes
+    habían muerto esperando el milagro.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 59
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Dijo que los dioses de las estrellas habían negado la vida a los necrontyr.
+  pause_after_ms: 680
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 60
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Dijo que una especie condenada a morir joven no podía permitirse doblar la rodilla ante nadie.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 61
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: 'Y dijo algo más, algo que hizo levantar mil lanzas al mismo tiempo: si los Ancestrales no querían
+    compartir su secreto, entonces los necrontyr encontrarían una guerra capaz de unir a todas sus dinastías
+    bajo una sola bandera.'
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 62
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Las viejas disputas entre casas no desaparecieron por compasión.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 63
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Se transformaron en un solo odio dirigido hacia arriba.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 64
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Sorekh miró el suelo polvoriento bajo sus sandalias de bronce.
+  pause_after_ms: 680
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 65
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Vio a un padre levantando a su hijo enfermo para que escuchara la proclama.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 66
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Vio a dos escribas rivales abrazarse por primera vez en diez años, unidos no por afecto, sino
+    por el placer amargo de tener por fin un enemigo común fuera de sus murallas.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 67
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Esa noche le entregaron a Sorekh una tabla nueva.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 68
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: No le pidieron que grabara la edad de un muerto.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 69
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Le pidieron que borrara el nombre de un rival antiguo de la dinastía y escribiera, en letras más
+    hondas que nunca, el decreto de la primera movilización hacia las estrellas.
+  pause_after_ms: 820
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 70
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: El cincel tembló un instante en su mano.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 71
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Comprendió que aquella guerra no iba a curar a su hermana, ni a enfriar el sol, ni a devolverle
+    un solo año a su propia sangre.
+  pause_after_ms: 820
+  emotion:
+    emotion: sad
+    intensity: 0.28
+- index: 72
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Pero el rencor tenía una ventaja terrible sobre el dolor.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 73
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: El dolor dejaba las manos quietas.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 74
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: El rencor daba un motivo para seguir golpeando la roca.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 75
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Cuando el alba pálida volvió a quemar los tejados de la necrópolis, las fraguas de la ciudad ya
+    no fundían urnas funerarias.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 76
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Fundían proas de naves negras.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 77
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: 'Y en cada horno ardiendo se repetía la misma mentira útil: que la victoria contra el cielo arreglaría
+    lo que estaba roto dentro de la carne.'
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 78
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Sorekh no vivió para ver la primera derrota de las dinastías frente a la Telaraña.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 79
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Murió tres estaciones después, con los pulmones llenos de polvo y el cincel todavía manchado de
+    roca oscura.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 80
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Pero en la pared de su última cámara dejó una marca pequeña, casi invisible detrás de los títulos
+    reales.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 81
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Dos líneas cortas.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 82
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: La edad de su hermana.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 83
+  voice: narration
+  speaker: null
+  scene: relato-1
+  text: Y el día exacto en que su pueblo dejó de pedir cura y empezó a exigir venganza.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 84
+  voice: narration
+  speaker: null
+  scene: relato-1-intervencion
+  text: Mira qué fácil es engañarse cuando el sufrimiento no tiene respuesta.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 85
+  voice: narration
+  speaker: null
+  scene: relato-1-intervencion
+  text: El relato de Sorekh es antiguo, pero el mecanismo no ha envejecido ni un solo día.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 86
+  voice: narration
+  speaker: null
+  scene: relato-1-intervencion
+  text: En el canon, las dinastías necrontyr no nacen malvadas en una sala oscura; nacen heridas bajo
+    un sol cruel, divididas entre sí y desesperadas por durar.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 87
+  voice: narration
+  speaker: null
+  scene: relato-1-intervencion
+  text: 'Su primera guerra contra los Ancestrales fue también una herramienta política: el Rey Silente
+    y las cortes necesitaban un enemigo común lo bastante grande como para frenar las guerras civiles
+    que estaban devorando a su propio pueblo desde dentro.'
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 88
+  voice: narration
+  speaker: null
+  scene: relato-1-intervencion
+  text: Cuando una corte no sabe curar la herida de su propia casa, inventa un enemigo en el cielo para
+    no mirar el polvo que tiene en las manos.
+  pause_after_ms: 1200
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 89
+  voice: narration
+  speaker: null
+  scene: relato-1-intervencion
+  text: Porque el odio compartido une muy deprisa.
+  pause_after_ms: 680
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 90
+  voice: narration
+  speaker: null
+  scene: relato-1-intervencion
+  text: Pero no salva a nadie de lo que lleva pudriéndose dentro.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 91
+  voice: narration
+  speaker: null
+  scene: relato-1-intervencion
+  text: Y cuando la guerra contra las estrellas empezó a perderse, las dinastías necrontyr no regresaron
+    a sus ciudades para hacer las paces con su propia mortalidad.
+  pause_after_ms: 820
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 92
+  voice: narration
+  speaker: null
+  scene: relato-1-intervencion
+  text: Hicieron algo infinitamente peor.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 93
+  voice: narration
+  speaker: null
+  scene: relato-1-intervencion
+  text: Miraron hacia el vacío otra vez, buscando una voz que no les dijera que no.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 94
+  voice: narration
+  speaker: null
+  scene: relato-1-intervencion
+  text: El segundo testigo sí escuchó esa voz.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 95
+  voice: narration
+  speaker: null
+  scene: relato-1-intervencion
+  text: Y le abrió la puerta de las fraguas.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 96
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Menkhur había pasado media vida entre el ruido de los martillos y el olor amargo de la ceniza
+    mineral.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 97
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Era maestro forjador en una de las dinastías mayores, un noble menor que no decidía las guerras
+    desde un mapa de estrellas, pero sí decidía si los muros de las naves aguantaban el fuego de los Ancestrales.
+  pause_after_ms: 820
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 98
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Para cuando él nació, la primera campaña ya había terminado en humillación.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 99
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Las flotas necrontyr habían chocado contra puertas invisibles y enemigos que parecían aparecer
+    detrás de las estrellas antes de que los cañones pudieran girar.
+  pause_after_ms: 820
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 100
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Los Ancestrales conocían la Telaraña y conocían los caminos de la Disformidad como un hombre conoce
+    los pasillos de su propia casa.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 101
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Los necrontyr, atrapados en la física dura y lenta del vacío, solo tenían disciplina, rabia y
+    tiempo que se les escurría entre los dedos.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 102
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Y en medio de aquella derrota lenta, los hornos recibieron un plano que ningún mortal había dibujado.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.44
+- index: 103
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Los emisarios de los dioses estelares —los C'tan, seres de hambre pura que antes se alimentaban
+    de soles enteros— habían llegado ofreciendo un cuerpo nuevo.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.22
+- index: 104
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Decían que la carne era una trampa.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 105
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Decían que la sangre traicionaba al espíritu.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 106
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: 'Y prometían vestir a toda la raza en metal viviente: inmortal, frío, imposible de envenenar por
+    la radiación de ninguna estrella.'
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 107
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Los grandes nobles aprobaron el pacto antes de escuchar el sonido real de los hornos.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.44
+- index: 108
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Los sacerdotes de la corte lo llamaron salvación.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.22
+- index: 109
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Y Menkhur recibió la orden de preparar las filas de la biotransferencia en su propia ciudad-forja.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 110
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: El primer día llegaron los soldados mutilados de la frontera.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 111
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Entraron caminando despacio por pasillos de basalto negro, sosteniendo cascos que ya pesaban demasiado
+    para sus hombros.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 112
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Por el otro lado de los hornos salían figuras altas, silenciosas, de rostro quieto y ojos encendidos
+    con un resplandor verde pálido.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 113
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: No tosían.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 114
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: No temblaban.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 115
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: No sangraban.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 116
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Caminaban con el paso exacto de un reloj que ya no tiene miedo de detenerse.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 117
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: El comandante de la plaza abrazó su propio pecho metálico frente a la multitud y gritó que la
+    victoria por fin les pertenecía.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 118
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Los tambores golpearon tan fuerte que hicieron vibrar el polvo del techo.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 119
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Alrededor de Menkhur, cientos de ciudadanos lloraban de alivio.
+  pause_after_ms: 680
+  emotion:
+    emotion: sad
+    intensity: 0.28
+- index: 120
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Al fin podían llevar a sus hijos a una cámara donde el sol nunca volvería a matarlos.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 121
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Menkhur fue de los últimos en cruzar el umbral.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 122
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: No por valentía, ni por desconfianza noble.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 123
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: 'Simplemente tenía trabajo que terminar: revisar las compuertas, ajustar los conductos, firmar
+    que las cámaras de su sector cumplían el diseño exacto traído por los servidores de los C''tan.'
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 124
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: La noche anterior al cierre de su fila, subió a la galería alta que dominaba los hornos.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 125
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Desde allí vio a su hermano menor esperando abajo, apretando contra el pecho un pequeño amuleto
+    de madera oscura tallado por su madre años atrás.
+  pause_after_ms: 820
+  emotion:
+    emotion: sad
+    intensity: 0.28
+- index: 126
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: No era una joya valiosa.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 127
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Solo una pieza gastada por los dedos, con una grieta fina en el borde.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 128
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Al amanecer siguiente, cuando las puertas del horno se cerraron detrás de su hermano y volvieron
+    a abrirse del otro lado, Menkhur bajó corriendo las escaleras de piedra.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 129
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Lo reconoció por la altura y por el sello grabado en la armadura del hombro.
+  pause_after_ms: 820
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 130
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Era el mismo perfil.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 131
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: La misma postura.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 132
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Incluso la misma inclinación leve de la cabeza al escuchar su nombre.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 133
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Menkhur le tendió la mano, esperando una palabra sencilla, un chiste viejo, la confirmación de
+    que el dolor había desaparecido por fin.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 134
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: La figura de metal levantó la vista con sus ojos verdes inmóviles.
+  pause_after_ms: 680
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 135
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Miró el amuleto de madera que Menkhur había recogido del suelo del pasillo, junto a las cenizas
+    de las ropas antiguas.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 136
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Lo sostuvo un segundo entre los dedos metálicos.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 137
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Y luego lo dejó caer de nuevo al suelo, sin rabia y sin tristeza, como quien aparta una piedra
+    pequeña que no sirve para la marcha.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 138
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: No dijo que no lo recordara.
+  pause_after_ms: 520
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 139
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Fue mucho peor que eso.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 140
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Preguntó qué sección de la muralla debía cubrir antes del anochecer.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 141
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: En ese instante, el ruido de los martillos se apagó por dentro en la mente de Menkhur.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 142
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Miró a su alrededor, recorriendo las largas filas de soldados perfectos que esperaban órdenes
+    en absoluto silencio.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 143
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Eran miles.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 144
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: No había enfermedad en sus pulmones.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 145
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: No había miedo en sus ojos.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 146
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Tampoco había risa.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 147
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Tampoco había nostalgia.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 148
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Tampoco había nadie mirando hacia atrás.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 149
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Cuando le llegó el turno de entrar en la cámara de biotransferencia, Menkhur ya sabía el precio
+    verdadero del trato.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 150
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Sabía que las almas de su gente habían quedado devoradas en el paso entre la carne y el metal,
+    mientras los C'tan bebían la única cosa que hacía valioso seguir vivo.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 151
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: No entró corriendo para huir de la muerte.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 152
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Entró porque la orden estaba firmada, porque su familia ya estaba al otro lado y porque la vieja
+    ciudad de carne ya no tenía a nadie esperando por él.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 153
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Al salir del horno apagado, sus ojos verdes miraron el suelo frío.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 154
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Durante una fracción de segundo, algo antiguo —un eco pequeño, una sombra de memoria— intentó
+    recordar el nombre exacto de la madre que talló aquella madera.
+  pause_after_ms: 820
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 155
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: El nombre estaba ahí, escrito en un registro limpio.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 156
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: La fecha exacta.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 157
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: El linaje completo.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 158
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Pero el calor que acompañaba a esa palabra se había ido para siempre.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 159
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Menkhur se dio la vuelta y caminó hacia las naves de guerra.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 160
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Conquistarían las estrellas.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 161
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Aplastarían mundos enteros.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 162
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Incluso, al final de aquella guerra imposible, los necrons se volverían contra los propios C'tan
+    y los partirían en fragmentos encadenados dentro de laberintos de luz.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 163
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Vencerían a sus verdugos.
+  pause_after_ms: 520
+  emotion:
+    emotion: disgusted
+    intensity: 0.28
+- index: 164
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Vencerían a casi todo lo que respiraba.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 165
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: Pero en el silencio interminable de las criptas dormidas, cuando la guerra por fin terminó y las
+    flotas se escondieron bajo tierra, millones de guerreros quedaron esperando una sola cosa que ningún
+    trono metálico les podía fabricar otra vez.
+  pause_after_ms: 820
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 166
+  voice: narration
+  speaker: null
+  scene: relato-2
+  text: El derecho de sentir que estaban vivos.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 167
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Escucha el peso de los hornos apagados.
+  pause_after_ms: 680
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 168
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: En el canon, la biotransferencia es el giro irreversible de toda la Guerra en el Cielo.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.44
+- index: 169
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Algunas crónicas enfatizan el engaño cruel de los C'tan; otras recuerdan que las cortes necrontyr
+    aceptaron el pacto sabiendo que había un precio, porque preferían la victoria inmediata a la extinción
+    lenta.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.22
+- index: 170
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Ambas verdades se miran de frente en el mismo espejo.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 171
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: No fueron víctimas ingenuas del todo, y tampoco fueron verdugos libres de engaño.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 172
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Fueron un pueblo aterrorizado que cambió lo irremplazable por una armadura que no se oxidaba.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 173
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Si entregas lo que te hace humano para ganar la guerra, cuando por fin caiga tu enemigo ya no
+    quedará nadie dentro de la armadura para celebrar la paz.
+  pause_after_ms: 1200
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 174
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Los necrons sobrevivieron a sus dioses y al paso de sesenta millones de años.
+  pause_after_ms: 680
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 175
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Ganaron el tiempo.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 176
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Y al abrir los ojos de nuevo, descubrieron que la eternidad sin alma es solo una celda muy larga.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 177
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Pero la guerra no terminó cuando los necrontyr se convirtieron en metal.
+  pause_after_ms: 680
+  emotion:
+    emotion: afraid
+    intensity: 0.44
+- index: 178
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Apenas había encontrado su verdadera escala.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.22
+- index: 179
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Porque para frenar a las legiones inmortales, los Ancestrales tuvieron que hacer algo igualmente
+    desesperado.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 180
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Crear armas vivas.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 181
+  voice: narration
+  speaker: null
+  scene: relato-2-intervencion
+  text: Y nuestra tercera testigo nació justo para eso.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 182
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Ilyrae nunca conoció una galaxia en paz.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 183
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: No existía esa palabra en los cantos que le enseñaron al nacer.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 184
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Había campos de entrenamiento suspendidos entre puertas estelares, cantos de psíquicos sosteniendo
+    cúpulas rotas contra soles moribundos y el eco constante de un frente que se extendía por decenas
+    de sistemas a la vez.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 185
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Los Ancestrales habían comprendido demasiado tarde que su vieja manera de existir no bastaba para
+    frenar a los necrons ni a los dioses estelares que caminaban detrás de ellos.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 186
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: 'Así que hicieron lo que hacen los imperios antiguos cuando la marea les llega al cuello: sembraron
+    el vacío con guerreros creados para una guerra que los propios creadores ya no sabían ganar solos.'
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 187
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Entre aquellas estirpes nacieron los aeldari.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 188
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Ágiles, brillantes, capaces de tocar la Disformidad como quien pulsa una cuerda afinada y hacerla
+    obedecer.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 189
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Durante el primer siglo de servicio, Ilyrae creyó que luchar junto a sus hermanos tenía un propósito
+    limpio.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 190
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Defendían rutas.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 191
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Cerraban brechas abiertas en la Telaraña.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 192
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Empujaban hacia atrás a esas filas de esqueletos metálicos que avanzaban sin gritar, sin correr
+    y sin pedir tregua.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 193
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Cuando uno de sus compañeros caía, el dolor ardía fuerte, pero el canto de guerra volvía a levantarse
+    rápido porque el enemigo estaba justo delante y la victoria parecía tener un rostro claro.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 194
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: El verdadero terror llegó más tarde.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 195
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Cuando el cielo empezó a cambiar de color sin que nadie disparara un solo cañón.
+  pause_after_ms: 820
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 196
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: La Guerra en el Cielo había dejado de ser un choque entre flotas y legiones.
+  pause_after_ms: 820
+  emotion:
+    emotion: melancholic
+    intensity: 0.36
+- index: 197
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Al verter tanta mente psíquica, tanta ira y tanta desesperación en el combate, la frontera entre
+    el mundo real y la Disformidad se había agrietado.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 198
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Lo que antes era un océano tranquilo —el espejo silencioso donde las almas descansaban— empezó
+    a hervir con sombras que no obedecían a los Ancestrales ni a los necrons.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 199
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Ilyrae lo vio con sus propios ojos en una luna sin nombre del borde occidental.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 200
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Su escuadrón había llegado esperando encontrar una batería necron o un obelisco negro apagando
+    las comunicaciones del sistema.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 201
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: No encontraron metal viviente.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 202
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Encontraron los restos de una fortaleza de sus propios creadores.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 203
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Las cúpulas de piedra lisa seguían en pie, intactas por fuera, como si nadie hubiera disparado
+    contra ellas.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 204
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Pero adentro el aire estaba cargado de un silencio denso, eléctrico, que hacía temblar la punta
+    de las lanzas.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 205
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: En el suelo había marcas de pasos que se interrumpían en mitad del pasillo, como si quienes caminaban
+    por allí hubieran dejado de existir antes de apoyar el pie siguiente.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 206
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Un compañero intentó tocar la piedra con su mente para leer el último eco del lugar.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 207
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Apenas cerró los ojos, cayó de rodillas gritando con las manos apretadas contra las sienes.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 208
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: No vio naves negras ni rayos verdes.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 209
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Vio hambre sin rostro.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 210
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Plagas psíquicas devorando el aire entre las estrellas.
+  pause_after_ms: 680
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 211
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: La certeza helada de que incluso las armas diseñadas para salvar la galaxia estaban alimentando
+    al monstruo que terminaría tragándose el cielo entero.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 212
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Con los años, los nombres cambiaron y las alianzas se quebraron.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 213
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Los Ancestrales desaparecieron poco a poco, vencidos no solo por el acero frío de las dinastías,
+    sino por un universo que ya no reconocía su antigua armonía.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 214
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Otras criaturas creadas para la guerra —bárbaras, verdes, imparables— se quedaron peleando por
+    el puro placer de pelear mucho después de que los generales hubieran muerto.
+  pause_after_ms: 820
+  emotion:
+    emotion: sad
+    intensity: 0.28
+- index: 215
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: El frente dejó de tener mapa.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 216
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: La victoria dejó de tener fecha.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 217
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: La última vez que Ilyrae caminó por una de aquellas ruinas, la guerra oficial ya estaba terminando
+    por agotamiento.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 218
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Los necrons habían traicionado a los C'tan y empezaban a retirarse hacia sus mundos tumba, decididos
+    a dormir hasta que la tormenta pasara.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 219
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Los supervivientes de los pueblos antiguos estaban rotos, dispersos, heridos en el alma por siglos
+    de carnicería continua.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.44
+- index: 220
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Ilyrae bajó su lanza sobre un altar partido por la mitad.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.22
+- index: 221
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: A su alrededor no había estatuas de los dioses que ordenaron su nacimiento.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 222
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: No había himnos victoriosos.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 223
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Solo polvo blanco flotando en la luz fría de una estrella cansada.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 224
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Uno de sus soldados jóvenes —nacido en los últimos años del conflicto, mucho después de la desaparición
+    de los primeros maestros— le preguntó qué debían hacer ahora.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 225
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Si había quedado alguien contra quien marchar.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 226
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Si por fin habían ganado la galaxia.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 227
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Ilyrae miró hacia el horizonte roto, donde la cicatriz psíquica seguía brillando como una llaga
+    mal cerrada entre las constelaciones.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 228
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Pensó en la energía ilimitada que ahora tenían sus manos.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 229
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Pensó en los imperios que su pueblo levantaría sobre aquellas cenizas durante millones de años,
+    orgullosos de haber heredado un universo casi vacío.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 230
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Y sintió un escalofrío más hondo que cualquier emboscada necron.
+  pause_after_ms: 680
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 231
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Porque una especie construida para una guerra eterna rara vez sabe qué hacer cuando llega la paz.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 232
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: La soberbia que nace de haber sobrevivido al fin del mundo dura mucho más que la humildad de haber
+    sangrado en él.
+  pause_after_ms: 820
+  emotion:
+    emotion: disgusted
+    intensity: 0.28
+- index: 233
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: —Ganamos —respondió al fin, en voz baja—. Pero nadie nos enseñó cómo no convertir la victoria
+    en el próximo incendio.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 234
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: El joven soldado guardó silencio.
+  pause_after_ms: 520
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 235
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Guardó su espada en la vaina.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 236
+  voice: narration
+  speaker: null
+  scene: relato-3
+  text: Y los dos abandonaron la luna sin mirar atrás, caminando hacia los millones de años de gloria
+    que terminarían desembocando en el orgullo, en el exceso y en la caída más grande de su propia historia.
+  pause_after_ms: 820
+  emotion:
+    emotion: disgusted
+    intensity: 0.28
+- index: 237
+  voice: narration
+  speaker: null
+  scene: relato-3-intervencion
+  text: Ahí tienes el tercer espejo.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 238
+  voice: narration
+  speaker: null
+  scene: relato-3-intervencion
+  text: En el canon, las consecuencias de la Guerra en el Cielo no mueren con los Ancestrales ni con el
+    sueño de los necrons.
+  pause_after_ms: 820
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 239
+  voice: narration
+  speaker: null
+  scene: relato-3-intervencion
+  text: Al convertir la Disformidad en un océano turbulento, esa guerra plantó los terrores que después
+    acompañarían a cada imperio galáctico.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 240
+  voice: narration
+  speaker: null
+  scene: relato-3-intervencion
+  text: Al heredar las estrellas casi sin rivales, los aeldari recibieron también la semilla de una soberbia
+    que tardaría sesenta millones de años en estallar en el Ojo del Terror.
+  pause_after_ms: 820
+  emotion:
+    emotion: afraid
+    intensity: 0.28
+- index: 241
+  voice: narration
+  speaker: null
+  scene: relato-3-intervencion
+  text: A veces el vencedor no conquista un mundo sano; hereda las ruinas envenenadas de la guerra que
+    ganó y aprende demasiado tarde que el arma que te salvó sigue encendida dentro de casa.
+  pause_after_ms: 1200
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 242
+  voice: narration
+  speaker: null
+  scene: relato-3-intervencion
+  text: Cada una de las tres voces de esta antología sostuvo el mismo peso desde ángulos opuestos.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 243
+  voice: narration
+  speaker: null
+  scene: relato-3-intervencion
+  text: Sorekh vio nacer el rencor.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 244
+  voice: narration
+  speaker: null
+  scene: relato-3-intervencion
+  text: Menkhur vio perderse el alma.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 245
+  voice: narration
+  speaker: null
+  scene: relato-3-intervencion
+  text: Ilyrae vio quedar en pie un universo herido de muerte.
+  pause_after_ms: 680
+  emotion:
+    emotion: sad
+    intensity: 0.28
+- index: 246
+  voice: narration
+  speaker: null
+  scene: epilogo
+  text: Volvamos ahora al principio, aquí afuera, donde el tiempo se mira de un solo golpe.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 247
+  voice: narration
+  speaker: null
+  scene: epilogo
+  text: Recuerda el cielo intacto con el que abrimos este archivo.
+  pause_after_ms: 680
+  emotion:
+    emotion: melancholic
+    intensity: 0.28
+- index: 248
+  voice: narration
+  speaker: null
+  scene: epilogo
+  text: No había Imperio.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 249
+  voice: narration
+  speaker: null
+  scene: epilogo
+  text: No había Terra.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 250
+  voice: narration
+  speaker: null
+  scene: epilogo
+  text: No había aún un trono dorado intentando contener la marea que rugía al otro lado del velo.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 251
+  voice: narration
+  speaker: null
+  scene: epilogo
+  text: Sesenta millones de años después, las facciones cambian de nombre, de armadura y de bandera.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 252
+  voice: narration
+  speaker: null
+  scene: epilogo
+  text: Los imperios levantan estatuas nuevas.
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 253
+  voice: narration
+  speaker: null
+  scene: epilogo
+  text: Los profetas prometen que esta vez será diferente.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 254
+  voice: narration
+  speaker: null
+  scene: epilogo
+  text: Pero cuando escuchas desde el Inmaterium, la música debajo del ruido sigue siendo exactamente
+    la misma.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 255
+  voice: narration
+  speaker: null
+  scene: epilogo
+  text: 'Dime tú ahora, que caminas todavía dentro del tiempo: si te ofrecieran curar tu propia herida
+    con el mismo fuego que quemó a los Ancestrales, a los necrontyr y a los aeldari… ¿tendrías el valor
+    de cerrar los hornos antes de perder lo que eres?'
+  pause_after_ms: 900
+  emotion:
+    emotion: calm
+    intensity: 0.14
+- index: 256
+  voice: narration
+  speaker: null
+  scene: epilogo
+  text: Si quieres seguir abriendo estos archivos antiguos conmigo, suscríbete a Desde el Inmaterium.
+  pause_after_ms: 680
+  emotion:
+    emotion: calm
+    intensity: 0.24
+- index: 257
+  voice: narration
+  speaker: null
+  scene: epilogo
+  text: La próxima vez no miraremos la guerra que rompió el cielo, sino el precio que pagan quienes despiertan
+    sesenta millones de años después para descubrir que nadie les guardó la paz.
+  pause_after_ms: 820
+  emotion:
+    emotion: calm
+    intensity: 0.14

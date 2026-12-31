@@ -1,0 +1,104 @@
+{
+  "title": "WireGuard v3 — 3 Muestras de Audio",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Una VPN no te vuelve invisible. Solo le cambia el dueño a tus datos.",
+      "file": "line-0000.wav",
+      "duration_s": 4.617,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1211
+    },
+    {
+      "index": 1,
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Y aun así, medio internet paga suscripciones mensuales por algo que Linux ya trae gratis dentro del kernel.",
+      "file": "line-0001.wav",
+      "duration_s": 7.174,
+      "pause_after_ms": 750,
+      "trimmed_ms": 2323
+    },
+    {
+      "index": 2,
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Se llama WireGuard. Veamos qué hace de verdad, sin marketing.",
+      "file": "line-0002.wav",
+      "duration_s": 3.832,
+      "pause_after_ms": 1800,
+      "trimmed_ms": 1161
+    },
+    {
+      "index": 3,
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Su código entero para Linux cabe en menos de cuatro mil líneas.",
+      "file": "line-0003.wav",
+      "duration_s": 4.685,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1143
+    },
+    {
+      "index": 4,
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Para ponerlo en perspectiva: OpenVPN e IPsec son catedrales de código heredado.",
+      "file": "line-0004.wav",
+      "duration_s": 5.401,
+      "pause_after_ms": 650,
+      "trimmed_ms": 1542
+    },
+    {
+      "index": 5,
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Si un fallo tonto se esconde ahí, buena suerte encontrándolo antes que el atacante.",
+      "file": "line-0005.wav",
+      "duration_s": 5.191,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1996
+    },
+    {
+      "index": 6,
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "WireGuard hace lo contrario: si no traes la llave correcta, ni te contesta. Como un portero que ni abre la mirilla.",
+      "file": "line-0006.wav",
+      "duration_s": 6.549,
+      "pause_after_ms": 1800,
+      "trimmed_ms": 1149
+    },
+    {
+      "index": 7,
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "La licencia cuesta cero dólares. Punto para ellos.",
+      "file": "line-0007.wav",
+      "duration_s": 3.33,
+      "pause_after_ms": 650,
+      "trimmed_ms": 1221
+    },
+    {
+      "index": 8,
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Pero aquí es donde a muchos se les cae el plan en casa: el CGNAT.",
+      "file": "line-0008.wav",
+      "duration_s": 3.946,
+      "pause_after_ms": 950,
+      "trimmed_ms": 1162
+    },
+    {
+      "index": 9,
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Tu proveedor te mete detrás de una IP compartida y, de repente, no puedes abrir un solo puerto.",
+      "file": "line-0009.wav",
+      "duration_s": 6.188,
+      "pause_after_ms": 750,
+      "trimmed_ms": 1358
+    },
+    {
+      "index": 10,
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Y tu servidor gratis acaba necesitando un VPS de cinco euros al mes.",
+      "file": "line-0010.wav",
+      "duration_s": 4.449,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 1774
+    }
+  ]
+}

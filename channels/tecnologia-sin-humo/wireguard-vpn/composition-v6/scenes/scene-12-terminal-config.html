@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=1920,height=1080">
+<title>scene-12-terminal-config</title>
+<style>
+:root{--bg:#090D10;--surface:#10161B;--pass:#85E639;--tech:#5EEAD4;--warn:#F5A623;--fail:#F87171;--text:#F4F6F8;--muted:#8B98A5;--grid:#182128;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;}
+.scene{position:relative;width:1920px;height:1080px;background:var(--bg);overflow:hidden;}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px;opacity:.22;}
+.tag{font:700 15px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+.panel{background:rgba(16,22,27,.78);border:1px solid #22303A;border-radius:18px;}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+.kw{color:#F5A623;} .str{color:#A7F3A0;} .cm{color:#6B7F8D;} .key{color:#5EEAD4;} .val{color:#F4F6F8;} .ok{color:#85E639;} .dim{color:#7B8A96;}
+</style>
+</head>
+<body>
+<div class="scene">
+  <div class="grid-bg"></div>
+  <div style="position:absolute;top:48px;left:84px;display:flex;align-items:center;gap:18px;">
+    <div style="width:10px;height:40px;background:var(--pass);border-radius:4px;"></div>
+    <div>
+      <div class="tag">04 · PASO A PASO OFICIAL</div>
+      <div style="font:800 44px/1.1 Inter,system-ui,sans-serif;margin-top:6px;">wg-quick: de cero a túnel vivo</div>
+    </div>
+  </div>
+  <div style="position:absolute;top:58px;right:84px;font:600 16px Inter,system-ui,sans-serif;color:var(--muted);">Referencia: wg(8) / wg-quick(8)</div>
+
+  <!-- Terminal window -->
+  <div class="panel" style="position:absolute;left:84px;top:150px;width:1180px;height:860px;overflow:hidden;">
+    <div style="height:48px;background:#141B21;border-bottom:1px solid #22303A;display:flex;align-items:center;padding:0 18px;gap:10px;">
+      <div style="width:12px;height:12px;border-radius:50%;background:#F87171;"></div>
+      <div style="width:12px;height:12px;border-radius:50%;background:#F5A623;"></div>
+      <div style="width:12px;height:12px;border-radius:50%;background:#85E639;"></div>
+      <div style="margin-left:16px;font:600 14px ui-monospace,Menlo,monospace;color:#8B98A5;">root@vps:~</div>
+    </div>
+    <div style="padding:28px 30px;font:500 20px/1.85 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;" id="term">
+      <!-- Step 1 -->
+      <div id="l1" style="opacity:0;"><span class="cm"># 1) Generar llaves (privada NUNCA sale del equipo)</span></div>
+      <div id="l2" style="opacity:0;"><span class="ok">$</span> <span class="val">wg genkey | tee privatekey | wg pubkey &gt; publickey</span></div>
+      <div id="l3" style="opacity:0;"><span class="ok">$</span> <span class="val">chmod 600 privatekey</span> <span class="cm">  # permisos estrictos</span></div>
+      <div id="l4" style="opacity:0;margin-bottom:10px;"><span class="dim">✔ privatekey (secreta)  ·  publickey (se comparte)</span></div>
+
+      <!-- Step 2 config -->
+      <div id="l5" style="opacity:0;"><span class="cm"># 2) /etc/wireguard/wg0.conf</span></div>
+      <div id="l6" style="opacity:0;"><span class="kw">[Interface]</span></div>
+      <div id="l7" style="opacity:0;"><span class="key">PrivateKey</span> = <span class="dim">&lt;contenido de privatekey&gt;</span></div>
+      <div id="l8" style="opacity:0;"><span class="key">Address</span> = <span class="str">10.200.100.8/24</span></div>
+      <div id="l9" style="opacity:0;"><span class="key">DNS</span> = <span class="str">10.200.100.1</span></div>
+      <div id="l10" style="opacity:0;"><span class="key">ListenPort</span> = <span class="str">51820</span> <span class="cm">  # UDP (opcional en cliente)</span></div>
+      <div id="l11" style="opacity:0;margin-top:10px;"><span class="kw">[Peer]</span></div>
+      <div id="l12" style="opacity:0;"><span class="key">PublicKey</span> = <span class="dim">&lt;publickey del servidor&gt;</span></div>
+      <div id="l13" style="opacity:0;"><span class="key">PresharedKey</span> = <span class="dim">&lt;opcional: wg genpsk&gt;</span></div>
+      <div id="l14" style="opacity:0;"><span class="key">AllowedIPs</span> = <span class="str">0.0.0.0/0, ::/0</span> <span class="cm">  # full tunnel</span></div>
+      <div id="l15" style="opacity:0;"><span class="key">Endpoint</span> = <span class="str">203.0.113.1:51820</span></div>
+      <div id="l16" style="opacity:0;margin-bottom:10px;"><span class="key">PersistentKeepalive</span> = <span class="str">25</span> <span class="cm">  # útil tras NAT (1-65535)</span></div>
+
+      <!-- Step 3 -->
+      <div id="l17" style="opacity:0;"><span class="cm"># 3) Levantar y verificar</span></div>
+      <div id="l18" style="opacity:0;"><span class="ok">$</span> <span class="val">sudo wg-quick up wg0</span></div>
+      <div id="l19" style="opacity:0;"><span class="dim">[#] ip link add wg0 type wireguard</span></div>
+      <div id="l20" style="opacity:0;"><span class="dim">[#] wg setconf wg0 /dev/fd/63</span></div>
+      <div id="l21" style="opacity:0;"><span class="dim">[#] ip address add 10.200.100.8/24 dev wg0</span></div>
+      <div id="l22" style="opacity:0;margin-bottom:8px;"><span class="dim">[#] ip link set mtu 1420 up dev wg0</span></div>
+      <div id="l23" style="opacity:0;"><span class="ok">$</span> <span class="val">sudo wg show</span></div>
+      <div id="l24" style="opacity:0;"><span class="key">interface</span>: <span class="val">wg0</span></div>
+      <div id="l25" style="opacity:0;"><span class="key">  latest handshake</span>: <span class="ok">12 seconds ago</span></div>
+      <div id="l26" style="opacity:0;"><span class="key">  transfer</span>: <span class="ok">24.5 MiB received, 3.2 MiB sent</span></div>
+    </div>
+  </div>
+
+  <!-- Right annotations -->
+  <div style="position:absolute;left:1296px;top:150px;width:540px;display:flex;flex-direction:column;gap:20px;">
+    <div class="panel" id="a1" style="padding:22px;opacity:0;">
+      <div class="tag" style="color:var(--fail);">REGLA DE ORO</div>
+      <div style="font:800 24px/1.3 Inter,system-ui,sans-serif;margin-top:10px;">La llave privada nunca sale del equipo.</div>
+      <div style="font:500 15px Inter,system-ui,sans-serif;color:var(--muted);margin-top:8px;">Ni correo, ni chat, ni "prueba rápida".</div>
+    </div>
+    <div class="panel" id="a2" style="padding:22px;opacity:0;">
+      <div class="tag" style="color:var(--warn);">CHECKLIST SERVIDOR</div>
+      <div style="margin-top:12px;display:flex;flex-direction:column;gap:10px;font:600 17px Inter,system-ui,sans-serif;">
+        <div><span style="color:var(--pass);">✓</span> <span class="mono" style="color:#A7C99A;">chmod 600</span> <span style="color:var(--muted);font-weight:500;">al config</span></div>
+        <div><span style="color:var(--pass);">✓</span> Firewall: solo <span class="mono" style="color:#A7C99A;">UDP 51820</span></div>
+        <div><span style="color:var(--pass);">✓</span> <span class="mono" style="color:#A7C99A;">wg show</span> → handshake reciente</div>
+      </div>
+    </div>
+    <div class="panel" id="a3" style="padding:22px;opacity:0;">
+      <div class="tag" style="color:var(--tech);">SI FALLA</div>
+      <div style="font:500 16px/1.6 Inter,system-ui,sans-serif;color:var(--muted);margin-top:10px;">Sin <span class="mono" style="color:var(--fail);">latest handshake</span> → casi siempre: llave mal pegada, puerto cerrado o CGNAT.</div>
+    </div>
+    <div class="panel" id="a4" style="padding:22px;opacity:0;">
+      <div class="tag" style="color:var(--pass);">EXTRAS ÚTILES</div>
+      <div style="font:500 15px/1.7 Inter,system-ui,sans-serif;color:var(--muted);margin-top:10px;">
+        <span class="mono" style="color:#CFE8CF;">wg-quick save</span> / <span class="mono" style="color:#CFE8CF;">strip</span><br>
+        <span class="mono" style="color:#CFE8CF;">PreUp/PreDown</span> · <span class="mono" style="color:#CFE8CF;">SaveConfig</span> · <span class="mono" style="color:#CFE8CF;">Table/FwMark</span>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+const DURATION = 16;
+window.__SCENE_DURATION__ = DURATION;
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function lerp(a,b,p){return a+(b-a)*p;}
+function easeOut(x){return 1-Math.pow(1-x,3);}
+function inv(a,b,v){return clamp((v-a)/(b-a||1),0,1);}
+function render(t){
+  t=clamp(t,0,DURATION);
+  // progressive reveal of lines
+  const lines = 26;
+  const start = 0.3, step = 0.42;
+  for(let i=1;i<=lines;i++){
+    const p = easeOut(inv(start + (i-1)*step, start + (i-1)*step + 0.35, t));
+    const el=document.getElementById('l'+i);
+    if(el){ el.style.opacity=p; el.style.transform=`translateY(${lerp(6,0,p)}px)`; }
+  }
+  // annotations
+  const a1=easeOut(inv(1.5,2.2,t));
+  const a2=easeOut(inv(7.0,7.8,t));
+  const a3=easeOut(inv(12.5,13.3,t));
+  const a4=easeOut(inv(9.5,10.3,t));
+  [['a1',a1],['a2',a2],['a3',a3],['a4',a4]].forEach(([id,p])=>{
+    const el=document.getElementById(id); el.style.opacity=p; el.style.transform=`translateY(${lerp(10,0,p)}px)`;
+  });
+}
+window.__hfSetTime = function(nt){ render(nt); };
+window.addEventListener('message',(e)=>{ if(e.data&&(e.data.type==='hf-seek'||e.data.type==='setTime')) window.__hfSetTime(e.data.t); });
+function getTFromUrl(){ try{const u=new URL(location.href); const v=parseFloat(u.searchParams.get('t')); if(!isNaN(v)) return v;}catch(e){} return 0; }
+window.__hfSetTime(getTFromUrl());
+</script>
+</body>
+</html>

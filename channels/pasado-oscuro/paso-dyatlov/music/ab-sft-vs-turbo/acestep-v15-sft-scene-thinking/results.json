@@ -1,0 +1,21 @@
+{
+  "model": "acestep-v15-sft",
+  "lm": "acestep-5Hz-lm-0.6B (pt)",
+  "thinking": true,
+  "init_s": 26.78,
+  "elapsed_s": 81.02,
+  "peak_allocated_mb": 4964.9,
+  "peak_reserved_mb": 4986.0,
+  "success": true,
+  "path": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/paso-dyatlov/music/ab-sft-vs-turbo/acestep-v15-sft-scene-thinking/western-duel-clock-thinking.wav",
+  "status_message": "✅ LM chunk 1: phase1_time: 4.13s, phase2_time: 3.64s, total_time: 7.77s\nGeneration completed successfully!",
+  "lm_metadata": {
+    "bpm": 78,
+    "caption": "A delicate and melancholic instrumental piece opens with a music box-like arpeggiated synth melody, creating an innocent yet slightly eerie atmosphere. The arrangement gradually builds before transitioning into a more cinematic section led by a poignant piano theme over lush string pads. A brief pause gives way to a gentle new wave-inspired passage featuring clean electric guitars playing chordal harmonies alongside a simple bassline and light drum machine percussion. The track then returns to its original nostalgic theme, reprising the music box melody for a wistful conclusion that fades out gracefully.",
+    "duration": 30,
+    "keyscale": "B♭ minor",
+    "language": "unknown",
+    "timesignature": "4"
+  },
+  "error": null
+}

@@ -1,0 +1,51 @@
+# Deterministic Visual Layout Contract — Desde el Inmaterium
+# Enforced by: python3 tools/layout_lint.py desde-el-inmaterium <episode_dir>
+channel: desde-el-inmaterium
+brand_version: "v1 (grimdark-archivo-imperial)"
+default_style: dark-fantasy-animated
+visual_register: channels/desde-el-inmaterium/visual-register.md
+templates_dir: channels/desde-el-inmaterium/templates/components
+
+host_assets:
+  - channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg
+  - channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v2.jpg
+host_traits: "aged weathered inquisitor-chronicler, crimson hooded robe with wide gold-embroidered trim and rigid red shoulder pauldrons bearing gold skull-and-cog badges, brass ocular monocle on a fine chain over the right eye, heavy iron neck chain, beaded rosary with gold cross-and-skull pendant, red wax purity seals with parchment ribbons pinned to the chest, dark leather gloves, trimmed gray beard, austere grimdark Imperium aesthetic"
+
+fonts:
+  - channels/desde-el-inmaterium/branding/fonts/cinzel-700-normal-latin.woff2
+  - channels/desde-el-inmaterium/branding/fonts/imfellenglish-400-normal-latin.woff2
+  - channels/desde-el-inmaterium/branding/fonts/imfellenglish-400-italic-latin.woff2
+
+palette:
+  void: "#0A0A0A"
+  obsidian: "#141210"
+  iron: "#1E1B18"
+  bone: "#F2E8D5"
+  parchment: "#E6D8B5"
+  auric_gold: "#D4AF37"
+  brass: "#8A6A2F"
+  wax_seal: "#7A1F1C"
+  verdigris: "#5D7F73"
+
+rules:
+  forbid_ass_marquees: true
+  forbid_top_right_bug: true
+  require_brand_v3_overlays: true
+  require_polaroid_min_width_px: 0
+  require_thumbnail_1280x720: true
+  thumbnail_max_mb: 2.0
+  min_plates_long: 25
+  max_seconds_per_plate: 65.0
+  require_host_in_episode: true
+  require_faction: true
+  short_max_duration_s: 90.0
+  shorts_expected: 3
+
+disclosure_suffix: "No es material oficial de Games Workshop."
+
+short_endcard:
+  bg: "#1E1B18"
+  fg: "#F2E8D5"
+  accent: "#D4AF37"
+  sub: "#E6D8B5"
+  headline: "CRÓNICA COMPLETA EN YOUTUBE"

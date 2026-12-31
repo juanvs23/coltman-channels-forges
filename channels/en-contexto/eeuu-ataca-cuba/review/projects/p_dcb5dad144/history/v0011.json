@@ -1,0 +1,795 @@
+{
+  "name": "en-contexto-eeuu-ataca-cuba-12m",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "revision": 50,
+  "markers": [],
+  "tracks": [
+    {
+      "id": "V1",
+      "kind": "video"
+    },
+    {
+      "id": "V2",
+      "kind": "video"
+    },
+    {
+      "id": "A1",
+      "kind": "audio",
+      "gain": 0
+    },
+    {
+      "id": "A2",
+      "kind": "audio",
+      "gain": -2
+    },
+    {
+      "id": "A3",
+      "kind": "audio",
+      "gain": -5
+    }
+  ],
+  "media": [
+    {
+      "id": "m_voice",
+      "name": "narration-cuba-12m-proxy.mp3",
+      "kind": "audio",
+      "src": "/media/narration-cuba-12m-proxy.mp3",
+      "duration": 776.055
+    },
+    {
+      "id": "m_music_b",
+      "name": "music-bed-cuba-12m-b-proxy.mp3",
+      "kind": "audio",
+      "src": "/media/music-bed-cuba-12m-b-proxy.mp3",
+      "duration": 776.055
+    },
+    {
+      "id": "m_s01_hook",
+      "name": "s01_hook.jpg",
+      "kind": "image",
+      "src": "/media/s01_hook.jpg",
+      "duration": 29.361,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_sfx_impact-bass-1",
+      "name": "impact-bass-1.mp3",
+      "kind": "audio",
+      "src": "/media/impact-bass-1.mp3",
+      "duration": 2.116
+    },
+    {
+      "id": "m_sfx_whoosh-short",
+      "name": "whoosh-short.mp3",
+      "kind": "audio",
+      "src": "/media/whoosh-short.mp3",
+      "duration": 0.575
+    },
+    {
+      "id": "m_s02_what_happened",
+      "name": "s02_what_happened.jpg",
+      "kind": "image",
+      "src": "/media/s02_what_happened.jpg",
+      "duration": 59.067,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_sfx_pop",
+      "name": "pop.mp3",
+      "kind": "audio",
+      "src": "/media/pop.mp3",
+      "duration": 0.72
+    },
+    {
+      "id": "m_s03_us_view",
+      "name": "s03_us_view.jpg",
+      "kind": "image",
+      "src": "/media/s03_us_view.jpg",
+      "duration": 50.085,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s03_cuba_view",
+      "name": "s03_cuba_view.jpg",
+      "kind": "image",
+      "src": "/media/s03_cuba_view.jpg",
+      "duration": 35.873,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s03_world",
+      "name": "s03_world.jpg",
+      "kind": "image",
+      "src": "/media/s03_world.jpg",
+      "duration": 15.576,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s03b_war_powers",
+      "name": "s03b_war_powers.jpg",
+      "kind": "image",
+      "src": "/media/s03b_war_powers.jpg",
+      "duration": 81.128,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s04_history",
+      "name": "s04_history.jpg",
+      "kind": "image",
+      "src": "/media/s04_history.jpg",
+      "duration": 91.683,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_sfx_whoosh-cinematic",
+      "name": "whoosh-cinematic.mp3",
+      "kind": "audio",
+      "src": "/media/whoosh-cinematic.mp3",
+      "duration": 5.544
+    },
+    {
+      "id": "m_sfx_click-soft",
+      "name": "click-soft.mp3",
+      "kind": "audio",
+      "src": "/media/click-soft.mp3",
+      "duration": 0.366
+    },
+    {
+      "id": "m_s04b_energy_crisis",
+      "name": "s04b_energy_crisis.jpg",
+      "kind": "image",
+      "src": "/media/s04b_energy_crisis.jpg",
+      "duration": 97.548,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_sfx_error",
+      "name": "error.mp3",
+      "kind": "audio",
+      "src": "/media/error.mp3",
+      "duration": 1.62
+    },
+    {
+      "id": "m_s04d_venezuela_link",
+      "name": "s04d_venezuela_link.jpg",
+      "kind": "image",
+      "src": "/media/s04d_venezuela_link.jpg",
+      "duration": 89.184,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s04e_rhetoric_compare",
+      "name": "s04e_rhetoric_compare.jpg",
+      "kind": "image",
+      "src": "/media/s04e_rhetoric_compare.jpg",
+      "duration": 61.828,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s04f_osint_buildup",
+      "name": "s04f_osint_buildup.jpg",
+      "kind": "image",
+      "src": "/media/s04f_osint_buildup.jpg",
+      "duration": 74.768,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_sfx_notification",
+      "name": "notification.mp3",
+      "kind": "audio",
+      "src": "/media/notification.mp3",
+      "duration": 2.455
+    },
+    {
+      "id": "m_s04c_asymmetry",
+      "name": "s04c_asymmetry.jpg",
+      "kind": "image",
+      "src": "/media/s04c_asymmetry.jpg",
+      "duration": 52.953,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s05_outlook",
+      "name": "s05_outlook.jpg",
+      "kind": "image",
+      "src": "/media/s05_outlook.jpg",
+      "duration": 37.001,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_sfx_chime",
+      "name": "chime.mp3",
+      "kind": "audio",
+      "src": "/media/chime.mp3",
+      "duration": 2.5
+    }
+  ],
+  "clips": [
+    {
+      "id": "c_voice",
+      "mediaId": "m_voice",
+      "kind": "audio",
+      "track": "A1",
+      "start": 0,
+      "in": 0,
+      "duration": 776.055,
+      "name": "narration-12m"
+    },
+    {
+      "id": "c_music_b",
+      "mediaId": "m_music_b",
+      "kind": "audio",
+      "track": "A2",
+      "start": 0,
+      "in": 0,
+      "duration": 776.055,
+      "name": "music-epica-crisis-B"
+    },
+    {
+      "id": "c_s01_hook",
+      "mediaId": "m_s01_hook",
+      "kind": "image",
+      "track": "V1",
+      "start": 0,
+      "in": 0,
+      "duration": 29.361,
+      "name": "s01_hook"
+    },
+    {
+      "id": "c_lbl_s01_hook",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 0,
+      "in": 0,
+      "duration": 4,
+      "name": "s01_hook",
+      "props": {
+        "text": "01 · EE. UU. bombardea La Habana",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_001",
+      "mediaId": "m_sfx_impact-bass-1",
+      "kind": "audio",
+      "track": "A3",
+      "start": 0,
+      "in": 0,
+      "duration": 2.116,
+      "name": "impact-bass-1"
+    },
+    {
+      "id": "c_sfx_002",
+      "mediaId": "m_sfx_whoosh-short",
+      "kind": "audio",
+      "track": "A3",
+      "start": 0.45,
+      "in": 0,
+      "duration": 0.575,
+      "name": "whoosh-short"
+    },
+    {
+      "id": "c_s02_what_happened",
+      "mediaId": "m_s02_what_happened",
+      "kind": "image",
+      "track": "V1",
+      "start": 29.361,
+      "in": 0,
+      "duration": 59.067,
+      "name": "s02_what_happened"
+    },
+    {
+      "id": "c_lbl_s02_what_happened",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 29.361,
+      "in": 0,
+      "duration": 4,
+      "name": "s02_what_happened",
+      "props": {
+        "text": "02 · 32 municiones · 4 almacenes · G01/G02",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_003",
+      "mediaId": "m_sfx_whoosh-short",
+      "kind": "audio",
+      "track": "A3",
+      "start": 29.361,
+      "in": 0,
+      "duration": 0.575,
+      "name": "whoosh-short"
+    },
+    {
+      "id": "c_sfx_004",
+      "mediaId": "m_sfx_pop",
+      "kind": "audio",
+      "track": "A3",
+      "start": 29.811,
+      "in": 0,
+      "duration": 0.72,
+      "name": "pop"
+    },
+    {
+      "id": "c_s03_us_view",
+      "mediaId": "m_s03_us_view",
+      "kind": "image",
+      "track": "V1",
+      "start": 88.428,
+      "in": 0,
+      "duration": 50.085,
+      "name": "s03_us_view"
+    },
+    {
+      "id": "c_lbl_s03_us_view",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 88.428,
+      "in": 0,
+      "duration": 4,
+      "name": "s03_us_view",
+      "props": {
+        "text": "03 · Visión de Washington",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_005",
+      "mediaId": "m_sfx_whoosh-short",
+      "kind": "audio",
+      "track": "A3",
+      "start": 88.428,
+      "in": 0,
+      "duration": 0.575,
+      "name": "whoosh-short"
+    },
+    {
+      "id": "c_s03_cuba_view",
+      "mediaId": "m_s03_cuba_view",
+      "kind": "image",
+      "track": "V1",
+      "start": 138.513,
+      "in": 0,
+      "duration": 35.873,
+      "name": "s03_cuba_view"
+    },
+    {
+      "id": "c_lbl_s03_cuba_view",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 138.513,
+      "in": 0,
+      "duration": 4,
+      "name": "s03_cuba_view",
+      "props": {
+        "text": "03 · Visión de La Habana",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_006",
+      "mediaId": "m_sfx_whoosh-short",
+      "kind": "audio",
+      "track": "A3",
+      "start": 138.513,
+      "in": 0,
+      "duration": 0.575,
+      "name": "whoosh-short"
+    },
+    {
+      "id": "c_s03_world",
+      "mediaId": "m_s03_world",
+      "kind": "image",
+      "track": "V1",
+      "start": 174.386,
+      "in": 0,
+      "duration": 15.576,
+      "name": "s03_world"
+    },
+    {
+      "id": "c_lbl_s03_world",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 174.386,
+      "in": 0,
+      "duration": 4,
+      "name": "s03_world",
+      "props": {
+        "text": "03 · Reacción mundial: 3 bloques",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_007",
+      "mediaId": "m_sfx_pop",
+      "kind": "audio",
+      "track": "A3",
+      "start": 174.386,
+      "in": 0,
+      "duration": 0.72,
+      "name": "pop"
+    },
+    {
+      "id": "c_s03b_war_powers",
+      "mediaId": "m_s03b_war_powers",
+      "kind": "image",
+      "track": "V1",
+      "start": 189.962,
+      "in": 0,
+      "duration": 81.128,
+      "name": "s03b_war_powers"
+    },
+    {
+      "id": "c_lbl_s03b_war_powers",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 189.962,
+      "in": 0,
+      "duration": 4,
+      "name": "s03b_war_powers",
+      "props": {
+        "text": "03 · Choque en el Capitolio (War Powers 1973)",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_008",
+      "mediaId": "m_sfx_whoosh-short",
+      "kind": "audio",
+      "track": "A3",
+      "start": 189.962,
+      "in": 0,
+      "duration": 0.575,
+      "name": "whoosh-short"
+    },
+    {
+      "id": "c_sfx_009",
+      "mediaId": "m_sfx_impact-bass-1",
+      "kind": "audio",
+      "track": "A3",
+      "start": 190.412,
+      "in": 0,
+      "duration": 2.116,
+      "name": "impact-bass-1"
+    },
+    {
+      "id": "c_s04_history",
+      "mediaId": "m_s04_history",
+      "kind": "image",
+      "track": "V1",
+      "start": 271.09,
+      "in": 0,
+      "duration": 91.683,
+      "name": "s04_history"
+    },
+    {
+      "id": "c_lbl_s04_history",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 271.09,
+      "in": 0,
+      "duration": 4,
+      "name": "s04_history",
+      "props": {
+        "text": "04 · Reseña histórica 1898 → 2026",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_010",
+      "mediaId": "m_sfx_whoosh-cinematic",
+      "kind": "audio",
+      "track": "A3",
+      "start": 271.09,
+      "in": 0,
+      "duration": 5.544,
+      "name": "whoosh-cinematic"
+    },
+    {
+      "id": "c_sfx_011",
+      "mediaId": "m_sfx_click-soft",
+      "kind": "audio",
+      "track": "A3",
+      "start": 271.54,
+      "in": 0,
+      "duration": 0.366,
+      "name": "click-soft"
+    },
+    {
+      "id": "c_s04b_energy_crisis",
+      "mediaId": "m_s04b_energy_crisis",
+      "kind": "image",
+      "track": "V1",
+      "start": 362.773,
+      "in": 0,
+      "duration": 97.548,
+      "name": "s04b_energy_crisis"
+    },
+    {
+      "id": "c_lbl_s04b_energy_crisis",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 362.773,
+      "in": 0,
+      "duration": 4,
+      "name": "s04b_energy_crisis",
+      "props": {
+        "text": "04 · El golpe silencioso: crisis energética",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_012",
+      "mediaId": "m_sfx_whoosh-short",
+      "kind": "audio",
+      "track": "A3",
+      "start": 362.773,
+      "in": 0,
+      "duration": 0.575,
+      "name": "whoosh-short"
+    },
+    {
+      "id": "c_sfx_013",
+      "mediaId": "m_sfx_error",
+      "kind": "audio",
+      "track": "A3",
+      "start": 363.223,
+      "in": 0,
+      "duration": 1.62,
+      "name": "error"
+    },
+    {
+      "id": "c_s04d_venezuela_link",
+      "mediaId": "m_s04d_venezuela_link",
+      "kind": "image",
+      "track": "V1",
+      "start": 460.321,
+      "in": 0,
+      "duration": 89.184,
+      "name": "s04d_venezuela_link"
+    },
+    {
+      "id": "c_lbl_s04d_venezuela_link",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 460.321,
+      "in": 0,
+      "duration": 4,
+      "name": "s04d_venezuela_link",
+      "props": {
+        "text": "04 · Venezuela (3 ene) → La Habana (28 dic)",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_014",
+      "mediaId": "m_sfx_whoosh-short",
+      "kind": "audio",
+      "track": "A3",
+      "start": 460.321,
+      "in": 0,
+      "duration": 0.575,
+      "name": "whoosh-short"
+    },
+    {
+      "id": "c_sfx_015",
+      "mediaId": "m_sfx_pop",
+      "kind": "audio",
+      "track": "A3",
+      "start": 460.771,
+      "in": 0,
+      "duration": 0.72,
+      "name": "pop"
+    },
+    {
+      "id": "c_s04e_rhetoric_compare",
+      "mediaId": "m_s04e_rhetoric_compare",
+      "kind": "image",
+      "track": "V1",
+      "start": 549.505,
+      "in": 0,
+      "duration": 61.828,
+      "name": "s04e_rhetoric_compare"
+    },
+    {
+      "id": "c_lbl_s04e_rhetoric_compare",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 549.505,
+      "in": 0,
+      "duration": 4,
+      "name": "s04e_rhetoric_compare",
+      "props": {
+        "text": "04 · Maduro vs Díaz-Canel (comparativa)",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_016",
+      "mediaId": "m_sfx_whoosh-short",
+      "kind": "audio",
+      "track": "A3",
+      "start": 549.505,
+      "in": 0,
+      "duration": 0.575,
+      "name": "whoosh-short"
+    },
+    {
+      "id": "c_s04f_osint_buildup",
+      "mediaId": "m_s04f_osint_buildup",
+      "kind": "image",
+      "track": "V1",
+      "start": 611.333,
+      "in": 0,
+      "duration": 74.768,
+      "name": "s04f_osint_buildup"
+    },
+    {
+      "id": "c_lbl_s04f_osint_buildup",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 611.333,
+      "in": 0,
+      "duration": 4,
+      "name": "s04f_osint_buildup",
+      "props": {
+        "text": "04 · Señales OSINT: fuerza mínima quirúrgica",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_017",
+      "mediaId": "m_sfx_whoosh-short",
+      "kind": "audio",
+      "track": "A3",
+      "start": 611.333,
+      "in": 0,
+      "duration": 0.575,
+      "name": "whoosh-short"
+    },
+    {
+      "id": "c_sfx_018",
+      "mediaId": "m_sfx_notification",
+      "kind": "audio",
+      "track": "A3",
+      "start": 611.783,
+      "in": 0,
+      "duration": 2.455,
+      "name": "notification"
+    },
+    {
+      "id": "c_s04c_asymmetry",
+      "mediaId": "m_s04c_asymmetry",
+      "kind": "image",
+      "track": "V1",
+      "start": 686.101,
+      "in": 0,
+      "duration": 52.953,
+      "name": "s04c_asymmetry"
+    },
+    {
+      "id": "c_lbl_s04c_asymmetry",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 686.101,
+      "in": 0,
+      "duration": 4,
+      "name": "s04c_asymmetry",
+      "props": {
+        "text": "04 · Cálculo de asimetría",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_019",
+      "mediaId": "m_sfx_pop",
+      "kind": "audio",
+      "track": "A3",
+      "start": 686.101,
+      "in": 0,
+      "duration": 0.72,
+      "name": "pop"
+    },
+    {
+      "id": "c_s05_outlook",
+      "mediaId": "m_s05_outlook",
+      "kind": "image",
+      "track": "V1",
+      "start": 739.054,
+      "in": 0,
+      "duration": 37.001,
+      "name": "s05_outlook"
+    },
+    {
+      "id": "c_lbl_s05_outlook",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 739.054,
+      "in": 0,
+      "duration": 4,
+      "name": "s05_outlook",
+      "props": {
+        "text": "05 · Qué vigilar",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_sfx_020",
+      "mediaId": "m_sfx_chime",
+      "kind": "audio",
+      "track": "A3",
+      "start": 739.054,
+      "in": 0,
+      "duration": 2.5,
+      "name": "chime"
+    }
+  ]
+}

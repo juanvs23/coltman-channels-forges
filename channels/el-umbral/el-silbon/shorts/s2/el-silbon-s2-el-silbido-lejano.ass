@@ -1,0 +1,33 @@
+[Script Info]
+Title: El Silbon Short
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Brand,DejaVu Sans,34,&H0062B5E5,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,4,0,1,3,1,8,80,80,140,1
+Style: Hook,DejaVu Sans,68,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,1,0,0,0,100,100,2,0,1,6,2,5,80,80,0,1
+Style: SubHook,DejaVu Sans,44,&H0045C8FF,&H000000FF,&H00000000,&H90000000,1,0,0,0,100,100,3,0,1,4,2,5,80,80,0,1
+Style: Cap,DejaVu Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&H99000000,1,0,0,0,100,100,0,0,1,5,2,2,90,90,340,1
+Style: CTA,DejaVu Sans,44,&H00FFFFFF,&H000000FF,&H00101010,&HC0000000,1,0,0,0,100,100,1,0,3,14,0,2,80,80,220,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:01:26.00,Brand,,0,0,0,,EL UMBRAL
+Dialogue: 3,0:00:00.00,0:00:03.00,Hook,,0,0,0,,{\fad(120,300)\pos(540,760)}SI SUENA LEJOS...
+Dialogue: 3,0:00:00.20,0:00:03.00,SubHook,,0,0,0,,{\fad(180,300)\pos(540,845)}ESTÁ ENCIMA DE TI
+Dialogue: 1,0:00:00.06,0:00:01.36,Cap,,0,0,0,,no pasó nada.
+Dialogue: 1,0:00:03.05,0:00:04.85,Cap,,0,0,0,,Esa parte fue peor.
+Dialogue: 1,0:00:06.93,0:00:20.64,Cap,,0,0,0,,Darío guardó los papeles de venta\Ndentro de la carpeta plástica.\NRecogió el boleto de autobús de
+Dialogue: 1,0:00:22.15,0:00:27.01,Cap,,0,0,0,,Se puso a calcular en voz baja\Ncuánto le quedaba libre después
+Dialogue: 1,0:00:27.95,0:00:32.93,Cap,,0,0,0,,de pagarle la quincena a Efraín y\Nel flete de las vacas.
+Dialogue: 1,0:00:34.25,0:00:39.00,Cap,,0,0,0,,Estaba sumando el último número\Ncuando volvió a sonar.
+Dialogue: 1,0:00:40.68,0:00:41.91,Cap,,0,0,0,,El silbido.
+Dialogue: 1,0:00:44.19,0:00:47.77,Cap,,0,0,0,,Pero esta vez no sonó junto al\Ntanque.
+Dialogue: 1,0:00:49.28,0:01:01.63,Cap,,0,0,0,,Llegó muy bajito. Apagado. Como si\Nalguien estuviera parado al final\Nde la cerca, del otro lado del
+Dialogue: 1,0:01:03.52,0:01:07.30,Cap,,0,0,0,,Do… re… mi… fa…
+Dialogue: 1,0:01:10.01,0:01:18.76,Cap,,0,0,0,,Darío dejó el bolígrafo sobre el\Npapel, se recostó en la silla de\Nmadera, y soltó una risa floja de
+Dialogue: 1,0:01:20.27,0:01:25.13,Cap,,0,0,0,,—Bueno —dijo—. Ya se aburrió y se\Nfue por el caño.
+Dialogue: 4,0:01:20.80,0:01:26.00,CTA,,0,0,0,,{\fad(250,150)}Descubre qué pasó en el video relacionado  ▼

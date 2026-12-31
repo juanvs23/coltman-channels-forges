@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=1920,height=1080">
+<title>scene-11-cost-and-cgnat</title>
+<style>
+:root{--bg:#090D10;--surface:#10161B;--pass:#85E639;--tech:#5EEAD4;--warn:#F5A623;--fail:#F87171;--text:#F4F6F8;--muted:#8B98A5;--grid:#182128;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;}
+.scene{position:relative;width:1920px;height:1080px;background:var(--bg);overflow:hidden;}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px;opacity:.25;}
+.tag{font:700 15px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+.panel{background:rgba(16,22,27,.72);border:1px solid #22303A;border-radius:18px;}
+</style>
+</head>
+<body>
+<div class="scene">
+  <div class="grid-bg"></div>
+  <div style="position:absolute;top:48px;left:84px;display:flex;align-items:center;gap:18px;">
+    <div style="width:10px;height:40px;background:var(--warn);border-radius:4px;"></div>
+    <div>
+      <div class="tag">03 · COSTO REAL</div>
+      <div style="font:800 44px/1.1 Inter,system-ui,sans-serif;margin-top:6px;">El software es gratis. <span style="color:var(--muted);">El endpoint no.</span></div>
+    </div>
+  </div>
+  <!-- $0 stamp -->
+  <div id="stamp0" style="position:absolute;top:40px;right:110px;transform:rotate(-8deg) scale(0.7);opacity:0;">
+    <div style="border:7px solid #85E639;color:#85E639;padding:10px 28px;border-radius:12px;background:rgba(16,26,16,.6);box-shadow:0 0 40px rgba(133,230,57,.15);">
+      <div style="font:900 72px/1 Inter,system-ui,sans-serif;">$0</div>
+      <div style="font:800 16px ui-monospace,Menlo,monospace;letter-spacing:.12em;margin-top:4px;text-align:center;">LICENCIA</div>
+    </div>
+  </div>
+
+  <!-- 3 cost columns -->
+  <div style="position:absolute;left:84px;top:160px;width:1180px;height:520px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+    <div class="panel" id="cost1" style="padding:26px;opacity:0;transform:translateY(16px);">
+      <div class="tag" style="color:var(--tech);">OPCIÓN A · VPS PROPIO</div>
+      <div style="font:800 28px Inter,system-ui,sans-serif;margin-top:12px;">Tú lo montas</div>
+      <div style="margin-top:22px;font:900 52px/1 Inter,system-ui,sans-serif;color:var(--tech);">$4-6<span style="font-size:24px;color:var(--muted);">/mes</span></div>
+      <div style="font:500 16px Inter,system-ui,sans-serif;color:#A7C9C5;margin-top:6px;">DigitalOcean (básico)</div>
+      <div style="margin-top:18px;font:900 40px/1 Inter,system-ui,sans-serif;color:#9FDAD2;">€5.49<span style="font-size:20px;color:var(--muted);">/mes</span></div>
+      <div style="font:500 15px Inter,system-ui,sans-serif;color:#A7C9C5;margin-top:6px;">Hetzner Cloud (desde, sin impuestos)</div>
+      <div style="margin-top:22px;padding-top:16px;border-top:1px solid #22303A;font:500 15px/1.5 Inter,system-ui,sans-serif;color:var(--muted);">+ control total<br>+ mantenimiento y parches eres tú</div>
+    </div>
+    <div class="panel" id="cost2" style="padding:26px;opacity:0;transform:translateY(16px);">
+      <div class="tag" style="color:var(--pass);">OPCIÓN B · VPN COMERCIAL</div>
+      <div style="font:800 28px Inter,system-ui,sans-serif;margin-top:12px;">Mullvad (referencia)</div>
+      <div style="margin-top:22px;font:900 56px/1 Inter,system-ui,sans-serif;color:var(--pass);">€5<span style="font-size:24px;color:var(--muted);">/mes</span></div>
+      <div style="font:500 16px Inter,system-ui,sans-serif;color:#A7C99A;margin-top:6px;">tarifa plana</div>
+      <div style="margin-top:26px;background:#101A10;border:1px solid #2A4A22;border-radius:12px;padding:14px 16px;">
+        <div style="font:700 14px ui-monospace,Menlo,monospace;color:var(--pass);">SIN CORREO / SIN NOMBRE</div>
+        <div style="font:500 14px Inter,system-ui,sans-serif;color:#B7C9AE;margin-top:6px;">Cuenta por número aleatorio.</div>
+      </div>
+      <div style="margin-top:22px;padding-top:16px;border-top:1px solid #22303A;font:500 15px/1.5 Inter,system-ui,sans-serif;color:var(--muted);">+ mantenimiento hecho<br>+ salidas en varios países</div>
+    </div>
+    <div class="panel" id="cost3" style="padding:26px;opacity:0;transform:translateY(16px);">
+      <div class="tag" style="color:var(--warn);">OPCIÓN C · EN CASA</div>
+      <div style="font:800 28px Inter,system-ui,sans-serif;margin-top:12px;">Raspberry Pi / mini PC</div>
+      <div style="margin-top:22px;font:900 52px/1 Inter,system-ui,sans-serif;color:var(--warn);">~€0<span style="font-size:24px;color:var(--muted);">/mes</span></div>
+      <div style="font:500 16px Inter,system-ui,sans-serif;color:#E8C98A;margin-top:6px;">sin cuota mensual extra</div>
+      <div style="margin-top:26px;display:flex;flex-direction:column;gap:10px;">
+        <div style="font:500 15px Inter,system-ui,sans-serif;color:var(--muted);">• equipo + electricidad</div>
+        <div style="font:500 15px Inter,system-ui,sans-serif;color:var(--muted);">• actualizaciones tú</div>
+        <div style="font:500 15px Inter,system-ui,sans-serif;color:var(--muted);">• control físico total</div>
+      </div>
+      <div style="margin-top:22px;padding-top:16px;border-top:1px solid #22303A;font:700 15px/1.5 Inter,system-ui,sans-serif;color:#FCD68A;">Pero... CGNAT puede romper el plan.</div>
+    </div>
+  </div>
+
+  <!-- CGNAT wall -->
+  <div class="panel" id="cgnat" style="position:absolute;left:1296px;top:160px;width:540px;height:520px;padding:26px;opacity:0;">
+    <div class="tag" style="color:var(--fail);">BLOQUEO REAL</div>
+    <div style="font:800 30px/1.2 Inter,system-ui,sans-serif;margin-top:10px;">CGNAT</div>
+    <div style="font:500 16px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin-top:8px;">Tu ISP te comparte IP. No puedes abrir puertos inbound.</div>
+    <svg viewBox="0 0 480 320" width="480" height="320" style="margin-top:12px;">
+      <!-- internet / peer -->
+      <g transform="translate(60,160)">
+        <ellipse rx="50" ry="36" fill="#121A20" stroke="#5A6A7A" stroke-width="2"/>
+        <text x="0" y="5" text-anchor="middle" fill="#8B98A5" font-size="13" font-weight="700" font-family="Inter,system-ui,sans-serif">INTERNET</text>
+      </g>
+      <!-- wall -->
+      <rect x="190" y="40" width="55" height="240" rx="6" fill="#2A1A1A" stroke="#F87171" stroke-width="2.5"/>
+      <text x="217" y="165" text-anchor="middle" fill="#F87171" font-size="16" font-weight="900" font-family="ui-monospace,Menlo,monospace" transform="rotate(-90 217 165)">CGNAT / ISP</text>
+      <!-- blocked arrow -->
+      <line x1="115" y1="160" x2="185" y2="160" stroke="#F87171" stroke-width="3"/>
+      <line x1="170" y1="145" x2="200" y2="175" stroke="#F87171" stroke-width="4"/>
+      <line x1="200" y1="145" x2="170" y2="175" stroke="#F87171" stroke-width="4"/>
+      <text x="150" y="130" text-anchor="middle" fill="#F87171" font-size="12" font-weight="700" font-family="ui-monospace,Menlo,monospace">UDP 51820</text>
+      <text x="150" y="200" text-anchor="middle" fill="#FCA5A5" font-size="11" font-family="Inter,system-ui,sans-serif">inbound bloqueado</text>
+      <!-- home server behind wall -->
+      <g transform="translate(360,160)">
+        <rect x="-70" y="-50" width="140" height="100" rx="14" fill="#121A20" stroke="#8B98A5" stroke-width="2"/>
+        <text x="0" y="-8" text-anchor="middle" fill="#F4F6F8" font-size="14" font-weight="700" font-family="Inter,system-ui,sans-serif">Tu servidor</text>
+        <text x="0" y="16" text-anchor="middle" fill="#8B98A5" font-size="12" font-family="Inter,system-ui,sans-serif">en casa</text>
+      </g>
+      <line x1="245" y1="160" x2="285" y2="160" stroke="#3A3A3A" stroke-width="2" stroke-dasharray="6 5"/>
+    </svg>
+  </div>
+
+  <!-- Bottom: maintenance / security notes -->
+  <div style="position:absolute;left:84px;top:710px;width:1752px;height:290px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:24px;">
+    <div class="panel" id="maint1" style="padding:22px 24px;opacity:0;">
+      <div class="tag" style="color:var(--warn);">COSTO INVISIBLE</div>
+      <div style="font:800 24px Inter,system-ui,sans-serif;margin-top:10px;">Mantenimiento manual</div>
+      <div style="display:flex;gap:18px;margin-top:14px;align-items:center;">
+        <svg width="64" height="64" viewBox="0 0 64 64"><path d="M38 10l6 6-4 4 8 8-4 4-8-8-14 14a4 4 0 0 1-6-6l14-14-8-8 4-4 8 8 4-4z" fill="#F5A623"/></svg>
+        <div style="font:500 16px/1.5 Inter,system-ui,sans-serif;color:var(--muted);">Sin GUI nativo. Archivos de texto. Alta/baja de peers con herramientas externas.</div>
+      </div>
+    </div>
+    <div class="panel" id="maint2" style="padding:22px 24px;opacity:0;">
+      <div class="tag" style="color:var(--tech);">SEGURIDAD</div>
+      <div style="font:800 24px Inter,system-ui,sans-serif;margin-top:10px;">Forward secrecy</div>
+      <div style="font:500 16px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin-top:12px;">Datos protegidos por rotación rápida. Pero la llave estática comprometida obliga a rotar y redistribuir.</div>
+    </div>
+    <div class="panel" id="maint3" style="padding:22px 24px;opacity:0;">
+      <div class="tag" style="color:var(--pass);">CAPA EXTRA</div>
+      <div style="font:800 24px Inter,system-ui,sans-serif;margin-top:10px;">PresharedKey (PSK)</div>
+      <div style="font:500 16px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin-top:12px;">No es post-cuántico por defecto. Añade <span style="font:700 14px ui-monospace,Menlo,monospace;color:var(--pass);">wg genpsk</span> por par de peers.</div>
+    </div>
+  </div>
+</div>
+<script>
+const DURATION = 12;
+window.__SCENE_DURATION__ = DURATION;
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function lerp(a,b,p){return a+(b-a)*p;}
+function easeOut(x){return 1-Math.pow(1-x,3);}
+function inv(a,b,v){return clamp((v-a)/(b-a||1),0,1);}
+function render(t){
+  t=clamp(t,0,DURATION);
+  const s=easeOut(inv(0.2,1.0,t));
+  const stamp=document.getElementById('stamp0');
+  stamp.style.opacity=s; stamp.style.transform=`rotate(-8deg) scale(${lerp(0.7,1,s)})`;
+  ['cost1','cost2','cost3'].forEach((id,i)=>{
+    const p=easeOut(inv(1.0+i*0.5,1.8+i*0.5,t));
+    const el=document.getElementById(id); el.style.opacity=p; el.style.transform=`translateY(${lerp(16,0,p)}px)`;
+  });
+  const cg=easeOut(inv(4.5,5.5,t));
+  const cgnat=document.getElementById('cgnat'); cgnat.style.opacity=cg; cgnat.style.transform=`translateY(${lerp(12,0,cg)}px)`;
+  ['maint1','maint2','maint3'].forEach((id,i)=>{
+    const p=easeOut(inv(7.0+i*0.5,7.8+i*0.5,t));
+    const el=document.getElementById(id); el.style.opacity=p; el.style.transform=`translateY(${lerp(10,0,p)}px)`;
+  });
+}
+window.__hfSetTime = function(nt){ render(nt); };
+window.addEventListener('message',(e)=>{ if(e.data&&(e.data.type==='hf-seek'||e.data.type==='setTime')) window.__hfSetTime(e.data.t); });
+function getTFromUrl(){ try{const u=new URL(location.href); const v=parseFloat(u.searchParams.get('t')); if(!isNaN(v)) return v;}catch(e){} return 0; }
+window.__hfSetTime(getTFromUrl());
+</script>
+</body>
+</html>

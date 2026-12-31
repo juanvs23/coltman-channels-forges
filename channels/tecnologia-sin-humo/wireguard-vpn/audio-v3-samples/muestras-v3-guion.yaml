@@ -1,0 +1,51 @@
+title: "WireGuard v3 — 3 Muestras de Audio"
+lines:
+  # Muestra 1: Gancho
+  - voice: tecnologia-sin-humo-narrador
+    text: "Una VPN no te vuelve invisible. Solo le cambia el dueño a tus datos."
+    emotion: {disgusted: 0.45}
+    pause_after_ms: 850
+  - voice: tecnologia-sin-humo-narrador
+    text: "Y aun así, medio internet paga suscripciones mensuales por algo que Linux ya trae gratis dentro del kernel."
+    emotion: {surprised: 0.40}
+    pause_after_ms: 750
+  - voice: tecnologia-sin-humo-narrador
+    text: "Se llama WireGuard. Veamos qué hace de verdad, sin marketing."
+    emotion: {calm: 0.25}
+    pause_after_ms: 1800
+
+  # Muestra 2: Técnica con sarcasmo seco
+  - voice: tecnologia-sin-humo-narrador
+    text: "Su código entero para Linux cabe en menos de cuatro mil líneas."
+    emotion: {surprised: 0.50}
+    pause_after_ms: 700
+  - voice: tecnologia-sin-humo-narrador
+    text: "Para ponerlo en perspectiva: OpenVPN e IPsec son catedrales de código heredado."
+    emotion: {calm: 0.30}
+    pause_after_ms: 650
+  - voice: tecnologia-sin-humo-narrador
+    text: "Si un fallo tonto se esconde ahí, buena suerte encontrándolo antes que el atacante."
+    emotion: {disgusted: 0.45}
+    pause_after_ms: 1000
+  - voice: tecnologia-sin-humo-narrador
+    text: "WireGuard hace lo contrario: si no traes la llave correcta, ni te contesta. Como un portero que ni abre la mirilla."
+    emotion: {happy: 0.45}
+    pause_after_ms: 1800
+
+  # Muestra 3: Trampa real (CGNAT + costo)
+  - voice: tecnologia-sin-humo-narrador
+    text: "La licencia cuesta cero dólares. Punto para ellos."
+    emotion: {calm: 0.25}
+    pause_after_ms: 650
+  - voice: tecnologia-sin-humo-narrador
+    text: "Pero aquí es donde a muchos se les cae el plan en casa: el CGNAT."
+    emotion: {afraid: 0.45}
+    pause_after_ms: 950
+  - voice: tecnologia-sin-humo-narrador
+    text: "Tu proveedor te mete detrás de una IP compartida y, de repente, no puedes abrir un solo puerto."
+    emotion: {disgusted: 0.50}
+    pause_after_ms: 750
+  - voice: tecnologia-sin-humo-narrador
+    text: "Y tu servidor gratis acaba necesitando un VPS de cinco euros al mes."
+    emotion: {calm: 0.25}
+    pause_after_ms: 1200

@@ -1,0 +1,140 @@
+{
+  "title": "short-3-marco-puerta",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "dato-mito-v3",
+      "text": "Cuando tiembla, párate bajo el marco de la puerta. Siempre fue lo más fuerte.",
+      "file": "line-0000.wav",
+      "duration_s": 5.026,
+      "pause_after_ms": 550,
+      "trimmed_ms": 918
+    },
+    {
+      "index": 1,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "A mucha gente le enseñaron esto de niño, y tiene una razón histórica.",
+      "file": "line-0001.wav",
+      "duration_s": 4.003,
+      "pause_after_ms": 550,
+      "trimmed_ms": 2023
+    },
+    {
+      "index": 2,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En casas antiguas de adobe o ladrillo sin refuerzo, el marco solía quedar de pie.",
+      "file": "line-0002.wav",
+      "duration_s": 4.76,
+      "pause_after_ms": 600,
+      "trimmed_ms": 662
+    },
+    {
+      "index": 3,
+      "voice": "dato-mito-v3",
+      "text": "Entonces, ¿por qué ahora dicen que no sirve?",
+      "file": "line-0003.wav",
+      "duration_s": 3.636,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1356
+    },
+    {
+      "index": 4,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Porque en edificios modernos de madera, acero u hormigón, el marco no es más fuerte.",
+      "file": "line-0004.wav",
+      "duration_s": 4.806,
+      "pause_after_ms": 550,
+      "trimmed_ms": 1057
+    },
+    {
+      "index": 5,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Tiene la misma resistencia que el resto de la habitación.",
+      "file": "line-0005.wav",
+      "duration_s": 2.891,
+      "pause_after_ms": 550,
+      "trimmed_ms": 1254
+    },
+    {
+      "index": 6,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Además, no te protege de objetos que caen de costado durante la sacudida.",
+      "file": "line-0006.wav",
+      "duration_s": 5.04,
+      "pause_after_ms": 550,
+      "trimmed_ms": 1508
+    },
+    {
+      "index": 7,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Además, te deja frente a una puerta que golpea fuerte al batir.",
+      "file": "line-0007.wav",
+      "duration_s": 4.6,
+      "pause_after_ms": 600,
+      "trimmed_ms": 984
+    },
+    {
+      "index": 8,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Por eso, el Servicio Geológico de Estados Unidos y Earthquake Country Alliance lo desaconsejan.",
+      "file": "line-0008.wav",
+      "duration_s": 6.369,
+      "pause_after_ms": 550,
+      "trimmed_ms": 899
+    },
+    {
+      "index": 9,
+      "voice": "dato-mito-v3",
+      "text": "Vale, en una casa moderna queda claro. ¿Y si vivo en adobe?",
+      "file": "line-0009.wav",
+      "duration_s": 5.322,
+      "pause_after_ms": 600,
+      "trimmed_ms": 309
+    },
+    {
+      "index": 10,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Allí el riesgo real es el colapso total, que exige refuerzo antes del sismo.",
+      "file": "line-0010.wav",
+      "duration_s": 6.103,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1675
+    },
+    {
+      "index": 11,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Cuando ya tiembla, ni el marco ni correr afuera te protegen mejor.",
+      "file": "line-0011.wav",
+      "duration_s": 3.989,
+      "pause_after_ms": 550,
+      "trimmed_ms": 713
+    },
+    {
+      "index": 12,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Si estás cerca de una mesa firme, ese escudo superior frena lo que cae dentro.",
+      "file": "line-0012.wav",
+      "duration_s": 5.1,
+      "pause_after_ms": 550,
+      "trimmed_ms": 1483
+    },
+    {
+      "index": 13,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La opción más sólida sigue siendo agacharte, cubrirte bajo una mesa firme y sujetarte.",
+      "file": "line-0013.wav",
+      "duration_s": 4.931,
+      "pause_after_ms": 650,
+      "trimmed_ms": 978
+    },
+    {
+      "index": 14,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Si te gustan los mitos desmontados con evidencia real, pásate por el canal.",
+      "file": "line-0014.wav",
+      "duration_s": 5.548,
+      "pause_after_ms": 900,
+      "trimmed_ms": 593
+    }
+  ]
+}

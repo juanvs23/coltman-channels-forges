@@ -1,0 +1,9 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: whoosh
+category: transition
+duration_s: 0.57
+recommended_volume: 0.24
+default_offset_s: -0.12
+asset: assets/sfx/whoosh.mp3
+license: Pixabay Content License
+use: Punchy whoosh/impact — fast reveal or hard transition accent. Sync to the motion.

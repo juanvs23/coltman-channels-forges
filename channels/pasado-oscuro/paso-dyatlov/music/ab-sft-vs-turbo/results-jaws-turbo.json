@@ -1,0 +1,12 @@
+{
+  "model": "acestep-v15-turbo",
+  "steps": 8,
+  "guidance_scale": 1.0,
+  "init_s": 1.62,
+  "elapsed_s": 68.39,
+  "peak_allocated_mb": 4641.2,
+  "peak_reserved_mb": 4714.0,
+  "success": true,
+  "path": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/paso-dyatlov/music/ab-sft-vs-turbo/acestep-v15-turbo/jaws-low-bass.wav",
+  "error": null
+}

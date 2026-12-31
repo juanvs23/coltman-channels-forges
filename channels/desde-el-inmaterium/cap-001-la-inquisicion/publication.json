@@ -1,0 +1,81 @@
+{
+  "channel_alias": "desde-el-inmaterium",
+  "privacy": "private",
+  "uses_ai": true,
+  "language": "es",
+  "category_id": "24",
+  "long": {
+    "file": "hyperframes/renders/remake-cap-001-delivery.mp4",
+    "title": "La Inquisición: el juez que puede borrar tu mundo | Warhammer 40k Lore",
+    "description": "Tres decisiones de la Inquisición en Warhammer 40.000: una que salva, una que condena un mundo y una que demuestra por qué la inocencia no prueba nada.\n\nRelatos (canon como base, narración lore):\n- Amberley Vail en Periremunda (Duty Calls, Sandy Mitchell)\n- Fidus Kryptman y el Exterminatus de Chordelis (Warriors of Ultramar, Graham McNeill)\n- Stefan Crucius y Greta Vern (The Watcher in the Rain, Alec Worley)\n\nLema: \"Innocence proves nothing\" / \"La inocencia no prueba nada\".\n\n#Warhammer40k #Warhammer40kLore #Inquisicion #40kEspanol #Lore40k",
+    "tags": [
+      "Warhammer 40k",
+      "Warhammer 40k lore",
+      "Inquisición",
+      "Inquisition 40k",
+      "Amberley Vail",
+      "Fidus Kryptman",
+      "Exterminatus",
+      "Chordelis",
+      "Periremunda",
+      "lore 40k español",
+      "grimdark",
+      "Warhammer lore español"
+    ],
+    "publish_at": "2026-12-23T19:00:00-05:00",
+    "video_id": "Ricj5_Z3Ap8",
+    "url": "https://youtu.be/Ricj5_Z3Ap8"
+  },
+  "shorts": [
+    {
+      "file": "shorts/renders-remake/short-01-vail.mp4",
+      "title": "Una Inquisidora salvó a un civil en plena infestación genestealer | WH40k",
+      "description": "Amberley Vail (Ordo Xenos) en Periremunda. Un momento donde la Inquisición también fue escudo.\n\n#Warhammer40k #Warhammer40kLore #Inquisicion #40kEspanol #Shorts\n\nVideo completo: https://youtu.be/Ricj5_Z3Ap8",
+      "tags": [
+        "Warhammer 40k",
+        "Warhammer 40k lore",
+        "Inquisición",
+        "WH40k shorts",
+        "40k español"
+      ],
+      "publish_at": "2026-12-25T19:00:00-05:00",
+      "linked_long": true,
+      "video_id": "uVahAsycqc8",
+      "url": "https://youtu.be/uVahAsycqc8"
+    },
+    {
+      "file": "shorts/renders-remake/short-02-kryptman.mp4",
+      "title": "El Inquisidor que borró un mundo para salvar a la galaxia | WH40k",
+      "description": "Fidus Kryptman y el Exterminatus de Chordelis. La aritmética brutal del Imperio.\n\n#Warhammer40k #Warhammer40kLore #Inquisicion #40kEspanol #Shorts\n\nVideo completo: https://youtu.be/Ricj5_Z3Ap8",
+      "tags": [
+        "Warhammer 40k",
+        "Warhammer 40k lore",
+        "Inquisición",
+        "WH40k shorts",
+        "40k español"
+      ],
+      "publish_at": "2026-12-27T19:00:00-05:00",
+      "linked_long": true,
+      "video_id": "d7O2FWwIn3I",
+      "url": "https://youtu.be/d7O2FWwIn3I"
+    },
+    {
+      "file": "shorts/renders-remake/short-03-crucius.mp4",
+      "title": "Confió en una inocente... y condenó a miles de millones | WH40k",
+      "description": "Stefan Crucius y Greta Vern (The Watcher in the Rain). La inocencia no prueba nada.\n\n#Warhammer40k #Warhammer40kLore #Inquisicion #40kEspanol #Shorts\n\nVideo completo: https://youtu.be/Ricj5_Z3Ap8",
+      "tags": [
+        "Warhammer 40k",
+        "Warhammer 40k lore",
+        "Inquisición",
+        "WH40k shorts",
+        "40k español"
+      ],
+      "publish_at": "2026-12-29T19:00:00-05:00",
+      "linked_long": true,
+      "video_id": "Z7tQrY8LycY",
+      "url": "https://youtu.be/Z7tQrY8LycY"
+    }
+  ],
+  "channel": "desde-el-inmaterium",
+  "channel_id": "UCTV7nCu2HqIXz61wHfIdc5Q"
+}

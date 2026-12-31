@@ -5,7 +5,18 @@ sounds**. It is the generation layer: mechanisms extracted from a measured
 exemplar, not a list of forbidden words. A fence never writes; this is the part
 that writes.
 
-The register is declared by the channel, and this file only makes it operable:
+> **Layer boundary (`REGIME-REGISTRY`):**
+> - **Layer 2 (universal, all spoken channels):** § *The oral register* below
+>   (punctuation for the ear, 22-word ceiling, oral connectors, say it once,
+>   anti-AI prose, read-aloud / kitchen test).
+> - **Layer 3 (channel-specific, NOT universal):** the exemplar and tone note
+>   immediately below come from `dramatic-history` (`pasado-oscuro`). Other
+>   channels override voice and tone with their own
+>   `channels/<id>/voice-register.md` (and `profile.yaml`).
+> - **Layer 4 (opt-in per episode, `dramatisation: may` regimes only):**
+>   `craft/horror.md`, `craft/suspense.md`, and `craft/sci-fi.md`.
+
+The reference register below is `pasado-oscuro`'s (`dramatic-history`):
 *"Cálido, contenido, con peso. La historia se cuenta, no se enumera."* The two
 halves are not optional: **weight without warmth is a chronicle; warmth without
 weight is a chat.**

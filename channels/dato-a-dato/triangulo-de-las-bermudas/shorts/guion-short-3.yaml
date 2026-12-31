@@ -1,0 +1,68 @@
+title: ep2-short-3-olas
+lines:
+- voice: dato-mito-v3
+  text: ¡Hola! Soy Mito. ¿Olas del tamaño de un edificio en medio del océano? Eso suena a cuento pirata.
+  pause_after_ms: 280
+  emotion:
+    happy: 1.0
+    intensity: 0.5
+- voice: res-f-joven-gruesa-152
+  text: ¡Y yo Dato! Durante siglos los ingenieros pensaron lo mismo, hasta mil novecientos noventa y cinco.
+  pause_after_ms: 300
+  emotion:
+    happy: 1.0
+    intensity: 0.52
+- voice: res-f-joven-gruesa-152
+  text: El primero de enero de ese año, un láser en la plataforma Draupner, en el mar del Norte, midió una ola real de veinticinco coma seis metros.
+  pause_after_ms: 320
+  emotion:
+    surprised: 1.0
+    intensity: 0.46
+- voice: res-f-joven-gruesa-152
+  text: Así quedó probado que las olas vagabundas existen, cuando varios trenes de olas suman su energía a la vez.
+  pause_after_ms: 280
+  emotion:
+    happy: 1.0
+    intensity: 0.48
+- voice: dato-mito-v3
+  text: ¿Y algo así podría explicar barcos gigantes perdidos en el Triángulo?
+  pause_after_ms: 300
+  emotion:
+    surprised: 1.0
+    intensity: 0.42
+- voice: res-f-joven-gruesa-152
+  text: En dos mil dieciocho, en la Universidad de Southampton, probaron una maqueta del carguero Cyclops en un tanque de olas.
+  pause_after_ms: 300
+  emotion:
+    happy: 1.0
+    intensity: 0.48
+- voice: res-f-joven-gruesa-152
+  text: Al chocar tormentas desde varias direcciones, el modelo generó olas cercanas a treinta metros capaces de partir un casco plano.
+  pause_after_ms: 320
+  emotion:
+    surprised: 1.0
+    intensity: 0.44
+- voice: res-f-joven-gruesa-152
+  text: Ojo, esa fue una prueba para documental. No demuestra qué hundió al Cyclops, cuya causa sigue sin saberse.
+  pause_after_ms: 340
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: res-f-joven-gruesa-152
+  text: Pero sí confirma que huracanes, corrientes rápidas y olas gigantes bastan sin inventar nada sobrenatural.
+  pause_after_ms: 280
+  emotion:
+    happy: 1.0
+    intensity: 0.46
+- voice: dato-mito-v3
+  text: El mar ya se sabe defender solo; no hace falta contratarle guionista de terror.
+  pause_after_ms: 320
+  emotion:
+    happy: 1.0
+    intensity: 0.5
+- voice: res-f-joven-gruesa-152
+  text: Mira el expediente completo en el canal y cuéntanos qué mito quieres probar después.
+  pause_after_ms: 850
+  emotion:
+    happy: 1.0
+    intensity: 0.5

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=1920,height=1080">
+<title>scene-03-what-is-kernel</title>
+<style>
+:root{--bg:#090D10;--surface:#10161B;--pass:#85E639;--tech:#5EEAD4;--warn:#F5A623;--fail:#F87171;--text:#F4F6F8;--muted:#8B98A5;--grid:#182128;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;}
+.scene{position:relative;width:1920px;height:1080px;background:var(--bg);overflow:hidden;}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px;opacity:.28;}
+.tag{font:700 15px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+.panel{background:rgba(16,22,27,.7);border:1px solid #22303A;border-radius:18px;}
+</style>
+</head>
+<body>
+<div class="scene">
+  <div class="grid-bg"></div>
+  <div style="position:absolute;top:48px;left:84px;display:flex;align-items:center;gap:18px;">
+    <div style="width:10px;height:40px;background:var(--pass);border-radius:4px;"></div>
+    <div>
+      <div class="tag">01 · QUÉ ES WIREGUARD</div>
+      <div style="font:800 44px/1.1 Inter,system-ui,sans-serif;margin-top:6px;">Vive dentro del <span style="color:var(--pass)">kernel</span></div>
+    </div>
+  </div>
+  <div id="badge56" style="position:absolute;top:52px;right:84px;background:#101A10;border:1px solid #2F5A22;border-radius:14px;padding:14px 22px;opacity:0;transform:translateY(-10px);">
+    <div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;letter-spacing:.1em;">LINUX KERNEL</div>
+    <div style="font:900 40px/1 Inter,system-ui,sans-serif;color:var(--pass);margin-top:4px;">5.6</div>
+    <div style="font:500 14px Inter,system-ui,sans-serif;color:#A7B5A0;margin-top:6px;">29 marzo 2020 · GPLv2</div>
+  </div>
+
+  <!-- Stack diagram -->
+  <div class="panel" style="position:absolute;left:84px;top:160px;width:1100px;height:760px;padding:30px;">
+    <svg viewBox="0 0 1040 700" width="1040" height="700">
+      <defs>
+        <marker id="arrR" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F87171"/></marker>
+        <marker id="arrG" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#85E639"/></marker>
+        <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#22303A" stroke-width="6"/></pattern>
+      </defs>
+      <!-- User space zone -->
+      <rect x="40" y="60" width="960" height="240" rx="16" fill="#12161B" stroke="#3A4652" stroke-width="2"/>
+      <text x="70" y="100" fill="#8B98A5" font-size="18" font-weight="800" font-family="ui-monospace,Menlo,monospace" letter-spacing="3">USER SPACE</text>
+      <text x="70" y="126" fill="#5A6773" font-size="14" font-family="Inter,system-ui,sans-serif">Apps · procesos normales · VPNs clásicas</text>
+
+      <!-- App box -->
+      <g transform="translate(90,160)">
+        <rect width="180" height="100" rx="12" fill="#182028" stroke="#5A6A7A" stroke-width="2"/>
+        <text x="90" y="45" text-anchor="middle" fill="#F4F6F8" font-size="20" font-weight="700" font-family="Inter,system-ui,sans-serif">App</text>
+        <text x="90" y="72" text-anchor="middle" fill="#8B98A5" font-size="13" font-family="Inter,system-ui,sans-serif">(navegador, etc.)</text>
+      </g>
+      <!-- Classic VPN in userspace -->
+      <g id="classicVpn" transform="translate(430,150)">
+        <rect width="240" height="120" rx="12" fill="#1A1416" stroke="#F87171" stroke-width="2.5"/>
+        <text x="120" y="45" text-anchor="middle" fill="#F87171" font-size="22" font-weight="800" font-family="Inter,system-ui,sans-serif">VPN clásica</text>
+        <text x="120" y="72" text-anchor="middle" fill="#FCA5A5" font-size="14" font-family="Inter,system-ui,sans-serif">OpenVPN / IPsec</text>
+        <text x="120" y="96" text-anchor="middle" fill="#8B5A5A" font-size="12" font-family="ui-monospace,Menlo,monospace">vive en user space</text>
+      </g>
+      <!-- slow path arrows crossing boundary -->
+      <g id="slowPath">
+        <path d="M550 270 L550 360 L550 430 L550 360 L550 270" fill="none" stroke="none"/>
+        <path d="M520 270 C520 330 470 340 470 390" fill="none" stroke="#F87171" stroke-width="3" stroke-dasharray="10 7" marker-end="url(#arrR)"/>
+        <path d="M600 390 C600 340 650 330 650 270" fill="none" stroke="#F87171" stroke-width="3" stroke-dasharray="10 7" marker-end="url(#arrR)"/>
+        <text x="350" y="345" fill="#F87171" font-size="14" font-weight="700" font-family="ui-monospace,Menlo,monospace">copia ↑</text>
+        <text x="665" y="345" fill="#F87171" font-size="14" font-weight="700" font-family="ui-monospace,Menlo,monospace">copia ↓</text>
+        <text x="760" y="210" fill="#F87171" font-size="18" font-weight="800" font-family="Inter,system-ui,sans-serif">LENTO</text>
+        <text x="760" y="236" fill="#B86A6A" font-size="13" font-family="Inter,system-ui,sans-serif">saltos de contexto</text>
+      </g>
+
+      <!-- Boundary -->
+      <rect x="40" y="380" width="960" height="16" rx="4" fill="#22303A"/>
+      <text x="520" y="393" text-anchor="middle" fill="#8B98A5" font-size="11" font-weight="700" font-family="ui-monospace,Menlo,monospace" letter-spacing="4">── FRONTERA KERNEL / USER ──</text>
+
+      <!-- Kernel space -->
+      <rect x="40" y="410" width="960" height="250" rx="16" fill="#0E1812" stroke="#2A5A2A" stroke-width="2"/>
+      <text x="70" y="452" fill="#85E639" font-size="18" font-weight="800" font-family="ui-monospace,Menlo,monospace" letter-spacing="3">KERNEL SPACE</text>
+      <text x="70" y="478" fill="#6A8A60" font-size="14" font-family="Inter,system-ui,sans-serif">Núcleo del sistema · acceso directo al hardware/red</text>
+
+      <!-- WireGuard inside kernel -->
+      <g id="wgBox" transform="translate(430,500)">
+        <rect width="260" height="120" rx="14" fill="#122412" stroke="#85E639" stroke-width="3"/>
+        <text x="130" y="48" text-anchor="middle" fill="#85E639" font-size="28" font-weight="900" font-family="Inter,system-ui,sans-serif">WireGuard</text>
+        <text x="130" y="76" text-anchor="middle" fill="#C7F59A" font-size="14" font-family="Inter,system-ui,sans-serif">módulo del kernel</text>
+        <text x="130" y="100" text-anchor="middle" fill="#7FB06A" font-size="12" font-family="ui-monospace,Menlo,monospace">camino directo</text>
+      </g>
+      <!-- fast path -->
+      <g id="fastPath">
+        <path d="M180 260 L180 560 L430 560" fill="none" stroke="#85E639" stroke-width="4" marker-end="url(#arrG)"/>
+        <path d="M690 560 L860 560 L860 640" fill="none" stroke="#85E639" stroke-width="4"/>
+        <circle cx="180" cy="560" r="6" fill="#85E639"/>
+        <text x="210" y="540" fill="#85E639" font-size="16" font-weight="800" font-family="Inter,system-ui,sans-serif">RÁPIDO</text>
+        <text x="210" y="564" fill="#7FB06A" font-size="13" font-family="Inter,system-ui,sans-serif">sin saltos de contexto</text>
+      </g>
+      <!-- NIC -->
+      <g transform="translate(780,560)">
+        <rect width="170" height="70" rx="10" fill="#182028" stroke="#5EEAD4" stroke-width="2"/>
+        <text x="85" y="32" text-anchor="middle" fill="#5EEAD4" font-size="16" font-weight="700" font-family="Inter,system-ui,sans-serif">Tarjeta de red</text>
+        <text x="85" y="54" text-anchor="middle" fill="#8B98A5" font-size="12" font-family="ui-monospace,Menlo,monospace">NIC / UDP</text>
+      </g>
+
+      <!-- moving packet dots -->
+      <circle id="slowDot" cx="520" cy="300" r="8" fill="#F87171"/>
+      <circle id="fastDot" cx="180" cy="300" r="8" fill="#85E639"/>
+    </svg>
+  </div>
+
+  <!-- Right column: OS logos + platforms -->
+  <div class="panel" style="position:absolute;left:1220px;top:160px;width:616px;height:760px;padding:30px;">
+    <div class="tag" style="color:var(--tech);margin-bottom:16px;">CLIENTES OFICIALES</div>
+    <div style="font:800 30px/1.2 Inter,system-ui,sans-serif;margin-bottom:28px;">Multiplataforma real</div>
+    <div id="logos" style="display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:10px;">
+      <!-- Linux -->
+      <div class="osCard" id="os1" style="background:#121A20;border:1px solid #2A3A44;border-radius:16px;padding:22px;display:flex;align-items:center;gap:18px;opacity:0;transform:translateY(16px);">
+        <div style="width:64px;height:64px;display:flex;align-items:center;justify-content:center;">
+          <svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="28" r="18" fill="#F5C84C"/><ellipse cx="32" cy="46" rx="16" ry="12" fill="#F5C84C"/><circle cx="26" cy="24" r="4" fill="#1A1A1A"/><circle cx="38" cy="24" r="4" fill="#1A1A1A"/><circle cx="27" cy="23" r="1.5" fill="#fff"/><circle cx="39" cy="23" r="1.5" fill="#fff"/><ellipse cx="32" cy="33" rx="6" ry="4" fill="#F59E0B"/><ellipse cx="24" cy="52" rx="7" ry="4" fill="#F59E0B"/><ellipse cx="40" cy="52" rx="7" ry="4" fill="#F59E0B"/></svg>
+        </div>
+        <div><div style="font:800 26px Inter,system-ui,sans-serif;">Linux</div><div style="font:500 14px Inter,system-ui,sans-serif;color:var(--muted);">kernel nativo</div></div>
+      </div>
+      <!-- Windows -->
+      <div class="osCard" id="os2" style="background:#121A20;border:1px solid #2A3A44;border-radius:16px;padding:22px;display:flex;align-items:center;gap:18px;opacity:0;transform:translateY(16px);">
+        <div style="width:64px;height:64px;display:flex;align-items:center;justify-content:center;">
+          <svg viewBox="0 0 64 64" width="58" height="58"><rect x="6" y="8" width="24" height="22" rx="2" fill="#00A4EF"/><rect x="34" y="8" width="24" height="22" rx="2" fill="#00A4EF"/><rect x="6" y="34" width="24" height="22" rx="2" fill="#00A4EF"/><rect x="34" y="34" width="24" height="22" rx="2" fill="#00A4EF"/></svg>
+        </div>
+        <div><div style="font:800 26px Inter,system-ui,sans-serif;">Windows</div><div style="font:500 14px Inter,system-ui,sans-serif;color:var(--muted);">cliente oficial</div></div>
+      </div>
+      <!-- macOS -->
+      <div class="osCard" id="os3" style="background:#121A20;border:1px solid #2A3A44;border-radius:16px;padding:22px;display:flex;align-items:center;gap:18px;opacity:0;transform:translateY(16px);">
+        <div style="width:64px;height:64px;display:flex;align-items:center;justify-content:center;">
+          <svg viewBox="0 0 64 64" width="56" height="56"><path d="M40 6c-4 1-7 5-6 9 4 0 8-4 8-9h-2zM44 30c0-6 5-9 5-9-3-4-7-5-9-5-4 0-7 2-9 2s-6-2-9-2c-5 0-10 4-12 10-5 9-1 22 4 29 2 3 5 7 9 7s5-2 9-2 5 2 9 2 6-4 8-7c3-4 4-8 4-8 0 0-7-3-7-11z" fill="#E5E7EB"/></svg>
+        </div>
+        <div><div style="font:800 26px Inter,system-ui,sans-serif;">macOS</div><div style="font:500 14px Inter,system-ui,sans-serif;color:var(--muted);">cliente oficial</div></div>
+      </div>
+      <!-- Android -->
+      <div class="osCard" id="os4" style="background:#121A20;border:1px solid #2A3A44;border-radius:16px;padding:22px;display:flex;align-items:center;gap:18px;opacity:0;transform:translateY(16px);">
+        <div style="width:64px;height:64px;display:flex;align-items:center;justify-content:center;">
+          <svg viewBox="0 0 64 64" width="58" height="58"><path d="M18 24h28v22a4 4 0 0 1-4 4H22a4 4 0 0 1-4-4V24z" fill="#3DDC84"/><rect x="10" y="24" width="5" height="16" rx="2.5" fill="#3DDC84"/><rect x="49" y="24" width="5" height="16" rx="2.5" fill="#3DDC84"/><path d="M18 24c0-8 6-14 14-14s14 6 14 14" fill="#3DDC84"/><circle cx="26" cy="18" r="2" fill="#0B1A10"/><circle cx="38" cy="18" r="2" fill="#0B1A10"/><line x1="24" y1="12" x2="20" y2="6" stroke="#3DDC84" stroke-width="2"/><line x1="40" y1="12" x2="44" y2="6" stroke="#3DDC84" stroke-width="2"/></svg>
+        </div>
+        <div><div style="font:800 26px Inter,system-ui,sans-serif;">Android</div><div style="font:500 14px Inter,system-ui,sans-serif;color:var(--muted);">cliente oficial</div></div>
+      </div>
+      <!-- iOS -->
+      <div class="osCard" id="os5" style="background:#121A20;border:1px solid #2A3A44;border-radius:16px;padding:22px;display:flex;align-items:center;gap:18px;opacity:0;transform:translateY(16px);grid-column:span 2;">
+        <div style="width:64px;height:64px;display:flex;align-items:center;justify-content:center;">
+          <svg viewBox="0 0 64 64" width="56" height="56"><path d="M40 6c-4 1-7 5-6 9 4 0 8-4 8-9h-2zM44 30c0-6 5-9 5-9-3-4-7-5-9-5-4 0-7 2-9 2s-6-2-9-2c-5 0-10 4-12 10-5 9-1 22 4 29 2 3 5 7 9 7s5-2 9-2 5 2 9 2 6-4 8-7c3-4 4-8 4-8 0 0-7-3-7-11z" fill="#E5E7EB"/></svg>
+        </div>
+        <div><div style="font:800 26px Inter,system-ui,sans-serif;">iOS / iPadOS</div><div style="font:500 14px Inter,system-ui,sans-serif;color:var(--muted);">cliente oficial</div></div>
+      </div>
+    </div>
+    <div id="kernelNote" style="margin-top:34px;padding:20px 22px;background:#0F1A10;border:1px solid #2A4A22;border-radius:14px;opacity:0;">
+      <div style="font:700 14px ui-monospace,Menlo,monospace;color:var(--pass);letter-spacing:.08em;">POR QUÉ IMPORTA</div>
+      <div style="font:600 22px/1.35 Inter,system-ui,sans-serif;margin-top:10px;color:#EAF7E0;">Menos saltos = menos latencia y más rendimiento.</div>
+    </div>
+  </div>
+</div>
+<script>
+const DURATION = 12;
+window.__SCENE_DURATION__ = DURATION;
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function lerp(a,b,p){return a+(b-a)*p;}
+function easeOut(x){return 1-Math.pow(1-x,3);}
+function inv(a,b,v){return clamp((v-a)/(b-a||1),0,1);}
+
+function render(t){
+  t=clamp(t,0,DURATION);
+  // badge
+  const bP=easeOut(inv(1.5,2.5,t));
+  const badge=document.getElementById('badge56');
+  badge.style.opacity=bP; badge.style.transform=`translateY(${lerp(-10,0,bP)}px)`;
+
+  // slow path pulse
+  const slow=document.getElementById('slowPath');
+  slow.style.opacity = 0.35 + 0.65*easeOut(inv(0.2,1.0,t));
+  // fast path
+  const fast=document.getElementById('fastPath');
+  fast.style.opacity = 0.2 + 0.8*easeOut(inv(2.5,3.5,t));
+
+  // moving dots
+  const cycle = (t%2.4)/2.4;
+  // slow dot goes down then up (bounces boundary)
+  const sd=document.getElementById('slowDot');
+  let sy;
+  if(cycle<0.5){ sy = lerp(270,390,cycle/0.5); } else { sy = lerp(390,270,(cycle-0.5)/0.5); }
+  sd.setAttribute('cy', sy);
+  sd.setAttribute('cx', 520 + Math.sin(t*1.5)*30);
+  sd.style.opacity = 0.4 + 0.6*easeOut(inv(0.5,1.2,t));
+
+  const fd=document.getElementById('fastDot');
+  // fast dot goes straight down along left path
+  const fCycle=(t%1.8)/1.8;
+  const fy = lerp(270,560,fCycle);
+  fd.setAttribute('cy', fy);
+  fd.style.opacity = 0.3 + 0.7*easeOut(inv(2.5,3.2,t));
+
+  // OS cards stagger
+  for(let i=1;i<=5;i++){
+    const p=easeOut(inv(5.0 + (i-1)*0.5, 5.8 + (i-1)*0.5, t));
+    const el=document.getElementById('os'+i);
+    el.style.opacity=p;
+    el.style.transform=`translateY(${lerp(16,0,p)}px)`;
+  }
+  const kn=easeOut(inv(8.5,9.5,t));
+  const note=document.getElementById('kernelNote');
+  note.style.opacity=kn; note.style.transform=`translateY(${lerp(10,0,kn)}px)`;
+
+  // wgBox highlight
+  const wgGlow = 0.3 + 0.2*Math.sin(t*2.5);
+  document.getElementById('wgBox').style.filter = `drop-shadow(0 0 ${18*wgGlow}px rgba(133,230,57,${wgGlow}))`;
+}
+window.__hfSetTime = function(nt){ render(nt); };
+window.addEventListener('message',(e)=>{ if(e.data&&(e.data.type==='hf-seek'||e.data.type==='setTime')) window.__hfSetTime(e.data.t); });
+function getTFromUrl(){ try{const u=new URL(location.href); const v=parseFloat(u.searchParams.get('t')); if(!isNaN(v)) return v;}catch(e){} return 0; }
+window.__hfSetTime(getTFromUrl());
+</script>
+</body>
+</html>

@@ -99,7 +99,9 @@ closing a path is a different operation from filling a void.
 connectors, no parataxis, no inventory, length variation, the air test, the
 anti-AI patterns with their repairs, the dialogue rules and the kitchen
 test— is in `craft/prose.md` § *The oral register*. Read it before every
-writing session; it is not repeated here.
+writing session; it is not repeated here. When the episode belongs to horror,
+suspense, or sci-fi, read and self-check against `craft/horror.md`,
+`craft/suspense.md`, and/or `craft/sci-fi.md` before delivering the draft.
 
 **Say it once.** A conceptual distinction is stated once, plainly, in concrete
 words, where it is factual. After that the text refers —pronoun, plain noun—
@@ -327,6 +329,9 @@ feeling the voice must carry, the bed that accompanies the scene, and the
 image to be seen. You author intent only, within the channel profile's
 `narrator.emotion_policy` bounds: no music generation prompts, no image
 prompts, no dB/BPM/sample numbers, no voice vector beyond axis + intensity.
+Author `emotion` per line from **event + perspective/context**
+(`emotion_context` when perspective inverts the expected tone — never a flat
+scene/channel rule, never naive keyword matching).
 An omitted field is neutral/absent —nothing downstream invents it. The
 visual sheets above remain the production material; `visual.shot` is the
 one-line per-scene intent the segmenter carries forward.

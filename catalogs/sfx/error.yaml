@@ -1,0 +1,9 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: error
+category: reject
+duration_s: 1.62
+recommended_volume: 0.18
+default_offset_s: 0.0
+asset: assets/sfx/error.mp3
+license: Pixabay Content License
+use: Negative / error tone — failure state, a 'wrong' beat, or a glitchy interruption.

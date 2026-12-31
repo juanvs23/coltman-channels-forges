@@ -1,0 +1,207 @@
+{
+  "title": "wireguard-vpn",
+  "count": 20,
+  "total_s": 367.281,
+  "items": [
+    {
+      "index": 0,
+      "file": "line-0000.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Te venden una VPN como si fuera una capa de invisibilidad mágica. No lo es. Hoy abrimos WireGuard, con la documentación encima, para ver qué es de verdad, cómo funciona por dentro, cuánto te cuesta montarlo y si realmente te sirve.",
+      "start_s": 0.0,
+      "end_s": 14.106,
+      "duration_s": 14.106,
+      "pause_after_ms": 520
+    },
+    {
+      "index": 1,
+      "file": "line-0001.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "WireGuard es un protocolo y túnel VPN de capa tres diseñado para ser simple, rápido y moderno. Está en el núcleo oficial de Linux desde la versión cinco punto seis, lanzada el veintinueve de marzo de dos mil veinte, bajo licencia GPL versión dos.",
+      "start_s": 14.626,
+      "end_s": 36.881,
+      "duration_s": 22.255,
+      "pause_after_ms": 480
+    },
+    {
+      "index": 2,
+      "file": "line-0002.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Y aquí viene el primer dato que explica por qué dio tanto que hablar: según su artículo técnico de dos mil diecisiete, su implementación en Linux cabe en menos de cuatro mil líneas de código, sin contar las primitivas criptográficas.",
+      "start_s": 37.361,
+      "end_s": 52.243,
+      "duration_s": 14.882,
+      "pause_after_ms": 520
+    },
+    {
+      "index": 3,
+      "file": "line-0003.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "En software de seguridad, menos líneas no significa menos protección. Significa menos sitios donde esconder un fallo tonto y mucho más fácil de auditar que stacks gigantes como IPsec o OpenVPN.",
+      "start_s": 52.763,
+      "end_s": 63.513,
+      "duration_s": 10.75,
+      "pause_after_ms": 500
+    },
+    {
+      "index": 4,
+      "file": "line-0004.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Ahora bien, corta el humo rápido: WireGuard no es anonimato automático. Cambia quién ve tu dirección IP y cifra el camino entre tu dispositivo y el otro extremo del túnel. Pero no borra cookies, no frena el fingerprinting del navegador y no oculta lo que haces si inicias sesión en tus cuentas de siempre.",
+      "start_s": 64.013,
+      "end_s": 87.478,
+      "duration_s": 23.465,
+      "pause_after_ms": 620
+    },
+    {
+      "index": 5,
+      "file": "line-0005.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Vamos al motor. Todo el tráfico de WireGuard viaja sobre UDP. No intenta negociar veinte opciones distintas de cifrado como hacen protocolos antiguos: fija un conjunto moderno y concreto.",
+      "start_s": 88.098,
+      "end_s": 99.517,
+      "duration_s": 11.419,
+      "pause_after_ms": 480
+    },
+    {
+      "index": 6,
+      "file": "line-0006.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Usa Curve dos cinco cinco uno nueve para intercambiar llaves, ChaCha veinte con Poly trece cero cinco para cifrar y autenticar paquetes, BLAKE dos s para hash, SipHash veinticuatro en tablas internas y HKDF para derivar claves, todo bajo un saludo Noise IK.",
+      "start_s": 99.997,
+      "end_s": 123.696,
+      "duration_s": 23.699,
+      "pause_after_ms": 520
+    },
+    {
+      "index": 7,
+      "file": "line-0007.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "La idea más elegante se llama tabla de enrutamiento por clave criptográfica. En lugar de pelear con reglas eternas, WireGuard simplemente asocia cada clave pública con las direcciones IP que tiene permiso para usar.",
+      "start_s": 124.216,
+      "end_s": 136.749,
+      "duration_s": 12.533,
+      "pause_after_ms": 480
+    },
+    {
+      "index": 8,
+      "file": "line-0008.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Además, por defecto es silencioso. Si nadie está hablando por el túnel, WireGuard no se dedica a mandar ruido innecesario ni a responder paquetes no autenticados. Y el saludo inicial se renueva cada pocos minutos según el tiempo, pensado para aguantar bien la pérdida de paquetes.",
+      "start_s": 137.229,
+      "end_s": 159.33,
+      "duration_s": 22.101,
+      "pause_after_ms": 520
+    },
+    {
+      "index": 9,
+      "file": "line-0009.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "En el papel técnico, el autor lo resume sin rodeos: nació para reemplazar a IPsec en la mayoría de casos y a soluciones TLS como OpenVPN, quitando capas de complejidad donde suelen aparecer errores de configuración.",
+      "start_s": 159.85,
+      "end_s": 172.742,
+      "duration_s": 12.892,
+      "pause_after_ms": 620
+    },
+    {
+      "index": 10,
+      "file": "line-0010.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Hablemos de dinero y límites, que es donde los tutoriales suelen pasar rápido. El protocolo WireGuard es software libre: la licencia te cuesta cero.",
+      "start_s": 173.362,
+      "end_s": 182.341,
+      "duration_s": 8.979,
+      "pause_after_ms": 480
+    },
+    {
+      "index": 11,
+      "file": "line-0011.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Lo que sí cuesta es el punto de salida. Si alquilas un servidor VPS básico para montar tu propia VPN, en proveedores conocidos los planes de entrada rondan entre cuatro y seis dólares al mes, o desde unos cinco euros y medio más impuestos, según cifras verificadas a finales de dos mil veintiséis.",
+      "start_s": 182.821,
+      "end_s": 207.664,
+      "duration_s": 24.843,
+      "pause_after_ms": 500
+    },
+    {
+      "index": 12,
+      "file": "line-0012.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Compáralo con una VPN comercial transparente como Mullvad, que cobra una tarifa plana de cinco euros al mes. Al final pagas casi lo mismo en dinero. La diferencia está en qué compras: en la comercial pagas servidores en varios países y mantenimiento ya resuelto; en la tuya pagas control total, pero eres tú quien actualiza y responde si algo se cae.",
+      "start_s": 208.164,
+      "end_s": 237.782,
+      "duration_s": 29.618,
+      "pause_after_ms": 540
+    },
+    {
+      "index": 13,
+      "file": "line-0013.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "También puedes montarlo en casa con una mini PC o una placa Linux pequeña y evitar la cuota mensual, asumiendo la compra única del equipo y la luz. Pero ojo con el tropiezo clásico: si tu proveedor de internet te mete detrás de CGNAT o te cambia la IP todo el tiempo, abrir el túnel desde fuera se complica y puede obligarte a usar keepalive o volver a un VPS con IP pública.",
+      "start_s": 238.322,
+      "end_s": 266.525,
+      "duration_s": 28.203,
+      "pause_after_ms": 520
+    },
+    {
+      "index": 14,
+      "file": "line-0014.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Y otro costo invisible: la gestión de claves. Por defecto todo se configura a mano en archivos de texto. Es excelente, pero si quieres una interfaz web sencilla para crear usuarios, ya dependes de una capa extra de terceros.",
+      "start_s": 267.045,
+      "end_s": 281.03,
+      "duration_s": 13.985,
+      "pause_after_ms": 620
+    },
+    {
+      "index": 15,
+      "file": "line-0015.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "El flujo mínimo para levantarlo es sorprendentemente corto. Primero generas un par de llaves: una privada que nunca sale de tu equipo y una pública que compartes con el otro extremo.",
+      "start_s": 281.65,
+      "end_s": 291.897,
+      "duration_s": 10.247,
+      "pause_after_ms": 480
+    },
+    {
+      "index": 16,
+      "file": "line-0016.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Después defines la interfaz, las direcciones permitidas y el puerto, y levantas todo con la utilidad wg-quick, pensada justamente para automatizar la subida y bajada del túnel sin repetir comandos a mano.",
+      "start_s": 292.377,
+      "end_s": 305.184,
+      "duration_s": 12.807,
+      "pause_after_ms": 520
+    },
+    {
+      "index": 17,
+      "file": "line-0017.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "¿Cuándo te cambia el día a día de verdad? En tres casos muy concretos: cifrar tu conexión en una red Wi-Fi pública, entrar a los equipos y archivos de tu casa o de tu oficina desde fuera sin exponer servicios directamente a internet, y conectar sedes de trabajo remoto con baja sobrecarga.",
+      "start_s": 305.704,
+      "end_s": 330.02,
+      "duration_s": 24.316,
+      "pause_after_ms": 520
+    },
+    {
+      "index": 18,
+      "file": "line-0018.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "En resumen, sin humo: si buscabas anonimato total tipo película, una VPN propia no es la respuesta. Si buscas un túnel rápido, limpio, auditable y bajo tu control para conectar tus redes y proteger tu tráfico en redes ajenas, WireGuard es hoy una de las herramientas mejor hechas de Linux.",
+      "start_s": 330.54,
+      "end_s": 356.966,
+      "duration_s": 26.426,
+      "pause_after_ms": 520
+    },
+    {
+      "index": 19,
+      "file": "line-0019.wav",
+      "voice": "tecnologia-sin-humo-narrador",
+      "text": "Si te sirvió ver la tecnología por dentro sin relleno, suscríbete para el siguiente episodio: seguimos desarmando herramientas reales con la documentación encima.",
+      "start_s": 357.486,
+      "end_s": 366.481,
+      "duration_s": 8.995,
+      "pause_after_ms": 800
+    }
+  ]
+}

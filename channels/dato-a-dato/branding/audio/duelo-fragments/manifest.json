@@ -1,0 +1,68 @@
+{
+  "title": "Dato vs Dato — prueba de duelo dual-voz (Sismos · Triángulo de la vida)",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "dato-mito",
+      "text": "Si tiembla fuerte, nunca te metas debajo de una mesa. Te va a aplastar el techo. Lo que te salva la vida es tirarte al lado de un mueble grande y quedarte en el famoso triángulo de la vida.",
+      "file": "line-0000.wav",
+      "duration_s": 12.144,
+      "pause_after_ms": 420,
+      "trimmed_ms": 511
+    },
+    {
+      "index": 1,
+      "voice": "dato-narradora",
+      "text": "Suena súper lógico… pero si hacemos la prueba con la física real de un sismo, esa regla se cae sola.",
+      "file": "line-0001.wav",
+      "duration_s": 8.554,
+      "pause_after_ms": 360,
+      "trimmed_ms": 270
+    },
+    {
+      "index": 2,
+      "voice": "dato-mito",
+      "text": "Espera. Si el techo cae plano sobre el escritorio, ¿no queda justo un hueco triangular al costado del sofá?",
+      "file": "line-0002.wav",
+      "duration_s": 7.228,
+      "pause_after_ms": 380,
+      "trimmed_ms": 551
+    },
+    {
+      "index": 3,
+      "voice": "dato-narradora",
+      "text": "Solo si el techo cae como una losa perfecta, y los sismos no funcionan así. Las ondas pe llegan primero a unos seis kilómetros por segundo; segundos después golpean las ondas ese, moviendo todo de lado.",
+      "file": "line-0003.wav",
+      "duration_s": 16.73,
+      "pause_after_ms": 350,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 4,
+      "voice": "dato-narradora",
+      "text": "En edificios modernos, la mayoría de las lesiones no vienen del techo cayendo, sino de objetos, lámparas y estantes que salen despedidos. Por eso, correr hacia un mueble durante la sacudida te expone más.",
+      "file": "line-0004.wav",
+      "duration_s": 16.15,
+      "pause_after_ms": 360,
+      "trimmed_ms": 940
+    },
+    {
+      "index": 5,
+      "voice": "dato-mito",
+      "text": "¿Y qué pasa en una casa vieja de adobe o sin refuerzo estructural?",
+      "file": "line-0005.wav",
+      "duration_s": 4.561,
+      "pause_after_ms": 350,
+      "trimmed_ms": 1348
+    },
+    {
+      "index": 6,
+      "voice": "dato-narradora",
+      "text": "Ahí está el matiz honesto: el riesgo de colapso sí es mucho mayor, y aun así los huecos siguen siendo impredecibles. La recomendación oficial se mantiene: agacharte, cubrirte y sujetarte. Y la solución real antes del sismo es reforzar la estructura.",
+      "file": "line-0006.wav",
+      "duration_s": 28.544,
+      "pause_after_ms": 600,
+      "trimmed_ms": 297
+    }
+  ]
+}

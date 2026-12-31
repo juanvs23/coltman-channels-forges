@@ -1,0 +1,38 @@
+# Deterministic Visual Layout Contract — El Umbral
+# Enforced by: python3 tools/layout_lint.py el-umbral <episode_dir>
+channel: el-umbral
+brand_version: "v1 (umbral-nocturno)"
+default_style: dark-fantasy-animated
+visual_register: channels/el-umbral/visual-register.md
+templates_dir: channels/el-umbral/templates/components
+host_traits: null
+
+palette:
+  bg: "#080808"
+  surface: "#121110"
+  ink: "#F4EFE6"
+  ink_soft: "#A69B8D"
+  amber: "#FF9500"
+  cat_mitos: "#D97706"
+  cat_scifi: "#38BDF8"
+  cat_terror: "#B91C1C"
+
+rules:
+  forbid_ass_marquees: true
+  forbid_top_right_bug: true
+  require_brand_v3_overlays: true
+  require_thumbnail_1280x720: true
+  thumbnail_max_mb: 2.0
+  min_plates_long: 25
+  max_seconds_per_plate: 65.0
+  require_host_in_episode: false
+  require_faction: false
+  short_max_duration_s: 90.0
+  shorts_expected: 3
+
+short_endcard:
+  bg: "#121110"
+  fg: "#F4EFE6"
+  accent: "#FF9500"
+  sub: "#A69B8D"
+  headline: "HISTORIA COMPLETA EN YOUTUBE"

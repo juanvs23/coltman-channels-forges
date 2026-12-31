@@ -1,0 +1,149 @@
+{
+  "title": "short-2-onda-p",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Un terremoto te avisa antes de llegar, pero casi nadie sabe por qué.",
+      "file": "line-0000.wav",
+      "duration_s": 4.863,
+      "pause_after_ms": 550,
+      "trimmed_ms": 1197
+    },
+    {
+      "index": 1,
+      "voice": "dato-mito-v3",
+      "text": "Espera, ¿no llega el temblor en un solo golpe?",
+      "file": "line-0001.wav",
+      "duration_s": 3.634,
+      "pause_after_ms": 550,
+      "trimmed_ms": 917
+    },
+    {
+      "index": 2,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "No. Libera dos familias de ondas dentro de la corteza terrestre.",
+      "file": "line-0002.wav",
+      "duration_s": 4.707,
+      "pause_after_ms": 550,
+      "trimmed_ms": 877
+    },
+    {
+      "index": 3,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Primero corren las ondas P, de compresión, entre cinco y ocho kilómetros por segundo.",
+      "file": "line-0003.wav",
+      "duration_s": 5.38,
+      "pause_after_ms": 550,
+      "trimmed_ms": 483
+    },
+    {
+      "index": 4,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Esas ondas P llegan primero, y suelen causar poco daño.",
+      "file": "line-0004.wav",
+      "duration_s": 4.962,
+      "pause_after_ms": 550,
+      "trimmed_ms": 228
+    },
+    {
+      "index": 5,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Detrás viajan las ondas S, más lentas, entre tres y cinco kilómetros por segundo.",
+      "file": "line-0005.wav",
+      "duration_s": 5.824,
+      "pause_after_ms": 550,
+      "trimmed_ms": 1281
+    },
+    {
+      "index": 6,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Y esas ondas S sacuden el suelo de lado a lado, y rompen estructuras.",
+      "file": "line-0006.wav",
+      "duration_s": 5.005,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1416
+    },
+    {
+      "index": 7,
+      "voice": "dato-mito-v3",
+      "text": "Entonces, hay una pequeña ventana entre el primer aviso y la sacudida.",
+      "file": "line-0007.wav",
+      "duration_s": 4.848,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1491
+    },
+    {
+      "index": 8,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Exactamente. Sistemas como ShakeAlert, en California, detectan la onda P apenas nace.",
+      "file": "line-0008.wav",
+      "duration_s": 6.265,
+      "pause_after_ms": 550,
+      "trimmed_ms": 515
+    },
+    {
+      "index": 9,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Envían una alerta electrónica casi a la velocidad de la luz.",
+      "file": "line-0009.wav",
+      "duration_s": 4.122,
+      "pause_after_ms": 550,
+      "trimmed_ms": 1149
+    },
+    {
+      "index": 10,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Así ganan segundos, o decenas de segundos, antes de que llegue la sacudida fuerte.",
+      "file": "line-0010.wav",
+      "duration_s": 5.184,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1399
+    },
+    {
+      "index": 11,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Allí está el detalle: si ya empezó a temblar, no corras por las escaleras.",
+      "file": "line-0011.wav",
+      "duration_s": 4.792,
+      "pause_after_ms": 550,
+      "trimmed_ms": 711
+    },
+    {
+      "index": 12,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Mientras la roca frena la onda S, el aviso ya llegó a tu teléfono.",
+      "file": "line-0012.wav",
+      "duration_s": 4.335,
+      "pause_after_ms": 550,
+      "trimmed_ms": 1134
+    },
+    {
+      "index": 13,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Por eso, solo sigue tu plan local si tienes decenas de segundos de aviso oficial.",
+      "file": "line-0013.wav",
+      "duration_s": 5.663,
+      "pause_after_ms": 550,
+      "trimmed_ms": 919
+    },
+    {
+      "index": 14,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Una vez que el suelo se mueve, agáchate, cúbrete y sujétate.",
+      "file": "line-0014.wav",
+      "duration_s": 4.021,
+      "pause_after_ms": 650,
+      "trimmed_ms": 971
+    },
+    {
+      "index": 15,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En el canal tienes más ciencia clara y datos verificados.",
+      "file": "line-0015.wav",
+      "duration_s": 3.275,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1427
+    }
+  ]
+}

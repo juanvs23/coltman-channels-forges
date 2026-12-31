@@ -1,0 +1,1396 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 31,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"scrim-vignette\" data-start=\"0\" data-track-index=\"0\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"scrim-bottom\" data-start=\"0\" data-track-index=\"0\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 4 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 28 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sbg-0\"> is a timeline element that contains nested <img id=\"simg-0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sbg-0",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sbg-0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sbg-1\"> is a timeline element that contains nested <img id=\"simg-1\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sbg-1",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sbg-1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sbg-2\"> is a timeline element that contains nested <img id=\"simg-2\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sbg-2",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sbg-2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sbg-3\"> is a timeline element that contains nested <img id=\"simg-3\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sbg-3",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sbg-3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sbg-4\"> is a timeline element that contains nested <img id=\"simg-4\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sbg-4",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sbg-4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sbg-5\"> is a timeline element that contains nested <img id=\"simg-5\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sbg-5",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sbg-5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"v-hook\"> is a timeline element that contains nested <div id=\"v-hook-card\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#v-hook",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"v-hook\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"v-route\"> is a timeline element that contains nested <div id=\"v-route-card\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#v-route",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"v-route\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"v-cta\"> is a timeline element that contains nested <div id=\"v-cta-card\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#v-cta",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"v-cta\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-0-0\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-0-0",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-0-0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-0-1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-0-1",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-0-1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-0-2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-0-2",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-0-2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-0-3\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-0-3",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-0-3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-1-0\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-1-0",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-1-0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-1-1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-1-1",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-1-1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-2-0\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-2-0",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-2-0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-2-1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-2-1",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-2-1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-2-2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-2-2",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-2-2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-3-0\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-3-0",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-3-0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-3-1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-3-1",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-3-1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-3-2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-3-2",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-3-2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-4-0\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-4-0",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-4-0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-4-1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-4-1",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-4-1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-4-2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-4-2",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-4-2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-5-0\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-5-0",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-5-0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"vc-5-1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#vc-5-1",
+        "dataAttributes": {},
+        "sourceFile": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"vc-5-1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 14,
+    "infoCount": 6,
+    "findings": [
+      {
+        "selector": "div.v-hook-eyebrow.accent-text",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 360.94,
+          "y": 234.91,
+          "width": 355.94,
+          "height": 28.2
+        },
+        "time": 2.788,
+        "rect": {
+          "left": 360.94,
+          "top": 234.91,
+          "right": 716.88,
+          "bottom": 263.11,
+          "width": 355.94,
+          "height": 28.2
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "§ Mesina · Octubre 1347",
+        "message": "<div> \"§ Mesina · Octubre 1347\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.788,
+        "lastSeen": 2.788,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.788
+        ]
+      },
+      {
+        "selector": "div.v-hook-title",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 164.33,
+          "y": 254.47,
+          "width": 751.04,
+          "height": 96.07
+        },
+        "time": 2.788,
+        "rect": {
+          "left": 164.33,
+          "top": 254.47,
+          "right": 915.37,
+          "bottom": 350.54,
+          "width": 751.04,
+          "height": 96.07
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "El barco que trajo la muerte",
+        "message": "<div> \"El barco que trajo la muerte\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.788,
+        "lastSeen": 2.788,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.788
+        ]
+      },
+      {
+        "selector": "#vc-0-0 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 127.55,
+          "y": 1467.69,
+          "width": 824.89,
+          "height": 63
+        },
+        "time": 2.788,
+        "rect": {
+          "left": 127.55,
+          "top": 1467.69,
+          "right": 952.44,
+          "bottom": 1530.69,
+          "width": 824.89,
+          "height": 63
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Mesina recibe tres galeras de Génova, en",
+        "message": "<div> \"Mesina recibe tres galeras de Génova, en\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.788,
+        "lastSeen": 2.788,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.788
+        ]
+      },
+      {
+        "selector": "#vc-0-3 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 417.89,
+          "y": 1467.69,
+          "width": 244.2,
+          "height": 63
+        },
+        "time": 8.363,
+        "rect": {
+          "left": 417.89,
+          "top": 1467.69,
+          "right": 662.09,
+          "bottom": 1530.69,
+          "width": 244.2,
+          "height": 63
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "agonizando.",
+        "message": "<div> \"agonizando.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.363,
+        "lastSeen": 8.363,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.363
+        ]
+      },
+      {
+        "selector": "#vc-2-1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 85.09,
+          "y": 1467.69,
+          "width": 909.8,
+          "height": 63
+        },
+        "time": 19.513,
+        "rect": {
+          "left": 85.09,
+          "top": 1467.69,
+          "right": 994.89,
+          "bottom": 1530.69,
+          "width": 909.8,
+          "height": 63
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "soldados ni cañones. Trae hombres enfermos",
+        "message": "<div> \"soldados ni cañones. Trae hombres enfermos\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.513,
+        "lastSeen": 19.513,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.513
+        ]
+      },
+      {
+        "selector": "div.v-route-eyebrow",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 92.69,
+          "y": 258.52,
+          "width": 364.08,
+          "height": 23.44
+        },
+        "time": 25.088,
+        "rect": {
+          "left": 92.69,
+          "top": 258.52,
+          "right": 456.77,
+          "bottom": 281.96,
+          "width": 364.08,
+          "height": 23.44
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Recorte · Ruta desde Mesina",
+        "message": "<div> \"Recorte · Ruta desde Mesina\" is outside the safe area: TikTok (left edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.088,
+        "lastSeen": 25.088,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.088
+        ]
+      },
+      {
+        "selector": "div.v-route-title",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 92.01,
+          "y": 276.52,
+          "width": 405.74,
+          "height": 60.94
+        },
+        "time": 25.088,
+        "rect": {
+          "left": 92.01,
+          "top": 276.52,
+          "right": 497.75,
+          "bottom": 337.46,
+          "width": 405.74,
+          "height": 60.94
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Hacia el Mediterráneo",
+        "message": "<div> \"Hacia el Mediterráneo\" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.088,
+        "lastSeen": 25.088,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.088
+        ]
+      },
+      {
+        "selector": "#vc-3-0 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 126.98,
+          "y": 1467.69,
+          "width": 826.04,
+          "height": 63
+        },
+        "time": 25.088,
+        "rect": {
+          "left": 126.98,
+          "top": 1467.69,
+          "right": 953.02,
+          "bottom": 1530.69,
+          "width": 826.04,
+          "height": 63
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "La razón es simple: ese barco llega a otro",
+        "message": "<div> \"La razón es simple: ese barco llega a otro\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.088,
+        "lastSeen": 25.088,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.088
+        ]
+      },
+      {
+        "selector": "#vc-4-0 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 114.06,
+          "y": 1467.69,
+          "width": 851.88,
+          "height": 63
+        },
+        "time": 30.663,
+        "rect": {
+          "left": 114.06,
+          "top": 1467.69,
+          "right": 965.94,
+          "bottom": 1530.69,
+          "width": 851.88,
+          "height": 63
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Y entonces, la enfermedad sigue el mismo",
+        "message": "<div> \"Y entonces, la enfermedad sigue el mismo\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 30.663,
+        "lastSeen": 30.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.663
+        ]
+      },
+      {
+        "selector": "#vc-4-1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 135.09,
+          "y": 1467.69,
+          "width": 809.8,
+          "height": 63
+        },
+        "time": 36.238,
+        "rect": {
+          "left": 135.09,
+          "top": 1467.69,
+          "right": 944.89,
+          "bottom": 1530.69,
+          "width": 809.8,
+          "height": 63
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "camino. Sale de Mesina y entra en otros",
+        "message": "<div> \"camino. Sale de Mesina y entra en otros\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 36.238,
+        "lastSeen": 36.238,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          36.238
+        ]
+      },
+      {
+        "selector": "#vc-5-0 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 146.02,
+          "y": 1467.69,
+          "width": 787.96,
+          "height": 63
+        },
+        "time": 41.813,
+        "rect": {
+          "left": 146.02,
+          "top": 1467.69,
+          "right": 933.98,
+          "bottom": 1530.69,
+          "width": 787.96,
+          "height": 63
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "En varios puertos, cierran las puertas a",
+        "message": "<div> \"En varios puertos, cierran las puertas a\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 41.813,
+        "lastSeen": 41.813,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          41.813
+        ]
+      },
+      {
+        "selector": "div.v-cta-label.accent-text",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 205.3,
+          "y": 1357.75,
+          "width": 293.1,
+          "height": 24.09
+        },
+        "time": 47.388,
+        "rect": {
+          "left": 205.3,
+          "top": 1357.75,
+          "right": 498.4,
+          "bottom": 1381.84,
+          "width": 293.1,
+          "height": 24.09
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Expediente completo",
+        "message": "<div> \"Expediente completo\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 47.388,
+        "lastSeen": 47.388,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          47.388
+        ]
+      },
+      {
+        "selector": "div.v-cta-line",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 205.59,
+          "y": 1374.45,
+          "width": 601.21,
+          "height": 64.38
+        },
+        "time": 47.388,
+        "rect": {
+          "left": 205.59,
+          "top": 1374.45,
+          "right": 806.8,
+          "bottom": 1438.83,
+          "width": 601.21,
+          "height": 64.38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "La historia entera está en el canal",
+        "message": "<div> \"La historia entera está en el canal\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 47.388,
+        "lastSeen": 47.388,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          47.388
+        ]
+      },
+      {
+        "selector": "div.v-cta-sub",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 206.47,
+          "y": 1441.74,
+          "width": 280.77,
+          "height": 24.92
+        },
+        "time": 47.388,
+        "rect": {
+          "left": 206.47,
+          "top": 1441.74,
+          "right": 487.24,
+          "bottom": 1466.66,
+          "width": 280.77,
+          "height": 24.92
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Video relacionado abajo ↓",
+        "message": "<div> \"Video relacionado abajo ↓\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 47.388,
+        "lastSeen": 47.388,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          47.388
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.788,
+        "selector": "#simg-0",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -51.99,
+          "top": -81.12,
+          "right": 1119.27,
+          "bottom": 2001.12,
+          "width": 1171.26,
+          "height": 2082.24
+        },
+        "containerSelector": "#sbg-0",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 51.99,
+          "right": 39.27,
+          "top": 81.12,
+          "bottom": 81.12
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "simg-0",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -51.99,
+          "y": -81.12,
+          "width": 1171.26,
+          "height": 2082.24
+        },
+        "firstSeen": 2.788,
+        "lastSeen": 8.363,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          2.788,
+          8.363
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 13.938,
+        "selector": "#simg-1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -52.16,
+          "top": -81.7,
+          "right": 1119.75,
+          "bottom": 2001.7,
+          "width": 1171.91,
+          "height": 2083.39
+        },
+        "containerSelector": "#sbg-1",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 52.16,
+          "right": 39.75,
+          "top": 81.7,
+          "bottom": 81.7
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "simg-1",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -52.16,
+          "y": -81.7,
+          "width": 1171.91,
+          "height": 2083.39
+        },
+        "firstSeen": 13.938,
+        "lastSeen": 13.938,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.938
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 19.513,
+        "selector": "#simg-2",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -56.73,
+          "top": -100.9,
+          "right": 1136.78,
+          "bottom": 2020.9,
+          "width": 1193.51,
+          "height": 2121.79
+        },
+        "containerSelector": "#sbg-2",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 56.73,
+          "right": 56.78,
+          "top": 100.9,
+          "bottom": 100.9
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "simg-2",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -56.73,
+          "y": -100.9,
+          "width": 1193.51,
+          "height": 2121.79
+        },
+        "firstSeen": 19.513,
+        "lastSeen": 19.513,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.513
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 25.088,
+        "selector": "#simg-3",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -62.4,
+          "top": -124.7,
+          "right": 1157.9,
+          "bottom": 2044.7,
+          "width": 1220.29,
+          "height": 2169.41
+        },
+        "containerSelector": "#sbg-3",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 62.4,
+          "right": 77.9,
+          "top": 124.7,
+          "bottom": 124.7
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "simg-3",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -62.4,
+          "y": -124.7,
+          "width": 1220.29,
+          "height": 2169.41
+        },
+        "firstSeen": 25.088,
+        "lastSeen": 30.663,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          25.088,
+          30.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 30.663,
+        "selector": "#simg-4",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -46.98,
+          "top": -60.1,
+          "right": 1100.62,
+          "bottom": 1980.1,
+          "width": 1147.61,
+          "height": 2040.19
+        },
+        "containerSelector": "#sbg-4",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 46.98,
+          "right": 20.62,
+          "top": 60.1,
+          "bottom": 60.1
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "simg-4",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -46.98,
+          "y": -60.1,
+          "width": 1147.61,
+          "height": 2040.19
+        },
+        "firstSeen": 30.663,
+        "lastSeen": 36.238,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          30.663,
+          36.238
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 41.813,
+        "selector": "#simg-5",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -62.16,
+          "top": -123.65,
+          "right": 1156.94,
+          "bottom": 2043.65,
+          "width": 1219.1,
+          "height": 2167.3
+        },
+        "containerSelector": "#sbg-5",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 62.16,
+          "right": 76.94,
+          "top": 123.65,
+          "bottom": 123.65
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "simg-5",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -62.16,
+          "y": -123.65,
+          "width": 1219.1,
+          "height": 2167.3
+        },
+        "firstSeen": 41.813,
+        "lastSeen": 47.388,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          41.813,
+          47.388
+        ]
+      }
+    ],
+    "duration": 50.176,
+    "samples": [
+      2.788,
+      8.363,
+      13.938,
+      19.513,
+      25.088,
+      30.663,
+      36.238,
+      41.813,
+      47.388
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 20,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.788,
+      13.938,
+      25.088,
+      36.238,
+      47.388
+    ],
+    "checked": 3,
+    "passed": 3
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"Expediente completo\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Expediente completo",
+        "selector": "div.v-cta-label.accent-text",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 208.33,
+          "y": 1357.75,
+          "width": 293.09,
+          "height": 24.09
+        },
+        "time": 44.934,
+        "times": [
+          44.934,
+          44.934
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 5.242,
+        "elements": [
+          {
+            "selector": "div.v-cta-label.accent-text",
+            "text": "Expediente completo",
+            "fontPx": 20,
+            "time": 44.934,
+            "seconds": 5.242
+          },
+          {
+            "selector": "div.v-cta-sub",
+            "text": "Video relacionado abajo ↓",
+            "fontPx": 21,
+            "time": 44.934,
+            "seconds": 5.242
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 402
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "921c43b9-e886-4a25-8a38-8e3d76c7f88f",
+    "revision": "50ad3aeb-9c10-4aa7-a615-335e7c7848c8",
+    "report": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/peste-negra/remake-v3/shorts/composition-short-1/.hyperframes/artifacts/checks/921c43b9-e886-4a25-8a38-8e3d76c7f88f.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.104",
+    "updateAvailable": false
+  }
+}

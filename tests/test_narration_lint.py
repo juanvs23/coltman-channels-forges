@@ -376,7 +376,13 @@ class TheSpokenWordsCase(unittest.TestCase):
     def test_a_speaker_mark_is_not_a_spoken_word(self) -> None:
         text = "NARRADOR (VO): Uno dos tres.\nNARRADOR (VO): Cuatro cinco.\nPERSONAJE (reo): Seis."
         self.assertEqual(narration_lint.spoken_words(text), 6)
+        self.assertEqual(narration_lint.spoken_words("CONTRAPARTE (MITO): Siete ocho."), 2)
         self.assertEqual(narration_lint.spoken_words("Sin marcas aqui."), 3)
+        dual_scene = {"turns": [
+            {"role": "dialogue", "speaker": "MITO", "text": "Uno dos."},
+            {"role": "narration", "text": "Tres cuatro cinco."},
+        ]}
+        self.assertEqual(narration_lint.spoken_words(narration_lint.scene_text(dual_scene)), 5)
 
 class TheDeliveryBandCase(unittest.TestCase):
     def _lines(self, words_per_line: int, count: int, pause_ms: int = 600) -> list:
@@ -519,6 +525,37 @@ class TheFlagsCase(unittest.TestCase):
             run = lambda *extra: subprocess.run([sys.executable, str(ROOT / "tools" / "narration_lint.py"), str(path), *extra], capture_output=True, text=True)
             self.assertEqual(run().returncode, 0)
             self.assertEqual(run("--ceiling", "4").returncode, 1)
+
+
+class TheGenreCraftsCase(unittest.TestCase):
+    def test_may_regime_allows_opt_in_suspense(self) -> None:
+        self.assertEqual(narration_lint.lint_crafts({"lines": [line("La puerta quedó abierta.")]}, ["suspense"], "lore-canon"), [])
+
+    def test_may_not_regime_allows_explainer_and_analysis_and_refuses_fiction(self) -> None:
+        self.assertEqual(narration_lint.lint_crafts({"lines": [line("Un paquete UDP.")]}, ["explainer", "analysis"], "technical-documentation"), [])
+        self.assertEqual(narration_lint.lint_lenses(["mcphee", "feynman", "talese"], "current-affairs"), [])
+        found = narration_lint.lint_crafts({"lines": [line("Un paquete UDP.")]}, ["fantasy"], "technical-documentation")
+        self.assertTrue(any("not allowed on regime" in f for f in found), found)
+        bad_lens = narration_lint.lint_lenses(["sanderson"], "current-affairs")
+        self.assertTrue(any("not allowed on regime" in f for f in bad_lens), bad_lens)
+        self.assertEqual(narration_lint.lint_lenses(["sanderson", "tolkien", "martin"], "lore-canon"), [])
+        too_many_crafts = narration_lint.lint_crafts({"lines": []}, ["horror", "suspense", "sci-fi", "fantasy"], "fiction-original")
+        self.assertTrue(any("max 3" in f for f in too_many_crafts), too_many_crafts)
+        too_many_lenses = narration_lint.lint_lenses(["hitchcock", "poe", "king", "jackson"], "fiction-original")
+        self.assertTrue(any("max 3" in f for f in too_many_lenses), too_many_lenses)
+
+    def test_horror_cliche_density_and_unknown_craft(self) -> None:
+        cliche_doc = {"lines": [line("Sintió sudor frío y sangre helada en las tinieblas.")]}
+        found = narration_lint.lint_crafts(cliche_doc, ["horror"], "fiction-original")
+        self.assertTrue(any("horror cliché density" in f for f in found), found)
+        unknown = narration_lint.lint_crafts({"lines": []}, ["romance"], "fiction-original")
+        self.assertTrue(any("unknown craft" in f for f in unknown), unknown)
+
+    def test_forbidden_ai_connectors_are_caught_universally(self) -> None:
+        doc = {"lines": [line("La puerta estaba abierta. Sin embargo, nadie entró. En resumen, era tarde.", "s1", ["c1"])]}
+        found = narration_lint.lint(doc)
+        self.assertTrue(any("connector:" in f and "Sin embargo" in f for f in found), found)
+        self.assertTrue(any("connector:" in f and "En resumen" in f for f in found), found)
 
 
 if __name__ == "__main__":

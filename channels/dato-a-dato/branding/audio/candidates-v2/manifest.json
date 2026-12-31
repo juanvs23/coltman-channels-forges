@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "dato-narradora-v2",
+    "take": 0,
+    "wav": "candidates-v2/dato-narradora-v2/take-0.wav",
+    "bytes": 990764,
+    "seconds": 19.6
+  },
+  {
+    "slug": "dato-narradora-v2",
+    "take": 1,
+    "wav": "candidates-v2/dato-narradora-v2/take-1.wav",
+    "bytes": 994604,
+    "seconds": 17.2
+  },
+  {
+    "slug": "dato-narradora-v2",
+    "take": 2,
+    "wav": "candidates-v2/dato-narradora-v2/take-2.wav",
+    "bytes": 879404,
+    "seconds": 15.4
+  },
+  {
+    "slug": "dato-narradora-v2",
+    "take": 3,
+    "wav": "candidates-v2/dato-narradora-v2/take-3.wav",
+    "bytes": 879404,
+    "seconds": 15.9
+  },
+  {
+    "slug": "dato-narradora-v2",
+    "take": 4,
+    "wav": "candidates-v2/dato-narradora-v2/take-4.wav",
+    "bytes": 925484,
+    "seconds": 16.3
+  },
+  {
+    "slug": "dato-mito-v2",
+    "take": 0,
+    "wav": "candidates-v2/dato-mito-v2/take-0.wav",
+    "bytes": 925484,
+    "seconds": 16.1
+  },
+  {
+    "slug": "dato-mito-v2",
+    "take": 1,
+    "wav": "candidates-v2/dato-mito-v2/take-1.wav",
+    "bytes": 971564,
+    "seconds": 16.9
+  },
+  {
+    "slug": "dato-mito-v2",
+    "take": 2,
+    "wav": "candidates-v2/dato-mito-v2/take-2.wav",
+    "bytes": 1017644,
+    "seconds": 17.6
+  },
+  {
+    "slug": "dato-mito-v2",
+    "take": 3,
+    "wav": "candidates-v2/dato-mito-v2/take-3.wav",
+    "bytes": 1021484,
+    "seconds": 17.7
+  }
+]

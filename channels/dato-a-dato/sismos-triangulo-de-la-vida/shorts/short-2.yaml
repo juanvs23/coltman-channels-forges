@@ -1,0 +1,176 @@
+episode: short-2-onda-p
+title: La onda P te avisa antes del golpe
+channel: dato-a-dato
+target_duration_s: 86
+destination: channel
+lines:
+- n: 1
+  scene: s1
+  voice: narration
+  text: Un terremoto te avisa antes de llegar, pero casi nadie sabe por qué.
+  pause_after_ms: 550
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+  emotion_context: intriga científica de apertura
+  claims:
+  - c-ondas-p-s
+- n: 2
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: Espera, ¿no llega el temblor en un solo golpe?
+  pause_after_ms: 550
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+  emotion_context: duda común del espectador
+- n: 3
+  scene: s1
+  voice: narration
+  text: No. Libera dos familias de ondas dentro de la corteza terrestre.
+  pause_after_ms: 550
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  claims:
+  - c-ondas-p-s
+- n: 4
+  scene: s1
+  voice: narration
+  text: Primero corren las ondas P, de compresión, entre cinco y ocho kilómetros por
+    segundo.
+  pause_after_ms: 550
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  claims:
+  - c-ondas-p-s
+- n: 5
+  scene: s1
+  voice: narration
+  text: Esas ondas P llegan primero, y suelen causar poco daño.
+  pause_after_ms: 550
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  claims:
+  - c-ondas-p-s
+- n: 6
+  scene: s1
+  voice: narration
+  text: Detrás viajan las ondas S, más lentas, entre tres y cinco kilómetros por segundo.
+  pause_after_ms: 550
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  claims:
+  - c-ondas-p-s
+- n: 7
+  scene: s1
+  voice: narration
+  text: Y esas ondas S sacuden el suelo de lado a lado, y rompen estructuras.
+  pause_after_ms: 600
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: amenaza física de las ondas S
+  claims:
+  - c-ondas-p-s
+- n: 8
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: Entonces, hay una pequeña ventana entre el primer aviso y la sacudida.
+  pause_after_ms: 600
+  emotion:
+    emotion: surprised
+    intensity: 0.35
+  emotion_context: comprensión de la diferencia de velocidades
+- n: 9
+  scene: s1
+  voice: narration
+  text: Exactamente. Sistemas como ShakeAlert, en California, detectan la onda P apenas
+    nace.
+  pause_after_ms: 550
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: avance tecnológico positivo
+  claims:
+  - c-alerta-segundos
+- n: 10
+  scene: s1
+  voice: narration
+  text: Envían una alerta electrónica casi a la velocidad de la luz.
+  pause_after_ms: 550
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  emotion_context: ventaja real de la alerta temprana
+  claims:
+  - c-alerta-segundos
+- n: 11
+  scene: s1
+  voice: narration
+  text: Así ganan segundos, o decenas de segundos, antes de que llegue la sacudida
+    fuerte.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.45
+  emotion_context: tiempo valioso para protegerse
+  claims:
+  - c-alerta-segundos
+- n: 12
+  scene: s1
+  voice: narration
+  text: 'Allí está el detalle: si ya empezó a temblar, no corras por las escaleras.'
+  pause_after_ms: 550
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  emotion_context: límite práctico y sereno
+  claims:
+  - c-usgs-rechaza
+- n: 13
+  scene: s1
+  voice: narration
+  text: Mientras la roca frena la onda S, el aviso ya llegó a tu teléfono.
+  pause_after_ms: 550
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  emotion_context: contraste físico favorable a la alerta
+  claims:
+  - c-alerta-segundos
+- n: 14
+  scene: s1
+  voice: narration
+  text: Por eso, solo sigue tu plan local si tienes decenas de segundos de aviso oficial.
+  pause_after_ms: 550
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  claims:
+  - c-alerta-segundos
+- n: 15
+  scene: s1
+  voice: narration
+  text: Una vez que el suelo se mueve, agáchate, cúbrete y sujétate.
+  pause_after_ms: 650
+  emotion:
+    emotion: happy
+    intensity: 0.42
+  emotion_context: regla clara que protege
+  claims:
+  - c-usgs-rechaza
+- n: 16
+  scene: s1
+  voice: narration
+  text: En el canal tienes más ciencia clara y datos verificados.
+  pause_after_ms: 900
+  emotion:
+    emotion: happy
+    intensity: 0.45
+  emotion_context: invitación cálida al canal

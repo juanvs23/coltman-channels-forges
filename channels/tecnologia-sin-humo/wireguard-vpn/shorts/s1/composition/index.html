@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>wireguard-s1-que-es</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1080px; height: 1920px; overflow: hidden;
+    background: #090D10; color: #F4F6F8;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+  .bg-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(133,230,57,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(133,230,57,0.06) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+  .progress-wrap { position: absolute; top: 0; left: 0; width: 1080px; height: 12px; background: #141A1F; z-index: 20; }
+  .progress-bar { height: 100%; width: 0%; background: #85E639; }
+  .scene {
+    position: absolute; inset: 0; padding: 110px 64px 160px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .header { display: flex; justify-content: space-between; align-items: center; }
+  .badge {
+    border: 2px solid #85E639; border-radius: 10px; padding: 10px 22px;
+    font-family: "JetBrains Mono", monospace; font-size: 26px; font-weight: 700;
+    background: rgba(14,19,24,0.88);
+  }
+  .src-pill {
+    border: 1.5px solid #2A343E; border-radius: 999px; padding: 10px 20px;
+    font-family: "JetBrains Mono", monospace; font-size: 21px; color: #9BA6B2;
+    background: rgba(14,19,24,0.88);
+  }
+  .hero { text-align: center; margin-top: 20px; }
+  .logo-row {
+    display: inline-flex; align-items: center; gap: 20px;
+    font-size: 30px; font-weight: 800; letter-spacing: 0.05em; color: #D7DEE6; margin-bottom: 30px;
+  }
+  .title { font-size: 90px; font-weight: 900; line-height: 1.02; letter-spacing: -0.03em; }
+  .subtitle { font-size: 36px; color: #9BA6B2; margin-top: 18px; font-weight: 500; }
+  .card {
+    background: #10161B; border: 3px solid #85E639; border-radius: 26px;
+    padding: 58px 48px; text-align: center;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.45);
+  }
+  .card-kicker {
+    font-family: "JetBrains Mono", monospace; font-size: 30px; font-weight: 800;
+    letter-spacing: 0.08em; margin-bottom: 24px;
+  }
+  .card-body { font-size: 42px; font-weight: 700; line-height: 1.32; color: #F4F6F8; }
+  .cta-pill {
+    position: absolute; bottom: 64px; left: 64px; right: 64px;
+    color: #090D10; font-size: 32px; font-weight: 900;
+    text-align: center; padding: 20px 28px; border-radius: 16px;
+  }
+  @keyframes kf-bounce {
+    0% { opacity: 0; transform: translateY(24px) scale(0.95); }
+    60% { opacity: 1; transform: translateY(-8px) scale(1.02); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @keyframes kf-shake {
+    0% { opacity: 0; transform: translateX(0); }
+    25% { opacity: 1; transform: translateX(-10px); }
+    50% { transform: translateX(8px); }
+    75% { transform: translateX(-5px); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes kf-slide {
+    0% { opacity: 0; transform: translateY(16px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  .anim-bounce { animation: kf-bounce 0.46s cubic-bezier(0.22,1,0.36,1) both; }
+  .anim-shake { animation: kf-shake 0.42s ease-out both; }
+  .anim-slide, .anim-type { animation: kf-slide 0.34s ease-out both; }
+</style>
+</head>
+<body>
+<div data-hf-root data-composition-id="wireguard-s1-que-es" data-width="1080" data-height="1920" data-fps="30" data-duration="85.95">
+  <div class="bg-grid"></div>
+  <div class="progress-wrap"><div class="progress-bar" id="pbar"></div></div>
+  <audio id="audio" src="assets/short-audio.wav" data-start="0" data-duration="85.95"></audio>
+  
+  <section class="scene" id="sc-0" data-start="0.00" data-duration="5.55">
+    <div class="header">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · NDSS 2017</div>
+    </div>
+    <div class="hero">
+      <div class="logo-row"><svg viewBox="0 0 280 280" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><span>TECNOLOGÍA <b style="color:#85E639">SIN HUMO</b></span></div>
+      <h1 class="title">WIREGUARD</h1>
+      <p class="subtitle">No es magia: es un túnel de kernel</p>
+    </div>
+    <div class="card anim-shake" style="border-color:#F87171">
+      <div class="card-kicker" style="color:#F87171">SIN HUMO</div>
+      <div class="card-body">Una VPN no te vuelve invisible. Solo le cambia el dueño a tus datos.</div>
+    </div>
+    <div class="cta-pill" style="background:#85E639">Video completo en el canal · WireGuard (15:02) ↓</div>
+  </section>
+  <section class="scene" id="sc-1" data-start="5.55" data-duration="8.57">
+    <div class="header">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · NDSS 2017</div>
+    </div>
+    <div class="hero">
+      <div class="logo-row"><svg viewBox="0 0 280 280" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><span>TECNOLOGÍA <b style="color:#85E639">SIN HUMO</b></span></div>
+      <h1 class="title">WIREGUARD</h1>
+      <p class="subtitle">No es magia: es un túnel de kernel</p>
+    </div>
+    <div class="card anim-bounce" style="border-color:#85E639">
+      <div class="card-kicker" style="color:#85E639">DATO CLAVE</div>
+      <div class="card-body">Y aun así, medio internet paga suscripciones mensuales por algo que Linux ya trae gratis dentro del kernel.</div>
+    </div>
+    <div class="cta-pill" style="background:#85E639">Video completo en el canal · WireGuard (15:02) ↓</div>
+  </section>
+  <section class="scene" id="sc-2" data-start="14.12" data-duration="5.93">
+    <div class="header">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · NDSS 2017</div>
+    </div>
+    <div class="hero">
+      <div class="logo-row"><svg viewBox="0 0 280 280" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><span>TECNOLOGÍA <b style="color:#85E639">SIN HUMO</b></span></div>
+      <h1 class="title">WIREGUARD</h1>
+      <p class="subtitle">No es magia: es un túnel de kernel</p>
+    </div>
+    <div class="card anim-slide" style="border-color:#85E639">
+      <div class="card-kicker" style="color:#85E639">EN DETALLE</div>
+      <div class="card-body">Se llama WireGuard. Veamos qué hace de verdad, sin marketing.</div>
+    </div>
+    <div class="cta-pill" style="background:#85E639">Video completo en el canal · WireGuard (15:02) ↓</div>
+  </section>
+  <section class="scene" id="sc-3" data-start="20.05" data-duration="6.49">
+    <div class="header">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · NDSS 2017</div>
+    </div>
+    <div class="hero">
+      <div class="logo-row"><svg viewBox="0 0 280 280" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><span>TECNOLOGÍA <b style="color:#85E639">SIN HUMO</b></span></div>
+      <h1 class="title">WIREGUARD</h1>
+      <p class="subtitle">No es magia: es un túnel de kernel</p>
+    </div>
+    <div class="card anim-slide" style="border-color:#85E639">
+      <div class="card-kicker" style="color:#85E639">EN DETALLE</div>
+      <div class="card-body">WireGuard es un protocolo y túnel VPN de capa tres diseñado para ser simple, rápido y moderno.</div>
+    </div>
+    <div class="cta-pill" style="background:#85E639">Video completo en el canal · WireGuard (15:02) ↓</div>
+  </section>
+  <section class="scene" id="sc-4" data-start="26.54" data-duration="10.71">
+    <div class="header">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · NDSS 2017</div>
+    </div>
+    <div class="hero">
+      <div class="logo-row"><svg viewBox="0 0 280 280" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><span>TECNOLOGÍA <b style="color:#85E639">SIN HUMO</b></span></div>
+      <h1 class="title">WIREGUARD</h1>
+      <p class="subtitle">No es magia: es un túnel de kernel</p>
+    </div>
+    <div class="card anim-bounce" style="border-color:#85E639">
+      <div class="card-kicker" style="color:#85E639">VERIFICADO</div>
+      <div class="card-body">Vive integrado en el núcleo oficial de Linux desde la versión 5.6, lanzada el 29 mar 2020, bajo licencia GPLv2.</div>
+    </div>
+    <div class="cta-pill" style="background:#85E639">Video completo en el canal · WireGuard (15:02) ↓</div>
+  </section>
+  <section class="scene" id="sc-5" data-start="37.25" data-duration="3.95">
+    <div class="header">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · NDSS 2017</div>
+    </div>
+    <div class="hero">
+      <div class="logo-row"><svg viewBox="0 0 280 280" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><span>TECNOLOGÍA <b style="color:#85E639">SIN HUMO</b></span></div>
+      <h1 class="title">WIREGUARD</h1>
+      <p class="subtitle">No es magia: es un túnel de kernel</p>
+    </div>
+    <div class="card anim-bounce" style="border-color:#85E639">
+      <div class="card-kicker" style="color:#85E639">DATO CLAVE</div>
+      <div class="card-body">¿Qué significa que viva dentro del kernel?</div>
+    </div>
+    <div class="cta-pill" style="background:#85E639">Video completo en el canal · WireGuard (15:02) ↓</div>
+  </section>
+  <section class="scene" id="sc-6" data-start="41.21" data-duration="7.43">
+    <div class="header">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · NDSS 2017</div>
+    </div>
+    <div class="hero">
+      <div class="logo-row"><svg viewBox="0 0 280 280" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><span>TECNOLOGÍA <b style="color:#85E639">SIN HUMO</b></span></div>
+      <h1 class="title">WIREGUARD</h1>
+      <p class="subtitle">No es magia: es un túnel de kernel</p>
+    </div>
+    <div class="card anim-bounce" style="border-color:#85E639">
+      <div class="card-kicker" style="color:#85E639">VERIFICADO</div>
+      <div class="card-body">Que no tiene que estar saltando paquetes todo el tiempo entre el espacio de usuario y el núcleo como hacen los túneles clásicos.</div>
+    </div>
+    <div class="cta-pill" style="background:#85E639">Video completo en el canal · WireGuard (15:02) ↓</div>
+  </section>
+  <section class="scene" id="sc-7" data-start="48.63" data-duration="4.48">
+    <div class="header">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · NDSS 2017</div>
+    </div>
+    <div class="hero">
+      <div class="logo-row"><svg viewBox="0 0 280 280" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><span>TECNOLOGÍA <b style="color:#85E639">SIN HUMO</b></span></div>
+      <h1 class="title">WIREGUARD</h1>
+      <p class="subtitle">No es magia: es un túnel de kernel</p>
+    </div>
+    <div class="card anim-bounce" style="border-color:#85E639">
+      <div class="card-kicker" style="color:#85E639">DATO CLAVE</div>
+      <div class="card-body">Aquí aparece el número que hizo ruido en toda la industria.</div>
+    </div>
+    <div class="cta-pill" style="background:#85E639">Video completo en el canal · WireGuard (15:02) ↓</div>
+  </section>
+  <section class="scene" id="sc-8" data-start="53.11" data-duration="9.71">
+    <div class="header">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · NDSS 2017</div>
+    </div>
+    <div class="hero">
+      <div class="logo-row"><svg viewBox="0 0 280 280" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><span>TECNOLOGÍA <b style="color:#85E639">SIN HUMO</b></span></div>
+      <h1 class="title">WIREGUARD</h1>
+      <p class="subtitle">No es magia: es un túnel de kernel</p>
+    </div>
+    <div class="card anim-bounce" style="border-color:#85E639">
+      <div class="card-kicker" style="color:#85E639">DATO CLAVE</div>
+      <div class="card-body">Según su artículo técnico publicado en NDSS 2017, su código entero para Linux cabe en menos de 4,000 líneas.</div>
+    </div>
+    <div class="cta-pill" style="background:#85E639">Video completo en el canal · WireGuard (15:02) ↓</div>
+  </section>
+  <section class="scene" id="sc-9" data-start="62.82" data-duration="6.12">
+    <div class="header">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · NDSS 2017</div>
+    </div>
+    <div class="hero">
+      <div class="logo-row"><svg viewBox="0 0 280 280" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><span>TECNOLOGÍA <b style="color:#85E639">SIN HUMO</b></span></div>
+      <h1 class="title">WIREGUARD</h1>
+      <p class="subtitle">No es magia: es un túnel de kernel</p>
+    </div>
+    <div class="card anim-slide" style="border-color:#85E639">
+      <div class="card-kicker" style="color:#85E639">EN DETALLE</div>
+      <div class="card-body">Para ponerlo en perspectiva: OpenVPN e IPsec son catedrales de código heredado.</div>
+    </div>
+    <div class="cta-pill" style="background:#85E639">Video completo en el canal · WireGuard (15:02) ↓</div>
+  </section>
+  <section class="scene" id="sc-10" data-start="68.94" data-duration="6.24">
+    <div class="header">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · NDSS 2017</div>
+    </div>
+    <div class="hero">
+      <div class="logo-row"><svg viewBox="0 0 280 280" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><span>TECNOLOGÍA <b style="color:#85E639">SIN HUMO</b></span></div>
+      <h1 class="title">WIREGUARD</h1>
+      <p class="subtitle">No es magia: es un túnel de kernel</p>
+    </div>
+    <div class="card anim-shake" style="border-color:#F87171">
+      <div class="card-kicker" style="color:#F87171">SIN HUMO</div>
+      <div class="card-body">Si un fallo tonto se esconde ahí, buena suerte encontrándolo antes que el atacante.</div>
+    </div>
+    <div class="cta-pill" style="background:#85E639">Video completo en el canal · WireGuard (15:02) ↓</div>
+  </section>
+  <section class="scene" id="sc-11" data-start="75.18" data-duration="10.77">
+    <div class="header">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · NDSS 2017</div>
+    </div>
+    <div class="hero">
+      <div class="logo-row"><svg viewBox="0 0 280 280" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><span>TECNOLOGÍA <b style="color:#85E639">SIN HUMO</b></span></div>
+      <h1 class="title">WIREGUARD</h1>
+      <p class="subtitle">No es magia: es un túnel de kernel</p>
+    </div>
+    <div class="card anim-bounce" style="border-color:#85E639">
+      <div class="card-kicker" style="color:#85E639">VERIFICADO</div>
+      <div class="card-body">Menos líneas no significa menos seguridad. Significa menos escondites para los errores y una auditoría externa mucho más rápida.</div>
+    </div>
+    <div class="cta-pill" style="background:#85E639">Video completo en el canal · WireGuard (15:02) ↓</div>
+  </section>
+</div>
+<script>
+const TOTAL = 85.95;
+function applyTime(t) {
+  const bar = document.getElementById('pbar');
+  if (bar) bar.style.width = Math.min(100, Math.max(0, (t / TOTAL) * 100)).toFixed(2) + '%';
+}
+window.__hfSetTime = applyTime;
+window.addEventListener('hf-seek', (e) => applyTime((e.detail && e.detail.time) || 0));
+applyTime(0);
+</script>
+</body>
+</html>

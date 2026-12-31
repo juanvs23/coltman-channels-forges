@@ -1,0 +1,42 @@
+{
+  "roof_table_creak": {
+    "name": "wood-creak",
+    "at_s": 17.86,
+    "line": 6
+  },
+  "pancake_creak": {
+    "name": "wood-creak",
+    "at_s": 74.296,
+    "line": 19
+  },
+  "s_wave_shake": {
+    "name": "quake-rumble",
+    "at_s": 132.096,
+    "line": 32
+  },
+  "room_shake": {
+    "name": "quake-rumble",
+    "at_s": 269.558,
+    "line": 59
+  },
+  "books_fall": {
+    "name": "fall-whistle",
+    "at_s": 275.238,
+    "line": 60
+  },
+  "sofa_slide_hit": {
+    "name": "object-crash",
+    "at_s": 278.998,
+    "line": 61
+  },
+  "glass_shatter": {
+    "name": "glass-break",
+    "at_s": 301.156,
+    "line": 66
+  },
+  "door_slam": {
+    "name": "object-crash",
+    "at_s": 359.3,
+    "line": 78
+  }
+}

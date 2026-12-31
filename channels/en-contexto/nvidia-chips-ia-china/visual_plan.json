@@ -1,0 +1,283 @@
+{
+  "title": "El secador de pelo y la ley de chips IA (S. 6088)",
+  "beats": [
+    {
+      "from": 0, "to": 1, "section": "01 · ANCLA-NOTICIA", "kind": "hook_dryer",
+      "kicker": "EXPEDIENTE JUDICIAL · EE. UU.",
+      "title_html": "Un <span class=\"hl\">secador de pelo</span> contra controles de chips IA",
+      "sub": "No es sátira: está en documentos del Departamento de Justicia de Estados Unidos.",
+      "aside": "«Alta tecnología vs. aire caliente de baño»",
+      "source": "U.S. DOJ · Caso Willy Sun (2025–2026)"
+    },
+    {
+      "from": 2, "to": 5, "section": "01 · ANCLA-NOTICIA", "kind": "photo_split",
+      "kicker": "21 DICIEMBRE 2026 · CONGRESO EE. UU.",
+      "title_html": "El Congreso aprobó el <span class=\"hl\">candado federal</span> para chips IA",
+      "sub": "S. 6088 — Export Controls Modernization Act: qué pasó, cómo funciona y a quién afecta.",
+      "aside": "Consenso raro en Washington antes de fin de año",
+      "source": "Senado (unánime, 20 dic) · Cámara (331–0, 21 dic)",
+      "photo": {
+        "id": "cap-hero",
+        "src": "us-capitol.jpg",
+        "caption": "Capitolio de EE. UU.",
+        "sub": "Cámara 331–0 · Senado unánime",
+        "credit": "CC BY 2.0 · B. Rostad",
+        "rot": -1.8,
+        "pin": "red",
+        "pos": "center 40%",
+        "badge": "331–0",
+        "badge_sub": "VOTO BIPARTIDISTA"
+      }
+    },
+    {
+      "from": 6, "to": 8, "section": "02 · CONTEXTO", "kind": "timeline",
+      "layout": "single",
+      "kicker": "CRONOLOGÍA · DICIEMBRE 2026",
+      "title_html": "Cómo escaló hasta <span class=\"hl\">una votación unánime</span>",
+      "photos": [
+        {
+          "id": "tl-huang", "src": "jensen-huang.jpg",
+          "caption": "Jensen Huang", "sub": "Audiencia 3 dic",
+          "credit": "CC BY 4.0", "x": 244, "y": 4, "w": 180, "h": 212,
+          "rot": -2.4, "pin": "blue", "pos": "center 20%"
+        },
+        {
+          "id": "tl-doj", "src": "us-doj.jpg",
+          "caption": "Depto. de Justicia", "sub": "Caso Willy Sun",
+          "credit": "CC BY-SA 2.0", "x": 576, "y": 8, "w": 210, "h": 206,
+          "rot": 1.8, "pin": "yellow", "pos": "center 35%"
+        },
+        {
+          "id": "tl-cap", "src": "us-capitol.jpg",
+          "caption": "Capitolio EE. UU.", "sub": "Voto 20–21 dic",
+          "credit": "CC BY 2.0", "x": 1272, "y": 6, "w": 218, "h": 208,
+          "rot": -2.0, "pin": "red", "pos": "center 38%"
+        }
+      ],
+      "photo_anchors": [
+        {"from": "tl-huang", "tx": 334, "tone": "blue"},
+        {"from": "tl-doj", "tx": 681, "tone": "blue"},
+        {"from": "tl-cap", "tx": 1381, "tone": "red"}
+      ],
+      "events": [
+        {"date": "3 DIC", "label": "Audiencia Senado", "accent": false},
+        {"date": "CASO DOJ", "label": "DOJ · Willy Sun", "accent": false},
+        {"date": "20 DIC", "label": "Senado unánime", "accent": false},
+        {"date": "21 DIC", "label": "Cámara 331–0", "accent": true}
+      ],
+      "source": "Comité Bancario del Senado · Baker McKenzie"
+    },
+    {
+      "from": 9, "to": 15, "section": "02 · CONTEXTO", "kind": "hook_dryer",
+      "kicker": "EL TRUCO DOCUMENTADO",
+      "title_html": "Etiquetas reales en <span class=\"hl\">cajas vacías</span>",
+      "sub": "Calentaban números de serie, los movían a servidores falsos y desviaban los reales a China.",
+      "aside": "Hasta fingió ser del bufete de abogados",
+      "source": "Departamento de Justicia (DOJ) · CNN · Business Insider"
+    },
+    {
+      "from": 16, "to": 21, "section": "02 · CONTEXTO · RUTA", "kind": "board",
+      "kicker": "SINGAPUR · MEGASPEED",
+      "title_html": "El hub asiático bajo <span class=\"hl\">presión de Washington</span>",
+      "sub": "Megaspeed se volvió uno de los mayores compradores de chips. Singapur abrió cargos penales.",
+      "aside": "Investigación abierta tras presión bilateral",
+      "source": "CBS News · 60 Minutes (K. Shanmugam)",
+      "photos": [
+        {
+          "id": "sg-doj", "src": "us-doj.jpg",
+          "caption": "DOJ · Washington", "sub": "Pesquisa de desvío",
+          "credit": "CC BY-SA 2.0", "x": 38, "y": 46, "w": 336, "h": 274,
+          "rot": -3.0, "pin": "blue", "pos": "center 35%"
+        },
+        {
+          "id": "sg-city", "src": "singapore-skyline.jpg",
+          "caption": "Singapur · Megaspeed", "sub": "Hub regional de IA",
+          "credit": "CC BY 2.0", "x": 66, "y": 456, "w": 356, "h": 286,
+          "rot": 2.4, "pin": "yellow", "pos": "center 40%"
+        },
+        {
+          "id": "sg-shan", "src": "k-shanmugam.jpg",
+          "caption": "K. Shanmugam", "sub": "Min. Interior Singapur",
+          "credit": "CC BY 2.0 · UK FCDO", "x": 496, "y": 196, "w": 328, "h": 424,
+          "rot": -1.9, "pin": "red", "pos": "center 18%"
+        }
+      ],
+      "links": [
+        {"from": "sg-doj", "to": "sg-city", "label": "PRESIÓN EE. UU.", "tone": "red", "sag": -20, "lx": 225, "ly": 388},
+        {"from": "sg-city", "to": "sg-shan", "label": "CARGOS", "tone": "yellow", "sag": 34, "lx": 456, "ly": 374}
+      ]
+    },
+    {
+      "from": 22, "to": 23, "section": "03 · CÓMO FUNCIONA", "kind": "flow",
+      "layout": "single",
+      "kicker": "DE ORDEN EJECUTIVA A LEY FEDERAL",
+      "title_html": "Cinco iniciativas soldadas en <span class=\"hl\">un solo candado</span>",
+      "steps": [
+        {"num": "PIEZA 01–02", "title": "Blackwell y H200", "sub": "Presunción de denegación", "tone": "blue"},
+        {"num": "PIEZA 03", "title": "Chip Security Act", "sub": "Verificación en 1 año", "tone": "yellow"},
+        {"num": "PIEZA 04–05", "title": "Nube y aliados", "sub": "RASA + MATCH + BIS", "tone": "red"}
+      ],
+      "source": "S. 6088 · Legal500 · Kelley Drye · Manufacturing Dive"
+    },
+    {
+      "from": 24, "to": 27, "section": "03 · CÓMO FUNCIONA", "kind": "photo_split",
+      "kicker": "REGLA PARA HARDWARE TOPE",
+      "title_html": "Blackwell: <span class=\"hl\">no base</span> · H200: lupa y aviso",
+      "sub": "Revisión caso por caso con notificación previa al Congreso para modelos H200.",
+      "aside": "Si pides venderlo a China, arrancas en «no»",
+      "source": "TradingKey · LawCommentary · Kharon",
+      "photo": {
+        "id": "huang-rule",
+        "src": "jensen-huang.jpg",
+        "caption": "Jensen Huang · CEO de Nvidia",
+        "sub": "Gama alta bajo lupa federal",
+        "credit": "CC BY 4.0 · A. Eidesvik",
+        "rot": 2.0,
+        "pin": "blue",
+        "pos": "center 18%",
+        "badge": "15 días",
+        "badge_sub": "AVISO PREVIO (H200)",
+        "badge_tone": "blue"
+      }
+    },
+    {
+      "from": 28, "to": 32, "section": "03 · CÓMO FUNCIONA", "kind": "impact3",
+      "layout": "single",
+      "cards": [
+        {"tone": "win", "tag": "✓ PERMITIDO (1 AÑO)", "title": "Verificar ubicación", "note": "Auditorías, atestación o pings a servidores de referencia."},
+        {"tone": "lose", "tag": "✕ PROHIBIDO EXIGIR", "title": "Sin «kill switch»", "note": "La ley bloquea obligar botones de apagado remoto."},
+        {"tone": "mid", "tag": "◆ TRADUCCIÓN", "title": "Rastrear, no freír", "note": "Quieren saber dónde está el chip, no apagarlo a distancia."}
+      ]
+    },
+    {
+      "from": 33, "to": 36, "section": "03 · CÓMO FUNCIONA", "kind": "stat_split",
+      "kicker": "CERRANDO EL ATAJO EN LA NUBE",
+      "title_html": "Alquilar chips por internet <span class=\"hl\">también pide licencia</span>",
+      "sub": "Aplica cuando el acceso remoto para entidades restringidas cruza el umbral agregado.",
+      "aside": "Ya no basta estacionarlos fuera del país",
+      "source": "Baker McKenzie · ChipsAct.com (marco BIS nov 2026)",
+      "stat": "12M", "stat_label": "TPP · UMBRAL DE CÓMPUTO REMOTO",
+      "right_tint": "tint-yellow", "stat_tone": "ink"
+    },
+    {
+      "from": 37, "to": 38, "section": "03 · CÓMO FUNCIONA", "kind": "stat_split",
+      "kicker": "PODER SANCIONADOR · BIS",
+      "title_html": "Sanciones <span class=\"hl\">duplicadas</span> y más años para investigar",
+      "sub": "El tope exacto en dólares se omite aquí hasta revisar el texto final promulgado (G02).",
+      "source": "Legal500 · Manufacturing Dive",
+      "stat": "10 años", "stat_label": "PRESCRIPCIÓN PARA INVESTIGAR",
+      "right_tint": "tint-red", "stat_tone": "red"
+    },
+    {
+      "from": 39, "to": 43, "section": "03 · GIRO POLÍTICO", "kind": "board",
+      "kicker": "TRUMP VS. MAYORÍA BIPARTIDISTA",
+      "title_html": "Amagó con vetar… y <span class=\"hl\">anunció que firmará</span>",
+      "sub": "Temía escalar la guerra comercial. Al cierre de esta edición la fecha exacta de firma sigue pendiente (G01).",
+      "aside": "Contra 331–0, la aritmética manda",
+      "source": "Seeking Alpha · Axios · Washington Sun",
+      "photos": [
+        {
+          "id": "p-trump", "src": "donald-trump.jpg",
+          "caption": "Donald Trump", "sub": "Casa Blanca · Plan firma",
+          "credit": "Dominio Público", "x": 48, "y": 54, "w": 344, "h": 432,
+          "rot": -2.6, "pin": "red", "pos": "center 18%",
+          "badge": "NO VETO", "badge_sub": "FIRMA PENDIENTE"
+        },
+        {
+          "id": "p-cap", "src": "us-capitol.jpg",
+          "caption": "Congreso EE. UU.", "sub": "S. 6088 aprobada",
+          "credit": "CC BY 2.0 · B. Rostad", "x": 436, "y": 388, "w": 392, "h": 318,
+          "rot": 2.6, "pin": "blue", "pos": "center 38%",
+          "badge": "331–0", "badge_sub": "CÁMARA · UNÁNIME", "badge_tone": "blue"
+        }
+      ],
+      "links": [
+        {"from": "p-trump", "to": "p-cap", "label": "ARITMÉTICA VETO", "tone": "red", "sag": -125}
+      ]
+    },
+    {
+      "from": 44, "to": 49, "section": "04 · A QUIÉN AFECTA", "kind": "board",
+      "kicker": "MERCADO · 22 DICIEMBRE 2026",
+      "title_html": "Nvidia cae <span class=\"hl\">~4,6%</span> tras el voto unánime",
+      "sub": "Cerró alrededor de $134.93 el 22 de diciembre. Ya excluía ingresos directos de gama alta en China; el % indirecto no es público (G03).",
+      "aside": "El mercado odia los candados permanentes",
+      "source": "HeyGotrade · TradingKey (22 dic 2026)",
+      "photos": [
+        {
+          "id": "nv-huang", "src": "jensen-huang.jpg",
+          "caption": "Jensen Huang", "sub": "CEO · Nvidia",
+          "credit": "CC BY 4.0", "x": 54, "y": 50, "w": 326, "h": 416,
+          "rot": -2.4, "pin": "blue", "pos": "center 18%"
+        },
+        {
+          "id": "nv-hq", "src": "nvidia-hq.jpg",
+          "caption": "Nvidia HQ · Santa Clara", "sub": "Cierre 22 dic 2026",
+          "credit": "CC BY-SA 4.0", "x": 412, "y": 374, "w": 416, "h": 318,
+          "rot": 2.2, "pin": "red", "pos": "center 45%",
+          "badge": "-4.6%", "badge_sub": "NVDA ~$134.93", "badge_tone": "red"
+        }
+      ],
+      "links": [
+        {"from": "nv-huang", "to": "nv-hq", "label": "22 DIC 2026", "tone": "blue", "sag": -115}
+      ]
+    },
+    {
+      "from": 50, "to": 55, "section": "04 · A QUIÉN AFECTA", "kind": "board",
+      "layout": "single",
+      "kicker": "CHOQUE GLOBAL DE ACTORES · PIZARRA",
+      "title_html": "Nubes, aliados y <span class=\"hl\">represalias</span>",
+      "aside": "Cerrar la puerta acelera hardware propio",
+      "source": "S. 6088 · Baker McKenzie · Corp-Intl",
+      "photos": [
+        {
+          "id": "g-us", "src": "donald-trump.jpg",
+          "caption": "EE. UU. · Casa Blanca", "sub": "Controles S. 6088",
+          "credit": "Dominio Público", "x": 56, "y": 116, "w": 292, "h": 372,
+          "rot": -2.8, "pin": "blue", "pos": "center 18%"
+        },
+        {
+          "id": "g-nv", "src": "nvidia-hq.jpg",
+          "caption": "Nvidia y nubes", "sub": "Auditorías + 12M TPP",
+          "credit": "CC BY-SA 4.0", "x": 484, "y": 214, "w": 334, "h": 268,
+          "rot": 2.0, "pin": "yellow", "pos": "center 45%"
+        },
+        {
+          "id": "g-eu", "src": "eu-berlaymont.jpg",
+          "caption": "UE / Países Bajos", "sub": "Rechazo extraterritorial",
+          "credit": "CC BY-SA 2.0", "x": 920, "y": 42, "w": 332, "h": 262,
+          "rot": -1.8, "pin": "yellow", "pos": "center 35%"
+        },
+        {
+          "id": "g-cn", "src": "beijing-hall.jpg",
+          "caption": "China · Pekín", "sub": "Advierte represalias",
+          "credit": "CC BY-SA 2.0", "x": 1356, "y": 192, "w": 334, "h": 268,
+          "rot": 2.6, "pin": "red", "pos": "center 45%"
+        }
+      ],
+      "links": [
+        {"from": "g-us", "to": "g-eu", "label": "REGLAS MATCH", "tone": "blue", "sag": -30},
+        {"from": "g-us", "to": "g-nv", "label": "LICENCIAS", "tone": "blue", "sag": -35},
+        {"from": "g-nv", "to": "g-cn", "label": "RESTRICCIÓN", "tone": "red", "sag": 340},
+        {"from": "g-eu", "to": "g-cn", "label": "EQUIPOS / MATCH", "tone": "yellow", "sag": -24}
+      ]
+    },
+    {
+      "from": 56, "to": 60, "section": "04 · A QUIÉN AFECTA", "kind": "impact3",
+      "layout": "single",
+      "cards": [
+        {"tone": "win", "tag": "▲ QUIÉN GANA", "title": "Auditores y rivales", "note": "Más cumplimiento, más papel y margen fuera de la sanción."},
+        {"tone": "lose", "tag": "▼ QUIÉN PIERDE", "title": "Cadena global y nubes", "note": "Costos de verificación, auditorías y fricción diplomática."},
+        {"tone": "mid", "tag": "◆ TU BOLSILLO", "title": "Precio de la IA", "note": "Cómputo más caro y concentración en infraestructura."}
+      ]
+    },
+    {
+      "from": 61, "to": 68, "section": "05 · QUÉ VIGILAR 2027", "kind": "clip",
+      "layout": "single",
+      "kicker": "CIERRE · PRÓXIMO DOMINGO",
+      "title_html": "3 cosas a vigilar — y un <span class=\"hl\">secador de pelo</span>",
+      "sub": "1) Firma final y reglamento exacto. 2) Respuesta de China y Europa. 3) Rastreo real en 1 año.",
+      "aside": "Cada domingo: una noticia completa en En Contexto",
+      "source": "Suscríbete · Comenta si el candado frena o solo encarece"
+    }
+  ]
+}

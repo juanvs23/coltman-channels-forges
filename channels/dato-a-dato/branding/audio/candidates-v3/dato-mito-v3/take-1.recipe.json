@@ -1,0 +1,7 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "instruct": "Hombre de 38 años hablando frente a un micrófono de estudio cálido y cercano. Voz masculina aterciopelada, redonda, suave y con buen cuerpo grave en el pecho, timbre oscuro y mate, cero sonido metálico, cero resonancia nasal o de lata, cero sibilancia brillante. Conversacional, curioso y natural, como un divulgador tranquilo que plantea un mito común con respeto, dicción limpia, español neutro latinoamericano.",
+  "preview_text": "Yo lo escuché por primera vez hace años, en un mensaje que todo el mundo reenviaba con total seguridad. Sonaba tan lógico que nadie se detenía a dudarlo. Si lo dice un supuesto experto en una cadena viral y la imagen tiene sentido, ¿por qué tendría alguien que comprobar si de verdad ocurre así cuando tiembla fuerte?",
+  "language": "Spanish",
+  "seed": null
+}

@@ -1,0 +1,3407 @@
+{
+  "title": "el-silbon-v3",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El llano no se defiende con cercas de hierro ni",
+      "file": "line-0000.wav",
+      "duration_s": 2.86,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1366
+    },
+    {
+      "index": 1,
+      "voice": "guardian-del-umbral-v2",
+      "text": "con cerraduras caras.",
+      "file": "line-0001.wav",
+      "duration_s": 1.64,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1553
+    },
+    {
+      "index": 2,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En esa tierra plana, donde la noche cae de golpe y un grito no llega a la finca vecina,",
+      "file": "line-0002.wav",
+      "duration_s": 5.577,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1006
+    },
+    {
+      "index": 3,
+      "voice": "guardian-del-umbral-v2",
+      "text": "la gente obedece reglas más viejas que los pueblos.",
+      "file": "line-0003.wav",
+      "duration_s": 2.811,
+      "pause_after_ms": 750,
+      "trimmed_ms": 1659
+    },
+    {
+      "index": 4,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No las explican a los de afuera.",
+      "file": "line-0004.wav",
+      "duration_s": 1.713,
+      "pause_after_ms": 500,
+      "trimmed_ms": 957
+    },
+    {
+      "index": 5,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No las escriben en ningún papel.",
+      "file": "line-0005.wav",
+      "duration_s": 2.0,
+      "pause_after_ms": 650,
+      "trimmed_ms": 1553
+    },
+    {
+      "index": 6,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Solo las cumplen en silencio, porque todos saben que hay algo caminando por los potreros cuando se apaga el último fogón.",
+      "file": "line-0006.wav",
+      "duration_s": 7.62,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1877
+    },
+    {
+      "index": 7,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Un mal con sombrero de paja y un saco pesado sobre el hombro,",
+      "file": "line-0007.wav",
+      "duration_s": 3.946,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1557
+    },
+    {
+      "index": 8,
+      "voice": "guardian-del-umbral-v2",
+      "text": "que no pide permiso, no golpea la puerta y no busca a cualquiera.",
+      "file": "line-0008.wav",
+      "duration_s": 4.747,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1441
+    },
+    {
+      "index": 9,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Le dicen El Silbón.",
+      "file": "line-0009.wav",
+      "duration_s": 1.4,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1433
+    },
+    {
+      "index": 10,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La gente de la sabana lleva casi dos siglos manteniendo ciertas costumbres",
+      "file": "line-0010.wav",
+      "duration_s": 5.324,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2222
+    },
+    {
+      "index": 11,
+      "voice": "guardian-del-umbral-v2",
+      "text": "para dejarlo pasar de largo.",
+      "file": "line-0011.wav",
+      "duration_s": 1.8,
+      "pause_after_ms": 750,
+      "trimmed_ms": 1671
+    },
+    {
+      "index": 12,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Hasta que llega alguien de la ciudad, con dinero en la cartera y prisa por vender,",
+      "file": "line-0012.wav",
+      "duration_s": 4.812,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1933
+    },
+    {
+      "index": 13,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y decide que las costumbres de su padre no sirven para nada.",
+      "file": "line-0013.wav",
+      "duration_s": 4.141,
+      "pause_after_ms": 850,
+      "trimmed_ms": 2244
+    },
+    {
+      "index": 14,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Esa noche de octubre, cuando Darío Salcedo cruzó el portón de la finca, no rompió una superstición.",
+      "file": "line-0014.wav",
+      "duration_s": 6.009,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1132
+    },
+    {
+      "index": 15,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Rompió el trato.",
+      "file": "line-0015.wav",
+      "duration_s": 1.067,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 1847
+    },
+    {
+      "index": 16,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Apaga lo que te distrae. Deja la puerta entreabierta. Hay historias que no vienen a asustarte… vienen a recordarte qué dejaste afuera.",
+      "file": "line-0016.wav",
+      "duration_s": 8.75,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1304
+    },
+    {
+      "index": 17,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Estás cruzando… El Umbral.",
+      "file": "line-0017.wav",
+      "duration_s": 2.24,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 675
+    },
+    {
+      "index": 18,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La carretera de Guanarito a la finca era tierra roja, pozo tras pozo, sin una sola lámpara en doce kilómetros.",
+      "file": "line-0018.wav",
+      "duration_s": 7.112,
+      "pause_after_ms": 650,
+      "trimmed_ms": 1874
+    },
+    {
+      "index": 19,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío manejaba con una mano en el volante y la otra buscando señal en el teléfono,",
+      "file": "line-0019.wav",
+      "duration_s": 5.06,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2278
+    },
+    {
+      "index": 20,
+      "voice": "guardian-del-umbral-v2",
+      "text": "porque quería confirmar la cita del comprador.",
+      "file": "line-0020.wav",
+      "duration_s": 2.921,
+      "pause_after_ms": 650,
+      "trimmed_ms": 1421
+    },
+    {
+      "index": 21,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El comprador le había ofrecido veintiocho mil dólares en efectivo, sin preguntas, siempre que la escritura estuviera limpia antes del lunes.",
+      "file": "line-0021.wav",
+      "duration_s": 8.104,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1881
+    },
+    {
+      "index": 22,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Su padre, don Anselmo, había muerto un martes de septiembre, y Darío no había alcanzado a llegar al entierro.",
+      "file": "line-0022.wav",
+      "duration_s": 7.412,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2805
+    },
+    {
+      "index": 23,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tampoco había ido al séptimo día.",
+      "file": "line-0023.wav",
+      "duration_s": 2.037,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2711
+    },
+    {
+      "index": 24,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En el asiento del copiloto llevaba una carpeta plástica con los planos,",
+      "file": "line-0024.wav",
+      "duration_s": 4.42,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1083
+    },
+    {
+      "index": 25,
+      "voice": "guardian-del-umbral-v2",
+      "text": "una botella de ron añejo y el recibo del taxi que",
+      "file": "line-0025.wav",
+      "duration_s": 3.511,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1353
+    },
+    {
+      "index": 26,
+      "voice": "guardian-del-umbral-v2",
+      "text": "perdió en Valencia.",
+      "file": "line-0026.wav",
+      "duration_s": 1.2,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1029
+    },
+    {
+      "index": 27,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cuando la camioneta dobló por el portón de madera, las luces altas iluminaron el porche de barro y techo de palma.",
+      "file": "line-0027.wav",
+      "duration_s": 7.32,
+      "pause_after_ms": 650,
+      "trimmed_ms": 2421
+    },
+    {
+      "index": 28,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Allí estaba Efraín, sentado en una banca baja,",
+      "file": "line-0028.wav",
+      "duration_s": 3.327,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1503
+    },
+    {
+      "index": 29,
+      "voice": "guardian-del-umbral-v2",
+      "text": "con un sombrero viejo en las rodillas y un perro negro echado",
+      "file": "line-0029.wav",
+      "duration_s": 3.663,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1921
+    },
+    {
+      "index": 30,
+      "voice": "guardian-del-umbral-v2",
+      "text": "junto a sus alpargatas.",
+      "file": "line-0030.wav",
+      "duration_s": 1.525,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1064
+    },
+    {
+      "index": 31,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El perro no ladró cuando se acercó el motor. Levantó la cabeza, miró los faros, y volvió a pegarla al piso de tierra.",
+      "file": "line-0031.wav",
+      "duration_s": 9.303,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1158
+    },
+    {
+      "index": 32,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Llegó tarde, ingeniero —dijo Efraín, sin levantarse.",
+      "file": "line-0032.wav",
+      "duration_s": 3.567,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1495
+    },
+    {
+      "index": 33,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Había tráfico saliendo de Acarigua —contestó Darío, apagando el motor—. ¿El agua ya tiene luz?",
+      "file": "line-0033.wav",
+      "duration_s": 6.172,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1015
+    },
+    {
+      "index": 34,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—La planta prende a las siete. Pero el bombillo del porche déjelo así, directo de la batería.",
+      "file": "line-0034.wav",
+      "duration_s": 5.42,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1163
+    },
+    {
+      "index": 35,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío bajó la maleta, miró la cerca de alambre que se perdía en la sabana plana,",
+      "file": "line-0035.wav",
+      "duration_s": 4.76,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1742
+    },
+    {
+      "index": 36,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y soltó una bocanada de aire caliente.",
+      "file": "line-0036.wav",
+      "duration_s": 2.432,
+      "pause_after_ms": 650,
+      "trimmed_ms": 2433
+    },
+    {
+      "index": 37,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—¿No tienes ni un abanico en ese cuarto?",
+      "file": "line-0037.wav",
+      "duration_s": 2.248,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1746
+    },
+    {
+      "index": 38,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—El cuarto de su papá tiene ventana al norte.",
+      "file": "line-0038.wav",
+      "duration_s": 2.491,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1700
+    },
+    {
+      "index": 39,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Entra fresco después de las nueve.",
+      "file": "line-0039.wav",
+      "duration_s": 2.234,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1875
+    },
+    {
+      "index": 40,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Entraron por el corredor angosto. Olor a madera vieja, a café frío en una olla de peltre, y a tabaco guardado en un cajón.",
+      "file": "line-0040.wav",
+      "duration_s": 8.395,
+      "pause_after_ms": 750,
+      "trimmed_ms": 1903
+    },
+    {
+      "index": 41,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Sobre la mesa larga de madera, alguien había dejado el plato de su padre,",
+      "file": "line-0041.wav",
+      "duration_s": 5.129,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2209
+    },
+    {
+      "index": 42,
+      "voice": "guardian-del-umbral-v2",
+      "text": "un vaso boca abajo y dos sobres sin abrir.",
+      "file": "line-0042.wav",
+      "duration_s": 3.237,
+      "pause_after_ms": 850,
+      "trimmed_ms": 2068
+    },
+    {
+      "index": 43,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío dejó la carpeta plástica justo encima de los sobres, sin mirarlos.",
+      "file": "line-0043.wav",
+      "duration_s": 4.342,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1521
+    },
+    {
+      "index": 44,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Mañana a las ocho viene el topógrafo —dijo—. Recoges tus herramientas, me dejas la llave del galpón y te liquido la quincena.",
+      "file": "line-0044.wav",
+      "duration_s": 8.476,
+      "pause_after_ms": 750,
+      "trimmed_ms": 1904
+    },
+    {
+      "index": 45,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Efraín lo miró un segundo, con las manos cruzadas sobre el palo del machete.",
+      "file": "line-0045.wav",
+      "duration_s": 5.357,
+      "pause_after_ms": 650,
+      "trimmed_ms": 2027
+    },
+    {
+      "index": 46,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Yo llevo diecinueve años aquí, Darío.",
+      "file": "line-0046.wav",
+      "duration_s": 3.001,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2386
+    },
+    {
+      "index": 47,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Y te agradezco, viejo, de verdad. Pero esto se vende. Yo no vivo en un potrero.",
+      "file": "line-0047.wav",
+      "duration_s": 5.147,
+      "pause_after_ms": 750,
+      "trimmed_ms": 1076
+    },
+    {
+      "index": 48,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío sacó una llave del bolsillo,",
+      "file": "line-0048.wav",
+      "duration_s": 2.18,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1570
+    },
+    {
+      "index": 49,
+      "voice": "guardian-del-umbral-v2",
+      "text": "fue hasta la cocina y se detuvo frente a la puerta que",
+      "file": "line-0049.wav",
+      "duration_s": 3.135,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1649
+    },
+    {
+      "index": 50,
+      "voice": "guardian-del-umbral-v2",
+      "text": "daba al patio de atrás.",
+      "file": "line-0050.wav",
+      "duration_s": 1.523,
+      "pause_after_ms": 650,
+      "trimmed_ms": 1391
+    },
+    {
+      "index": 51,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Había una ristra de ocho ajíes rojos secos colgada del clavo superior, amarrada con un pedazo de cabuya deshilachada.",
+      "file": "line-0051.wav",
+      "duration_s": 7.42,
+      "pause_after_ms": 750,
+      "trimmed_ms": 1798
+    },
+    {
+      "index": 52,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—¿Esto qué es? —preguntó, jalándola con dos dedos.",
+      "file": "line-0052.wav",
+      "duration_s": 3.839,
+      "pause_after_ms": 450,
+      "trimmed_ms": 1711
+    },
+    {
+      "index": 53,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Ají chirel —dijo Efraín, desde la entrada—. No lo quite.",
+      "file": "line-0053.wav",
+      "duration_s": 4.036,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1467
+    },
+    {
+      "index": 54,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío soltó una risa corta, y con el filo de la llave cortó la cabuya. La ristra cayó en el suelo de ladrillo.",
+      "file": "line-0054.wav",
+      "duration_s": 7.06,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1485
+    },
+    {
+      "index": 55,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—¿Por los murciélagos?",
+      "file": "line-0055.wav",
+      "duration_s": 1.259,
+      "pause_after_ms": 450,
+      "trimmed_ms": 1736
+    },
+    {
+      "index": 56,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—No es por los murciélagos.",
+      "file": "line-0056.wav",
+      "duration_s": 1.736,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1259
+    },
+    {
+      "index": 57,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío abrió la botella de ron, sirvió dos dedos en el vaso de la mesa, y no le ofreció a Efraín.",
+      "file": "line-0057.wav",
+      "duration_s": 6.203,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1901
+    },
+    {
+      "index": 58,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Dime entonces por qué me dejas el bombillo prendido toda la noche, si la batería apenas aguanta.",
+      "file": "line-0058.wav",
+      "duration_s": 6.68,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1737
+    },
+    {
+      "index": 59,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Efraín se quedó en silencio un momento. Afuera, por la ventana, el cielo empezaba a perder el último borde naranja.",
+      "file": "line-0059.wav",
+      "duration_s": 7.65,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1650
+    },
+    {
+      "index": 60,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Se quitó el sombrero despacio, como cuando iba a hablar con don Anselmo de un asunto serio.",
+      "file": "line-0060.wav",
+      "duration_s": 5.816,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1962
+    },
+    {
+      "index": 61,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Aquí en esta sabana, ingeniero, antes de que usted naciera, la gente no cerraba la puerta por miedo a los bandidos.",
+      "file": "line-0061.wav",
+      "duration_s": 6.315,
+      "pause_after_ms": 850,
+      "trimmed_ms": 2103
+    },
+    {
+      "index": 62,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Ajá —dijo Darío, sacando un cigarrillo.",
+      "file": "line-0062.wav",
+      "duration_s": 3.098,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1453
+    },
+    {
+      "index": 63,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Había un muchacho en un hato de este lado —siguió Efraín, en voz baja, sin mover las manos—. Era hijo único. Su papá le dio todo, y el muchacho nunca tuvo freno.",
+      "file": "line-0063.wav",
+      "duration_s": 12.514,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1580
+    },
+    {
+      "index": 64,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Un malcriado —cortó Darío, encendiendo el cigarrillo.",
+      "file": "line-0064.wav",
+      "duration_s": 3.549,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1316
+    },
+    {
+      "index": 65,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Una tarde de octubre le pidió carne de venado. El viejo salió sin luz, volvió sin nada, y el hijo lo mató en el monte.",
+      "file": "line-0065.wav",
+      "duration_s": 8.51,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1823
+    },
+    {
+      "index": 66,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío dejó el humo quieto en el aire, un segundo nada más, y volvió a sonreír de lado.",
+      "file": "line-0066.wav",
+      "duration_s": 6.22,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1477
+    },
+    {
+      "index": 67,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—¿Me vas a contar el cuento del saco?",
+      "file": "line-0067.wav",
+      "duration_s": 1.939,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1567
+    },
+    {
+      "index": 68,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—No es cuento —dijo Efraín—.",
+      "file": "line-0068.wav",
+      "duration_s": 2.12,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1584
+    },
+    {
+      "index": 69,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El abuelo le echó agua con ají en la espalda y le",
+      "file": "line-0069.wav",
+      "duration_s": 2.64,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1667
+    },
+    {
+      "index": 70,
+      "voice": "guardian-del-umbral-v2",
+      "text": "soltó un perro tureco detrás.",
+      "file": "line-0070.wav",
+      "duration_s": 1.983,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1802
+    },
+    {
+      "index": 71,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Desde entonces camina con los huesos del padre en un saco, por toda la llanura.",
+      "file": "line-0071.wav",
+      "duration_s": 5.182,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 2202
+    },
+    {
+      "index": 72,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Y silba —remató Darío, burlón, alzando el vaso—. Sí, me lo sé. Si suena cerca está lejos, si suena lejos está detrás de ti.",
+      "file": "line-0072.wav",
+      "duration_s": 9.212,
+      "pause_after_ms": 800,
+      "trimmed_ms": 564
+    },
+    {
+      "index": 73,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Todo el país se lo sabe, Efraín.",
+      "file": "line-0073.wav",
+      "duration_s": 2.392,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1242
+    },
+    {
+      "index": 74,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—No todo —dijo el viejo, mirándolo fijo a los ojos.",
+      "file": "line-0074.wav",
+      "duration_s": 3.409,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1223
+    },
+    {
+      "index": 75,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—¿Qué parte me falta?",
+      "file": "line-0075.wav",
+      "duration_s": 1.38,
+      "pause_after_ms": 450,
+      "trimmed_ms": 1964
+    },
+    {
+      "index": 76,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—A quiénes busca.",
+      "file": "line-0076.wav",
+      "duration_s": 1.013,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1657
+    },
+    {
+      "index": 77,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío se apoyó en la mesa, con una sonrisa ancha.",
+      "file": "line-0077.wav",
+      "duration_s": 3.227,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1719
+    },
+    {
+      "index": 78,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—A los niños que no comen la sopa.",
+      "file": "line-0078.wav",
+      "duration_s": 2.1,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1731
+    },
+    {
+      "index": 79,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—No —respondió Efraín—.",
+      "file": "line-0079.wav",
+      "duration_s": 1.933,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1063
+    },
+    {
+      "index": 80,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Al borracho que pega en su casa.",
+      "file": "line-0080.wav",
+      "duration_s": 1.884,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1901
+    },
+    {
+      "index": 81,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Al hombre que traiciona.",
+      "file": "line-0081.wav",
+      "duration_s": 1.52,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1870
+    },
+    {
+      "index": 82,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y al hijo que le da la espalda a su padre.",
+      "file": "line-0082.wav",
+      "duration_s": 2.3,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 2843
+    },
+    {
+      "index": 83,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La cocina se quedó quieta un segundo.",
+      "file": "line-0083.wav",
+      "duration_s": 2.061,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1967
+    },
+    {
+      "index": 84,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Se escuchó el goteo lento de la llave del lavaplatos",
+      "file": "line-0084.wav",
+      "duration_s": 3.018,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1568
+    },
+    {
+      "index": 85,
+      "voice": "guardian-del-umbral-v2",
+      "text": "sobre el latón.",
+      "file": "line-0085.wav",
+      "duration_s": 1.1,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1094
+    },
+    {
+      "index": 86,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío se bebió el trago entero de un golpe, dejó el vaso sobre la carpeta plástica, y soltó una carcajada seca.",
+      "file": "line-0086.wav",
+      "duration_s": 7.4,
+      "pause_after_ms": 800,
+      "trimmed_ms": 3061
+    },
+    {
+      "index": 87,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Ah, ya entendí —dijo—. Me estás tirando una pedrada porque no vine al entierro.",
+      "file": "line-0087.wav",
+      "duration_s": 5.905,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1003
+    },
+    {
+      "index": 88,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Yo no le tiro nada, Darío.",
+      "file": "line-0088.wav",
+      "duration_s": 2.424,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1767
+    },
+    {
+      "index": 89,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Mira, Efraín —dijo, sacando un billete de veinte dólares de la cartera y dejándolo junto a los sobres—.",
+      "file": "line-0089.wav",
+      "duration_s": 6.014,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1614
+    },
+    {
+      "index": 90,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Si no te quieres ir el lunes, dímelo de frente. No me vengas con cuentos de espantos para asustarme la finca.",
+      "file": "line-0090.wav",
+      "duration_s": 7.646,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1572
+    },
+    {
+      "index": 91,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Efraín miró el billete, pero no lo tocó.",
+      "file": "line-0091.wav",
+      "duration_s": 3.22,
+      "pause_after_ms": 800,
+      "trimmed_ms": 2330
+    },
+    {
+      "index": 92,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Esa casa la cuidaba su papá dejando esa luz puesta —dijo—.",
+      "file": "line-0092.wav",
+      "duration_s": 3.742,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1448
+    },
+    {
+      "index": 93,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y ese ají no se corta antes de medianoche.",
+      "file": "line-0093.wav",
+      "duration_s": 2.28,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1226
+    },
+    {
+      "index": 94,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Si oye al perro callarse, métase adentro y no salga.",
+      "file": "line-0094.wav",
+      "duration_s": 3.663,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1608
+    },
+    {
+      "index": 95,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Mañana a las ocho —dijo Darío, caminando hacia el cuarto—. Deja la puerta de atrás tranquila.",
+      "file": "line-0095.wav",
+      "duration_s": 6.099,
+      "pause_after_ms": 850,
+      "trimmed_ms": 890
+    },
+    {
+      "index": 96,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Efraín se puso el sombrero, llamó al perro negro con un chasquido corto de la lengua,",
+      "file": "line-0096.wav",
+      "duration_s": 5.657,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2041
+    },
+    {
+      "index": 97,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y salió por el corredor hacia el rancho de los peones.",
+      "file": "line-0097.wav",
+      "duration_s": 3.563,
+      "pause_after_ms": 850,
+      "trimmed_ms": 2347
+    },
+    {
+      "index": 98,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Antes de perderse en el pasto, se detuvo junto al horcón y miró una sola vez el bombillo amarillo del porche.",
+      "file": "line-0098.wav",
+      "duration_s": 6.107,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1916
+    },
+    {
+      "index": 99,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío lo vio desde la ventana, soltó otra risa por la nariz, salió al corredor y bajó la cuchilla de la luz.",
+      "file": "line-0099.wav",
+      "duration_s": 7.127,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1418
+    },
+    {
+      "index": 100,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El patio quedó negro de golpe.",
+      "file": "line-0100.wav",
+      "duration_s": 2.235,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1433
+    },
+    {
+      "index": 101,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Solo quedaba un pedazo de luna pálida detrás de los moriches,",
+      "file": "line-0101.wav",
+      "duration_s": 4.316,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1233
+    },
+    {
+      "index": 102,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y el sonido parejo de los grillos alrededor del tanque de agua.",
+      "file": "line-0102.wav",
+      "duration_s": 3.362,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1909
+    },
+    {
+      "index": 103,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío volvió a la mesa, recogió el billete de veinte dólares que el viejo había dejado,",
+      "file": "line-0103.wav",
+      "duration_s": 5.454,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1570
+    },
+    {
+      "index": 104,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y se lo metió otra vez en la cartera.",
+      "file": "line-0104.wav",
+      "duration_s": 1.96,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1511
+    },
+    {
+      "index": 105,
+      "voice": "guardian-del-umbral-v2",
+      "text": "A las nueve y cuarenta, el motor de la planta eléctrica del galpón tosió dos veces y se apagó.",
+      "file": "line-0105.wav",
+      "duration_s": 5.342,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1961
+    },
+    {
+      "index": 106,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Era el horario normal.",
+      "file": "line-0106.wav",
+      "duration_s": 1.275,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1476
+    },
+    {
+      "index": 107,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Efraín la dejaba correr dos horas y media para llenar el tanque",
+      "file": "line-0107.wav",
+      "duration_s": 3.436,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1835
+    },
+    {
+      "index": 108,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y enfriar la nevera vieja.",
+      "file": "line-0108.wav",
+      "duration_s": 1.62,
+      "pause_after_ms": 650,
+      "trimmed_ms": 1410
+    },
+    {
+      "index": 109,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En la casa quedó solo la linterna recargable de Darío,",
+      "file": "line-0109.wav",
+      "duration_s": 3.42,
+      "pause_after_ms": 500,
+      "trimmed_ms": 887
+    },
+    {
+      "index": 110,
+      "voice": "guardian-del-umbral-v2",
+      "text": "apoyada boca arriba en la esquina de la mesa, pintando un círculo blanco en el techo de palma.",
+      "file": "line-0110.wav",
+      "duration_s": 5.189,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1917
+    },
+    {
+      "index": 111,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío se sentó en la silla de su padre,",
+      "file": "line-0111.wav",
+      "duration_s": 2.575,
+      "pause_after_ms": 500,
+      "trimmed_ms": 978
+    },
+    {
+      "index": 112,
+      "voice": "guardian-del-umbral-v2",
+      "text": "abrió la botella de ron otra vez, y sacó los papeles de la carpeta.",
+      "file": "line-0112.wav",
+      "duration_s": 4.041,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1183
+    },
+    {
+      "index": 113,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La escritura estaba doblada por la mitad, manchada de café en la esquina inferior derecha.",
+      "file": "line-0113.wav",
+      "duration_s": 4.897,
+      "pause_after_ms": 650,
+      "trimmed_ms": 1883
+    },
+    {
+      "index": 114,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Para revisar los linderos tenía que apartar los dos sobres que",
+      "file": "line-0114.wav",
+      "duration_s": 3.887,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1697
+    },
+    {
+      "index": 115,
+      "voice": "guardian-del-umbral-v2",
+      "text": "estaban al lado.",
+      "file": "line-0115.wav",
+      "duration_s": 1.0,
+      "pause_after_ms": 650,
+      "trimmed_ms": 950
+    },
+    {
+      "index": 116,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Los tomó con dos dedos, pensando que eran recibos de la luz o cartas del banco,",
+      "file": "line-0116.wav",
+      "duration_s": 4.976,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2686
+    },
+    {
+      "index": 117,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y vio su propio nombre escrito con la letra torcida",
+      "file": "line-0117.wav",
+      "duration_s": 4.085,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2138
+    },
+    {
+      "index": 118,
+      "voice": "guardian-del-umbral-v2",
+      "text": "de don Anselmo.",
+      "file": "line-0118.wav",
+      "duration_s": 1.06,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1611
+    },
+    {
+      "index": 119,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La fecha del primer sello era de marzo, seis meses atrás.",
+      "file": "line-0119.wav",
+      "duration_s": 4.035,
+      "pause_after_ms": 800,
+      "trimmed_ms": 2153
+    },
+    {
+      "index": 120,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío lo abrió con la llave de la camioneta.",
+      "file": "line-0120.wav",
+      "duration_s": 2.42,
+      "pause_after_ms": 600,
+      "trimmed_ms": 2003
+    },
+    {
+      "index": 121,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Adentro no había ningún reclamo. Había un recibo viejo de una farmacia de Barinas y una hoja de cuaderno rayada, doblada en tres.",
+      "file": "line-0121.wav",
+      "duration_s": 8.832,
+      "pause_after_ms": 850,
+      "trimmed_ms": 2186
+    },
+    {
+      "index": 122,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío, hijo. Si ves que no contesto es porque el médico me quitó el teléfono de la sala por la presión.",
+      "file": "line-0122.wav",
+      "duration_s": 7.4,
+      "pause_after_ms": 800,
+      "trimmed_ms": 2422
+    },
+    {
+      "index": 123,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Ven cuando puedas, aunque sea un domingo. Guardé el chinchorro tuyo en el cuarto del norte. —Papá.",
+      "file": "line-0123.wav",
+      "duration_s": 8.859,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 2357
+    },
+    {
+      "index": 124,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío dobló la hoja despacio, la volvió a meter en el sobre,",
+      "file": "line-0124.wav",
+      "duration_s": 4.63,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1430
+    },
+    {
+      "index": 125,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y lo corrió hacia el borde de la mesa como si le",
+      "file": "line-0125.wav",
+      "duration_s": 5.177,
+      "pause_after_ms": 500,
+      "trimmed_ms": 652
+    },
+    {
+      "index": 126,
+      "voice": "guardian-del-umbral-v2",
+      "text": "estorbara para leer el plano.",
+      "file": "line-0126.wav",
+      "duration_s": 1.8,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1706
+    },
+    {
+      "index": 127,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Abrió el segundo sobre. Fecha de agosto.",
+      "file": "line-0127.wav",
+      "duration_s": 3.268,
+      "pause_after_ms": 700,
+      "trimmed_ms": 2037
+    },
+    {
+      "index": 128,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Adentro había un boleto de autobús de Guanarito a Valencia, sin usar,",
+      "file": "line-0128.wav",
+      "duration_s": 6.054,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1852
+    },
+    {
+      "index": 129,
+      "voice": "guardian-del-umbral-v2",
+      "text": "con el nombre de Darío en la esquina, y un billete pequeño para el taxi.",
+      "file": "line-0129.wav",
+      "duration_s": 5.04,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2379
+    },
+    {
+      "index": 130,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No había carta.",
+      "file": "line-0130.wav",
+      "duration_s": 1.215,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 2256
+    },
+    {
+      "index": 131,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío se sirvió otro trago de ron, más largo que el anterior, y miró su reloj de pulsera.",
+      "file": "line-0131.wav",
+      "duration_s": 6.667,
+      "pause_after_ms": 850,
+      "trimmed_ms": 2238
+    },
+    {
+      "index": 132,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Diez y veinticinco.",
+      "file": "line-0132.wav",
+      "duration_s": 1.303,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1170
+    },
+    {
+      "index": 133,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Le entró un calor incómodo en el cuello.",
+      "file": "line-0133.wav",
+      "duration_s": 2.22,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2122
+    },
+    {
+      "index": 134,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Se levantó, abrió el vidrio de la ventana de madera,",
+      "file": "line-0134.wav",
+      "duration_s": 3.399,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1826
+    },
+    {
+      "index": 135,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y miró hacia el rancho de los peones buscando la",
+      "file": "line-0135.wav",
+      "duration_s": 3.231,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1878
+    },
+    {
+      "index": 136,
+      "voice": "guardian-del-umbral-v2",
+      "text": "luz de Efraín.",
+      "file": "line-0136.wav",
+      "duration_s": 1.2,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1308
+    },
+    {
+      "index": 137,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Estaba apagada.",
+      "file": "line-0137.wav",
+      "duration_s": 1.18,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1049
+    },
+    {
+      "index": 138,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Viejo testarudo —murmuró Darío, hablando solo—. Ni siquiera prende una vela.",
+      "file": "line-0138.wav",
+      "duration_s": 6.15,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1315
+    },
+    {
+      "index": 139,
+      "voice": "guardian-del-umbral-v2",
+      "text": "A las diez y cuarenta, mientras trazaba una raya con bolígrafo sobre el plano del potrero sur,",
+      "file": "line-0139.wav",
+      "duration_s": 5.96,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1668
+    },
+    {
+      "index": 140,
+      "voice": "guardian-del-umbral-v2",
+      "text": "escuchó el clic de la cuchilla afuera en el porche.",
+      "file": "line-0140.wav",
+      "duration_s": 3.194,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 2309
+    },
+    {
+      "index": 141,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Levantó la vista.",
+      "file": "line-0141.wav",
+      "duration_s": 1.145,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1560
+    },
+    {
+      "index": 142,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Por debajo de la rendija inferior de la puerta principal entró una",
+      "file": "line-0142.wav",
+      "duration_s": 4.113,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2075
+    },
+    {
+      "index": 143,
+      "voice": "guardian-del-umbral-v2",
+      "text": "línea fina de luz amarilla.",
+      "file": "line-0143.wav",
+      "duration_s": 1.785,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1524
+    },
+    {
+      "index": 144,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío dejó el bolígrafo sobre el mapa, resopló, y salió al corredor con la linterna apagada en la mano.",
+      "file": "line-0144.wav",
+      "duration_s": 7.025,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1996
+    },
+    {
+      "index": 145,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El bombillo del porche estaba encendido.",
+      "file": "line-0145.wav",
+      "duration_s": 3.158,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2067
+    },
+    {
+      "index": 146,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—¿Qué haces despierto, Efraín? —gritó hacia el potrero oscuro.",
+      "file": "line-0146.wav",
+      "duration_s": 4.277,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1714
+    },
+    {
+      "index": 147,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Nadie contestó.",
+      "file": "line-0147.wav",
+      "duration_s": 1.22,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1485
+    },
+    {
+      "index": 148,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Solo el viento moviendo una hoja suelta en el techo de",
+      "file": "line-0148.wav",
+      "duration_s": 3.395,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2027
+    },
+    {
+      "index": 149,
+      "voice": "guardian-del-umbral-v2",
+      "text": "zinc del galpón.",
+      "file": "line-0149.wav",
+      "duration_s": 1.258,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1493
+    },
+    {
+      "index": 150,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío bajó la cuchilla de la luz otra vez. El mecanismo estaba duro, de plástico viejo, y tuvo que empujarlo hacia abajo hasta oír el golpe seco.",
+      "file": "line-0150.wav",
+      "duration_s": 9.6,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1662
+    },
+    {
+      "index": 151,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No se cayó solo. Era imposible que hubiera subido solo.",
+      "file": "line-0151.wav",
+      "duration_s": 3.822,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1647
+    },
+    {
+      "index": 152,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Volvió a entrar, pasó el seguro de hierro de la puerta principal,",
+      "file": "line-0152.wav",
+      "duration_s": 4.337,
+      "pause_after_ms": 500,
+      "trimmed_ms": 724
+    },
+    {
+      "index": 153,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y comprobó que la ventana de la cocina tuviera su tranca puesta.",
+      "file": "line-0153.wav",
+      "duration_s": 3.94,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1969
+    },
+    {
+      "index": 154,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Se dijo que había sido un animal, o Efraín jugando a los fantasmas para cobrar una indemnización.",
+      "file": "line-0154.wav",
+      "duration_s": 5.502,
+      "pause_after_ms": 750,
+      "trimmed_ms": 1836
+    },
+    {
+      "index": 155,
+      "voice": "guardian-del-umbral-v2",
+      "text": "A las once y diez,",
+      "file": "line-0155.wav",
+      "duration_s": 1.2,
+      "pause_after_ms": 500,
+      "trimmed_ms": 994
+    },
+    {
+      "index": 156,
+      "voice": "guardian-del-umbral-v2",
+      "text": "sacó una caja de madera de debajo del escritorio de su padre",
+      "file": "line-0156.wav",
+      "duration_s": 3.897,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1804
+    },
+    {
+      "index": 157,
+      "voice": "guardian-del-umbral-v2",
+      "text": "para buscar el título original de las hectáreas.",
+      "file": "line-0157.wav",
+      "duration_s": 2.7,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1967
+    },
+    {
+      "index": 158,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El candado de la caja estaba abierto.",
+      "file": "line-0158.wav",
+      "duration_s": 2.434,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1560
+    },
+    {
+      "index": 159,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Adentro había tres carpetas amarradas con pabilo, un rosario de semillas secas,",
+      "file": "line-0159.wav",
+      "duration_s": 4.966,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1896
+    },
+    {
+      "index": 160,
+      "voice": "guardian-del-umbral-v2",
+      "text": "un par de espejuelos sin patilla, y una foto pequeña en blanco y negro.",
+      "file": "line-0160.wav",
+      "duration_s": 4.411,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1893
+    },
+    {
+      "index": 161,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En la foto, un muchacho flaco de unos doce años estaba sentado sobre el lomo de una mula,",
+      "file": "line-0161.wav",
+      "duration_s": 5.7,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2880
+    },
+    {
+      "index": 162,
+      "voice": "guardian-del-umbral-v2",
+      "text": "agarrado del sombrero de un hombre que le sostenía el estribo.",
+      "file": "line-0162.wav",
+      "duration_s": 3.755,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2909
+    },
+    {
+      "index": 163,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío dejó la foto boca abajo sobre la madera, sacó el título original,",
+      "file": "line-0163.wav",
+      "duration_s": 4.949,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2272
+    },
+    {
+      "index": 164,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y se sirvió el último dedo de ron que quedaba",
+      "file": "line-0164.wav",
+      "duration_s": 4.946,
+      "pause_after_ms": 500,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 165,
+      "voice": "guardian-del-umbral-v2",
+      "text": "en la botella.",
+      "file": "line-0165.wav",
+      "duration_s": 1.08,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1915
+    },
+    {
+      "index": 166,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tenía la cabeza pesada. No de sueño, sino de una rabia sorda que no sabía contra quién apuntar.",
+      "file": "line-0166.wav",
+      "duration_s": 6.955,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1590
+    },
+    {
+      "index": 167,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Fue entonces, a las once y cuarenta y cinco, cuando notó que faltaba algo en el cuarto.",
+      "file": "line-0167.wav",
+      "duration_s": 5.637,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2664
+    },
+    {
+      "index": 168,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tardó unos segundos en darse cuenta de qué era.",
+      "file": "line-0168.wav",
+      "duration_s": 3.002,
+      "pause_after_ms": 650,
+      "trimmed_ms": 1584
+    },
+    {
+      "index": 169,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Los grillos.",
+      "file": "line-0169.wav",
+      "duration_s": 1.1,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1129
+    },
+    {
+      "index": 170,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No había un solo grillo en la pared de atrás.",
+      "file": "line-0170.wav",
+      "duration_s": 2.32,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1627
+    },
+    {
+      "index": 171,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Dejó de escribir. Pegó el oído al lado de la ventana de madera, hacia donde estaba el tanque de agua.",
+      "file": "line-0171.wav",
+      "duration_s": 6.174,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1013
+    },
+    {
+      "index": 172,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Las ranas tampoco sonaban.",
+      "file": "line-0172.wav",
+      "duration_s": 1.799,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1707
+    },
+    {
+      "index": 173,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En el llano, a esa hora, el silencio total no existe. Hasta en las noches frías se oye algún sapo en el caño o un zancudo contra la malla.",
+      "file": "line-0173.wav",
+      "duration_s": 9.65,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1449
+    },
+    {
+      "index": 174,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El patio estaba mudo.",
+      "file": "line-0174.wav",
+      "duration_s": 1.36,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1345
+    },
+    {
+      "index": 175,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Como si alguien hubiera echado una manta gruesa encima de",
+      "file": "line-0175.wav",
+      "duration_s": 3.284,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2057
+    },
+    {
+      "index": 176,
+      "voice": "guardian-del-umbral-v2",
+      "text": "la finca entera.",
+      "file": "line-0176.wav",
+      "duration_s": 1.186,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1159
+    },
+    {
+      "index": 177,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío se levantó, agarró la linterna y caminó hasta la cocina para ver el patio por la rendija.",
+      "file": "line-0177.wav",
+      "duration_s": 6.185,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1872
+    },
+    {
+      "index": 178,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cuando pasó frente a la puerta de atrás, sintió el olor.",
+      "file": "line-0178.wav",
+      "duration_s": 3.556,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1831
+    },
+    {
+      "index": 179,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No era olor a ron ni a tabaco.",
+      "file": "line-0179.wav",
+      "duration_s": 1.7,
+      "pause_after_ms": 500,
+      "trimmed_ms": 889
+    },
+    {
+      "index": 180,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Era olor a barro podrido de estero y a trapo húmedo",
+      "file": "line-0180.wav",
+      "duration_s": 3.573,
+      "pause_after_ms": 500,
+      "trimmed_ms": 769
+    },
+    {
+      "index": 181,
+      "voice": "guardian-del-umbral-v2",
+      "text": "dejado al sol.",
+      "file": "line-0181.wav",
+      "duration_s": 1.06,
+      "pause_after_ms": 900,
+      "trimmed_ms": 890
+    },
+    {
+      "index": 182,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Miró hacia el suelo de ladrillo.",
+      "file": "line-0182.wav",
+      "duration_s": 1.72,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1194
+    },
+    {
+      "index": 183,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La ristra de ajíes rojos que él había cortado horas antes seguía ahí, tirada junto al rodapié,",
+      "file": "line-0183.wav",
+      "duration_s": 6.908,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1312
+    },
+    {
+      "index": 184,
+      "voice": "guardian-del-umbral-v2",
+      "text": "pero la cabuya estaba deshecha y los ajíes aplastados contra el piso.",
+      "file": "line-0184.wav",
+      "duration_s": 4.44,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1620
+    },
+    {
+      "index": 185,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío no recordó haberlos pisado.",
+      "file": "line-0185.wav",
+      "duration_s": 2.54,
+      "pause_after_ms": 800,
+      "trimmed_ms": 2092
+    },
+    {
+      "index": 186,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Justo entonces, detrás de la casa, del lado de la cerca del potrero, el perro negro soltó un solo gemido corto",
+      "file": "line-0186.wav",
+      "duration_s": 7.525,
+      "pause_after_ms": 900,
+      "trimmed_ms": 416
+    },
+    {
+      "index": 187,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—ni ladrido ni gruñido— y después se oyó el ruido de sus",
+      "file": "line-0187.wav",
+      "duration_s": 4.06,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1048
+    },
+    {
+      "index": 188,
+      "voice": "guardian-del-umbral-v2",
+      "text": "uñas raspando la tierra al meterse debajo de la tabla del piso.",
+      "file": "line-0188.wav",
+      "duration_s": 4.36,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 2142
+    },
+    {
+      "index": 189,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y entonces llegó.",
+      "file": "line-0189.wav",
+      "duration_s": 1.311,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1359
+    },
+    {
+      "index": 190,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Un silbido.",
+      "file": "line-0190.wav",
+      "duration_s": 0.99,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1239
+    },
+    {
+      "index": 191,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Alto. Claro. Largo.",
+      "file": "line-0191.wav",
+      "duration_s": 2.363,
+      "pause_after_ms": 900,
+      "trimmed_ms": 307
+    },
+    {
+      "index": 192,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tan fuerte que parecía sonar justo al lado del tanque de agua, a diez metros del patio.",
+      "file": "line-0192.wav",
+      "duration_s": 5.334,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1574
+    },
+    {
+      "index": 193,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Do… re… mi… fa… sol…",
+      "file": "line-0193.wav",
+      "duration_s": 2.508,
+      "pause_after_ms": 1400,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 194,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío soltó la respiración de golpe y hasta sintió una molestia ridícula",
+      "file": "line-0194.wav",
+      "duration_s": 5.722,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1384
+    },
+    {
+      "index": 195,
+      "voice": "guardian-del-umbral-v2",
+      "text": "por haberse asustado.",
+      "file": "line-0195.wav",
+      "duration_s": 1.8,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1753
+    },
+    {
+      "index": 196,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—¡Efraín! —gritó, pegando la cara a la malla metálica de la ventana—. ¡Déjate de pendejadas, viejo!",
+      "file": "line-0196.wav",
+      "duration_s": 7.439,
+      "pause_after_ms": 800,
+      "trimmed_ms": 943
+    },
+    {
+      "index": 197,
+      "voice": "guardian-del-umbral-v2",
+      "text": "¡Mañana no te pago ni un bolívar si sigues con ese juego!",
+      "file": "line-0197.wav",
+      "duration_s": 4.32,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1868
+    },
+    {
+      "index": 198,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El silbido se cortó en seco.",
+      "file": "line-0198.wav",
+      "duration_s": 3.505,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 965
+    },
+    {
+      "index": 199,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No siguió. No bajó de tono. Simplemente dejó de estar.",
+      "file": "line-0199.wav",
+      "duration_s": 3.88,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1460
+    },
+    {
+      "index": 200,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío apretó los dientes, agarró una llave inglesa pesada de la repisa,",
+      "file": "line-0200.wav",
+      "duration_s": 4.891,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1691
+    },
+    {
+      "index": 201,
+      "voice": "guardian-del-umbral-v2",
+      "text": "quitó la tranca de la puerta de atrás y salió al patio.",
+      "file": "line-0201.wav",
+      "duration_s": 3.17,
+      "pause_after_ms": 850,
+      "trimmed_ms": 2101
+    },
+    {
+      "index": 202,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La linterna abrió un cono blanco sobre la tierra húmeda, los bidones de plástico,",
+      "file": "line-0202.wav",
+      "duration_s": 4.88,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1424
+    },
+    {
+      "index": 203,
+      "voice": "guardian-del-umbral-v2",
+      "text": "la soga de colgar ropa, y la cerca de alambre que daba al potrero abierto.",
+      "file": "line-0203.wav",
+      "duration_s": 4.42,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1606
+    },
+    {
+      "index": 204,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No había nadie.",
+      "file": "line-0204.wav",
+      "duration_s": 1.38,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1731
+    },
+    {
+      "index": 205,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Caminó hasta el tanque de agua.",
+      "file": "line-0205.wav",
+      "duration_s": 1.8,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1544
+    },
+    {
+      "index": 206,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Alumbró detrás.",
+      "file": "line-0206.wav",
+      "duration_s": 1.24,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1314
+    },
+    {
+      "index": 207,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Solo un sapo quieto en el borde del desagüe y",
+      "file": "line-0207.wav",
+      "duration_s": 2.56,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1782
+    },
+    {
+      "index": 208,
+      "voice": "guardian-del-umbral-v2",
+      "text": "dos tablas caídas.",
+      "file": "line-0208.wav",
+      "duration_s": 1.414,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1372
+    },
+    {
+      "index": 209,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—¡Efraín! —volvió a llamar, más bajo esta vez, caminando cinco pasos hacia la oscuridad del camino de tierra.",
+      "file": "line-0209.wav",
+      "duration_s": 7.15,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1708
+    },
+    {
+      "index": 210,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El camino se abría recto entre dos filas de postes torcidos, vacío, hasta perderse en la niebla baja de la sabana.",
+      "file": "line-0210.wav",
+      "duration_s": 7.018,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1562
+    },
+    {
+      "index": 211,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El rancho de los peones quedaba a la izquierda.",
+      "file": "line-0211.wav",
+      "duration_s": 3.126,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1704
+    },
+    {
+      "index": 212,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío alumbró la puerta.",
+      "file": "line-0212.wav",
+      "duration_s": 2.08,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1554
+    },
+    {
+      "index": 213,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Estaba cerrada con cadena por fuera.",
+      "file": "line-0213.wav",
+      "duration_s": 3.938,
+      "pause_after_ms": 750,
+      "trimmed_ms": 811
+    },
+    {
+      "index": 214,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No. No estaba cerrada. El candado colgaba abierto de la argolla, pero la tabla estaba emparejada.",
+      "file": "line-0214.wav",
+      "duration_s": 7.56,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1426
+    },
+    {
+      "index": 215,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío se dio media vuelta, regresó a paso rápido a la casa,",
+      "file": "line-0215.wav",
+      "duration_s": 4.304,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1326
+    },
+    {
+      "index": 216,
+      "voice": "guardian-del-umbral-v2",
+      "text": "cerró la puerta de atrás, echó la tranca de hierro, y volvió a la sala.",
+      "file": "line-0216.wav",
+      "duration_s": 4.62,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1440
+    },
+    {
+      "index": 217,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Se sentó en la mesa respirando rápido.",
+      "file": "line-0217.wav",
+      "duration_s": 2.524,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1899
+    },
+    {
+      "index": 218,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Es un viejo loco —se dijo en voz alta—.",
+      "file": "line-0218.wav",
+      "duration_s": 2.866,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1918
+    },
+    {
+      "index": 219,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Me está haciendo perder el sueño.",
+      "file": "line-0219.wav",
+      "duration_s": 1.72,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1589
+    },
+    {
+      "index": 220,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Se pasó una mano por la frente, revisó que la escopeta vieja de don Anselmo siguiera en el rincón de la esquina,",
+      "file": "line-0220.wav",
+      "duration_s": 6.538,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1404
+    },
+    {
+      "index": 221,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y se sirvió agua del filtro de barro porque el ron ya",
+      "file": "line-0221.wav",
+      "duration_s": 3.623,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1323
+    },
+    {
+      "index": 222,
+      "voice": "guardian-del-umbral-v2",
+      "text": "se había acabado.",
+      "file": "line-0222.wav",
+      "duration_s": 1.28,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1193
+    },
+    {
+      "index": 223,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Miró su reloj.",
+      "file": "line-0223.wav",
+      "duration_s": 1.12,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1388
+    },
+    {
+      "index": 224,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Doce y veinte.",
+      "file": "line-0224.wav",
+      "duration_s": 1.036,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1355
+    },
+    {
+      "index": 225,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Todo seguía en silencio afuera.",
+      "file": "line-0225.wav",
+      "duration_s": 1.821,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1685
+    },
+    {
+      "index": 226,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Entre las doce y veinte y la una menos cuarto",
+      "file": "line-0226.wav",
+      "duration_s": 2.766,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1541
+    },
+    {
+      "index": 227,
+      "voice": "guardian-del-umbral-v2",
+      "text": "no pasó nada.",
+      "file": "line-0227.wav",
+      "duration_s": 1.007,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1106
+    },
+    {
+      "index": 228,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Esa parte fue peor.",
+      "file": "line-0228.wav",
+      "duration_s": 1.38,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1569
+    },
+    {
+      "index": 229,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío guardó los papeles de venta dentro de la carpeta plástica. Recogió el boleto de autobús de agosto y lo dejó en un rincón de la mesa, separado de la basura.",
+      "file": "line-0229.wav",
+      "duration_s": 10.558,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1540
+    },
+    {
+      "index": 230,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Se puso a calcular en voz baja cuánto le quedaba libre después",
+      "file": "line-0230.wav",
+      "duration_s": 3.746,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1560
+    },
+    {
+      "index": 231,
+      "voice": "guardian-del-umbral-v2",
+      "text": "de pagarle la quincena a Efraín y el flete de las vacas.",
+      "file": "line-0231.wav",
+      "duration_s": 3.836,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1714
+    },
+    {
+      "index": 232,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Estaba sumando el último número cuando volvió a sonar.",
+      "file": "line-0232.wav",
+      "duration_s": 3.651,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2259
+    },
+    {
+      "index": 233,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El silbido.",
+      "file": "line-0233.wav",
+      "duration_s": 0.94,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1173
+    },
+    {
+      "index": 234,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Pero esta vez no sonó junto al tanque.",
+      "file": "line-0234.wav",
+      "duration_s": 2.758,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1793
+    },
+    {
+      "index": 235,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Llegó muy bajito. Apagado. Como si alguien estuviera parado al final de la cerca, del otro lado del estero, a casi un kilómetro de la casa.",
+      "file": "line-0235.wav",
+      "duration_s": 9.509,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1311
+    },
+    {
+      "index": 236,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Do… re… mi… fa…",
+      "file": "line-0236.wav",
+      "duration_s": 2.914,
+      "pause_after_ms": 1300,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 237,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío dejó el bolígrafo sobre el papel, se recostó en la silla de madera, y soltó una risa floja de alivio.",
+      "file": "line-0237.wav",
+      "duration_s": 6.74,
+      "pause_after_ms": 800,
+      "trimmed_ms": 2362
+    },
+    {
+      "index": 238,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Bueno —dijo—. Ya se aburrió y se fue por el caño.",
+      "file": "line-0238.wav",
+      "duration_s": 3.747,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1199
+    },
+    {
+      "index": 239,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cerró la carpeta, la metió en su maleta de lona junto a la puerta del cuarto,",
+      "file": "line-0239.wav",
+      "duration_s": 4.601,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2028
+    },
+    {
+      "index": 240,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y se quitó la camisa para lavarse la cara.",
+      "file": "line-0240.wav",
+      "duration_s": 2.318,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1514
+    },
+    {
+      "index": 241,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Nosotros escuchamos desde aquí cómo se confía.",
+      "file": "line-0241.wav",
+      "duration_s": 4.266,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 2039
+    },
+    {
+      "index": 242,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cómo apaga la rabia y vuelve a hablar de la venta del lunes,",
+      "file": "line-0242.wav",
+      "duration_s": 4.042,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2227
+    },
+    {
+      "index": 243,
+      "voice": "guardian-del-umbral-v2",
+      "text": "convencido de que el viejo ya se alejó por el potrero.",
+      "file": "line-0243.wav",
+      "duration_s": 3.22,
+      "pause_after_ms": 900,
+      "trimmed_ms": 3084
+    },
+    {
+      "index": 244,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío no recordó lo que Efraín le dijo en la cocina",
+      "file": "line-0244.wav",
+      "duration_s": 3.67,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1671
+    },
+    {
+      "index": 245,
+      "voice": "guardian-del-umbral-v2",
+      "text": "tres horas antes.",
+      "file": "line-0245.wav",
+      "duration_s": 1.303,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1925
+    },
+    {
+      "index": 246,
+      "voice": "guardian-del-umbral-v2",
+      "text": "O sí lo recordó, pero prefirió no creerlo.",
+      "file": "line-0246.wav",
+      "duration_s": 3.57,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 2340
+    },
+    {
+      "index": 247,
+      "voice": "guardian-del-umbral-v2",
+      "text": "A la una menos cinco, justo cuando iba a cerrar la puerta del cuarto de su padre,",
+      "file": "line-0247.wav",
+      "duration_s": 5.94,
+      "pause_after_ms": 500,
+      "trimmed_ms": 922
+    },
+    {
+      "index": 248,
+      "voice": "guardian-del-umbral-v2",
+      "text": "escuchó un ruido debajo de la mesa del comedor.",
+      "file": "line-0248.wav",
+      "duration_s": 3.78,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2280
+    },
+    {
+      "index": 249,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Pensó que era un ratón. Alumbró hacia abajo con la linterna.",
+      "file": "line-0249.wav",
+      "duration_s": 4.185,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1040
+    },
+    {
+      "index": 250,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Era el perro negro.",
+      "file": "line-0250.wav",
+      "duration_s": 1.497,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1499
+    },
+    {
+      "index": 251,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No tenía la cadena puesta. Se había arrastrado hasta adentro por el hueco debajo de la puerta del lavadero,",
+      "file": "line-0251.wav",
+      "duration_s": 6.19,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1391
+    },
+    {
+      "index": 252,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y estaba metido contra la pared de barro, con la cola apretada entre las patas y la barriga pegada al piso.",
+      "file": "line-0252.wav",
+      "duration_s": 5.862,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1278
+    },
+    {
+      "index": 253,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío se agachó un poco.",
+      "file": "line-0253.wav",
+      "duration_s": 2.109,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1804
+    },
+    {
+      "index": 254,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—¿Y tú cómo entraste aquí, Negro? —preguntó en voz baja—. Sal, pues. Sal para afuera.",
+      "file": "line-0254.wav",
+      "duration_s": 6.816,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1520
+    },
+    {
+      "index": 255,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El perro no se movió. No lo miró ni una sola vez.",
+      "file": "line-0255.wav",
+      "duration_s": 3.976,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1364
+    },
+    {
+      "index": 256,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tenía los ojos fijos en la madera del techo, justo encima de la puerta principal.",
+      "file": "line-0256.wav",
+      "duration_s": 5.08,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 2141
+    },
+    {
+      "index": 257,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En ese mismo instante, arriba de las vigas del techo, una tabla vieja crujió bajo un peso que no era de gato.",
+      "file": "line-0257.wav",
+      "duration_s": 6.683,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1340
+    },
+    {
+      "index": 258,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y después vino el olor.",
+      "file": "line-0258.wav",
+      "duration_s": 1.72,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1473
+    },
+    {
+      "index": 259,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Fuerte. Espeso. Barro negro de estero, carne vieja y cabuya mojada entrando por la rendija de la ventana cerrada.",
+      "file": "line-0259.wav",
+      "duration_s": 7.566,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 979
+    },
+    {
+      "index": 260,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío se enderezó despacio.",
+      "file": "line-0260.wav",
+      "duration_s": 1.98,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1607
+    },
+    {
+      "index": 261,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Apagó la voz.",
+      "file": "line-0261.wav",
+      "duration_s": 0.975,
+      "pause_after_ms": 500,
+      "trimmed_ms": 941
+    },
+    {
+      "index": 262,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Ya no tenía ganas de bromear ni de nombrar a Efraín.",
+      "file": "line-0262.wav",
+      "duration_s": 3.408,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1736
+    },
+    {
+      "index": 263,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Se quedó parado en mitad de la sala, con la linterna apuntando al suelo,",
+      "file": "line-0263.wav",
+      "duration_s": 4.24,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1228
+    },
+    {
+      "index": 264,
+      "voice": "guardian-del-umbral-v2",
+      "text": "oyendo cómo las tablas de afuera del porche recibían dos pisadas lentas.",
+      "file": "line-0264.wav",
+      "duration_s": 4.669,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1554
+    },
+    {
+      "index": 265,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No eran pasos de botas.",
+      "file": "line-0265.wav",
+      "duration_s": 1.734,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1493
+    },
+    {
+      "index": 266,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Era el sonido blando de pies descalzos pisando el polvo del corredor.",
+      "file": "line-0266.wav",
+      "duration_s": 4.735,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1534
+    },
+    {
+      "index": 267,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y pegado a cada paso, otro sonido.",
+      "file": "line-0267.wav",
+      "duration_s": 2.713,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1072
+    },
+    {
+      "index": 268,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Clac.",
+      "file": "line-0268.wav",
+      "duration_s": 0.56,
+      "pause_after_ms": 700,
+      "trimmed_ms": 787
+    },
+    {
+      "index": 269,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Un paso.",
+      "file": "line-0269.wav",
+      "duration_s": 0.812,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1220
+    },
+    {
+      "index": 270,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Clac.",
+      "file": "line-0270.wav",
+      "duration_s": 0.56,
+      "pause_after_ms": 900,
+      "trimmed_ms": 787
+    },
+    {
+      "index": 271,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Como palos secos chocando dentro de una bolsa gruesa.",
+      "file": "line-0271.wav",
+      "duration_s": 3.502,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1803
+    },
+    {
+      "index": 272,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío retrocedió hasta el rincón, agarró la escopeta vieja de don Anselmo, y la sostuvo contra el pecho con las dos manos.",
+      "file": "line-0272.wav",
+      "duration_s": 7.102,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1525
+    },
+    {
+      "index": 273,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—¿Quién anda ahí? —preguntó. Le salió la voz corta, seca.",
+      "file": "line-0273.wav",
+      "duration_s": 4.679,
+      "pause_after_ms": 900,
+      "trimmed_ms": 313
+    },
+    {
+      "index": 274,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Nadie respondió.",
+      "file": "line-0274.wav",
+      "duration_s": 1.26,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1735
+    },
+    {
+      "index": 275,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Los pasos se detuvieron exactamente frente a la puerta principal.",
+      "file": "line-0275.wav",
+      "duration_s": 5.475,
+      "pause_after_ms": 900,
+      "trimmed_ms": 992
+    },
+    {
+      "index": 276,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La perilla de hierro no giró. El pasador no se movió.",
+      "file": "line-0276.wav",
+      "duration_s": 3.791,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1352
+    },
+    {
+      "index": 277,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Solo volvió a sonar el clic de la cuchilla afuera en la",
+      "file": "line-0277.wav",
+      "duration_s": 4.616,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1607
+    },
+    {
+      "index": 278,
+      "voice": "guardian-del-umbral-v2",
+      "text": "pared del porche.",
+      "file": "line-0278.wav",
+      "duration_s": 3.728,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 823
+    },
+    {
+      "index": 279,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y la línea amarilla de luz volvió a entrar por debajo",
+      "file": "line-0279.wav",
+      "duration_s": 3.347,
+      "pause_after_ms": 500,
+      "trimmed_ms": 960
+    },
+    {
+      "index": 280,
+      "voice": "guardian-del-umbral-v2",
+      "text": "de la puerta.",
+      "file": "line-0280.wav",
+      "duration_s": 0.852,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 901
+    },
+    {
+      "index": 281,
+      "voice": "guardian-del-umbral-v2",
+      "text": "A Darío le tembló un poco la mano derecha.",
+      "file": "line-0281.wav",
+      "duration_s": 3.259,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1083
+    },
+    {
+      "index": 282,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Dejó de respirar fuerte para poder oír.",
+      "file": "line-0282.wav",
+      "duration_s": 2.52,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1706
+    },
+    {
+      "index": 283,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Afuera, a través de la rendija, vio una sombra delgada cortando la luz amarilla.",
+      "file": "line-0283.wav",
+      "duration_s": 5.547,
+      "pause_after_ms": 900,
+      "trimmed_ms": 676
+    },
+    {
+      "index": 284,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No se parecía al ancho del cuerpo de Efraín.",
+      "file": "line-0284.wav",
+      "duration_s": 3.051,
+      "pause_after_ms": 850,
+      "trimmed_ms": 2057
+    },
+    {
+      "index": 285,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Era demasiado angosta. Y el borde de la sombra subía más allá del dintel de la madera, hasta perderse en el alero de palma.",
+      "file": "line-0285.wav",
+      "duration_s": 7.609,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1377
+    },
+    {
+      "index": 286,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Debajo de la mesa, el perro empezó a temblar tanto que sus uñas sonaban contra el cemento.",
+      "file": "line-0286.wav",
+      "duration_s": 6.103,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2314
+    },
+    {
+      "index": 287,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío caminó en silencio hasta la puerta. No sabía para qué.",
+      "file": "line-0287.wav",
+      "duration_s": 3.915,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1147
+    },
+    {
+      "index": 288,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Quizás para convencerse de que era un hombre en zancos, o una rama caída,",
+      "file": "line-0288.wav",
+      "duration_s": 4.672,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2550
+    },
+    {
+      "index": 289,
+      "voice": "guardian-del-umbral-v2",
+      "text": "o cualquier explicación normal de las que sirven en la ciudad.",
+      "file": "line-0289.wav",
+      "duration_s": 3.603,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2701
+    },
+    {
+      "index": 290,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Apoyó la culata de la escopeta en la cadera,",
+      "file": "line-0290.wav",
+      "duration_s": 2.404,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1184
+    },
+    {
+      "index": 291,
+      "voice": "guardian-del-umbral-v2",
+      "text": "quitó el seguro de hierro con la mano izquierda, y abrió la hoja de madera apenas un palmo.",
+      "file": "line-0291.wav",
+      "duration_s": 5.06,
+      "pause_after_ms": 800,
+      "trimmed_ms": 2080
+    },
+    {
+      "index": 292,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Apuntó la linterna al frente, a la altura de su propio pecho.",
+      "file": "line-0292.wav",
+      "duration_s": 3.883,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1585
+    },
+    {
+      "index": 293,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El porche estaba vacío.",
+      "file": "line-0293.wav",
+      "duration_s": 2.856,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 488
+    },
+    {
+      "index": 294,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No había nadie en la banca baja.",
+      "file": "line-0294.wav",
+      "duration_s": 2.06,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1725
+    },
+    {
+      "index": 295,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No había nadie junto al horcón.",
+      "file": "line-0295.wav",
+      "duration_s": 2.026,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1608
+    },
+    {
+      "index": 296,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El camino de tierra se perdía en la sabana vacía",
+      "file": "line-0296.wav",
+      "duration_s": 3.767,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2340
+    },
+    {
+      "index": 297,
+      "voice": "guardian-del-umbral-v2",
+      "text": "bajo la luna.",
+      "file": "line-0297.wav",
+      "duration_s": 1.32,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1745
+    },
+    {
+      "index": 298,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío bajó la linterna un segundo hacia el piso.",
+      "file": "line-0298.wav",
+      "duration_s": 2.86,
+      "pause_after_ms": 700,
+      "trimmed_ms": 2248
+    },
+    {
+      "index": 299,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En el polvo seco del corredor, justo frente a su zapato, había dos huellas largas y estrechas de pies descalzos.",
+      "file": "line-0299.wav",
+      "duration_s": 7.353,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1587
+    },
+    {
+      "index": 300,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y junto a ellas, una marca honda de algo pesado que acababan de arrastrar desde la cerca.",
+      "file": "line-0300.wav",
+      "duration_s": 5.363,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 1498
+    },
+    {
+      "index": 301,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Entonces Darío subió el rayo blanco de la linterna hasta los tirantes",
+      "file": "line-0301.wav",
+      "duration_s": 4.365,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1579
+    },
+    {
+      "index": 302,
+      "voice": "guardian-del-umbral-v2",
+      "text": "del techo de palma.",
+      "file": "line-0302.wav",
+      "duration_s": 1.48,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1353
+    },
+    {
+      "index": 303,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Allí estaba.",
+      "file": "line-0303.wav",
+      "duration_s": 0.96,
+      "pause_after_ms": 1400,
+      "trimmed_ms": 990
+    },
+    {
+      "index": 304,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Doblado en dos contra la madera del alero, para poder caber debajo de la teja.",
+      "file": "line-0304.wav",
+      "duration_s": 4.859,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1840
+    },
+    {
+      "index": 305,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Un sombrero de paja deshilachado, echado sobre la frente. Un poncho oscuro hecho tiras.",
+      "file": "line-0305.wav",
+      "duration_s": 6.36,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1779
+    },
+    {
+      "index": 306,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y encima del hombro flaco, hinchado y húmedo, el saco de lona amarrado con cabuya gruesa.",
+      "file": "line-0306.wav",
+      "duration_s": 5.133,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1531
+    },
+    {
+      "index": 307,
+      "voice": "guardian-del-umbral-v2",
+      "text": "De la boca abierta del saco asomaban dos extremos blancos, secos, manchados de tierra roja.",
+      "file": "line-0307.wav",
+      "duration_s": 6.805,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 1775
+    },
+    {
+      "index": 308,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y la cara debajo del sombrero miraba hacia abajo. Hacia Darío.",
+      "file": "line-0308.wav",
+      "duration_s": 4.392,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1309
+    },
+    {
+      "index": 309,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Sin apuro. Como quien al fin encuentra la dirección que estaba buscando.",
+      "file": "line-0309.wav",
+      "duration_s": 4.175,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 1607
+    },
+    {
+      "index": 310,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío no gritó.",
+      "file": "line-0310.wav",
+      "duration_s": 1.3,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1452
+    },
+    {
+      "index": 311,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tiró la puerta de golpe con todo el peso del hombro,",
+      "file": "line-0311.wav",
+      "duration_s": 3.116,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1830
+    },
+    {
+      "index": 312,
+      "voice": "guardian-del-umbral-v2",
+      "text": "echó el pasador de hierro hacia adentro, y corrió hasta la mesa del comedor.",
+      "file": "line-0312.wav",
+      "duration_s": 4.431,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1351
+    },
+    {
+      "index": 313,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Buscó las llaves de la camioneta con las manos abiertas,",
+      "file": "line-0313.wav",
+      "duration_s": 3.52,
+      "pause_after_ms": 500,
+      "trimmed_ms": 752
+    },
+    {
+      "index": 314,
+      "voice": "guardian-del-umbral-v2",
+      "text": "tirando al piso la carpeta plástica, los planos y el billete de la cartera.",
+      "file": "line-0314.wav",
+      "duration_s": 4.915,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1784
+    },
+    {
+      "index": 315,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Las llaves no estaban en la mesa.",
+      "file": "line-0315.wav",
+      "duration_s": 2.408,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2503
+    },
+    {
+      "index": 316,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Estaban en el bolsillo de atrás del pantalón.",
+      "file": "line-0316.wav",
+      "duration_s": 4.82,
+      "pause_after_ms": 850,
+      "trimmed_ms": 880
+    },
+    {
+      "index": 317,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cuando las sintió con los dedos, el pasador de hierro de la puerta empezó a vibrar.",
+      "file": "line-0317.wav",
+      "duration_s": 4.58,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1608
+    },
+    {
+      "index": 318,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No lo golpeaban. No intentaban tumbar las tablas.",
+      "file": "line-0318.wav",
+      "duration_s": 3.612,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1172
+    },
+    {
+      "index": 319,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Alguien afuera estaba pasando una sola uña larga por la junta de la madera, de arriba abajo, despacio.",
+      "file": "line-0319.wav",
+      "duration_s": 7.62,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1436
+    },
+    {
+      "index": 320,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Riii… riii…",
+      "file": "line-0320.wav",
+      "duration_s": 2.142,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 691
+    },
+    {
+      "index": 321,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El perro salió disparado de debajo de la mesa y se metió dentro del cuarto del norte, arañando la pared del fondo.",
+      "file": "line-0321.wav",
+      "duration_s": 7.06,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1717
+    },
+    {
+      "index": 322,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío levantó la escopeta hacia la puerta. Apretó el gatillo una vez.",
+      "file": "line-0322.wav",
+      "duration_s": 4.608,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1255
+    },
+    {
+      "index": 323,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No sonó nada.",
+      "file": "line-0323.wav",
+      "duration_s": 1.76,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1432
+    },
+    {
+      "index": 324,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Solo el golpe seco de la aguja contra la recámara vacía.",
+      "file": "line-0324.wav",
+      "duration_s": 5.992,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 637
+    },
+    {
+      "index": 325,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La escopeta llevaba años sin cartuchos.",
+      "file": "line-0325.wav",
+      "duration_s": 2.454,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2770
+    },
+    {
+      "index": 326,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío soltó el arma sobre la mesa, agarró la linterna y retrocedió hacia la cocina,",
+      "file": "line-0326.wav",
+      "duration_s": 5.88,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1701
+    },
+    {
+      "index": 327,
+      "voice": "guardian-del-umbral-v2",
+      "text": "buscando la puerta de atrás para llegar a la camioneta.",
+      "file": "line-0327.wav",
+      "duration_s": 3.74,
+      "pause_after_ms": 850,
+      "trimmed_ms": 602
+    },
+    {
+      "index": 328,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Pero cuando alumbró el marco de la puerta de la cocina, se frenó en seco.",
+      "file": "line-0328.wav",
+      "duration_s": 5.628,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 2000
+    },
+    {
+      "index": 329,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Del otro lado del vidrio pequeño, pegada al marco donde él había cortado la cabuya, estaba la otra mitad de la sombra.",
+      "file": "line-0329.wav",
+      "duration_s": 7.733,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1648
+    },
+    {
+      "index": 330,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El saco se había movido hacia atrás.",
+      "file": "line-0330.wav",
+      "duration_s": 2.2,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1190
+    },
+    {
+      "index": 331,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y entonces llegó el silbido.",
+      "file": "line-0331.wav",
+      "duration_s": 1.812,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1416
+    },
+    {
+      "index": 332,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Ya no sonó en el estero. Ya no sonó junto al tanque.",
+      "file": "line-0332.wav",
+      "duration_s": 3.84,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1465
+    },
+    {
+      "index": 333,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Sonó tan fino, tan cerca del oído,",
+      "file": "line-0333.wav",
+      "duration_s": 2.935,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1372
+    },
+    {
+      "index": 334,
+      "voice": "guardian-del-umbral-v2",
+      "text": "que el vidrio de la ventana vibró un segundo y dejó un",
+      "file": "line-0334.wav",
+      "duration_s": 3.557,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1192
+    },
+    {
+      "index": 335,
+      "voice": "guardian-del-umbral-v2",
+      "text": "círculo pequeño de vaho en el centro.",
+      "file": "line-0335.wav",
+      "duration_s": 2.308,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 1721
+    },
+    {
+      "index": 336,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Do…",
+      "file": "line-0336.wav",
+      "duration_s": 0.34,
+      "pause_after_ms": 1400,
+      "trimmed_ms": 728
+    },
+    {
+      "index": 337,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Darío dio un paso atrás.",
+      "file": "line-0337.wav",
+      "duration_s": 1.841,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1468
+    },
+    {
+      "index": 338,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El talón le tropezó con el borde de la silla de madera.",
+      "file": "line-0338.wav",
+      "duration_s": 3.36,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1981
+    },
+    {
+      "index": 339,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cayó sentado contra la pared del cuarto, mirando hacia la puerta de la cocina, con la linterna apuntando al suelo.",
+      "file": "line-0339.wav",
+      "duration_s": 6.824,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1803
+    },
+    {
+      "index": 340,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En ese momento recordó el segundo sobre.",
+      "file": "line-0340.wav",
+      "duration_s": 3.524,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2222
+    },
+    {
+      "index": 341,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El boleto de autobús de agosto.",
+      "file": "line-0341.wav",
+      "duration_s": 2.635,
+      "pause_after_ms": 800,
+      "trimmed_ms": 3193
+    },
+    {
+      "index": 342,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El recibo del taxi.",
+      "file": "line-0342.wav",
+      "duration_s": 1.36,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1949
+    },
+    {
+      "index": 343,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Los seis años sin llamar un domingo.",
+      "file": "line-0343.wav",
+      "duration_s": 3.581,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 2282
+    },
+    {
+      "index": 344,
+      "voice": "guardian-del-umbral-v2",
+      "text": "—Papá… —alcanzó a murmurar, con la voz rota, sin saber ni a quién le hablaba.",
+      "file": "line-0344.wav",
+      "duration_s": 7.192,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 1226
+    },
+    {
+      "index": 345,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La hoja de madera del lavadero se abrió un centímetro hacia adentro, con un ruido lento de bisagra seca.",
+      "file": "line-0345.wav",
+      "duration_s": 6.14,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1766
+    },
+    {
+      "index": 346,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No entró aire caliente de octubre.",
+      "file": "line-0346.wav",
+      "duration_s": 1.98,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1491
+    },
+    {
+      "index": 347,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Entró el sonido de la cabuya aflojándose.",
+      "file": "line-0347.wav",
+      "duration_s": 2.557,
+      "pause_after_ms": 1500,
+      "trimmed_ms": 1553
+    },
+    {
+      "index": 348,
+      "voice": "guardian-del-umbral-v2",
+      "text": "A las seis y media de la mañana,",
+      "file": "line-0348.wav",
+      "duration_s": 1.656,
+      "pause_after_ms": 500,
+      "trimmed_ms": 899
+    },
+    {
+      "index": 349,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Efraín subió por el camino de tierra cargando un termo de café",
+      "file": "line-0349.wav",
+      "duration_s": 4.015,
+      "pause_after_ms": 500,
+      "trimmed_ms": 617
+    },
+    {
+      "index": 350,
+      "voice": "guardian-del-umbral-v2",
+      "text": "caliente y el machete en la mano izquierda.",
+      "file": "line-0350.wav",
+      "duration_s": 2.32,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1743
+    },
+    {
+      "index": 351,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El cielo de Guanarito estaba azul pálido, frío, con la neblina todavía baja encima de los moriches.",
+      "file": "line-0351.wav",
+      "duration_s": 6.257,
+      "pause_after_ms": 800,
+      "trimmed_ms": 2079
+    },
+    {
+      "index": 352,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Desde el portón de madera vio la camioneta de Darío estacionada frente al corral,",
+      "file": "line-0352.wav",
+      "duration_s": 4.386,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1756
+    },
+    {
+      "index": 353,
+      "voice": "guardian-del-umbral-v2",
+      "text": "con las dos puertas cerradas y los faros apagados.",
+      "file": "line-0353.wav",
+      "duration_s": 2.844,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1580
+    },
+    {
+      "index": 354,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El bombillo amarillo del porche seguía encendido.",
+      "file": "line-0354.wav",
+      "duration_s": 5.195,
+      "pause_after_ms": 900,
+      "trimmed_ms": 912
+    },
+    {
+      "index": 355,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Efraín se detuvo tres pasos antes del escalón.",
+      "file": "line-0355.wav",
+      "duration_s": 2.793,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1711
+    },
+    {
+      "index": 356,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No llamó a Darío.",
+      "file": "line-0356.wav",
+      "duration_s": 1.26,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1851
+    },
+    {
+      "index": 357,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Miró la tierra seca del corredor, donde había dos marcas profundas junto a la banca,",
+      "file": "line-0357.wav",
+      "duration_s": 5.466,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2591
+    },
+    {
+      "index": 358,
+      "voice": "guardian-del-umbral-v2",
+      "text": "y el perro negro salió caminando despacio desde el galpón, sin mover la cola.",
+      "file": "line-0358.wav",
+      "duration_s": 4.82,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2924
+    },
+    {
+      "index": 359,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La puerta principal de la casa estaba entreabierta.",
+      "file": "line-0359.wav",
+      "duration_s": 2.88,
+      "pause_after_ms": 800,
+      "trimmed_ms": 2066
+    },
+    {
+      "index": 360,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Efraín entró sin apuro, dejó el termo sobre el borde de la mesa y miró alrededor.",
+      "file": "line-0360.wav",
+      "duration_s": 5.696,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1049
+    },
+    {
+      "index": 361,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No había sangre.",
+      "file": "line-0361.wav",
+      "duration_s": 1.2,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1354
+    },
+    {
+      "index": 362,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No había vidrios rotos.",
+      "file": "line-0362.wav",
+      "duration_s": 1.583,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1169
+    },
+    {
+      "index": 363,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No había sillas tiradas en la cocina.",
+      "file": "line-0363.wav",
+      "duration_s": 2.32,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1511
+    },
+    {
+      "index": 364,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La escopeta vacía seguía acostada sobre el mantel plástico,",
+      "file": "line-0364.wav",
+      "duration_s": 3.85,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2489
+    },
+    {
+      "index": 365,
+      "voice": "guardian-del-umbral-v2",
+      "text": "junto al contrato de venta firmado en la primera página y sin",
+      "file": "line-0365.wav",
+      "duration_s": 4.387,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2080
+    },
+    {
+      "index": 366,
+      "voice": "guardian-del-umbral-v2",
+      "text": "firma en la segunda.",
+      "file": "line-0366.wav",
+      "duration_s": 2.03,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1558
+    },
+    {
+      "index": 367,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Los planos estaban regados en el suelo, todos secos menos uno.",
+      "file": "line-0367.wav",
+      "duration_s": 4.246,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1815
+    },
+    {
+      "index": 368,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El boleto de autobús de agosto, con el nombre de Darío en la esquina,",
+      "file": "line-0368.wav",
+      "duration_s": 4.613,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1807
+    },
+    {
+      "index": 369,
+      "voice": "guardian-del-umbral-v2",
+      "text": "estaba pegado a la tabla húmeda del umbral, cubierto de barro rojo de estero.",
+      "file": "line-0369.wav",
+      "duration_s": 5.495,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1970
+    },
+    {
+      "index": 370,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Efraín se agachó, miró el boleto un segundo, y lo dejó exactamente donde estaba.",
+      "file": "line-0370.wav",
+      "duration_s": 5.713,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2194
+    },
+    {
+      "index": 371,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Después salió al porche, recogió los restos de la ristra de ajíes chireles que habían quedado tirados junto a la cocina,",
+      "file": "line-0371.wav",
+      "duration_s": 7.206,
+      "pause_after_ms": 800,
+      "trimmed_ms": 572
+    },
+    {
+      "index": 372,
+      "voice": "guardian-del-umbral-v2",
+      "text": "los volvió a atar con un pedazo nuevo de cabuya, y los colgó otra vez del clavo superior.",
+      "file": "line-0372.wav",
+      "duration_s": 5.382,
+      "pause_after_ms": 900,
+      "trimmed_ms": 2002
+    },
+    {
+      "index": 373,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Antes de irse hacia el corral, apagó el bombillo amarillo del porche y cerró la puerta de la casa desde afuera.",
+      "file": "line-0373.wav",
+      "duration_s": 6.085,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 2611
+    },
+    {
+      "index": 374,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Porque en los llanos se sabe bien que el saco no se lleva a cualquiera. Solo busca al que pega en casa, al que traiciona y al hijo que se olvida de quién le dio la vida.",
+      "file": "line-0374.wav",
+      "duration_s": 9.305,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 1550
+    },
+    {
+      "index": 375,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Si alguna vez te toca dormir en un cuarto de afuera, fíjate en la ventana cuando se callen los grillos.",
+      "file": "line-0375.wav",
+      "duration_s": 6.01,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1734
+    },
+    {
+      "index": 376,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y si el silbido suena lejos… no apagues la luz.",
+      "file": "line-0376.wav",
+      "duration_s": 3.466,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 1317
+    },
+    {
+      "index": 377,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Esta noche la puerta se cierra tras el silencio… y otras historias volverán a encontrarte aquí, en El Umbral.",
+      "file": "line-0377.wav",
+      "duration_s": 6.329,
+      "pause_after_ms": 1400,
+      "trimmed_ms": 1658
+    }
+  ]
+}

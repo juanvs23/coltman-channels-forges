@@ -1,0 +1,44 @@
+/* Pasado Oscuro — Official Brand v3 ("crónica de expediente") Tokens
+ * Source of truth: channels/pasado-oscuro/branding/brand.yaml & peste-negra/remake-v3/composition/v3_components.py
+ */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('../../branding/fonts/cormorantgaramond-normal-latin.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('../../branding/fonts/cormorantgaramond-italic-latin.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Special Elite';
+  src: url('../../branding/fonts/specialelite-400-normal-latin.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  --paper: #F0E6D2;
+  --paper-shade: #DED0B3;
+  --paper-cool: #E2E5DF;
+  --paper-cool-shade: #CAD2CF;
+  --ink: #14110C;
+  --ink-soft: #4A3D2F;
+  --ember: #B87843;
+  --ember-ink: #8E5226;
+  --amber: #E8CB88;
+  --slate: #45646D;
+  --night: #142F41;
+  --blood: #7A332C; /* ONLY verdict stamps */
+  --tape: #D9C69A;
+  --void: #0B0A09;
+  --caption: #F6EDDA;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: 'Special Elite', 'Courier New', monospace;
+}

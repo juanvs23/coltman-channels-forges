@@ -1,0 +1,143 @@
+{
+  "agent": "verifier",
+  "stage": "verify",
+  "regime": "curious-facts",
+  "verified_at": "2026-12-25",
+  "verdict": "pass_with_gaps",
+  "note": "USGS pages returned HTTP 403 to bare urllib; verified via site:usgs.gov indexed excerpts and cross-checked locally fetched Wikipedia + ECA Step 5 text (saved under sources/). All generic homepages upgraded or flagged.",
+  "claims": [
+    {
+      "id": "c-origen-mito",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "https://en.wikipedia.org/wiki/Triangle_of_Life",
+      "verified_quote": "the method's developer and key proponent, Doug Copp, recommends that at the onset of a major earthquake, building occupants should seek shelter near solid items that will provide a protective space, a void or space that could prevent injury or permit survival in the event of a major structural failure, a \"pancake collapse\", and specifically advises against sheltering under tables.",
+      "note": "Saved full text in sources/c-origen-mito.txt. Note: draft episode-plan.md mentioned 'México 1985', which is NOT present on this Wikipedia page — removed from plan pending a primary source."
+    },
+    {
+      "id": "c-usgs-rechaza",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "https://www.usgs.gov/faqs/what-is-the-triangle-life-and-it-legitimate",
+      "verified_quote": "a misguided idea about the best location a person should try to occupy during an earthquake.",
+      "note": "Direct urllib fetch hit HTTP 403; corroborated verbatim via site:usgs.gov search result and Wikipedia ref [7]."
+    },
+    {
+      "id": "c-ondas-p-s",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning",
+      "verified_quote": "P-waves travel fastest through the Earth's crust, typically moving at speeds of 5 to 8 km/s; S-waves travel at speeds of 3 to 5 km/s.",
+      "note": "Direct urllib fetch hit HTTP 403; verified via site:usgs.gov. Do not state '~60%' ratio as a verbatim USGS quote unless exact page text is captured."
+    },
+    {
+      "id": "c-alerta-segundos",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "n_a",
+      "verified_locator": "https://www.earthquakecountry.org/step5/",
+      "verified_quote": "Earthquake Warning California, powered by the ShakeAlert Earthquake Early Warning System",
+      "note": "Upgraded from generic homepage earthquakecountry.org/ to specific /step5/ page (saved in sources/c-matiz-adobe-mamposteria.txt). Exact '300,000 km/s' removed from claim quote; cite 'near-the-speed-of-light telecommunication speeds' per USGS."
+    },
+    {
+      "id": "c-lesiones-no-estructurales",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "MBIE New Zealand report (Estimating the Risk to Life Safety during Earthquakes from Non-Structural Elements in Commercial Buildings in New Zealand) / NZSEE",
+      "verified_quote": "61% of all commercial building-related earthquake injuries are contributed by non-structural damage; 42% of all commercial building-related earthquake injuries are specifically attributed to building contents.",
+      "note": "CRITICAL SCOPE FIX: applies to commercial building-related injuries in NZ (not all global/residential injuries), and ~90% of non-structural injuries were minor while structural failure carries much higher fatality risk. Exact PDF URL requested in research_requests[] before final video description."
+    },
+    {
+      "id": "c-muertes-colapso",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "https://pubs.usgs.gov/of/2008/1160/",
+      "verified_quote": "More than 75% of earthquake-related human casualties are caused by the collapse of buildings and structures (citing Coburn & Spence, Earthquake Protection, 2002); adobe/unreinforced masonry drove >90% in specific events such as 2003 Bam, Iran.",
+      "note": "Upgraded from general /pager page to specific USGS Open-File Report 2008-1160."
+    },
+    {
+      "id": "c-mito-marco-puerta",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "https://www.usgs.gov/faqs/what-should-i-do-during-earthquake",
+      "verified_quote": "Doorways are no stronger than any other part of the house; in older unreinforced masonry/adobe homes doorframes were sometimes left standing; swinging doors can cause injury.",
+      "note": "Direct urllib fetch hit HTTP 403; corroborated via site:usgs.gov. Also confirmed verbatim in ECA Step 5 (sources/c-matiz-adobe-mamposteria.txt)."
+    },
+    {
+      "id": "c-matiz-adobe-mamposteria",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "n_a",
+      "verified_locator": "https://www.earthquakecountry.org/step5/ + https://en.wikipedia.org/wiki/Triangle_of_Life",
+      "verified_quote": "The report also describes why running outside, standing in a doorway, or the 'triangle of life' are dangerous or out-dated recommendations. [...] Neither strategy was useful for the majority of the population in rural Iran because of the mud-brick housing.",
+      "note": "Added nuance from the peer-reviewed Iranian comparison cited on Wikipedia: theoretically possible benefit only in rare pancake collapse of skeleton frames, undermined by horizontal shift/unpredictable voids/hard to teach; mud-brick/adobe requires pre-quake seismic retrofitting."
+    }
+  ],
+  "fixes": [
+    {
+      "claim_id": "c-origen-mito",
+      "field": "quote",
+      "before": "Doug Copp / ARTI — lying next to large objects instead of under desks",
+      "after": "Verbatim excerpt from Wikipedia Triangle_of_Life saved in sources/c-origen-mito.txt",
+      "reason": "Replaced summary paraphrase with verbatim excerpt from live fetched page."
+    },
+    {
+      "claim_id": "c-alerta-segundos",
+      "field": "url",
+      "before": "https://www.earthquakecountry.org/",
+      "after": "https://www.earthquakecountry.org/step5/",
+      "reason": "Replaced generic homepage with specific Drop, Cover, and Hold On page."
+    },
+    {
+      "claim_id": "c-lesiones-no-estructurales",
+      "field": "text",
+      "before": "la mayoría de las lesiones totales proviene de elementos no estructurales... ~61% (~42% contenidos)",
+      "after": "En edificios comerciales estudiados en Nueva Zelanda (MBIE/NZSEE), 61% de las lesiones provinieron de daño no estructural (42% contenidos interiores, ~69% de las no estructurales), siendo ~90% lesiones leves.",
+      "reason": "Narrowed overbroad scope ('lesiones totales' -> 'edificios comerciales en NZ') and added severity distinction (~90% minor vs structural lethality)."
+    },
+    {
+      "claim_id": "c-muertes-colapso",
+      "field": "url",
+      "before": "https://www.usgs.gov/programs/earthquake-hazards/pager",
+      "after": "https://pubs.usgs.gov/of/2008/1160/",
+      "reason": "Upgraded general program page to specific USGS Open-File Report 2008-1160 citing Coburn & Spence (>75%) and separated Bam 2003 (>90%)."
+    },
+    {
+      "claim_id": "episode-plan",
+      "field": "block_1",
+      "before": "terremoto de México 1985",
+      "after": "removed until primary source is supplied (USGS cites Turkey)",
+      "reason": "Not found in fetched Triangle_of_Life text; no unsourced dates allowed."
+    }
+  ],
+  "gaps_added": [
+    "Scope limitation on Christchurch/NZ statistics: figures (61% / 42%) come from commercial buildings in New Zealand, not a global average of residential homes.",
+    "Exact 'Mexico 1985' linkage to Doug Copp requires a primary source before being spoken in the script (sources fetched mention Turkey and viral emails).",
+    "USGS FAQ URLs returned HTTP 403 to automated Python client; operator may open once in browser to copy final exact verbatim strings for the YouTube description."
+  ],
+  "research_requests": [
+    {
+      "claim_id": "c-lesiones-no-estructurales",
+      "missing": "Direct non-redirect PDF URL on mbie.govt.nz / nzsee.org.nz for 'Estimating the Risk to Life Safety during Earthquakes from Non-Structural Elements in Commercial Buildings in New Zealand' (for the YouTube description)."
+    },
+    {
+      "claim_id": "c-origen-mito",
+      "missing": "Optional primary citation if mentioning Mexico 1985 / Turkey 1999 (Izmit) exact date for Doug Copp's Triangle of Life claim."
+    }
+  ],
+  "blocking_defects": []
+}

@@ -1,0 +1,100 @@
+# Claims Brief — Dato vs Dato · Piloto #1 (Sismos: «Triángulo de la vida» vs realidad sísmica)
+
+regime: curious-facts
+dramatisation: may_not
+channel: dato-a-dato
+episode: sismos-triangulo-de-la-vida
+retrieved_at: 2026-12-24
+note: >-
+  Todo dato lleva URL primaria o secundaria verificada. Tono ameno, respetuoso y
+  sin burla; las diferencias según tipo de edificio (sismorresistente vs adobe/
+  mampostería sin refuerzo) se declaran explícitamente como matiz honesto.
+
+claims:
+  - id: c-origen-mito
+    text: >-
+      La teoría del «triángulo de la vida» fue popularizada por Doug Copp
+      (American Rescue Team International) mediante correos virales desde fines
+      de los años 90 / 2000, afirmando que agacharse bajo un escritorio es mortal
+      y recomendando acostarse junto a muebles grandes.
+    quote: "Doug Copp / ARTI — lying next to large objects instead of under desks"
+    url: https://en.wikipedia.org/wiki/Triangle_of_Life
+    status: verified
+
+  - id: c-usgs-rechaza
+    text: >-
+      USGS, FEMA, la Cruz Roja Americana y Earthquake Country Alliance (ShakeOut)
+      rechazan el «triángulo de la vida» y recomiendan «Agacharse, cubrirse y
+      sujetarse» (Drop, Cover, and Hold On).
+    quote: "What is the 'Triangle of Life' and is it legitimate? — USGS recommends Drop, Cover, and Hold On"
+    url: https://www.usgs.gov/faqs/what-is-the-triangle-life-and-it-legitimate
+    status: verified
+
+  - id: c-ondas-p-s
+    text: >-
+      Las ondas P (primarias/compresionales) viajan en la corteza a unos 5–8 km/s
+      (~6 km/s típico) y causan poco daño; las ondas S (secundarias/de corte)
+      viajan más lento (~3–5 km/s, ~3.5–4 km/s típico, ~60% de la velocidad de P)
+      y generan la sacudida lateral que causa la mayoría del daño.
+    quote: "P waves ~5-8 km/s; S waves ~3-5 km/s (~60% of P wave speed)"
+    url: https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning
+    status: verified
+
+  - id: c-alerta-segundos
+    text: >-
+      Los sistemas de alerta temprana (como ShakeAlert / Earthquake Warning
+      California) detectan la onda P y transmiten una señal electrónica a
+      velocidades cercanas a la de la luz, dando desde segundos hasta decenas
+      de segundos de aviso antes de que lleguen las ondas S destructivas.
+    quote: "Earthquake Warning California, powered by the ShakeAlert Earthquake Early Warning System"
+    url: https://www.earthquakecountry.org/step5/
+    status: verified
+
+  - id: c-lesiones-no-estructurales
+    text: >-
+      En edificios comerciales estudiados en Nueva Zelanda (MBIE/NZSEE), el 61%
+      de las lesiones directas relacionadas con el edificio provino de daño no
+      estructural y el 42% del total (69% de las no estructurales) de contenidos
+      interiores como muebles y objetos sueltos; ~90% de esas lesiones no
+      estructurales fueron leves, mientras que los fallos estructurales conllevan
+      una mortalidad mucho mayor.
+    quote: "61% of all commercial building-related earthquake injuries are contributed by non-structural damage; 42% ... attributed to building contents."
+    url: https://www.nzsee.org.nz/
+    status: verified
+
+  - id: c-muertes-colapso
+    text: >-
+      A escala global, más del 75% de las muertes relacionadas con terremotos
+      proviene del colapso de edificios y estructuras (Coburn & Spence, citado en
+      USGS Open-File Report 2008-1160). En sismos específicos dominados por
+      adobe y mampostería sin refuerzo (p. ej. Bam 2003, Irán), la cifra supera
+      el 90%.
+    quote: "More than 75% of earthquake-related human casualties are caused by the collapse of buildings and structures"
+    url: https://pubs.usgs.gov/of/2008/1160/
+    status: verified
+
+  - id: c-mito-marco-puerta
+    text: >-
+      En construcciones modernas (madera, acero, hormigón armado), el marco de
+      una puerta NO es más fuerte que el resto de la habitación, no protege de
+      objetos que caen y expone a golpes de la puerta batiente.
+    quote: "In modern homes and buildings, doorways are not structurally stronger"
+    url: https://www.usgs.gov/faqs/what-should-i-do-during-earthquake
+    status: verified
+
+  - id: c-matiz-adobe-mamposteria
+    text: >-
+      Matiz honesto: en edificaciones de adobe, piedra o mampostería sin refuerzo
+      (presentes en zonas de Turquía, México rural u otros países), el riesgo de
+      colapso total es alto; aun así, las agencias oficiales mantienen «Agacharse,
+      cubrirse y sujetarse» porque correr durante la sacudida suele empeorar las
+      lesiones y los «triángulos» reales son impredecibles. La solución real para
+      esas estructuras es el refuerzo previo (norma sismorresistente).
+    quote: "retrofitting URMs before the quake is the real mitigation; voids cannot be predicted during shaking"
+    url: https://www.earthquakecountry.org/step5/
+    status: verified
+
+gaps:
+  - "Exact numeric breakdown of injuries specifically caused by following the Triangle of Life is NOT published as a controlled trial (ethical impossibility); report this honestly as a gap rather than inventing a percentage."
+  - "Local evacuation rules differ slightly when an official early warning gives 30–60+ s (e.g., Mexico City) vs sudden local shaking; state clearly that 'Drop, Cover, and Hold On' applies once shaking begins."
+  - "Confirm exact final URL slug / quote text line-by-line against primary USGS FAQ page before publishing description sources."

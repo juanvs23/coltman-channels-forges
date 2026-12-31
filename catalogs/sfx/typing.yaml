@@ -1,0 +1,10 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: typing
+category: text
+duration_s: 1.5
+recommended_volume: 0.16
+default_offset_s: 0.0
+asset: assets/sfx/typing.mp3
+license: Pixabay Content License
+use: Typing burst (~1.5s of keys) — keyboard / code typing reveal, text-being-typed
+  beat. Start as the text begins typing.

@@ -1,0 +1,20 @@
+meta:
+  title: "El Inquisidor que borró un mundo para salvar a la galaxia"
+  source_case: "Fidus Kryptman / Chordelis (Warriors of Ultramar, Graham McNeill, 2003)"
+  duration_target_s: 55
+lines:
+  - voice: bibliotecario-negro-v3
+    text: "Un Inquisidor borró un mundo imperial entero. Y quizá tenía razón."
+    pause_after_ms: 700
+  - voice: bibliotecario-negro-v3
+    text: "Chordelis estaba en la ruta de la flota tiránida Leviatán. Si el enjambre la devoraba, su biomasa se volvería más monstruos para el siguiente planeta."
+    pause_after_ms: 1000
+  - voice: bibliotecario-negro-v3
+    text: "Kryptman mintió, dio la orden de Exterminatus y lanzó virus que apagaron ciudades colmena en silencio. Ahorro de biomasa. Precio: un mundo."
+    pause_after_ms: 1100
+  - voice: bibliotecario-negro-v3
+    text: "Moraleja: la Inquisición no siempre mata por odio. A veces mata por aritmética."
+    pause_after_ms: 900
+  - voice: bibliotecario-negro-v3
+    text: "Mira el juicio completo en el video largo de Desde el Inmaterium."
+    pause_after_ms: 500

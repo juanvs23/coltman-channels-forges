@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<style>
+  @font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('../../../branding/fonts/cormorantgaramond-normal-latin.woff2') format('woff2');
+    font-weight: 400 700;
+    font-display: block;
+  }
+  @font-face {
+    font-family: 'Special Elite';
+    src: url('../../../branding/fonts/specialelite-400-normal-latin.woff2') format('woff2');
+    font-weight: 400;
+    font-display: block;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1280px; height: 720px; overflow: hidden; background: #0b0a09; position: relative; }
+  .bg {
+    position: absolute; inset: 0; width: 1280px; height: 720px;
+    object-fit: cover; object-position: 68% center;
+    filter: contrast(1.12) brightness(0.86);
+  }
+  .shade {
+    position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(11,10,9,0.94) 0%, rgba(11,10,9,0.72) 44%, rgba(11,10,9,0.14) 76%, rgba(11,10,9,0.35) 100%);
+  }
+  .panel {
+    position: absolute; top: 0; left: 0; bottom: 0; width: 700px;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 58px 56px;
+    gap: 20px;
+  }
+  .stamp {
+    align-self: flex-start;
+    font-family: 'Special Elite', monospace;
+    font-size: 24px;
+    letter-spacing: 0.14em;
+    color: #F0E6D2;
+    background: #7A332C;
+    padding: 9px 18px;
+    transform: rotate(-2deg);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.55);
+  }
+  .hook {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 112px;
+    font-weight: 700;
+    line-height: 0.92;
+    color: #F0E6D2;
+    text-shadow: 0 6px 28px rgba(0,0,0,0.85);
+    letter-spacing: -0.01em;
+  }
+  .hook span { color: #E8CB88; }
+  .sub {
+    font-family: 'Special Elite', monospace;
+    font-size: 28px;
+    letter-spacing: 0.08em;
+    color: #E2E5DF;
+    border-left: 4px solid #B87843;
+    padding-left: 16px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.9);
+  }
+  .brand {
+    position: absolute; bottom: 28px; right: 36px;
+    font-family: 'Special Elite', monospace;
+    font-size: 20px;
+    letter-spacing: 0.18em;
+    color: rgba(240,230,210,0.82);
+  }
+</style>
+</head>
+<body>
+  <img class="bg" src="../assets/generated/g04_tent_night_slashed.jpg" />
+  <div class="shade"></div>
+  <div class="panel">
+    <div class="stamp">PASO DYATLOV · 1959</div>
+    <div class="hook">¿POR QUÉ<br/><span>HUYERON?</span></div>
+    <div class="sub">9 EXCURSIONISTAS · TIENDA RAJADA</div>
+  </div>
+  <div class="brand">PASADO OSCURO</div>
+</body>
+</html>

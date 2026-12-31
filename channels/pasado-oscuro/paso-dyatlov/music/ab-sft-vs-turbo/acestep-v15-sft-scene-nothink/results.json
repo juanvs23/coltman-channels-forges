@@ -1,0 +1,12 @@
+{
+  "model": "acestep-v15-sft",
+  "thinking": false,
+  "seed": 101,
+  "init_s": 5.75,
+  "elapsed_s": 55.9,
+  "peak_allocated_mb": 4655.9,
+  "peak_reserved_mb": 4712.0,
+  "success": true,
+  "path": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/paso-dyatlov/music/ab-sft-vs-turbo/acestep-v15-sft-scene-nothink/western-duel-clock-nothink.wav",
+  "error": null
+}

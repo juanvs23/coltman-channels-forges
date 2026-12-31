@@ -1,0 +1,132 @@
+{
+  "title": "untitled",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "res-m-calida-125",
+      "text": "La nueva ley de chips de inteligencia artificial prohíbe exigir un botón de apagado remoto.",
+      "file": "line-0000.wav",
+      "duration_s": 5.666,
+      "pause_after_ms": 380,
+      "trimmed_ms": 360
+    },
+    {
+      "index": 1,
+      "voice": "res-m-calida-125",
+      "text": "Mucho se habló de microchips que se apagan solos, pero el texto legal va en otra dirección.",
+      "file": "line-0001.wav",
+      "duration_s": 5.652,
+      "pause_after_ms": 360,
+      "trimmed_ms": 489
+    },
+    {
+      "index": 2,
+      "voice": "res-m-calida-125",
+      "text": "El veintiuno de diciembre de dos mil veintiséis, la Cámara la aprobó trescientos treinta y uno a cero.",
+      "file": "line-0002.wav",
+      "duration_s": 6.163,
+      "pause_after_ms": 380,
+      "trimmed_ms": 420
+    },
+    {
+      "index": 3,
+      "voice": "res-m-calida-125",
+      "text": "Antes eran órdenes ejecutivas; ahora cinco normas quedan soldadas en una sola ley federal.",
+      "file": "line-0003.wav",
+      "duration_s": 6.862,
+      "pause_after_ms": 360,
+      "trimmed_ms": 0,
+      "duration": 6.8616
+    },
+    {
+      "index": 4,
+      "voice": "res-m-calida-125",
+      "text": "Primero: para chips tope como Blackwell hacia China, rige la presunción de denegación.",
+      "file": "line-0004.wav",
+      "duration_s": 5.747,
+      "pause_after_ms": 360,
+      "trimmed_ms": 313
+    },
+    {
+      "index": 5,
+      "voice": "res-m-calida-125",
+      "text": "En español simple: si pides venderlos allá, la respuesta base es no.",
+      "file": "line-0005.wav",
+      "duration_s": 4.454,
+      "pause_after_ms": 380,
+      "trimmed_ms": 411
+    },
+    {
+      "index": 6,
+      "voice": "res-m-calida-125",
+      "text": "Los H doscientos pasan a revisión caso por caso con aviso de quince días al Congreso.",
+      "file": "line-0006.wav",
+      "duration_s": 5.314,
+      "pause_after_ms": 360,
+      "trimmed_ms": 677
+    },
+    {
+      "index": 7,
+      "voice": "res-m-calida-125",
+      "text": "Segundo: los chips exportados tendrán un año para aplicar verificación aprobada de ubicación.",
+      "file": "line-0007.wav",
+      "duration_s": 6.181,
+      "pause_after_ms": 360,
+      "trimmed_ms": 518
+    },
+    {
+      "index": 8,
+      "voice": "res-m-calida-125",
+      "text": "Sirven auditorías presenciales, certificaciones controladas por Estados Unidos, o señales hacia servidores de referencia.",
+      "file": "line-0008.wav",
+      "duration_s": 8.651,
+      "pause_after_ms": 380,
+      "trimmed_ms": 811
+    },
+    {
+      "index": 9,
+      "voice": "res-m-calida-125",
+      "text": "Pero nada de freír el chip a distancia si alguien lo cambia de bodega.",
+      "file": "line-0009.wav",
+      "duration_s": 4.342,
+      "pause_after_ms": 380,
+      "trimmed_ms": 569
+    },
+    {
+      "index": 10,
+      "voice": "res-m-calida-125",
+      "text": "Tercero: cierra la nube si cruzas doce millones de rendimiento total para clientes restringidos.",
+      "file": "line-0010.wav",
+      "duration_s": 5.832,
+      "pause_after_ms": 380,
+      "trimmed_ms": 275
+    },
+    {
+      "index": 11,
+      "voice": "res-m-calida-125",
+      "text": "Y duplica sanciones civiles con diez años de prescripción para investigar desvíos.",
+      "file": "line-0011.wav",
+      "duration_s": 5.461,
+      "pause_after_ms": 380,
+      "trimmed_ms": 449
+    },
+    {
+      "index": 12,
+      "voice": "res-m-calida-125",
+      "text": "Quieren saber dónde duerme cada servidor, aunque el truco ya esté en la nube.",
+      "file": "line-0012.wav",
+      "duration_s": 4.42,
+      "pause_after_ms": 400,
+      "trimmed_ms": 1002
+    },
+    {
+      "index": 13,
+      "voice": "res-m-calida-125",
+      "text": "Quién gana y quién pierde con esta ley lo tienes completo en el canal.",
+      "file": "line-0013.wav",
+      "duration_s": 4.052,
+      "pause_after_ms": 300,
+      "trimmed_ms": 453
+    }
+  ]
+}

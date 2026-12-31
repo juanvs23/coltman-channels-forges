@@ -1,0 +1,23 @@
+# marcha-editorial-crisis — En Contexto approved crisis/conflict/war bed (2026-12-26).
+# Strong, heavy epic cinematic march for war, geopolitical crises, major
+# disasters, or grave turning-point headlines (NEVER soft electronic).
+# RULES only: model prompts and exact captions live outside `catalogs/`.
+status: approved
+character: strong heavy epic cinematic war-and-crisis march underscore, urgent and imposing from the first second
+anchor: serious dramatic weight for war, conflict, and major crisis headlines while preserving vocal clarity through steady orchestration and no lyrics
+instrumentation:
+  - heavy pounding war drums, taiko, and deep timpani
+  - fierce urgent staccato low-string ostinato
+  - bold dark brass swells and dramatic horn hits
+  - tense soaring high strings on climactic moments
+bpm_band: [90, 112]
+sample_bpm: 96
+key_suggestion: D minor
+tension_curve: strong and urgent from the first second; imposing march drive with controlled dramatic swells; never cheerful or triumphant
+forbidden:
+  - vocals
+  - lyrics
+  - cheerful triumphant fanfare
+  - soft ambient pads alone
+  - corporate ukulele
+  - pop electronic beats

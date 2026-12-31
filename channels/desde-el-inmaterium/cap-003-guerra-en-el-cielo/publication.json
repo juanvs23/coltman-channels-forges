@@ -1,0 +1,81 @@
+{
+  "channel": "desde-el-inmaterium",
+  "channel_alias": "desde-el-inmaterium",
+  "uses_ai": true,
+  "language": "es",
+  "category_id": "27",
+  "privacy": "private",
+  "long": {
+    "file": "renders/guerra-en-el-cielo-v4-delivery.mp4",
+    "thumbnail": "thumbnail/thumb-1280x720.png",
+    "title": "La Guerra en el Cielo: cuando vendieron su alma para vivir | Warhammer 40k",
+    "description": "Antes de que la humanidad encendiera su primer fuego, hubo una guerra que quemó el cielo y no dejó nombre para los vivos. Este archivo reconstruye tres miradas distintas desde el Inmaterium: Sorekh, escriba necrontyr que vio nacer el rencor; Menkhur, testigo de los hornos de biotransferencia donde se perdió el alma; e Ilyrae, guerrera aeldari que heredó un universo herido de muerte. Tres espejos enlazados por el Bibliotecario Negro.\n\nCapítulos:\n0:00 Prólogo — La guerra que no dejó nombre\n1:10 Desde el Inmaterium — Apertura\n1:35 Relato I — La carne que envidió a las estrellas (Sorekh)\n8:18 Intervención I — El Bibliotecario\n9:43 Relato II — La guerra que quemó el cielo (Menkhur)\n16:57 Intervención II — El Bibliotecario\n18:25 Relato III — El rey que apagó a sus dioses (Ilyrae)\n24:39 Intervención III — Tres espejos\n25:42 Epílogo — Lo que queda en el archivo\n\nCréditos musicales (CC BY 4.0):\n\"Ossuary 1 - A Beginning\", \"Aftermath\", \"Darkest Child\", \"Distant Tension\", \"Interloper\" — Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License (http://creativecommons.org/licenses/by/4.0/).\n\nDeclaración de IA: este video utiliza narración e ilustraciones asistidas por inteligencia artificial.",
+    "tags": [
+      "Guerra en el Cielo",
+      "Warhammer 40k",
+      "Desde el Inmaterium",
+      "Necrontyr",
+      "C'tan",
+      "biotransferencia",
+      "lore"
+    ],
+    "publish_at": "2027-01-09T00:00:00Z",
+    "video_id": "B4OILZEpn3c",
+    "url": "https://youtu.be/B4OILZEpn3c",
+    "thumbnail_status": "uploaded"
+  },
+  "shorts": [
+    {
+      "file": "shorts/s1/guerra-en-el-cielo-s1-sorekh-enemigo-delivery.mp4",
+      "linked_long": true,
+      "title": "Sorekh y el odio que unió a los necrontyr #shorts #warhammer40k",
+      "description": "Cuando los Ancestrales negaron el secreto de la vida eterna, una corte entera transformó el miedo en un solo odio hacia las estrellas.\n\nSuscríbete a Desde el Inmaterium.\n\nVideo completo: TBD\n\nVideo completo: https://youtu.be/B4OILZEpn3c",
+      "tags": [
+        "Guerra en el Cielo",
+        "Sorekh",
+        "necrontyr",
+        "Warhammer 40k",
+        "shorts",
+        "Desde el Inmaterium"
+      ],
+      "publish_at": "2027-01-11T00:00:00Z",
+      "video_id": "N08EUWXF1Wk",
+      "url": "https://youtu.be/N08EUWXF1Wk"
+    },
+    {
+      "file": "shorts/s2/guerra-en-el-cielo-s2-menkhur-hornos-delivery.mp4",
+      "linked_long": true,
+      "title": "Menkhur y los hornos de biotransferencia #shorts #warhammer40k",
+      "description": "Menkhur vio entrar a su hermano a los hornos de biotransferencia con un amuleto de madera… y salir convertido en metal silencioso.\n\nSuscríbete a Desde el Inmaterium.\n\nVideo completo: TBD\n\nVideo completo: https://youtu.be/B4OILZEpn3c",
+      "tags": [
+        "Guerra en el Cielo",
+        "Menkhur",
+        "biotransferencia",
+        "Warhammer 40k",
+        "shorts",
+        "Desde el Inmaterium"
+      ],
+      "publish_at": "2027-01-13T00:00:00Z",
+      "video_id": "F1Indk4lUac",
+      "url": "https://youtu.be/F1Indk4lUac"
+    },
+    {
+      "file": "shorts/s3/guerra-en-el-cielo-s3-tres-espejos-delivery.mp4",
+      "linked_long": true,
+      "title": "El Bibliotecario: los tres espejos de la Guerra en el Cielo #shorts #warhammer40k",
+      "description": "Sorekh vio nacer el rencor. Menkhur vio perderse el alma. Ilyrae vio quedar en pie un universo herido de muerte.\n\nSuscríbete a Desde el Inmaterium.\n\nVideo completo: TBD\n\nVideo completo: https://youtu.be/B4OILZEpn3c",
+      "tags": [
+        "Guerra en el Cielo",
+        "Bibliotecario",
+        "tres espejos",
+        "Warhammer 40k",
+        "shorts",
+        "Desde el Inmaterium"
+      ],
+      "publish_at": "2027-01-15T00:00:00Z",
+      "video_id": "1kBmDxRBxkY",
+      "url": "https://youtu.be/1kBmDxRBxkY"
+    }
+  ],
+  "channel_id": "UCTV7nCu2HqIXz61wHfIdc5Q"
+}

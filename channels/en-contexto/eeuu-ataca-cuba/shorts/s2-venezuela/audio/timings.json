@@ -1,0 +1,95 @@
+{
+  "source_manifest": "channels/en-contexto/eeuu-ataca-cuba/shorts/s2-venezuela/audio/fragments/manifest.json",
+  "narration_wav": "channels/en-contexto/eeuu-ataca-cuba/shorts/s2-venezuela/audio/narration.wav",
+  "line_count": 7,
+  "total_speech_s": 74.73,
+  "total_pause_applied_s": 3.04,
+  "total_timeline_s": 77.77,
+  "pause_policy": "pause_after_ms respected once per line; last line trailing pause not appended (matches join output)",
+  "lines": [
+    {
+      "index": 0,
+      "file": "line-0000.wav",
+      "voice": "res-m-calida-125",
+      "text": "El bombardeo de hoy en La Habana empezó, en realidad, casi un año antes en Caracas.",
+      "start_s": 0.0,
+      "end_s": 6.992,
+      "duration_s": 6.992,
+      "pause_after_ms": 480,
+      "pause_applied_after_ms": 480,
+      "pause_applied_after_s": 0.48
+    },
+    {
+      "index": 1,
+      "file": "line-0001.wav",
+      "voice": "res-m-calida-125",
+      "text": "El tres de enero de dos mil veintiséis, Estados Unidos ejecutó la Operación Absolute Resolve y capturó a Nicolás Maduro y a Cilia Flores en unas dos horas y media.",
+      "start_s": 7.472,
+      "end_s": 17.832,
+      "duration_s": 10.36,
+      "pause_after_ms": 480,
+      "pause_applied_after_ms": 480,
+      "pause_applied_after_s": 0.48
+    },
+    {
+      "index": 2,
+      "file": "line-0002.wav",
+      "voice": "res-m-calida-125",
+      "text": "Los reportes registraron cerca de ochenta muertos, incluidos militares venezolanos, civiles y oficiales cubanos destacados en Venezuela, además de cortar más del sesenta por ciento del petróleo que sostenía a Cuba.",
+      "start_s": 18.312,
+      "end_s": 33.531,
+      "duration_s": 15.219,
+      "pause_after_ms": 520,
+      "pause_applied_after_ms": 520,
+      "pause_applied_after_s": 0.52
+    },
+    {
+      "index": 3,
+      "file": "line-0003.wav",
+      "voice": "res-m-calida-125",
+      "text": "Ahora llega el dato revelado hoy por Axios: citando fuentes de inteligencia de Estados Unidos, Washington supo los detalles y coordenadas del presunto programa cubano de drones gracias a información recabada en Venezuela tras esa operación.",
+      "start_s": 34.051,
+      "end_s": 50.399,
+      "duration_s": 16.348,
+      "pause_after_ms": 540,
+      "pause_applied_after_ms": 540,
+      "pause_applied_after_s": 0.54
+    },
+    {
+      "index": 4,
+      "file": "line-0004.wav",
+      "voice": "res-m-calida-125",
+      "text": "Pero ojo al matiz: eso no confirma una cooperación voluntaria de la inteligencia venezolana como institución, sino datos obtenidos en el terreno.",
+      "start_s": 50.939,
+      "end_s": 60.714,
+      "duration_s": 9.775,
+      "pause_after_ms": 500,
+      "pause_applied_after_ms": 500,
+      "pause_applied_after_s": 0.5
+    },
+    {
+      "index": 5,
+      "file": "line-0005.wav",
+      "voice": "res-m-calida-125",
+      "text": "Y al cierre de hoy sigue sin existir prueba pública independiente de los supuestos drones rusos e iraníes en los almacenes de Casablanca.",
+      "start_s": 61.214,
+      "end_s": 70.53,
+      "duration_s": 9.316,
+      "pause_after_ms": 520,
+      "pause_applied_after_ms": 520,
+      "pause_applied_after_s": 0.52
+    },
+    {
+      "index": 6,
+      "file": "line-0006.wav",
+      "voice": "res-m-calida-125",
+      "text": "Tienes la cronología completa y ambos lados en el video largo de aquí abajo, en En Contexto.",
+      "start_s": 71.05,
+      "end_s": 77.77,
+      "duration_s": 6.72,
+      "pause_after_ms": 700,
+      "pause_applied_after_ms": 0,
+      "pause_applied_after_s": 0.0
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+# Declarative Platform Registry (AGENTS.md §4: mechanisms/APIs/limits live in workers/)
+# Adding a new platform (e.g. rumble, bluesky, odysee) = add one YAML block here.
+# Adapters with `adapter: null` generate ready-to-upload bundles marked MANUAL without breaking dispatch.
+
+platforms:
+  youtube:
+    label: YouTube
+    formats: [long, short]
+    max_short_s: 180
+    requires_ai_flag: true
+    ai_flag_field: containsSyntheticMedia
+    link_policy: description_and_related
+    forbid_url_in_caption: false
+    forbid_words_in_caption: []
+    adapter: tools/publish_episode.py
+    status: active
+
+  facebook_reels:
+    label: Facebook Reels
+    formats: [short]
+    max_short_s: 90
+    requires_ai_flag: true
+    ai_flag_field: is_ai_generated
+    link_policy: first_comment
+    forbid_url_in_caption: true
+    forbid_words_in_caption: [youtube]
+    adapter: tools/publish_meta.py
+    status: active # Live Mode pending Business Verification; use Meta Business Suite manually until approved
+
+  instagram_reels:
+    label: Instagram Reels
+    formats: [short]
+    max_short_s: 180
+    requires_ai_flag: true
+    ai_flag_field: is_ai_generated
+    link_policy: bio
+    forbid_url_in_caption: true
+    forbid_words_in_caption: []
+    adapter: tools/publish_meta.py
+    status: planned
+
+  tiktok:
+    label: TikTok
+    formats: [short]
+    min_short_s: 60 # strictly > 60s for Creator Rewards Program
+    max_short_s: 600
+    requires_ai_flag: true
+    ai_flag_field: is_aigc
+    link_policy: search_prompt
+    forbid_url_in_caption: false
+    forbid_words_in_caption: []
+    adapter: null
+    status: manual
+
+  threads:
+    label: Threads
+    formats: [short]
+    max_short_s: 300
+    max_caption_chars: 500
+    requires_ai_flag: true
+    ai_flag_field: disclosure_text
+    link_policy: search_prompt
+    forbid_url_in_caption: false
+    forbid_words_in_caption: []
+    adapter: null
+    status: manual
+
+  x:
+    label: X
+    formats: [short]
+    max_short_s: 140
+    max_caption_chars: 275
+    requires_ai_flag: true
+    ai_flag_field: disclosure_text
+    link_policy: reply
+    forbid_url_in_caption: true # avoids 13x API cost spike ($0.20 vs $0.015)
+    forbid_words_in_caption: []
+    adapter: null
+    status: manual
+
+  # Example future destination — uncomment when account/adapter is ready:
+  # rumble:
+  #   label: Rumble
+  #   formats: [long, short]
+  #   max_short_s: 180
+  #   requires_ai_flag: true
+  #   ai_flag_field: disclosure_text
+  #   link_policy: description
+  #   forbid_url_in_caption: false
+  #   forbid_words_in_caption: []
+  #   adapter: null
+  #   status: planned

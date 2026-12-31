@@ -84,7 +84,10 @@ The prose law lives in `craft/prose.md` § *The oral register* —subordination,
 oral connectors, the forbidden connectors, no parataxis, no inventory, length
 variation, the air test, the anti-AI patterns with their repairs, the dialogue
 rules and the kitchen test. Read it before every writing session; it is not
-repeated here.
+repeated here. When an episode opts into `horror`, `suspense`, or `sci-fi` via
+`crafts:`, read and self-check against `craft/horror.md`, `craft/suspense.md`,
+and/or `craft/sci-fi.md` — they govern **how** canon facts are paced and
+framed, never altering canon or inventing facts.
 
 Before the first word, read `regime.dramatisation`. If it is `undeclared`, or
 the field is absent, refuse the stage and name the exit: the regime, the value
@@ -146,7 +149,9 @@ delivered outside the planning block and the scenes.
 (`{emotion: <closed-eight axis>, intensity: 0..1}`), `music` (`{type:
 <cue-type>, mood: <short phrase>}`) and `visual` (`{shot: <one line>}`),
 authored within the channel profile's `narrator.emotion_policy` bounds and
-drawn only from what the work carries. Intent only —no music or image
+drawn only from what the work carries. Author `emotion` per line from **event +
+perspective/context** (`emotion_context` when perspective inverts the expected
+tone — never a flat scene/channel rule, never naive keyword matching). Intent only —no music or image
 generation prompts, no dB/BPM/sample numbers. An omitted field is
 neutral/absent; nothing downstream invents it.
 

@@ -1,0 +1,12 @@
+title: Cuba outro line
+channel: en-contexto
+episode: eeuu-ataca-cuba
+language: es
+lines:
+- scene: s05_outlook
+  voice: en-contexto-narrador
+  text: Esto fue un informe especial de En Contexto. Les mantendremos informados por
+    este canal.
+  emotion:
+    calm: 0.35
+  pause_after_ms: 1400

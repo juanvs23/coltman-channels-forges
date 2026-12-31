@@ -1,0 +1,132 @@
+{
+  "name": "short-2",
+  "duration_s": 83.656,
+  "items": [
+    {
+      "id": "S2_01",
+      "scene": null,
+      "start_s": 0.0,
+      "end_s": 5.645,
+      "duration_s": 5.645,
+      "pause_after_ms": 380,
+      "text": "La nueva ley de chips de inteligencia artificial prohíbe exigir un botón de apagado remoto."
+    },
+    {
+      "id": "S2_02",
+      "scene": null,
+      "start_s": 6.024,
+      "end_s": 11.656,
+      "duration_s": 5.632,
+      "pause_after_ms": 360,
+      "text": "Mucho se habló de microchips que se apagan solos, pero el texto legal va en otra dirección."
+    },
+    {
+      "id": "S2_03",
+      "scene": null,
+      "start_s": 12.015,
+      "end_s": 18.156,
+      "duration_s": 6.141,
+      "pause_after_ms": 380,
+      "text": "El veintiuno de diciembre de dos mil veintiséis, la Cámara la aprobó trescientos treinta y uno a cero."
+    },
+    {
+      "id": "S2_04",
+      "scene": null,
+      "start_s": 18.535,
+      "end_s": 25.372,
+      "duration_s": 6.837,
+      "pause_after_ms": 360,
+      "text": "Antes eran órdenes ejecutivas; ahora cinco normas quedan soldadas en una sola ley federal."
+    },
+    {
+      "id": "S2_05",
+      "scene": null,
+      "start_s": 25.73,
+      "end_s": 31.457,
+      "duration_s": 5.727,
+      "pause_after_ms": 360,
+      "text": "Primero: para chips tope como Blackwell hacia China, rige la presunción de denegación."
+    },
+    {
+      "id": "S2_06",
+      "scene": null,
+      "start_s": 31.816,
+      "end_s": 36.254,
+      "duration_s": 4.438,
+      "pause_after_ms": 380,
+      "text": "En español simple: si pides venderlos allá, la respuesta base es no."
+    },
+    {
+      "id": "S2_07",
+      "scene": null,
+      "start_s": 36.632,
+      "end_s": 41.927,
+      "duration_s": 5.295,
+      "pause_after_ms": 360,
+      "text": "Los H doscientos pasan a revisión caso por caso con aviso de quince días al Congreso."
+    },
+    {
+      "id": "S2_08",
+      "scene": null,
+      "start_s": 42.286,
+      "end_s": 48.445,
+      "duration_s": 6.159,
+      "pause_after_ms": 360,
+      "text": "Segundo: los chips exportados tendrán un año para aplicar verificación aprobada de ubicación."
+    },
+    {
+      "id": "S2_09",
+      "scene": null,
+      "start_s": 48.803,
+      "end_s": 57.423,
+      "duration_s": 8.62,
+      "pause_after_ms": 380,
+      "text": "Sirven auditorías presenciales, certificaciones controladas por Estados Unidos, o señales hacia servidores de referencia."
+    },
+    {
+      "id": "S2_10",
+      "scene": null,
+      "start_s": 57.802,
+      "end_s": 62.129,
+      "duration_s": 4.327,
+      "pause_after_ms": 380,
+      "text": "Pero nada de freír el chip a distancia si alguien lo cambia de bodega."
+    },
+    {
+      "id": "S2_11",
+      "scene": null,
+      "start_s": 62.508,
+      "end_s": 68.318,
+      "duration_s": 5.811,
+      "pause_after_ms": 380,
+      "text": "Tercero: cierra la nube si cruzas doce millones de rendimiento total para clientes restringidos."
+    },
+    {
+      "id": "S2_12",
+      "scene": null,
+      "start_s": 68.697,
+      "end_s": 74.138,
+      "duration_s": 5.441,
+      "pause_after_ms": 380,
+      "text": "Y duplica sanciones civiles con diez años de prescripción para investigar desvíos."
+    },
+    {
+      "id": "S2_13",
+      "scene": null,
+      "start_s": 74.517,
+      "end_s": 78.921,
+      "duration_s": 4.404,
+      "pause_after_ms": 400,
+      "text": "Quieren saber dónde duerme cada servidor, aunque el truco ya esté en la nube."
+    },
+    {
+      "id": "S2_14",
+      "scene": null,
+      "start_s": 79.32,
+      "end_s": 83.358,
+      "duration_s": 4.038,
+      "pause_after_ms": 300,
+      "text": "Quién gana y quién pierde con esta ley lo tienes completo en el canal."
+    }
+  ]
+}

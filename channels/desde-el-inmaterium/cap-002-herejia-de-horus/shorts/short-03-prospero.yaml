@@ -1,0 +1,21 @@
+meta:
+  title: "Magnus quiso avisar al Emperador... y quemó Prospero"
+  source_case: "Magnus / Prospero / Webway breach (Horus Heresy)"
+  duration_target_s: 55
+  arc: "hook -> warning -> tragedy -> cta"
+lines:
+  - voice: bibliotecario-negro-v3
+    text: "Magnus quiso salvar al Emperador con una advertencia... y terminó condenando su propio mundo."
+    pause_after_ms: 700
+  - voice: bibliotecario-negro-v3
+    text: "Vio la traición de Horus y rompió la Telaraña para avisar a Terra. El mensaje llegó, pero el muro quedó abierto."
+    pause_after_ms: 900
+  - voice: bibliotecario-negro-v3
+    text: "El Emperador vio una catástrofe. Y Prospero pagó el precio: fuego, ceniza y legiones lanzadas contra hermanos."
+    pause_after_ms: 1000
+  - voice: bibliotecario-negro-v3
+    text: "No fue solo traición. Fue amor, orgullo y una verdad mal entregada. Así también nació la Herejía."
+    pause_after_ms: 900
+  - voice: bibliotecario-negro-v3
+    text: "El relato completo está en el video largo de Desde el Inmaterium. Suscríbete para más archivos."
+    pause_after_ms: 500

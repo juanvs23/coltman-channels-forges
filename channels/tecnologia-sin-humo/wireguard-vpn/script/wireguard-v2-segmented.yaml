@@ -1,0 +1,421 @@
+channel: tecnologia-sin-humo
+episode: wireguard-vpn-v2
+language: es
+lines:
+  # ── 01 · QUÉ ES (hook + definición + kernel + código + qué NO es) ───────────
+  - scene: pillar_01
+    voice: narration
+    speaker: NARRADOR
+    text: "Te venden una VPN como si fuera una capa de invisibilidad mágica. No lo es. Hoy abrimos WireGuard, con la documentación oficial encima, para revisar qué es de verdad, cómo funciona por dentro hasta el nivel de paquetes y temporizadores, cuánto te cuesta montarlo en dinero y mantenimiento, y si realmente te sirve."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Hook directo y sin humo que desmonta el marketing de VPN."
+    music_context: tech-pulse-clean
+    pause_after_ms: 520
+
+  - scene: pillar_01
+    voice: narration
+    speaker: NARRADOR
+    text: "Empecemos por la definición seca, sin adjetivos inflados. WireGuard es un protocolo y túnel VPN de capa tres diseñado para ser simple, rápido y moderno. Está integrado en el núcleo oficial de Linux desde la versión cinco punto seis, lanzada el veintinueve de marzo de dos mil veinte, bajo licencia GPL versión dos."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Dato técnico preciso anclado a versión y fecha oficial."
+    music_context: tech-pulse-clean
+    pause_after_ms: 480
+
+  - scene: pillar_01
+    voice: narration
+    speaker: NARRADOR
+    text: "¿Qué significa en la práctica que viva dentro del kernel de Linux? Que no tiene que estar saltando datos todo el tiempo entre el espacio de usuario y el núcleo como hacen implementaciones clásicas. Y además existen clientes oficiales para Windows, macOS, Android, iOS y las distribuciones de Linux más usadas."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Explicación clara de la ventaja práctica del túnel en kernel."
+    music_context: tech-pulse-clean
+    pause_after_ms: 480
+
+  - scene: pillar_01
+    voice: narration
+    speaker: NARRADOR
+    text: "Aquí aparece el número que hizo ruido en toda la industria: según su artículo técnico publicado en NDSS dos mil diecisiete, la implementación de WireGuard para Linux cabe en menos de cuatro mil líneas de código, sin contar las primitivas criptográficas."
+    emotion: {emotion: surprised, intensity: 0.30}
+    emotion_context: "Dato llamativo de simplicidad extrema en software de red."
+    music_context: tech-pulse-clean
+    pause_after_ms: 520
+
+  - scene: pillar_01
+    voice: narration
+    speaker: NARRADOR
+    text: "En software de seguridad, menos líneas no significa menos protección. Significa menos lugares donde esconder un fallo tonto, una revisión más rápida por auditores externos y mucha menos complejidad que stacks enormes como IPsec o OpenVPN."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Argumento de ingeniería pragmático."
+    music_context: tech-pulse-clean
+    pause_after_ms: 480
+
+  - scene: pillar_01
+    voice: narration
+    speaker: NARRADOR
+    text: "Ahora bien, antes de enamorarte del protocolo, corta el humo. WireGuard es un túnel cifrado de red, no una herramienta de anonimato ni un reemplazo de Tor. Tor busca anonimato enrutando tráfico por varios saltos independientes. WireGuard solo conecta dos puntos o una malla de equipos con un túnel cifrado."
+    emotion: {emotion: calm, intensity: 0.25}
+    emotion_context: "Distinción técnica honesta entre túnel VPN y red de anonimato."
+    music_context: tech-pulse-clean
+    pause_after_ms: 520
+
+  - scene: pillar_01
+    voice: narration
+    speaker: NARRADOR
+    text: "Cambia quién ve tu dirección IP y protege el camino entre tu dispositivo y el otro extremo del túnel. Pero no borra cookies, no frena el fingerprinting del navegador, no te protege del phishing y no esconde quién eres si entras con tu cuenta personal de siempre."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Límites concretos frente a promesas comerciales exageradas."
+    music_context: tech-pulse-clean
+    pause_after_ms: 600
+
+  # ── 02 · CÓMO FUNCIONA (UDP, Noise_IK, timers, DoS, MTU, routing) ──────────
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Vamos al motor. Todo el tráfico de WireGuard viaja sobre UDP. De hecho, la página de limitaciones conocidas lo dice sin rodeos: WireGuard explícitamente no soporta hacer túnel sobre TCP, porque meter TCP dentro de TCP suele degradar el rendimiento y crear problemas cuando se pierden paquetes."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Explicación directa de una decisión clave de diseño en el protocolo."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Si estás en una red muy restrictiva que bloquea UDP por completo, WireGuard por sí solo no va a pasar. En esos casos tendrías que envolverlo con una herramienta externa de ofuscación, lo cual ya añade complejidad fuera del protocolo."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Consecuencia práctica real de usar solo UDP."
+    music_context: synth-dry-minimal
+    pause_after_ms: 500
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "A diferencia de protocolos antiguos que te dejan negociar decenas de combinaciones de cifrado —muchas veces dejando la puerta abierta a configuraciones débiles—, WireGuard fija una sola suite criptográfica moderna. Sin menús interminables, sin negociación de algoritmos obsoletos."
+    emotion: {emotion: happy, intensity: 0.25}
+    emotion_context: "Elogio sobrio a una decisión de diseño simple y segura."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "La construcción exacta se llama Noise IK psk dos con Curve dos cinco cinco uno nueve para intercambio de llaves, ChaCha veinte autenticado con Poly trece cero cinco según el RFC siete mil quinientos treinta y nueve, BLAKE dos s para hash, SipHash veinticuatro en tablas internas y HKDF para derivar claves."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Lectura fiel de primitivas criptográficas oficiales."
+    music_context: synth-dry-minimal
+    pause_after_ms: 540
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Ahora viene una parte que casi nadie explica fuera de la documentación: los temporizadores del saludo inicial. WireGuard no mantiene una sesión eterna con la misma llave. Según la tabla oficial del paper, cada ciento veinte segundos el iniciador dispara un nuevo saludo para rotar claves."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Explicación profunda de timers documentados."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Si una llave cumple ciento ochenta segundos sin renovarse, los paquetes se descartan. Si un intento de saludo falla, se reintenta cada cinco segundos con un pequeño desfase aleatorio de hasta trescientos treinta y tres milisegundos, y tras noventa segundos de intentos fallidos se rinde."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Cifras exactas de Reject-After-Time, Rekey-Timeout y Rekey-Attempt-Time."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Y si pasa tres veces el tiempo de rechazo —es decir, nueve minutos— sin intercambiar llaves nuevas, WireGuard borra de memoria las claves efímeras y de sesión. Además, si mandas datos y no recibes respuesta durante diez segundos más el tiempo de reintento, inicia un saludo nuevo."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Detalla limpieza de claves en memoria y keepalive."
+    music_context: synth-dry-minimal
+    pause_after_ms: 520
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Esto conecta con otra pieza clave: cómo se defiende de ataques de denegación de servicio y escaneos. WireGuard es silencioso por defecto. Si le mandas un paquete sin autenticar o con la clave incorrecta, el servidor ni siquiera te responde: no reserva memoria, no abre estado y no delata que está escuchando."
+    emotion: {emotion: surprised, intensity: 0.25}
+    emotion_context: "Rasgo técnico sobresaliente: invisibilidad frente a escaneos."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Cada mensaje lleva un código de autenticación mac uno y, cuando el servidor está bajo carga, exige también mac dos con una cookie vinculada a la dirección IP del remitente. Esa cookie se calcula con un secreto que cambia cada dos minutos, así que las operaciones matemáticas caras solo se hacen con quien ya demostró tener esa IP."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Explicación clara de mac uno/mac dos y cookies anti-DoS."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Y para frenar ataques de repetición en el primer saludo, el mensaje incluye una marca de tiempo en formato TAI sesenta y cuatro N. El servidor recuerda la marca más reciente que recibió de cada cliente y descarta cualquier saludo viejo."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Detalle exacto anti-replay documentado."
+    music_context: synth-dry-minimal
+    pause_after_ms: 500
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "La pieza conceptual más limpia es la tabla de enrutamiento por clave criptográfica. En vez de pelearte con listas eternas de reglas, WireGuard simplemente asocia cada clave pública con las direcciones IP permitidas para ese compañero."
+    emotion: {emotion: happy, intensity: 0.25}
+    emotion_context: "Reconocimiento a un diseño limpio y fácil de razonar."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Aquí también se decide si haces túnel dividido o túnel completo. Si en AllowedIPs pones solo una red interna, por ejemplo diez punto cero punto cero punto cero barra veinticuatro, únicamente ese tráfico entra al túnel. Es el famoso split tunnel."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Explicación práctica de split tunnel."
+    music_context: synth-dry-minimal
+    pause_after_ms: 460
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Si en cambio pones cero punto cero punto cero punto cero barra cero para IP versión cuatro, y dos puntos dos puntos barra cero para IP versión seis, mandas absolutamente todo tu tráfico de salida por el túnel. Eso es un túnel completo, o full tunnel."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Contraste claro con full tunnel."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Y ojo con las fugas DNS, un clásico cuando la gente dice que su VPN falla. Si usas túnel dividido o no configuras el campo DNS en tu interfaz hacia el resolver interno de la VPN, tus consultas de nombres pueden seguir saliendo por el proveedor de internet de siempre."
+    emotion: {emotion: calm, intensity: 0.25}
+    emotion_context: "Advertencia técnica práctica sobre fugas DNS."
+    music_context: synth-dry-minimal
+    pause_after_ms: 500
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Otro detalle de mundo real que suele explicar por qué una página se queda colgada: el MTU y la sobrecarga de encapsulación. Según el formato oficial de paquete de datos, WireGuard suma treinta y dos bytes propios entre cabecera y etiqueta de autenticación, más relleno hasta múltiplo de dieciséis."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Explicación exacta del formato de paquete de datos."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "Si a esos treinta y dos bytes le sumas ocho bytes de UDP y veinte de IP versión cuatro, tienes sesenta bytes de sobrecarga. Sobre IP versión seis, donde la cabecera mide cuarenta bytes, la sobrecarga sube a ochenta bytes. Por eso la utilidad wg-quick intenta calcular automáticamente el MTU adecuado según la dirección del extremo."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Derivación aritmética transparente de overhead IP versión cuatro/IP versión seis."
+    music_context: synth-dry-minimal
+    pause_after_ms: 540
+
+  - scene: pillar_02
+    voice: narration
+    speaker: NARRADOR
+    text: "En resumen, comparado con IPsec y OpenVPN, el artículo técnico de WireGuard apunta a un reemplazo más simple, rápido y difícil de configurar mal. IPsec carga décadas de capas separadas y OpenVPN arrastra toda la complejidad de TLS en espacio de usuario."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Cierre sólido del pilar de funcionamiento."
+    music_context: synth-dry-minimal
+    pause_after_ms: 620
+
+  # ── 03 · CUÁNTO TE CUESTA Y QUÉ LIMITACIONES TIENE ─────────────────────────
+  - scene: pillar_03
+    voice: narration
+    speaker: NARRADOR
+    text: "Ahora pasemos a la parte que muchos videos omiten: dinero, mantenimiento y seguridad real. El protocolo WireGuard y su módulo en el kernel son software libre: la licencia te cuesta cero."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Transición al pilar de costos reales."
+    music_context: tech-pulse-clean
+    pause_after_ms: 480
+
+  - scene: pillar_03
+    voice: narration
+    speaker: NARRADOR
+    text: "Lo que sí cuesta es el extremo donde termina el túnel. Si alquilas un servidor VPS básico para montar tu propia VPN, según tarifas verificadas a finales de dos mil veintiséis, DigitalOcean arranca entre cuatro y seis dólares al mes en sus planes básicos, y Hetzner Cloud muestra planes de entrada desde cinco euros con cuarenta y nueve o cinco noventa y nueve al mes, sin impuestos."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Cifras exactas de VPS verificadas en páginas oficiales."
+    music_context: tech-pulse-clean
+    pause_after_ms: 520
+
+  - scene: pillar_03
+    voice: narration
+    speaker: NARRADOR
+    text: "Ponlo frente a frente con una VPN comercial transparente como Mullvad, que cobra una tarifa plana de cinco euros al mes. En dinero puro terminas pagando casi lo mismo. La diferencia real está en qué te llevas: la comercial te da salida en varios países y mantenimiento ya hecho; la tuya te da control total, pero si algo se rompe a medianoche, el soporte eres tú."
+    emotion: {emotion: happy, intensity: 0.20}
+    emotion_context: "Comparativa justa con humor seco ligero."
+    music_context: tech-pulse-clean
+    pause_after_ms: 540
+
+  - scene: pillar_03
+    voice: narration
+    speaker: NARRADOR
+    text: "La tercera ruta es montar el servidor en casa usando una mini PC o una placa Linux pequeña que ya tengas o compres una sola vez. Ahí te ahorras la cuota mensual del servidor, pero asumes el gasto único del equipo, la electricidad y las actualizaciones."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Evaluación realista del self-host doméstico."
+    music_context: tech-pulse-clean
+    pause_after_ms: 480
+
+  - scene: pillar_03
+    voice: narration
+    speaker: NARRADOR
+    text: "Pero ojo con el tropiezo doméstico número uno: el CGNAT y las direcciones IP dinámicas. Si tu proveedor te comparte una misma IP pública entre varios clientes, abrir un puerto hacia tu casa deja de funcionar de forma directa. Para mantener vivos los túneles tras NAT y firewalls existen opciones como PersistentKeepalive, pero muchas veces terminas necesitando igual un VPS intermedio con IP pública."
+    emotion: {emotion: calm, intensity: 0.25}
+    emotion_context: "Advertencia técnica clave sobre CGNAT."
+    music_context: tech-pulse-clean
+    pause_after_ms: 520
+
+  - scene: pillar_03
+    voice: narration
+    speaker: NARRADOR
+    text: "Ahora el otro costo invisible: la gestión de claves y usuarios. WireGuard de fábrica es excelente, pero parece que se les cayó de la mesa el panel gráfico porque no trae ninguno. Todo vive en archivos de texto, y si quieres crear o revocar dispositivos con un botón, ya dependes de una herramienta de terceros por encima."
+    emotion: {emotion: happy, intensity: 0.20}
+    emotion_context: "Toque de humor seco calibrado sobre un límite real del diseño minimalista."
+    music_context: tech-pulse-clean
+    pause_after_ms: 540
+
+  - scene: pillar_03
+    voice: narration
+    speaker: NARRADOR
+    text: "Y hablemos con honestidad de seguridad avanzada. WireGuard tiene forward secrecy en los paquetes de datos gracias a que rota las claves de sesión cada pocos minutos. Pero la propia página de limitaciones conocidas aclara un matiz importante: el saludo inicial cifra la clave pública del emisor usando la clave estática del receptor."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Matiz serio documentado en known-limitations."
+    music_context: tech-pulse-clean
+    pause_after_ms: 500
+
+  - scene: pillar_03
+    voice: narration
+    speaker: NARRADOR
+    text: "Si alguien te roba una llave privada estática de largo plazo, toca rotarla —generar una nueva— y actualizar todos los compañeros que confiaban en ella. Por eso guardar las claves privadas con permisos estrictos no es opcional."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Recomendación operativa directa."
+    music_context: tech-pulse-clean
+    pause_after_ms: 480
+
+  - scene: pillar_03
+    voice: narration
+    speaker: NARRADOR
+    text: "Además, WireGuard no es post-cuántico por defecto. La buena noticia es que el protocolo permite añadir un parámetro opcional llamado PresharedKey, generado con wg genpsk, que agrega una capa simétrica adicional de resistencia post-cuántica por par de equipos."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Detalle oficial sobre PresharedKey y seguridad post-cuántica."
+    music_context: tech-pulse-clean
+    pause_after_ms: 600
+
+  # ── 04 · CÓMO UTILIZARLO Y CÓMO TE AFECTA ──────────────────────────────────
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "Veamos ahora cómo se arma un túnel real paso a paso usando únicamente la configuración oficial de la página manual de wg-quick. Sin atajos mágicos."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Entrada práctica al cuarto pilar."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "Primer paso: generas un par de llaves con el comando wg genkey conectado a wg pubkey. La llave privada se queda en tu equipo y nunca se envía por correo ni por chat. La llave pública es la que sí compartes con el servidor o el otro compañero."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Instrucción fiel al quickstart oficial."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "Segundo paso: creas tu archivo de configuración, por ejemplo wg cero punto conf. Tiene únicamente dos bloques. En Interface defines PrivateKey, la dirección IP interna Address, el puerto de escucha ListenPort en el servidor y, si quieres, DNS, MTU o comandos PostUp y PostDown para reglas de red."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Desglose exacto de la sección [Interface] según man wg-quick(8)."
+    music_context: synth-dry-minimal
+    pause_after_ms: 500
+
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "También existe SaveConfig igual a true, que guarda en el archivo los cambios hechos en caliente al apagar la interfaz. Y FwMark o Table, útiles cuando necesitas reglas de enrutado más finas."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Campos avanzados reales documentados."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "En el segundo bloque, llamado Peer, indicas la PublicKey del otro extremo, la PresharedKey si decides activar esa capa extra, las redes permitidas en AllowedIPs, el Endpoint con dirección y puerto, y PersistentKeepalive en segundos si el equipo vive detrás de un router NAT."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Desglose exacto de la sección [Peer] según man wg(8)."
+    music_context: synth-dry-minimal
+    pause_after_ms: 500
+
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "Tercer paso: levantas el túnel con wg-quick up wg cero y lo apagas con wg-quick down wg cero. Esa pequeña utilidad automatiza la creación de la interfaz, la asignación de IP, las rutas y el ajuste de DNS que de otra forma tendrías que escribir a mano cada vez."
+    emotion: {emotion: happy, intensity: 0.25}
+    emotion_context: "Cierre ágil de la puesta en marcha."
+    music_context: synth-dry-minimal
+    pause_after_ms: 520
+
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "Entonces, ¿cómo te afecta esto en la vida real? Si te conectas con frecuencia a redes Wi-Fi públicas en cafeterías, aeropuertos u hoteles, cifrar tu salida hasta tu propio servidor evita que cualquiera en esa red local espíe tu tráfico en claro."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Caso de uso cotidiano #1."
+    music_context: synth-dry-minimal
+    pause_after_ms: 460
+
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "Segundo caso: acceso remoto a tus cosas en casa o en tu oficina. En lugar de abrir el escritorio remoto, tus archivos o tu panel de administración directamente a todo internet —donde los escaneos automáticos nunca duermen—, expones solo un puerto WireGuard silencioso y entras como si estuvieras en el mismo cuarto."
+    emotion: {emotion: happy, intensity: 0.25}
+    emotion_context: "Caso de uso cotidiano #2 con beneficio tangible."
+    music_context: synth-dry-minimal
+    pause_after_ms: 480
+
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "Tercer caso: teletrabajo y conexión entre servidores o sedes. Como el protocolo tiene baja sobrecarga y vive en el kernel, conectar varias máquinas con direcciones privadas estables se vuelve rápido y predecible sin montar soluciones pesadas."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Caso de uso cotidiano #3."
+    music_context: synth-dry-minimal
+    pause_after_ms: 520
+
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "Y el cuarto escenario es el más honesto de todos: cuando NO necesitas una VPN propia. Si solo buscas cambiar de país para ver catálogos o no quieres mantener un servidor Linux actualizado, pagar una VPN comercial simple o no usar ninguna para tráfico HTTPS normal es una decisión perfectamente válida."
+    emotion: {emotion: calm, intensity: 0.25}
+    emotion_context: "Criterio anti-humo: saber cuándo no usar la herramienta."
+    music_context: tech-pulse-clean
+    pause_after_ms: 540
+
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "Hagamos el cierre con evidencia en la mesa. WireGuard no te vuelve invisible ni sustituye buenos hábitos de seguridad, y su configuración inicial exige entender llaves, AllowedIPs y qué pasa si tu red está detrás de CGNAT."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Balance realista antes del veredicto."
+    music_context: tech-pulse-clean
+    pause_after_ms: 480
+
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "Pero cuando valoras lo que sí es: menos de cuatro mil líneas en Linux, criptografía moderna y fija, silencio frente a escaneos, resistencia a denegación de servicio y rendimiento nativo en el kernel, pocas herramientas modernas resuelven tanto con tan poco."
+    emotion: {emotion: happy, intensity: 0.25}
+    emotion_context: "Veredicto final firme respaldado por datos."
+    music_context: tech-pulse-clean
+    pause_after_ms: 540
+
+  - scene: pillar_04
+    voice: narration
+    speaker: NARRADOR
+    text: "En el siguiente episodio podemos revisar la pieza que resuelve justo la parte molesta de WireGuard: cómo crear una red en malla sin abrir puertos ni lidiar con CGNAT. Si te sirvió ver la tecnología sin humo, suscríbete y nos vemos allí."
+    emotion: {emotion: happy, intensity: 0.20}
+    emotion_context: "CTA natural que apunta al Ep #2 (Tailscale)."
+    music_context: tech-pulse-clean
+    pause_after_ms: 850

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=1920,height=1080">
+<title>scene-10b-rivals-matrix</title>
+<style>
+:root{--bg:#090D10;--surface:#10161B;--pass:#85E639;--tech:#5EEAD4;--warn:#F5A623;--fail:#F87171;--text:#F4F6F8;--muted:#8B98A5;--grid:#182128;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;}
+.scene{position:relative;width:1920px;height:1080px;background:var(--bg);overflow:hidden;}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px;opacity:.25;}
+.tag{font:700 15px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+.panel{background:rgba(16,22,27,.72);border:1px solid #22303A;border-radius:18px;}
+</style>
+</head>
+<body>
+<div class="scene">
+  <div class="grid-bg"></div>
+  <div style="position:absolute;top:48px;left:84px;display:flex;align-items:center;gap:18px;">
+    <div style="width:10px;height:40px;background:var(--tech);border-radius:4px;"></div>
+    <div>
+      <div class="tag">02 · COMPARATIVA</div>
+      <div style="font:800 46px/1.1 Inter,system-ui,sans-serif;margin-top:6px;">WireGuard vs IPsec vs OpenVPN</div>
+    </div>
+  </div>
+
+  <div style="position:absolute;left:84px;top:160px;width:1752px;height:840px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;">
+    <!-- IPsec -->
+    <div class="panel" id="col1" style="padding:30px;opacity:0;transform:translateY(20px);border-top:5px solid #F87171;">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+        <div style="font:900 40px Inter,system-ui,sans-serif;color:#F87171;">IPsec</div>
+        <div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B6A6A;background:#1A1214;padding:8px 12px;border-radius:8px;">LEGADO</div>
+      </div>
+      <div style="font:500 17px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin-bottom:26px;">Poderoso, pero una catedral de capas y negociaciones.</div>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div class="row"><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">CÓDIGO</div><div style="font:800 28px Inter,system-ui,sans-serif;color:#FCA5A5;">~400,000+ LOC</div></div>
+        <div style="height:1px;background:#2A2022;"></div>
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">DÓNDE VIVE</div><div style="font:700 22px Inter,system-ui,sans-serif;">Kernel (XFRM) <span style="color:#C9A5A5;font-weight:500">+ capas</span></div></div>
+        <div style="height:1px;background:#2A2022;"></div>
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">CRIPTO</div><div style="font:700 22px Inter,system-ui,sans-serif;color:#FCA5A5;">Negociación compleja</div><div style="font:500 14px Inter,system-ui,sans-serif;color:var(--muted);margin-top:4px;">IKEv1/IKEv2, suites múltiples</div></div>
+        <div style="height:1px;background:#2A2022;"></div>
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">CONFIGURACIÓN</div><div style="font:700 22px Inter,system-ui,sans-serif;color:#FCA5A5;">Alta complejidad</div></div>
+        <div style="height:1px;background:#2A2022;"></div>
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">SUPERFICIE DE AUDITORÍA</div><div style="font:800 24px Inter,system-ui,sans-serif;color:#F87171;">Enorme</div></div>
+      </div>
+    </div>
+
+    <!-- OpenVPN -->
+    <div class="panel" id="col2" style="padding:30px;opacity:0;transform:translateY(20px);border-top:5px solid #F5A623;">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+        <div style="font:900 40px Inter,system-ui,sans-serif;color:#F5A623;">OpenVPN</div>
+        <div style="font:700 13px ui-monospace,Menlo,monospace;color:#A68A5A;background:#1A160E;padding:8px 12px;border-radius:8px;">PESADO</div>
+      </div>
+      <div style="font:500 17px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin-bottom:26px;">Flexible, pero carga TLS/certs y vive en userspace.</div>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">CÓDIGO</div><div style="font:800 28px Inter,system-ui,sans-serif;color:#FCD68A;">~100,000+ LOC</div></div>
+        <div style="height:1px;background:#2A2418;"></div>
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">DÓNDE VIVE</div><div style="font:700 22px Inter,system-ui,sans-serif;">Userspace <span style="color:#C9B48A;font-weight:500">(más overhead)</span></div></div>
+        <div style="height:1px;background:#2A2418;"></div>
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">CRIPTO</div><div style="font:700 22px Inter,system-ui,sans-serif;color:#FCD68A;">TLS + certificados</div><div style="font:500 14px Inter,system-ui,sans-serif;color:var(--muted);margin-top:4px;">PKI, muchas perillas</div></div>
+        <div style="height:1px;background:#2A2418;"></div>
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">CONFIGURACIÓN</div><div style="font:700 22px Inter,system-ui,sans-serif;color:#FCD68A;">Media / Alta</div></div>
+        <div style="height:1px;background:#2A2418;"></div>
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">SUPERFICIE DE AUDITORÍA</div><div style="font:800 24px Inter,system-ui,sans-serif;color:#F5A623;">Grande</div></div>
+      </div>
+    </div>
+
+    <!-- WireGuard -->
+    <div class="panel" id="col3" style="padding:30px;opacity:0;transform:translateY(20px);border-top:5px solid #85E639;background:rgba(14,22,14,.82);box-shadow:0 0 0 1px #2A4A22, 0 0 60px rgba(133,230,57,.06);">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+        <div style="font:900 40px Inter,system-ui,sans-serif;color:#85E639;">WireGuard</div>
+        <div style="font:700 13px ui-monospace,Menlo,monospace;color:#85E639;background:#101A10;padding:8px 12px;border-radius:8px;border:1px solid #2A4A22;">MODERNO</div>
+      </div>
+      <div style="font:500 17px/1.5 Inter,system-ui,sans-serif;color:#B7C9AE;margin-bottom:26px;">Pocas piezas, un camino moderno, menos margen de error.</div>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">CÓDIGO</div><div style="font:800 28px Inter,system-ui,sans-serif;color:#85E639;">&lt; 4,000 LOC</div></div>
+        <div style="height:1px;background:#223A22;"></div>
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">DÓNDE VIVE</div><div style="font:700 22px Inter,system-ui,sans-serif;color:#D7F5BE;">Kernel Linux <span style="color:#A7C99A;font-weight:500">(nativo)</span></div></div>
+        <div style="height:1px;background:#223A22;"></div>
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">CRIPTO</div><div style="font:700 22px Inter,system-ui,sans-serif;color:#D7F5BE;">Suite fija moderna</div><div style="font:500 14px Inter,system-ui,sans-serif;color:#A7C99A;margin-top:4px;">Noise_IKpsk2 · ChaCha20-Poly1305</div></div>
+        <div style="height:1px;background:#223A22;"></div>
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">CONFIGURACIÓN</div><div style="font:700 22px Inter,system-ui,sans-serif;color:#D7F5BE;">Mínima</div></div>
+        <div style="height:1px;background:#223A22;"></div>
+        <div><div style="font:700 13px ui-monospace,Menlo,monospace;color:#8B98A5;margin-bottom:6px;">SUPERFICIE DE AUDITORÍA</div><div style="font:800 24px Inter,system-ui,sans-serif;color:#85E639;">Pequeña</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+const DURATION = 10;
+window.__SCENE_DURATION__ = DURATION;
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function lerp(a,b,p){return a+(b-a)*p;}
+function easeOut(x){return 1-Math.pow(1-x,3);}
+function inv(a,b,v){return clamp((v-a)/(b-a||1),0,1);}
+function render(t){
+  t=clamp(t,0,DURATION);
+  [1,2,3].forEach((i,idx)=>{
+    const p=easeOut(inv(0.4+idx*0.8, 1.2+idx*0.8, t));
+    const el=document.getElementById('col'+i);
+    el.style.opacity=p; el.style.transform=`translateY(${lerp(20,0,p)}px)`;
+  });
+}
+window.__hfSetTime = function(nt){ render(nt); };
+window.addEventListener('message',(e)=>{ if(e.data&&(e.data.type==='hf-seek'||e.data.type==='setTime')) window.__hfSetTime(e.data.t); });
+function getTFromUrl(){ try{const u=new URL(location.href); const v=parseFloat(u.searchParams.get('t')); if(!isNaN(v)) return v;}catch(e){} return 0; }
+window.__hfSetTime(getTFromUrl());
+</script>
+</body>
+</html>

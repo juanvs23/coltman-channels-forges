@@ -1,0 +1,254 @@
+channel: tecnologia-sin-humo
+episode: wireguard-vpn
+language: es
+lines:
+- scene: pillar_01
+  speaker: NARRADOR
+  text: Te venden una VPN como si fuera una capa de invisibilidad mágica. No lo es.
+    Hoy abrimos WireGuard, con la documentación encima, para ver qué es de verdad,
+    cómo funciona por dentro, cuánto te cuesta montarlo y si realmente te sirve.
+  emotion_context: Presentación directa y clara de un mito de marketing tecnológico.
+  music_context: tech-pulse-clean
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  voice: narration
+- scene: pillar_01
+  speaker: NARRADOR
+  text: WireGuard es un protocolo y túnel VPN de capa tres diseñado para ser simple,
+    rápido y moderno. Está en el núcleo oficial de Linux desde la versión cinco punto
+    seis, lanzada el veintinueve de marzo de dos mil veinte, bajo licencia GPL versión
+    dos.
+  emotion_context: Dato técnico preciso anclado a versión y fecha.
+  music_context: tech-pulse-clean
+  pause_after_ms: 480
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  voice: narration
+- scene: pillar_01
+  speaker: NARRADOR
+  text: 'Y aquí viene el primer dato que explica por qué dio tanto que hablar: según
+    su artículo técnico de dos mil diecisiete, su implementación en Linux cabe en
+    menos de cuatro mil líneas de código, sin contar las primitivas criptográficas.'
+  emotion_context: Contraste llamativo sobre la simplicidad auditada del código.
+  music_context: tech-pulse-clean
+  pause_after_ms: 520
+  emotion:
+    emotion: surprised
+    intensity: 0.3
+  voice: narration
+- scene: pillar_01
+  speaker: NARRADOR
+  text: En software de seguridad, menos líneas no significa menos protección. Significa
+    menos sitios donde esconder un fallo tonto y mucho más fácil de auditar que stacks
+    gigantes como IPsec o OpenVPN.
+  emotion_context: Explicación pragmática con ironía ligera.
+  music_context: tech-pulse-clean
+  pause_after_ms: 500
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  voice: narration
+- scene: pillar_01
+  speaker: NARRADOR
+  text: 'Ahora bien, corta el humo rápido: WireGuard no es anonimato automático. Cambia
+    quién ve tu dirección IP y cifra el camino entre tu dispositivo y el otro extremo
+    del túnel. Pero no borra cookies, no frena el fingerprinting del navegador y no
+    oculta lo que haces si inicias sesión en tus cuentas de siempre.'
+  emotion_context: Aclaración honesta de un límite real contra el marketing.
+  music_context: tech-pulse-clean
+  pause_after_ms: 620
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  voice: narration
+- scene: pillar_02
+  speaker: NARRADOR
+  text: 'Vamos al motor. Todo el tráfico de WireGuard viaja sobre UDP. No intenta
+    negociar veinte opciones distintas de cifrado como hacen protocolos antiguos:
+    fija un conjunto moderno y concreto.'
+  emotion_context: Transición técnica al funcionamiento interno.
+  music_context: synth-dry-minimal
+  pause_after_ms: 480
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  voice: narration
+- scene: pillar_02
+  speaker: NARRADOR
+  text: Usa Curve dos cinco cinco uno nueve para intercambiar llaves, ChaCha veinte
+    con Poly trece cero cinco para cifrar y autenticar paquetes, BLAKE dos s para
+    hash, SipHash veinticuatro en tablas internas y HKDF para derivar claves, todo
+    bajo un saludo Noise IK.
+  emotion_context: Enumeración fiel de primitivas criptográficas oficiales.
+  music_context: synth-dry-minimal
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  voice: narration
+- scene: pillar_02
+  speaker: NARRADOR
+  text: La idea más elegante se llama tabla de enrutamiento por clave criptográfica.
+    En lugar de pelear con reglas eternas, WireGuard simplemente asocia cada clave
+    pública con las direcciones IP que tiene permiso para usar.
+  emotion_context: Reconocimiento positivo a un diseño de ingeniería limpio.
+  music_context: synth-dry-minimal
+  pause_after_ms: 480
+  emotion:
+    emotion: happy
+    intensity: 0.25
+  voice: narration
+- scene: pillar_02
+  speaker: NARRADOR
+  text: Además, por defecto es silencioso. Si nadie está hablando por el túnel, WireGuard
+    no se dedica a mandar ruido innecesario ni a responder paquetes no autenticados.
+    Y el saludo inicial se renueva cada pocos minutos según el tiempo, pensado para
+    aguantar bien la pérdida de paquetes.
+  emotion_context: Explicación clara de comportamiento silencioso y UDP.
+  music_context: synth-dry-minimal
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  voice: narration
+- scene: pillar_02
+  speaker: NARRADOR
+  text: 'En el papel técnico, el autor lo resume sin rodeos: nació para reemplazar
+    a IPsec en la mayoría de casos y a soluciones TLS como OpenVPN, quitando capas
+    de complejidad donde suelen aparecer errores de configuración.'
+  emotion_context: Cierre del mecanismo comparando con alternativas reales.
+  music_context: synth-dry-minimal
+  pause_after_ms: 620
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  voice: narration
+- scene: pillar_03
+  speaker: NARRADOR
+  text: 'Hablemos de dinero y límites, que es donde los tutoriales suelen pasar rápido.
+    El protocolo WireGuard es software libre: la licencia te cuesta cero.'
+  emotion_context: Apertura del bloque de costos y trade-offs.
+  music_context: tech-pulse-clean
+  pause_after_ms: 480
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  voice: narration
+- scene: pillar_03
+  speaker: NARRADOR
+  text: Lo que sí cuesta es el punto de salida. Si alquilas un servidor VPS básico
+    para montar tu propia VPN, en proveedores conocidos los planes de entrada rondan
+    entre cuatro y seis dólares al mes, o desde unos cinco euros y medio más impuestos,
+    según cifras verificadas a finales de dos mil veintiséis.
+  emotion_context: Costos reales de VPS verificados en página oficial.
+  music_context: tech-pulse-clean
+  pause_after_ms: 500
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  voice: narration
+- scene: pillar_03
+  speaker: NARRADOR
+  text: 'Compáralo con una VPN comercial transparente como Mullvad, que cobra una
+    tarifa plana de cinco euros al mes. Al final pagas casi lo mismo en dinero. La
+    diferencia está en qué compras: en la comercial pagas servidores en varios países
+    y mantenimiento ya resuelto; en la tuya pagas control total, pero eres tú quien
+    actualiza y responde si algo se cae.'
+  emotion_context: Comparativa justa y pragmática entre self-host y comercial.
+  music_context: tech-pulse-clean
+  pause_after_ms: 540
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  voice: narration
+- scene: pillar_03
+  speaker: NARRADOR
+  text: 'También puedes montarlo en casa con una mini PC o una placa Linux pequeña
+    y evitar la cuota mensual, asumiendo la compra única del equipo y la luz. Pero
+    ojo con el tropiezo clásico: si tu proveedor de internet te mete detrás de CGNAT
+    o te cambia la IP todo el tiempo, abrir el túnel desde fuera se complica y puede
+    obligarte a usar keepalive o volver a un VPS con IP pública.'
+  emotion_context: Advertencia técnica real sobre CGNAT e IP dinámica.
+  music_context: tech-pulse-clean
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  voice: narration
+- scene: pillar_03
+  speaker: NARRADOR
+  text: 'Y otro costo invisible: la gestión de claves. Por defecto todo se configura
+    a mano en archivos de texto. Es excelente, pero si quieres una interfaz web sencilla
+    para crear usuarios, ya dependes de una capa extra de terceros.'
+  emotion_context: Trade-off honesto con un toque seco.
+  music_context: tech-pulse-clean
+  pause_after_ms: 620
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  voice: narration
+- scene: pillar_04
+  speaker: NARRADOR
+  text: 'El flujo mínimo para levantarlo es sorprendentemente corto. Primero generas
+    un par de llaves: una privada que nunca sale de tu equipo y una pública que compartes
+    con el otro extremo.'
+  emotion_context: Instrucción clara basada en quickstart oficial.
+  music_context: synth-dry-minimal
+  pause_after_ms: 480
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  voice: narration
+- scene: pillar_04
+  speaker: NARRADOR
+  text: Después defines la interfaz, las direcciones permitidas y el puerto, y levantas
+    todo con la utilidad wg-quick, pensada justamente para automatizar la subida y
+    bajada del túnel sin repetir comandos a mano.
+  emotion_context: Explicación concisa de wg-quick según man page oficial.
+  music_context: synth-dry-minimal
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  voice: narration
+- scene: pillar_04
+  speaker: NARRADOR
+  text: '¿Cuándo te cambia el día a día de verdad? En tres casos muy concretos: cifrar
+    tu conexión en una red Wi-Fi pública, entrar a los equipos y archivos de tu casa
+    o de tu oficina desde fuera sin exponer servicios directamente a internet, y conectar
+    sedes de trabajo remoto con baja sobrecarga.'
+  emotion_context: Casos de uso reales donde WireGuard aporta valor directo.
+  music_context: synth-dry-minimal
+  pause_after_ms: 520
+  emotion:
+    emotion: happy
+    intensity: 0.25
+  voice: narration
+- scene: pillar_04
+  speaker: NARRADOR
+  text: 'En resumen, sin humo: si buscabas anonimato total tipo película, una VPN
+    propia no es la respuesta. Si buscas un túnel rápido, limpio, auditable y bajo
+    tu control para conectar tus redes y proteger tu tráfico en redes ajenas, WireGuard
+    es hoy una de las herramientas mejor hechas de Linux.'
+  emotion_context: Veredicto equilibrado basado en evidencia.
+  music_context: tech-pulse-clean
+  pause_after_ms: 520
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  voice: narration
+- scene: pillar_04
+  speaker: NARRADOR
+  text: 'Si te sirvió ver la tecnología por dentro sin relleno, suscríbete para el
+    siguiente episodio: seguimos desarmando herramientas reales con la documentación
+    encima.'
+  emotion_context: CTA natural y breve de cierre.
+  music_context: tech-pulse-clean
+  pause_after_ms: 800
+  emotion:
+    emotion: happy
+    intensity: 0.2
+  voice: narration

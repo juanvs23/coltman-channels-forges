@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Preview móvil — Desde el Inmaterium (WH40K layout)</title>
+<style>
+  :root{
+    --void:#0A0A0A; --obsidian:#141210; --iron:#1E1B18; --iron2:#2A2520;
+    --parchment:#E6D8B5; --bone:#F2E8D5;
+    --gold:#D4AF37; --brass:#8A6A2F; --wax:#7A1F1C; --steel:#B8B2A8; --verdigris:#5D7F73;
+  }
+  body{margin:0;background:radial-gradient(circle at top,#1a1714 0%,#0a0a0a 55%,#050505 100%);color:var(--bone);font-family:"Cinzel",Georgia,serif;padding:16px;}
+  h1{font-size:18px;margin:0 0 8px;color:var(--gold);letter-spacing:.06em;text-transform:uppercase}
+  p{margin:0 0 16px;color:var(--steel);font:12px/1.45 Arial,sans-serif;max-width:980px}
+  .palette{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}
+  .sw{width:92px;border:1px solid #3a332b;background:#111}
+  .sw .c{height:28px}.sw .t{padding:5px;font:10px/1.2 Arial,sans-serif;color:#ddd}
+  .grid{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+  .phone{width:360px;max-width:100%;background:linear-gradient(180deg,#1a1816,#0d0c0b);border:10px solid #2a2520;border-radius:28px;padding:10px;box-shadow:0 10px 40px rgba(0,0,0,.65)}
+  .label{font:11px/1.2 Arial,sans-serif;color:var(--steel);margin:8px 0 6px;text-transform:uppercase;letter-spacing:.1em}
+  .screen{background:#000;border-radius:12px;overflow:hidden;position:relative;border:1px solid #3a332b}
+  .long{width:100%;aspect-ratio:16/9;position:relative;background:
+    linear-gradient(180deg,rgba(122,31,28,.10),rgba(0,0,0,.78)),
+    radial-gradient(circle at 50% 35%,#4a3a2a 0%,#1b1714 42%,#090909 100%);}
+  .safe169{position:absolute;inset:5%;border:1px dashed rgba(212,175,55,.22);pointer-events:none}
+  .safe169 .title-safe{position:absolute;inset:5%;border:1px dashed rgba(212,175,55,.14)}
+  .short{width:100%;aspect-ratio:9/16;position:relative;background:
+    linear-gradient(180deg,rgba(122,31,28,.08),rgba(0,0,0,.82)),
+    radial-gradient(circle at 50% 40%,#4a3a2a 0%,#1b1714 40%,#090909 100%);}
+  .safe916{position:absolute;inset:5% 5% 12% 5%;border:1px dashed rgba(212,175,55,.22);pointer-events:none}
+  .ui-top{position:absolute;top:0;left:0;right:0;height:10%;background:linear-gradient(180deg,rgba(0,0,0,.65),transparent);font:9px Arial,sans-serif;color:#ccc;display:flex;align-items:flex-start;padding:8px}
+  .ui-right{position:absolute;top:18%;right:0;width:18%;height:45%;background:rgba(0,0,0,.18);font:8px Arial,sans-serif;color:#bbb;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px}
+  .ui-bottom{position:absolute;bottom:0;left:0;right:0;height:18%;background:linear-gradient(0deg,rgba(0,0,0,.8),transparent);font:9px Arial,sans-serif;color:#ccc;display:flex;align-items:flex-end;padding:8px}
+  /* WH40K overlays */
+  .chapter-card{position:absolute;left:10%;right:10%;top:35%;text-align:center;}
+  .chapter-card .eyebrow{font:700 10px/1.2 Arial,sans-serif;color:var(--gold);letter-spacing:.24em;text-transform:uppercase}
+  .chapter-card .title{font:700 24px/1.05 "Cinzel",Georgia,serif;color:var(--bone);margin-top:8px;text-shadow:0 2px 18px #000;letter-spacing:.03em}
+  .chapter-card .rule{height:2px;width:120px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:10px auto 0}
+  .chapter-card .seal{width:10px;height:10px;background:var(--wax);border-radius:50%;margin:8px auto 0;box-shadow:0 0 0 2px rgba(122,31,28,.35)}
+  .lower-third{position:absolute;left:7%;bottom:13%;max-width:66%;}
+  .lt-band{display:flex;gap:10px;align-items:center;background:linear-gradient(90deg,rgba(20,18,16,.96),rgba(20,18,16,.55));border-left:4px solid var(--gold);border-top:1px solid rgba(212,175,55,.25);padding:8px 10px}
+  .lt-emblem{width:34px;height:34px;object-fit:contain;filter:sepia(1) saturate(.7) brightness(1.05) drop-shadow(0 0 6px rgba(212,175,55,.25));border:1px solid rgba(212,175,55,.25);background:#0e0d0c;flex:0 0 auto}
+  .lt-name{font:700 13px/1.1 "Cinzel",Georgia,serif;color:var(--bone);letter-spacing:.02em}
+  .lt-sub{font:700 9px/1.2 Arial,sans-serif;color:#d0b26a;letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
+  .data-card{position:absolute;right:7%;top:15%;width:36%;background:rgba(20,18,16,.9);border:1px solid rgba(212,175,55,.35);padding:8px 8px 7px}
+  .data-card:before{content:"";display:block;height:2px;background:linear-gradient(90deg,var(--wax),var(--gold));margin:-8px -8px 7px -8px}
+  .dc-label{font:700 8px/1.2 Arial,sans-serif;color:#d0b26a;letter-spacing:.16em;text-transform:uppercase}
+  .dc-value{font:700 22px/1 "Cinzel",Georgia,serif;color:var(--parchment);margin:4px 0}
+  .dc-note{font:500 8px/1.35 Arial,sans-serif;color:#d6cec2}
+  .caption{position:absolute;left:10%;right:10%;bottom:7%;text-align:center;font:700 12px/1.35 Arial,sans-serif;color:#f5efe3;text-shadow:0 1px 4px #000,0 0 10px #000}
+  .short .caption{bottom:22%;font-size:14px}
+  .short .lower-third{bottom:24%;max-width:72%}
+  .note{font:11px/1.45 Arial,sans-serif;color:var(--steel);margin-top:8px}
+</style>
+</head>
+<body>
+  <h1>Preview móvil — Desde el Inmaterium</h1>
+  <p>Paleta/ambientación WH40K (grimdark imperial / Inquisición) sin logo: void negro, hierro, pergamino/hueso, oro aurico/latón, rojo sello de pureza, acento verdigris mínimo. Safe areas visibles.</p>
+  <div class="palette">
+    <div class="sw"><div class="c" style="background:#0A0A0A"></div><div class="t">Void<br>#0A0A0A</div></div>
+    <div class="sw"><div class="c" style="background:#1E1B18"></div><div class="t">Iron<br>#1E1B18</div></div>
+    <div class="sw"><div class="c" style="background:#E6D8B5"></div><div class="t">Parchment<br>#E6D8B5</div></div>
+    <div class="sw"><div class="c" style="background:#D4AF37"></div><div class="t">Auric Gold<br>#D4AF37</div></div>
+    <div class="sw"><div class="c" style="background:#8A6A2F"></div><div class="t">Brass<br>#8A6A2F</div></div>
+    <div class="sw"><div class="c" style="background:#7A1F1C"></div><div class="t">Wax Seal<br>#7A1F1C</div></div>
+    <div class="sw"><div class="c" style="background:#5D7F73"></div><div class="t">Verdigris<br>#5D7F73</div></div>
+  </div>
+  <div class="grid">
+    <div>
+      <div class="label">Largo 16:9 (móvil) — chapter card</div>
+      <div class="phone"><div class="screen"><div class="long">
+        <div class="safe169"><div class="title-safe"></div></div>
+        <div class="chapter-card"><div class="eyebrow">Registro I</div><div class="title">EL PRIMER JUICIO</div><div class="rule"></div><div class="seal"></div></div>
+      </div></div></div>
+      <div class="note">Chapter card: pergamino/oro/sello de cera; 1 por bloque; sin logo.</div>
+    </div>
+    <div>
+      <div class="label">Largo 16:9 (móvil) — lower third + data card</div>
+      <div class="phone"><div class="screen"><div class="long">
+        <div class="safe169"><div class="title-safe"></div></div>
+        <div class="data-card"><div class="dc-label">Dato de archivo</div><div class="dc-value">36–51</div><div class="dc-note">Muertes confesadas bajo tortura · Chordelis</div></div>
+        <div class="lower-third"><div class="lt-band"><img class="lt-emblem" src="logos/logo-inquisicion-I-v1.jpg" alt="emblema inquisición"/><div><div class="lt-name">Ordo Xenos · Amberley Vail</div><div class="lt-sub">Periremunda · Registro de campaña</div></div></div></div>
+        <div class="caption">La inocencia no prueba nada.</div>
+      </div></div></div>
+      <div class="note">Jerarquía: 1 dominante por vez. Oro para estructura, rojo solo como acento (sello/línea), texto hueso.</div>
+    </div>
+    <div>
+      <div class="label">Short 9:16 — safe area UI</div>
+      <div class="phone"><div class="screen"><div class="short">
+        <div class="safe916"></div>
+        <div class="ui-top">YouTube top UI</div>
+        <div class="ui-right">likes /<br/>share</div>
+        <div class="ui-bottom">título / descripción / controles</div>
+        <div class="chapter-card" style="top:28%"><div class="eyebrow">Caso II</div><div class="title" style="font-size:28px">KRYPTMAN</div><div class="rule"></div><div class="seal"></div></div>
+        <div class="caption">Borró un mundo para salvar a la galaxia.</div>
+      </div></div></div>
+      <div class="note">9:16: texto dentro de safe area; evita UI inferior/derecha/superior.</div>
+    </div>
+    <div>
+      <div class="label">Short 9:16 — lower third / CTA visual</div>
+      <div class="phone"><div class="screen"><div class="short">
+        <div class="safe916"></div>
+        <div class="ui-top">YouTube top UI</div>
+        <div class="ui-right">likes /<br/>share</div>
+        <div class="ui-bottom">título / descripción / controles</div>
+        <div class="lower-third"><div class="lt-band"><img class="lt-emblem" src="logos/emblema-imperio-generado-v1.jpg" alt="emblema imperio (placeholder por facción)"/><div><div class="lt-name">Archivo completo en el canal</div><div class="lt-sub">Desde el Inmaterium</div></div></div></div>
+        <div class="caption">La traición se quitó la máscara en Isstvan III.</div>
+      </div></div></div>
+      <div class="note">Slot de emblema por facción: Inquisición/Imperio/Astartes/etc. (usar asset local por escena; cambiar según narración).</div>
+      <div class="note">CTA gráfico solo después de valor/según retención; nunca en primeros 15s.</div>
+    </div>
+  </div>
+
+  <h2 style="margin:28px 0 8px;color:#D4AF37;font:700 14px/1.2 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase">Emblemas por narración (inspirados, generados nano3)</h2>
+  <p style="margin:0 0 12px;color:#B8B2A8;font:12px/1.45 Arial,sans-serif">Originales inspirados en la ambientación (no logos GW). Asignar por tema: Imperio/Inquisición/Mechanicus/Astartes.</p>
+  <div style="display:flex;gap:16px;flex-wrap:wrap">
+    <div style="width:150px"><img src="logos/emblema-imperio-generado-v1.jpg" style="width:150px;height:150px;object-fit:cover;border:1px solid #3a332b;display:block"><div style="font:11px Arial;color:#ddd;margin-top:6px">Imperio (narración general)</div></div>
+    <div style="width:150px"><img src="logos/emblema-inquisicion-generado-v1.jpg" style="width:150px;height:150px;object-fit:cover;border:1px solid #3a332b;display:block"><div style="font:11px Arial;color:#ddd;margin-top:6px">Inquisición</div></div>
+    <div style="width:150px"><img src="logos/emblema-mechanicus-generado-v1.jpg" style="width:150px;height:150px;object-fit:cover;border:1px solid #3a332b;display:block"><div style="font:11px Arial;color:#ddd;margin-top:6px">Mechanicus</div></div>
+    <div style="width:150px"><img src="logos/emblema-astartes-generado-v1.jpg" style="width:150px;height:150px;object-fit:cover;border:1px solid #3a332b;display:block"><div style="font:11px Arial;color:#ddd;margin-top:6px">Astartes / militar</div></div>
+  </div>
+</body>
+</html>

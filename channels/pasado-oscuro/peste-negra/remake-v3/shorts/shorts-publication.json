@@ -1,0 +1,45 @@
+{
+  "agent": "upload",
+  "stage": "publish-shorts-remake-v3",
+  "parent_video_id": "yslbQ5fuGyk",
+  "parent_url": "https://www.youtube.com/watch?v=yslbQ5fuGyk",
+  "uses_ai": true,
+  "shorts": [
+    {
+      "label": "short-1",
+      "old_id": "AZi24_wZouw",
+      "video_id": "Vt1HGCxi0es",
+      "url": "https://www.youtube.com/watch?v=Vt1HGCxi0es",
+      "studio_url": "https://studio.youtube.com/video/Vt1HGCxi0es/edit",
+      "title": "El barco que trajo la muerte a Europa | La Peste Negra #Shorts",
+      "privacy": "private",
+      "publish_at": "2026-12-29T00:00:00Z",
+      "contains_synthetic_media_response": true,
+      "render": "channels/pasado-oscuro/peste-negra/remake-v3/renders/delivery/short-1.mp4"
+    },
+    {
+      "label": "short-2",
+      "old_id": "t0zmIuIhqTg",
+      "video_id": "wIl-YdQeloA",
+      "url": "https://www.youtube.com/watch?v=wIl-YdQeloA",
+      "studio_url": "https://studio.youtube.com/video/wIl-YdQeloA/edit",
+      "title": "Génova cerró las puertas... y la peste entró igual | La Peste Negra #Shorts",
+      "privacy": "private",
+      "publish_at": "2026-12-31T00:00:00Z",
+      "contains_synthetic_media_response": true,
+      "render": "channels/pasado-oscuro/peste-negra/remake-v3/renders/delivery/short-2.mp4"
+    },
+    {
+      "label": "short-3",
+      "old_id": "egn7U-6NtOc",
+      "video_id": "-xjmR0m9m10",
+      "url": "https://www.youtube.com/watch?v=-xjmR0m9m10",
+      "studio_url": "https://studio.youtube.com/video/-xjmR0m9m10/edit",
+      "title": "Cuando la gente abandonó a los suyos en la peste | Boccaccio #Shorts",
+      "privacy": "private",
+      "publish_at": "2027-01-02T00:00:00Z",
+      "contains_synthetic_media_response": true,
+      "render": "channels/pasado-oscuro/peste-negra/remake-v3/renders/delivery/short-3.mp4"
+    }
+  ]
+}

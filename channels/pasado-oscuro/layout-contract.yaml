@@ -1,0 +1,36 @@
+# Deterministic Visual Layout Contract — Pasado Oscuro
+# Enforced by: python3 tools/layout_lint.py pasado-oscuro <episode_dir>
+channel: pasado-oscuro
+brand_version: "v3 (crónica de expediente)"
+templates_dir: channels/pasado-oscuro/templates/components
+host_traits: null
+
+fonts:
+  - channels/pasado-oscuro/branding/fonts/cormorantgaramond-normal-latin.woff2
+  - channels/pasado-oscuro/branding/fonts/specialelite-400-normal-latin.woff2
+
+palette:
+  paper_warm: "#F0E6D2"
+  paper_cool: "#E2E5DF"
+  ink: "#14110C"
+  slate: "#45646D"
+  ember_ink: "#8E5226"
+  verdict_stamp_only: "#7A332C"
+
+rules:
+  forbid_ass_marquees: true
+  forbid_top_right_bug: true
+  require_brand_v3_overlays: true
+  require_polaroid_min_width_px: 1200
+  require_thumbnail_1280x720: true
+  thumbnail_max_mb: 2.0
+  require_faction: false
+  short_max_duration_s: 90.0
+  shorts_expected: 3
+
+short_endcard:
+  bg: "#F0E6D2"
+  fg: "#14110C"
+  accent: "#7A332C"
+  sub: "#45646D"
+  headline: "EXPEDIENTE COMPLETO EN YOUTUBE"

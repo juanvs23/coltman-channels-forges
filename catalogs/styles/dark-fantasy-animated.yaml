@@ -6,6 +6,7 @@ prompt: dramatic 2D animated series illustration, clean crisp ink outlines with 
   shadows, cinematic hand-painted animation still
 negative_prompt: ''
 anchor: every garment, tunic, coif, building, ship, tool and interior belongs strictly
-  to the authentic medieval era described in the scene; authentic period-accurate
-  medieval materials, stone, timber and linen, zero modern elements, strict historical
-  medieval fidelity
+  to the era and place the scene declares — never a fixed century; period-accurate
+  materials and objects for that time (the channel is timeless and the era rotates
+  per story), zero anachronistic elements, strict historical fidelity to the declared
+  setting

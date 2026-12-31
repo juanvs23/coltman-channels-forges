@@ -1,0 +1,118 @@
+{
+  "dato-narradora": [
+    {
+      "duration_s": 22.64,
+      "f0_median_hz": 209.5,
+      "f0_p10_hz": 166.2,
+      "f0_p90_hz": 301.6,
+      "robust_span_st": 10.31,
+      "voiced_ratio": 0.697,
+      "centroid_hz": 2662.0,
+      "rms_dbfs": -19.6,
+      "take": "take-1",
+      "wav": "candidates/dato-narradora/take-1.wav",
+      "in_band": true,
+      "score_dist": 0.5
+    },
+    {
+      "duration_s": 20.88,
+      "f0_median_hz": 247.7,
+      "f0_p10_hz": 169.2,
+      "f0_p90_hz": 330.6,
+      "robust_span_st": 11.6,
+      "voiced_ratio": 0.703,
+      "centroid_hz": 2540.0,
+      "rms_dbfs": -19.2,
+      "take": "take-2",
+      "wav": "candidates/dato-narradora/take-2.wav",
+      "in_band": false,
+      "score_dist": 37.7
+    },
+    {
+      "duration_s": 21.04,
+      "f0_median_hz": 237.8,
+      "f0_p10_hz": 180.3,
+      "f0_p90_hz": 313.1,
+      "robust_span_st": 9.56,
+      "voiced_ratio": 0.689,
+      "centroid_hz": 2582.0,
+      "rms_dbfs": -20.7,
+      "take": "take-0",
+      "wav": "candidates/dato-narradora/take-0.wav",
+      "in_band": false,
+      "score_dist": 27.8
+    },
+    {
+      "duration_s": 22.56,
+      "f0_median_hz": 259.4,
+      "f0_p10_hz": 213.1,
+      "f0_p90_hz": 340.3,
+      "robust_span_st": 8.1,
+      "voiced_ratio": 0.662,
+      "centroid_hz": 2774.0,
+      "rms_dbfs": -25.2,
+      "take": "take-3",
+      "wav": "candidates/dato-narradora/take-3.wav",
+      "in_band": false,
+      "score_dist": 49.4
+    }
+  ],
+  "dato-mito": [
+    {
+      "duration_s": 18.88,
+      "f0_median_hz": 133.5,
+      "f0_p10_hz": 105.9,
+      "f0_p90_hz": 189.8,
+      "robust_span_st": 10.09,
+      "voiced_ratio": 0.666,
+      "centroid_hz": 2666.0,
+      "rms_dbfs": -20.0,
+      "take": "take-1",
+      "wav": "candidates/dato-mito/take-1.wav",
+      "in_band": true,
+      "score_dist": 8.5
+    },
+    {
+      "duration_s": 18.08,
+      "f0_median_hz": 94.4,
+      "f0_p10_hz": 79.4,
+      "f0_p90_hz": 129.8,
+      "robust_span_st": 8.48,
+      "voiced_ratio": 0.693,
+      "centroid_hz": 2306.0,
+      "rms_dbfs": -19.5,
+      "take": "take-0",
+      "wav": "candidates/dato-mito/take-0.wav",
+      "in_band": false,
+      "score_dist": 30.6
+    },
+    {
+      "duration_s": 19.44,
+      "f0_median_hz": 149.0,
+      "f0_p10_hz": 108.4,
+      "f0_p90_hz": 207.1,
+      "robust_span_st": 11.14,
+      "voiced_ratio": 0.678,
+      "centroid_hz": 2252.0,
+      "rms_dbfs": -21.2,
+      "take": "take-3",
+      "wav": "candidates/dato-mito/take-3.wav",
+      "in_band": false,
+      "score_dist": 24.0
+    },
+    {
+      "duration_s": 18.88,
+      "f0_median_hz": 101.2,
+      "f0_p10_hz": 86.3,
+      "f0_p90_hz": 147.3,
+      "robust_span_st": 9.22,
+      "voiced_ratio": 0.634,
+      "centroid_hz": 2236.0,
+      "rms_dbfs": -21.6,
+      "take": "take-2",
+      "wav": "candidates/dato-mito/take-2.wav",
+      "in_band": false,
+      "score_dist": 23.8
+    }
+  ]
+}

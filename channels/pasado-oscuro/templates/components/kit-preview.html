@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pasado Oscuro — Kit Visual v3 (100% brand.yaml · crónica de expediente)</title>
+<style>
+  @font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('../../branding/fonts/cormorantgaramond-normal-latin.woff2') format('woff2');
+    font-weight: 400 700; font-style: normal; font-display: block;
+  }
+  @font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('../../branding/fonts/cormorantgaramond-italic-latin.woff2') format('woff2');
+    font-weight: 400 700; font-style: italic; font-display: block;
+  }
+  @font-face {
+    font-family: 'Special Elite';
+    src: url('../../branding/fonts/specialelite-400-normal-latin.woff2') format('woff2');
+    font-weight: 400; font-style: normal; font-display: block;
+  }
+  :root {
+    --paper: #F0E6D2;
+    --paper-shade: #DED0B3;
+    --paper-cool: #E2E5DF;
+    --paper-cool-shade: #CAD2CF;
+    --ink: #14110C;
+    --ink-soft: #4A3D2F;
+    --ember: #B87843;
+    --ember-ink: #8E5226;
+    --slate: #45646D;
+    --blood: #7A332C;
+    --tape: #D9C69A;
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --mono: 'Special Elite', 'Courier New', monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #171410;
+    color: var(--paper);
+    font-family: var(--serif);
+    padding: 22px 24px 110px;
+    min-height: 100vh;
+  }
+  header {
+    max-width: 1280px; margin: 0 auto 14px;
+    display: flex; justify-content: space-between; align-items: baseline;
+    border-bottom: 1px solid rgba(240,230,210,0.22); padding-bottom: 10px;
+  }
+  header h1 { font-size: 26px; font-weight: 600; }
+  header .meta { font-family: var(--mono); font-size: 12px; color: #E8CB88; letter-spacing: 0.1em; }
+  .bar { max-width: 1280px; margin: 0 auto 14px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .po-btn {
+    background: #24201a; color: #cbc2ad; border: 1px solid rgba(240,230,210,0.22);
+    padding: 8px 14px; font-family: var(--mono); font-size: 12px; cursor: pointer;
+  }
+  .po-btn.active, .po-btn:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+
+  /* Desk backdrop with paper page inset (brand.yaml § portadilla) */
+  .stage {
+    max-width: 1280px; margin: 0 auto; aspect-ratio: 16 / 9; position: relative; overflow: hidden;
+    background: #201c17;
+    box-shadow: 0 28px 70px rgba(0,0,0,0.68);
+  }
+  .scene { position: absolute; inset: 0; display: none; }
+  .scene.active { display: block; }
+
+  .page {
+    position: absolute; inset: 28px 38px;
+    background:
+      radial-gradient(ellipse at 50% 42%, rgba(255,255,255,0.40), transparent 72%),
+      linear-gradient(160deg, var(--paper) 0%, var(--paper-shade) 100%);
+    border: 1.5px solid var(--ink);
+    box-shadow: 10px 12px 0 rgba(11,10,9,0.42);
+    padding: 36px 54px;
+    color: var(--ink);
+    overflow: hidden;
+    transform: rotate(-0.6deg);
+  }
+  .page.cool {
+    background:
+      radial-gradient(ellipse at 50% 42%, rgba(255,255,255,0.40), transparent 72%),
+      linear-gradient(160deg, var(--paper-cool) 0%, var(--paper-cool-shade) 100%);
+  }
+  .grain { position: absolute; inset: 0; opacity: 0.16; mix-blend-mode: multiply; pointer-events: none; z-index: 6; }
+
+  .run-head {
+    display: flex; justify-content: space-between; align-items: center;
+    font-family: var(--mono); font-size: 13px; letter-spacing: 0.14em;
+    color: var(--ink-soft); text-transform: uppercase;
+    border-bottom: 1px solid var(--ink); padding-bottom: 8px;
+  }
+  .stamp {
+    position: absolute; top: 76px; right: 64px;
+    font-family: var(--mono); font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--ember-ink); border: 2px solid var(--ember-ink);
+    outline: 1px solid var(--ember-ink); outline-offset: -5px;
+    padding: 8px 16px; transform: rotate(4deg); mix-blend-mode: multiply;
+  }
+  .stamp.slate { color: var(--slate); border-color: var(--slate); outline-color: var(--slate); }
+  .stamp.blood { color: var(--blood); border-color: var(--blood); outline-color: var(--blood); transform: rotate(-3.5deg); }
+
+  .ornament {
+    display: flex; align-items: center; justify-content: center; gap: 14px; margin: 14px 0;
+  }
+  .ornament .r1 { height: 1.5px; width: 120px; background: var(--ink); transform-origin: right center; }
+  .ornament .d { width: 10px; height: 10px; background: var(--ember-ink); transform: rotate(45deg); }
+  .ornament.slate .d { background: var(--slate); }
+  .ornament .r2 { height: 1.5px; width: 120px; background: var(--ember-ink); transform-origin: left center; }
+  .ornament.slate .r2 { background: var(--slate); }
+
+  .tape {
+    position: absolute; width: 88px; height: 22px;
+    background: rgba(217,198,154,0.74); border: 1px solid rgba(20,17,12,0.16);
+    mix-blend-mode: multiply; z-index: 4;
+  }
+  .emblem-print {
+    background: var(--paper); padding: 6px; border: 1.5px solid var(--ink);
+    box-shadow: 5px 6px 0 rgba(20,17,12,0.22);
+    transform: rotate(2.8deg); position: relative;
+  }
+  .emblem-print img { display: block; width: 100%; height: 100%; object-fit: cover; filter: contrast(1.06); }
+
+  /* 1. Portadilla (Marquesina de Acto) */
+  .portadilla-body {
+    height: calc(100% - 76px); display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center; position: relative;
+  }
+  .roman-bg {
+    position: absolute; font-family: var(--serif); font-size: 320px; font-weight: 700;
+    color: var(--ink); opacity: 0.065; pointer-events: none; line-height: 1;
+  }
+  .eyebrow { font-family: var(--mono); font-size: 16px; letter-spacing: 0.2em; color: var(--ember-ink); text-transform: uppercase; }
+  .eyebrow.slate { color: var(--slate); }
+  .p-title { font-family: var(--serif); font-size: 74px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.035em; color: var(--ink); margin-top: 8px; }
+  .epigraph { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 26px; color: var(--ink-soft); max-width: 720px; }
+  .folio { position: absolute; bottom: 22px; left: 0; right: 0; text-align: center; font-family: var(--mono); font-size: 14px; color: var(--ink-soft); letter-spacing: 0.14em; }
+
+  /* 2. Cortina Intro (post-prólogo) — papel leyenda + emblema luz real */
+  .intro-body {
+    height: calc(100% - 76px); display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center; gap: 6px;
+  }
+  .intro-emblem { width: 132px; height: 132px; margin-bottom: 10px; }
+  .intro-title { font-family: var(--serif); font-size: 78px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink); line-height: 1; }
+  .intro-bridge { font-family: var(--serif); font-style: italic; font-size: 26px; color: var(--ink-soft); max-width: 760px; line-height: 1.3; margin-top: 4px; }
+
+  /* 3. Recorte pegado (Lower third) */
+  .scene-desk {
+    position: absolute; inset: 0;
+    background: linear-gradient(160deg, #323638, #1d1f20);
+  }
+  .recorte {
+    position: absolute; left: 82px; bottom: 76px;
+    display: flex; align-items: center; gap: 22px;
+    background: linear-gradient(155deg, var(--paper-cool), var(--paper-cool-shade));
+    border: 1.5px solid var(--ink);
+    box-shadow: 7px 8px 0 rgba(11,10,9,0.5);
+    padding: 18px 34px 18px 24px;
+    transform: rotate(-1.2deg);
+    color: var(--ink);
+  }
+  .recorte-emb { width: 78px; height: 78px; margin-left: -46px; transform: rotate(3.6deg); flex-shrink: 0; }
+  .recorte-lbl { font-family: var(--mono); font-size: 13px; letter-spacing: 0.14em; color: var(--slate); text-transform: uppercase; }
+  .recorte-p { font-family: var(--serif); font-size: 36px; font-weight: 600; color: var(--ink); line-height: 1.05; }
+  .recorte-s { font-family: var(--serif); font-style: italic; font-size: 20px; color: var(--ink-soft); }
+  .postmark {
+    border: 1.5px solid var(--slate); border-radius: 50%; width: 64px; height: 64px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--mono); font-size: 14px; color: var(--slate);
+    transform: rotate(-7deg); mix-blend-mode: multiply; margin-left: 12px;
+  }
+
+  /* 4. Cortina Outro — página de expediente con ribbon + 2 elementos */
+  .outro-grid {
+    height: calc(100% - 130px); display: flex; align-items: center; justify-content: center; gap: 68px;
+  }
+  .ficha-next {
+    width: 440px; height: 248px; position: relative;
+    background: repeating-linear-gradient(to bottom, transparent 0, transparent 31px, rgba(20,17,12,0.14) 32px), var(--paper);
+    border: 1.5px solid var(--ink);
+    box-shadow: 7px 8px 0 rgba(20,17,12,0.22);
+    transform: rotate(-1.2deg);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 24px; text-align: center; gap: 10px;
+  }
+  .ficha-next .margin-red { position: absolute; top: 0; bottom: 0; left: 42px; width: 1.5px; background: rgba(122,51,44,0.45); }
+  .ficha-next .k { font-family: var(--mono); font-size: 13px; letter-spacing: 0.16em; color: var(--ember-ink); }
+  .ficha-next .v { font-family: var(--serif); font-size: 28px; font-weight: 600; color: var(--ink); }
+  .marcapaginas {
+    width: 240px; min-height: 248px; position: relative;
+    background: var(--paper-cool); border: 1.5px solid var(--ink);
+    box-shadow: 7px 8px 0 rgba(20,17,12,0.22);
+    transform: rotate(1.4deg);
+    padding: 26px 20px 30px; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; gap: 12px; text-align: center;
+  }
+  .ribbon {
+    position: absolute; top: -1px; right: 24px; width: 22px; height: 42px;
+    background: var(--ember-ink);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%);
+  }
+  .sub-emb { width: 82px; height: 82px; }
+  .sub-cta {
+    font-family: var(--mono); font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--ink); border: 2px solid var(--ink); padding: 8px 16px;
+    background: var(--paper);
+  }
+  .outro-foot {
+    text-align: center; font-family: var(--serif); font-style: italic; font-size: 23px; color: var(--ink-soft);
+  }
+
+  /* Floating dock */
+  .dock {
+    position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%);
+    background: rgba(20,17,12,0.94); backdrop-filter: blur(10px);
+    border: 1px solid rgba(240,230,210,0.25); border-radius: 999px;
+    padding: 10px 20px; display: flex; align-items: center; gap: 14px; z-index: 100;
+  }
+  .dock button { background: var(--paper); color: var(--ink); border: none; border-radius: 999px; padding: 7px 16px; font-family: var(--mono); font-size: 12px; cursor: pointer; min-width: 92px; }
+  .dock input[type=range] { width: 300px; accent-color: var(--ember); cursor: pointer; }
+  .dock .pct { font-family: var(--mono); font-size: 12px; color: var(--paper); min-width: 44px; text-align: right; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Pasado Oscuro — Kit Visual v3 (100% brand.yaml)</h1>
+    <div class="meta">Crónica de expediente · Papel + Tinta + Emblemas reales</div>
+  </header>
+
+  <div class="bar">
+    <button class="po-btn" data-scene="0">1 · Portadilla de Acto</button>
+    <button class="po-btn active" data-scene="1">2 · Cortina Intro (post-prólogo)</button>
+    <button class="po-btn" data-scene="2">3 · Recorte Pegado (Lugar)</button>
+    <button class="po-btn" data-scene="3">4 · Cortina Outro (Marcapáginas)</button>
+  </div>
+
+  <div class="stage">
+    <!-- 1. Portadilla -->
+    <div class="scene" id="scene-0">
+      <div class="page" id="s0Page">
+        <div class="run-head"><span>PASADO OSCURO · CRÓNICA DE EXPEDIENTE</span><span>EXPEDIENTE 1959</span></div>
+        <div class="stamp" id="s0Stamp">ABIERTO</div>
+        <div class="portadilla-body">
+          <div class="roman-bg">I</div>
+          <div class="eyebrow">Acto I · La salida</div>
+          <div class="p-title">La expedición</div>
+          <div class="ornament"><div class="r1"></div><div class="d"></div><div class="r2"></div></div>
+          <div class="epigraph">«Salieron en enero esperando volver con historias de nieve y bromas de fogata.»</div>
+        </div>
+        <div class="folio">— 01 —</div>
+        <svg class="grain" viewBox="0 0 1280 720" preserveAspectRatio="none">
+          <filter id="g0"><feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3"/><feColorMatrix type="saturate" values="0"/></filter>
+          <rect width="1280" height="720" filter="url(#g0)"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 2. Cortina Intro (post-prólogo) -->
+    <div class="scene active" id="scene-1">
+      <div class="page" id="s1Page">
+        <div class="run-head"><span>PASADO OSCURO</span><span>ARCHIVO · LEYENDA · REGISTRO</span></div>
+        <div class="stamp blood" id="s1Stamp">EXP. 1959</div>
+        <div class="intro-body">
+          <div class="emblem-print intro-emblem" id="s1Emb">
+            <div class="tape" style="top:-12px;left:22px;transform:rotate(-6deg)"></div>
+            <img src="../../branding/logos/emblema-luz-papel-v1.jpg" alt="Emblema Pasado Oscuro" />
+          </div>
+          <div class="eyebrow">Esto es</div>
+          <div class="intro-title">Pasado Oscuro</div>
+          <div class="ornament"><div class="r1" id="s1r1"></div><div class="d"></div><div class="r2" id="s1r2"></div></div>
+          <div class="intro-bridge" id="s1Bridge">«Desenterramos los secretos que la historia oficial enterró… y hoy abrimos el archivo que la nieve de 1959 nunca borró.»</div>
+        </div>
+        <div class="folio">— APERTURA —</div>
+        <svg class="grain" viewBox="0 0 1280 720" preserveAspectRatio="none">
+          <filter id="g1"><feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3"/><feColorMatrix type="saturate" values="0"/></filter>
+          <rect width="1280" height="720" filter="url(#g1)"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 3. Recorte pegado -->
+    <div class="scene" id="scene-2">
+      <div class="scene-desk">
+        <div class="recorte" id="s2Recorte">
+          <div class="tape" style="top:-11px;left:70px;transform:rotate(-4deg)"></div>
+          <div class="tape" style="top:-11px;right:26px;transform:rotate(5deg)"></div>
+          <div class="emblem-print recorte-emb">
+            <img src="../../branding/logos/emblema-archivo-papel-v1.jpg" alt="Archivo" />
+          </div>
+          <div>
+            <div class="recorte-lbl">§ PRÓLOGO · KHOLAT SYAKHL · URALES</div>
+            <div class="recorte-p">Ladera este · Tienda hallada</div>
+            <div class="recorte-s">Foto de archivo real · Dominio público</div>
+          </div>
+          <div class="postmark">1959</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. Cortina Outro -->
+    <div class="scene" id="scene-3">
+      <div class="page cool" id="s3Page">
+        <div class="run-head"><span>PASADO OSCURO · CIERRE</span><span>DOS ENLACES DE ARCHIVO</span></div>
+        <div class="stamp slate" id="s3Stamp">SIGUIENTE</div>
+        <div class="outro-grid">
+          <div class="ficha-next">
+            <div class="margin-red"></div>
+            <div class="tape" style="top:-11px;left:170px;transform:rotate(-2deg)"></div>
+            <div class="k">SIGUIENTE EXPEDIENTE</div>
+            <div class="v">Espacio reservado para<br/>tarjeta de video</div>
+          </div>
+          <div class="marcapaginas">
+            <div class="ribbon"></div>
+            <div class="emblem-print sub-emb">
+              <img src="../../branding/logos/emblema-luz-papel-v1.jpg" alt="Pasado Oscuro" />
+            </div>
+            <div class="sub-cta">SUSCRIBIRSE</div>
+            <div class="eyebrow slate" style="font-size:12px">PASADO OSCURO</div>
+          </div>
+        </div>
+        <div class="outro-foot">«La próxima historia también empieza con un detalle que el archivo nunca pudo borrar.»</div>
+        <svg class="grain" viewBox="0 0 1280 720" preserveAspectRatio="none">
+          <filter id="g3"><feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3"/><feColorMatrix type="saturate" values="0"/></filter>
+          <rect width="1280" height="720" filter="url(#g3)"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="dock">
+    <button id="playBtn">▶ PLAY</button>
+    <input id="slider" type="range" min="0" max="1000" value="1000" />
+    <span class="pct" id="pct">100%</span>
+  </div>
+
+<script>
+  let active = 1, p = 1, playing = false, lastT = null;
+  const DUR = 3200;
+  const btns = [...document.querySelectorAll('.po-btn')];
+  const scenes = [...document.querySelectorAll('.scene')];
+  const playBtn = document.getElementById('playBtn');
+  const slider = document.getElementById('slider');
+  const pct = document.getElementById('pct');
+  const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+  const seg = (x, a, b) => clamp((x - a) / (b - a));
+  const ease = t => 1 - Math.pow(1 - t, 3);
+
+  function render(val) {
+    // Portadilla / Intro / Outro page turn-slide (brand.yaml: 240-320ms, sin rebote)
+    const pSlide = ease(seg(val, 0.0, 0.35));
+    const stSlam = 1 + 0.15 * (1 - seg(val, 0.48, 0.66));
+    const stOp = seg(val, 0.46, 0.56);
+
+    const s0p = document.getElementById('s0Page');
+    s0p.style.opacity = pSlide;
+    s0p.style.transform = `translateY(${(1 - pSlide) * 28}px) rotate(-0.6deg)`;
+    const s0st = document.getElementById('s0Stamp');
+    s0st.style.opacity = stOp; s0st.style.transform = `scale(${stSlam}) rotate(4deg)`;
+
+    const s1p = document.getElementById('s1Page');
+    s1p.style.opacity = pSlide;
+    s1p.style.transform = `translateY(${(1 - pSlide) * 28}px) rotate(-0.6deg)`;
+    const s1st = document.getElementById('s1Stamp');
+    s1st.style.opacity = stOp; s1st.style.transform = `scale(${stSlam}) rotate(-3.5deg)`;
+    const rl = ease(seg(val, 0.25, 0.58));
+    document.getElementById('s1r1').style.transform = `scaleX(${rl})`;
+    document.getElementById('s1r2').style.transform = `scaleX(${rl})`;
+    document.getElementById('s1Bridge').style.opacity = ease(seg(val, 0.45, 0.85));
+
+    const r = document.getElementById('s2Recorte');
+    r.style.opacity = pSlide;
+    r.style.transform = `translateY(${(1 - pSlide) * 20}px) rotate(-1.2deg)`;
+
+    const s3p = document.getElementById('s3Page');
+    s3p.style.opacity = pSlide;
+    s3p.style.transform = `translateY(${(1 - pSlide) * 28}px) rotate(-0.6deg)`;
+    const s3st = document.getElementById('s3Stamp');
+    s3st.style.opacity = stOp; s3st.style.transform = `scale(${stSlam}) rotate(4deg)`;
+  }
+
+  function setP(val) {
+    p = clamp(val);
+    slider.value = Math.round(p * 1000);
+    pct.textContent = Math.round(p * 100) + '%';
+    render(p);
+  }
+  function tick(ts) {
+    if (!playing) return;
+    if (lastT === null) lastT = ts;
+    const next = p + (ts - lastT) / DUR;
+    lastT = ts;
+    if (next >= 1) { setP(1); playing = false; playBtn.textContent = '▶ PLAY'; lastT = null; return; }
+    setP(next); requestAnimationFrame(tick);
+  }
+  btns.forEach(b => b.addEventListener('click', () => {
+    active = Number(b.dataset.scene);
+    btns.forEach(x => x.classList.toggle('active', x === b));
+    scenes.forEach((s, i) => s.classList.toggle('active', i === active));
+    playing = false; playBtn.textContent = '▶ PLAY'; lastT = null; setP(1);
+  }));
+  playBtn.addEventListener('click', () => {
+    if (p >= 1) setP(0);
+    playing = !playing; playBtn.textContent = playing ? '⏸ PAUSA' : '▶ PLAY'; lastT = null;
+    if (playing) requestAnimationFrame(tick);
+  });
+  slider.addEventListener('input', () => { playing = false; playBtn.textContent = '▶ PLAY'; lastT = null; setP(Number(slider.value)/1000); });
+  window.setKitProgress = setP; setP(1);
+</script>
+</body>
+</html>

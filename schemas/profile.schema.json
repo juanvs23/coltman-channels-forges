@@ -144,6 +144,24 @@
           },
           "x-status": "planned",
           "x-why": "The ratio is a delivery policy, not a content one. Optional: a channel with no delivery policy declares none."
+        },
+        "branding_hooks": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "greeting": {
+              "type": "boolean",
+              "x-status": "planned",
+              "x-why": "Whether episodes include an official channel greeting/intro bumper after the opening hook."
+            },
+            "outro": {
+              "type": "boolean",
+              "x-status": "planned",
+              "x-why": "Whether episodes include an official channel closing/outro bumper."
+            }
+          },
+          "x-status": "planned",
+          "x-why": "Declares whether the channel uses an official greeting/intro and outro bumper."
         }
       },
       "description": "The channel's shape: how it is built, never how long it lasts."
@@ -764,6 +782,14 @@
           "minLength": 1,
           "x-status": "planned",
           "x-why": "A palette variant of the chosen style, or 'default'."
+        },
+        "visual_model": {
+          "enum": [
+            "persistent-canvas",
+            "persistent-scene"
+          ],
+          "x-status": "wired",
+          "x-why": "Optional. Declares how the channel presents its persistent visual world (craft/scenes.md, craft/montage.md M9): 'persistent-canvas' for infographic boards with camera pan/zoom and per-beat state transitions; 'persistent-scene' for continuous 2.5D/cinematic staging."
         },
         "representation": {
           "type": "object",

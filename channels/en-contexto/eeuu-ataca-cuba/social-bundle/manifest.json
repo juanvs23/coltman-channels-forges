@@ -1,0 +1,95 @@
+{
+  "channel": "en-contexto",
+  "episode": "eeuu-ataca-cuba",
+  "long_url": "https://youtu.be/3lAui5nlRmc",
+  "uses_ai": true,
+  "shorts": [
+    {
+      "index": 1,
+      "source_file": "shorts/s1-osint/renders/s1-osint-delivery.mp4",
+      "h264_file": "s1-s1-osint-h264.mp4",
+      "duration_s": 78.17,
+      "source_codec": "hevc",
+      "platforms": {
+        "facebook_reels": {
+          "caption": "Por qué faltaban buques anfibios frente a Cuba (NO era invasión)\n\n\nVideo completo en En Contexto (link en el primer comentario). (Contenido asistido por IA.)",
+          "first_comment": "Video completo: https://youtu.be/3lAui5nlRmc",
+          "is_ai_generated": true
+        },
+        "instagram_reels": {
+          "caption": "Por qué faltaban buques anfibios frente a Cuba (NO era invasión)\n\n\nVideo completo en el link del perfil (En Contexto). (Contenido asistido por IA.)",
+          "is_ai_generated": true
+        },
+        "tiktok": {
+          "title": "Por qué faltaban buques anfibios frente a Cuba (NO era invasión) — Video completo en YouTube: En Contexto. (Contenido asistido por IA.)  #shorts",
+          "is_aigc": true
+        },
+        "threads": {
+          "text": "Por qué faltaban buques anfibios frente a Cuba (NO era invasión).  (Completo en YouTube: En Contexto) (Contenido asistido por IA.)"
+        },
+        "x": {
+          "post_text": "Por qué faltaban buques anfibios frente a Cuba (NO era invasión)\n\n (Contenido asistido por IA.)",
+          "reply_text": "Video completo en En Contexto: https://youtu.be/3lAui5nlRmc"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "source_file": "shorts/s2-venezuela/renders/s2-venezuela-delivery.mp4",
+      "h264_file": "s2-s2-venezuela-h264.mp4",
+      "duration_s": 79.07,
+      "source_codec": "hevc",
+      "platforms": {
+        "facebook_reels": {
+          "caption": "La pista de los drones en Cuba empezó el 3 de enero en Caracas\n\n\nVideo completo en En Contexto (link en el primer comentario). (Contenido asistido por IA.)",
+          "first_comment": "Video completo: https://youtu.be/3lAui5nlRmc",
+          "is_ai_generated": true
+        },
+        "instagram_reels": {
+          "caption": "La pista de los drones en Cuba empezó el 3 de enero en Caracas\n\n\nVideo completo en el link del perfil (En Contexto). (Contenido asistido por IA.)",
+          "is_ai_generated": true
+        },
+        "tiktok": {
+          "title": "La pista de los drones en Cuba empezó el 3 de enero en Caracas — Video completo en YouTube: En Contexto. (Contenido asistido por IA.)  #shorts",
+          "is_aigc": true
+        },
+        "threads": {
+          "text": "La pista de los drones en Cuba empezó el 3 de enero en Caracas.  (Completo en YouTube: En Contexto) (Contenido asistido por IA.)"
+        },
+        "x": {
+          "post_text": "La pista de los drones en Cuba empezó el 3 de enero en Caracas\n\n (Contenido asistido por IA.)",
+          "reply_text": "Video completo en En Contexto: https://youtu.be/3lAui5nlRmc"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "source_file": "shorts/s3-capitolio/renders/s3-capitolio-delivery.mp4",
+      "h264_file": "s3-s3-capitolio-h264.mp4",
+      "duration_s": 72.1,
+      "source_codec": "hevc",
+      "platforms": {
+        "facebook_reels": {
+          "caption": "Demócratas Y republicanos objetan el ataque a Cuba sin Congreso\n\n\nVideo completo en En Contexto (link en el primer comentario). (Contenido asistido por IA.)",
+          "first_comment": "Video completo: https://youtu.be/3lAui5nlRmc",
+          "is_ai_generated": true
+        },
+        "instagram_reels": {
+          "caption": "Demócratas Y republicanos objetan el ataque a Cuba sin Congreso\n\n\nVideo completo en el link del perfil (En Contexto). (Contenido asistido por IA.)",
+          "is_ai_generated": true
+        },
+        "tiktok": {
+          "title": "Demócratas Y republicanos objetan el ataque a Cuba sin Congreso — Video completo en YouTube: En Contexto. (Contenido asistido por IA.)  #shorts",
+          "is_aigc": true
+        },
+        "threads": {
+          "text": "Demócratas Y republicanos objetan el ataque a Cuba sin Congreso.  (Completo en YouTube: En Contexto) (Contenido asistido por IA.)"
+        },
+        "x": {
+          "post_text": "Demócratas Y republicanos objetan el ataque a Cuba sin Congreso\n\n (Contenido asistido por IA.)",
+          "reply_text": "Video completo en En Contexto: https://youtu.be/3lAui5nlRmc"
+        }
+      }
+    }
+  ]
+}

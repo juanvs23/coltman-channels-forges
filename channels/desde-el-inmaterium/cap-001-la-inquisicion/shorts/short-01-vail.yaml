@@ -1,0 +1,20 @@
+meta:
+  title: "Una Inquisidora salvó a un civil en plena infestación genestealer"
+  source_case: "Amberley Vail / Periremunda (Duty Calls, Sandy Mitchell, 2007)"
+  duration_target_s: 55
+lines:
+  - voice: bibliotecario-negro-v3
+    text: "¿Una Inquisidora salvando a un civil en medio de una infestación genestealer? Sí. Y pasó en Periremunda."
+    pause_after_ms: 700
+  - voice: bibliotecario-negro-v3
+    text: "La calle era una emboscada. Híbridos con extremidades extra destrozaban la escolta de un comisario. Un vendedor atrapado temblaba entre el humo."
+    pause_after_ms: 900
+  - voice: bibliotecario-negro-v3
+    text: "Entonces una servoarmadura dorada salió de la oscuridad, mató a los monstruos, alzó el visor... y sonrió. Amberley Vail, Ordo Xenos."
+    pause_after_ms: 1000
+  - voice: bibliotecario-negro-v3
+    text: "Limpió el callejón con fuego y sacó vivos al civil y a los soldados. Moraleja: a veces la Inquisición también es escudo."
+    pause_after_ms: 900
+  - voice: bibliotecario-negro-v3
+    text: "La historia completa de los tres juicios de la Inquisición está en el video largo del canal."
+    pause_after_ms: 500

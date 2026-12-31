@@ -1,0 +1,68 @@
+{
+  "title": "Short 2 — La pista de los drones en Cuba empezó el 3 de enero en Caracas",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "res-m-calida-125",
+      "text": "El bombardeo de hoy en La Habana empezó, en realidad, casi un año antes en Caracas.",
+      "file": "line-0000.wav",
+      "duration_s": 6.992,
+      "pause_after_ms": 480,
+      "trimmed_ms": 671
+    },
+    {
+      "index": 1,
+      "voice": "res-m-calida-125",
+      "text": "El tres de enero de dos mil veintiséis, Estados Unidos ejecutó la Operación Absolute Resolve y capturó a Nicolás Maduro y a Cilia Flores en unas dos horas y media.",
+      "file": "line-0001.wav",
+      "duration_s": 10.36,
+      "pause_after_ms": 480,
+      "trimmed_ms": 623
+    },
+    {
+      "index": 2,
+      "voice": "res-m-calida-125",
+      "text": "Los reportes registraron cerca de ochenta muertos, incluidos militares venezolanos, civiles y oficiales cubanos destacados en Venezuela, además de cortar más del sesenta por ciento del petróleo que sostenía a Cuba.",
+      "file": "line-0002.wav",
+      "duration_s": 15.219,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1627
+    },
+    {
+      "index": 3,
+      "voice": "res-m-calida-125",
+      "text": "Ahora llega el dato revelado hoy por Axios: citando fuentes de inteligencia de Estados Unidos, Washington supo los detalles y coordenadas del presunto programa cubano de drones gracias a información recabada en Venezuela tras esa operación.",
+      "file": "line-0003.wav",
+      "duration_s": 16.348,
+      "pause_after_ms": 540,
+      "trimmed_ms": 1334
+    },
+    {
+      "index": 4,
+      "voice": "res-m-calida-125",
+      "text": "Pero ojo al matiz: eso no confirma una cooperación voluntaria de la inteligencia venezolana como institución, sino datos obtenidos en el terreno.",
+      "file": "line-0004.wav",
+      "duration_s": 9.775,
+      "pause_after_ms": 500,
+      "trimmed_ms": 802
+    },
+    {
+      "index": 5,
+      "voice": "res-m-calida-125",
+      "text": "Y al cierre de hoy sigue sin existir prueba pública independiente de los supuestos drones rusos e iraníes en los almacenes de Casablanca.",
+      "file": "line-0005.wav",
+      "duration_s": 9.316,
+      "pause_after_ms": 520,
+      "trimmed_ms": 668
+    },
+    {
+      "index": 6,
+      "voice": "res-m-calida-125",
+      "text": "Tienes la cronología completa y ambos lados en el video largo de aquí abajo, en En Contexto.",
+      "file": "line-0006.wav",
+      "duration_s": 6.72,
+      "pause_after_ms": 700,
+      "trimmed_ms": 548
+    }
+  ]
+}

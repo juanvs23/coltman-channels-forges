@@ -1,0 +1,62 @@
+[
+  {
+    "take": 0,
+    "wav": "candidates-v3/dato-mito-v3/take-0.wav",
+    "sec": 19.5,
+    "sr": 24000,
+    "dur_s": 19.84,
+    "rms_db": -21.1,
+    "cent_hz": 2320.0,
+    "metal_db": -17.0
+  },
+  {
+    "take": 1,
+    "wav": "candidates-v3/dato-mito-v3/take-1.wav",
+    "sec": 19.8,
+    "sr": 24000,
+    "dur_s": 23.36,
+    "rms_db": -23.3,
+    "cent_hz": 2543.0,
+    "metal_db": -13.6
+  },
+  {
+    "take": 2,
+    "wav": "candidates-v3/dato-mito-v3/take-2.wav",
+    "sec": 17.7,
+    "sr": 24000,
+    "dur_s": 21.04,
+    "rms_db": -20.4,
+    "cent_hz": 2186.0,
+    "metal_db": -10.9
+  },
+  {
+    "take": 3,
+    "wav": "candidates-v3/dato-mito-v3/take-3.wav",
+    "sec": 19.8,
+    "sr": 24000,
+    "dur_s": 23.52,
+    "rms_db": -25.3,
+    "cent_hz": 2580.0,
+    "metal_db": -16.2
+  },
+  {
+    "take": 4,
+    "wav": "candidates-v3/dato-mito-v3/take-4.wav",
+    "sec": 17.5,
+    "sr": 24000,
+    "dur_s": 20.72,
+    "rms_db": -20.6,
+    "cent_hz": 2321.0,
+    "metal_db": -13.8
+  },
+  {
+    "take": 5,
+    "wav": "candidates-v3/dato-mito-v3/take-5.wav",
+    "sec": 17.3,
+    "sr": 24000,
+    "dur_s": 20.56,
+    "rms_db": -18.4,
+    "cent_hz": 2637.0,
+    "metal_db": -15.9
+  }
+]

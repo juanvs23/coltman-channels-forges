@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>El secador de pelo y la ley de chips IA (S. 6088) — En Contexto 16:9</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/components.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--ec-bg); }
+  #root {
+    position: relative; width: 1920px; height: 1080px; overflow: hidden;
+    background-color: var(--ec-bg);
+    background-image:
+      linear-gradient(to right, var(--ec-bg-grid) 1.5px, transparent 1.5px),
+      linear-gradient(to bottom, var(--ec-bg-grid) 1.5px, transparent 1.5px);
+    background-size: 64px 64px;
+    font-family: var(--ec-font-body);
+    color: var(--ec-ink);
+  }
+  /* Side edge accent bands echoing approved banner */
+  .edge-l { position: absolute; left: 0; top: 0; bottom: 0; width: 14px; background: var(--ec-blue); z-index: 20; }
+  .edge-r { position: absolute; right: 0; top: 0; bottom: 0; width: 14px; background: var(--ec-red); z-index: 20; }
+
+  /* Progress rail top edge */
+  .progress-rail { position: absolute; top: 0; left: 14px; right: 14px; height: 7px; background: rgba(20,25,31,0.1); z-index: 25; }
+  .progress-fill { height: 100%; width: 0%; background: var(--ec-yellow); }
+
+  /* Top chrome */
+  .topbar {
+    position: absolute; top: 34px; left: 56px; right: 56px;
+    display: flex; justify-content: space-between; align-items: center; z-index: 15;
+  }
+  .brand {
+    position: relative; display: inline-flex; align-items: center; gap: 14px;
+    background: var(--ec-ink); color: #FFFFFF;
+    font-family: var(--ec-font-display); font-weight: 900; font-size: 24px;
+    letter-spacing: 0.04em; padding: 10px 22px 10px 12px;
+    border-radius: 14px; box-shadow: 6px 6px 0 var(--ec-blue);
+  }
+  .brand::after {
+    content: ""; position: absolute; top: -6px; right: -6px;
+    width: 15px; height: 15px; border-radius: 50%;
+    background: var(--ec-red); border: 3px solid var(--ec-bg);
+  }
+  .brand img { width: 38px; height: 38px; border-radius: 8px; display: block; }
+  .sec-pill {
+    background: var(--ec-surface); color: var(--ec-ink);
+    border: 3px solid var(--ec-ink); border-radius: 14px;
+    box-shadow: 5px 5px 0 var(--ec-ink);
+    padding: 10px 20px; font-family: var(--ec-font-mono);
+    font-weight: 800; font-size: 20px; letter-spacing: 0.04em; text-transform: uppercase;
+  }
+
+  /* Main stage area */
+  #stage {
+    position: absolute; left: 56px; right: 56px; top: 128px; bottom: 152px;
+    display: grid; align-items: stretch; gap: 32px; z-index: 10;
+  }
+  .split-2 { grid-template-columns: 1.02fr 0.98fr; }
+  .single { grid-template-columns: 1fr; }
+
+  .card {
+    position: relative; background: var(--ec-surface);
+    border: 4px solid var(--ec-ink); border-radius: 22px;
+    box-shadow: 9px 9px 0 var(--ec-blue);
+    padding: 40px 44px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .card.ink-sh { box-shadow: 9px 9px 0 var(--ec-ink); }
+  .card.rec::after {
+    content: ""; position: absolute; top: -9px; right: -9px;
+    width: 22px; height: 22px; border-radius: 50%;
+    background: var(--ec-red); border: 4px solid var(--ec-bg);
+  }
+  .card.tint-blue { background: var(--ec-blue-soft); }
+  .card.tint-red { background: var(--ec-red-bg); border-color: var(--ec-red); box-shadow: 9px 9px 0 var(--ec-red); }
+  .card.tint-yellow { background: #FFF7D6; }
+  .card.tint-green { background: var(--ec-green-bg); border-color: var(--ec-green); box-shadow: 9px 9px 0 var(--ec-green); }
+
+  .kicker {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: var(--ec-font-mono); font-weight: 800; font-size: 20px;
+    color: var(--ec-red); text-transform: uppercase; letter-spacing: 0.06em;
+  }
+  .kicker i { width: 14px; height: 14px; border-radius: 4px; background: var(--ec-red); display: inline-block; }
+  .kicker.blue { color: var(--ec-blue); }
+  .kicker.blue i { background: var(--ec-blue); }
+
+  .big-title {
+    font-family: var(--ec-font-display); font-weight: 900;
+    font-size: 56px; line-height: 1.09; letter-spacing: -0.028em;
+    color: var(--ec-ink); margin: 18px 0;
+  }
+  .big-title.xl { font-size: 72px; line-height: 1.05; }
+  .hl {
+    display: inline; padding: 0 10px 3px; color: var(--ec-ink);
+    background-image: linear-gradient(to bottom, transparent 10%, var(--ec-yellow) 10%, var(--ec-yellow) 93%, transparent 93%);
+    background-repeat: no-repeat;
+    background-size: calc(var(--p-hl, 1) * 100%) 100%;
+    box-decoration-break: clone; -webkit-box-decoration-break: clone;
+    border-radius: 8px;
+  }
+  .body-txt { font-size: 28px; color: var(--ec-ink-soft); line-height: 1.38; }
+  .aside-note {
+    display: inline-block; width: fit-content;
+    background: var(--ec-yellow); color: var(--ec-ink);
+    border: 3.5px solid var(--ec-ink); border-radius: 14px;
+    box-shadow: 5px 5px 0 var(--ec-ink);
+    padding: 12px 20px; font-family: var(--ec-font-mono);
+    font-weight: 800; font-size: 21px;
+  }
+  .src-row {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-family: var(--ec-font-mono); font-size: 18px; color: var(--ec-ink-soft);
+    margin-top: 12px;
+  }
+  .src-pill {
+    background: var(--ec-blue); color: #FFFFFF; font-weight: 800;
+    padding: 5px 12px; border-radius: 8px; font-size: 16px;
+  }
+  .stat-hero {
+    font-family: var(--ec-font-display); font-weight: 900;
+    font-size: 118px; line-height: 0.95; letter-spacing: -0.04em;
+    color: var(--ec-blue);
+  }
+  .stat-hero.red { color: var(--ec-red); }
+  .stat-hero.ink { color: var(--ec-ink); }
+  .stat-sub {
+    font-family: var(--ec-font-mono); font-weight: 800;
+    font-size: 24px; color: var(--ec-ink-soft); margin-top: 14px;
+  }
+
+  /* Impact 3-up cards */
+  .impact-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; height: 100%; align-items: stretch; }
+  .imp-card {
+    background: var(--ec-surface); border: 4px solid var(--ec-ink); border-radius: 20px;
+    box-shadow: 7px 7px 0 var(--ec-ink); padding: 34px 30px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .imp-card.win { background: var(--ec-green-bg); border-color: var(--ec-green); box-shadow: 7px 7px 0 var(--ec-green); }
+  .imp-card.lose { background: var(--ec-red-bg); border-color: var(--ec-red); box-shadow: 7px 7px 0 var(--ec-red); }
+  .imp-card.mid { background: var(--ec-blue-soft); border-color: var(--ec-blue); box-shadow: 7px 7px 0 var(--ec-blue); }
+  .imp-tag { font-family: var(--ec-font-mono); font-weight: 800; font-size: 20px; letter-spacing: 0.05em; }
+  .imp-card.win .imp-tag { color: var(--ec-green); }
+  .imp-card.lose .imp-tag { color: var(--ec-red); }
+  .imp-card.mid .imp-tag { color: var(--ec-blue); }
+  .imp-h { font-family: var(--ec-font-display); font-weight: 900; font-size: 38px; line-height: 1.12; color: var(--ec-ink); }
+  .imp-p { font-size: 24px; color: var(--ec-ink-soft); line-height: 1.35; }
+
+  /* Karaoke caption bar */
+  .cap-wrap {
+    position: absolute; left: 86px; right: 86px; bottom: 34px;
+    display: flex; justify-content: center; z-index: 18;
+  }
+  .cap-box {
+    background: rgba(20, 25, 31, 0.96); color: #FFFFFF;
+    border: 3px solid rgba(255,255,255,0.16); border-radius: 16px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.28);
+    padding: 16px 30px; font-size: 31px; font-weight: 700;
+    line-height: 1.25; text-align: center; max-width: 1700px;
+  }
+  .cap-box .w { opacity: 0.62; }
+  .cap-box .w.done { opacity: 0.95; }
+  .cap-box .w.active {
+    opacity: 1; color: var(--ec-ink); background: var(--ec-yellow);
+    border-radius: 6px; padding: 0 6px;
+  }
+  .viz-wrap { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
+  .viz-wrap svg { width: 100%; height: 100%; }
+  .prop-svg { width: 100%; height: 100%; display: block; }
+
+  /* Polaroid board layout inside 1920x1080 stage */
+  .board-wrap {
+    position: relative; width: 100%; height: 100%;
+    border-radius: 18px;
+    background-color: #EBE8DF;
+    background-image: radial-gradient(rgba(20, 25, 31, 0.14) 1.5px, transparent 1.5px);
+    background-size: 28px 28px;
+    border: 3.5px solid var(--ec-ink);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.45);
+    overflow: hidden;
+  }
+  [data-mood="crisis"] .board-wrap {
+    background-color: #202730;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1.5px, transparent 1.5px);
+    border-color: #3A4451;
+  }
+  .pol-slot {
+    position: absolute;
+    transform-origin: center top;
+    z-index: 3;
+  }
+  .pol-slot .ec-polaroid { width: 100%; height: 100%; }
+  .pol-slot .ec-credit-tag { top: auto; bottom: 8px; right: 8px; font-size: 11px; padding: 3px 8px; }
+  .pol-badge {
+    position: absolute; top: 20px; left: -18px;
+    background: var(--ec-yellow); color: var(--ec-ink);
+    border: 3.5px solid var(--ec-ink); border-radius: 12px;
+    box-shadow: 5px 5px 0 var(--ec-ink);
+    padding: 8px 16px; font-family: var(--ec-font-display);
+    font-weight: 900; font-size: 30px; line-height: 1; z-index: 6;
+  }
+  .pol-badge.red { background: var(--ec-red); color: #FFFFFF; }
+  .pol-badge.blue { background: var(--ec-blue); color: #FFFFFF; }
+  .pol-badge small {
+    display: block; font-family: var(--ec-font-mono); font-size: 11px;
+    font-weight: 800; letter-spacing: 0.04em; margin-top: 3px; opacity: 0.94;
+  }
+  .ec-board-labels {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 5;
+  }
+  .tl-pol-layer {
+    position: relative; width: 100%; height: 228px; flex-shrink: 0;
+  }
+  .tl-pol-layer .ec-polaroid { padding: 7px 7px 9px 7px; border-radius: 12px; gap: 4px; }
+  .tl-pol-layer .ec-polaroid-title { font-size: 13px; }
+  .tl-pol-layer .ec-polaroid-sub { font-size: 11px; }
+  .tl-pol-layer .ec-polaroid-pin { width: 16px; height: 16px; top: -8px; border-width: 2.5px; }
+  .tl-pol-layer .ec-credit-tag { top: auto; bottom: 5px; right: 5px; font-size: 10px; padding: 2px 6px; }
+  .tl-str-svg {
+    position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; overflow: visible;
+  }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="nvidia-chips-ia-china-16x9" data-no-timeline data-width="1920" data-height="1080" data-fps="30" data-duration="445.51">
+  <audio id="ep-audio" src="assets/master.wav" data-start="0" data-duration="445.51" data-track-index="0"></audio>
+  <div class="edge-l"></div>
+  <div class="edge-r"></div>
+  <div class="progress-rail"><div class="progress-fill" id="pfill"></div></div>
+
+  <div class="topbar">
+    <div class="brand"><img src="assets/logo.png" alt="EC">EN CONTEXTO</div>
+    <div class="sec-pill" id="sec-pill">01 · NOTICIA</div>
+  </div>
+
+  <div id="stage" class="split-2"></div>
+  <div class="cap-wrap"><div class="cap-box" id="cap-box"></div></div>
+</div>
+
+<script src="assets/svg-kits.js"></script>
+<script>
+const DATA = {"title": "El secador de pelo y la ley de chips IA (S. 6088)", "duration": 445.51, "rows": [{"id": "L001", "scene": "s1_hook", "text": "Para burlar controles millonarios sobre chips de inteligencia artificial, alguien usó un secador de pelo.", "start": 0.0, "end": 6.054, "words": [{"w": "Para", "s": 0.0, "e": 0.272}, {"w": "burlar", "s": 0.272, "e": 0.68}, {"w": "controles", "s": 0.68, "e": 1.292}, {"w": "millonarios", "s": 1.292, "e": 2.041}, {"w": "sobre", "s": 2.041, "e": 2.381}, {"w": "chips", "s": 2.381, "e": 2.721}, {"w": "de", "s": 2.721, "e": 2.857}, {"w": "inteligencia", "s": 2.857, "e": 3.673}, {"w": "artificial,", "s": 3.673, "e": 4.353}, {"w": "alguien", "s": 4.353, "e": 4.829}, {"w": "usó", "s": 4.829, "e": 5.033}, {"w": "un", "s": 5.033, "e": 5.169}, {"w": "secador", "s": 5.169, "e": 5.646}, {"w": "de", "s": 5.646, "e": 5.782}, {"w": "pelo.", "s": 5.782, "e": 6.054}]}, {"id": "L002", "scene": "s1_hook", "text": "No es un chiste, está en documentos judiciales del Departamento de Justicia de Estados Unidos.", "start": 6.573, "end": 12.61, "words": [{"w": "No", "s": 6.573, "e": 6.728}, {"w": "es", "s": 6.728, "e": 6.883}, {"w": "un", "s": 6.883, "e": 7.038}, {"w": "chiste,", "s": 7.038, "e": 7.502}, {"w": "está", "s": 7.502, "e": 7.811}, {"w": "en", "s": 7.811, "e": 7.966}, {"w": "documentos", "s": 7.966, "e": 8.74}, {"w": "judiciales", "s": 8.74, "e": 9.514}, {"w": "del", "s": 9.514, "e": 9.746}, {"w": "Departamento", "s": 9.746, "e": 10.675}, {"w": "de", "s": 10.675, "e": 10.83}, {"w": "Justicia", "s": 10.83, "e": 11.449}, {"w": "de", "s": 11.449, "e": 11.604}, {"w": "Estados", "s": 11.604, "e": 12.145}, {"w": "Unidos.", "s": 12.145, "e": 12.61}]}, {"id": "L003", "scene": "s1_hook", "text": "Y el veintiuno de diciembre de dos mil veintiséis, el Congreso estadounidense respondió a lo grande.", "start": 13.109, "end": 19.523, "words": [{"w": "Y", "s": 13.109, "e": 13.186}, {"w": "el", "s": 13.186, "e": 13.341}, {"w": "veintiuno", "s": 13.341, "e": 14.037}, {"w": "de", "s": 14.037, "e": 14.191}, {"w": "diciembre", "s": 14.191, "e": 14.887}, {"w": "de", "s": 14.887, "e": 15.041}, {"w": "dos", "s": 15.041, "e": 15.273}, {"w": "mil", "s": 15.273, "e": 15.505}, {"w": "veintiséis,", "s": 15.505, "e": 16.278}, {"w": "el", "s": 16.278, "e": 16.432}, {"w": "Congreso", "s": 16.432, "e": 17.05}, {"w": "estadounidense", "s": 17.05, "e": 18.132}, {"w": "respondió", "s": 18.132, "e": 18.828}, {"w": "a", "s": 18.828, "e": 18.905}, {"w": "lo", "s": 18.905, "e": 19.059}, {"w": "grande.", "s": 19.059, "e": 19.523}]}, {"id": "L004", "scene": "s1_hook", "text": "Aprobó la ley de modernización de controles de exportación, con votación unánime en el Senado.", "start": 20.003, "end": 25.438, "words": [{"w": "Aprobó", "s": 20.003, "e": 20.421}, {"w": "la", "s": 20.421, "e": 20.56}, {"w": "ley", "s": 20.56, "e": 20.769}, {"w": "de", "s": 20.769, "e": 20.908}, {"w": "modernización", "s": 20.908, "e": 21.814}, {"w": "de", "s": 21.814, "e": 21.954}, {"w": "controles", "s": 21.954, "e": 22.581}, {"w": "de", "s": 22.581, "e": 22.72}, {"w": "exportación,", "s": 22.72, "e": 23.487}, {"w": "con", "s": 23.487, "e": 23.696}, {"w": "votación", "s": 23.696, "e": 24.253}, {"w": "unánime", "s": 24.253, "e": 24.741}, {"w": "en", "s": 24.741, "e": 24.88}, {"w": "el", "s": 24.88, "e": 25.019}, {"w": "Senado.", "s": 25.019, "e": 25.438}]}, {"id": "L005", "scene": "s1_hook", "text": "Y trescientos treinta y uno a cero en la Cámara de Representantes, algo rarísimo en Washington.", "start": 25.917, "end": 31.988, "words": [{"w": "Y", "s": 25.917, "e": 25.995}, {"w": "trescientos", "s": 25.995, "e": 26.851}, {"w": "treinta", "s": 26.851, "e": 27.396}, {"w": "y", "s": 27.396, "e": 27.474}, {"w": "uno", "s": 27.474, "e": 27.707}, {"w": "a", "s": 27.707, "e": 27.785}, {"w": "cero", "s": 27.785, "e": 28.096}, {"w": "en", "s": 28.096, "e": 28.252}, {"w": "la", "s": 28.252, "e": 28.408}, {"w": "Cámara", "s": 28.408, "e": 28.875}, {"w": "de", "s": 28.875, "e": 29.03}, {"w": "Representantes,", "s": 29.03, "e": 30.12}, {"w": "algo", "s": 30.12, "e": 30.431}, {"w": "rarísimo", "s": 30.431, "e": 31.054}, {"w": "en", "s": 31.054, "e": 31.21}, {"w": "Washington.", "s": 31.21, "e": 31.988}]}, {"id": "L006", "scene": "s1_hook", "text": "Hoy ponemos esto en contexto: qué pasó, cómo funciona la nueva ley y a quién le afecta.", "start": 32.568, "end": 38.204, "words": [{"w": "Hoy", "s": 32.568, "e": 32.816}, {"w": "ponemos", "s": 32.816, "e": 33.396}, {"w": "esto", "s": 33.396, "e": 33.728}, {"w": "en", "s": 33.728, "e": 33.894}, {"w": "contexto:", "s": 33.894, "e": 34.557}, {"w": "qué", "s": 34.557, "e": 34.805}, {"w": "pasó,", "s": 34.805, "e": 35.137}, {"w": "cómo", "s": 35.137, "e": 35.469}, {"w": "funciona", "s": 35.469, "e": 36.132}, {"w": "la", "s": 36.132, "e": 36.297}, {"w": "nueva", "s": 36.297, "e": 36.712}, {"w": "ley", "s": 36.712, "e": 36.96}, {"w": "y", "s": 36.96, "e": 37.043}, {"w": "a", "s": 37.043, "e": 37.126}, {"w": "quién", "s": 37.126, "e": 37.541}, {"w": "le", "s": 37.541, "e": 37.706}, {"w": "afecta.", "s": 37.706, "e": 38.204}]}, {"id": "L007", "scene": "s2_contexto", "text": "Primero lo que casi nunca cabe en el titular: por qué esta pelea explotó en diciembre.", "start": 39.023, "end": 44.293, "words": [{"w": "Primero", "s": 39.023, "e": 39.558}, {"w": "lo", "s": 39.558, "e": 39.71}, {"w": "que", "s": 39.71, "e": 39.939}, {"w": "casi", "s": 39.939, "e": 40.245}, {"w": "nunca", "s": 40.245, "e": 40.627}, {"w": "cabe", "s": 40.627, "e": 40.932}, {"w": "en", "s": 40.932, "e": 41.085}, {"w": "el", "s": 41.085, "e": 41.238}, {"w": "titular:", "s": 41.238, "e": 41.772}, {"w": "por", "s": 41.772, "e": 42.002}, {"w": "qué", "s": 42.002, "e": 42.231}, {"w": "esta", "s": 42.231, "e": 42.536}, {"w": "pelea", "s": 42.536, "e": 42.918}, {"w": "explotó", "s": 42.918, "e": 43.453}, {"w": "en", "s": 43.453, "e": 43.606}, {"w": "diciembre.", "s": 43.606, "e": 44.293}]}, {"id": "L008", "scene": "s2_contexto", "text": "El tres de diciembre, el director ejecutivo de Nvidia, Jensen Huang, compareció ante el Senado.", "start": 44.773, "end": 50.624, "words": [{"w": "El", "s": 44.773, "e": 44.925}, {"w": "tres", "s": 44.925, "e": 45.229}, {"w": "de", "s": 45.229, "e": 45.381}, {"w": "diciembre,", "s": 45.381, "e": 46.064}, {"w": "el", "s": 46.064, "e": 46.216}, {"w": "director", "s": 46.216, "e": 46.824}, {"w": "ejecutivo", "s": 46.824, "e": 47.508}, {"w": "de", "s": 47.508, "e": 47.66}, {"w": "Nvidia,", "s": 47.66, "e": 48.116}, {"w": "Jensen", "s": 48.116, "e": 48.572}, {"w": "Huang,", "s": 48.572, "e": 48.952}, {"w": "compareció", "s": 48.952, "e": 49.712}, {"w": "ante", "s": 49.712, "e": 50.016}, {"w": "el", "s": 50.016, "e": 50.168}, {"w": "Senado.", "s": 50.168, "e": 50.624}]}, {"id": "L009", "scene": "s2_contexto", "text": "La pregunta de fondo era incómoda: cómo terminan en China chips avanzados que estaban restringidos.", "start": 51.104, "end": 57.473, "words": [{"w": "La", "s": 51.104, "e": 51.257}, {"w": "pregunta", "s": 51.257, "e": 51.871}, {"w": "de", "s": 51.871, "e": 52.025}, {"w": "fondo", "s": 52.025, "e": 52.408}, {"w": "era", "s": 52.408, "e": 52.639}, {"w": "incómoda:", "s": 52.639, "e": 53.253}, {"w": "cómo", "s": 53.253, "e": 53.56}, {"w": "terminan", "s": 53.56, "e": 54.173}, {"w": "en", "s": 54.173, "e": 54.327}, {"w": "China", "s": 54.327, "e": 54.711}, {"w": "chips", "s": 54.711, "e": 55.094}, {"w": "avanzados", "s": 55.094, "e": 55.785}, {"w": "que", "s": 55.785, "e": 56.015}, {"w": "estaban", "s": 56.015, "e": 56.552}, {"w": "restringidos.", "s": 56.552, "e": 57.473}]}, {"id": "L010", "scene": "s2_contexto", "text": "Ahí entró un intermediario llamado Ting-Wei Sun, conocido como Willy Sun, que cooperó con fiscales.", "start": 57.993, "end": 64.096, "words": [{"w": "Ahí", "s": 57.993, "e": 58.216}, {"w": "entró", "s": 58.216, "e": 58.588}, {"w": "un", "s": 58.588, "e": 58.737}, {"w": "intermediario", "s": 58.737, "e": 59.705}, {"w": "llamado", "s": 59.705, "e": 60.226}, {"w": "Ting-Wei", "s": 60.226, "e": 60.821}, {"w": "Sun,", "s": 60.821, "e": 61.045}, {"w": "conocido", "s": 61.045, "e": 61.64}, {"w": "como", "s": 61.64, "e": 61.938}, {"w": "Willy", "s": 61.938, "e": 62.31}, {"w": "Sun,", "s": 62.31, "e": 62.533}, {"w": "que", "s": 62.533, "e": 62.757}, {"w": "cooperó", "s": 62.757, "e": 63.278}, {"w": "con", "s": 63.278, "e": 63.501}, {"w": "fiscales.", "s": 63.501, "e": 64.096}]}, {"id": "L011", "scene": "s2_contexto", "text": "Según los documentos judiciales, él y un socio calentaron etiquetas de número de serie con un secador.", "start": 64.576, "end": 71.162, "words": [{"w": "Según", "s": 64.576, "e": 64.968}, {"w": "los", "s": 64.968, "e": 65.203}, {"w": "documentos", "s": 65.203, "e": 65.987}, {"w": "judiciales,", "s": 65.987, "e": 66.771}, {"w": "él", "s": 66.771, "e": 66.928}, {"w": "y", "s": 66.928, "e": 67.006}, {"w": "un", "s": 67.006, "e": 67.163}, {"w": "socio", "s": 67.163, "e": 67.555}, {"w": "calentaron", "s": 67.555, "e": 68.339}, {"w": "etiquetas", "s": 68.339, "e": 69.045}, {"w": "de", "s": 69.045, "e": 69.202}, {"w": "número", "s": 69.202, "e": 69.672}, {"w": "de", "s": 69.672, "e": 69.829}, {"w": "serie", "s": 69.829, "e": 70.221}, {"w": "con", "s": 70.221, "e": 70.456}, {"w": "un", "s": 70.456, "e": 70.613}, {"w": "secador.", "s": 70.613, "e": 71.162}]}, {"id": "L012", "scene": "s2_contexto", "text": "Las despegaron de servidores reales y las pegaron en cajas falsas llenas de equipo sin funcionar.", "start": 71.661, "end": 77.838, "words": [{"w": "Las", "s": 71.661, "e": 71.89}, {"w": "despegaron", "s": 71.89, "e": 72.653}, {"w": "de", "s": 72.653, "e": 72.805}, {"w": "servidores", "s": 72.805, "e": 73.568}, {"w": "reales", "s": 73.568, "e": 74.025}, {"w": "y", "s": 74.025, "e": 74.102}, {"w": "las", "s": 74.102, "e": 74.33}, {"w": "pegaron", "s": 74.33, "e": 74.864}, {"w": "en", "s": 74.864, "e": 75.017}, {"w": "cajas", "s": 75.017, "e": 75.398}, {"w": "falsas", "s": 75.398, "e": 75.856}, {"w": "llenas", "s": 75.856, "e": 76.313}, {"w": "de", "s": 76.313, "e": 76.466}, {"w": "equipo", "s": 76.466, "e": 76.923}, {"w": "sin", "s": 76.923, "e": 77.152}, {"w": "funcionar.", "s": 77.152, "e": 77.838}]}, {"id": "L013", "scene": "s2_contexto", "text": "Todo eso para pasar la inspección de Comercio en almacenes en países terceros, como Tailandia.", "start": 78.358, "end": 84.737, "words": [{"w": "Todo", "s": 78.358, "e": 78.685}, {"w": "eso", "s": 78.685, "e": 78.93}, {"w": "para", "s": 78.93, "e": 79.257}, {"w": "pasar", "s": 79.257, "e": 79.666}, {"w": "la", "s": 79.666, "e": 79.83}, {"w": "inspección", "s": 79.83, "e": 80.648}, {"w": "de", "s": 80.648, "e": 80.811}, {"w": "Comercio", "s": 80.811, "e": 81.466}, {"w": "en", "s": 81.466, "e": 81.629}, {"w": "almacenes", "s": 81.629, "e": 82.365}, {"w": "en", "s": 82.365, "e": 82.529}, {"w": "países", "s": 82.529, "e": 83.02}, {"w": "terceros,", "s": 83.02, "e": 83.674}, {"w": "como", "s": 83.674, "e": 84.001}, {"w": "Tailandia.", "s": 84.001, "e": 84.737}]}, {"id": "L014", "scene": "s2_contexto", "text": "Mientras tanto, los servidores verdaderos con chips de Nvidia seguían camino hacia compradores en China.", "start": 85.217, "end": 91.386, "words": [{"w": "Mientras", "s": 85.217, "e": 85.778}, {"w": "tanto,", "s": 85.778, "e": 86.128}, {"w": "los", "s": 86.128, "e": 86.339}, {"w": "servidores", "s": 86.339, "e": 87.04}, {"w": "verdaderos", "s": 87.04, "e": 87.741}, {"w": "con", "s": 87.741, "e": 87.951}, {"w": "chips", "s": 87.951, "e": 88.301}, {"w": "de", "s": 88.301, "e": 88.442}, {"w": "Nvidia", "s": 88.442, "e": 88.862}, {"w": "seguían", "s": 88.862, "e": 89.353}, {"w": "camino", "s": 89.353, "e": 89.774}, {"w": "hacia", "s": 89.774, "e": 90.124}, {"w": "compradores", "s": 90.124, "e": 90.895}, {"w": "en", "s": 90.895, "e": 91.036}, {"w": "China.", "s": 91.036, "e": 91.386}]}, {"id": "L015", "scene": "s2_contexto", "text": "Sun incluso usó alias y fingió representar al bufete de abogados de la propia empresa.", "start": 91.906, "end": 97.803, "words": [{"w": "Sun", "s": 91.906, "e": 92.155}, {"w": "incluso", "s": 92.155, "e": 92.736}, {"w": "usó", "s": 92.736, "e": 92.985}, {"w": "alias", "s": 92.985, "e": 93.401}, {"w": "y", "s": 93.401, "e": 93.484}, {"w": "fingió", "s": 93.484, "e": 93.982}, {"w": "representar", "s": 93.982, "e": 94.896}, {"w": "al", "s": 94.896, "e": 95.062}, {"w": "bufete", "s": 95.062, "e": 95.56}, {"w": "de", "s": 95.56, "e": 95.726}, {"w": "abogados", "s": 95.726, "e": 96.391}, {"w": "de", "s": 96.391, "e": 96.557}, {"w": "la", "s": 96.557, "e": 96.723}, {"w": "propia", "s": 96.723, "e": 97.221}, {"w": "empresa.", "s": 97.221, "e": 97.803}]}, {"id": "L016", "scene": "s2_contexto", "text": "Sí, alta tecnología de punta, asegurada con una visita teatral y aire caliente de baño.", "start": 98.362, "end": 104.357, "words": [{"w": "Sí,", "s": 98.362, "e": 98.533}, {"w": "alta", "s": 98.533, "e": 98.876}, {"w": "tecnología", "s": 98.876, "e": 99.732}, {"w": "de", "s": 99.732, "e": 99.904}, {"w": "punta,", "s": 99.904, "e": 100.332}, {"w": "asegurada", "s": 100.332, "e": 101.103}, {"w": "con", "s": 101.103, "e": 101.36}, {"w": "una", "s": 101.36, "e": 101.617}, {"w": "visita", "s": 101.617, "e": 102.13}, {"w": "teatral", "s": 102.13, "e": 102.73}, {"w": "y", "s": 102.73, "e": 102.816}, {"w": "aire", "s": 102.816, "e": 103.158}, {"w": "caliente", "s": 103.158, "e": 103.843}, {"w": "de", "s": 103.843, "e": 104.015}, {"w": "baño.", "s": 104.015, "e": 104.357}]}, {"id": "L017", "scene": "s2_contexto", "text": "Y no era un solo almacén aislado: en Singapur también saltó el caso de Megaspeed.", "start": 105.037, "end": 109.872, "words": [{"w": "Y", "s": 105.037, "e": 105.111}, {"w": "no", "s": 105.111, "e": 105.26}, {"w": "era", "s": 105.26, "e": 105.483}, {"w": "un", "s": 105.483, "e": 105.632}, {"w": "solo", "s": 105.632, "e": 105.929}, {"w": "almacén", "s": 105.929, "e": 106.45}, {"w": "aislado:", "s": 106.45, "e": 106.971}, {"w": "en", "s": 106.971, "e": 107.12}, {"w": "Singapur", "s": 107.12, "e": 107.715}, {"w": "también", "s": 107.715, "e": 108.235}, {"w": "saltó", "s": 108.235, "e": 108.607}, {"w": "el", "s": 108.607, "e": 108.756}, {"w": "caso", "s": 108.756, "e": 109.054}, {"w": "de", "s": 109.054, "e": 109.202}, {"w": "Megaspeed.", "s": 109.202, "e": 109.872}]}, {"id": "L018", "scene": "s2_contexto", "text": "Megaspeed se volvió uno de los mayores compradores asiáticos de semiconductores estadounidenses de última generación.", "start": 110.352, "end": 118.477, "words": [{"w": "Megaspeed", "s": 110.352, "e": 111.068}, {"w": "se", "s": 111.068, "e": 111.228}, {"w": "volvió", "s": 111.228, "e": 111.706}, {"w": "uno", "s": 111.706, "e": 111.945}, {"w": "de", "s": 111.945, "e": 112.104}, {"w": "los", "s": 112.104, "e": 112.343}, {"w": "mayores", "s": 112.343, "e": 112.901}, {"w": "compradores", "s": 112.901, "e": 113.777}, {"w": "asiáticos", "s": 113.777, "e": 114.494}, {"w": "de", "s": 114.494, "e": 114.653}, {"w": "semiconductores", "s": 114.653, "e": 115.848}, {"w": "estadounidenses", "s": 115.848, "e": 117.043}, {"w": "de", "s": 117.043, "e": 117.202}, {"w": "última", "s": 117.202, "e": 117.68}, {"w": "generación.", "s": 117.68, "e": 118.477}]}, {"id": "L019", "scene": "s2_contexto", "text": "Estados Unidos puso presión fuerte sobre Singapur por el posible desvío hacia territorio chino.", "start": 118.956, "end": 125.777, "words": [{"w": "Estados", "s": 118.956, "e": 119.546}, {"w": "Unidos", "s": 119.546, "e": 120.051}, {"w": "puso", "s": 120.051, "e": 120.388}, {"w": "presión", "s": 120.388, "e": 120.977}, {"w": "fuerte", "s": 120.977, "e": 121.482}, {"w": "sobre", "s": 121.482, "e": 121.903}, {"w": "Singapur", "s": 121.903, "e": 122.577}, {"w": "por", "s": 122.577, "e": 122.83}, {"w": "el", "s": 122.83, "e": 122.998}, {"w": "posible", "s": 122.998, "e": 123.587}, {"w": "desvío", "s": 123.587, "e": 124.093}, {"w": "hacia", "s": 124.093, "e": 124.514}, {"w": "territorio", "s": 124.514, "e": 125.356}, {"w": "chino.", "s": 125.356, "e": 125.777}]}, {"id": "L020", "scene": "s2_contexto", "text": "El ministro del Interior singapurense, Shanmugam, salió en televisión a prometer investigaciones y leyes más duras.", "start": 126.256, "end": 133.326, "words": [{"w": "El", "s": 126.256, "e": 126.402}, {"w": "ministro", "s": 126.402, "e": 126.985}, {"w": "del", "s": 126.985, "e": 127.204}, {"w": "Interior", "s": 127.204, "e": 127.787}, {"w": "singapurense,", "s": 127.787, "e": 128.661}, {"w": "Shanmugam,", "s": 128.661, "e": 129.317}, {"w": "salió", "s": 129.317, "e": 129.682}, {"w": "en", "s": 129.682, "e": 129.827}, {"w": "televisión", "s": 129.827, "e": 130.556}, {"w": "a", "s": 130.556, "e": 130.629}, {"w": "prometer", "s": 130.629, "e": 131.212}, {"w": "investigaciones", "s": 131.212, "e": 132.305}, {"w": "y", "s": 132.305, "e": 132.378}, {"w": "leyes", "s": 132.378, "e": 132.743}, {"w": "más", "s": 132.743, "e": 132.961}, {"w": "duras.", "s": 132.961, "e": 133.326}]}, {"id": "L021", "scene": "s2_contexto", "text": "Y las autoridades de ese país presentaron cargos penales contra Megaspeed por manejar fondos ilícitos.", "start": 133.805, "end": 140.457, "words": [{"w": "Y", "s": 133.805, "e": 133.882}, {"w": "las", "s": 133.882, "e": 134.111}, {"w": "autoridades", "s": 134.111, "e": 134.952}, {"w": "de", "s": 134.952, "e": 135.105}, {"w": "ese", "s": 135.105, "e": 135.334}, {"w": "país", "s": 135.334, "e": 135.64}, {"w": "presentaron", "s": 135.64, "e": 136.481}, {"w": "cargos", "s": 136.481, "e": 136.94}, {"w": "penales", "s": 136.94, "e": 137.475}, {"w": "contra", "s": 137.475, "e": 137.934}, {"w": "Megaspeed", "s": 137.934, "e": 138.622}, {"w": "por", "s": 138.622, "e": 138.851}, {"w": "manejar", "s": 138.851, "e": 139.387}, {"w": "fondos", "s": 139.387, "e": 139.845}, {"w": "ilícitos.", "s": 139.845, "e": 140.457}]}, {"id": "L022", "scene": "s2_contexto", "text": "Quédate con esto, porque ahora viene lo importante: qué cambia cuando el Congreso escribe el candado.", "start": 141.016, "end": 147.372, "words": [{"w": "Quédate", "s": 141.016, "e": 141.552}, {"w": "con", "s": 141.552, "e": 141.782}, {"w": "esto,", "s": 141.782, "e": 142.088}, {"w": "porque", "s": 142.088, "e": 142.548}, {"w": "ahora", "s": 142.548, "e": 142.931}, {"w": "viene", "s": 142.931, "e": 143.313}, {"w": "lo", "s": 143.313, "e": 143.467}, {"w": "importante:", "s": 143.467, "e": 144.232}, {"w": "qué", "s": 144.232, "e": 144.462}, {"w": "cambia", "s": 144.462, "e": 144.921}, {"w": "cuando", "s": 144.921, "e": 145.381}, {"w": "el", "s": 145.381, "e": 145.534}, {"w": "Congreso", "s": 145.534, "e": 146.147}, {"w": "escribe", "s": 146.147, "e": 146.683}, {"w": "el", "s": 146.683, "e": 146.836}, {"w": "candado.", "s": 146.836, "e": 147.372}]}, {"id": "L023", "scene": "s3_mecanismo", "text": "Antes, muchas restricciones dependían de órdenes ejecutivas, que un presidente podía ajustar cuando quisiera.", "start": 148.191, "end": 154.964, "words": [{"w": "Antes,", "s": 148.191, "e": 148.555}, {"w": "muchas", "s": 148.555, "e": 148.992}, {"w": "restricciones", "s": 148.992, "e": 149.939}, {"w": "dependían", "s": 149.939, "e": 150.594}, {"w": "de", "s": 150.594, "e": 150.74}, {"w": "órdenes", "s": 150.74, "e": 151.25}, {"w": "ejecutivas,", "s": 151.25, "e": 151.978}, {"w": "que", "s": 151.978, "e": 152.196}, {"w": "un", "s": 152.196, "e": 152.342}, {"w": "presidente", "s": 152.342, "e": 153.07}, {"w": "podía", "s": 153.07, "e": 153.435}, {"w": "ajustar", "s": 153.435, "e": 153.944}, {"w": "cuando", "s": 153.944, "e": 154.381}, {"w": "quisiera.", "s": 154.381, "e": 154.964}]}, {"id": "L024", "scene": "s3_mecanismo", "text": "La ley de dos mil veintiséis junta cinco iniciativas previas en un solo candado federal.", "start": 155.444, "end": 161.148, "words": [{"w": "La", "s": 155.444, "e": 155.6}, {"w": "ley", "s": 155.6, "e": 155.834}, {"w": "de", "s": 155.834, "e": 155.99}, {"w": "dos", "s": 155.99, "e": 156.225}, {"w": "mil", "s": 156.225, "e": 156.459}, {"w": "veintiséis", "s": 156.459, "e": 157.241}, {"w": "junta", "s": 157.241, "e": 157.631}, {"w": "cinco", "s": 157.631, "e": 158.022}, {"w": "iniciativas", "s": 158.022, "e": 158.882}, {"w": "previas", "s": 158.882, "e": 159.429}, {"w": "en", "s": 159.429, "e": 159.585}, {"w": "un", "s": 159.585, "e": 159.741}, {"w": "solo", "s": 159.741, "e": 160.054}, {"w": "candado", "s": 160.054, "e": 160.601}, {"w": "federal.", "s": 160.601, "e": 161.148}]}, {"id": "L025", "scene": "s3_mecanismo", "text": "Primera pieza: los chips tope, como la línea Blackwell de Nvidia, quedan bajo presunción de denegación.", "start": 161.667, "end": 168.672, "words": [{"w": "Primera", "s": 161.667, "e": 162.251}, {"w": "pieza:", "s": 162.251, "e": 162.668}, {"w": "los", "s": 162.668, "e": 162.918}, {"w": "chips", "s": 162.918, "e": 163.335}, {"w": "tope,", "s": 163.335, "e": 163.668}, {"w": "como", "s": 163.668, "e": 164.002}, {"w": "la", "s": 164.002, "e": 164.169}, {"w": "línea", "s": 164.169, "e": 164.586}, {"w": "Blackwell", "s": 164.586, "e": 165.336}, {"w": "de", "s": 165.336, "e": 165.503}, {"w": "Nvidia,", "s": 165.503, "e": 166.003}, {"w": "quedan", "s": 166.003, "e": 166.504}, {"w": "bajo", "s": 166.504, "e": 166.837}, {"w": "presunción", "s": 166.837, "e": 167.671}, {"w": "de", "s": 167.671, "e": 167.838}, {"w": "denegación.", "s": 167.838, "e": 168.672}]}, {"id": "L026", "scene": "s3_mecanismo", "text": "Traducido al idioma de la calle: si pides venderlos a China, la respuesta base es no.", "start": 169.151, "end": 174.486, "words": [{"w": "Traducido", "s": 169.151, "e": 169.868}, {"w": "al", "s": 169.868, "e": 170.027}, {"w": "idioma", "s": 170.027, "e": 170.505}, {"w": "de", "s": 170.505, "e": 170.664}, {"w": "la", "s": 170.664, "e": 170.823}, {"w": "calle:", "s": 170.823, "e": 171.221}, {"w": "si", "s": 171.221, "e": 171.381}, {"w": "pides", "s": 171.381, "e": 171.779}, {"w": "venderlos", "s": 171.779, "e": 172.495}, {"w": "a", "s": 172.495, "e": 172.575}, {"w": "China,", "s": 172.575, "e": 172.973}, {"w": "la", "s": 172.973, "e": 173.132}, {"w": "respuesta", "s": 173.132, "e": 173.849}, {"w": "base", "s": 173.849, "e": 174.167}, {"w": "es", "s": 174.167, "e": 174.327}, {"w": "no.", "s": 174.327, "e": 174.486}]}, {"id": "L027", "scene": "s3_mecanismo", "text": "Para modelos como el H doscientos, hay revisión caso por caso y aviso previo al Congreso.", "start": 175.005, "end": 180.68, "words": [{"w": "Para", "s": 175.005, "e": 175.321}, {"w": "modelos", "s": 175.321, "e": 175.872}, {"w": "como", "s": 175.872, "e": 176.188}, {"w": "el", "s": 176.188, "e": 176.345}, {"w": "H", "s": 176.345, "e": 176.424}, {"w": "doscientos,", "s": 176.424, "e": 177.212}, {"w": "hay", "s": 177.212, "e": 177.449}, {"w": "revisión", "s": 177.449, "e": 178.079}, {"w": "caso", "s": 178.079, "e": 178.394}, {"w": "por", "s": 178.394, "e": 178.631}, {"w": "caso", "s": 178.631, "e": 178.946}, {"w": "y", "s": 178.946, "e": 179.025}, {"w": "aviso", "s": 179.025, "e": 179.419}, {"w": "previo", "s": 179.419, "e": 179.892}, {"w": "al", "s": 179.892, "e": 180.05}, {"w": "Congreso.", "s": 180.05, "e": 180.68}]}, {"id": "L028", "scene": "s3_mecanismo", "text": "Quince días de margen para que los legisladores vean exactamente qué permiso se quiere aprobar.", "start": 181.16, "end": 186.773, "words": [{"w": "Quince", "s": 181.16, "e": 181.581}, {"w": "días", "s": 181.581, "e": 181.861}, {"w": "de", "s": 181.861, "e": 182.002}, {"w": "margen", "s": 182.002, "e": 182.423}, {"w": "para", "s": 182.423, "e": 182.703}, {"w": "que", "s": 182.703, "e": 182.914}, {"w": "los", "s": 182.914, "e": 183.124}, {"w": "legisladores", "s": 183.124, "e": 183.966}, {"w": "vean", "s": 183.966, "e": 184.247}, {"w": "exactamente", "s": 184.247, "e": 185.019}, {"w": "qué", "s": 185.019, "e": 185.229}, {"w": "permiso", "s": 185.229, "e": 185.721}, {"w": "se", "s": 185.721, "e": 185.861}, {"w": "quiere", "s": 185.861, "e": 186.282}, {"w": "aprobar.", "s": 186.282, "e": 186.773}]}, {"id": "L029", "scene": "s3_mecanismo", "text": "Segunda pieza, y aquí viene el detalle técnico: la sección de seguridad de chips.", "start": 187.313, "end": 192.452, "words": [{"w": "Segunda", "s": 187.313, "e": 187.866}, {"w": "pieza,", "s": 187.866, "e": 188.261}, {"w": "y", "s": 188.261, "e": 188.34}, {"w": "aquí", "s": 188.34, "e": 188.657}, {"w": "viene", "s": 188.657, "e": 189.052}, {"w": "el", "s": 189.052, "e": 189.21}, {"w": "detalle", "s": 189.21, "e": 189.764}, {"w": "técnico:", "s": 189.764, "e": 190.317}, {"w": "la", "s": 190.317, "e": 190.475}, {"w": "sección", "s": 190.475, "e": 191.029}, {"w": "de", "s": 191.029, "e": 191.187}, {"w": "seguridad", "s": 191.187, "e": 191.898}, {"w": "de", "s": 191.898, "e": 192.056}, {"w": "chips.", "s": 192.056, "e": 192.452}]}, {"id": "L030", "scene": "s3_mecanismo", "text": "Los chips de centro de datos exportados tendrán un año para aplicar verificación aprobada de ubicación.", "start": 192.931, "end": 199.515, "words": [{"w": "Los", "s": 192.931, "e": 193.158}, {"w": "chips", "s": 193.158, "e": 193.537}, {"w": "de", "s": 193.537, "e": 193.688}, {"w": "centro", "s": 193.688, "e": 194.142}, {"w": "de", "s": 194.142, "e": 194.293}, {"w": "datos", "s": 194.293, "e": 194.672}, {"w": "exportados", "s": 194.672, "e": 195.429}, {"w": "tendrán", "s": 195.429, "e": 195.958}, {"w": "un", "s": 195.958, "e": 196.11}, {"w": "año", "s": 196.11, "e": 196.337}, {"w": "para", "s": 196.337, "e": 196.64}, {"w": "aplicar", "s": 196.64, "e": 197.169}, {"w": "verificación", "s": 197.169, "e": 198.078}, {"w": "aprobada", "s": 198.078, "e": 198.683}, {"w": "de", "s": 198.683, "e": 198.834}, {"w": "ubicación.", "s": 198.834, "e": 199.515}]}, {"id": "L031", "scene": "s3_mecanismo", "text": "Vale una auditoría presencial, certificación de una entidad controlada por Estados Unidos, o señales de ubicación.", "start": 199.995, "end": 207.328, "words": [{"w": "Vale", "s": 199.995, "e": 200.301}, {"w": "una", "s": 200.301, "e": 200.53}, {"w": "auditoría", "s": 200.53, "e": 201.217}, {"w": "presencial,", "s": 201.217, "e": 201.981}, {"w": "certificación", "s": 201.981, "e": 202.974}, {"w": "de", "s": 202.974, "e": 203.127}, {"w": "una", "s": 203.127, "e": 203.356}, {"w": "entidad", "s": 203.356, "e": 203.891}, {"w": "controlada", "s": 203.891, "e": 204.655}, {"w": "por", "s": 204.655, "e": 204.884}, {"w": "Estados", "s": 204.884, "e": 205.418}, {"w": "Unidos,", "s": 205.418, "e": 205.877}, {"w": "o", "s": 205.877, "e": 205.953}, {"w": "señales", "s": 205.953, "e": 206.488}, {"w": "de", "s": 206.488, "e": 206.641}, {"w": "ubicación.", "s": 206.641, "e": 207.328}]}, {"id": "L032", "scene": "s3_mecanismo", "text": "Pero ojo con el mito: la ley prohíbe exigir botones de apagado remoto dentro del hardware.", "start": 207.828, "end": 213.413, "words": [{"w": "Pero", "s": 207.828, "e": 208.134}, {"w": "ojo", "s": 208.134, "e": 208.363}, {"w": "con", "s": 208.363, "e": 208.593}, {"w": "el", "s": 208.593, "e": 208.746}, {"w": "mito:", "s": 208.746, "e": 209.052}, {"w": "la", "s": 209.052, "e": 209.205}, {"w": "ley", "s": 209.205, "e": 209.434}, {"w": "prohíbe", "s": 209.434, "e": 209.97}, {"w": "exigir", "s": 209.97, "e": 210.429}, {"w": "botones", "s": 210.429, "e": 210.965}, {"w": "de", "s": 210.965, "e": 211.118}, {"w": "apagado", "s": 211.118, "e": 211.653}, {"w": "remoto", "s": 211.653, "e": 212.112}, {"w": "dentro", "s": 212.112, "e": 212.571}, {"w": "del", "s": 212.571, "e": 212.801}, {"w": "hardware.", "s": 212.801, "e": 213.413}]}, {"id": "L033", "scene": "s3_mecanismo", "text": "Es decir, quieren saber dónde está el chip, no freírlo a distancia si se mueve.", "start": 213.952, "end": 219.079, "words": [{"w": "Es", "s": 213.952, "e": 214.118}, {"w": "decir,", "s": 214.118, "e": 214.531}, {"w": "quieren", "s": 214.531, "e": 215.11}, {"w": "saber", "s": 215.11, "e": 215.524}, {"w": "dónde", "s": 215.524, "e": 215.937}, {"w": "está", "s": 215.937, "e": 216.268}, {"w": "el", "s": 216.268, "e": 216.433}, {"w": "chip,", "s": 216.433, "e": 216.764}, {"w": "no", "s": 216.764, "e": 216.929}, {"w": "freírlo", "s": 216.929, "e": 217.508}, {"w": "a", "s": 217.508, "e": 217.591}, {"w": "distancia", "s": 217.591, "e": 218.335}, {"w": "si", "s": 218.335, "e": 218.5}, {"w": "se", "s": 218.5, "e": 218.666}, {"w": "mueve.", "s": 218.666, "e": 219.079}]}, {"id": "L034", "scene": "s3_mecanismo", "text": "Tercera pieza: cerrar el truco más obvio, alquilar los chips por internet desde otro país.", "start": 219.659, "end": 225.777, "words": [{"w": "Tercera", "s": 219.659, "e": 220.245}, {"w": "pieza:", "s": 220.245, "e": 220.664}, {"w": "cerrar", "s": 220.664, "e": 221.167}, {"w": "el", "s": 221.167, "e": 221.335}, {"w": "truco", "s": 221.335, "e": 221.754}, {"w": "más", "s": 221.754, "e": 222.005}, {"w": "obvio,", "s": 222.005, "e": 222.424}, {"w": "alquilar", "s": 222.424, "e": 223.095}, {"w": "los", "s": 223.095, "e": 223.346}, {"w": "chips", "s": 223.346, "e": 223.765}, {"w": "por", "s": 223.765, "e": 224.017}, {"w": "internet", "s": 224.017, "e": 224.687}, {"w": "desde", "s": 224.687, "e": 225.106}, {"w": "otro", "s": 225.106, "e": 225.441}, {"w": "país.", "s": 225.441, "e": 225.777}]}, {"id": "L035", "scene": "s3_mecanismo", "text": "Si un centro de datos ofrece acceso remoto a entidades restringidas, entra una regla clara.", "start": 226.256, "end": 231.928, "words": [{"w": "Si", "s": 226.256, "e": 226.407}, {"w": "un", "s": 226.407, "e": 226.559}, {"w": "centro", "s": 226.559, "e": 227.012}, {"w": "de", "s": 227.012, "e": 227.164}, {"w": "datos", "s": 227.164, "e": 227.542}, {"w": "ofrece", "s": 227.542, "e": 227.996}, {"w": "acceso", "s": 227.996, "e": 228.449}, {"w": "remoto", "s": 228.449, "e": 228.903}, {"w": "a", "s": 228.903, "e": 228.979}, {"w": "entidades", "s": 228.979, "e": 229.659}, {"w": "restringidas,", "s": 229.659, "e": 230.567}, {"w": "entra", "s": 230.567, "e": 230.945}, {"w": "una", "s": 230.945, "e": 231.172}, {"w": "regla", "s": 231.172, "e": 231.55}, {"w": "clara.", "s": 231.55, "e": 231.928}]}, {"id": "L036", "scene": "s3_mecanismo", "text": "Cuando la capacidad agregada cruza doce millones de unidades de rendimiento total, hace falta licencia.", "start": 232.408, "end": 238.892, "words": [{"w": "Cuando", "s": 232.408, "e": 232.855}, {"w": "la", "s": 232.855, "e": 233.004}, {"w": "capacidad", "s": 233.004, "e": 233.675}, {"w": "agregada", "s": 233.675, "e": 234.271}, {"w": "cruza", "s": 234.271, "e": 234.644}, {"w": "doce", "s": 234.644, "e": 234.942}, {"w": "millones", "s": 234.942, "e": 235.538}, {"w": "de", "s": 235.538, "e": 235.687}, {"w": "unidades", "s": 235.687, "e": 236.284}, {"w": "de", "s": 236.284, "e": 236.433}, {"w": "rendimiento", "s": 236.433, "e": 237.253}, {"w": "total,", "s": 237.253, "e": 237.625}, {"w": "hace", "s": 237.625, "e": 237.923}, {"w": "falta", "s": 237.923, "e": 238.296}, {"w": "licencia.", "s": 238.296, "e": 238.892}]}, {"id": "L037", "scene": "s3_mecanismo", "text": "Ya no basta con estacionar los servidores en el extranjero y vender tiempo de cómputo.", "start": 239.392, "end": 244.309, "words": [{"w": "Ya", "s": 239.392, "e": 239.53}, {"w": "no", "s": 239.53, "e": 239.669}, {"w": "basta", "s": 239.669, "e": 240.015}, {"w": "con", "s": 240.015, "e": 240.223}, {"w": "estacionar", "s": 240.223, "e": 240.916}, {"w": "los", "s": 240.916, "e": 241.123}, {"w": "servidores", "s": 241.123, "e": 241.816}, {"w": "en", "s": 241.816, "e": 241.955}, {"w": "el", "s": 241.955, "e": 242.093}, {"w": "extranjero", "s": 242.093, "e": 242.786}, {"w": "y", "s": 242.786, "e": 242.855}, {"w": "vender", "s": 242.855, "e": 243.27}, {"w": "tiempo", "s": 243.27, "e": 243.686}, {"w": "de", "s": 243.686, "e": 243.825}, {"w": "cómputo.", "s": 243.825, "e": 244.309}]}, {"id": "L038", "scene": "s3_mecanismo", "text": "Cuarta pieza: músculo para castigar, duplicando sanciones civiles y subiendo la prescripción a diez años.", "start": 244.849, "end": 251.49, "words": [{"w": "Cuarta", "s": 244.849, "e": 245.302}, {"w": "pieza:", "s": 245.302, "e": 245.679}, {"w": "músculo", "s": 245.679, "e": 246.207}, {"w": "para", "s": 246.207, "e": 246.509}, {"w": "castigar,", "s": 246.509, "e": 247.113}, {"w": "duplicando", "s": 247.113, "e": 247.868}, {"w": "sanciones", "s": 247.868, "e": 248.547}, {"w": "civiles", "s": 248.547, "e": 249.075}, {"w": "y", "s": 249.075, "e": 249.151}, {"w": "subiendo", "s": 249.151, "e": 249.754}, {"w": "la", "s": 249.754, "e": 249.905}, {"w": "prescripción", "s": 249.905, "e": 250.811}, {"w": "a", "s": 250.811, "e": 250.886}, {"w": "diez", "s": 250.886, "e": 251.188}, {"w": "años.", "s": 251.188, "e": 251.49}]}, {"id": "L039", "scene": "s3_mecanismo", "text": "El tope exacto en dólares no lo repetimos aquí hasta revisar el texto final promulgado.", "start": 251.99, "end": 257.562, "words": [{"w": "El", "s": 251.99, "e": 252.145}, {"w": "tope", "s": 252.145, "e": 252.454}, {"w": "exacto", "s": 252.454, "e": 252.918}, {"w": "en", "s": 252.918, "e": 253.073}, {"w": "dólares", "s": 253.073, "e": 253.615}, {"w": "no", "s": 253.615, "e": 253.77}, {"w": "lo", "s": 253.77, "e": 253.925}, {"w": "repetimos", "s": 253.925, "e": 254.621}, {"w": "aquí", "s": 254.621, "e": 254.931}, {"w": "hasta", "s": 254.931, "e": 255.318}, {"w": "revisar", "s": 255.318, "e": 255.859}, {"w": "el", "s": 255.859, "e": 256.014}, {"w": "texto", "s": 256.014, "e": 256.401}, {"w": "final", "s": 256.401, "e": 256.788}, {"w": "promulgado.", "s": 256.788, "e": 257.562}]}, {"id": "L040", "scene": "s3_mecanismo", "text": "Y falta el giro político: Donald Trump criticó la ley y amagó con vetarla.", "start": 258.081, "end": 263.231, "words": [{"w": "Y", "s": 258.081, "e": 258.169}, {"w": "falta", "s": 258.169, "e": 258.605}, {"w": "el", "s": 258.605, "e": 258.78}, {"w": "giro", "s": 258.78, "e": 259.129}, {"w": "político:", "s": 259.129, "e": 259.827}, {"w": "Donald", "s": 259.827, "e": 260.351}, {"w": "Trump", "s": 260.351, "e": 260.787}, {"w": "criticó", "s": 260.787, "e": 261.398}, {"w": "la", "s": 261.398, "e": 261.573}, {"w": "ley", "s": 261.573, "e": 261.834}, {"w": "y", "s": 261.834, "e": 261.922}, {"w": "amagó", "s": 261.922, "e": 262.358}, {"w": "con", "s": 262.358, "e": 262.62}, {"w": "vetarla.", "s": 262.62, "e": 263.231}]}, {"id": "L041", "scene": "s3_mecanismo", "text": "Su argumento era el temor a una guerra comercial más dura y golpes al mercado.", "start": 263.711, "end": 268.906, "words": [{"w": "Su", "s": 263.711, "e": 263.875}, {"w": "argumento", "s": 263.875, "e": 264.618}, {"w": "era", "s": 264.618, "e": 264.865}, {"w": "el", "s": 264.865, "e": 265.03}, {"w": "temor", "s": 265.03, "e": 265.442}, {"w": "a", "s": 265.442, "e": 265.525}, {"w": "una", "s": 265.525, "e": 265.772}, {"w": "guerra", "s": 265.772, "e": 266.267}, {"w": "comercial", "s": 266.267, "e": 267.009}, {"w": "más", "s": 267.009, "e": 267.256}, {"w": "dura", "s": 267.256, "e": 267.586}, {"w": "y", "s": 267.586, "e": 267.669}, {"w": "golpes", "s": 267.669, "e": 268.163}, {"w": "al", "s": 268.163, "e": 268.328}, {"w": "mercado.", "s": 268.328, "e": 268.906}]}, {"id": "L042", "scene": "s3_mecanismo", "text": "Pero cuando ambos partidos votan juntos trescientos treinta y uno a cero, las matemáticas mandan.", "start": 269.385, "end": 275.459, "words": [{"w": "Pero", "s": 269.385, "e": 269.685}, {"w": "cuando", "s": 269.685, "e": 270.135}, {"w": "ambos", "s": 270.135, "e": 270.51}, {"w": "partidos", "s": 270.51, "e": 271.11}, {"w": "votan", "s": 271.11, "e": 271.485}, {"w": "juntos", "s": 271.485, "e": 271.935}, {"w": "trescientos", "s": 271.935, "e": 272.76}, {"w": "treinta", "s": 272.76, "e": 273.285}, {"w": "y", "s": 273.285, "e": 273.36}, {"w": "uno", "s": 273.36, "e": 273.585}, {"w": "a", "s": 273.585, "e": 273.66}, {"w": "cero,", "s": 273.66, "e": 273.96}, {"w": "las", "s": 273.96, "e": 274.185}, {"w": "matemáticas", "s": 274.185, "e": 275.01}, {"w": "mandan.", "s": 275.01, "e": 275.459}]}, {"id": "L043", "scene": "s3_mecanismo", "text": "Al final reculó y anunció que no la vetaría y que planea firmarla.", "start": 275.959, "end": 279.995, "words": [{"w": "Al", "s": 275.959, "e": 276.111}, {"w": "final", "s": 276.111, "e": 276.492}, {"w": "reculó", "s": 276.492, "e": 276.949}, {"w": "y", "s": 276.949, "e": 277.025}, {"w": "anunció", "s": 277.025, "e": 277.558}, {"w": "que", "s": 277.558, "e": 277.787}, {"w": "no", "s": 277.787, "e": 277.939}, {"w": "la", "s": 277.939, "e": 278.091}, {"w": "vetaría", "s": 278.091, "e": 278.624}, {"w": "y", "s": 278.624, "e": 278.701}, {"w": "que", "s": 278.701, "e": 278.929}, {"w": "planea", "s": 278.929, "e": 279.386}, {"w": "firmarla.", "s": 279.386, "e": 279.995}]}, {"id": "L044", "scene": "s3_mecanismo", "text": "Ojo con el dato exacto: al cierre de esta edición, la fecha final de firma seguía pendiente.", "start": 280.495, "end": 286.076, "words": [{"w": "Ojo", "s": 280.495, "e": 280.724}, {"w": "con", "s": 280.724, "e": 280.953}, {"w": "el", "s": 280.953, "e": 281.106}, {"w": "dato", "s": 281.106, "e": 281.412}, {"w": "exacto:", "s": 281.412, "e": 281.871}, {"w": "al", "s": 281.871, "e": 282.024}, {"w": "cierre", "s": 282.024, "e": 282.483}, {"w": "de", "s": 282.483, "e": 282.636}, {"w": "esta", "s": 282.636, "e": 282.941}, {"w": "edición,", "s": 282.941, "e": 283.477}, {"w": "la", "s": 283.477, "e": 283.63}, {"w": "fecha", "s": 283.63, "e": 284.012}, {"w": "final", "s": 284.012, "e": 284.394}, {"w": "de", "s": 284.394, "e": 284.547}, {"w": "firma", "s": 284.547, "e": 284.929}, {"w": "seguía", "s": 284.929, "e": 285.388}, {"w": "pendiente.", "s": 285.388, "e": 286.076}]}, {"id": "L045", "scene": "s4_impacto", "text": "Ahora la pregunta que de verdad importa: ¿quién gana, quién pierde y cómo te toca?", "start": 286.896, "end": 291.941, "words": [{"w": "Ahora", "s": 286.896, "e": 287.29}, {"w": "la", "s": 287.29, "e": 287.447}, {"w": "pregunta", "s": 287.447, "e": 288.078}, {"w": "que", "s": 288.078, "e": 288.314}, {"w": "de", "s": 288.314, "e": 288.472}, {"w": "verdad", "s": 288.472, "e": 288.945}, {"w": "importa:", "s": 288.945, "e": 289.497}, {"w": "¿quién", "s": 289.497, "e": 289.891}, {"w": "gana,", "s": 289.891, "e": 290.206}, {"w": "quién", "s": 290.206, "e": 290.601}, {"w": "pierde", "s": 290.601, "e": 291.074}, {"w": "y", "s": 291.074, "e": 291.152}, {"w": "cómo", "s": 291.152, "e": 291.468}, {"w": "te", "s": 291.468, "e": 291.625}, {"w": "toca?", "s": 291.625, "e": 291.941}]}, {"id": "L046", "scene": "s4_impacto", "text": "Empecemos por Nvidia: tras el voto unánime, la acción cayó cerca de cuatro coma seis por ciento.", "start": 292.44, "end": 298.628, "words": [{"w": "Empecemos", "s": 292.44, "e": 293.163}, {"w": "por", "s": 293.163, "e": 293.404}, {"w": "Nvidia:", "s": 293.404, "e": 293.887}, {"w": "tras", "s": 293.887, "e": 294.208}, {"w": "el", "s": 294.208, "e": 294.369}, {"w": "voto", "s": 294.369, "e": 294.69}, {"w": "unánime,", "s": 294.69, "e": 295.253}, {"w": "la", "s": 295.253, "e": 295.413}, {"w": "acción", "s": 295.413, "e": 295.896}, {"w": "cayó", "s": 295.896, "e": 296.217}, {"w": "cerca", "s": 296.217, "e": 296.619}, {"w": "de", "s": 296.619, "e": 296.779}, {"w": "cuatro", "s": 296.779, "e": 297.262}, {"w": "coma", "s": 297.262, "e": 297.583}, {"w": "seis", "s": 297.583, "e": 297.904}, {"w": "por", "s": 297.904, "e": 298.146}, {"w": "ciento.", "s": 298.146, "e": 298.628}]}, {"id": "L047", "scene": "s4_impacto", "text": "Cerró alrededor de ciento treinta y cuatro coma noventa y tres dólares el veintidós de diciembre.", "start": 299.107, "end": 304.582, "words": [{"w": "Cerró", "s": 299.107, "e": 299.445}, {"w": "alrededor", "s": 299.445, "e": 300.053}, {"w": "de", "s": 300.053, "e": 300.189}, {"w": "ciento", "s": 300.189, "e": 300.594}, {"w": "treinta", "s": 300.594, "e": 301.067}, {"w": "y", "s": 301.067, "e": 301.135}, {"w": "cuatro", "s": 301.135, "e": 301.54}, {"w": "coma", "s": 301.54, "e": 301.811}, {"w": "noventa", "s": 301.811, "e": 302.284}, {"w": "y", "s": 302.284, "e": 302.352}, {"w": "tres", "s": 302.352, "e": 302.622}, {"w": "dólares", "s": 302.622, "e": 303.095}, {"w": "el", "s": 303.095, "e": 303.23}, {"w": "veintidós", "s": 303.23, "e": 303.839}, {"w": "de", "s": 303.839, "e": 303.974}, {"w": "diciembre.", "s": 303.974, "e": 304.582}]}, {"id": "L048", "scene": "s4_impacto", "text": "Lo curioso es que Nvidia ya excluía de sus previsiones los ingresos directos de gama alta desde China.", "start": 305.082, "end": 311.376, "words": [{"w": "Lo", "s": 305.082, "e": 305.231}, {"w": "curioso", "s": 305.231, "e": 305.756}, {"w": "es", "s": 305.756, "e": 305.906}, {"w": "que", "s": 305.906, "e": 306.131}, {"w": "Nvidia", "s": 306.131, "e": 306.58}, {"w": "ya", "s": 306.58, "e": 306.73}, {"w": "excluía", "s": 306.73, "e": 307.255}, {"w": "de", "s": 307.255, "e": 307.404}, {"w": "sus", "s": 307.404, "e": 307.629}, {"w": "previsiones", "s": 307.629, "e": 308.453}, {"w": "los", "s": 308.453, "e": 308.678}, {"w": "ingresos", "s": 308.678, "e": 309.278}, {"w": "directos", "s": 309.278, "e": 309.877}, {"w": "de", "s": 309.877, "e": 310.027}, {"w": "gama", "s": 310.027, "e": 310.327}, {"w": "alta", "s": 310.327, "e": 310.626}, {"w": "desde", "s": 310.626, "e": 311.001}, {"w": "China.", "s": 311.001, "e": 311.376}]}, {"id": "L049", "scene": "s4_impacto", "text": "Pero el mercado odia los candados permanentes: una ley del Congreso no se borra de un plumazo.", "start": 311.855, "end": 317.49, "words": [{"w": "Pero", "s": 311.855, "e": 312.152}, {"w": "el", "s": 312.152, "e": 312.3}, {"w": "mercado", "s": 312.3, "e": 312.819}, {"w": "odia", "s": 312.819, "e": 313.116}, {"w": "los", "s": 313.116, "e": 313.338}, {"w": "candados", "s": 313.338, "e": 313.931}, {"w": "permanentes:", "s": 313.931, "e": 314.747}, {"w": "una", "s": 314.747, "e": 314.969}, {"w": "ley", "s": 314.969, "e": 315.192}, {"w": "del", "s": 315.192, "e": 315.414}, {"w": "Congreso", "s": 315.414, "e": 316.007}, {"w": "no", "s": 316.007, "e": 316.155}, {"w": "se", "s": 316.155, "e": 316.304}, {"w": "borra", "s": 316.304, "e": 316.674}, {"w": "de", "s": 316.674, "e": 316.823}, {"w": "un", "s": 316.823, "e": 316.971}, {"w": "plumazo.", "s": 316.971, "e": 317.49}]}, {"id": "L050", "scene": "s4_impacto", "text": "Cuánto pesa exactamente el flujo indirecto vía terceros países no aparece en las cifras públicas verificadas.", "start": 318.009, "end": 325.042, "words": [{"w": "Cuánto", "s": 318.009, "e": 318.463}, {"w": "pesa", "s": 318.463, "e": 318.766}, {"w": "exactamente", "s": 318.766, "e": 319.597}, {"w": "el", "s": 319.597, "e": 319.749}, {"w": "flujo", "s": 319.749, "e": 320.127}, {"w": "indirecto", "s": 320.127, "e": 320.807}, {"w": "vía", "s": 320.807, "e": 321.034}, {"w": "terceros", "s": 321.034, "e": 321.639}, {"w": "países", "s": 321.639, "e": 322.093}, {"w": "no", "s": 322.093, "e": 322.244}, {"w": "aparece", "s": 322.244, "e": 322.773}, {"w": "en", "s": 322.773, "e": 322.925}, {"w": "las", "s": 322.925, "e": 323.151}, {"w": "cifras", "s": 323.151, "e": 323.605}, {"w": "públicas", "s": 323.605, "e": 324.21}, {"w": "verificadas.", "s": 324.21, "e": 325.042}]}, {"id": "L051", "scene": "s4_impacto", "text": "Segundo grupo golpeado: los centros de datos y proveedores de nube fuera de Estados Unidos.", "start": 325.561, "end": 331.236, "words": [{"w": "Segundo", "s": 325.561, "e": 326.091}, {"w": "grupo", "s": 326.091, "e": 326.469}, {"w": "golpeado:", "s": 326.469, "e": 327.075}, {"w": "los", "s": 327.075, "e": 327.302}, {"w": "centros", "s": 327.302, "e": 327.831}, {"w": "de", "s": 327.831, "e": 327.983}, {"w": "datos", "s": 327.983, "e": 328.361}, {"w": "y", "s": 328.361, "e": 328.437}, {"w": "proveedores", "s": 328.437, "e": 329.269}, {"w": "de", "s": 329.269, "e": 329.42}, {"w": "nube", "s": 329.42, "e": 329.723}, {"w": "fuera", "s": 329.723, "e": 330.101}, {"w": "de", "s": 330.101, "e": 330.253}, {"w": "Estados", "s": 330.253, "e": 330.782}, {"w": "Unidos.", "s": 330.782, "e": 331.236}]}, {"id": "L052", "scene": "s4_impacto", "text": "Ahora cargan con auditorías, verificaciones en un año y controles sobre quién alquila sus servidores.", "start": 331.716, "end": 338.11, "words": [{"w": "Ahora", "s": 331.716, "e": 332.092}, {"w": "cargan", "s": 332.092, "e": 332.543}, {"w": "con", "s": 332.543, "e": 332.769}, {"w": "auditorías,", "s": 332.769, "e": 333.521}, {"w": "verificaciones", "s": 333.521, "e": 334.574}, {"w": "en", "s": 334.574, "e": 334.725}, {"w": "un", "s": 334.725, "e": 334.875}, {"w": "año", "s": 334.875, "e": 335.101}, {"w": "y", "s": 335.101, "e": 335.176}, {"w": "controles", "s": 335.176, "e": 335.853}, {"w": "sobre", "s": 335.853, "e": 336.229}, {"w": "quién", "s": 336.229, "e": 336.605}, {"w": "alquila", "s": 336.605, "e": 337.132}, {"w": "sus", "s": 337.132, "e": 337.358}, {"w": "servidores.", "s": 337.358, "e": 338.11}]}, {"id": "L053", "scene": "s4_impacto", "text": "Tercer frente: aliados cercanos, como la Unión Europea y los Países Bajos.", "start": 338.609, "end": 343.672, "words": [{"w": "Tercer", "s": 338.609, "e": 339.116}, {"w": "frente:", "s": 339.116, "e": 339.622}, {"w": "aliados", "s": 339.622, "e": 340.213}, {"w": "cercanos,", "s": 340.213, "e": 340.888}, {"w": "como", "s": 340.888, "e": 341.225}, {"w": "la", "s": 341.225, "e": 341.394}, {"w": "Unión", "s": 341.394, "e": 341.816}, {"w": "Europea", "s": 341.816, "e": 342.406}, {"w": "y", "s": 342.406, "e": 342.491}, {"w": "los", "s": 342.491, "e": 342.744}, {"w": "Países", "s": 342.744, "e": 343.25}, {"w": "Bajos.", "s": 343.25, "e": 343.672}]}, {"id": "L054", "scene": "s4_impacto", "text": "No les hace ninguna gracia que Washington imponga reglas extraterritoriales sobre equipos para fabricar chips.", "start": 344.152, "end": 351.403, "words": [{"w": "No", "s": 344.152, "e": 344.304}, {"w": "les", "s": 344.304, "e": 344.533}, {"w": "hace", "s": 344.533, "e": 344.839}, {"w": "ninguna", "s": 344.839, "e": 345.373}, {"w": "gracia", "s": 345.373, "e": 345.831}, {"w": "que", "s": 345.831, "e": 346.06}, {"w": "Washington", "s": 346.06, "e": 346.823}, {"w": "imponga", "s": 346.823, "e": 347.358}, {"w": "reglas", "s": 347.358, "e": 347.815}, {"w": "extraterritoriales", "s": 347.815, "e": 349.189}, {"w": "sobre", "s": 349.189, "e": 349.571}, {"w": "equipos", "s": 349.571, "e": 350.105}, {"w": "para", "s": 350.105, "e": 350.411}, {"w": "fabricar", "s": 350.411, "e": 351.021}, {"w": "chips.", "s": 351.021, "e": 351.403}]}, {"id": "L055", "scene": "s4_impacto", "text": "Cuarto actor: China condenó la ley y advirtió posibles represalias comerciales.", "start": 351.922, "end": 356.834, "words": [{"w": "Cuarto", "s": 351.922, "e": 352.362}, {"w": "actor:", "s": 352.362, "e": 352.729}, {"w": "China", "s": 352.729, "e": 353.095}, {"w": "condenó", "s": 353.095, "e": 353.609}, {"w": "la", "s": 353.609, "e": 353.755}, {"w": "ley", "s": 353.755, "e": 353.975}, {"w": "y", "s": 353.975, "e": 354.048}, {"w": "advirtió", "s": 354.048, "e": 354.635}, {"w": "posibles", "s": 354.635, "e": 355.221}, {"w": "represalias", "s": 355.221, "e": 356.028}, {"w": "comerciales.", "s": 356.028, "e": 356.834}]}, {"id": "L056", "scene": "s4_impacto", "text": "Además, cuando cierras la puerta de importación, empujas el incentivo hacia fabricar hardware propio.", "start": 357.334, "end": 363.388, "words": [{"w": "Además,", "s": 357.334, "e": 357.761}, {"w": "cuando", "s": 357.761, "e": 358.188}, {"w": "cierras", "s": 358.188, "e": 358.687}, {"w": "la", "s": 358.687, "e": 358.83}, {"w": "puerta", "s": 358.83, "e": 359.257}, {"w": "de", "s": 359.257, "e": 359.399}, {"w": "importación,", "s": 359.399, "e": 360.183}, {"w": "empujas", "s": 360.183, "e": 360.681}, {"w": "el", "s": 360.681, "e": 360.824}, {"w": "incentivo", "s": 360.824, "e": 361.465}, {"w": "hacia", "s": 361.465, "e": 361.821}, {"w": "fabricar", "s": 361.821, "e": 362.391}, {"w": "hardware", "s": 362.391, "e": 362.961}, {"w": "propio.", "s": 362.961, "e": 363.388}]}, {"id": "L057", "scene": "s4_impacto", "text": "Y quinto: tú, aunque no compres un servidor de inteligencia artificial para tu sala.", "start": 363.928, "end": 368.799, "words": [{"w": "Y", "s": 363.928, "e": 363.999}, {"w": "quinto:", "s": 363.999, "e": 364.429}, {"w": "tú,", "s": 364.429, "e": 364.572}, {"w": "aunque", "s": 364.572, "e": 365.002}, {"w": "no", "s": 365.002, "e": 365.145}, {"w": "compres", "s": 365.145, "e": 365.647}, {"w": "un", "s": 365.647, "e": 365.79}, {"w": "servidor", "s": 365.79, "e": 366.363}, {"w": "de", "s": 366.363, "e": 366.507}, {"w": "inteligencia", "s": 366.507, "e": 367.366}, {"w": "artificial", "s": 367.366, "e": 368.083}, {"w": "para", "s": 368.083, "e": 368.369}, {"w": "tu", "s": 368.369, "e": 368.513}, {"w": "sala.", "s": 368.513, "e": 368.799}]}, {"id": "L058", "scene": "s4_impacto", "text": "Más trabas y auditorías encarecen el cómputo en la nube, y esa factura termina bajando por la cadena.", "start": 369.279, "end": 375.329, "words": [{"w": "Más", "s": 369.279, "e": 369.5}, {"w": "trabas", "s": 369.5, "e": 369.943}, {"w": "y", "s": 369.943, "e": 370.017}, {"w": "auditorías", "s": 370.017, "e": 370.755}, {"w": "encarecen", "s": 370.755, "e": 371.419}, {"w": "el", "s": 371.419, "e": 371.566}, {"w": "cómputo", "s": 371.566, "e": 372.083}, {"w": "en", "s": 372.083, "e": 372.23}, {"w": "la", "s": 372.23, "e": 372.378}, {"w": "nube,", "s": 372.378, "e": 372.673}, {"w": "y", "s": 372.673, "e": 372.747}, {"w": "esa", "s": 372.747, "e": 372.968}, {"w": "factura", "s": 372.968, "e": 373.485}, {"w": "termina", "s": 373.485, "e": 374.001}, {"w": "bajando", "s": 374.001, "e": 374.518}, {"w": "por", "s": 374.518, "e": 374.739}, {"w": "la", "s": 374.739, "e": 374.887}, {"w": "cadena.", "s": 374.887, "e": 375.329}]}, {"id": "L059", "scene": "s4_impacto", "text": "También redefine quién controla la infraestructura que mueve las aplicaciones de trabajo que ya usas hoy.", "start": 375.829, "end": 381.998, "words": [{"w": "También", "s": 375.829, "e": 376.314}, {"w": "redefine", "s": 376.314, "e": 376.869}, {"w": "quién", "s": 376.869, "e": 377.215}, {"w": "controla", "s": 377.215, "e": 377.77}, {"w": "la", "s": 377.77, "e": 377.908}, {"w": "infraestructura", "s": 377.908, "e": 378.948}, {"w": "que", "s": 378.948, "e": 379.156}, {"w": "mueve", "s": 379.156, "e": 379.502}, {"w": "las", "s": 379.502, "e": 379.71}, {"w": "aplicaciones", "s": 379.71, "e": 380.542}, {"w": "de", "s": 380.542, "e": 380.681}, {"w": "trabajo", "s": 380.681, "e": 381.166}, {"w": "que", "s": 381.166, "e": 381.374}, {"w": "ya", "s": 381.374, "e": 381.512}, {"w": "usas", "s": 381.512, "e": 381.79}, {"w": "hoy.", "s": 381.79, "e": 381.998}]}, {"id": "L060", "scene": "s4_impacto", "text": "En resumen: los que ganan son los auditores, los rivales fuera de la sanción y la burocracia.", "start": 382.517, "end": 388.525, "words": [{"w": "En", "s": 382.517, "e": 382.68}, {"w": "resumen:", "s": 382.68, "e": 383.248}, {"w": "los", "s": 383.248, "e": 383.491}, {"w": "que", "s": 383.491, "e": 383.735}, {"w": "ganan", "s": 383.735, "e": 384.141}, {"w": "son", "s": 384.141, "e": 384.385}, {"w": "los", "s": 384.385, "e": 384.628}, {"w": "auditores,", "s": 384.628, "e": 385.359}, {"w": "los", "s": 385.359, "e": 385.602}, {"w": "rivales", "s": 385.602, "e": 386.171}, {"w": "fuera", "s": 386.171, "e": 386.577}, {"w": "de", "s": 386.577, "e": 386.739}, {"w": "la", "s": 386.739, "e": 386.902}, {"w": "sanción", "s": 386.902, "e": 387.47}, {"w": "y", "s": 387.47, "e": 387.551}, {"w": "la", "s": 387.551, "e": 387.713}, {"w": "burocracia.", "s": 387.713, "e": 388.525}]}, {"id": "L061", "scene": "s4_impacto", "text": "Y los que pagan la fiesta son la cadena global, el acceso abierto barato y el margen de error.", "start": 389.105, "end": 394.667, "words": [{"w": "Y", "s": 389.105, "e": 389.18}, {"w": "los", "s": 389.18, "e": 389.406}, {"w": "que", "s": 389.406, "e": 389.631}, {"w": "pagan", "s": 389.631, "e": 390.007}, {"w": "la", "s": 390.007, "e": 390.157}, {"w": "fiesta", "s": 390.157, "e": 390.608}, {"w": "son", "s": 390.608, "e": 390.834}, {"w": "la", "s": 390.834, "e": 390.984}, {"w": "cadena", "s": 390.984, "e": 391.435}, {"w": "global,", "s": 391.435, "e": 391.886}, {"w": "el", "s": 391.886, "e": 392.036}, {"w": "acceso", "s": 392.036, "e": 392.487}, {"w": "abierto", "s": 392.487, "e": 393.013}, {"w": "barato", "s": 393.013, "e": 393.464}, {"w": "y", "s": 393.464, "e": 393.539}, {"w": "el", "s": 393.539, "e": 393.69}, {"w": "margen", "s": 393.69, "e": 394.141}, {"w": "de", "s": 394.141, "e": 394.291}, {"w": "error.", "s": 394.291, "e": 394.667}]}, {"id": "L062", "scene": "s5_cierre", "text": "Qué vigilar en dos mil veintisiete, en tres puntos concretos.", "start": 395.486, "end": 399.63, "words": [{"w": "Qué", "s": 395.486, "e": 395.735}, {"w": "vigilar", "s": 395.735, "e": 396.315}, {"w": "en", "s": 396.315, "e": 396.481}, {"w": "dos", "s": 396.481, "e": 396.729}, {"w": "mil", "s": 396.729, "e": 396.978}, {"w": "veintisiete,", "s": 396.978, "e": 397.89}, {"w": "en", "s": 397.89, "e": 398.055}, {"w": "tres", "s": 398.055, "e": 398.387}, {"w": "puntos", "s": 398.387, "e": 398.884}, {"w": "concretos.", "s": 398.884, "e": 399.63}]}, {"id": "L063", "scene": "s5_cierre", "text": "Uno: la firma definitiva de la ley y la reglamentación exacta de las nuevas sanciones.", "start": 400.11, "end": 405.657, "words": [{"w": "Uno:", "s": 400.11, "e": 400.347}, {"w": "la", "s": 400.347, "e": 400.506}, {"w": "firma", "s": 400.506, "e": 400.902}, {"w": "definitiva", "s": 400.902, "e": 401.695}, {"w": "de", "s": 401.695, "e": 401.853}, {"w": "la", "s": 401.853, "e": 402.012}, {"w": "ley", "s": 402.012, "e": 402.249}, {"w": "y", "s": 402.249, "e": 402.328}, {"w": "la", "s": 402.328, "e": 402.487}, {"w": "reglamentación", "s": 402.487, "e": 403.596}, {"w": "exacta", "s": 403.596, "e": 404.072}, {"w": "de", "s": 404.072, "e": 404.23}, {"w": "las", "s": 404.23, "e": 404.468}, {"w": "nuevas", "s": 404.468, "e": 404.943}, {"w": "sanciones.", "s": 404.943, "e": 405.657}]}, {"id": "L064", "scene": "s5_cierre", "text": "Dos: cómo responden China y los aliados europeos frente a las reglas sobre equipos.", "start": 406.116, "end": 411.648, "words": [{"w": "Dos:", "s": 406.116, "e": 406.36}, {"w": "cómo", "s": 406.36, "e": 406.686}, {"w": "responden", "s": 406.686, "e": 407.418}, {"w": "China", "s": 407.418, "e": 407.825}, {"w": "y", "s": 407.825, "e": 407.906}, {"w": "los", "s": 407.906, "e": 408.15}, {"w": "aliados", "s": 408.15, "e": 408.72}, {"w": "europeos", "s": 408.72, "e": 409.37}, {"w": "frente", "s": 409.37, "e": 409.859}, {"w": "a", "s": 409.859, "e": 409.94}, {"w": "las", "s": 409.94, "e": 410.184}, {"w": "reglas", "s": 410.184, "e": 410.672}, {"w": "sobre", "s": 410.672, "e": 411.079}, {"w": "equipos.", "s": 411.079, "e": 411.648}]}, {"id": "L065", "scene": "s5_cierre", "text": "Y tres: si el rastreo de ubicación funciona de verdad cuando arranque el plazo de un año.", "start": 412.108, "end": 417.869, "words": [{"w": "Y", "s": 412.108, "e": 412.189}, {"w": "tres:", "s": 412.189, "e": 412.514}, {"w": "si", "s": 412.514, "e": 412.676}, {"w": "el", "s": 412.676, "e": 412.838}, {"w": "rastreo", "s": 412.838, "e": 413.406}, {"w": "de", "s": 413.406, "e": 413.569}, {"w": "ubicación", "s": 413.569, "e": 414.299}, {"w": "funciona", "s": 414.299, "e": 414.948}, {"w": "de", "s": 414.948, "e": 415.11}, {"w": "verdad", "s": 415.11, "e": 415.597}, {"w": "cuando", "s": 415.597, "e": 416.084}, {"w": "arranque", "s": 416.084, "e": 416.733}, {"w": "el", "s": 416.733, "e": 416.896}, {"w": "plazo", "s": 416.896, "e": 417.301}, {"w": "de", "s": 417.301, "e": 417.464}, {"w": "un", "s": 417.464, "e": 417.626}, {"w": "año.", "s": 417.626, "e": 417.869}]}, {"id": "L066", "scene": "s5_cierre", "text": "Porque si la última barrera cayó con un secador de pelo, el listón quedó bastante bajo.", "start": 418.409, "end": 424.095, "words": [{"w": "Porque", "s": 418.409, "e": 418.896}, {"w": "si", "s": 418.896, "e": 419.059}, {"w": "la", "s": 419.059, "e": 419.221}, {"w": "última", "s": 419.221, "e": 419.709}, {"w": "barrera", "s": 419.709, "e": 420.277}, {"w": "cayó", "s": 420.277, "e": 420.602}, {"w": "con", "s": 420.602, "e": 420.846}, {"w": "un", "s": 420.846, "e": 421.008}, {"w": "secador", "s": 421.008, "e": 421.577}, {"w": "de", "s": 421.577, "e": 421.74}, {"w": "pelo,", "s": 421.74, "e": 422.064}, {"w": "el", "s": 422.064, "e": 422.227}, {"w": "listón", "s": 422.227, "e": 422.714}, {"w": "quedó", "s": 422.714, "e": 423.121}, {"w": "bastante", "s": 423.121, "e": 423.77}, {"w": "bajo.", "s": 423.77, "e": 424.095}]}, {"id": "L067", "scene": "s5_cierre", "text": "¿Crees que este candado frena el desvío o solo encarece el truco? Déjalo abajo en los comentarios.", "start": 424.715, "end": 430.756, "words": [{"w": "¿Crees", "s": 424.715, "e": 425.097}, {"w": "que", "s": 425.097, "e": 425.327}, {"w": "este", "s": 425.327, "e": 425.632}, {"w": "candado", "s": 425.632, "e": 426.168}, {"w": "frena", "s": 426.168, "e": 426.55}, {"w": "el", "s": 426.55, "e": 426.703}, {"w": "desvío", "s": 426.703, "e": 427.162}, {"w": "o", "s": 427.162, "e": 427.238}, {"w": "solo", "s": 427.238, "e": 427.544}, {"w": "encarece", "s": 427.544, "e": 428.156}, {"w": "el", "s": 428.156, "e": 428.309}, {"w": "truco?", "s": 428.309, "e": 428.691}, {"w": "Déjalo", "s": 428.691, "e": 429.15}, {"w": "abajo", "s": 429.15, "e": 429.532}, {"w": "en", "s": 429.532, "e": 429.685}, {"w": "los", "s": 429.685, "e": 429.915}, {"w": "comentarios.", "s": 429.915, "e": 430.756}]}, {"id": "L068", "scene": "s5_cierre", "text": "Suscríbete a En Contexto: cada domingo tomamos una noticia, explicamos el mecanismo y mostramos a quién afecta.", "start": 431.315, "end": 438.772, "words": [{"w": "Suscríbete", "s": 431.315, "e": 432.126}, {"w": "a", "s": 432.126, "e": 432.207}, {"w": "En", "s": 432.207, "e": 432.369}, {"w": "Contexto:", "s": 432.369, "e": 433.018}, {"w": "cada", "s": 433.018, "e": 433.342}, {"w": "domingo", "s": 433.342, "e": 433.909}, {"w": "tomamos", "s": 433.909, "e": 434.477}, {"w": "una", "s": 434.477, "e": 434.72}, {"w": "noticia,", "s": 434.72, "e": 435.287}, {"w": "explicamos", "s": 435.287, "e": 436.098}, {"w": "el", "s": 436.098, "e": 436.26}, {"w": "mecanismo", "s": 436.26, "e": 436.989}, {"w": "y", "s": 436.989, "e": 437.07}, {"w": "mostramos", "s": 437.07, "e": 437.8}, {"w": "a", "s": 437.8, "e": 437.881}, {"w": "quién", "s": 437.881, "e": 438.286}, {"w": "afecta.", "s": 438.286, "e": 438.772}]}, {"id": "L069", "scene": "s5_cierre", "text": "La próxima semana te cuento otra noticia que todos comentan y casi nadie explica completa.", "start": 439.292, "end": 445.092, "words": [{"w": "La", "s": 439.292, "e": 439.447}, {"w": "próxima", "s": 439.447, "e": 439.988}, {"w": "semana", "s": 439.988, "e": 440.452}, {"w": "te", "s": 440.452, "e": 440.607}, {"w": "cuento", "s": 440.607, "e": 441.071}, {"w": "otra", "s": 441.071, "e": 441.38}, {"w": "noticia", "s": 441.38, "e": 441.921}, {"w": "que", "s": 441.921, "e": 442.153}, {"w": "todos", "s": 442.153, "e": 442.54}, {"w": "comentan", "s": 442.54, "e": 443.158}, {"w": "y", "s": 443.158, "e": 443.236}, {"w": "casi", "s": 443.236, "e": 443.545}, {"w": "nadie", "s": 443.545, "e": 443.932}, {"w": "explica", "s": 443.932, "e": 444.473}, {"w": "completa.", "s": 444.473, "e": 445.092}]}], "beats": [{"from": 0, "to": 1, "section": "01 · ANCLA-NOTICIA", "kind": "hook_dryer", "kicker": "EXPEDIENTE JUDICIAL · EE. UU.", "title_html": "Un <span class=\"hl\">secador de pelo<\/span> contra controles de chips IA", "sub": "No es sátira: está en documentos del Departamento de Justicia de Estados Unidos.", "aside": "«Alta tecnología vs. aire caliente de baño»", "source": "U.S. DOJ · Caso Willy Sun (2025–2026)"}, {"from": 2, "to": 5, "section": "01 · ANCLA-NOTICIA", "kind": "photo_split", "kicker": "21 DICIEMBRE 2026 · CONGRESO EE. UU.", "title_html": "El Congreso aprobó el <span class=\"hl\">candado federal<\/span> para chips IA", "sub": "S. 6088 — Export Controls Modernization Act: qué pasó, cómo funciona y a quién afecta.", "aside": "Consenso raro en Washington antes de fin de año", "source": "Senado (unánime, 20 dic) · Cámara (331–0, 21 dic)", "photo": {"id": "cap-hero", "src": "us-capitol.jpg", "caption": "Capitolio de EE. UU.", "sub": "Cámara 331–0 · Senado unánime", "credit": "CC BY 2.0 · B. Rostad", "rot": -1.8, "pin": "red", "pos": "center 40%", "badge": "331–0", "badge_sub": "VOTO BIPARTIDISTA"}}, {"from": 6, "to": 8, "section": "02 · CONTEXTO", "kind": "timeline", "layout": "single", "kicker": "CRONOLOGÍA · DICIEMBRE 2026", "title_html": "Cómo escaló hasta <span class=\"hl\">una votación unánime<\/span>", "photos": [{"id": "tl-huang", "src": "jensen-huang.jpg", "caption": "Jensen Huang", "sub": "Audiencia 3 dic", "credit": "CC BY 4.0", "x": 244, "y": 4, "w": 180, "h": 212, "rot": -2.4, "pin": "blue", "pos": "center 20%"}, {"id": "tl-doj", "src": "us-doj.jpg", "caption": "Depto. de Justicia", "sub": "Caso Willy Sun", "credit": "CC BY-SA 2.0", "x": 576, "y": 8, "w": 210, "h": 206, "rot": 1.8, "pin": "yellow", "pos": "center 35%"}, {"id": "tl-cap", "src": "us-capitol.jpg", "caption": "Capitolio EE. UU.", "sub": "Voto 20–21 dic", "credit": "CC BY 2.0", "x": 1272, "y": 6, "w": 218, "h": 208, "rot": -2.0, "pin": "red", "pos": "center 38%"}], "photo_anchors": [{"from": "tl-huang", "tx": 334, "tone": "blue"}, {"from": "tl-doj", "tx": 681, "tone": "blue"}, {"from": "tl-cap", "tx": 1381, "tone": "red"}], "events": [{"date": "3 DIC", "label": "Audiencia Senado", "accent": false}, {"date": "CASO DOJ", "label": "DOJ · Willy Sun", "accent": false}, {"date": "20 DIC", "label": "Senado unánime", "accent": false}, {"date": "21 DIC", "label": "Cámara 331–0", "accent": true}], "source": "Comité Bancario del Senado · Baker McKenzie"}, {"from": 9, "to": 15, "section": "02 · CONTEXTO", "kind": "hook_dryer", "kicker": "EL TRUCO DOCUMENTADO", "title_html": "Etiquetas reales en <span class=\"hl\">cajas vacías<\/span>", "sub": "Calentaban números de serie, los movían a servidores falsos y desviaban los reales a China.", "aside": "Hasta fingió ser del bufete de abogados", "source": "Departamento de Justicia (DOJ) · CNN · Business Insider"}, {"from": 16, "to": 21, "section": "02 · CONTEXTO · RUTA", "kind": "board", "kicker": "SINGAPUR · MEGASPEED", "title_html": "El hub asiático bajo <span class=\"hl\">presión de Washington<\/span>", "sub": "Megaspeed se volvió uno de los mayores compradores de chips. Singapur abrió cargos penales.", "aside": "Investigación abierta tras presión bilateral", "source": "CBS News · 60 Minutes (K. Shanmugam)", "photos": [{"id": "sg-doj", "src": "us-doj.jpg", "caption": "DOJ · Washington", "sub": "Pesquisa de desvío", "credit": "CC BY-SA 2.0", "x": 38, "y": 46, "w": 336, "h": 274, "rot": -3.0, "pin": "blue", "pos": "center 35%"}, {"id": "sg-city", "src": "singapore-skyline.jpg", "caption": "Singapur · Megaspeed", "sub": "Hub regional de IA", "credit": "CC BY 2.0", "x": 66, "y": 456, "w": 356, "h": 286, "rot": 2.4, "pin": "yellow", "pos": "center 40%"}, {"id": "sg-shan", "src": "k-shanmugam.jpg", "caption": "K. Shanmugam", "sub": "Min. Interior Singapur", "credit": "CC BY 2.0 · UK FCDO", "x": 496, "y": 196, "w": 328, "h": 424, "rot": -1.9, "pin": "red", "pos": "center 18%"}], "links": [{"from": "sg-doj", "to": "sg-city", "label": "PRESIÓN EE. UU.", "tone": "red", "sag": -20, "lx": 225, "ly": 388}, {"from": "sg-city", "to": "sg-shan", "label": "CARGOS", "tone": "yellow", "sag": 34, "lx": 456, "ly": 374}]}, {"from": 22, "to": 23, "section": "03 · CÓMO FUNCIONA", "kind": "flow", "layout": "single", "kicker": "DE ORDEN EJECUTIVA A LEY FEDERAL", "title_html": "Cinco iniciativas soldadas en <span class=\"hl\">un solo candado<\/span>", "steps": [{"num": "PIEZA 01–02", "title": "Blackwell y H200", "sub": "Presunción de denegación", "tone": "blue"}, {"num": "PIEZA 03", "title": "Chip Security Act", "sub": "Verificación en 1 año", "tone": "yellow"}, {"num": "PIEZA 04–05", "title": "Nube y aliados", "sub": "RASA + MATCH + BIS", "tone": "red"}], "source": "S. 6088 · Legal500 · Kelley Drye · Manufacturing Dive"}, {"from": 24, "to": 27, "section": "03 · CÓMO FUNCIONA", "kind": "photo_split", "kicker": "REGLA PARA HARDWARE TOPE", "title_html": "Blackwell: <span class=\"hl\">no base<\/span> · H200: lupa y aviso", "sub": "Revisión caso por caso con notificación previa al Congreso para modelos H200.", "aside": "Si pides venderlo a China, arrancas en «no»", "source": "TradingKey · LawCommentary · Kharon", "photo": {"id": "huang-rule", "src": "jensen-huang.jpg", "caption": "Jensen Huang · CEO de Nvidia", "sub": "Gama alta bajo lupa federal", "credit": "CC BY 4.0 · A. Eidesvik", "rot": 2.0, "pin": "blue", "pos": "center 18%", "badge": "15 días", "badge_sub": "AVISO PREVIO (H200)", "badge_tone": "blue"}}, {"from": 28, "to": 32, "section": "03 · CÓMO FUNCIONA", "kind": "impact3", "layout": "single", "cards": [{"tone": "win", "tag": "✓ PERMITIDO (1 AÑO)", "title": "Verificar ubicación", "note": "Auditorías, atestación o pings a servidores de referencia."}, {"tone": "lose", "tag": "✕ PROHIBIDO EXIGIR", "title": "Sin «kill switch»", "note": "La ley bloquea obligar botones de apagado remoto."}, {"tone": "mid", "tag": "◆ TRADUCCIÓN", "title": "Rastrear, no freír", "note": "Quieren saber dónde está el chip, no apagarlo a distancia."}]}, {"from": 33, "to": 36, "section": "03 · CÓMO FUNCIONA", "kind": "stat_split", "kicker": "CERRANDO EL ATAJO EN LA NUBE", "title_html": "Alquilar chips por internet <span class=\"hl\">también pide licencia<\/span>", "sub": "Aplica cuando el acceso remoto para entidades restringidas cruza el umbral agregado.", "aside": "Ya no basta estacionarlos fuera del país", "source": "Baker McKenzie · ChipsAct.com (marco BIS nov 2026)", "stat": "12M", "stat_label": "TPP · UMBRAL DE CÓMPUTO REMOTO", "right_tint": "tint-yellow", "stat_tone": "ink"}, {"from": 37, "to": 38, "section": "03 · CÓMO FUNCIONA", "kind": "stat_split", "kicker": "PODER SANCIONADOR · BIS", "title_html": "Sanciones <span class=\"hl\">duplicadas<\/span> y más años para investigar", "sub": "El tope exacto en dólares se omite aquí hasta revisar el texto final promulgado (G02).", "source": "Legal500 · Manufacturing Dive", "stat": "10 años", "stat_label": "PRESCRIPCIÓN PARA INVESTIGAR", "right_tint": "tint-red", "stat_tone": "red"}, {"from": 39, "to": 43, "section": "03 · GIRO POLÍTICO", "kind": "board", "kicker": "TRUMP VS. MAYORÍA BIPARTIDISTA", "title_html": "Amagó con vetar… y <span class=\"hl\">anunció que firmará<\/span>", "sub": "Temía escalar la guerra comercial. Al cierre de esta edición la fecha exacta de firma sigue pendiente (G01).", "aside": "Contra 331–0, la aritmética manda", "source": "Seeking Alpha · Axios · Washington Sun", "photos": [{"id": "p-trump", "src": "donald-trump.jpg", "caption": "Donald Trump", "sub": "Casa Blanca · Plan firma", "credit": "Dominio Público", "x": 48, "y": 54, "w": 344, "h": 432, "rot": -2.6, "pin": "red", "pos": "center 18%", "badge": "NO VETO", "badge_sub": "FIRMA PENDIENTE"}, {"id": "p-cap", "src": "us-capitol.jpg", "caption": "Congreso EE. UU.", "sub": "S. 6088 aprobada", "credit": "CC BY 2.0 · B. Rostad", "x": 436, "y": 388, "w": 392, "h": 318, "rot": 2.6, "pin": "blue", "pos": "center 38%", "badge": "331–0", "badge_sub": "CÁMARA · UNÁNIME", "badge_tone": "blue"}], "links": [{"from": "p-trump", "to": "p-cap", "label": "ARITMÉTICA VETO", "tone": "red", "sag": -125}]}, {"from": 44, "to": 49, "section": "04 · A QUIÉN AFECTA", "kind": "board", "kicker": "MERCADO · 22 DICIEMBRE 2026", "title_html": "Nvidia cae <span class=\"hl\">~4,6%<\/span> tras el voto unánime", "sub": "Cerró alrededor de $134.93 el 22 de diciembre. Ya excluía ingresos directos de gama alta en China; el % indirecto no es público (G03).", "aside": "El mercado odia los candados permanentes", "source": "HeyGotrade · TradingKey (22 dic 2026)", "photos": [{"id": "nv-huang", "src": "jensen-huang.jpg", "caption": "Jensen Huang", "sub": "CEO · Nvidia", "credit": "CC BY 4.0", "x": 54, "y": 50, "w": 326, "h": 416, "rot": -2.4, "pin": "blue", "pos": "center 18%"}, {"id": "nv-hq", "src": "nvidia-hq.jpg", "caption": "Nvidia HQ · Santa Clara", "sub": "Cierre 22 dic 2026", "credit": "CC BY-SA 4.0", "x": 412, "y": 374, "w": 416, "h": 318, "rot": 2.2, "pin": "red", "pos": "center 45%", "badge": "-4.6%", "badge_sub": "NVDA ~$134.93", "badge_tone": "red"}], "links": [{"from": "nv-huang", "to": "nv-hq", "label": "22 DIC 2026", "tone": "blue", "sag": -115}]}, {"from": 50, "to": 55, "section": "04 · A QUIÉN AFECTA", "kind": "board", "layout": "single", "kicker": "CHOQUE GLOBAL DE ACTORES · PIZARRA", "title_html": "Nubes, aliados y <span class=\"hl\">represalias<\/span>", "aside": "Cerrar la puerta acelera hardware propio", "source": "S. 6088 · Baker McKenzie · Corp-Intl", "photos": [{"id": "g-us", "src": "donald-trump.jpg", "caption": "EE. UU. · Casa Blanca", "sub": "Controles S. 6088", "credit": "Dominio Público", "x": 56, "y": 116, "w": 292, "h": 372, "rot": -2.8, "pin": "blue", "pos": "center 18%"}, {"id": "g-nv", "src": "nvidia-hq.jpg", "caption": "Nvidia y nubes", "sub": "Auditorías + 12M TPP", "credit": "CC BY-SA 4.0", "x": 484, "y": 214, "w": 334, "h": 268, "rot": 2.0, "pin": "yellow", "pos": "center 45%"}, {"id": "g-eu", "src": "eu-berlaymont.jpg", "caption": "UE / Países Bajos", "sub": "Rechazo extraterritorial", "credit": "CC BY-SA 2.0", "x": 920, "y": 42, "w": 332, "h": 262, "rot": -1.8, "pin": "yellow", "pos": "center 35%"}, {"id": "g-cn", "src": "beijing-hall.jpg", "caption": "China · Pekín", "sub": "Advierte represalias", "credit": "CC BY-SA 2.0", "x": 1356, "y": 192, "w": 334, "h": 268, "rot": 2.6, "pin": "red", "pos": "center 45%"}], "links": [{"from": "g-us", "to": "g-eu", "label": "REGLAS MATCH", "tone": "blue", "sag": -30}, {"from": "g-us", "to": "g-nv", "label": "LICENCIAS", "tone": "blue", "sag": -35}, {"from": "g-nv", "to": "g-cn", "label": "RESTRICCIÓN", "tone": "red", "sag": 340}, {"from": "g-eu", "to": "g-cn", "label": "EQUIPOS / MATCH", "tone": "yellow", "sag": -24}]}, {"from": 56, "to": 60, "section": "04 · A QUIÉN AFECTA", "kind": "impact3", "layout": "single", "cards": [{"tone": "win", "tag": "▲ QUIÉN GANA", "title": "Auditores y rivales", "note": "Más cumplimiento, más papel y margen fuera de la sanción."}, {"tone": "lose", "tag": "▼ QUIÉN PIERDE", "title": "Cadena global y nubes", "note": "Costos de verificación, auditorías y fricción diplomática."}, {"tone": "mid", "tag": "◆ TU BOLSILLO", "title": "Precio de la IA", "note": "Cómputo más caro y concentración en infraestructura."}]}, {"from": 61, "to": 68, "section": "05 · QUÉ VIGILAR 2027", "kind": "clip", "layout": "single", "kicker": "CIERRE · PRÓXIMO DOMINGO", "title_html": "3 cosas a vigilar — y un <span class=\"hl\">secador de pelo<\/span>", "sub": "1) Firma final y reglamento exacto. 2) Respuesta de China y Europa. 3) Rastreo real en 1 año.", "aside": "Cada domingo: una noticia completa en En Contexto", "source": "Suscríbete · Comenta si el candado frena o solo encarece"}]};
+const stage = document.getElementById('stage');
+const secPill = document.getElementById('sec-pill');
+const capBox = document.getElementById('cap-box');
+const pfill = document.getElementById('pfill');
+
+const clamp01 = (v) => Math.max(0, Math.min(1, v));
+const easeOut = (t) => 1 - Math.pow(1 - clamp01(t), 3);
+
+function findRow(t) {
+  for (let i = 0; i < DATA.rows.length; i++) {
+    const r = DATA.rows[i];
+    if (t >= r.start && t <= r.end + 0.65) return i;
+    if (t < r.start) return Math.max(0, i - 1);
+  }
+  return DATA.rows.length - 1;
+}
+
+function findBeat(lineIdx) {
+  let cur = DATA.beats[0] || { section: 'EN CONTEXTO', kind: 'clip', title: DATA.title };
+  for (const b of DATA.beats) {
+    if (lineIdx >= b.from && lineIdx <= b.to) return b;
+    if (lineIdx >= b.from) cur = b;
+  }
+  return cur;
+}
+
+let activeBeatKey = '';
+
+function renderHairDryerProp() {
+  return `<svg class="prop-svg" viewBox="0 0 600 440" xmlns="http://www.w3.org/2000/svg">
+    <!-- Server rack -->
+    <rect x="330" y="60" width="210" height="310" rx="22" fill="#1E5B84" opacity="0.22"/>
+    <rect x="318" y="48" width="210" height="310" rx="22" fill="#14191F" stroke="#14191F" stroke-width="6"/>
+    <rect x="342" y="84" width="162" height="36" rx="8" fill="#283442"/>
+    <circle cx="366" cy="102" r="7" fill="#167A5B"/>
+    <rect x="342" y="138" width="162" height="36" rx="8" fill="#283442"/>
+    <circle cx="366" cy="156" r="7" fill="#F2C94C"/>
+    <!-- peeled serial sticker -->
+    <g id="sticker" transform="translate(348,210) rotate(-6)">
+      <rect x="0" y="0" width="152" height="58" rx="10" fill="#F2C94C" stroke="#14191F" stroke-width="5"/>
+      <rect x="14" y="15" width="90" height="10" rx="4" fill="#14191F"/>
+      <rect x="14" y="34" width="122" height="9" rx="4" fill="#14191F" opacity="0.55"/>
+    </g>
+    <text x="423" y="328" text-anchor="middle" fill="#9AA6B2" font-family="JetBrains Mono, monospace" font-weight="800" font-size="18">CAJA «FALSA»</text>
+    <!-- Hair dryer -->
+    <g id="dryer" transform="translate(38,145)">
+      <rect x="36" y="70" width="44" height="130" rx="14" fill="#D63B2F" stroke="#14191F" stroke-width="6"/>
+      <rect x="10" y="12" width="164" height="84" rx="42" fill="#D63B2F" stroke="#14191F" stroke-width="6"/>
+      <rect x="166" y="24" width="46" height="60" rx="12" fill="#14191F"/>
+      <!-- heat wave lines -->
+      <path d="M226,38 Q248,28 270,38 T314,38" fill="none" stroke="#F2C94C" stroke-width="7" stroke-linecap="round"/>
+      <path d="M226,56 Q248,46 270,56 T314,56" fill="none" stroke="#D63B2F" stroke-width="7" stroke-linecap="round"/>
+      <path d="M226,74 Q248,64 270,74 T314,74" fill="none" stroke="#F2C94C" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <rect x="52" y="378" width="214" height="36" rx="10" fill="#F2C94C" stroke="#14191F" stroke-width="4"/>
+    <text x="159" y="402" text-anchor="middle" fill="#14191F" font-family="JetBrains Mono, monospace" font-weight="800" font-size="15">EXPEDIENTE DOJ</text>
+  </svg>`;
+}
+
+function polaroidHTML(p, cls = '') {
+  const pinCls = p.pin ? ` ${p.pin}` : '';
+  const posStyle = p.pos ? `object-position:${p.pos};` : '';
+  const badge = p.badge ? `<div class="pol-badge ${p.badge_tone || ''}">${p.badge}${p.badge_sub ? `<small>${p.badge_sub}</small>` : ''}</div>` : '';
+  return `<div class="ec-polaroid ${cls}">
+    <span class="ec-polaroid-pin${pinCls}"></span>
+    <div class="ec-polaroid-frame">
+      <img src="assets/media/${p.src}" alt="${p.caption || ''}" style="${posStyle}">
+      ${p.credit ? `<div class="ec-credit-tag">${p.credit}</div>` : ''}
+    </div>
+    <div class="ec-polaroid-chin">
+      <div class="ec-polaroid-title">${p.caption || ''}</div>
+      ${p.sub ? `<div class="ec-polaroid-sub">${p.sub}</div>` : ''}
+    </div>
+    ${badge}
+  </div>`;
+}
+
+function renderBoardStrings(links, photos, vw, vh, progress) {
+  const byId = Object.fromEntries(photos.map(p => [p.id, p]));
+  let strings = '';
+  let labels = '';
+  links.forEach((lnk, i) => {
+    const a = byId[lnk.from], b = byId[lnk.to];
+    if (!a || !b) return;
+    const x1 = a.x + a.w / 2, y1 = a.y + 4;
+    const x2 = b.x + b.w / 2, y2 = b.y + 4;
+    const sag = lnk.sag != null ? lnk.sag : 42;
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2 + sag;
+    const col = lnk.tone === 'red' ? '#D63B2F' : (lnk.tone === 'yellow' ? '#C99610' : '#1E5B84');
+    const local = easeOut((progress - i * 0.14) / 0.45);
+    const dash = 1400;
+    const off = ((1 - local) * dash).toFixed(1);
+    strings += `<path d="M${x1.toFixed(1)},${y1.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${x2.toFixed(1)},${y2.toFixed(1)}" fill="none" stroke="rgba(20,25,31,0.18)" stroke-width="6" stroke-linecap="round" transform="translate(0,4)" stroke-dasharray="${dash}" stroke-dashoffset="${off}"/>`;
+    strings += `<path d="M${x1.toFixed(1)},${y1.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${x2.toFixed(1)},${y2.toFixed(1)}" fill="none" stroke="${col}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${dash}" stroke-dashoffset="${off}"/>`;
+    if (lnk.label) {
+      const lx = lnk.lx != null ? lnk.lx : (0.25 * x1 + 0.5 * mx + 0.25 * x2);
+      const ly = lnk.ly != null ? lnk.ly : (0.25 * y1 + 0.5 * my + 0.25 * y2);
+      const lw = Math.max(96, lnk.label.length * 10.5 + 24);
+      const fillBg = lnk.tone === 'red' ? '#D63B2F' : (lnk.tone === 'yellow' ? '#F2C94C' : '#1E5B84');
+      const txtCol = lnk.tone === 'yellow' ? '#14191F' : '#FFFFFF';
+      labels += `<g opacity="${easeOut((local - 0.35) / 0.65).toFixed(3)}">
+        <rect x="${(lx - lw / 2).toFixed(1)}" y="${(ly - 17).toFixed(1)}" width="${lw.toFixed(1)}" height="34" rx="9" fill="${fillBg}" stroke="#14191F" stroke-width="3"/>
+        <text x="${lx.toFixed(1)}" y="${(ly + 6).toFixed(1)}" text-anchor="middle" fill="${txtCol}" font-family="JetBrains Mono, monospace" font-weight="800" font-size="14">${lnk.label}</text>
+      </g>`;
+    }
+  });
+  return { strings, labels };
+}
+
+function renderBeatDOM(b) {
+  stage.className = b.layout === 'single' ? 'single' : 'split-2';
+  secPill.textContent = b.section || 'EN CONTEXTO';
+
+  if (b.kind === 'hook_dryer') {
+    stage.innerHTML = `
+      <div class="card has-rec rec">
+        <div>
+          <div class="kicker"><i></i>${b.kicker}</div>
+          <div class="big-title xl">${b.title_html}</div>
+          <p class="body-txt">${b.sub || ''}</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          ${b.aside ? `<div class="aside-note">${b.aside}</div>` : ''}
+          ${b.source ? `<div class="src-row"><span class="src-pill">FUENTE</span>${b.source}</div>` : ''}
+        </div>
+      </div>
+      <div class="card tint-blue ink-sh" style="padding:26px;">
+        <div class="kicker blue"><i></i>TRÁMITE DE CONTRABANDO</div>
+        <div class="viz-wrap">${renderHairDryerProp()}</div>
+      </div>`;
+  } else if (b.kind === 'photo_split') {
+    const p = b.photo || {};
+    stage.innerHTML = `
+      <div class="card rec">
+        <div>
+          <div class="kicker"><i></i>${b.kicker}</div>
+          <div class="big-title">${b.title_html}</div>
+          <p class="body-txt">${b.sub || ''}</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          ${b.aside ? `<div class="aside-note">${b.aside}</div>` : ''}
+          ${b.source ? `<div class="src-row"><span class="src-pill">FUENTE</span>${b.source}</div>` : ''}
+        </div>
+      </div>
+      <div class="board-wrap" style="padding:46px 56px;display:flex;align-items:center;justify-content:center;">
+        <div class="pol-slot" id="hero-pol" data-rot="${p.rot ?? -1.8}" style="position:relative;width:100%;height:100%;transform:rotate(${p.rot ?? -1.8}deg);">
+          ${polaroidHTML(p)}
+        </div>
+      </div>`;
+  } else if (b.kind === 'board') {
+    const photos = b.photos || [];
+    const bw = b.layout === 'single' ? 1736 : 870;
+    const bh = b.layout === 'single' ? 560 : 792;
+    const pols = photos.map(p => `
+      <div class="pol-slot" data-pid="${p.id}" data-rot="${p.rot || 0}" style="left:${p.x}px;top:${p.y}px;width:${p.w}px;height:${p.h}px;transform:rotate(${p.rot || 0}deg);">
+        ${polaroidHTML(p)}
+      </div>`).join('');
+    if (b.layout === 'single') {
+      stage.innerHTML = `
+        <div class="card ink-sh" style="padding:26px 32px;gap:16px;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;">
+            <div>
+              <div class="kicker"><i></i>${b.kicker}</div>
+              <div class="big-title" style="font-size:44px;margin:8px 0 0;">${b.title_html}</div>
+            </div>
+            ${b.aside ? `<div class="aside-note" style="flex-shrink:0;">${b.aside}</div>` : ''}
+          </div>
+          <div class="board-wrap" id="board-canvas" style="flex:1;min-height:0;" data-bw="${bw}" data-bh="${bh}">
+            <svg class="ec-board-strings" id="board-strings" viewBox="0 0 ${bw} ${bh}" preserveAspectRatio="none"></svg>
+            ${pols}
+            <svg class="ec-board-labels" id="board-labels" viewBox="0 0 ${bw} ${bh}" preserveAspectRatio="none"></svg>
+          </div>
+          ${b.source ? `<div class="src-row" style="margin-top:0;"><span class="src-pill">FUENTE</span>${b.source}</div>` : ''}
+        </div>`;
+    } else {
+      stage.innerHTML = `
+        <div class="card rec">
+          <div>
+            <div class="kicker"><i></i>${b.kicker}</div>
+            <div class="big-title">${b.title_html}</div>
+            <p class="body-txt">${b.sub || ''}</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            ${b.aside ? `<div class="aside-note">${b.aside}</div>` : ''}
+            ${b.source ? `<div class="src-row"><span class="src-pill">FUENTE</span>${b.source}</div>` : ''}
+          </div>
+        </div>
+        <div class="board-wrap" id="board-canvas" data-bw="${bw}" data-bh="${bh}">
+          <svg class="ec-board-strings" id="board-strings" viewBox="0 0 ${bw} ${bh}" preserveAspectRatio="none"></svg>
+          ${pols}
+          <svg class="ec-board-labels" id="board-labels" viewBox="0 0 ${bw} ${bh}" preserveAspectRatio="none"></svg>
+        </div>`;
+    }
+  } else if (b.kind === 'stat_split') {
+    stage.innerHTML = `
+      <div class="card rec">
+        <div>
+          <div class="kicker"><i></i>${b.kicker}</div>
+          <div class="big-title">${b.title_html}</div>
+          <p class="body-txt">${b.sub || ''}</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          ${b.aside ? `<div class="aside-note">${b.aside}</div>` : ''}
+          ${b.source ? `<div class="src-row"><span class="src-pill">FUENTE</span>${b.source}</div>` : ''}
+        </div>
+      </div>
+      <div class="card ${b.right_tint || 'tint-yellow'} ink-sh" style="justify-content:center;align-items:center;text-align:center;">
+        <div class="stat-hero ${b.stat_tone || ''}">${b.stat}</div>
+        <div class="stat-sub">${b.stat_label || ''}</div>
+      </div>`;
+  } else if (b.kind === 'flow') {
+    stage.innerHTML = `
+      <div class="card ink-sh">
+        <div>
+          <div class="kicker blue"><i></i>${b.kicker}</div>
+          <div class="big-title" style="font-size:48px;margin-bottom:8px;">${b.title_html}</div>
+        </div>
+        <div class="viz-wrap" id="viz-slot"></div>
+        ${b.source ? `<div class="src-row"><span class="src-pill">FUENTE</span>${b.source}</div>` : ''}
+      </div>`;
+  } else if (b.kind === 'bars') {
+    stage.innerHTML = `
+      <div class="card">
+        <div>
+          <div class="kicker blue"><i></i>${b.kicker}</div>
+          <div class="big-title" style="font-size:50px;">${b.title_html}</div>
+          <p class="body-txt">${b.sub || ''}</p>
+        </div>
+        ${b.source ? `<div class="src-row"><span class="src-pill">FUENTE</span>${b.source}</div>` : ''}
+      </div>
+      <div class="card ink-sh">
+        <div class="kicker"><i></i>${b.chart_label || 'DATO VERIFICADO'}</div>
+        <div class="viz-wrap" id="viz-slot"></div>
+      </div>`;
+  } else if (b.kind === 'timeline') {
+    const tlPols = (b.photos || []).map(p => `
+      <div class="pol-slot" data-pid="${p.id}" data-rot="${p.rot || 0}" style="left:${p.x}px;top:${p.y}px;width:${p.w}px;height:${p.h}px;transform:rotate(${p.rot || 0}deg);">
+        ${polaroidHTML(p)}
+      </div>`).join('');
+    const tlLayer = tlPols ? `<div class="tl-pol-layer"><svg class="tl-str-svg" id="tl-str-svg" viewBox="0 0 1712 228"></svg>${tlPols}</div>` : '';
+    stage.innerHTML = `
+      <div class="card" style="padding:26px 38px;gap:6px;">
+        <div>
+          <div class="kicker blue"><i></i>${b.kicker}</div>
+          <div class="big-title" style="font-size:40px;margin:8px 0 4px;">${b.title_html}</div>
+        </div>
+        ${tlLayer}
+        <div class="viz-wrap" id="viz-slot" style="max-height:300px;margin-top:-22px;align-items:flex-start;"></div>
+        ${b.source ? `<div class="src-row" style="margin-top:0;"><span class="src-pill">FUENTE</span>${b.source}</div>` : ''}
+      </div>`;
+  } else if (b.kind === 'nodes') {
+    stage.innerHTML = `
+      <div class="card">
+        <div>
+          <div class="kicker"><i></i>${b.kicker}</div>
+          <div class="big-title" style="font-size:50px;">${b.title_html}</div>
+          <p class="body-txt">${b.sub || ''}</p>
+        </div>
+        ${b.aside ? `<div class="aside-note">${b.aside}</div>` : ''}
+      </div>
+      <div class="card ink-sh">
+        <div class="kicker blue"><i></i>MAPA DE ACTORES</div>
+        <div class="viz-wrap" id="viz-slot"></div>
+      </div>`;
+  } else if (b.kind === 'impact3') {
+    const cols = (b.cards || []).map(c => `
+      <div class="imp-card ${c.tone || 'mid'}">
+        <div class="imp-tag">${c.tag}</div>
+        <div class="imp-h">${c.title}</div>
+        <div class="imp-p">${c.note}</div>
+      </div>`).join('');
+    stage.innerHTML = `<div class="impact-3">${cols}</div>`;
+  } else if (b.kind === 'map') {
+    stage.innerHTML = `
+      <div class="card">
+        <div>
+          <div class="kicker blue"><i></i>${b.kicker}</div>
+          <div class="big-title" style="font-size:50px;">${b.title_html}</div>
+          <p class="body-txt">${b.sub || ''}</p>
+        </div>
+        ${b.source ? `<div class="src-row"><span class="src-pill">FUENTE</span>${b.source}</div>` : ''}
+      </div>
+      <div class="card ink-sh" style="padding:18px;overflow:hidden;">
+        <div class="viz-wrap" id="viz-slot"></div>
+      </div>`;
+  } else {
+    stage.innerHTML = `
+      <div class="card rec">
+        <div>
+          <div class="kicker"><i></i>${b.kicker || 'EN CONTEXTO'}</div>
+          <div class="big-title">${b.title_html || ''}</div>
+          <p class="body-txt">${b.sub || ''}</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          ${b.aside ? `<div class="aside-note">${b.aside}</div>` : ''}
+          ${b.source ? `<div class="src-row"><span class="src-pill">FUENTE</span>${b.source}</div>` : ''}
+        </div>
+      </div>`;
+  }
+}
+
+function renderAt(t) {
+  const total = Math.max(1, DATA.duration);
+  pfill.style.width = `${(clamp01(t / total) * 100).toFixed(2)}%`;
+
+  const rowIdx = findRow(t);
+  const row = DATA.rows[rowIdx] || DATA.rows[0];
+  const b = findBeat(rowIdx);
+  const bKey = `${b.from}-${b.to}-${b.kind}`;
+  if (bKey !== activeBeatKey) {
+    activeBeatKey = bKey;
+    renderBeatDOM(b);
+  }
+
+  const bStart = (DATA.rows[b.from] || row).start;
+  const bEnd = (DATA.rows[b.to] || row).end;
+  const bp = clamp01((t - bStart) / Math.max(0.8, Math.min(4.0, bEnd - bStart)));
+
+  // Highlighter sweep
+  const hlp = easeOut((t - bStart) / 0.85);
+  document.querySelectorAll('.hl').forEach(el => el.style.setProperty('--p-hl', hlp.toFixed(3)));
+
+  // Subtle deterministic enter lift on stage cards
+  const lift = easeOut((t - bStart) / 0.35);
+  stage.style.opacity = (0.35 + lift * 0.65).toFixed(3);
+  stage.style.transform = `translateY(${((1 - lift) * 14).toFixed(1)}px)`;
+
+  // Dynamic Polaroid board animations (drop-in + drawn string connections)
+  if (b.kind === 'board' || b.kind === 'photo_split' || (b.kind === 'timeline' && (b.photos || []).length)) {
+    const photos = b.photos || (b.photo ? [b.photo] : []);
+    document.querySelectorAll('.pol-slot').forEach((el, idx) => {
+      const rot = parseFloat(el.dataset.rot ?? (photos[idx] ? photos[idx].rot : 0) ?? 0);
+      const local = easeOut((t - bStart - idx * 0.14) / 0.55);
+      el.style.opacity = local.toFixed(3);
+      const dropY = (1 - local) * -22;
+      const sway = Math.sin(t * 1.15 + idx * 1.9) * 0.55;
+      el.style.transform = `translateY(${dropY.toFixed(1)}px) rotate(${(rot + sway).toFixed(2)}deg)`;
+    });
+    const bstr = document.getElementById('board-strings');
+    const blbl = document.getElementById('board-labels');
+    const bcvs = document.getElementById('board-canvas');
+    if (bstr && bcvs) {
+      const bw = Number(bcvs.dataset.bw || 1736), bh = Number(bcvs.dataset.bh || 560);
+      const res = renderBoardStrings(b.links || [], photos, bw, bh, clamp01((t - bStart - 0.18) / 1.4));
+      bstr.innerHTML = res.strings;
+      if (blbl) blbl.innerHTML = res.labels;
+    }
+    const tlStr = document.getElementById('tl-str-svg');
+    if (tlStr) {
+      const dots = b.photo_anchors || [];
+      let s = '';
+      dots.forEach((a, i) => {
+        const p = (b.photos || []).find(ph => ph.id === a.from);
+        if (!p) return;
+        const x1 = p.x + p.w / 2, y1 = p.y + p.h - 4;
+        const local = easeOut((t - bStart - 0.25 - i * 0.15) / 0.4);
+        const y2 = y1 + (286 - y1) * local;
+        s += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${a.tx.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${a.tone === 'red' ? '#D63B2F' : '#1E5B84'}" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/>`;
+      });
+      tlStr.innerHTML = s;
+    }
+  }
+
+  // Dynamic SVG modules
+  const slot = document.getElementById('viz-slot');
+  if (slot) {
+    if (b.kind === 'flow') ECKit.drawFlowDiagram(slot, b.steps || [], bp);
+    else if (b.kind === 'bars') ECKit.drawBarChart(slot, b.bars || [], bp);
+    else if (b.kind === 'timeline') ECKit.drawTimeline(slot, b.events || [], bp);
+    else if (b.kind === 'nodes') ECKit.drawNetworkNodes(slot, b.nodes || [], b.edges || [], bp);
+    else if (b.kind === 'map') ECKit.drawRouteMap(slot, { label: b.map_label || 'DESVÍO' }, bp);
+  }
+
+  // Hair dryer gentle shake animation on hook beat
+  const sticker = document.getElementById('sticker');
+  if (sticker) {
+    const wob = Math.sin(t * 7.0) * 4.5;
+    sticker.setAttribute('transform', `translate(348,${(210 - bp * 18).toFixed(1)}) rotate(${(-6 + wob).toFixed(1)})`);
+  }
+
+  // Karaoke word-by-word captions (show compact window of active line)
+  const words = row.words || [];
+  if (words.length) {
+    capBox.innerHTML = words.map(w => {
+      const cls = t >= w.s && t < w.e ? 'w active' : (t >= w.e ? 'w done' : 'w');
+      return `<span class="${cls}">${w.w}</span>`;
+    }).join(' ');
+  } else {
+    capBox.textContent = row.text || '';
+  }
+}
+
+window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
+renderAt(0);
+window.__hf = window.__hf || {};
+window.__hf.buildReady = window.__hf.buildReady || {};
+window.__hf.buildReady['nvidia-chips-ia-china-16x9'] = Promise.resolve(true);
+</script>
+</body>
+</html>

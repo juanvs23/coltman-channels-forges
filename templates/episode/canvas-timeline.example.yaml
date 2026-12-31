@@ -1,0 +1,66 @@
+# Master Persistent-Canvas Timeline Template
+# Validates with:
+#   python3 tools/canvas_lint.py <channel_id> <this_file> [--segmented <segmented.yaml>] [--sfx-cues <sfx-cues.yaml>]
+#
+# Rules enforced:
+#   1. Animation density & beat pacing (min_beats_long, min_animations_per_minute, max_seconds_per_beat)
+#   2. Narration coordination (monotonic at_s, optional line_id anchor in segmented script, within duration_s)
+#   3. Anti-calco: `on_screen_text` shows labels/metrics/acronyms/diagrams — NEVER parrots `narration_text`
+#   4. Every sfx_required animation matches a cue in assets/sfx/manifest.json allowed by assets/sfx/animation-map.yaml
+
+duration_s: 60.0
+
+beats:
+  - id: b01
+    board: main_board
+    line_id: l001
+    at_s: 0.0
+    narration_text: "Durante años nos repitieron que el cifrado tradicional hacía más lenta toda la red corporativa."
+    on_screen_text: "MTTR · -42% latencia · ChaCha20 vs AES-GCM"
+    animations:
+      - motion: spawn
+        at_s: 0.4
+      - motion: highlight
+        at_s: 6.5
+
+  - id: b02
+    board: main_board
+    line_id: l002
+    at_s: 20.0
+    narration_text: "La arquitectura moderna recorta saltos innecesarios y deja únicamente la negociación esencial."
+    on_screen_text: "UDP :51820 · 1-RTT · 4,000 LoC"
+    animations:
+      - motion: slide
+        at_s: 20.2
+      - motion: verify
+        at_s: 28.0
+
+  - id: b03
+    board: benchmark_board
+    line_id: l003
+    at_s: 42.0
+    narration_text: "Cuando los paquetes cruzan tres continentes, la diferencia real aparece en el bolsillo del equipo."
+    on_screen_text: "Throughput: 940 Mbps · CPU: 18% · $0/mes"
+    animations:
+      - motion: board_transition
+        at_s: 42.0
+      - motion: type
+        at_s: 46.5
+
+# Inline SFX cues (or pass an external sfx-cues.yaml matching tools/sfx_mix.py format)
+sfx_cues:
+  - name: pop
+    at_s: 0.4
+    volume: 0.22
+  - name: whoosh-short
+    at_s: 20.2
+    volume: 0.18
+  - name: chime
+    at_s: 28.0
+    volume: 0.20
+  - name: whoosh
+    at_s: 42.0
+    volume: 0.20
+  - name: typing
+    at_s: 46.5
+    volume: 0.16

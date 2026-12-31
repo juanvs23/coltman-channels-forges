@@ -1,0 +1,50 @@
+# Deterministic Visual Layout Contract — Dato vs Dato
+# Enforced by: python3 tools/layout_lint.py dato-a-dato <episode_dir>
+channel: dato-a-dato
+brand_version: "v3 (tablero-laboratorio)"
+visual_register: channels/dato-a-dato/visual-register.md
+templates_dir: channels/dato-a-dato/templates/components
+
+# 2 fixed recurring presenters (derived from approved character-rig.js studio)
+host_assets:
+  - channels/dato-a-dato/assets/branding/host-dato-ref.png
+  - channels/dato-a-dato/assets/branding/host-mito-ref.png
+default_style: 2d
+host_traits: null
+
+palette:
+  board: "#222326"
+  stage_dark: "#15171A"
+  dato: "#03F7FD"
+  mito: "#FD8B03"
+  ink_light: "#F2F6F7"
+  ink_soft: "#9BB0B7"
+  verified: "#18A87A"
+  nuance: "#F5A623"
+
+rules:
+  forbid_ass_marquees: true
+  forbid_top_right_bug: true
+  require_brand_v3_overlays: false
+  require_thumbnail_1280x720: true
+  thumbnail_max_mb: 2.0
+  min_duration_min: 9.0
+  require_host_in_episode: true
+  require_all_hosts: true
+  require_faction: false
+  short_max_duration_s: 90.0
+  shorts_expected: 3
+
+canvas_rules:
+  min_beats_long: 12
+  min_animations_per_minute: 4.0
+  max_seconds_per_beat: 40.0
+  max_narration_overlap: 0.55
+  sfx_sync_tolerance_s: 0.25
+
+short_endcard:
+  bg: "#222326"
+  fg: "#F2F6F7"
+  accent: "#03F7FD"
+  sub: "#9BB0B7"
+  headline: "DATO COMPLETO EN YOUTUBE"

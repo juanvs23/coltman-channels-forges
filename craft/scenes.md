@@ -415,6 +415,55 @@ music/visual intent), and `tools/guion.py` forwards them verbatim. The
 assembler consumes them per scene: music cues grouped by type, one image per
 visual intent, banner/ticker overlays where the intent carries them.
 
+## Persistent visual world
+
+The narrator is never paired with disposable slides or a keyword-matching
+template picker (`pick_visual(text)`). Instead, the narrator guides the viewer
+through a **persistent visual world** that updates state on each beat, so the
+viewer builds spatial memory across the episode rather than resetting every few
+seconds.
+
+The channel profile selects the mode via `image.visual_model`:
+
+- **`persistent-canvas`** (explainer / technical channels — e.g.
+  `technical-documentation`, `curious-facts`, `current-affairs`): **never** a
+  flat mind map of uniform boxes and dashed lines. Combine two complementary
+  visual grammars inside a coherent canvas (one board/section per pillar,
+  camera framing the active focus zone without microscopic text):
+  1. **Progressive flow diagram:** an architecture or process diagram that
+     *grows* node-by-node as the narrator explains (adding arrows, layers,
+     states, real brand/tool icons).
+  2. **Bespoke visual proof per beat:** giant compared/crossed-out metrics,
+     comparison bars, lookup grids, tables, curves, check/X matrices, terminal
+     or code diffs, and highlighted source excerpts. Use 1 consistent color
+     per semantic meaning (pass/win, cost/warning, fail/danger, neutral/alt).
+- **`persistent-scene`** (narrative / dramatic / lore channels — e.g.
+  `dramatic-history`, `fiction-original`, `lore-canon`): avoid static
+  slideshow pans over unrelated art. Combine three storytelling tools inside
+  continuous staging (2.5D/parallax planes, palette tied to faction/act,
+  ~4.9–5.5 s shot rhythm in dynamic sequences):
+  1. **Cinematic scene plates** (rich environmental/character framing with
+     subtle camera motion and zero UI clutter).
+  2. **Sobriety tactical inserts** (dark maps, route arcs, force counts, or
+     minimal timelines — only when explaining strategy, geography, or figures).
+  3. **Persistent diorama staging** (characters remaining inside the same
+     location across dialogue/confrontation beats instead of resetting frame).
+
+Empirical ES rhythm bands (audited across 18 benchmark videos,
+`tests/e2e/competitor-benchmarks/README.md` — reference only, never copied):
+- Technical explainer: `158–183 WPM`, micro-pauses `~0.42–0.46 s`, tight `LRA 1.5–3.3 LU`.
+- Current affairs / editorial: `175–212 WPM`, `LRA 4.3–6.4 LU`.
+- Science / curiosity: `145–171 WPM`, expressive pitch (`13–21 st`).
+- History / mystery / lore narration: `130–159 WPM`, `LRA 2.9–8.4 LU`.
+
+Declare visual intent **declaratively per beat** (`board_id` / `scene_id`,
+`layout_type`, `camera_focus`, `action`/`reveal`, and `sfx` cue), separate
+from the narration text. Narration carries the human story, intuition,
+analogies, and subtitle — **never** a phone-book recital of dense acronyms,
+RFCs, flags, hashes, or raw parameter names; those fine technical details stay
+on screen inside the infographic/overlay for viewers who pause to inspect them.
+Never duplicate the spoken sentence as a paragraph card on stage.
+
 ## The compression pass
 
 Every revision pass must answer two questions, not one:

@@ -1,0 +1,2327 @@
+{
+  "title": "desde-el-inmaterium/cap-003-guerra-en-el-cielo-v4",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Antes de que la humanidad encendiera su primer fuego, la galaxia ya conocía una guerra que no dejó nombre para los vivos.",
+      "file": "line-0000.wav",
+      "duration_s": 7.283,
+      "pause_after_ms": 820,
+      "trimmed_ms": 856
+    },
+    {
+      "index": 1,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No había Imperio.",
+      "file": "line-0001.wav",
+      "duration_s": 1.278,
+      "pause_after_ms": 520,
+      "trimmed_ms": 591
+    },
+    {
+      "index": 2,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No había Terra.",
+      "file": "line-0002.wav",
+      "duration_s": 1.159,
+      "pause_after_ms": 520,
+      "trimmed_ms": 792
+    },
+    {
+      "index": 3,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No había cruzadas ni primarcas ni legiones vestidas con ceramita.",
+      "file": "line-0003.wav",
+      "duration_s": 4.072,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1234
+    },
+    {
+      "index": 4,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Solo había un cielo viejo, habitado por razas que hoy son polvo entre nebulosas, y una herida tan honda que sesenta millones de años después todavía sangra en cada planeta que tocas.",
+      "file": "line-0004.wav",
+      "duration_s": 11.084,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1211
+    },
+    {
+      "index": 5,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Escucha desde aquí.",
+      "file": "line-0005.wav",
+      "duration_s": 1.427,
+      "pause_after_ms": 520,
+      "trimmed_ms": 849
+    },
+    {
+      "index": 6,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Desde el Inmaterium el tiempo no corre como un río obediente.",
+      "file": "line-0006.wav",
+      "duration_s": 3.48,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1628
+    },
+    {
+      "index": 7,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Se dobla.",
+      "file": "line-0007.wav",
+      "duration_s": 0.895,
+      "pause_after_ms": 520,
+      "trimmed_ms": 893
+    },
+    {
+      "index": 8,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Se parte.",
+      "file": "line-0008.wav",
+      "duration_s": 1.0,
+      "pause_after_ms": 520,
+      "trimmed_ms": 474
+    },
+    {
+      "index": 9,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Vuelve una y otra vez sobre el mismo error, como un dedo buscando una espina que nunca terminó de salir.",
+      "file": "line-0009.wav",
+      "duration_s": 6.438,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1469
+    },
+    {
+      "index": 10,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Desde esta orilla, las guerras que tú llamas historia son apenas chispas cayendo sobre cenizas mucho más antiguas.",
+      "file": "line-0010.wav",
+      "duration_s": 7.494,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1202
+    },
+    {
+      "index": 11,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Esta es una antología sobre esa primera caída.",
+      "file": "line-0011.wav",
+      "duration_s": 3.191,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1314
+    },
+    {
+      "index": 12,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Tres testigos distintos.",
+      "file": "line-0012.wav",
+      "duration_s": 2.036,
+      "pause_after_ms": 520,
+      "trimmed_ms": 716
+    },
+    {
+      "index": 13,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Tres momentos en que la galaxia decidió cambiar lo que era por algo que ya no sabía detener.",
+      "file": "line-0013.wav",
+      "duration_s": 5.447,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1461
+    },
+    {
+      "index": 14,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Ninguno de los tres entendió el tamaño del incendio cuando encendió su primera cerilla.",
+      "file": "line-0014.wav",
+      "duration_s": 5.36,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1304
+    },
+    {
+      "index": 15,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y aquí, en Desde el Inmaterium, no abrimos el pasado para admirar ruinas bonitas.",
+      "file": "line-0015.wav",
+      "duration_s": 5.2,
+      "pause_after_ms": 680,
+      "trimmed_ms": 860
+    },
+    {
+      "index": 16,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Lo abrimos para recordar la pregunta que hoy vuelve a latir bajo cada trono y cada estrella muerta: qué le ocurre a un pueblo cuando prefiere vencer a seguir siendo él mismo.",
+      "file": "line-0016.wav",
+      "duration_s": 9.78,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1598
+    },
+    {
+      "index": 17,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Quédate conmigo.",
+      "file": "line-0017.wav",
+      "duration_s": 1.338,
+      "pause_after_ms": 520,
+      "trimmed_ms": 938
+    },
+    {
+      "index": 18,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El primer relato ocurre bajo un sol que nunca aprendió a perdonar.",
+      "file": "line-0018.wav",
+      "duration_s": 4.304,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1164
+    },
+    {
+      "index": 19,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El viento de aquella dinastía no traía lluvia.",
+      "file": "line-0019.wav",
+      "duration_s": 3.017,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1209
+    },
+    {
+      "index": 20,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Traía polvo metálico y el calor seco de una estrella que envenenaba la sangre de todo lo que respiraba bajo su luz.",
+      "file": "line-0020.wav",
+      "duration_s": 7.461,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1165
+    },
+    {
+      "index": 21,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Sorekh tenía menos años que un árbol joven en cualquier mundo templado, pero ya conocía el peso de una losa de obsidiana sobre el pecho de su hermano mayor.",
+      "file": "line-0021.wav",
+      "duration_s": 10.74,
+      "pause_after_ms": 820,
+      "trimmed_ms": 2194
+    },
+    {
+      "index": 22,
+      "voice": "bibliotecario-negro-v3",
+      "text": "En los mundos necrontyr, la muerte no era una visita rara de la vejez.",
+      "file": "line-0022.wav",
+      "duration_s": 5.973,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1573
+    },
+    {
+      "index": 23,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Era una vecina puntual.",
+      "file": "line-0023.wav",
+      "duration_s": 2.574,
+      "pause_after_ms": 520,
+      "trimmed_ms": 212
+    },
+    {
+      "index": 24,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Vivían en casas pensadas para no durar, escribían nombres sobre piedras que sí durarían y levantaban necrópolis más grandes que las ciudades de los vivos.",
+      "file": "line-0024.wav",
+      "duration_s": 9.792,
+      "pause_after_ms": 820,
+      "trimmed_ms": 507
+    },
+    {
+      "index": 25,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Todo porque el sol que los alumbraba les había acortado la carne desde el principio.",
+      "file": "line-0025.wav",
+      "duration_s": 5.094,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1292
+    },
+    {
+      "index": 26,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Dicen los registros más antiguos que, antes de alzar un solo arma contra el cielo, los necrontyr aprendieron a contar sus días como se cuenta el agua en un desierto.",
+      "file": "line-0026.wav",
+      "duration_s": 10.295,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1036
+    },
+    {
+      "index": 27,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Cada mañana tenía un precio.",
+      "file": "line-0027.wav",
+      "duration_s": 1.987,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1206
+    },
+    {
+      "index": 28,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Cada hijo nacido era un reloj empezando a descontar horas hacia el mismo destino.",
+      "file": "line-0028.wav",
+      "duration_s": 4.868,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1831
+    },
+    {
+      "index": 29,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Sorekh era escriba de los sepulcros bajos.",
+      "file": "line-0029.wav",
+      "duration_s": 3.177,
+      "pause_after_ms": 680,
+      "trimmed_ms": 852
+    },
+    {
+      "index": 30,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No era un faerón ni un general con flotas bajo su mando.",
+      "file": "line-0030.wav",
+      "duration_s": 3.405,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1146
+    },
+    {
+      "index": 31,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Era el hombre que grababa en la roca la edad exacta de quienes caían, sus linajes y las promesas que no habían alcanzado a cumplir.",
+      "file": "line-0031.wav",
+      "duration_s": 8.286,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1490
+    },
+    {
+      "index": 32,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Ese oficio le enseñó dos cosas antes de cumplir la mitad de su vida.",
+      "file": "line-0032.wav",
+      "duration_s": 5.101,
+      "pause_after_ms": 680,
+      "trimmed_ms": 646
+    },
+    {
+      "index": 33,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La primera era que los ricos y los pobres morían con la misma rapidez cuando el sol apretaba el verano.",
+      "file": "line-0033.wav",
+      "duration_s": 6.694,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1363
+    },
+    {
+      "index": 34,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La segunda era que el orgullo crece más deprisa que la carne cuando sabes que te queda poco tiempo.",
+      "file": "line-0034.wav",
+      "duration_s": 7.024,
+      "pause_after_ms": 820,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 35,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Un día llegó una caravana desde el borde exterior de la corte.",
+      "file": "line-0035.wav",
+      "duration_s": 3.488,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1458
+    },
+    {
+      "index": 36,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Con ella llegó una historia que hizo callar hasta a los guardias de la puerta de bronce.",
+      "file": "line-0036.wav",
+      "duration_s": 4.636,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1912
+    },
+    {
+      "index": 37,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Más allá de las estrellas enfermas existía otra estirpe.",
+      "file": "line-0037.wav",
+      "duration_s": 4.465,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1445
+    },
+    {
+      "index": 38,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Seres antiguos que no envejecían bajo el fuego estelar.",
+      "file": "line-0038.wav",
+      "duration_s": 3.246,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1340
+    },
+    {
+      "index": 39,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Caminaban entre los mundos usando puertas silenciosas que cruzaban el vacío sin esfuerzo, como si el espacio entero fuera el patio de su casa.",
+      "file": "line-0039.wav",
+      "duration_s": 9.644,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1374
+    },
+    {
+      "index": 40,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los llamaban los Ancestrales.",
+      "file": "line-0040.wav",
+      "duration_s": 2.209,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1262
+    },
+    {
+      "index": 41,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Cuando los reyes necrontyr escucharon aquella noticia, no pidieron primero una flota ni un ejército.",
+      "file": "line-0041.wav",
+      "duration_s": 6.221,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1325
+    },
+    {
+      "index": 42,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Lo que pidieron fue un remedio.",
+      "file": "line-0042.wav",
+      "duration_s": 1.9,
+      "pause_after_ms": 520,
+      "trimmed_ms": 805
+    },
+    {
+      "index": 43,
+      "voice": "bibliotecario-negro-v3",
+      "text": "O eso contaban los emisarios que salieron hacia la oscuridad con copas vacías y títulos grabados en oro frío.",
+      "file": "line-0043.wav",
+      "duration_s": 6.72,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1697
+    },
+    {
+      "index": 44,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Sorekh observó partir aquella embajada desde la terraza de la necrópolis.",
+      "file": "line-0044.wav",
+      "duration_s": 4.434,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1197
+    },
+    {
+      "index": 45,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Al lado de su mesa de piedra había una jarra de ceniza sellada: los restos de su hermana, muerta antes de ver pasar tres estaciones completas.",
+      "file": "line-0045.wav",
+      "duration_s": 10.118,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1016
+    },
+    {
+      "index": 46,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Mientras miraba el cielo pálido donde se perdían las naves, sintió algo peligroso.",
+      "file": "line-0046.wav",
+      "duration_s": 5.76,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1578
+    },
+    {
+      "index": 47,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No sintió esperanza limpia.",
+      "file": "line-0047.wav",
+      "duration_s": 2.068,
+      "pause_after_ms": 520,
+      "trimmed_ms": 962
+    },
+    {
+      "index": 48,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Sintió rabia disfrazada de justicia.",
+      "file": "line-0048.wav",
+      "duration_s": 2.656,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1094
+    },
+    {
+      "index": 49,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Porque si allá arriba alguien poseía la llave de una vida larga y ellos morían jóvenes por culpa del azar de una estrella, entonces la calma de los cielos dejaba de ser orden.",
+      "file": "line-0049.wav",
+      "duration_s": 9.995,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1336
+    },
+    {
+      "index": 50,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Se volvía una burla.",
+      "file": "line-0050.wav",
+      "duration_s": 1.635,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1070
+    },
+    {
+      "index": 51,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los meses pasaron.",
+      "file": "line-0051.wav",
+      "duration_s": 1.443,
+      "pause_after_ms": 520,
+      "trimmed_ms": 670
+    },
+    {
+      "index": 52,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La corte esperaba una respuesta que nunca llegaba como debía.",
+      "file": "line-0052.wav",
+      "duration_s": 4.911,
+      "pause_after_ms": 680,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 53,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Algunos nobles juraron que los Ancestrales habían escuchado la súplica en silencio y se habían marchado sin bajar los ojos.",
+      "file": "line-0053.wav",
+      "duration_s": 7.32,
+      "pause_after_ms": 820,
+      "trimmed_ms": 621
+    },
+    {
+      "index": 54,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Otros aseguraban que el rechazo fue claro, breve y sin crueldad: el universo no entregaba eternidad a cualquiera, y mucho menos a una especie dividida por guerras civiles constantes.",
+      "file": "line-0054.wav",
+      "duration_s": 11.468,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1152
+    },
+    {
+      "index": 55,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La tarde en que regresó la nave emisaria, Sorekh bajó a la plaza central sin soltar su cincel.",
+      "file": "line-0055.wav",
+      "duration_s": 6.465,
+      "pause_after_ms": 820,
+      "trimmed_ms": 315
+    },
+    {
+      "index": 56,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El heraldo no trajo un frasco de medicina ni un tratado de paz.",
+      "file": "line-0056.wav",
+      "duration_s": 3.935,
+      "pause_after_ms": 680,
+      "trimmed_ms": 976
+    },
+    {
+      "index": 57,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Trajo una orden real.",
+      "file": "line-0057.wav",
+      "duration_s": 1.655,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1097
+    },
+    {
+      "index": 58,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y la voz del faerón resonó desde el balcón más alto, encima de las tumbas abiertas de quienes habían muerto esperando el milagro.",
+      "file": "line-0058.wav",
+      "duration_s": 7.523,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1498
+    },
+    {
+      "index": 59,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Dijo que los dioses de las estrellas habían negado la vida a los necrontyr.",
+      "file": "line-0059.wav",
+      "duration_s": 5.491,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1254
+    },
+    {
+      "index": 60,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Dijo que una especie condenada a morir joven no podía permitirse doblar la rodilla ante nadie.",
+      "file": "line-0060.wav",
+      "duration_s": 6.064,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1634
+    },
+    {
+      "index": 61,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y dijo algo más, algo que hizo levantar mil lanzas al mismo tiempo: si los Ancestrales no querían compartir su secreto, entonces los necrontyr encontrarían una guerra capaz de unir a todas sus dinastías bajo una sola bandera.",
+      "file": "line-0061.wav",
+      "duration_s": 14.78,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1509
+    },
+    {
+      "index": 62,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Las viejas disputas entre casas no desaparecieron por compasión.",
+      "file": "line-0062.wav",
+      "duration_s": 4.464,
+      "pause_after_ms": 680,
+      "trimmed_ms": 923
+    },
+    {
+      "index": 63,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Se transformaron en un solo odio dirigido hacia arriba.",
+      "file": "line-0063.wav",
+      "duration_s": 3.381,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1286
+    },
+    {
+      "index": 64,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Sorekh miró el suelo polvoriento bajo sus sandalias de bronce.",
+      "file": "line-0064.wav",
+      "duration_s": 4.337,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1491
+    },
+    {
+      "index": 65,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Vio a un padre levantando a su hijo enfermo para que escuchara la proclama.",
+      "file": "line-0065.wav",
+      "duration_s": 4.396,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1467
+    },
+    {
+      "index": 66,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Vio a dos escribas rivales abrazarse por primera vez en diez años, unidos no por afecto, sino por el placer amargo de tener por fin un enemigo común fuera de sus murallas.",
+      "file": "line-0066.wav",
+      "duration_s": 10.85,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1004
+    },
+    {
+      "index": 67,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Esa noche le entregaron a Sorekh una tabla nueva.",
+      "file": "line-0067.wav",
+      "duration_s": 4.3,
+      "pause_after_ms": 680,
+      "trimmed_ms": 646
+    },
+    {
+      "index": 68,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No le pidieron que grabara la edad de un muerto.",
+      "file": "line-0068.wav",
+      "duration_s": 2.72,
+      "pause_after_ms": 680,
+      "trimmed_ms": 786
+    },
+    {
+      "index": 69,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Le pidieron que borrara el nombre de un rival antiguo de la dinastía y escribiera, en letras más hondas que nunca, el decreto de la primera movilización hacia las estrellas.",
+      "file": "line-0069.wav",
+      "duration_s": 11.234,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1026
+    },
+    {
+      "index": 70,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El cincel tembló un instante en su mano.",
+      "file": "line-0070.wav",
+      "duration_s": 2.528,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1385
+    },
+    {
+      "index": 71,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Comprendió que aquella guerra no iba a curar a su hermana, ni a enfriar el sol, ni a devolverle un solo año a su propia sangre.",
+      "file": "line-0071.wav",
+      "duration_s": 8.778,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1914
+    },
+    {
+      "index": 72,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Pero el rencor tenía una ventaja terrible sobre el dolor.",
+      "file": "line-0072.wav",
+      "duration_s": 3.6,
+      "pause_after_ms": 680,
+      "trimmed_ms": 951
+    },
+    {
+      "index": 73,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El dolor dejaba las manos quietas.",
+      "file": "line-0073.wav",
+      "duration_s": 2.267,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1158
+    },
+    {
+      "index": 74,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El rencor daba un motivo para seguir golpeando la roca.",
+      "file": "line-0074.wav",
+      "duration_s": 3.356,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1230
+    },
+    {
+      "index": 75,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Cuando el alba pálida volvió a quemar los tejados de la necrópolis, las fraguas de la ciudad ya no fundían urnas funerarias.",
+      "file": "line-0075.wav",
+      "duration_s": 7.862,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1763
+    },
+    {
+      "index": 76,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Fundían proas de naves negras.",
+      "file": "line-0076.wav",
+      "duration_s": 2.35,
+      "pause_after_ms": 520,
+      "trimmed_ms": 761
+    },
+    {
+      "index": 77,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y en cada horno ardiendo se repetía la misma mentira útil: que la victoria contra el cielo arreglaría lo que estaba roto dentro de la carne.",
+      "file": "line-0077.wav",
+      "duration_s": 7.633,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1632
+    },
+    {
+      "index": 78,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Sorekh no vivió para ver la primera derrota de las dinastías frente a la Telaraña.",
+      "file": "line-0078.wav",
+      "duration_s": 5.112,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1355
+    },
+    {
+      "index": 79,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Murió tres estaciones después, con los pulmones llenos de polvo y el cincel todavía manchado de roca oscura.",
+      "file": "line-0079.wav",
+      "duration_s": 7.243,
+      "pause_after_ms": 820,
+      "trimmed_ms": 860
+    },
+    {
+      "index": 80,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Pero en la pared de su última cámara dejó una marca pequeña, casi invisible detrás de los títulos reales.",
+      "file": "line-0080.wav",
+      "duration_s": 6.59,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1038
+    },
+    {
+      "index": 81,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Dos líneas cortas.",
+      "file": "line-0081.wav",
+      "duration_s": 1.54,
+      "pause_after_ms": 520,
+      "trimmed_ms": 654
+    },
+    {
+      "index": 82,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La edad de su hermana.",
+      "file": "line-0082.wav",
+      "duration_s": 1.566,
+      "pause_after_ms": 520,
+      "trimmed_ms": 942
+    },
+    {
+      "index": 83,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y el día exacto en que su pueblo dejó de pedir cura y empezó a exigir venganza.",
+      "file": "line-0083.wav",
+      "duration_s": 5.128,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1060
+    },
+    {
+      "index": 84,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Mira qué fácil es engañarse cuando el sufrimiento no tiene respuesta.",
+      "file": "line-0084.wav",
+      "duration_s": 4.38,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1088
+    },
+    {
+      "index": 85,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El relato de Sorekh es antiguo, pero el mecanismo no ha envejecido ni un solo día.",
+      "file": "line-0085.wav",
+      "duration_s": 5.378,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1484
+    },
+    {
+      "index": 86,
+      "voice": "bibliotecario-negro-v3",
+      "text": "En el canon, las dinastías necrontyr no nacen malvadas en una sala oscura; nacen heridas bajo un sol cruel, divididas entre sí y desesperadas por durar.",
+      "file": "line-0086.wav",
+      "duration_s": 10.694,
+      "pause_after_ms": 820,
+      "trimmed_ms": 846
+    },
+    {
+      "index": 87,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Su primera guerra contra los Ancestrales fue también una herramienta política: el Rey Silente y las cortes necesitaban un enemigo común lo bastante grande como para frenar las guerras civiles que estaban devorando a su propio pueblo desde dentro.",
+      "file": "line-0087.wav",
+      "duration_s": 17.027,
+      "pause_after_ms": 820,
+      "trimmed_ms": 332
+    },
+    {
+      "index": 88,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Cuando una corte no sabe curar la herida de su propia casa, inventa un enemigo en el cielo para no mirar el polvo que tiene en las manos.",
+      "file": "line-0088.wav",
+      "duration_s": 8.34,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 1436
+    },
+    {
+      "index": 89,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Porque el odio compartido une muy deprisa.",
+      "file": "line-0089.wav",
+      "duration_s": 2.76,
+      "pause_after_ms": 680,
+      "trimmed_ms": 874
+    },
+    {
+      "index": 90,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Pero no salva a nadie de lo que lleva pudriéndose dentro.",
+      "file": "line-0090.wav",
+      "duration_s": 4.505,
+      "pause_after_ms": 680,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 91,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y cuando la guerra contra las estrellas empezó a perderse, las dinastías necrontyr no regresaron a sus ciudades para hacer las paces con su propia mortalidad.",
+      "file": "line-0091.wav",
+      "duration_s": 10.202,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1896
+    },
+    {
+      "index": 92,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Hicieron algo infinitamente peor.",
+      "file": "line-0092.wav",
+      "duration_s": 2.675,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1156
+    },
+    {
+      "index": 93,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Miraron hacia el vacío otra vez, buscando una voz que no les dijera que no.",
+      "file": "line-0093.wav",
+      "duration_s": 4.458,
+      "pause_after_ms": 820,
+      "trimmed_ms": 883
+    },
+    {
+      "index": 94,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El segundo testigo sí escuchó esa voz.",
+      "file": "line-0094.wav",
+      "duration_s": 3.043,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1183
+    },
+    {
+      "index": 95,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y le abrió la puerta de las fraguas.",
+      "file": "line-0095.wav",
+      "duration_s": 2.116,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1030
+    },
+    {
+      "index": 96,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Menkhur había pasado media vida entre el ruido de los martillos y el olor amargo de la ceniza mineral.",
+      "file": "line-0096.wav",
+      "duration_s": 5.96,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1262
+    },
+    {
+      "index": 97,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Era maestro forjador en una de las dinastías mayores, un noble menor que no decidía las guerras desde un mapa de estrellas, pero sí decidía si los muros de las naves aguantaban el fuego de los Ancestrales.",
+      "file": "line-0097.wav",
+      "duration_s": 12.461,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1552
+    },
+    {
+      "index": 98,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Para cuando él nació, la primera campaña ya había terminado en humillación.",
+      "file": "line-0098.wav",
+      "duration_s": 4.583,
+      "pause_after_ms": 680,
+      "trimmed_ms": 967
+    },
+    {
+      "index": 99,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Las flotas necrontyr habían chocado contra puertas invisibles y enemigos que parecían aparecer detrás de las estrellas antes de que los cañones pudieran girar.",
+      "file": "line-0099.wav",
+      "duration_s": 10.587,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1348
+    },
+    {
+      "index": 100,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los Ancestrales conocían la Telaraña y conocían los caminos de la Disformidad como un hombre conoce los pasillos de su propia casa.",
+      "file": "line-0100.wav",
+      "duration_s": 8.704,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1432
+    },
+    {
+      "index": 101,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los necrontyr, atrapados en la física dura y lenta del vacío, solo tenían disciplina, rabia y tiempo que se les escurría entre los dedos.",
+      "file": "line-0101.wav",
+      "duration_s": 9.635,
+      "pause_after_ms": 820,
+      "trimmed_ms": 942
+    },
+    {
+      "index": 102,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y en medio de aquella derrota lenta, los hornos recibieron un plano que ningún mortal había dibujado.",
+      "file": "line-0102.wav",
+      "duration_s": 6.18,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1564
+    },
+    {
+      "index": 103,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los emisarios de los dioses estelares —los C'tan, seres de hambre pura que antes se alimentaban de soles enteros— habían llegado ofreciendo un cuerpo nuevo.",
+      "file": "line-0103.wav",
+      "duration_s": 10.443,
+      "pause_after_ms": 820,
+      "trimmed_ms": 819
+    },
+    {
+      "index": 104,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Decían que la carne era una trampa.",
+      "file": "line-0104.wav",
+      "duration_s": 3.344,
+      "pause_after_ms": 680,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 105,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Decían que la sangre traicionaba al espíritu.",
+      "file": "line-0105.wav",
+      "duration_s": 3.074,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1396
+    },
+    {
+      "index": 106,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y prometían vestir a toda la raza en metal viviente: inmortal, frío, imposible de envenenar por la radiación de ninguna estrella.",
+      "file": "line-0106.wav",
+      "duration_s": 9.214,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1003
+    },
+    {
+      "index": 107,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los grandes nobles aprobaron el pacto antes de escuchar el sonido real de los hornos.",
+      "file": "line-0107.wav",
+      "duration_s": 5.551,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1275
+    },
+    {
+      "index": 108,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los sacerdotes de la corte lo llamaron salvación.",
+      "file": "line-0108.wav",
+      "duration_s": 3.157,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1266
+    },
+    {
+      "index": 109,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y Menkhur recibió la orden de preparar las filas de la biotransferencia en su propia ciudad-forja.",
+      "file": "line-0109.wav",
+      "duration_s": 5.82,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1680
+    },
+    {
+      "index": 110,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El primer día llegaron los soldados mutilados de la frontera.",
+      "file": "line-0110.wav",
+      "duration_s": 4.911,
+      "pause_after_ms": 680,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 111,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Entraron caminando despacio por pasillos de basalto negro, sosteniendo cascos que ya pesaban demasiado para sus hombros.",
+      "file": "line-0111.wav",
+      "duration_s": 7.14,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1277
+    },
+    {
+      "index": 112,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Por el otro lado de los hornos salían figuras altas, silenciosas, de rostro quieto y ojos encendidos con un resplandor verde pálido.",
+      "file": "line-0112.wav",
+      "duration_s": 8.871,
+      "pause_after_ms": 820,
+      "trimmed_ms": 2066
+    },
+    {
+      "index": 113,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No tosían.",
+      "file": "line-0113.wav",
+      "duration_s": 0.961,
+      "pause_after_ms": 520,
+      "trimmed_ms": 595
+    },
+    {
+      "index": 114,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No temblaban.",
+      "file": "line-0114.wav",
+      "duration_s": 1.144,
+      "pause_after_ms": 520,
+      "trimmed_ms": 725
+    },
+    {
+      "index": 115,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No sangraban.",
+      "file": "line-0115.wav",
+      "duration_s": 1.144,
+      "pause_after_ms": 520,
+      "trimmed_ms": 772
+    },
+    {
+      "index": 116,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Caminaban con el paso exacto de un reloj que ya no tiene miedo de detenerse.",
+      "file": "line-0116.wav",
+      "duration_s": 4.646,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1624
+    },
+    {
+      "index": 117,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El comandante de la plaza abrazó su propio pecho metálico frente a la multitud y gritó que la victoria por fin les pertenecía.",
+      "file": "line-0117.wav",
+      "duration_s": 7.6,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1456
+    },
+    {
+      "index": 118,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los tambores golpearon tan fuerte que hicieron vibrar el polvo del techo.",
+      "file": "line-0118.wav",
+      "duration_s": 5.983,
+      "pause_after_ms": 680,
+      "trimmed_ms": 356
+    },
+    {
+      "index": 119,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Alrededor de Menkhur, cientos de ciudadanos lloraban de alivio.",
+      "file": "line-0119.wav",
+      "duration_s": 4.64,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1665
+    },
+    {
+      "index": 120,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Al fin podían llevar a sus hijos a una cámara donde el sol nunca volvería a matarlos.",
+      "file": "line-0120.wav",
+      "duration_s": 5.517,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1623
+    },
+    {
+      "index": 121,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Menkhur fue de los últimos en cruzar el umbral.",
+      "file": "line-0121.wav",
+      "duration_s": 3.153,
+      "pause_after_ms": 680,
+      "trimmed_ms": 794
+    },
+    {
+      "index": 122,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No por valentía, ni por desconfianza noble.",
+      "file": "line-0122.wav",
+      "duration_s": 3.091,
+      "pause_after_ms": 680,
+      "trimmed_ms": 775
+    },
+    {
+      "index": 123,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Simplemente tenía trabajo que terminar: revisar las compuertas, ajustar los conductos, firmar que las cámaras de su sector cumplían el diseño exacto traído por los servidores de los C'tan.",
+      "file": "line-0123.wav",
+      "duration_s": 12.401,
+      "pause_after_ms": 820,
+      "trimmed_ms": 335
+    },
+    {
+      "index": 124,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La noche anterior al cierre de su fila, subió a la galería alta que dominaba los hornos.",
+      "file": "line-0124.wav",
+      "duration_s": 6.583,
+      "pause_after_ms": 820,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 125,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Desde allí vio a su hermano menor esperando abajo, apretando contra el pecho un pequeño amuleto de madera oscura tallado por su madre años atrás.",
+      "file": "line-0125.wav",
+      "duration_s": 10.08,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1774
+    },
+    {
+      "index": 126,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No era una joya valiosa.",
+      "file": "line-0126.wav",
+      "duration_s": 2.554,
+      "pause_after_ms": 520,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 127,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Solo una pieza gastada por los dedos, con una grieta fina en el borde.",
+      "file": "line-0127.wav",
+      "duration_s": 4.336,
+      "pause_after_ms": 680,
+      "trimmed_ms": 970
+    },
+    {
+      "index": 128,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Al amanecer siguiente, cuando las puertas del horno se cerraron detrás de su hermano y volvieron a abrirse del otro lado, Menkhur bajó corriendo las escaleras de piedra.",
+      "file": "line-0128.wav",
+      "duration_s": 10.95,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1031
+    },
+    {
+      "index": 129,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Lo reconoció por la altura y por el sello grabado en la armadura del hombro.",
+      "file": "line-0129.wav",
+      "duration_s": 6.34,
+      "pause_after_ms": 820,
+      "trimmed_ms": 289
+    },
+    {
+      "index": 130,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Era el mismo perfil.",
+      "file": "line-0130.wav",
+      "duration_s": 1.801,
+      "pause_after_ms": 520,
+      "trimmed_ms": 869
+    },
+    {
+      "index": 131,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La misma postura.",
+      "file": "line-0131.wav",
+      "duration_s": 1.435,
+      "pause_after_ms": 520,
+      "trimmed_ms": 794
+    },
+    {
+      "index": 132,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Incluso la misma inclinación leve de la cabeza al escuchar su nombre.",
+      "file": "line-0132.wav",
+      "duration_s": 4.032,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1192
+    },
+    {
+      "index": 133,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Menkhur le tendió la mano, esperando una palabra sencilla, un chiste viejo, la confirmación de que el dolor había desaparecido por fin.",
+      "file": "line-0133.wav",
+      "duration_s": 9.1,
+      "pause_after_ms": 820,
+      "trimmed_ms": 954
+    },
+    {
+      "index": 134,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La figura de metal levantó la vista con sus ojos verdes inmóviles.",
+      "file": "line-0134.wav",
+      "duration_s": 4.44,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1110
+    },
+    {
+      "index": 135,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Miró el amuleto de madera que Menkhur había recogido del suelo del pasillo, junto a las cenizas de las ropas antiguas.",
+      "file": "line-0135.wav",
+      "duration_s": 8.3,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1243
+    },
+    {
+      "index": 136,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Lo sostuvo un segundo entre los dedos metálicos.",
+      "file": "line-0136.wav",
+      "duration_s": 2.881,
+      "pause_after_ms": 680,
+      "trimmed_ms": 985
+    },
+    {
+      "index": 137,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y luego lo dejó caer de nuevo al suelo, sin rabia y sin tristeza, como quien aparta una piedra pequeña que no sirve para la marcha.",
+      "file": "line-0137.wav",
+      "duration_s": 8.822,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1081
+    },
+    {
+      "index": 138,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No dijo que no lo recordara.",
+      "file": "line-0138.wav",
+      "duration_s": 2.02,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1010
+    },
+    {
+      "index": 139,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Fue mucho peor que eso.",
+      "file": "line-0139.wav",
+      "duration_s": 1.664,
+      "pause_after_ms": 520,
+      "trimmed_ms": 565
+    },
+    {
+      "index": 140,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Preguntó qué sección de la muralla debía cubrir antes del anochecer.",
+      "file": "line-0140.wav",
+      "duration_s": 4.2,
+      "pause_after_ms": 680,
+      "trimmed_ms": 943
+    },
+    {
+      "index": 141,
+      "voice": "bibliotecario-negro-v3",
+      "text": "En ese instante, el ruido de los martillos se apagó por dentro en la mente de Menkhur.",
+      "file": "line-0141.wav",
+      "duration_s": 5.336,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1212
+    },
+    {
+      "index": 142,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Miró a su alrededor, recorriendo las largas filas de soldados perfectos que esperaban órdenes en absoluto silencio.",
+      "file": "line-0142.wav",
+      "duration_s": 8.66,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1034
+    },
+    {
+      "index": 143,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Eran miles.",
+      "file": "line-0143.wav",
+      "duration_s": 1.071,
+      "pause_after_ms": 520,
+      "trimmed_ms": 520
+    },
+    {
+      "index": 144,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No había enfermedad en sus pulmones.",
+      "file": "line-0144.wav",
+      "duration_s": 2.52,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1184
+    },
+    {
+      "index": 145,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No había miedo en sus ojos.",
+      "file": "line-0145.wav",
+      "duration_s": 2.0,
+      "pause_after_ms": 520,
+      "trimmed_ms": 833
+    },
+    {
+      "index": 146,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Tampoco había risa.",
+      "file": "line-0146.wav",
+      "duration_s": 1.521,
+      "pause_after_ms": 520,
+      "trimmed_ms": 592
+    },
+    {
+      "index": 147,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Tampoco había nostalgia.",
+      "file": "line-0147.wav",
+      "duration_s": 1.931,
+      "pause_after_ms": 520,
+      "trimmed_ms": 775
+    },
+    {
+      "index": 148,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Tampoco había nadie mirando hacia atrás.",
+      "file": "line-0148.wav",
+      "duration_s": 2.6,
+      "pause_after_ms": 520,
+      "trimmed_ms": 987
+    },
+    {
+      "index": 149,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Cuando le llegó el turno de entrar en la cámara de biotransferencia, Menkhur ya sabía el precio verdadero del trato.",
+      "file": "line-0149.wav",
+      "duration_s": 6.923,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1540
+    },
+    {
+      "index": 150,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Sabía que las almas de su gente habían quedado devoradas en el paso entre la carne y el metal, mientras los C'tan bebían la única cosa que hacía valioso seguir vivo.",
+      "file": "line-0150.wav",
+      "duration_s": 11.12,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1454
+    },
+    {
+      "index": 151,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No entró corriendo para huir de la muerte.",
+      "file": "line-0151.wav",
+      "duration_s": 2.621,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1048
+    },
+    {
+      "index": 152,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Entró porque la orden estaba firmada, porque su familia ya estaba al otro lado y porque la vieja ciudad de carne ya no tenía a nadie esperando por él.",
+      "file": "line-0152.wav",
+      "duration_s": 9.433,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1027
+    },
+    {
+      "index": 153,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Al salir del horno apagado, sus ojos verdes miraron el suelo frío.",
+      "file": "line-0153.wav",
+      "duration_s": 4.715,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1032
+    },
+    {
+      "index": 154,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Durante una fracción de segundo, algo antiguo —un eco pequeño, una sombra de memoria— intentó recordar el nombre exacto de la madre que talló aquella madera.",
+      "file": "line-0154.wav",
+      "duration_s": 9.905,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1078
+    },
+    {
+      "index": 155,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El nombre estaba ahí, escrito en un registro limpio.",
+      "file": "line-0155.wav",
+      "duration_s": 3.527,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1105
+    },
+    {
+      "index": 156,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La fecha exacta.",
+      "file": "line-0156.wav",
+      "duration_s": 1.242,
+      "pause_after_ms": 520,
+      "trimmed_ms": 790
+    },
+    {
+      "index": 157,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El linaje completo.",
+      "file": "line-0157.wav",
+      "duration_s": 1.58,
+      "pause_after_ms": 520,
+      "trimmed_ms": 893
+    },
+    {
+      "index": 158,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Pero el calor que acompañaba a esa palabra se había ido para siempre.",
+      "file": "line-0158.wav",
+      "duration_s": 3.872,
+      "pause_after_ms": 680,
+      "trimmed_ms": 877
+    },
+    {
+      "index": 159,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Menkhur se dio la vuelta y caminó hacia las naves de guerra.",
+      "file": "line-0159.wav",
+      "duration_s": 3.208,
+      "pause_after_ms": 680,
+      "trimmed_ms": 983
+    },
+    {
+      "index": 160,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Conquistarían las estrellas.",
+      "file": "line-0160.wav",
+      "duration_s": 2.019,
+      "pause_after_ms": 520,
+      "trimmed_ms": 976
+    },
+    {
+      "index": 161,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Aplastarían mundos enteros.",
+      "file": "line-0161.wav",
+      "duration_s": 2.071,
+      "pause_after_ms": 520,
+      "trimmed_ms": 715
+    },
+    {
+      "index": 162,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Incluso, al final de aquella guerra imposible, los necrons se volverían contra los propios C'tan y los partirían en fragmentos encadenados dentro de laberintos de luz.",
+      "file": "line-0162.wav",
+      "duration_s": 10.166,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1050
+    },
+    {
+      "index": 163,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Vencerían a sus verdugos.",
+      "file": "line-0163.wav",
+      "duration_s": 1.88,
+      "pause_after_ms": 520,
+      "trimmed_ms": 628
+    },
+    {
+      "index": 164,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Vencerían a casi todo lo que respiraba.",
+      "file": "line-0164.wav",
+      "duration_s": 2.867,
+      "pause_after_ms": 680,
+      "trimmed_ms": 965
+    },
+    {
+      "index": 165,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Pero en el silencio interminable de las criptas dormidas, cuando la guerra por fin terminó y las flotas se escondieron bajo tierra, millones de guerreros quedaron esperando una sola cosa que ningún trono metálico les podía fabricar otra vez.",
+      "file": "line-0165.wav",
+      "duration_s": 20.019,
+      "pause_after_ms": 820,
+      "trimmed_ms": 884
+    },
+    {
+      "index": 166,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El derecho de sentir que estaban vivos.",
+      "file": "line-0166.wav",
+      "duration_s": 2.463,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1090
+    },
+    {
+      "index": 167,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Escucha el peso de los hornos apagados.",
+      "file": "line-0167.wav",
+      "duration_s": 2.84,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1305
+    },
+    {
+      "index": 168,
+      "voice": "bibliotecario-negro-v3",
+      "text": "En el canon, la biotransferencia es el giro irreversible de toda la Guerra en el Cielo.",
+      "file": "line-0168.wav",
+      "duration_s": 5.92,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1708
+    },
+    {
+      "index": 169,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Algunas crónicas enfatizan el engaño cruel de los C'tan; otras recuerdan que las cortes necrontyr aceptaron el pacto sabiendo que había un precio, porque preferían la victoria inmediata a la extinción lenta.",
+      "file": "line-0169.wav",
+      "duration_s": 12.62,
+      "pause_after_ms": 820,
+      "trimmed_ms": 952
+    },
+    {
+      "index": 170,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Ambas verdades se miran de frente en el mismo espejo.",
+      "file": "line-0170.wav",
+      "duration_s": 3.64,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1584
+    },
+    {
+      "index": 171,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No fueron víctimas ingenuas del todo, y tampoco fueron verdugos libres de engaño.",
+      "file": "line-0171.wav",
+      "duration_s": 5.37,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1410
+    },
+    {
+      "index": 172,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Fueron un pueblo aterrorizado que cambió lo irremplazable por una armadura que no se oxidaba.",
+      "file": "line-0172.wav",
+      "duration_s": 5.56,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1499
+    },
+    {
+      "index": 173,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Si entregas lo que te hace humano para ganar la guerra, cuando por fin caiga tu enemigo ya no quedará nadie dentro de la armadura para celebrar la paz.",
+      "file": "line-0173.wav",
+      "duration_s": 8.52,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 1023
+    },
+    {
+      "index": 174,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los necrons sobrevivieron a sus dioses y al paso de sesenta millones de años.",
+      "file": "line-0174.wav",
+      "duration_s": 6.102,
+      "pause_after_ms": 680,
+      "trimmed_ms": 841
+    },
+    {
+      "index": 175,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Ganaron el tiempo.",
+      "file": "line-0175.wav",
+      "duration_s": 1.447,
+      "pause_after_ms": 520,
+      "trimmed_ms": 980
+    },
+    {
+      "index": 176,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y al abrir los ojos de nuevo, descubrieron que la eternidad sin alma es solo una celda muy larga.",
+      "file": "line-0176.wav",
+      "duration_s": 6.347,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1118
+    },
+    {
+      "index": 177,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Pero la guerra no terminó cuando los necrontyr se convirtieron en metal.",
+      "file": "line-0177.wav",
+      "duration_s": 4.747,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1394
+    },
+    {
+      "index": 178,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Apenas había encontrado su verdadera escala.",
+      "file": "line-0178.wav",
+      "duration_s": 2.754,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1193
+    },
+    {
+      "index": 179,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Porque para frenar a las legiones inmortales, los Ancestrales tuvieron que hacer algo igualmente desesperado.",
+      "file": "line-0179.wav",
+      "duration_s": 6.389,
+      "pause_after_ms": 820,
+      "trimmed_ms": 949
+    },
+    {
+      "index": 180,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Crear armas vivas.",
+      "file": "line-0180.wav",
+      "duration_s": 1.793,
+      "pause_after_ms": 520,
+      "trimmed_ms": 715
+    },
+    {
+      "index": 181,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y nuestra tercera testigo nació justo para eso.",
+      "file": "line-0181.wav",
+      "duration_s": 3.322,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1345
+    },
+    {
+      "index": 182,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Ilyrae nunca conoció una galaxia en paz.",
+      "file": "line-0182.wav",
+      "duration_s": 2.907,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1203
+    },
+    {
+      "index": 183,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No existía esa palabra en los cantos que le enseñaron al nacer.",
+      "file": "line-0183.wav",
+      "duration_s": 3.732,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1295
+    },
+    {
+      "index": 184,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Había campos de entrenamiento suspendidos entre puertas estelares, cantos de psíquicos sosteniendo cúpulas rotas contra soles moribundos y el eco constante de un frente que se extendía por decenas de sistemas a la vez.",
+      "file": "line-0184.wav",
+      "duration_s": 13.906,
+      "pause_after_ms": 820,
+      "trimmed_ms": 862
+    },
+    {
+      "index": 185,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los Ancestrales habían comprendido demasiado tarde que su vieja manera de existir no bastaba para frenar a los necrons ni a los dioses estelares que caminaban detrás de ellos.",
+      "file": "line-0185.wav",
+      "duration_s": 10.425,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1788
+    },
+    {
+      "index": 186,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Así que hicieron lo que hacen los imperios antiguos cuando la marea les llega al cuello: sembraron el vacío con guerreros creados para una guerra que los propios creadores ya no sabían ganar solos.",
+      "file": "line-0186.wav",
+      "duration_s": 11.492,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1163
+    },
+    {
+      "index": 187,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Entre aquellas estirpes nacieron los aeldari.",
+      "file": "line-0187.wav",
+      "duration_s": 2.752,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1195
+    },
+    {
+      "index": 188,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Ágiles, brillantes, capaces de tocar la Disformidad como quien pulsa una cuerda afinada y hacerla obedecer.",
+      "file": "line-0188.wav",
+      "duration_s": 6.826,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1116
+    },
+    {
+      "index": 189,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Durante el primer siglo de servicio, Ilyrae creyó que luchar junto a sus hermanos tenía un propósito limpio.",
+      "file": "line-0189.wav",
+      "duration_s": 6.541,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1284
+    },
+    {
+      "index": 190,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Defendían rutas.",
+      "file": "line-0190.wav",
+      "duration_s": 1.442,
+      "pause_after_ms": 520,
+      "trimmed_ms": 868
+    },
+    {
+      "index": 191,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Cerraban brechas abiertas en la Telaraña.",
+      "file": "line-0191.wav",
+      "duration_s": 2.68,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1070
+    },
+    {
+      "index": 192,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Empujaban hacia atrás a esas filas de esqueletos metálicos que avanzaban sin gritar, sin correr y sin pedir tregua.",
+      "file": "line-0192.wav",
+      "duration_s": 6.996,
+      "pause_after_ms": 820,
+      "trimmed_ms": 667
+    },
+    {
+      "index": 193,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Cuando uno de sus compañeros caía, el dolor ardía fuerte, pero el canto de guerra volvía a levantarse rápido porque el enemigo estaba justo delante y la victoria parecía tener un rostro claro.",
+      "file": "line-0193.wav",
+      "duration_s": 12.284,
+      "pause_after_ms": 820,
+      "trimmed_ms": 975
+    },
+    {
+      "index": 194,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El verdadero terror llegó más tarde.",
+      "file": "line-0194.wav",
+      "duration_s": 2.7,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1004
+    },
+    {
+      "index": 195,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Cuando el cielo empezó a cambiar de color sin que nadie disparara un solo cañón.",
+      "file": "line-0195.wav",
+      "duration_s": 4.962,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1737
+    },
+    {
+      "index": 196,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La Guerra en el Cielo había dejado de ser un choque entre flotas y legiones.",
+      "file": "line-0196.wav",
+      "duration_s": 5.269,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1151
+    },
+    {
+      "index": 197,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Al verter tanta mente psíquica, tanta ira y tanta desesperación en el combate, la frontera entre el mundo real y la Disformidad se había agrietado.",
+      "file": "line-0197.wav",
+      "duration_s": 9.825,
+      "pause_after_ms": 820,
+      "trimmed_ms": 833
+    },
+    {
+      "index": 198,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Lo que antes era un océano tranquilo —el espejo silencioso donde las almas descansaban— empezó a hervir con sombras que no obedecían a los Ancestrales ni a los necrons.",
+      "file": "line-0198.wav",
+      "duration_s": 11.213,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1047
+    },
+    {
+      "index": 199,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Ilyrae lo vio con sus propios ojos en una luna sin nombre del borde occidental.",
+      "file": "line-0199.wav",
+      "duration_s": 5.289,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1619
+    },
+    {
+      "index": 200,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Su escuadrón había llegado esperando encontrar una batería necron o un obelisco negro apagando las comunicaciones del sistema.",
+      "file": "line-0200.wav",
+      "duration_s": 7.36,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1301
+    },
+    {
+      "index": 201,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No encontraron metal viviente.",
+      "file": "line-0201.wav",
+      "duration_s": 2.995,
+      "pause_after_ms": 520,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 202,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Encontraron los restos de una fortaleza de sus propios creadores.",
+      "file": "line-0202.wav",
+      "duration_s": 4.066,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1274
+    },
+    {
+      "index": 203,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Las cúpulas de piedra lisa seguían en pie, intactas por fuera, como si nadie hubiera disparado contra ellas.",
+      "file": "line-0203.wav",
+      "duration_s": 6.843,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1098
+    },
+    {
+      "index": 204,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Pero adentro el aire estaba cargado de un silencio denso, eléctrico, que hacía temblar la punta de las lanzas.",
+      "file": "line-0204.wav",
+      "duration_s": 7.597,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1342
+    },
+    {
+      "index": 205,
+      "voice": "bibliotecario-negro-v3",
+      "text": "En el suelo había marcas de pasos que se interrumpían en mitad del pasillo, como si quienes caminaban por allí hubieran dejado de existir antes de apoyar el pie siguiente.",
+      "file": "line-0205.wav",
+      "duration_s": 9.3,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1323
+    },
+    {
+      "index": 206,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Un compañero intentó tocar la piedra con su mente para leer el último eco del lugar.",
+      "file": "line-0206.wav",
+      "duration_s": 5.327,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1419
+    },
+    {
+      "index": 207,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Apenas cerró los ojos, cayó de rodillas gritando con las manos apretadas contra las sienes.",
+      "file": "line-0207.wav",
+      "duration_s": 5.649,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1259
+    },
+    {
+      "index": 208,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No vio naves negras ni rayos verdes.",
+      "file": "line-0208.wav",
+      "duration_s": 2.64,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1191
+    },
+    {
+      "index": 209,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Vio hambre sin rostro.",
+      "file": "line-0209.wav",
+      "duration_s": 1.7,
+      "pause_after_ms": 520,
+      "trimmed_ms": 970
+    },
+    {
+      "index": 210,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Plagas psíquicas devorando el aire entre las estrellas.",
+      "file": "line-0210.wav",
+      "duration_s": 3.836,
+      "pause_after_ms": 680,
+      "trimmed_ms": 913
+    },
+    {
+      "index": 211,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La certeza helada de que incluso las armas diseñadas para salvar la galaxia estaban alimentando al monstruo que terminaría tragándose el cielo entero.",
+      "file": "line-0211.wav",
+      "duration_s": 8.86,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1159
+    },
+    {
+      "index": 212,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Con los años, los nombres cambiaron y las alianzas se quebraron.",
+      "file": "line-0212.wav",
+      "duration_s": 5.443,
+      "pause_after_ms": 680,
+      "trimmed_ms": 257
+    },
+    {
+      "index": 213,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los Ancestrales desaparecieron poco a poco, vencidos no solo por el acero frío de las dinastías, sino por un universo que ya no reconocía su antigua armonía.",
+      "file": "line-0213.wav",
+      "duration_s": 10.939,
+      "pause_after_ms": 820,
+      "trimmed_ms": 996
+    },
+    {
+      "index": 214,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Otras criaturas creadas para la guerra —bárbaras, verdes, imparables— se quedaron peleando por el puro placer de pelear mucho después de que los generales hubieran muerto.",
+      "file": "line-0214.wav",
+      "duration_s": 12.041,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1333
+    },
+    {
+      "index": 215,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El frente dejó de tener mapa.",
+      "file": "line-0215.wav",
+      "duration_s": 1.965,
+      "pause_after_ms": 520,
+      "trimmed_ms": 867
+    },
+    {
+      "index": 216,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La victoria dejó de tener fecha.",
+      "file": "line-0216.wav",
+      "duration_s": 2.21,
+      "pause_after_ms": 520,
+      "trimmed_ms": 936
+    },
+    {
+      "index": 217,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La última vez que Ilyrae caminó por una de aquellas ruinas, la guerra oficial ya estaba terminando por agotamiento.",
+      "file": "line-0217.wav",
+      "duration_s": 7.238,
+      "pause_after_ms": 820,
+      "trimmed_ms": 982
+    },
+    {
+      "index": 218,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los necrons habían traicionado a los C'tan y empezaban a retirarse hacia sus mundos tumba, decididos a dormir hasta que la tormenta pasara.",
+      "file": "line-0218.wav",
+      "duration_s": 8.859,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1241
+    },
+    {
+      "index": 219,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los supervivientes de los pueblos antiguos estaban rotos, dispersos, heridos en el alma por siglos de carnicería continua.",
+      "file": "line-0219.wav",
+      "duration_s": 8.431,
+      "pause_after_ms": 820,
+      "trimmed_ms": 985
+    },
+    {
+      "index": 220,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Ilyrae bajó su lanza sobre un altar partido por la mitad.",
+      "file": "line-0220.wav",
+      "duration_s": 3.68,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1312
+    },
+    {
+      "index": 221,
+      "voice": "bibliotecario-negro-v3",
+      "text": "A su alrededor no había estatuas de los dioses que ordenaron su nacimiento.",
+      "file": "line-0221.wav",
+      "duration_s": 4.48,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1708
+    },
+    {
+      "index": 222,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No había himnos victoriosos.",
+      "file": "line-0222.wav",
+      "duration_s": 2.04,
+      "pause_after_ms": 520,
+      "trimmed_ms": 793
+    },
+    {
+      "index": 223,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Solo polvo blanco flotando en la luz fría de una estrella cansada.",
+      "file": "line-0223.wav",
+      "duration_s": 3.988,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1074
+    },
+    {
+      "index": 224,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Uno de sus soldados jóvenes —nacido en los últimos años del conflicto, mucho después de la desaparición de los primeros maestros— le preguntó qué debían hacer ahora.",
+      "file": "line-0224.wav",
+      "duration_s": 10.771,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1082
+    },
+    {
+      "index": 225,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Si había quedado alguien contra quien marchar.",
+      "file": "line-0225.wav",
+      "duration_s": 2.597,
+      "pause_after_ms": 680,
+      "trimmed_ms": 990
+    },
+    {
+      "index": 226,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Si por fin habían ganado la galaxia.",
+      "file": "line-0226.wav",
+      "duration_s": 2.215,
+      "pause_after_ms": 680,
+      "trimmed_ms": 850
+    },
+    {
+      "index": 227,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Ilyrae miró hacia el horizonte roto, donde la cicatriz psíquica seguía brillando como una llaga mal cerrada entre las constelaciones.",
+      "file": "line-0227.wav",
+      "duration_s": 7.9,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1283
+    },
+    {
+      "index": 228,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Pensó en la energía ilimitada que ahora tenían sus manos.",
+      "file": "line-0228.wav",
+      "duration_s": 3.355,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1509
+    },
+    {
+      "index": 229,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Pensó en los imperios que su pueblo levantaría sobre aquellas cenizas durante millones de años, orgullosos de haber heredado un universo casi vacío.",
+      "file": "line-0229.wav",
+      "duration_s": 8.966,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1367
+    },
+    {
+      "index": 230,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y sintió un escalofrío más hondo que cualquier emboscada necron.",
+      "file": "line-0230.wav",
+      "duration_s": 4.113,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1112
+    },
+    {
+      "index": 231,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Porque una especie construida para una guerra eterna rara vez sabe qué hacer cuando llega la paz.",
+      "file": "line-0231.wav",
+      "duration_s": 6.201,
+      "pause_after_ms": 820,
+      "trimmed_ms": 661
+    },
+    {
+      "index": 232,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La soberbia que nace de haber sobrevivido al fin del mundo dura mucho más que la humildad de haber sangrado en él.",
+      "file": "line-0232.wav",
+      "duration_s": 6.378,
+      "pause_after_ms": 820,
+      "trimmed_ms": 809
+    },
+    {
+      "index": 233,
+      "voice": "bibliotecario-negro-v3",
+      "text": "—Ganamos —respondió al fin, en voz baja—. Pero nadie nos enseñó cómo no convertir la victoria en el próximo incendio.",
+      "file": "line-0233.wav",
+      "duration_s": 7.49,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1415
+    },
+    {
+      "index": 234,
+      "voice": "bibliotecario-negro-v3",
+      "text": "El joven soldado guardó silencio.",
+      "file": "line-0234.wav",
+      "duration_s": 2.792,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1631
+    },
+    {
+      "index": 235,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Guardó su espada en la vaina.",
+      "file": "line-0235.wav",
+      "duration_s": 1.885,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1308
+    },
+    {
+      "index": 236,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Y los dos abandonaron la luna sin mirar atrás, caminando hacia los millones de años de gloria que terminarían desembocando en el orgullo, en el exceso y en la caída más grande de su propia historia.",
+      "file": "line-0236.wav",
+      "duration_s": 10.76,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1256
+    },
+    {
+      "index": 237,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Ahí tienes el tercer espejo.",
+      "file": "line-0237.wav",
+      "duration_s": 2.18,
+      "pause_after_ms": 520,
+      "trimmed_ms": 769
+    },
+    {
+      "index": 238,
+      "voice": "bibliotecario-negro-v3",
+      "text": "En el canon, las consecuencias de la Guerra en el Cielo no mueren con los Ancestrales ni con el sueño de los necrons.",
+      "file": "line-0238.wav",
+      "duration_s": 7.811,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1523
+    },
+    {
+      "index": 239,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Al convertir la Disformidad en un océano turbulento, esa guerra plantó los terrores que después acompañarían a cada imperio galáctico.",
+      "file": "line-0239.wav",
+      "duration_s": 9.577,
+      "pause_after_ms": 820,
+      "trimmed_ms": 443
+    },
+    {
+      "index": 240,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Al heredar las estrellas casi sin rivales, los aeldari recibieron también la semilla de una soberbia que tardaría sesenta millones de años en estallar en el Ojo del Terror.",
+      "file": "line-0240.wav",
+      "duration_s": 10.722,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1294
+    },
+    {
+      "index": 241,
+      "voice": "bibliotecario-negro-v3",
+      "text": "A veces el vencedor no conquista un mundo sano; hereda las ruinas envenenadas de la guerra que ganó y aprende demasiado tarde que el arma que te salvó sigue encendida dentro de casa.",
+      "file": "line-0241.wav",
+      "duration_s": 11.374,
+      "pause_after_ms": 1200,
+      "trimmed_ms": 607
+    },
+    {
+      "index": 242,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Cada una de las tres voces de esta antología sostuvo el mismo peso desde ángulos opuestos.",
+      "file": "line-0242.wav",
+      "duration_s": 5.558,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1269
+    },
+    {
+      "index": 243,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Sorekh vio nacer el rencor.",
+      "file": "line-0243.wav",
+      "duration_s": 2.134,
+      "pause_after_ms": 520,
+      "trimmed_ms": 931
+    },
+    {
+      "index": 244,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Menkhur vio perderse el alma.",
+      "file": "line-0244.wav",
+      "duration_s": 1.944,
+      "pause_after_ms": 520,
+      "trimmed_ms": 970
+    },
+    {
+      "index": 245,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Ilyrae vio quedar en pie un universo herido de muerte.",
+      "file": "line-0245.wav",
+      "duration_s": 4.139,
+      "pause_after_ms": 680,
+      "trimmed_ms": 2084
+    },
+    {
+      "index": 246,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Volvamos ahora al principio, aquí afuera, donde el tiempo se mira de un solo golpe.",
+      "file": "line-0246.wav",
+      "duration_s": 5.674,
+      "pause_after_ms": 820,
+      "trimmed_ms": 793
+    },
+    {
+      "index": 247,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Recuerda el cielo intacto con el que abrimos este archivo.",
+      "file": "line-0247.wav",
+      "duration_s": 3.599,
+      "pause_after_ms": 680,
+      "trimmed_ms": 2032
+    },
+    {
+      "index": 248,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No había Imperio.",
+      "file": "line-0248.wav",
+      "duration_s": 1.258,
+      "pause_after_ms": 520,
+      "trimmed_ms": 809
+    },
+    {
+      "index": 249,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No había Terra.",
+      "file": "line-0249.wav",
+      "duration_s": 1.159,
+      "pause_after_ms": 520,
+      "trimmed_ms": 792
+    },
+    {
+      "index": 250,
+      "voice": "bibliotecario-negro-v3",
+      "text": "No había aún un trono dorado intentando contener la marea que rugía al otro lado del velo.",
+      "file": "line-0250.wav",
+      "duration_s": 5.293,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1011
+    },
+    {
+      "index": 251,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Sesenta millones de años después, las facciones cambian de nombre, de armadura y de bandera.",
+      "file": "line-0251.wav",
+      "duration_s": 6.426,
+      "pause_after_ms": 820,
+      "trimmed_ms": 796
+    },
+    {
+      "index": 252,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los imperios levantan estatuas nuevas.",
+      "file": "line-0252.wav",
+      "duration_s": 2.727,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1220
+    },
+    {
+      "index": 253,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Los profetas prometen que esta vez será diferente.",
+      "file": "line-0253.wav",
+      "duration_s": 2.942,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1168
+    },
+    {
+      "index": 254,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Pero cuando escuchas desde el Inmaterium, la música debajo del ruido sigue siendo exactamente la misma.",
+      "file": "line-0254.wav",
+      "duration_s": 5.885,
+      "pause_after_ms": 820,
+      "trimmed_ms": 895
+    },
+    {
+      "index": 255,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Dime tú ahora, que caminas todavía dentro del tiempo: si te ofrecieran curar tu propia herida con el mismo fuego que quemó a los Ancestrales, a los necrontyr y a los aeldari… ¿tendrías el valor de cerrar los hornos antes de perder lo que eres?",
+      "file": "line-0255.wav",
+      "duration_s": 19.653,
+      "pause_after_ms": 900,
+      "trimmed_ms": 498
+    },
+    {
+      "index": 256,
+      "voice": "bibliotecario-negro-v3",
+      "text": "Si quieres seguir abriendo estos archivos antiguos conmigo, suscríbete a Desde el Inmaterium.",
+      "file": "line-0256.wav",
+      "duration_s": 5.466,
+      "pause_after_ms": 680,
+      "trimmed_ms": 1117
+    },
+    {
+      "index": 257,
+      "voice": "bibliotecario-negro-v3",
+      "text": "La próxima vez no miraremos la guerra que rompió el cielo, sino el precio que pagan quienes despiertan sesenta millones de años después para descubrir que nadie les guardó la paz.",
+      "file": "line-0257.wav",
+      "duration_s": 10.97,
+      "pause_after_ms": 820,
+      "trimmed_ms": 965
+    }
+  ]
+}

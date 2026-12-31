@@ -1,0 +1,29 @@
+title: "Dato vs Dato — duelo aprobado (M v1/take-3 + F v2/take-4)"
+lines:
+- voice: dato-mito
+  text: "Si tiembla fuerte, nunca te metas debajo de una mesa. Te va a aplastar el techo."
+  pause_after_ms: 280
+- voice: dato-mito
+  text: "Lo que te salva es tirarte al lado de un mueble grande, en el famoso triángulo de la vida."
+  pause_after_ms: 420
+- voice: dato-narradora
+  text: "Suena súper lógico… pero si hacemos la prueba con la física real de un sismo, esa regla se cae sola."
+  pause_after_ms: 360
+- voice: dato-mito
+  text: "Espera. Si el techo cae plano sobre el escritorio, ¿no queda justo un hueco triangular al costado del sofá?"
+  pause_after_ms: 380
+- voice: dato-narradora
+  text: "Solo si el techo cae como una losa perfecta, y los sismos no funcionan así. Las ondas pe llegan primero a unos seis kilómetros por segundo."
+  pause_after_ms: 300
+- voice: dato-narradora
+  text: "Segundos después golpean las ondas ese, moviendo todo de lado. En edificios modernos, la mayoría de las lesiones vienen de objetos que caen."
+  pause_after_ms: 360
+- voice: dato-mito
+  text: "¿Y qué pasa en una casa vieja de adobe o sin refuerzo estructural?"
+  pause_after_ms: 350
+- voice: dato-narradora
+  text: "Allí está el detalle. El riesgo de colapso sí es mucho mayor, y aun así los huecos siguen siendo impredecibles."
+  pause_after_ms: 300
+- voice: dato-narradora
+  text: "La recomendación oficial se mantiene: agacharte, cubrirte y sujetarte. Y la solución real antes del sismo es reforzar la estructura."
+  pause_after_ms: 600

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Matriz VoxCPM2 (48 kHz, Apache 2.0, -18 LUFS)</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #14191f; color: #f4f5f2; max-width: 980px; margin: 28px auto; padding: 0 20px; }
+  h1 { font-size: 21px; margin-bottom: 4px; }
+  h2 { font-size: 16px; color: #f2c94c; margin: 24px 0 8px; }
+  p.sub { color: #9aa6b2; margin-top: 0; font-size: 13px; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .card { background: #1e252d; border: 1px solid #303a46; border-radius: 10px; padding: 10px 14px; }
+  .card.warn { border-color: #d63b2f; }
+  .card.ok { border-color: #167a5b; }
+  .row { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 6px; }
+  .stats { font-family: ui-monospace, monospace; font-size: 11px; color: #9aa6b2; }
+  .warn .stats { color: #f87171; }
+  audio { width: 100%; height: 32px; }
+</style>
+</head>
+<body>
+  <h1>Matriz VoxCPM2 — 4 voces × emociones (-18.0 LUFS · 48 kHz · Apache 2.0)</h1>
+  <p class="sub">«Cuarta pieza: músculo para castigar, duplicando sanciones civiles y subiendo la prescripción a diez años.» · <b>tail_burst = 0/20</b> · Borde rojo = clip/HNR bajo detectado por <code>prosody_check.py</code>.</p>
+
+  <h2>1. res-m-calida-125 (En Contexto)</h2>
+  <div class="grid">
+    <div class="card ok"><div class="row"><b>neutral</b><span class="stats">155.8 Hz · 4.04 st · HNR 2.73 · clip 0</span></div><audio controls src="evidence/voxcpm2_matrix/res-m-calida-125__neutral.wav"></audio></div>
+    <div class="card warn"><div class="row"><b>calm</b><span class="stats">105.3 Hz · 3.89 st · HNR -3.74 · clip 15</span></div><audio controls src="evidence/voxcpm2_matrix/res-m-calida-125__calm.wav"></audio></div>
+    <div class="card"><div class="row"><b>angry</b><span class="stats">142.9 Hz · 5.36 st · HNR 1.43 · clip 0</span></div><audio controls src="evidence/voxcpm2_matrix/res-m-calida-125__angry.wav"></audio></div>
+    <div class="card warn"><div class="row"><b>sad</b><span class="stats">196.7 Hz · 10.1 s · HNR -1.35 · clip 13</span></div><audio controls src="evidence/voxcpm2_matrix/res-m-calida-125__sad.wav"></audio></div>
+    <div class="card"><div class="row"><b>happy</b><span class="stats">131.2 Hz · 3.22 st · HNR 0.26 · clip 2</span></div><audio controls src="evidence/voxcpm2_matrix/res-m-calida-125__happy.wav"></audio></div>
+    <div class="card"><div class="row"><b>surprised</b><span class="stats">169.0 Hz · 5.65 st · HNR 0.49 · clip 1</span></div><audio controls src="evidence/voxcpm2_matrix/res-m-calida-125__surprised.wav"></audio></div>
+  </div>
+
+  <h2>2. res-f-joven-gruesa-152 (Dato vs Dato)</h2>
+  <div class="grid">
+    <div class="card ok"><div class="row"><b>neutral</b><span class="stats">155.8 Hz · 1.52 st · HNR 5.16 · clip 0</span></div><audio controls src="evidence/voxcpm2_matrix/res-f-joven-gruesa-152__neutral.wav"></audio></div>
+    <div class="card ok"><div class="row"><b>calm</b><span class="stats">193.5 Hz · 1.80 st · HNR 5.43 · clip 0</span></div><audio controls src="evidence/voxcpm2_matrix/res-f-joven-gruesa-152__calm.wav"></audio></div>
+    <div class="card ok"><div class="row"><b>angry</b><span class="stats">183.2 Hz · 2.05 st · HNR 4.63 · clip 0</span></div><audio controls src="evidence/voxcpm2_matrix/res-f-joven-gruesa-152__angry.wav"></audio></div>
+    <div class="card ok"><div class="row"><b>sad</b><span class="stats">179.1 Hz · 2.33 st · HNR 6.30 · clip 0</span></div><audio controls src="evidence/voxcpm2_matrix/res-f-joven-gruesa-152__sad.wav"></audio></div>
+    <div class="card ok"><div class="row"><b>happy</b><span class="stats">230.8 Hz · 1.99 st · HNR 6.92 · clip 0</span></div><audio controls src="evidence/voxcpm2_matrix/res-f-joven-gruesa-152__happy.wav"></audio></div>
+    <div class="card warn"><div class="row"><b>surprised</b><span class="stats">150.9 Hz · 2.60 st · HNR -0.17 · clip 20</span></div><audio controls src="evidence/voxcpm2_matrix/res-f-joven-gruesa-152__surprised.wav"></audio></div>
+  </div>
+
+  <h2>3. bibliotecario-negro-v3 (Desde el Inmaterium)</h2>
+  <div class="grid">
+    <div class="card warn"><div class="row"><b>neutral</b><span class="stats">92.3 Hz · 3.13 st · HNR 0.13 · clip 3</span></div><audio controls src="evidence/voxcpm2_matrix/bibliotecario-negro-v3__neutral.wav"></audio></div>
+    <div class="card warn"><div class="row"><b>calm</b><span class="stats">81.1 Hz · 1.15 st · HNR -1.30 · clip 3</span></div><audio controls src="evidence/voxcpm2_matrix/bibliotecario-negro-v3__calm.wav"></audio></div>
+    <div class="card"><div class="row"><b>angry</b><span class="stats">106.2 Hz · 2.35 st · HNR 0.40 · clip 0</span></div><audio controls src="evidence/voxcpm2_matrix/bibliotecario-negro-v3__angry.wav"></audio></div>
+    <div class="card"><div class="row"><b>sad</b><span class="stats">164.4 Hz · 3.63 st · HNR 2.98 · clip 0</span></div><audio controls src="evidence/voxcpm2_matrix/bibliotecario-negro-v3__sad.wav"></audio></div>
+  </div>
+
+  <h2>4. storyteller-grave (Pasado Oscuro)</h2>
+  <div class="grid">
+    <div class="card warn"><div class="row"><b>neutral</b><span class="stats">96.8 Hz · 1.49 st · HNR 0.10 · clip 11</span></div><audio controls src="evidence/voxcpm2_matrix/storyteller-grave__neutral.wav"></audio></div>
+    <div class="card warn"><div class="row"><b>calm</b><span class="stats">99.2 Hz · 2.03 st · HNR -0.96 · clip 18</span></div><audio controls src="evidence/voxcpm2_matrix/storyteller-grave__calm.wav"></audio></div>
+    <div class="card"><div class="row"><b>angry</b><span class="stats">115.4 Hz · 3.00 st · HNR 1.58 · clip 0</span></div><audio controls src="evidence/voxcpm2_matrix/storyteller-grave__angry.wav"></audio></div>
+    <div class="card ok"><div class="row"><b>sad</b><span class="stats">114.3 Hz · 2.90 st · HNR 2.78 · clip 0</span></div><audio controls src="evidence/voxcpm2_matrix/storyteller-grave__sad.wav"></audio></div>
+  </div>
+</body>
+</html>

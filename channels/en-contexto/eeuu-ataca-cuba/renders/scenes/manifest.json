@@ -1,0 +1,106 @@
+[
+  {
+    "id": "s01_hook",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s01_hook.mp4",
+    "duration_s": 29.367,
+    "size_mb": 2.853,
+    "anim_duration_s": 12.0,
+    "project_duration_s": 29.361
+  },
+  {
+    "id": "s02_what_happened",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s02_what_happened.mp4",
+    "duration_s": 59.067,
+    "size_mb": 3.669,
+    "anim_duration_s": 12.0,
+    "project_duration_s": 59.067
+  },
+  {
+    "id": "s03_us_view",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s03_us_view.mp4",
+    "duration_s": 50.1,
+    "size_mb": 3.581,
+    "anim_duration_s": 12.0,
+    "project_duration_s": 50.085
+  },
+  {
+    "id": "s03_cuba_view",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s03_cuba_view.mp4",
+    "duration_s": 35.867,
+    "size_mb": 2.863,
+    "anim_duration_s": 12.0,
+    "project_duration_s": 35.873
+  },
+  {
+    "id": "s03_world",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s03_world.mp4",
+    "duration_s": 15.567,
+    "size_mb": 2.099,
+    "anim_duration_s": 12.0,
+    "project_duration_s": 15.576
+  },
+  {
+    "id": "s03b_war_powers",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s03b_war_powers.mp4",
+    "duration_s": 81.133,
+    "size_mb": 5.91,
+    "anim_duration_s": 12.0,
+    "project_duration_s": 81.128
+  },
+  {
+    "id": "s04_history",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s04_history.mp4",
+    "duration_s": 91.667,
+    "size_mb": 3.419,
+    "anim_duration_s": 14.0,
+    "project_duration_s": 91.683
+  },
+  {
+    "id": "s04b_energy_crisis",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s04b_energy_crisis.mp4",
+    "duration_s": 97.533,
+    "size_mb": 6.024,
+    "anim_duration_s": 14.0,
+    "project_duration_s": 97.548
+  },
+  {
+    "id": "s04d_venezuela_link",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s04d_venezuela_link.mp4",
+    "duration_s": 89.2,
+    "size_mb": 5.978,
+    "anim_duration_s": 12.0,
+    "project_duration_s": 89.184
+  },
+  {
+    "id": "s04e_rhetoric_compare",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s04e_rhetoric_compare.mp4",
+    "duration_s": 61.833,
+    "size_mb": 5.086,
+    "anim_duration_s": 12.0,
+    "project_duration_s": 61.828
+  },
+  {
+    "id": "s04f_osint_buildup",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s04f_osint_buildup.mp4",
+    "duration_s": 74.767,
+    "size_mb": 6.79,
+    "anim_duration_s": 12.0,
+    "project_duration_s": 74.768
+  },
+  {
+    "id": "s04c_asymmetry",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s04c_asymmetry.mp4",
+    "duration_s": 52.967,
+    "size_mb": 4.025,
+    "anim_duration_s": 12.0,
+    "project_duration_s": 52.953
+  },
+  {
+    "id": "s05_outlook",
+    "path": "channels/en-contexto/eeuu-ataca-cuba/renders/scenes/s05_outlook.mp4",
+    "duration_s": 44.0,
+    "size_mb": 3.423,
+    "anim_duration_s": 12.0,
+    "project_duration_s": 44.001
+  }
+]

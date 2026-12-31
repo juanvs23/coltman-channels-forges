@@ -1,0 +1,122 @@
+{
+  "title": "ep2-short-1-wwf",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "dato-mito-v3",
+      "text": "¡Hola! Soy Mito. ¿Sabías que ahí desaparecen más barcos que en cualquier otro mar?",
+      "file": "line-0000.wav",
+      "duration_s": 4.434,
+      "pause_after_ms": 280,
+      "trimmed_ms": 1069
+    },
+    {
+      "index": 1,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "¡Y yo Dato! Spoiler, ese mapa ni siquiera existe de forma oficial.",
+      "file": "line-0001.wav",
+      "duration_s": 4.16,
+      "pause_after_ms": 300,
+      "trimmed_ms": 1030
+    },
+    {
+      "index": 2,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La agencia oceánica de Estados Unidos confirma que ningún organismo geográfico reconoce al Triángulo de las Bermudas.",
+      "file": "line-0002.wav",
+      "duration_s": 7.28,
+      "pause_after_ms": 300,
+      "trimmed_ms": 1381
+    },
+    {
+      "index": 3,
+      "voice": "dato-mito-v3",
+      "text": "Vale, pero aunque no esté en un mapa, ¿no se hunden más barcos ahí?",
+      "file": "line-0003.wav",
+      "duration_s": 4.928,
+      "pause_after_ms": 320,
+      "trimmed_ms": 737
+    },
+    {
+      "index": 4,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En dos mil trece, el Fondo Mundial para la Naturaleza analizó quince años de accidentes marítimos.",
+      "file": "line-0004.wav",
+      "duration_s": 5.98,
+      "pause_after_ms": 280,
+      "trimmed_ms": 1799
+    },
+    {
+      "index": 5,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "¿El resultado? Ni siquiera entró en los diez mares más peligrosos del planeta.",
+      "file": "line-0005.wav",
+      "duration_s": 6.146,
+      "pause_after_ms": 340,
+      "trimmed_ms": 1992
+    },
+    {
+      "index": 6,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Los verdaderos puntos críticos fueron el mar de China Meridional, el Mediterráneo Oriental y el mar del Norte.",
+      "file": "line-0006.wav",
+      "duration_s": 5.85,
+      "pause_after_ms": 280,
+      "trimmed_ms": 1092
+    },
+    {
+      "index": 7,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Solo el mar del Norte supera los ciento veinte mil tránsitos de barcos al año.",
+      "file": "line-0007.wav",
+      "duration_s": 4.5,
+      "pause_after_ms": 280,
+      "trimmed_ms": 1885
+    },
+    {
+      "index": 8,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Es como una autopista llena. Hay más choques en total porque pasan miles, no porque el asfalto cobre peaje en almas.",
+      "file": "line-0008.wav",
+      "duration_s": 7.473,
+      "pause_after_ms": 320,
+      "trimmed_ms": 1304
+    },
+    {
+      "index": 9,
+      "voice": "dato-mito-v3",
+      "text": "O sea, mucho tráfico y cero portales mágicos.",
+      "file": "line-0009.wav",
+      "duration_s": 3.368,
+      "pause_after_ms": 320,
+      "trimmed_ms": 940
+    },
+    {
+      "index": 10,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La Guardia Costera lo resume claro. No encontró nada distinto de causas físicas normales.",
+      "file": "line-0010.wav",
+      "duration_s": 5.491,
+      "pause_after_ms": 300,
+      "trimmed_ms": 1417
+    },
+    {
+      "index": 11,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "El mito nació en mil novecientos sesenta y cuatro en una revista, y un bibliotecario lo desmontó en el setenta y cinco revisando bitácoras reales.",
+      "file": "line-0011.wav",
+      "duration_s": 8.6,
+      "pause_after_ms": 300,
+      "trimmed_ms": 1617
+    },
+    {
+      "index": 12,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En el video completo del canal revisamos Vuelo diecinueve, el Cyclops y las olas gigantes. Pásate a verlo.",
+      "file": "line-0012.wav",
+      "duration_s": 7.779,
+      "pause_after_ms": 850,
+      "trimmed_ms": 0
+    }
+  ]
+}

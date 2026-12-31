@@ -1,0 +1,35 @@
+title: "Short 2 — La pista de los drones en Cuba empezó el 3 de enero en Caracas"
+channel: en-contexto
+episode: eeuu-ataca-cuba
+short_id: s2-venezuela
+target_duration_s: 87
+language: es
+lines:
+  - voice: en-contexto-narrador
+    text: "El bombardeo de hoy en La Habana empezó, en realidad, casi un año antes en Caracas."
+    emotion: {surprised: 0.45}
+    pause_after_ms: 480
+  - voice: en-contexto-narrador
+    text: "El tres de enero de dos mil veintiséis, Estados Unidos ejecutó la Operación Absolute Resolve y capturó a Nicolás Maduro y a Cilia Flores en unas dos horas y media."
+    emotion: {calm: 0.35}
+    pause_after_ms: 480
+  - voice: en-contexto-narrador
+    text: "Los reportes registraron cerca de ochenta muertos, incluidos militares venezolanos, civiles y oficiales cubanos destacados en Venezuela, además de cortar más del sesenta por ciento del petróleo que sostenía a Cuba."
+    emotion: {sad: 0.34}
+    pause_after_ms: 520
+  - voice: en-contexto-narrador
+    text: "Ahora llega el dato revelado hoy por Axios: citando fuentes de inteligencia de Estados Unidos, Washington supo los detalles y coordenadas del presunto programa cubano de drones gracias a información recabada en Venezuela tras esa operación."
+    emotion: {surprised: 0.42}
+    pause_after_ms: 540
+  - voice: en-contexto-narrador
+    text: "Pero ojo al matiz: eso no confirma una cooperación voluntaria de la inteligencia venezolana como institución, sino datos obtenidos en el terreno."
+    emotion: {calm: 0.32}
+    pause_after_ms: 500
+  - voice: en-contexto-narrador
+    text: "Y al cierre de hoy sigue sin existir prueba pública independiente de los supuestos drones rusos e iraníes en los almacenes de Casablanca."
+    emotion: {calm: 0.30}
+    pause_after_ms: 520
+  - voice: en-contexto-narrador
+    text: "Tienes la cronología completa y ambos lados en el video largo de aquí abajo, en En Contexto."
+    emotion: {happy: 0.38}
+    pause_after_ms: 700

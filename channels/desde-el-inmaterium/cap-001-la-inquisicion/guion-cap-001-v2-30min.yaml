@@ -1,0 +1,490 @@
+meta:
+  title: 'La Inquisición: el juez que puede borrar tu mundo'
+  channel: desde-el-inmaterium
+  chapter: cap-001
+  regime: lore-narrativo (canon como base, fandom como índice; sin paperwork claim-by-claim)
+  narrator: Inquisidor (bibliotecario-negro-v3) — vive en la biblioteca/archivo
+  target_duration_min: 30
+  hook_timing:
+    visual_start_s: 0
+    music_start_s: 0.2
+    voice_start_s: 0.5
+    promise_window_s: 3-7
+  sources:
+  - Warhammer 40,000 6th Edition Rulebook, Games Workshop, 2012, p. 154 (Exterminatus / Thought for the day)
+  - 'Codex: Black Templars (4th Edition), p. 15 (Innocence proves nothing)'
+  - 'Codex: Witch Hunters (3rd Edition), p. 45 (Fyodor Karamazov)'
+  - Duty Calls, Sandy Mitchell, Black Library, 2007 (Amberley Vail / Periremunda, Shadowlight)
+  - Warriors of Ultramar, Graham McNeill, Black Library, 2003 (Fidus Kryptman / Chordelis, Tercera Guerra Tiránida)
+  - 'The Horus Heresy Book One: Betrayal, Forge World, 2012 (contexto Isstvan III / Exterminatus)'
+  - The Watcher in the Rain, Alec Worley, Black Library / Warhammer Horror, 2019 (Stefan Crucius / Greta Vern)
+  - 'Lexicanum (índice, no fuente primaria): Thought for the day, Duty Calls, Amberley Vail, Fidus Kryptman, Exterminatus, Stefan Crucius, The Watcher in the Rain'
+lines:
+- voice: bibliotecario-negro-v3
+  text: Hay un juez en el Imperio que puede salvarte la vida con una mano... y con la otra, condenar tu mundo entero.
+  pause_after_ms: 900
+- voice: bibliotecario-negro-v3
+  text: Esta noche vas a conocer tres decisiones de la Inquisición. Una te dará esperanza. Otra te helará la sangre. Y la última te enseñará por qué confiar también puede matar.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: 'Bienvenido al archivo. Aquí, entre polvo, velas y tomos sellados, trabajo yo: un Inquisidor. No para coleccionar historias... sino para recordarlas.'
+  pause_after_ms: 1500
+- voice: bibliotecario-negro-v3
+  text: Porque en este Imperio, la verdad no siempre salva. Y la misericordia, a veces, cuesta planetas.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: 'La Inquisición no es un ejército. No es un gobierno. Es algo más incómodo: una pregunta armada. Una autoridad que existe para mirar donde nadie quiere mirar.'
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Sus agentes cazan herejía, corrupción, demonios y horrores xenos. Pero el verdadero peso de su cargo no está en la espada... está en la decisión.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: 'Hay una frase que se repite en los manuales y en las oraciones del Imperio. En latín la han susurrado en muchos tribunales, pero en lengua común dice algo muy simple: la inocencia no prueba nada.'
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: No significa que todos sean culpables. Significa algo peor. Significa que, cuando la galaxia arde, la inocencia no basta para detener al monstruo.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Y para entender esa frase, no te voy a dar un sermón. Te voy a abrir tres registros.
+  pause_after_ms: 1300
+- voice: bibliotecario-negro-v3
+  text: 'Dentro de la Inquisición hay facciones, ordos y métodos distintos. Algunos cazan al xeno. Otros al hereje. Otros al demonio. Pero todos comparten una carga: decidir con información incompleta.'
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Porque el enemigo no siempre llega con cuernos. A veces llega con una súplica. A veces llega con un rostro humano. A veces llega con la verdad a medias.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: No empieces con una orden de exterminio. Empieza con una calle oscura, con una emboscada... y con alguien que todavía decide salvar a un desconocido.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Caso primero. Periremunda. Un mundo al borde del colapso.
+  pause_after_ms: 1300
+- voice: bibliotecario-negro-v3
+  text: 'Las calles estaban llenas de disturbios y rumores de cultos. La autoridad civil se quebraba por horas. Pero debajo del ruido político, algo peor se movía por las entrañas de la ciudad: una infestación genestealer.'
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Y en el cielo, más allá de las nubes y de la esperanza, una flota colmena tiránida ya se acercaba. Periremunda no solo enfrentaba un motín. Enfrentaba el hambre de la galaxia.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: En medio de ese caos, un comisario llamado Ciaphas Cain cruzaba la ciudad en una limusina blindada del Arbitrador. Con él iban su ayudante Jurgen y una escolta armada. No buscaban gloria. Buscaban llegar vivos a una reunión.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: 'La ciudad, por fuera, parecía una pelea humana: barricadas, disparos lejanos, humo. Por dentro, era una trampa. Porque los cultos genestealer no siempre se ven como monstruos. A veces se ven como vecinos.'
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Entonces la calle se cerró.
+  pause_after_ms: 1200
+- voice: bibliotecario-negro-v3
+  text: Lo que parecía una turba de insurrectos salió de las sombras. Pero cuando el fuego cruzado iluminó sus cuerpos, se vieron brazos de más, mandíbulas torcidas, siluetas humanas rotas por dentro. Híbridos genestealer.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: La escolta respondió, pero la emboscada estaba bien puesta. Las balas rebotaban en metal viejo. Las garras encontraban huecos en la formación. La limusina sonaba como un tambor bajo los golpes.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: En un rincón, atrapado entre cajas y humo, un vendedor civil temblaba sin entender nada. No era soldado. No era hereje. Solo estaba en el lugar equivocado.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: Ese detalle importa. Porque en la guerra del cuadragésimo primer milenio, la vida de un civil suele pesar menos que una bala. Y aun así, alguien decidió verlo.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Cuando ya no quedaba salida... una figura dorada emergió de la oscuridad.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: No entró gritando. No pidió permiso. Entró matando.
+  pause_after_ms: 1200
+- voice: bibliotecario-negro-v3
+  text: La servoarmadura brillaba entre el humo como un icono de oro viejo. Un disparo. Un golpe. Otro cuerpo mutante cayó al suelo. Los híbridos que habían convertido el callejón en matadero encontraron, por fin, algo que les devolvía miedo.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: La figura alzó el visor.
+  pause_after_ms: 900
+- voice: bibliotecario-negro-v3
+  text: Detrás del metal no había un monstruo. Había una mujer sonriendo. Amberley Vail. Inquisidora del Ordo Xenos.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Vail no era una aparición casual. Había venido siguiendo el rastro de la infestación. Su equipo ya había golpeado el nido genestealer bajo la ciudad, bajando a túneles donde la luz no sirve y la confianza menos.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Sin ceremonia, lanzó una granada incendiaria a los restos de la emboscada. El fuego lamió la carne alienígena y limpió el callejón con un chasquido seco. Promethium, humo químico, silencio.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: 'Luego hizo algo que no esperaba el civil tembloroso: los sacó a todos. A Cain. A Jurgen. Y también al vendedor que no tenía valor estratégico alguno.'
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: La historia no termina en el callejón. Cuando la amenaza tiránida presionó la meseta y la evacuación se volvió desesperada, Vail volvió a quedarse atrás.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: La rampa de una lanzadera abierta. Gente corriendo. El rugido de criaturas acercándose. Y una inquisidora en servoarmadura cubriendo la retirada, recibiendo golpes para que otros tuvieran segundos de vida.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: '¿Fue heroísmo puro? Tal vez. ¿Fue cálculo? También. En la Inquisición, ambas cosas pueden convivir. Pero el resultado fue concreto: vidas que iban a morir no murieron.'
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Ese es el primer rostro de la Inquisición. No el del verdugo. El del guardián que llega tarde, pero llega.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: Un culto genestealer no conquista con banderas. Conquista con familias. Con sonrisas que parecen humanas hasta que ya es demasiado tarde. Cuando lo notas, la ciudad ya no es tuya.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: 'En Periremunda, la infección se escondía dentro de la propia sangre de la ciudad. Padres, obreros, soldados: todos podían ser parte de la colmena sin saberlo.'
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: 'Por eso Cain no entendía del todo lo que veía. Disparaba por instinto, por supervivencia. Pero la verdad era más profunda: la infección llevaba generaciones creciendo bajo Periremunda.'
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Jurgen, fiel y extraño como siempre, sostenía la línea a su manera. Y el civil... el civil solo quería vivir un minuto más. A veces el Imperio se mide en minutos.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: 'Cain sobrevivió, como suele sobrevivir, a medias por suerte y a medias por instinto. Pero la escena deja una verdad clara: Vail eligió intervenir.'
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Cuando Vail purgó a los híbridos, no habló de salvación. Habló con hechos. Una ruta de escape. Una decisión rápida. Una granada de promethium para borrar la evidencia viva.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: En la meseta de evacuación, mientras la lanzadera rugía lista para partir, el cielo ya no prometía nada. La sombra tiránida estaba cerca. Cada segundo en la rampa era una apuesta contra la muerte.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Vail se quedó atrás cubierta de oro y sangre ajena. No porque el civil fuera importante para la estrategia galáctica. Sino porque todavía podía elegir no dejarlo morir.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Y eso, viniendo de la Inquisición, es una grieta luminosa en un muro muy oscuro.
+  pause_after_ms: 1500
+- voice: bibliotecario-negro-v3
+  text: 'Piénsalo bien: en un universo que premia la dureza, la compasión se vuelve un acto radical. Y aun así, Vail no olvidó lo que cazaba. Salvó vidas... y siguió la guerra.'
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: 'Moraleja del primer caso: un Inquisidor puede ser escudo. Pero no te confundas. Incluso cuando salva, no deja de juzgar. Solo decide que, por hoy, tu vida todavía sirve al Imperio.'
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Guarda esa imagen. La mano que te levanta del barro.
+  pause_after_ms: 1200
+- voice: bibliotecario-negro-v3
+  text: Ahora mírala de nuevo... porque es la misma mano que puede firmar la muerte de un planeta.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: 'Y aquí viene la parte incómoda: a veces, al firmarla, cree sinceramente que está haciendo lo correcto.'
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: Quédate en el archivo. El siguiente caso no salva a nadie... y aun así puede ser la única opción.
+  pause_after_ms: 1200
+- voice: bibliotecario-negro-v3
+  text: Caso segundo. Chordelis. Año 999 del Milenio 41. Tercera Guerra Tiránida.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: La Flota Enjambre Leviatán avanzaba por la galaxia como una hambre sin pensamiento. No conquistaba. No negociaba. Comía. Mundo tras mundo, dejaba roca pelada donde antes hubo ciudades, bosques y voces.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Para entender a Kryptman, hay que entender al enemigo. Los tiránidos no necesitan odio. No necesitan fe. Solo necesitan biomasa. Todo lo vivo es comida. Todo lo muerto, también.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: En Tarsis Ultra, el Inquisidor Lord Fidus Kryptman, del Ordo Xenos, ayudaba a sostener la defensa. A su lado estaban los Ultramarines del capitán Uriel Ventris, el Magos Biologis Locard y guerreros de la Deathwatch. No eran hombres fáciles de impresionar. Pero todos entendían la escala del horror.
+  pause_after_ms: 2300
+- voice: bibliotecario-negro-v3
+  text: Porque el siguiente mundo en la ruta de Leviatán era Chordelis.
+  pause_after_ms: 1200
+- voice: bibliotecario-negro-v3
+  text: Chordelis no era una roca cualquiera. Era un mundo colmena, un mundo fabril, con astilleros orbitales capaces de sostener acorazados y cruceros de asalto. Millones de vidas. Toneladas de hierro. Una joya imperial.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Y también era un banquete.
+  pause_after_ms: 1100
+- voice: bibliotecario-negro-v3
+  text: Si la colmena llegaba a Chordelis, no solo mataría a su gente. Usaría su biomasa para hacerse más grande, más rápida, más hambrienta. Cada cuerpo devorado sería una nueva arma contra el siguiente mundo.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: La evacuación comenzó. Y como siempre ocurre cuando un planeta entero intenta huir, se volvió caos. Naves sobrecargadas. Muelles colapsados. Familias separadas por una puerta cerrada a tiempo. Gritos en pasillos de acero.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Los soldados miraban al cielo buscando tiempo. El tiempo, en la guerra tiránida, es una moneda falsa.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: 'Uriel Ventris no quería abandonar a Chordelis a su suerte. Propuso una alternativa militar. Un golpe desesperado: hacer estallar una refinería de hidrógeno-plasma en el espacio para destrozar una nave colmena. Una apuesta de soldados.'
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Kryptman escuchó. Su rostro no prometía piedad ni crueldad. Solo cálculo.
+  pause_after_ms: 1500
+- voice: bibliotecario-negro-v3
+  text: Aparentó aceptar. Dejó que la esperanza respirara un poco más.
+  pause_after_ms: 1300
+- voice: bibliotecario-negro-v3
+  text: Y entonces mintió.
+  pause_after_ms: 1000
+- voice: bibliotecario-negro-v3
+  text: Desde la órbita, con ayuda de los Mortifactors y su crucero de asalto Mortis Probati, Kryptman dio la orden.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: Exterminatus.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: Cápsulas de virus cayeron por el cielo de Chordelis. No buscaban herejes. No buscaban culpables. No buscaban confesiones.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Buscaban vida.
+  pause_after_ms: 1000
+- voice: bibliotecario-negro-v3
+  text: El devorador de vida no incendia murallas. No derrumba torres en una explosión gloriosa. Se filtra. Se arrastra. Entra por pulmones y bocas abiertas. Deshace la carne en silencio, apaga ciudades colmena como si alguien soplara una vela detrás de otra.
+  pause_after_ms: 2500
+- voice: bibliotecario-negro-v3
+  text: En los muelles, las naves que no despegaron quedaron quietas para siempre. En los pasillos, los gritos se volvieron tos... y la tos se volvió nada. Un mundo entero dejó de respirar.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: La biomasa que Leviatán quería devorar quedó arruinada. La victoria, si se puede llamar así, tenía forma de cementerio.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Abajo, muerte. Arriba, en la sala de guerra, la voz de Kryptman seguía calma.
+  pause_after_ms: 1500
+- voice: bibliotecario-negro-v3
+  text: Ventris y los Ultramarines quedaron indignados. No por la existencia del exterminatus. Por la mentira. Por la condena de una población que aún podía ser evacuada. Por convertir la esperanza en una distracción.
+  pause_after_ms: 2300
+- voice: bibliotecario-negro-v3
+  text: Pero Kryptman había hecho su cálculo. Si Leviatán comía Chordelis, millones de muertos hoy se convertirían en miles de millones mañana. Para él, Chordelis no era un mundo a salvar. Era biomasa que había que negar.
+  pause_after_ms: 2300
+- voice: bibliotecario-negro-v3
+  text: La atrocidad era real. Y la lógica imperial, también.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: Y Kryptman no se detuvo ahí. Trazó un cordón de mundos condenados en la ruta del enjambre. Muchos fueron exterminados para frenar el avance. La galaxia ganó tiempo. Miles de millones murieron.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: El Imperio, al final, lo castigó. Fue declarado traidor, cazado por su propia clase. La misma máquina que usa la destrucción como herramienta puede destruir también a quien la usa demasiado lejos.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Un mundo colmena no es una ciudad. Son capas y capas de humanidad apilada. Fábricas que nunca duermen, pasillos donde nunca sale el sol, millones de personas que nunca verán el cielo.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Perder Chordelis era perder industria, flota y defensa. Pero Kryptman no miraba solo eso. Miraba la cosecha. Miraba cuánto alimentaría cada cuerpo humano a la bestia.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Imagina la cuenta en su cabeza. No en números limpios, sino en rostros que nunca vio. Si dejo vivir este mundo, ¿cuántos mundos mueren después?
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: No era crueldad por placer. Era la fría aritmética de una guerra donde el enemigo convierte a los muertos en refuerzos.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: Cuando las cápsulas virales tocaron la atmósfera, no hubo duelo. No hubo juicio. Hubo procedimiento. La guerra tiránida convierte la moral en logística.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Los Mortifactors ejecutaron la orden desde el silencio orbital. El crucero Mortis Probati no bajó a mirar a los ojos a nadie. La distancia también es un arma.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Desde órbita, el exterminatus se ve limpio. Desde el suelo, es el fin de todo lo que conocías.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Lo más cruel de Chordelis no fue solo la muerte. Fue la esperanza robada. Los que corrían hacia las naves murieron creyendo, por un momento, que había un plan para salvarlos.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Ventris vio la traición como una herida al honor. Kryptman la vio como una necesidad. Entre los dos no había un villano de caricatura. Había dos formas de amar al Imperio.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Más tarde, el cordón de Kryptman dejó un rastro de mundos muertos. Algunos lo llamaron monstruo. Otros, salvador. El Imperio lo llamó traidor. Y aun así, Leviatán fue frenado.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: ¿Fue justicia? No. ¿Fue victoria? Tampoco. Fue supervivencia comprada con sangre. Esa es la moneda favorita de la Inquisición.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: Yo he visto decisiones así en otros archivos. Ninguna deja las manos limpias. El Imperio sobrevive, sí. Pero siempre pregunta con el cadáver de alguien.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: 'Moraleja del segundo caso: la Inquisición no siempre mata por odio. A veces mata por aritmética. Y esa es la parte más aterradora... porque entiende perfectamente lo que está haciendo.'
+  pause_after_ms: 2300
+- voice: bibliotecario-negro-v3
+  text: 'Después de escuchar esto, quizás quieras aferrarte a una idea: entonces hay que confiar. Hay que mirar a la persona, no solo al número. Hay que creer en la inocencia.'
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Yo también quise creer eso alguna vez.
+  pause_after_ms: 1300
+- voice: bibliotecario-negro-v3
+  text: El tercer caso no trata de un monstruo obvio. Trata de una mujer que parece víctima. Y de un interrogador que decide confiar.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: No te vayas. Este último caso es la respuesta más cruel a todo lo que acabas de sentir.
+  pause_after_ms: 1200
+- voice: bibliotecario-negro-v3
+  text: Caso tercero. K4. Un mundo ahogándose bajo lluvia y tormenta de disformidad.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: Antes de llegar a esa noche, hay que conocer al hombre que caminaba bajo la lluvia. Se llamaba Stefan Crucius. Era interrogador, aprendiz de la Inquisición.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: 'Años antes, su maestro le había encargado una misión simple: apresar a una mujer acusada de herejía y sacarle una confesión.'
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Crucius cumplió. No tenía su kit de tortura. Improvisó. Usó fragmentos de vidrio. Usó tubos de metal. Seis días.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Al final, la mujer murió.
+  pause_after_ms: 1000
+- voice: bibliotecario-negro-v3
+  text: Y entonces llegó la verdad.
+  pause_after_ms: 900
+- voice: bibliotecario-negro-v3
+  text: La prisionera era inocente.
+  pause_after_ms: 1000
+- voice: bibliotecario-negro-v3
+  text: Y también era su madre.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: 'Cuando le preguntaron qué había sentido, Crucius respondió como respondería una máquina rota: dijo que no sintió nada. Como lustrarse las botas. Como vestirse el uniforme.'
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Pero una herida así no desaparece. Solo aprende a caminar contigo.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: 'Tiempo después, en K4, Crucius recibió otra orden. Encontrar y detener a Greta Vern, una escriba del Administratum. La acusación era terrible: había causado la muerte de más de mil personas.'
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: El planeta se deshacía. La tormenta de disformidad se acercaba. Las torres grises lloraban lluvia sin parar. La evacuación convertía a la ciudad en un río de gente asustada.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Crucius encontró a Greta y la arrestó. Para él, al principio, era otro expediente. Otra sospechosa. Otra pieza en la maquinaria del deber.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Pero la última lanzadera se fue.
+  pause_after_ms: 1000
+- voice: bibliotecario-negro-v3
+  text: Captor y prisionera quedaron atrapados en la ciudad que se ahogaba.
+  pause_after_ms: 1200
+- voice: bibliotecario-negro-v3
+  text: Y el agua empezó a subir.
+  pause_after_ms: 900
+- voice: bibliotecario-negro-v3
+  text: Tuvieron que moverse juntos por pasillos inundados, por oficinas abandonadas, por escaleras donde el agua negra llegaba a la cintura. Cada puerta era una duda. Cada sombra, una amenaza.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: No había gloria en ese trayecto. Solo humedad, frío, metal oxidado y el sonido constante de la lluvia comiéndose la ciudad.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Porque no estaban solos. Algo los seguía. Una presencia en la lluvia. El Vigilante en la Lluvia.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: 'La presión mental doblaba a Crucius por dentro. En los pasillos oía pasos que no eran pasos. En el silencio oía una voz que conocía demasiado bien: la voz de su madre.'
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Greta, en cambio, hablaba como una persona atrapada en una pesadilla burocrática. No como un monstruo. No como un cultista. Como alguien que quería vivir.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: Y ahí, en la humedad, en el cansancio, en la culpa vieja... Crucius empezó a cometer el error más humano de todos.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Empezó a confiar.
+  pause_after_ms: 1000
+- voice: bibliotecario-negro-v3
+  text: Cuando la mente de Crucius se rompió del todo, la voz de su madre lo llamó hacia una esclusa. Le pidió abrirla. Le pidió rendirse al vacío.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: Su mano tembló sobre el mecanismo.
+  pause_after_ms: 900
+- voice: bibliotecario-negro-v3
+  text: Greta lo detuvo. Tomó su laspistola y le disparó para impedir que abriera la esclusa. Lo hirió... y le salvó la vida.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Moribundo, empapado, con la lluvia entrando por todas partes, Crucius entendió algo. O creyó entenderlo.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: Había vivido toda su vida negando la inocencia. Había matado a una inocente. Quizás ahora debía reparar eso. Quizás esta vez la misericordia era la respuesta correcta.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Con sus últimas fuerzas, dejó un mensaje para sus superiores. En ese mensaje vindicó a Greta Vern. Borró la acusación. Puso su fe en ella.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Greta lo miró.
+  pause_after_ms: 800
+- voice: bibliotecario-negro-v3
+  text: Y entonces confesó.
+  pause_after_ms: 900
+- voice: bibliotecario-negro-v3
+  text: Le dijo que él solo conocía una fracción de la verdad. Que no había causado la muerte de mil personas.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: Había causado la muerte de miles de millones.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: Crucius murió allí, en la ciudad ahogada, mientras una nave imperial se acercaba demasiado tarde. No murió por no confiar. Murió por confiar.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: 'K4 no era un campo de batalla limpio. Era un mundo que se rendía. La lluvia no caía: castigaba. Las sirenas sonaban apagadas por el agua. La gente corría con documentos mojados, como si el papel pudiera salvarlos.'
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: En ese desastre, una escriba parecía una pieza pequeña. Greta Vern. Un nombre de archivo. Un sello administrativo. Nada que hiciera temblar a un inquisidor.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Pero los desastres grandes a veces empiezan en escritorios pequeños.
+  pause_after_ms: 1300
+- voice: bibliotecario-negro-v3
+  text: Crucius cargaba su propio fantasma. Cada vez que miraba a Greta, veía el eco de la mujer que había matado. No la veía como era. La veía como una oportunidad de corregir su pecado.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Eso es peligroso. Un juez que quiere redimirse puede dejar de ver la evidencia.
+  pause_after_ms: 1500
+- voice: bibliotecario-negro-v3
+  text: La culpa es una grieta. Y el warp, como la lluvia, siempre encuentra la grieta.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: 'Los dos atravesaron niveles inundados y habitaciones abandonadas. La luz fallaba. El agua subía por las rodillas, luego por la cintura. El Vigilante en la Lluvia no necesitaba correr: solo necesitaba esperar.'
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Cada sonido era una duda. ¿Era metal? ¿Era un paso? ¿Era la voz de su madre? ¿Era la culpa hablando con la boca del warp?
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: 'Greta ayudó. Greta habló. Greta sostuvo a Crucius cuando su mente se partía. Y por eso la mentira fue perfecta: no se parecía a una mentira.'
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Cuando Crucius dejó el mensaje de vindicación, no estaba siendo corrupto. Estaba siendo humano. Quiso creer que la inocencia existía y que él podía protegerla esta vez.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: La confesión de Greta no llegó con cuernos ni fuego. Llegó con calma. Y por eso dolió más.
+  pause_after_ms: 1500
+- voice: bibliotecario-negro-v3
+  text: 'Se inclinó sobre el moribundo y le dio la verdad como quien entrega un cuchillo: tranquila, segura, irreversible.'
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: 'Miles de millones. No mil. El error de Crucius no fue pequeño. Fue cósmico. Y nació de una emoción que cualquiera reconoce: la culpa.'
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: 'Aquí el narrador no necesita inventar un demonio. El horror ya está completo: una buena intención, una culpa vieja y una decisión tomada demasiado tarde.'
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: 'Moraleja del tercer caso: la inocencia puede ser una máscara. Y cuando un juez baja la guardia ante la máscara equivocada, no paga él solo. Pagan mundos.'
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Ahora mira el círculo completo.
+  pause_after_ms: 1000
+- voice: bibliotecario-negro-v3
+  text: Vail te mostró que un Inquisidor puede salvar.
+  pause_after_ms: 1100
+- voice: bibliotecario-negro-v3
+  text: Kryptman te mostró que un Inquisidor puede destruir por una razón fría, terrible... y quizá necesaria.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: Y Crucius te mostró el precio de creer sin prueba.
+  pause_after_ms: 1300
+- voice: bibliotecario-negro-v3
+  text: 'Por eso el Imperio repite la misma sentencia, una y otra vez: la inocencia no prueba nada.'
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Si buscabas un héroe limpio, este archivo no tiene uno. Si buscabas un monstruo simple, tampoco.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: La Inquisición existe en ese punto horrible donde salvar y condenar se parecen demasiado.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: 'Y por eso su lema no es una amenaza vacía. Es una advertencia escrita con sangre seca: la inocencia no prueba nada.'
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: No es justicia hermosa. No es misericordia limpia. Es la doctrina de un imperio acorralado por horrores que usan tu compasión como puerta.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Yo cierro este tomo aquí. Pero recuerda algo antes de irte.
+  pause_after_ms: 1300
+- voice: bibliotecario-negro-v3
+  text: En este archivo, la mano que salva y la mano que condena... son la misma mano.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Y esa mano, mañana, podría señalarte a ti.
+  pause_after_ms: 3000
+- voice: bibliotecario-negro-v3
+  text: Si este archivo te dejó una duda, entonces cumplió su función. La Inquisición no pide que la ames. Pide que entiendas el precio de su existencia.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Suscríbete si quieres abrir el siguiente tomo del archivo. Aquí seguimos, entre velas y ceniza, vigilando la frontera entre la fe y el horror.
+  pause_after_ms: 2500

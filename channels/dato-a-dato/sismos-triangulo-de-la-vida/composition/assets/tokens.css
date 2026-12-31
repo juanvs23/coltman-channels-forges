@@ -1,0 +1,39 @@
+/* Dato vs Dato — Official design tokens (brand.yaml v3, dark_always).
+ * Single source of truth for HTML/SVG components, HyperFrames scenes, and Shorts.
+ */
+
+:root {
+  /* Core brand palette (measured from official double-D logo) */
+  --dd-board: #222326;
+  --dd-stage: #15171A;
+  --dd-dato: #03F7FD;
+  --dd-mito: #FD8B03;
+  --dd-mito-stamp: #FF681D;
+
+  /* Neutrals */
+  --dd-surface: #1B1D21;
+  --dd-surface-elev: rgba(34, 35, 38, 0.94);
+  --dd-border: rgba(255, 255, 255, 0.12);
+  --dd-border-strong: rgba(255, 255, 255, 0.22);
+  --dd-ink: #F2F6F7;
+  --dd-ink-soft: #9BB0B7;
+
+  /* Semantic verdict accents */
+  --dd-verified: #18A87A;
+  --dd-nuance: #F5A623;
+
+  /* Typography (bundled in HyperFrames — no network fetches) */
+  --dd-font-title: "Outfit", system-ui, sans-serif;
+  --dd-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --dd-font-body: "Inter", system-ui, sans-serif;
+
+  /* Motion (measuring-instrument feel: crisp, zero bouncy overshoot) */
+  --dd-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dd-dur-card: 260ms;
+  --dd-dur-stamp: 140ms;
+
+  /* Safe-area spacing (1280×720 floor >= 19px for mobile legibility) */
+  --dd-floor-px: 19px;
+  --dd-radius: 10px;
+  --dd-radius-sm: 6px;
+}

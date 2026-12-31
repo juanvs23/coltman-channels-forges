@@ -1,0 +1,123 @@
+{
+  "name": "short-1",
+  "duration_s": 78.492,
+  "items": [
+    {
+      "id": "S1_01",
+      "scene": null,
+      "start_s": 0.0,
+      "end_s": 6.041,
+      "duration_s": 6.041,
+      "pause_after_ms": 340,
+      "text": "Alguien usó un secador de pelo para colar chips de inteligencia artificial hacia China."
+    },
+    {
+      "id": "S1_02",
+      "scene": null,
+      "start_s": 6.38,
+      "end_s": 12.21,
+      "duration_s": 5.83,
+      "pause_after_ms": 340,
+      "text": "No es un meme ni una teoría: sale de documentos del Departamento de Justicia de Estados Unidos."
+    },
+    {
+      "id": "S1_03",
+      "scene": null,
+      "start_s": 12.549,
+      "end_s": 18.216,
+      "duration_s": 5.667,
+      "pause_after_ms": 340,
+      "text": "En el centro de la trama estaba un intermediario llamado Ting-Wei Sun, conocido como Willy Sun."
+    },
+    {
+      "id": "S1_04",
+      "scene": null,
+      "start_s": 18.554,
+      "end_s": 24.941,
+      "duration_s": 6.387,
+      "pause_after_ms": 340,
+      "text": "Se declaró culpable de conspiración para violar controles de exportación y cooperó con los fiscales."
+    },
+    {
+      "id": "S1_05",
+      "scene": null,
+      "start_s": 25.28,
+      "end_s": 31.572,
+      "duration_s": 6.292,
+      "pause_after_ms": 340,
+      "text": "Según el expediente, antes de una inspección de Comercio, calentaron etiquetas de serie con un secador."
+    },
+    {
+      "id": "S1_06",
+      "scene": null,
+      "start_s": 31.91,
+      "end_s": 37.91,
+      "duration_s": 5.999,
+      "pause_after_ms": 340,
+      "text": "Las despegaron con cuidado de servidores reales y las pegaron en cajas falsas sin funcionar."
+    },
+    {
+      "id": "S1_08",
+      "scene": null,
+      "start_s": 38.248,
+      "end_s": 44.607,
+      "duration_s": 6.359,
+      "pause_after_ms": 340,
+      "text": "Mientras tanto, los servidores verdaderos con chips de Nvidia seguían camino hacia compradores chinos."
+    },
+    {
+      "id": "S1_09",
+      "scene": null,
+      "start_s": 44.946,
+      "end_s": 50.0,
+      "duration_s": 5.054,
+      "pause_after_ms": 340,
+      "text": "Sun hasta usó alias y fingió representar al bufete de abogados de la propia empresa."
+    },
+    {
+      "id": "S1_10",
+      "scene": null,
+      "start_s": 50.339,
+      "end_s": 54.688,
+      "duration_s": 4.349,
+      "pause_after_ms": 340,
+      "text": "Y no fue un caso aislado: en Singapur saltó la firma de nube Megaspeed."
+    },
+    {
+      "id": "S1_11",
+      "scene": null,
+      "start_s": 55.027,
+      "end_s": 60.915,
+      "duration_s": 5.889,
+      "pause_after_ms": 340,
+      "text": "Allí presentaron cargos penales por manejar fondos ilícitos bajo fuerte presión de Washington."
+    },
+    {
+      "id": "S1_12",
+      "scene": null,
+      "start_s": 61.254,
+      "end_s": 66.828,
+      "duration_s": 5.574,
+      "pause_after_ms": 340,
+      "text": "Por eso el Congreso aprobó el veintiuno de diciembre una ley nueva para endurecer el rastreo."
+    },
+    {
+      "id": "S1_13",
+      "scene": null,
+      "start_s": 67.166,
+      "end_s": 72.642,
+      "duration_s": 5.475,
+      "pause_after_ms": 340,
+      "text": "Alta tecnología de miles de millones, burlando controles con aire caliente de baño."
+    },
+    {
+      "id": "S1_14",
+      "scene": null,
+      "start_s": 72.98,
+      "end_s": 78.153,
+      "duration_s": 5.173,
+      "pause_after_ms": 340,
+      "text": "El contexto completo de la ley y a quién afecta está en el video del canal."
+    }
+  ]
+}

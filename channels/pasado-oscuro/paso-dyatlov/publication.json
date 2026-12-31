@@ -1,0 +1,75 @@
+{
+  "channel": "pasado-oscuro",
+  "channel_alias": "pasado-oscuro",
+  "uses_ai": true,
+  "language": "es",
+  "category_id": "27",
+  "privacy": "private",
+  "long": {
+    "file": "renders/paso-dyatlov-v3-delivery.mp4",
+    "thumbnail": "thumbnail/thumb-1280x720.png",
+    "title": "Paso Dyatlov (1959): ¿por qué huyeron descalzos hacia la tormenta? | Expediente completo",
+    "description": "El 26 de febrero de 1959, un equipo de rescate halló en los montes Urales una tienda semienterrada y rajada desde adentro. Nueve excursionistas entrenados huyeron descalzos hacia la tormenta a -40 °C. Este expediente reconstruye la ruta, el plano forense del hallazgo, el cierre precipitado de Lev Ivanov y lo que la física moderna logró demostrar seis décadas después.\n\nCapítulos:\n0:00 Prólogo — Lo que hallaron en la nieve\n2:09 Pasado Oscuro — Apertura\n3:08 Acto I — La expedición\n9:45 Acto II — La noche de la ladera\n15:24 Acto III — Hipótesis y física\n22:06 Acto IV — El expediente sellado (1959)\n26:45 Epílogo — Sesenta años después\n\nSuscríbete a Pasado Oscuro para más expedientes reales.\n\nCréditos musicales (CC BY 4.0):\n\"Ossuary 1 - A Beginning\", \"Crypto\", \"Aftermath\", \"Distant Tension\", \"Anxiety\", \"Controlled Chaos\", \"Darkest Child\" — Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License (http://creativecommons.org/licenses/by/4.0/).\n\nCréditos de archivo (Wikimedia Commons):\n- Tienda hallada (26 feb 1959): Dominio público.\n- Placa funeraria y monumento en Ekaterimburgo: Dominio público.\n- Memorial 2024: CC BY-SA 4.0.\n- Monte Otorten y río Auspiya: CC BY-SA 4.0 / CC BY 3.0.\n\nDeclaración de IA: este video utiliza narración e ilustraciones de reconstrucción asistidas por inteligencia artificial.",
+    "tags": [
+      "Paso Dyatlov",
+      "Dyatlov 1959",
+      "Pasado Oscuro",
+      "misterios sin resolver",
+      "historia real",
+      "Urales",
+      "documental"
+    ],
+    "publish_at": "2027-01-01T23:00:00Z",
+    "video_id": "Oo_pnIrc5VM",
+    "url": "https://youtu.be/Oo_pnIrc5VM",
+    "thumbnail_status": "uploaded"
+  },
+  "shorts": [
+    {
+      "file": "shorts/s1/paso-dyatlov-s1-tienda-rajada-delivery.mp4",
+      "linked_long": true,
+      "title": "Paso Dyatlov: la tienda rajada desde adentro #shorts #historia",
+      "description": "En febrero de 1959 hallaron la lona aún sujeta a sus estacas, pero cortada con cuchillo desde el interior.\n\nSuscríbete a Pasado Oscuro.\n\nVideo completo: https://youtu.be/Oo_pnIrc5VM",
+      "tags": [
+        "Paso Dyatlov",
+        "shorts",
+        "historia",
+        "Pasado Oscuro"
+      ],
+      "publish_at": "2027-01-03T23:00:00Z",
+      "video_id": "w7WFjdSY104",
+      "url": "https://youtu.be/w7WFjdSY104"
+    },
+    {
+      "file": "shorts/s2/paso-dyatlov-s2-huellas-al-cedro-delivery.mp4",
+      "linked_long": true,
+      "title": "Paso Dyatlov: 1.5 km de huellas descalzas a -40 °C #shorts #historia",
+      "description": "Unas huellas mostraban pies descalzos; otras, calcetines gruesos hacia el cedro siberiano.\n\nSuscríbete a Pasado Oscuro.\n\nVideo completo: https://youtu.be/Oo_pnIrc5VM",
+      "tags": [
+        "Paso Dyatlov",
+        "shorts",
+        "historia",
+        "Pasado Oscuro"
+      ],
+      "publish_at": "2027-01-05T23:00:00Z",
+      "video_id": "lw6dmu4gs9w",
+      "url": "https://youtu.be/lw6dmu4gs9w"
+    },
+    {
+      "file": "shorts/s3/paso-dyatlov-s3-expediente-sellado-delivery.mp4",
+      "linked_long": true,
+      "title": "Paso Dyatlov: ¿por qué sellaron el expediente en mayo de 1959? #shorts",
+      "description": "Apenas dos semanas después de hallar los últimos cuerpos, Lev Ivanov firmó el cierre del caso.\n\nSuscríbete a Pasado Oscuro.\n\nVideo completo: https://youtu.be/Oo_pnIrc5VM",
+      "tags": [
+        "Paso Dyatlov",
+        "shorts",
+        "historia",
+        "Pasado Oscuro"
+      ],
+      "publish_at": "2027-01-07T23:00:00Z",
+      "video_id": "5WXW7n-_OPY",
+      "url": "https://youtu.be/5WXW7n-_OPY"
+    }
+  ],
+  "channel_id": "UC5XoxEZfIXD2g43AUcztMYw"
+}

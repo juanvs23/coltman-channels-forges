@@ -1,0 +1,34 @@
+[Script Info]
+Title: El Silbon Short
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Brand,DejaVu Sans,34,&H0062B5E5,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,4,0,1,3,1,8,80,80,140,1
+Style: Hook,DejaVu Sans,68,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,1,0,0,0,100,100,2,0,1,6,2,5,80,80,0,1
+Style: SubHook,DejaVu Sans,44,&H0045C8FF,&H000000FF,&H00000000,&H90000000,1,0,0,0,100,100,3,0,1,4,2,5,80,80,0,1
+Style: Cap,DejaVu Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&H99000000,1,0,0,0,100,100,0,0,1,5,2,2,90,90,340,1
+Style: CTA,DejaVu Sans,44,&H00FFFFFF,&H000000FF,&H00101010,&HC0000000,1,0,0,0,100,100,1,0,3,14,0,2,80,80,220,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:01:25.45,Brand,,0,0,0,,EL UMBRAL
+Dialogue: 3,0:00:00.00,0:00:03.00,Hook,,0,0,0,,{\fad(120,300)\pos(540,760)}NO HABÍA SANGRE
+Dialogue: 3,0:00:00.20,0:00:03.00,SubHook,,0,0,0,,{\fad(180,300)\pos(540,845)}SOLO UN BOLETO CON BARRO
+Dialogue: 1,0:00:00.09,0:00:01.65,Cap,,0,0,0,,No había sangre.
+Dialogue: 1,0:00:02.45,0:00:04.51,Cap,,0,0,0,,No había vidrios rotos.
+Dialogue: 1,0:00:05.31,0:00:08.33,Cap,,0,0,0,,No había sillas tiradas en la\Ncocina.
+Dialogue: 1,0:00:09.78,0:00:14.78,Cap,,0,0,0,,La escopeta vacía seguía acostada\Nsobre el mantel plástico,
+Dialogue: 1,0:00:15.59,0:00:21.29,Cap,,0,0,0,,junto al contrato de venta firmado\Nen la primera página y sin
+Dialogue: 1,0:00:22.09,0:00:24.73,Cap,,0,0,0,,firma en la segunda.
+Dialogue: 1,0:00:26.18,0:00:31.70,Cap,,0,0,0,,Los planos estaban regados en el\Nsuelo, todos secos menos uno.
+Dialogue: 1,0:00:33.00,0:00:38.99,Cap,,0,0,0,,El boleto de autobús de agosto,\Ncon el nombre de Darío en la\Nesquina,
+Dialogue: 1,0:00:39.90,0:00:47.04,Cap,,0,0,0,,estaba pegado a la tabla húmeda\Ndel umbral, cubierto de barro rojo\Nde estero.
+Dialogue: 1,0:00:49.04,0:00:56.46,Cap,,0,0,0,,Efraín se agachó, miró el boleto\Nun segundo, y lo dejó exactamente\Ndonde estaba.
+Dialogue: 1,0:00:58.10,0:01:07.45,Cap,,0,0,0,,Después salió al porche, recogió\Nlos restos de la ristra de ajíes\Nchireles que habían quedado
+Dialogue: 1,0:01:08.75,0:01:15.74,Cap,,0,0,0,,los volvió a atar con un pedazo\Nnuevo de cabuya, y los colgó otra\Nvez del clavo superior.
+Dialogue: 1,0:01:17.20,0:01:25.10,Cap,,0,0,0,,Antes de irse hacia el corral,\Napagó el bombillo amarillo del\Nporche y cerró la puerta de la
+Dialogue: 4,0:01:20.25,0:01:25.45,CTA,,0,0,0,,{\fad(250,150)}Escucha el relato completo en EL UMBRAL  ▼

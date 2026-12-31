@@ -41,6 +41,14 @@ domain: lore                           # [planned]
 focus: canon-lore                      # [planned]
 
 # -----------------------------------------------------------------------------
+# BRANDING — identidad visual del canal (colores/fuente/marquesinas)
+# -----------------------------------------------------------------------------
+branding:
+  path: branding/brand.yaml
+  palette: branding/brand.yaml#palette
+  marquesinas: branding/brand.yaml#marquesinas
+
+# -----------------------------------------------------------------------------
 # LANGUAGE — one channel speaks one language: this one speaks Spanish.
 # -----------------------------------------------------------------------------
 language: es                          # [wired]  ISO 639-1
@@ -55,6 +63,23 @@ structure:
   kind: actos                         # [planned] a name from the structures catalog
   template: narrative-history         # [planned] a name from the structures catalog
   formats: ["16:9"]                   # [planned]
+
+# -----------------------------------------------------------------------------
+# FORMATO FIJO (regla de canal, 2026-12-22)
+# Estructura siempre igual: prólogo, 3 relatos con intervención del narrador,
+# epílogo. El narrador cuenta la historia, comenta el resultado y remata con
+# moraleja en cada relato; el epílogo cierra el círculo.
+# -----------------------------------------------------------------------------
+format:
+  duration_target_min: 30             # [wired] objetivo fijo por capítulo
+  duration_range_min: [28, 32]        # [wired] rango aceptado
+  image_budget_max: 100               # [wired] máx. imágenes generadas por video
+  structure:
+    - prologo
+    - relato_1_con_intervencion_y_moraleja
+    - relato_2_con_intervencion_y_moraleja
+    - relato_3_con_intervencion_y_moraleja
+    - epilogo_cierre_circular
 
 # -----------------------------------------------------------------------------
 # CONTRACT 11 — RESEARCH
@@ -75,7 +100,7 @@ research:
 # -----------------------------------------------------------------------------
 narrative:
   register: dramatic                  # [wired]  a slug, never prose
-  tone: "Grave y cercano, desde la Biblioteca Negra: la voz presente de quien ha visto la historia desde fuera del tiempo."  # [planned] language: channel
+  tone: "Grave y autoritario, como un inquisidor: la voz presente de quien juzga la historia desde fuera del tiempo."  # [planned] language: channel
   arc:                                # [wired] language: channel — per-act mandate
     prologue: "Abre fuera del tiempo: el oyente ya está dentro antes de saber qué siglo pisa."
     act1: "Planta el mundo y la grieta que lo va a romper; el tiempo avanza en el relato, no en la fecha."
@@ -97,13 +122,17 @@ narrator:
   voice: bibliotecario-negro          # [wired]  read into the manifest; catalog P1
   delivery: dramatic                  # [wired]  read into the manifest; catalog P1
   instruct: >-                        # language: channel
-    Hablas como un custodio de la Biblioteca Negra: un narrador presente que cuenta
-    lo que ha visto desde fuera del tiempo, con el peso de secretos que no deberían
-    saberse. Grave y cercano, con un filo metálico en la voz. Vende la maravilla
-    sombría sin disculpas. Mantén la tensión; nunca informes como un boletín,
-    nunca apures una tragedia.
+    Hablas como un inquisidor: un narrador presente que juzga y revela lo que ha visto
+    desde fuera del tiempo, con el peso de secretos que condenan mundos. Grave, firme
+    y cercano, con autoridad humana. Vende la maravilla sombría sin disculpas.
+    Mantén la tensión; nunca informes como un boletín, nunca apures una tragedia.
   reading_rate_wpm: 150               # [planned] the GLOBAL pace of the finished piece, silences included
                                       # articulation_wpm: not declared; this channel's voice has not been measured
+  pace_band:                          # [wired] global WPM guardrail + per-scene exaggerated-speed ceiling
+    slow: [62, 126]
+    measured: [126, 160]
+    brisk: [160, 185]
+    scene_max_wpm: 185
 
 # -----------------------------------------------------------------------------
 # CONTRACT 3 — RETENTION
@@ -131,6 +160,7 @@ retention:
 # -----------------------------------------------------------------------------
 image:
   direction: dramatic                 # [wired]  read into the manifest; catalog P1
+  visual_model: persistent-scene      # [wired]  dramatic-stage staging (cast/locations/props/on_stage)
   default_style: dark-fantasy-animated  # [wired]  read into the manifest
   styles_available: [dark-fantasy-animated, gothic-ink-wash, hard-shadows]
                                       # [planned] roster the visual pass may draw from
@@ -216,6 +246,7 @@ publication:
     timezone: "America/Bogota"        # IANA zone
     review_buffer_hours: 24           # never schedule before now + buffer
     days: [fri, sun]
+    min_gap_days: 7
 
 # -----------------------------------------------------------------------------
 # CONTRACT 9 — ANALYTICS FEEDBACK

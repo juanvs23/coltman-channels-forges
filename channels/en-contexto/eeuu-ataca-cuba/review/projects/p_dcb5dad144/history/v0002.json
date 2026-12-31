@@ -1,0 +1,298 @@
+{
+  "name": "en-contexto-eeuu-ataca-cuba",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "revision": 2,
+  "markers": [],
+  "media": [
+    {
+      "id": "m_voice",
+      "name": "narration.wav",
+      "kind": "audio",
+      "src": "/media/narration.wav",
+      "duration": 318.643
+    },
+    {
+      "id": "m_music",
+      "name": "music-bed-cuba.wav",
+      "kind": "audio",
+      "src": "/media/music-bed-cuba.wav",
+      "duration": 318.643
+    },
+    {
+      "id": "m_s01_hook",
+      "name": "s01_hook.jpg",
+      "kind": "image",
+      "src": "/media/s01_hook.jpg",
+      "duration": 29.361,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s02_what_happened",
+      "name": "s02_what_happened.jpg",
+      "kind": "image",
+      "src": "/media/s02_what_happened.jpg",
+      "duration": 59.067,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s03_us_view",
+      "name": "s03_us_view.jpg",
+      "kind": "image",
+      "src": "/media/s03_us_view.jpg",
+      "duration": 50.085,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s03_cuba_view",
+      "name": "s03_cuba_view.jpg",
+      "kind": "image",
+      "src": "/media/s03_cuba_view.jpg",
+      "duration": 35.873,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s03_world",
+      "name": "s03_world.jpg",
+      "kind": "image",
+      "src": "/media/s03_world.jpg",
+      "duration": 15.576,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s04_history",
+      "name": "s04_history.jpg",
+      "kind": "image",
+      "src": "/media/s04_history.jpg",
+      "duration": 91.683,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_s05_outlook",
+      "name": "s05_outlook.jpg",
+      "kind": "image",
+      "src": "/media/s05_outlook.jpg",
+      "duration": 36.998,
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "clips": [
+    {
+      "id": "c_voice",
+      "mediaId": "m_voice",
+      "kind": "audio",
+      "track": "A1",
+      "start": 0,
+      "in": 0,
+      "duration": 318.643,
+      "name": "narration-cuba"
+    },
+    {
+      "id": "c_music",
+      "mediaId": "m_music",
+      "kind": "audio",
+      "track": "A2",
+      "start": 0,
+      "in": 0,
+      "duration": 318.643,
+      "name": "music-epica-crisis"
+    },
+    {
+      "id": "c_s01_hook",
+      "mediaId": "m_s01_hook",
+      "kind": "image",
+      "track": "V1",
+      "start": 0,
+      "in": 0,
+      "duration": 29.361,
+      "name": "s01_hook"
+    },
+    {
+      "id": "c_lbl_s01_hook",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 0,
+      "in": 0,
+      "duration": 4,
+      "name": "s01_hook",
+      "props": {
+        "text": "01 · EE. UU. bombardea La Habana",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_s02_what_happened",
+      "mediaId": "m_s02_what_happened",
+      "kind": "image",
+      "track": "V1",
+      "start": 29.361,
+      "in": 0,
+      "duration": 59.067,
+      "name": "s02_what_happened"
+    },
+    {
+      "id": "c_lbl_s02_what_happened",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 29.361,
+      "in": 0,
+      "duration": 4,
+      "name": "s02_what_happened",
+      "props": {
+        "text": "02 · 32 municiones · 4 almacenes · G01/G02",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_s03_us_view",
+      "mediaId": "m_s03_us_view",
+      "kind": "image",
+      "track": "V1",
+      "start": 88.428,
+      "in": 0,
+      "duration": 50.085,
+      "name": "s03_us_view"
+    },
+    {
+      "id": "c_lbl_s03_us_view",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 88.428,
+      "in": 0,
+      "duration": 4,
+      "name": "s03_us_view",
+      "props": {
+        "text": "03 · Visión de Washington",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_s03_cuba_view",
+      "mediaId": "m_s03_cuba_view",
+      "kind": "image",
+      "track": "V1",
+      "start": 138.513,
+      "in": 0,
+      "duration": 35.873,
+      "name": "s03_cuba_view"
+    },
+    {
+      "id": "c_lbl_s03_cuba_view",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 138.513,
+      "in": 0,
+      "duration": 4,
+      "name": "s03_cuba_view",
+      "props": {
+        "text": "03 · Visión de La Habana",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_s03_world",
+      "mediaId": "m_s03_world",
+      "kind": "image",
+      "track": "V1",
+      "start": 174.386,
+      "in": 0,
+      "duration": 15.576,
+      "name": "s03_world"
+    },
+    {
+      "id": "c_lbl_s03_world",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 174.386,
+      "in": 0,
+      "duration": 4,
+      "name": "s03_world",
+      "props": {
+        "text": "03 · Reacción mundial: 3 bloques",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_s04_history",
+      "mediaId": "m_s04_history",
+      "kind": "image",
+      "track": "V1",
+      "start": 189.962,
+      "in": 0,
+      "duration": 91.683,
+      "name": "s04_history"
+    },
+    {
+      "id": "c_lbl_s04_history",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 189.962,
+      "in": 0,
+      "duration": 4,
+      "name": "s04_history",
+      "props": {
+        "text": "04 · Reseña histórica 1898 → 2026",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    },
+    {
+      "id": "c_s05_outlook",
+      "mediaId": "m_s05_outlook",
+      "kind": "image",
+      "track": "V1",
+      "start": 281.645,
+      "in": 0,
+      "duration": 36.998,
+      "name": "s05_outlook"
+    },
+    {
+      "id": "c_lbl_s05_outlook",
+      "mediaId": null,
+      "kind": "text",
+      "track": "V2",
+      "start": 281.645,
+      "in": 0,
+      "duration": 4,
+      "name": "s05_outlook",
+      "props": {
+        "text": "05 · Qué vigilar",
+        "x": 0,
+        "y": 430,
+        "fontSize": 34,
+        "fill": "#111827"
+      }
+    }
+  ]
+}

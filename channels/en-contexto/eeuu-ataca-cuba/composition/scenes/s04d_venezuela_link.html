@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>S04d — Enlace Venezuela — En Contexto</title>
+<style>
+  :root{
+    --ec-bg:#F4F5F2; --ec-bg-grid:rgba(20,25,31,0.06); --ec-surface:#FFFFFF; --ec-surface-alt:#E8ECEF;
+    --ec-ink:#14191F; --ec-ink-soft:#4A5563; --ec-blue:#1E5B84; --ec-blue-soft:#D6E7F2;
+    --ec-red:#D63B2F; --ec-red-bg:#FDEAE8; --ec-green:#167A5B; --ec-yellow:#F2C94C;
+    --crisis:#B91C1C; --crisis-bg:#FBEAEA;
+    --ec-font-display:'Montserrat','Liberation Sans','Arial Black',sans-serif;
+    --ec-font-body:'Inter','Liberation Sans','Arial',sans-serif;
+    --ec-font-mono:'JetBrains Mono','Liberation Mono','Courier New',monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:var(--ec-bg);font-family:var(--ec-font-body);color:var(--ec-ink)}
+  #stage{position:relative;width:1920px;height:1080px;overflow:hidden;background-color:var(--ec-bg);
+    background-image:linear-gradient(to right,var(--ec-bg-grid) 1.5px,transparent 1.5px),linear-gradient(to bottom,var(--ec-bg-grid) 1.5px,transparent 1.5px);
+    background-size:64px 64px;}
+  .edge-l{position:absolute;left:0;top:0;bottom:0;width:14px;background:var(--ec-blue);z-index:30}
+  .edge-r{position:absolute;right:0;top:0;bottom:0;width:14px;background:var(--crisis);z-index:30}
+  .progress-rail{position:absolute;top:0;left:14px;right:14px;height:7px;background:rgba(20,25,31,.1);z-index:35}
+  .progress-fill{height:100%;width:0%;background:var(--ec-yellow)}
+  .topbar{position:absolute;top:30px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center;z-index:20}
+  .brand{position:relative;display:inline-flex;align-items:center;gap:14px;background:var(--ec-ink);color:#fff;font-family:var(--ec-font-display);font-weight:900;font-size:24px;letter-spacing:.04em;padding:10px 22px 10px 12px;border-radius:14px;box-shadow:6px 6px 0 var(--ec-blue)}
+  .brand::after{content:"";position:absolute;top:-6px;right:-6px;width:15px;height:15px;border-radius:50%;background:var(--crisis);border:3px solid var(--ec-bg)}
+  .brand-mark{width:38px;height:38px}
+  .sec-pill{background:var(--ec-surface);color:var(--ec-ink);border:3px solid var(--ec-ink);border-radius:14px;box-shadow:5px 5px 0 var(--crisis);padding:10px 20px;font-family:var(--ec-font-mono);font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase}
+  .crisis-badge{display:inline-flex;align-items:center;gap:10px;margin-left:14px;background:var(--crisis);color:#fff;border:3px solid #7F1212;border-radius:10px;padding:8px 14px;font-family:var(--ec-font-mono);font-weight:900;font-size:16px;letter-spacing:.08em;box-shadow:4px 4px 0 rgba(20,25,31,.25)}
+  .crisis-badge .dot{width:10px;height:10px;border-radius:50%;background:#fff}
+
+  .headline-wrap{position:absolute;left:70px;top:112px;right:70px;z-index:10}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--ec-font-mono);font-size:16px;font-weight:800;color:var(--crisis);text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+  .eyebrow i{width:14px;height:14px;border-radius:4px;background:var(--crisis);display:inline-block}
+  .h1{font-family:var(--ec-font-display);font-weight:900;font-size:48px;line-height:1.05;letter-spacing:-.025em;color:var(--ec-ink)}
+  .h1 .hl{background:linear-gradient(to bottom,transparent 12%,#F7D9D8 12%,#F7D9D8 92%,transparent 92%);padding:0 8px;border-radius:6px}
+
+  .main{position:absolute;left:64px;right:64px;top:210px;bottom:175px;display:grid;grid-template-columns:700px 1fr 700px;grid-template-rows:1fr;gap:0;align-items:stretch}
+  .panel{background:var(--ec-surface);border:4px solid var(--ec-ink);border-radius:22px;padding:24px 26px 20px;display:flex;flex-direction:column;position:relative;overflow:hidden;min-height:0}
+  .panel.left{box-shadow:8px 8px 0 var(--ec-blue)}
+  .panel.right{box-shadow:8px 8px 0 var(--crisis)}
+  .panel-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:10px}
+  .loc{font-family:var(--ec-font-mono);font-size:14px;font-weight:900;letter-spacing:.06em;padding:8px 12px;border-radius:8px;border:2px solid;text-transform:uppercase}
+  .loc.blue{color:var(--ec-blue);background:var(--ec-blue-soft);border-color:#A9C7DC}
+  .loc.red{color:var(--crisis);background:var(--crisis-bg);border-color:#E8BABA}
+  .date-pill{font-family:var(--ec-font-display);font-weight:900;font-size:28px;line-height:1;color:var(--ec-ink)}
+  .date-pill .day{font-size:46px;letter-spacing:-.02em}
+  .date-pill .month{display:block;font-family:var(--ec-font-mono);font-size:14px;font-weight:800;color:var(--ec-ink-soft);letter-spacing:.06em;margin-top:4px;text-transform:uppercase}
+  .op-name{font-family:var(--ec-font-display);font-weight:900;font-size:34px;line-height:1.08;letter-spacing:-.02em;margin:6px 0 4px;color:var(--ec-ink)}
+  .op-name .red{color:var(--crisis)}
+  .op-sub{font-size:16px;color:var(--ec-ink-soft);line-height:1.35;margin-bottom:12px}
+  .facts{display:flex;flex-direction:column;gap:9px;flex:1}
+  .fact{display:flex;align-items:flex-start;gap:12px;padding:10px 12px;background:var(--ec-surface-alt);border:2.5px solid #D0D7DE;border-radius:12px}
+  .ico{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:var(--ec-font-mono);font-weight:900;font-size:12px;flex-shrink:0;border:2px solid var(--ec-ink);background:#fff}
+  .ico.blue{background:var(--ec-blue-soft);color:var(--ec-blue)}
+  .ico.red{background:var(--crisis-bg);color:var(--crisis)}
+  .ico.gold{background:#FFF6D6;color:#7A5A00}
+  .ft{font-family:var(--ec-font-display);font-weight:800;font-size:20px;color:var(--ec-ink);line-height:1.15}
+  .fd{font-size:14px;color:var(--ec-ink-soft);line-height:1.32;margin-top:2px}
+  .fd strong{color:var(--ec-ink)}
+
+  /* middle bridge */
+  .bridge{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 14px;position:relative}
+  .bridge svg{width:100%;height:100%;max-height:560px}
+  .bridge-label{position:absolute;left:20px;right:20px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;pointer-events:none}
+  .arrow-tag{background:#FFFFFF;border:3px solid var(--ec-ink);border-radius:14px;box-shadow:5px 5px 0 var(--ec-yellow);padding:14px 16px;text-align:center;max-width:320px}
+  .arrow-tag .src{font-family:var(--ec-font-mono);font-size:13px;font-weight:900;color:var(--ec-blue);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+  .arrow-tag .txt{font-family:var(--ec-font-display);font-size:20px;font-weight:900;line-height:1.2;color:var(--ec-ink)}
+  .arrow-tag .note{margin-top:8px;font-size:13px;line-height:1.35;color:var(--ec-ink-soft);font-family:var(--ec-font-mono);font-weight:700}
+  .arrow-tag .note em{color:var(--crisis);font-style:normal}
+
+  .g01-badge{margin-top:10px;background:#FFF6D6;border:3px solid #8A6A00;border-radius:12px;padding:10px 12px;display:flex;gap:10px;align-items:flex-start;box-shadow:4px 4px 0 rgba(20,25,31,.12)}
+  .g01-tag{background:#8A6A00;color:#fff;font-family:var(--ec-font-mono);font-size:12px;font-weight:900;padding:4px 8px;border-radius:6px;flex-shrink:0;letter-spacing:.04em}
+  .g01-text{font-family:var(--ec-font-mono);font-size:12px;font-weight:800;line-height:1.4;color:#5C4700;text-transform:uppercase;letter-spacing:.02em}
+
+  .bottom-bar{position:absolute;left:64px;right:64px;bottom:24px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;z-index:20}
+  .source-ribbon{display:inline-flex;align-items:center;gap:12px;font-family:var(--ec-font-mono);font-size:15px;color:var(--ec-ink-soft)}
+  .source-pill{background:var(--ec-blue);color:#fff;font-weight:800;padding:5px 12px;border-radius:8px;font-size:14px}
+  .context-note{max-width:980px;background:rgba(20,25,31,.94);color:#fff;border:3px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 20px;font-family:var(--ec-font-body);font-size:20px;line-height:1.3;font-weight:600;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+  .context-note .y{color:var(--ec-yellow);font-weight:800}
+  .context-note .r{color:#FCA5A5;font-weight:800}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="edge-l"></div><div class="edge-r"></div>
+  <div class="progress-rail"><div class="progress-fill" id="pfill"></div></div>
+  <div class="topbar">
+    <div style="display:flex;align-items:center;gap:10px">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 460 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="26" y="26" width="408" height="408" rx="64" fill="#14191F"/>
+          <rect x="78" y="274" width="268" height="58" rx="14" fill="#F2C94C"/>
+          <circle cx="204" cy="212" r="96" fill="#14191F" stroke="#FFFFFF" stroke-width="30"/>
+          <circle cx="204" cy="212" r="32" fill="#F2C94C"/>
+          <line x1="274" y1="282" x2="342" y2="350" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+          <circle cx="386" cy="74" r="44" fill="#D63B2F" stroke="#F4F5F2" stroke-width="14"/>
+        </svg>
+        EN CONTEXTO
+      </div>
+      <div class="crisis-badge"><span class="dot" id="crisisDot"></span>CRISIS</div>
+    </div>
+    <div class="sec-pill">04d · EL ESLABÓN VENEZUELA</div>
+  </div>
+
+  <div class="headline-wrap">
+    <div class="eyebrow"><i></i>Cadena de escalada · 2026</div>
+    <div class="h1">De Caracas a La Habana: <span class="hl">el precedente que cambió el cálculo</span></div>
+  </div>
+
+  <div class="main">
+    <!-- LEFT: VENEZUELA -->
+    <div class="panel left" id="leftPanel">
+      <div class="panel-top">
+        <div>
+          <div class="date-pill"><span class="day">3 ENE</span> 2026<span class="month">Caracas · Venezuela</span></div>
+        </div>
+        <div class="loc blue">OPERACIÓN MILITAR EE. UU.</div>
+      </div>
+      <div class="op-name">Operation <span style="color:var(--ec-blue)">Absolute Resolve</span></div>
+      <div class="op-sub">Incursión de fuerzas especiales estadounidenses en territorio venezolano para capturar al jefe de Estado.</div>
+      <div class="facts">
+        <div class="fact" id="l1">
+          <div class="ico blue">SOF</div>
+          <div><div class="ft">Delta Force + 160th SOAR</div><div class="fd">Fuerza de asalto de élite y aviación de operaciones especiales (<strong>“Night Stalkers”</strong>).</div></div>
+        </div>
+        <div class="fact" id="l2">
+          <div class="ico blue">OBJ</div>
+          <div><div class="ft">Maduro + Cilia Flores capturados</div><div class="fd">El presidente venezolano y la primera dama <strong>extraídos</strong> del país en la operación.</div></div>
+        </div>
+        <div class="fact" id="l3">
+          <div class="ico red">~80</div>
+          <div><div class="ft">~80 muertos (incl. oficiales cubanos)</div><div class="fd">Bajas reportadas durante la operación, incluyendo <strong>personal cubano</strong> en Venezuela.</div></div>
+        </div>
+        <div class="fact" id="l4">
+          <div class="ico gold">7</div>
+          <div><div class="ft">7 soldados EE. UU. heridos</div><div class="fd">Heridos del lado estadounidense durante la incursión.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BRIDGE -->
+    <div class="bridge" id="bridge">
+      <svg viewBox="0 0 360 560" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <marker id="ah" markerWidth="14" markerHeight="14" refX="10" refY="7" orient="auto">
+            <polygon points="0 0, 14 7, 0 14" fill="#B91C1C"/>
+          </marker>
+          <marker id="ah2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+            <polygon points="0 0, 10 5, 0 10" fill="#1E5B84"/>
+          </marker>
+        </defs>
+        <!-- faint map silhouettes -->
+        <g opacity="0.18" fill="#1E5B84">
+          <path d="M40 210 C55 180, 90 170, 120 185 C145 198, 150 230, 135 260 C120 290, 85 305, 60 290 C35 275, 25 240, 40 210 Z"/>
+          <path d="M210 320 C225 300, 255 295, 280 308 C300 320, 305 348, 292 370 C275 395, 245 400, 225 385 C205 368, 198 342, 210 320 Z"/>
+        </g>
+        <!-- route line Caracas -> Habana -->
+        <path id="route" d="M85 245 C130 210, 180 200, 210 240 C240 280, 250 320, 255 345" fill="none" stroke="#B91C1C" stroke-width="5" stroke-dasharray="12 8" stroke-linecap="round"/>
+        <!-- moving arrow head group -->
+        <g id="plane" transform="translate(85,245)">
+          <circle r="18" fill="#FBEAEA" stroke="#B91C1C" stroke-width="3"/>
+          <path d="M-8 0 L10 0 M4 -6 L10 0 L4 6" fill="none" stroke="#B91C1C" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <!-- origin / dest dots -->
+        <g id="dotCaracas">
+          <circle cx="85" cy="245" r="11" fill="#1E5B84"/>
+          <circle cx="85" cy="245" r="5" fill="#fff"/>
+          <text x="85" y="218" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="800" fill="#1E5B84">CARACAS</text>
+        </g>
+        <g id="dotHavana">
+          <circle cx="255" cy="345" r="11" fill="#B91C1C"/>
+          <circle cx="255" cy="345" r="5" fill="#fff"/>
+          <text x="255" y="378" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="800" fill="#B91C1C">LA HABANA</text>
+        </g>
+        <!-- timeline vertical on left of bridge -->
+        <line x1="30" y1="90" x2="30" y2="470" stroke="#D0D7DE" stroke-width="3"/>
+        <circle cx="30" cy="130" r="7" fill="#1E5B84"/>
+        <text x="44" y="135" font-family="JetBrains Mono, monospace" font-size="12" font-weight="800" fill="#4A5563">3 ENE</text>
+        <circle cx="30" cy="430" r="7" fill="#B91C1C"/>
+        <text x="44" y="435" font-family="JetBrains Mono, monospace" font-size="12" font-weight:800" fill="#4A5563">28 DIC</text>
+        <text x="30" y="500" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#8A94A0" transform="rotate(-90 30 500)">2026</text>
+      </svg>
+      <div class="bridge-label" id="bridgeLabel">
+        <div class="arrow-tag">
+          <div class="src">AXIOS · REPORTE</div>
+          <div class="txt">“Inteligencia recabada en Venezuela”</div>
+          <div class="note">usada en el contexto del ataque a Cuba — <em>no prueba cooperación institucional</em>.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: CUBA -->
+    <div class="panel right" id="rightPanel">
+      <div class="panel-top">
+        <div>
+          <div class="date-pill"><span class="day">28 DIC</span> 2026<span class="month">La Habana · Cuba</span></div>
+        </div>
+        <div class="loc red">GOLPE AÉREO EE. UU.</div>
+      </div>
+      <div class="op-name">Ataque a <span class="red">Casablanca / Regla</span></div>
+      <div class="op-sub">Bombardeo de precisión contra instalación militar en la bahía de La Habana. Acción directa más grave desde 1961.</div>
+      <div class="facts">
+        <div class="fact" id="r1">
+          <div class="ico red">F35</div>
+          <div><div class="ft">F-35 · U.S. SOUTHCOM</div><div class="fd">Cazas furtivos lanzando desde <strong>fuera del espacio aéreo cubano</strong>.</div></div>
+        </div>
+        <div class="fact" id="r2">
+          <div class="ico red">32</div>
+          <div><div class="ft">~32 municiones guiadas</div><div class="fd">Golpe de precisión contra <strong>4 almacenes</strong> de una instalación militar / astillero.</div></div>
+        </div>
+        <div class="fact" id="r3">
+          <div class="ico gold">1</div>
+          <div><div class="ft">1 herido confirmado</div><div class="fd">Incendio limitado, controlado por bomberos (reporte oficial cubano).</div></div>
+        </div>
+        <div class="fact" id="r4">
+          <div class="ico blue">?</div>
+          <div><div class="ft">Objetivo declarado por Washington</div><div class="fd">Programa encubierto de <strong>drones y misiles</strong> (alegación no probada públicamente).</div></div>
+        </div>
+      </div>
+      <div class="g01-badge" id="g01">
+        <span class="g01-tag">G01</span>
+        <span class="g01-text">Sin prueba pública independiente de drones rusos/iraníes en los almacenes atacados (a 28-dic-2026).</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-bar">
+    <div class="source-ribbon"><span class="source-pill">FUENTE</span> Axios · CBS News · CNN · Reuters · Cubadebate · El País</div>
+    <div class="context-note" id="caption">El ataque a Cuba llega <span class="y">25 días después</span> de la captura de Maduro: la inteligencia recabada en Venezuela alimentó el caso — <span class="r">sin prueba pública de cooperación institucional</span>.</div>
+  </div>
+</div>
+
+<script>
+  const DURATION = 12;
+  const pfill = document.getElementById('pfill');
+  const crisisDot = document.getElementById('crisisDot');
+  const leftPanel = document.getElementById('leftPanel');
+  const rightPanel = document.getElementById('rightPanel');
+  const bridgeLabel = document.getElementById('bridgeLabel');
+  const plane = document.getElementById('plane');
+  const route = document.getElementById('route');
+  const caption = document.getElementById('caption');
+  const lIds = ['l1','l2','l3','l4'];
+  const rIds = ['r1','r2','r3','r4'];
+  const g01 = document.getElementById('g01');
+  function clamp01(v){return Math.max(0,Math.min(1,v));}
+  function easeOut(t){t=clamp01(t);return 1-Math.pow(1-t,3);}
+  function easeInOut(t){t=clamp01(t);return t<0.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;}
+  function pop(el,t,start,dur,dy){dy=dy||18;const p=easeOut((t-start)/dur);el.style.opacity=p.toFixed(3);el.style.transform=`translateY(${((1-p)*dy).toFixed(1)}px)`;}
+  function pointOnQuad(p, p0,p1,p2,p3){
+    // approximate cubic by sampling
+    const u=clamp01(p);
+    const x = Math.pow(1-u,3)*p0.x + 3*Math.pow(1-u,2)*u*p1.x + 3*(1-u)*u*u*p2.x + Math.pow(u,3)*p3.x;
+    const y = Math.pow(1-u,3)*p0.y + 3*Math.pow(1-u,2)*u*p1.y + 3*(1-u)*u*u*p2.y + Math.pow(u,3)*p3.y;
+    return {x,y};
+  }
+  const P0={x:85,y:245}, P1={x:130,y:210}, P2={x:250,y:320}, P3={x:255,y:345};
+  // prepare route dash
+  const routeLen = route.getTotalLength();
+  route.style.strokeDasharray = routeLen.toFixed(1);
+  route.style.strokeDashoffset = routeLen.toFixed(1);
+
+  function render(t){
+    t=Math.max(0,Math.min(DURATION,Number(t)||0));
+    pfill.style.width=((t/DURATION)*100).toFixed(2)+'%';
+    crisisDot.style.opacity=(0.35+0.65*(0.5+0.5*Math.sin(t*4.5))).toFixed(3);
+
+    pop(leftPanel,t,0.1,0.8,26);
+    pop(rightPanel,t,0.4,0.8,26);
+
+    lIds.forEach((id,i)=>pop(document.getElementById(id),t,0.8+i*0.35,0.5,12));
+    rIds.forEach((id,i)=>pop(document.getElementById(id),t,2.2+i*0.35,0.5,12));
+
+    // bridge label
+    const bl=easeOut((t-2.8)/0.7);
+    bridgeLabel.style.opacity=bl.toFixed(3);
+    bridgeLabel.style.transform=`translateY(calc(-50% + ${((1-bl)*18).toFixed(1)}px))`;
+
+    // route draw
+    const rp = easeInOut((t-1.2)/2.4);
+    route.style.strokeDashoffset = (routeLen*(1-rp)).toFixed(1);
+    const pt = pointOnQuad(rp, P0,P1,P2,P3);
+    // tangent for rotation
+    const pt2 = pointOnQuad(Math.min(1,rp+0.01), P0,P1,P2,P3);
+    const ang = Math.atan2(pt2.y-pt.y, pt2.x-pt.x)*180/Math.PI;
+    plane.setAttribute('transform',`translate(${pt.x.toFixed(1)},${pt.y.toFixed(1)}) rotate(${ang.toFixed(1)})`);
+    plane.style.opacity = (t<1.1?0:1);
+
+    pop(g01,t,4.8,0.7,10);
+
+    if(t<4.0) caption.innerHTML='El ataque a Cuba llega <span class="y">25 días después</span> de la captura de Maduro: la inteligencia recabada en Venezuela alimentó el caso — <span class="r">sin prueba pública de cooperación institucional</span>.';
+    else if(t<8.0) caption.innerHTML='<span class="y">Operation Absolute Resolve (3 ene):</span> Delta Force + 160th SOAR capturaron a Maduro y Cilia Flores; ~80 muertos (incl. oficiales cubanos).';
+    else caption.innerHTML='Washington vinculó la operación en La Habana a inteligencia de Venezuela; <span class="r">G01: sin prueba pública independiente</span> de drones rusos/iraníes en los almacenes.';
+  }
+  window.__hfSetTime = render;
+  window.addEventListener('message',(e)=>{const d=e.data||{}; if(d.type==='hf-seek'||d.type==='seek'||typeof d.t==='number'){ if(typeof d.t==='number') render(d.t); }});
+  const t0=parseFloat(new URLSearchParams(location.search).get('t')); render(isNaN(t0)?0:t0);
+</script>
+</body>
+</html>

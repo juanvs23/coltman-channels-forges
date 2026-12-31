@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:700;font-display:swap;src:url('../assets/fonts/cinzel-700-normal-latin.woff2') format('woff2');}
+:root{--ground:#050505;--ink:#efe4cf;--gold:#d4af37;--red:#8b1e1e;}
+*{margin:0;padding:0;box-sizing:border-box} html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--ground)}
+#root{width:100%;height:100%;position:relative;overflow:hidden;background:var(--ground);font-family:'Cinzel',Georgia,serif}
+.clip{position:absolute;inset:0}.layer{position:absolute;inset:0}
+.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vignette{position:absolute;inset:0;box-shadow:inset 0 0 200px rgba(0,0,0,.85);pointer-events:none}
+.grain{position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.02) 0,rgba(255,255,255,.02) 1px,transparent 1px,transparent 3px);mix-blend-mode:overlay;opacity:.3;pointer-events:none}
+.hooktitle{position:absolute;top:120px;left:60px;right:60px;text-align:center;font-size:54px;line-height:1.12;color:var(--ink);font-weight:700;text-shadow:0 4px 24px #000,0 0 40px rgba(0,0,0,.9);text-transform:uppercase;letter-spacing:.02em}
+.caption{position:absolute;left:60px;right:60px;bottom:340px;text-align:center;font:700 40px/1.3 Arial,sans-serif;color:#fff;text-shadow:0 2px 8px #000,0 0 16px #000}
+.cta{position:absolute;left:80px;right:80px;bottom:260px;text-align:center;background:linear-gradient(90deg,rgba(20,16,14,.96),rgba(20,16,14,.7));border:1px solid rgba(212,175,55,.4);border-left:6px solid var(--gold);padding:36px 30px}
+.cta-emblem img{width:90px;height:90px;object-fit:cover;border-radius:50%;border:1px solid rgba(212,175,55,.5);margin-bottom:14px}
+.cta-t{font-size:40px;color:var(--ink);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.cta-s{margin-top:10px;font:600 28px Arial,sans-serif;color:var(--gold);letter-spacing:.04em}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="46.67" data-width="1080" data-height="1920" data-fps="30">
+  <div id="sc0" class="clip" data-start="0.0" data-duration="11.67" data-track-index="0"><div id="sc0-inner" class="layer" style="opacity:0"><img id="im0" class="bgimg" src="../assets/images/remake/hook-eisenstein-short.jpg" alt="im0" /></div></div>
+  <div id="sc1" class="clip" data-start="11.67" data-duration="11.67" data-track-index="0"><div id="sc1-inner" class="layer" style="opacity:0"><img id="im1" class="bgimg" src="../assets/images/remake/r2-warp-tormenta.jpg" alt="im1" /></div></div>
+  <div id="sc2" class="clip" data-start="23.34" data-duration="11.67" data-track-index="0"><div id="sc2-inner" class="layer" style="opacity:0"><img id="im2" class="bgimg" src="../assets/images/remake/r2-nave-danada-warp.jpg" alt="im2" /></div></div>
+  <div id="sc3" class="clip" data-start="35.0" data-duration="11.67" data-track-index="0"><div id="sc3-inner" class="layer" style="opacity:0"><img id="im3" class="bgimg" src="../assets/images/remake/r2-llega-terra.jpg" alt="im3" /></div></div>
+  <div id="hook" class="clip" data-start="0" data-duration="3.5" data-track-index="3"><div id="hook-inner" class="hooktitle" style="opacity:0">Una fragata huyó por el infierno para advertir la traición</div></div>
+  <div id="cap0" class="clip" data-start="0.0" data-duration="8.0" data-track-index="3"><div id="cap0-inner" class="caption" style="opacity:0">Una sola fragata tuvo que cruzar el infierno para avisar que el Imperio había sido traicionado.</div></div>
+  <div id="cap1" class="clip" data-start="8.41" data-duration="9.56" data-track-index="3"><div id="cap1-inner" class="caption" style="opacity:0">En Isstvan Tres, Nathaniel Garro vio la masacre de Horus y tomó una decisión imposible: desobedecer para ser leal.</div></div>
+  <div id="cap2" class="clip" data-start="18.49" data-duration="7.26" data-track-index="3"><div id="cap2-inner" class="caption" style="opacity:0">La Eisenstein escapó dañada, infectada, perseguida por la disformidad. Cada minuto era una pérdida.</div></div>
+  <div id="cap3" class="clip" data-start="26.27" data-duration="8.18" data-track-index="3"><div id="cap3-inner" class="caption" style="opacity:0">Garro no llevó una victoria. Llevó una verdad. Y esa verdad salvó la posibilidad de resistir.</div></div>
+  <div id="cap4" class="clip" data-start="34.97" data-duration="6.9" data-track-index="3"><div id="cap4-inner" class="caption" style="opacity:0">Mira el capítulo completo en Desde el Inmaterium. Suscríbete para abrir el siguiente archivo.</div></div>
+  <div id="cta" class="clip" data-start="40.67" data-duration="6" data-track-index="4"><div id="cta-inner" class="cta" style="opacity:0"><div class="cta-emblem"><img src="../assets/images/emblema-imperio-generado-v1.jpg" alt="emblema"/></div><div class="cta-t">Desde el Inmaterium</div><div class="cta-s">Suscríbete · Archivo completo del canal</div></div></div>
+  <div id="overlay-vignette" class="clip" data-start="0" data-duration="46.67" data-track-index="5"><div class="layer"><div class="vignette"></div></div></div>
+  <div id="overlay-grain" class="clip" data-start="0" data-duration="46.67" data-track-index="5"><div class="layer"><div class="grain"></div></div></div>
+  <audio id="vo" class="clip" data-start="0" data-duration="46.67" data-track-index="1" data-volume="1" src="../assets/audio/short-02-eisenstein.wav" preload="auto"></audio>
+</div>
+<script>
+const tl = gsap.timeline({paused:true});
+tl.fromTo('#sc0-inner',{opacity:0},{opacity:1,duration:0.6,ease:'power2.out'},0.0);
+tl.fromTo('#im0',{scale:1.15,x:0,y:0},{scale:1.0,x:-20,y:-30,duration:11.67,ease:'none'},0.0);
+tl.to('#sc0-inner',{opacity:0,duration:0.5,ease:'power2.in'},11.17);
+tl.fromTo('#sc1-inner',{opacity:0},{opacity:1,duration:0.6,ease:'power2.out'},11.67);
+tl.fromTo('#im1',{scale:1.15,x:0,y:0},{scale:1.0,x:20,y:-25,duration:11.67,ease:'none'},11.67);
+tl.to('#sc1-inner',{opacity:0,duration:0.5,ease:'power2.in'},22.84);
+tl.fromTo('#sc2-inner',{opacity:0},{opacity:1,duration:0.6,ease:'power2.out'},23.34);
+tl.fromTo('#im2',{scale:1.15,x:0,y:0},{scale:1.0,x:-15,y:30,duration:11.67,ease:'none'},23.34);
+tl.to('#sc2-inner',{opacity:0,duration:0.5,ease:'power2.in'},34.51);
+tl.fromTo('#sc3-inner',{opacity:0},{opacity:1,duration:0.6,ease:'power2.out'},35.0);
+tl.fromTo('#im3',{scale:1.15,x:0,y:0},{scale:1.0,x:18,y:25,duration:11.67,ease:'none'},35.0);
+tl.fromTo('#hook-inner',{opacity:0,y:16},{opacity:1,y:0,duration:0.4,ease:'power2.out'},0.1);tl.to('#hook-inner',{opacity:0,duration:0.4,ease:'power2.in'},3.1);
+tl.fromTo('#cap0-inner',{opacity:0,y:12},{opacity:1,y:0,duration:0.3,ease:'power2.out'},0.0);
+tl.to('#cap0-inner',{opacity:0,duration:0.25,ease:'power2.in'},7.75);
+tl.fromTo('#cap1-inner',{opacity:0,y:12},{opacity:1,y:0,duration:0.3,ease:'power2.out'},8.41);
+tl.to('#cap1-inner',{opacity:0,duration:0.25,ease:'power2.in'},17.72);
+tl.fromTo('#cap2-inner',{opacity:0,y:12},{opacity:1,y:0,duration:0.3,ease:'power2.out'},18.49);
+tl.to('#cap2-inner',{opacity:0,duration:0.25,ease:'power2.in'},25.5);
+tl.fromTo('#cap3-inner',{opacity:0,y:12},{opacity:1,y:0,duration:0.3,ease:'power2.out'},26.27);
+tl.to('#cap3-inner',{opacity:0,duration:0.25,ease:'power2.in'},34.2);
+tl.fromTo('#cap4-inner',{opacity:0,y:12},{opacity:1,y:0,duration:0.3,ease:'power2.out'},34.97);
+tl.to('#cap4-inner',{opacity:0,duration:0.25,ease:'power2.in'},41.62);
+tl.fromTo('#cta-inner',{opacity:0,scale:0.94},{opacity:1,scale:1,duration:0.5,ease:'power2.out'},40.67);
+window.__timelines['main']=tl; tl.seek(0);
+</script></body></html>

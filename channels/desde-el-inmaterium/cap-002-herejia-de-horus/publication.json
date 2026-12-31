@@ -1,0 +1,84 @@
+{
+  "channel_alias": "desde-el-inmaterium",
+  "privacy": "private",
+  "uses_ai": true,
+  "language": "es",
+  "category_id": "24",
+  "long": {
+    "file": "hyperframes/renders/remake-cap-002-delivery.mp4",
+    "title": "La Herejía de Horus: la traición que partió el Imperio | Warhammer 40k Lore",
+    "description": "La Herejía de Horus contada en 3 relatos: Isstvan III, la huida de la Eisenstein y la Quema de Prospero (con el matiz de Magnus y la brecha en la Telaraña/Webway).\n\nRelatos (canon como base, narración lore):\n- Isstvan III / Atrocidad de Isstvan (Horus Heresy)\n- Nathaniel Garro y la fragata Eisenstein (The Flight of the Eisenstein, James Swallow)\n- Magnus, Prospero y la Telaraña (A Thousand Sons / Prospero Burns)\n\n#Warhammer40k #Warhammer40kLore #HorusHeresy #HerejiaDeHorus #Prospero #Magnus #40kEspanol #Lore40k",
+    "tags": [
+      "Warhammer 40k",
+      "Warhammer 40k lore",
+      "Horus Heresy",
+      "Herejía de Horus",
+      "Isstvan III",
+      "Eisenstein",
+      "Nathaniel Garro",
+      "Prospero",
+      "Magnus el Rojo",
+      "Leman Russ",
+      "Telaraña",
+      "Webway",
+      "lore 40k español",
+      "grimdark"
+    ],
+    "publish_at": "2026-12-30T19:00:00-05:00",
+    "video_id": "mN3H5kQm8KQ",
+    "url": "https://youtu.be/mN3H5kQm8KQ"
+  },
+  "shorts": [
+    {
+      "file": "shorts/renders-remake/short-01-isstvan3.mp4",
+      "title": "Horus borró a sus propios hermanos en Isstvan III | WH40k",
+      "description": "La traición se quitó la máscara: bombas víricas y fuego orbital sobre los leales.\n\n#Warhammer40k #HorusHeresy #HerejiaDeHorus #40kEspanol #Shorts\n\nVideo completo: https://youtu.be/mN3H5kQm8KQ",
+      "tags": [
+        "Warhammer 40k",
+        "Horus Heresy",
+        "Herejía de Horus",
+        "WH40k shorts",
+        "40k español"
+      ],
+      "publish_at": "2027-01-01T19:00:00-05:00",
+      "linked_long": true,
+      "video_id": "QZh7zhUiMSQ",
+      "url": "https://youtu.be/QZh7zhUiMSQ"
+    },
+    {
+      "file": "shorts/renders-remake/short-02-eisenstein.mp4",
+      "title": "Una fragata huyó por el infierno para advertir la traición | WH40k",
+      "description": "Nathaniel Garro y la Eisenstein atravesando la disformidad para llevar la verdad.\n\n#Warhammer40k #HorusHeresy #HerejiaDeHorus #40kEspanol #Shorts\n\nVideo completo: https://youtu.be/mN3H5kQm8KQ",
+      "tags": [
+        "Warhammer 40k",
+        "Horus Heresy",
+        "Herejía de Horus",
+        "WH40k shorts",
+        "40k español"
+      ],
+      "publish_at": "2027-01-03T19:00:00-05:00",
+      "linked_long": true,
+      "video_id": "jj6Q1OHp-V0",
+      "url": "https://youtu.be/jj6Q1OHp-V0"
+    },
+    {
+      "file": "shorts/renders-remake/short-03-prospero.mp4",
+      "title": "Magnus quiso avisar al Emperador... y quemó Prospero | WH40k",
+      "description": "La advertencia de Magnus rompió la Telaraña/Webway y desató la tragedia de Prospero.\n\n#Warhammer40k #HorusHeresy #Prospero #Magnus #40kEspanol #Shorts\n\nVideo completo: https://youtu.be/mN3H5kQm8KQ",
+      "tags": [
+        "Warhammer 40k",
+        "Horus Heresy",
+        "Prospero",
+        "Magnus",
+        "WH40k shorts",
+        "40k español"
+      ],
+      "publish_at": "2027-01-05T19:00:00-05:00",
+      "linked_long": true,
+      "video_id": "SM0anEVvjmU",
+      "url": "https://youtu.be/SM0anEVvjmU"
+    }
+  ],
+  "channel": "desde-el-inmaterium",
+  "channel_id": "UCTV7nCu2HqIXz61wHfIdc5Q"
+}

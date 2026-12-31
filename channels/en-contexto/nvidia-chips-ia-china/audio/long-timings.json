@@ -1,0 +1,627 @@
+{
+  "name": "long",
+  "duration_s": 445.511,
+  "items": [
+    {
+      "id": "L001",
+      "scene": "s1_hook",
+      "start_s": 0.0,
+      "end_s": 6.054,
+      "duration_s": 6.054,
+      "pause_after_ms": 520,
+      "text": "Para burlar controles millonarios sobre chips de inteligencia artificial, alguien usó un secador de pelo."
+    },
+    {
+      "id": "L002",
+      "scene": "s1_hook",
+      "start_s": 6.573,
+      "end_s": 12.61,
+      "duration_s": 6.036,
+      "pause_after_ms": 500,
+      "text": "No es un chiste, está en documentos judiciales del Departamento de Justicia de Estados Unidos."
+    },
+    {
+      "id": "L003",
+      "scene": "s1_hook",
+      "start_s": 13.109,
+      "end_s": 19.523,
+      "duration_s": 6.414,
+      "pause_after_ms": 480,
+      "text": "Y el veintiuno de diciembre de dos mil veintiséis, el Congreso estadounidense respondió a lo grande."
+    },
+    {
+      "id": "L004",
+      "scene": "s1_hook",
+      "start_s": 20.003,
+      "end_s": 25.438,
+      "duration_s": 5.435,
+      "pause_after_ms": 480,
+      "text": "Aprobó la ley de modernización de controles de exportación, con votación unánime en el Senado."
+    },
+    {
+      "id": "L005",
+      "scene": "s1_hook",
+      "start_s": 25.917,
+      "end_s": 31.988,
+      "duration_s": 6.071,
+      "pause_after_ms": 580,
+      "text": "Y trescientos treinta y uno a cero en la Cámara de Representantes, algo rarísimo en Washington."
+    },
+    {
+      "id": "L006",
+      "scene": "s1_hook",
+      "start_s": 32.568,
+      "end_s": 38.204,
+      "duration_s": 5.636,
+      "pause_after_ms": 820,
+      "text": "Hoy ponemos esto en contexto: qué pasó, cómo funciona la nueva ley y a quién le afecta."
+    },
+    {
+      "id": "L007",
+      "scene": "s2_contexto",
+      "start_s": 39.023,
+      "end_s": 44.293,
+      "duration_s": 5.27,
+      "pause_after_ms": 480,
+      "text": "Primero lo que casi nunca cabe en el titular: por qué esta pelea explotó en diciembre."
+    },
+    {
+      "id": "L008",
+      "scene": "s2_contexto",
+      "start_s": 44.773,
+      "end_s": 50.624,
+      "duration_s": 5.852,
+      "pause_after_ms": 480,
+      "text": "El tres de diciembre, el director ejecutivo de Nvidia, Jensen Huang, compareció ante el Senado."
+    },
+    {
+      "id": "L009",
+      "scene": "s2_contexto",
+      "start_s": 51.104,
+      "end_s": 57.473,
+      "duration_s": 6.37,
+      "pause_after_ms": 520,
+      "text": "La pregunta de fondo era incómoda: cómo terminan en China chips avanzados que estaban restringidos."
+    },
+    {
+      "id": "L010",
+      "scene": "s2_contexto",
+      "start_s": 57.993,
+      "end_s": 64.096,
+      "duration_s": 6.103,
+      "pause_after_ms": 480,
+      "text": "Ahí entró un intermediario llamado Ting-Wei Sun, conocido como Willy Sun, que cooperó con fiscales."
+    },
+    {
+      "id": "L011",
+      "scene": "s2_contexto",
+      "start_s": 64.576,
+      "end_s": 71.162,
+      "duration_s": 6.586,
+      "pause_after_ms": 500,
+      "text": "Según los documentos judiciales, él y un socio calentaron etiquetas de número de serie con un secador."
+    },
+    {
+      "id": "L012",
+      "scene": "s2_contexto",
+      "start_s": 71.661,
+      "end_s": 77.838,
+      "duration_s": 6.177,
+      "pause_after_ms": 520,
+      "text": "Las despegaron de servidores reales y las pegaron en cajas falsas llenas de equipo sin funcionar."
+    },
+    {
+      "id": "L013",
+      "scene": "s2_contexto",
+      "start_s": 78.358,
+      "end_s": 84.737,
+      "duration_s": 6.38,
+      "pause_after_ms": 480,
+      "text": "Todo eso para pasar la inspección de Comercio en almacenes en países terceros, como Tailandia."
+    },
+    {
+      "id": "L014",
+      "scene": "s2_contexto",
+      "start_s": 85.217,
+      "end_s": 91.386,
+      "duration_s": 6.169,
+      "pause_after_ms": 520,
+      "text": "Mientras tanto, los servidores verdaderos con chips de Nvidia seguían camino hacia compradores en China."
+    },
+    {
+      "id": "L015",
+      "scene": "s2_contexto",
+      "start_s": 91.906,
+      "end_s": 97.803,
+      "duration_s": 5.897,
+      "pause_after_ms": 560,
+      "text": "Sun incluso usó alias y fingió representar al bufete de abogados de la propia empresa."
+    },
+    {
+      "id": "L016",
+      "scene": "s2_contexto",
+      "start_s": 98.362,
+      "end_s": 104.357,
+      "duration_s": 5.995,
+      "pause_after_ms": 680,
+      "text": "Sí, alta tecnología de punta, asegurada con una visita teatral y aire caliente de baño."
+    },
+    {
+      "id": "L017",
+      "scene": "s2_contexto",
+      "start_s": 105.037,
+      "end_s": 109.872,
+      "duration_s": 4.835,
+      "pause_after_ms": 480,
+      "text": "Y no era un solo almacén aislado: en Singapur también saltó el caso de Megaspeed."
+    },
+    {
+      "id": "L018",
+      "scene": "s2_contexto",
+      "start_s": 110.352,
+      "end_s": 118.477,
+      "duration_s": 8.125,
+      "pause_after_ms": 480,
+      "text": "Megaspeed se volvió uno de los mayores compradores asiáticos de semiconductores estadounidenses de última generación."
+    },
+    {
+      "id": "L019",
+      "scene": "s2_contexto",
+      "start_s": 118.956,
+      "end_s": 125.777,
+      "duration_s": 6.82,
+      "pause_after_ms": 480,
+      "text": "Estados Unidos puso presión fuerte sobre Singapur por el posible desvío hacia territorio chino."
+    },
+    {
+      "id": "L020",
+      "scene": "s2_contexto",
+      "start_s": 126.256,
+      "end_s": 133.326,
+      "duration_s": 7.069,
+      "pause_after_ms": 480,
+      "text": "El ministro del Interior singapurense, Shanmugam, salió en televisión a prometer investigaciones y leyes más duras."
+    },
+    {
+      "id": "L021",
+      "scene": "s2_contexto",
+      "start_s": 133.805,
+      "end_s": 140.457,
+      "duration_s": 6.652,
+      "pause_after_ms": 560,
+      "text": "Y las autoridades de ese país presentaron cargos penales contra Megaspeed por manejar fondos ilícitos."
+    },
+    {
+      "id": "L022",
+      "scene": "s2_contexto",
+      "start_s": 141.016,
+      "end_s": 147.372,
+      "duration_s": 6.355,
+      "pause_after_ms": 820,
+      "text": "Quédate con esto, porque ahora viene lo importante: qué cambia cuando el Congreso escribe el candado."
+    },
+    {
+      "id": "L023",
+      "scene": "s3_mecanismo",
+      "start_s": 148.191,
+      "end_s": 154.964,
+      "duration_s": 6.773,
+      "pause_after_ms": 480,
+      "text": "Antes, muchas restricciones dependían de órdenes ejecutivas, que un presidente podía ajustar cuando quisiera."
+    },
+    {
+      "id": "L024",
+      "scene": "s3_mecanismo",
+      "start_s": 155.444,
+      "end_s": 161.148,
+      "duration_s": 5.704,
+      "pause_after_ms": 520,
+      "text": "La ley de dos mil veintiséis junta cinco iniciativas previas en un solo candado federal."
+    },
+    {
+      "id": "L025",
+      "scene": "s3_mecanismo",
+      "start_s": 161.667,
+      "end_s": 168.672,
+      "duration_s": 7.005,
+      "pause_after_ms": 480,
+      "text": "Primera pieza: los chips tope, como la línea Blackwell de Nvidia, quedan bajo presunción de denegación."
+    },
+    {
+      "id": "L026",
+      "scene": "s3_mecanismo",
+      "start_s": 169.151,
+      "end_s": 174.486,
+      "duration_s": 5.334,
+      "pause_after_ms": 520,
+      "text": "Traducido al idioma de la calle: si pides venderlos a China, la respuesta base es no."
+    },
+    {
+      "id": "L027",
+      "scene": "s3_mecanismo",
+      "start_s": 175.005,
+      "end_s": 180.68,
+      "duration_s": 5.675,
+      "pause_after_ms": 480,
+      "text": "Para modelos como el H doscientos, hay revisión caso por caso y aviso previo al Congreso."
+    },
+    {
+      "id": "L028",
+      "scene": "s3_mecanismo",
+      "start_s": 181.16,
+      "end_s": 186.773,
+      "duration_s": 5.614,
+      "pause_after_ms": 540,
+      "text": "Quince días de margen para que los legisladores vean exactamente qué permiso se quiere aprobar."
+    },
+    {
+      "id": "L029",
+      "scene": "s3_mecanismo",
+      "start_s": 187.313,
+      "end_s": 192.452,
+      "duration_s": 5.139,
+      "pause_after_ms": 480,
+      "text": "Segunda pieza, y aquí viene el detalle técnico: la sección de seguridad de chips."
+    },
+    {
+      "id": "L030",
+      "scene": "s3_mecanismo",
+      "start_s": 192.931,
+      "end_s": 199.515,
+      "duration_s": 6.584,
+      "pause_after_ms": 480,
+      "text": "Los chips de centro de datos exportados tendrán un año para aplicar verificación aprobada de ubicación."
+    },
+    {
+      "id": "L031",
+      "scene": "s3_mecanismo",
+      "start_s": 199.995,
+      "end_s": 207.328,
+      "duration_s": 7.333,
+      "pause_after_ms": 500,
+      "text": "Vale una auditoría presencial, certificación de una entidad controlada por Estados Unidos, o señales de ubicación."
+    },
+    {
+      "id": "L032",
+      "scene": "s3_mecanismo",
+      "start_s": 207.828,
+      "end_s": 213.413,
+      "duration_s": 5.585,
+      "pause_after_ms": 540,
+      "text": "Pero ojo con el mito: la ley prohíbe exigir botones de apagado remoto dentro del hardware."
+    },
+    {
+      "id": "L033",
+      "scene": "s3_mecanismo",
+      "start_s": 213.952,
+      "end_s": 219.079,
+      "duration_s": 5.127,
+      "pause_after_ms": 580,
+      "text": "Es decir, quieren saber dónde está el chip, no freírlo a distancia si se mueve."
+    },
+    {
+      "id": "L034",
+      "scene": "s3_mecanismo",
+      "start_s": 219.659,
+      "end_s": 225.777,
+      "duration_s": 6.118,
+      "pause_after_ms": 480,
+      "text": "Tercera pieza: cerrar el truco más obvio, alquilar los chips por internet desde otro país."
+    },
+    {
+      "id": "L035",
+      "scene": "s3_mecanismo",
+      "start_s": 226.256,
+      "end_s": 231.928,
+      "duration_s": 5.672,
+      "pause_after_ms": 480,
+      "text": "Si un centro de datos ofrece acceso remoto a entidades restringidas, entra una regla clara."
+    },
+    {
+      "id": "L036",
+      "scene": "s3_mecanismo",
+      "start_s": 232.408,
+      "end_s": 238.892,
+      "duration_s": 6.484,
+      "pause_after_ms": 500,
+      "text": "Cuando la capacidad agregada cruza doce millones de unidades de rendimiento total, hace falta licencia."
+    },
+    {
+      "id": "L037",
+      "scene": "s3_mecanismo",
+      "start_s": 239.392,
+      "end_s": 244.309,
+      "duration_s": 4.918,
+      "pause_after_ms": 540,
+      "text": "Ya no basta con estacionar los servidores en el extranjero y vender tiempo de cómputo."
+    },
+    {
+      "id": "L038",
+      "scene": "s3_mecanismo",
+      "start_s": 244.849,
+      "end_s": 251.49,
+      "duration_s": 6.641,
+      "pause_after_ms": 500,
+      "text": "Cuarta pieza: músculo para castigar, duplicando sanciones civiles y subiendo la prescripción a diez años."
+    },
+    {
+      "id": "L039",
+      "scene": "s3_mecanismo",
+      "start_s": 251.99,
+      "end_s": 257.562,
+      "duration_s": 5.572,
+      "pause_after_ms": 520,
+      "text": "El tope exacto en dólares no lo repetimos aquí hasta revisar el texto final promulgado."
+    },
+    {
+      "id": "L040",
+      "scene": "s3_mecanismo",
+      "start_s": 258.081,
+      "end_s": 263.231,
+      "duration_s": 5.15,
+      "pause_after_ms": 480,
+      "text": "Y falta el giro político: Donald Trump criticó la ley y amagó con vetarla."
+    },
+    {
+      "id": "L041",
+      "scene": "s3_mecanismo",
+      "start_s": 263.711,
+      "end_s": 268.906,
+      "duration_s": 5.195,
+      "pause_after_ms": 480,
+      "text": "Su argumento era el temor a una guerra comercial más dura y golpes al mercado."
+    },
+    {
+      "id": "L042",
+      "scene": "s3_mecanismo",
+      "start_s": 269.385,
+      "end_s": 275.459,
+      "duration_s": 6.074,
+      "pause_after_ms": 500,
+      "text": "Pero cuando ambos partidos votan juntos trescientos treinta y uno a cero, las matemáticas mandan."
+    },
+    {
+      "id": "L043",
+      "scene": "s3_mecanismo",
+      "start_s": 275.959,
+      "end_s": 279.995,
+      "duration_s": 4.036,
+      "pause_after_ms": 500,
+      "text": "Al final reculó y anunció que no la vetaría y que planea firmarla."
+    },
+    {
+      "id": "L044",
+      "scene": "s3_mecanismo",
+      "start_s": 280.495,
+      "end_s": 286.076,
+      "duration_s": 5.582,
+      "pause_after_ms": 820,
+      "text": "Ojo con el dato exacto: al cierre de esta edición, la fecha final de firma seguía pendiente."
+    },
+    {
+      "id": "L045",
+      "scene": "s4_impacto",
+      "start_s": 286.896,
+      "end_s": 291.941,
+      "duration_s": 5.045,
+      "pause_after_ms": 500,
+      "text": "Ahora la pregunta que de verdad importa: ¿quién gana, quién pierde y cómo te toca?"
+    },
+    {
+      "id": "L046",
+      "scene": "s4_impacto",
+      "start_s": 292.44,
+      "end_s": 298.628,
+      "duration_s": 6.188,
+      "pause_after_ms": 480,
+      "text": "Empecemos por Nvidia: tras el voto unánime, la acción cayó cerca de cuatro coma seis por ciento."
+    },
+    {
+      "id": "L047",
+      "scene": "s4_impacto",
+      "start_s": 299.107,
+      "end_s": 304.582,
+      "duration_s": 5.475,
+      "pause_after_ms": 500,
+      "text": "Cerró alrededor de ciento treinta y cuatro coma noventa y tres dólares el veintidós de diciembre."
+    },
+    {
+      "id": "L048",
+      "scene": "s4_impacto",
+      "start_s": 305.082,
+      "end_s": 311.376,
+      "duration_s": 6.294,
+      "pause_after_ms": 480,
+      "text": "Lo curioso es que Nvidia ya excluía de sus previsiones los ingresos directos de gama alta desde China."
+    },
+    {
+      "id": "L049",
+      "scene": "s4_impacto",
+      "start_s": 311.855,
+      "end_s": 317.49,
+      "duration_s": 5.635,
+      "pause_after_ms": 520,
+      "text": "Pero el mercado odia los candados permanentes: una ley del Congreso no se borra de un plumazo."
+    },
+    {
+      "id": "L050",
+      "scene": "s4_impacto",
+      "start_s": 318.009,
+      "end_s": 325.042,
+      "duration_s": 7.032,
+      "pause_after_ms": 520,
+      "text": "Cuánto pesa exactamente el flujo indirecto vía terceros países no aparece en las cifras públicas verificadas."
+    },
+    {
+      "id": "L051",
+      "scene": "s4_impacto",
+      "start_s": 325.561,
+      "end_s": 331.236,
+      "duration_s": 5.675,
+      "pause_after_ms": 480,
+      "text": "Segundo grupo golpeado: los centros de datos y proveedores de nube fuera de Estados Unidos."
+    },
+    {
+      "id": "L052",
+      "scene": "s4_impacto",
+      "start_s": 331.716,
+      "end_s": 338.11,
+      "duration_s": 6.394,
+      "pause_after_ms": 500,
+      "text": "Ahora cargan con auditorías, verificaciones en un año y controles sobre quién alquila sus servidores."
+    },
+    {
+      "id": "L053",
+      "scene": "s4_impacto",
+      "start_s": 338.609,
+      "end_s": 343.672,
+      "duration_s": 5.063,
+      "pause_after_ms": 480,
+      "text": "Tercer frente: aliados cercanos, como la Unión Europea y los Países Bajos."
+    },
+    {
+      "id": "L054",
+      "scene": "s4_impacto",
+      "start_s": 344.152,
+      "end_s": 351.403,
+      "duration_s": 7.251,
+      "pause_after_ms": 520,
+      "text": "No les hace ninguna gracia que Washington imponga reglas extraterritoriales sobre equipos para fabricar chips."
+    },
+    {
+      "id": "L055",
+      "scene": "s4_impacto",
+      "start_s": 351.922,
+      "end_s": 356.834,
+      "duration_s": 4.912,
+      "pause_after_ms": 500,
+      "text": "Cuarto actor: China condenó la ley y advirtió posibles represalias comerciales."
+    },
+    {
+      "id": "L056",
+      "scene": "s4_impacto",
+      "start_s": 357.334,
+      "end_s": 363.388,
+      "duration_s": 6.054,
+      "pause_after_ms": 540,
+      "text": "Además, cuando cierras la puerta de importación, empujas el incentivo hacia fabricar hardware propio."
+    },
+    {
+      "id": "L057",
+      "scene": "s4_impacto",
+      "start_s": 363.928,
+      "end_s": 368.799,
+      "duration_s": 4.872,
+      "pause_after_ms": 480,
+      "text": "Y quinto: tú, aunque no compres un servidor de inteligencia artificial para tu sala."
+    },
+    {
+      "id": "L058",
+      "scene": "s4_impacto",
+      "start_s": 369.279,
+      "end_s": 375.329,
+      "duration_s": 6.051,
+      "pause_after_ms": 500,
+      "text": "Más trabas y auditorías encarecen el cómputo en la nube, y esa factura termina bajando por la cadena."
+    },
+    {
+      "id": "L059",
+      "scene": "s4_impacto",
+      "start_s": 375.829,
+      "end_s": 381.998,
+      "duration_s": 6.169,
+      "pause_after_ms": 520,
+      "text": "También redefine quién controla la infraestructura que mueve las aplicaciones de trabajo que ya usas hoy."
+    },
+    {
+      "id": "L060",
+      "scene": "s4_impacto",
+      "start_s": 382.517,
+      "end_s": 388.525,
+      "duration_s": 6.008,
+      "pause_after_ms": 580,
+      "text": "En resumen: los que ganan son los auditores, los rivales fuera de la sanción y la burocracia."
+    },
+    {
+      "id": "L061",
+      "scene": "s4_impacto",
+      "start_s": 389.105,
+      "end_s": 394.667,
+      "duration_s": 5.562,
+      "pause_after_ms": 820,
+      "text": "Y los que pagan la fiesta son la cadena global, el acceso abierto barato y el margen de error."
+    },
+    {
+      "id": "L062",
+      "scene": "s5_cierre",
+      "start_s": 395.486,
+      "end_s": 399.63,
+      "duration_s": 4.144,
+      "pause_after_ms": 480,
+      "text": "Qué vigilar en dos mil veintisiete, en tres puntos concretos."
+    },
+    {
+      "id": "L063",
+      "scene": "s5_cierre",
+      "start_s": 400.11,
+      "end_s": 405.657,
+      "duration_s": 5.547,
+      "pause_after_ms": 460,
+      "text": "Uno: la firma definitiva de la ley y la reglamentación exacta de las nuevas sanciones."
+    },
+    {
+      "id": "L064",
+      "scene": "s5_cierre",
+      "start_s": 406.116,
+      "end_s": 411.648,
+      "duration_s": 5.532,
+      "pause_after_ms": 460,
+      "text": "Dos: cómo responden China y los aliados europeos frente a las reglas sobre equipos."
+    },
+    {
+      "id": "L065",
+      "scene": "s5_cierre",
+      "start_s": 412.108,
+      "end_s": 417.869,
+      "duration_s": 5.761,
+      "pause_after_ms": 540,
+      "text": "Y tres: si el rastreo de ubicación funciona de verdad cuando arranque el plazo de un año."
+    },
+    {
+      "id": "L066",
+      "scene": "s5_cierre",
+      "start_s": 418.409,
+      "end_s": 424.095,
+      "duration_s": 5.687,
+      "pause_after_ms": 620,
+      "text": "Porque si la última barrera cayó con un secador de pelo, el listón quedó bastante bajo."
+    },
+    {
+      "id": "L067",
+      "scene": "s5_cierre",
+      "start_s": 424.715,
+      "end_s": 430.756,
+      "duration_s": 6.041,
+      "pause_after_ms": 560,
+      "text": "¿Crees que este candado frena el desvío o solo encarece el truco? Déjalo abajo en los comentarios."
+    },
+    {
+      "id": "L068",
+      "scene": "s5_cierre",
+      "start_s": 431.315,
+      "end_s": 438.772,
+      "duration_s": 7.457,
+      "pause_after_ms": 520,
+      "text": "Suscríbete a En Contexto: cada domingo tomamos una noticia, explicamos el mecanismo y mostramos a quién afecta."
+    },
+    {
+      "id": "L069",
+      "scene": "s5_cierre",
+      "start_s": 439.292,
+      "end_s": 445.092,
+      "duration_s": 5.8,
+      "pause_after_ms": 420,
+      "text": "La próxima semana te cuento otra noticia que todos comentan y casi nadie explica completa."
+    }
+  ]
+}

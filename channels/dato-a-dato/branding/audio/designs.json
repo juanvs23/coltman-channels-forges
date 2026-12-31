@@ -1,0 +1,24 @@
+{
+  "channel": "dato-a-dato",
+  "purpose": "Dual-voice audition: male MITO (orange #FD8B03) vs female DATO (cyan #03F7FD)",
+  "language": "Spanish",
+  "candidates_per_brief": 4,
+  "preview_text": {
+    "female": "Cuando una idea se repite mil veces, parece sentido común. Pero la ciencia no funciona por mayoría de votos: funciona midiendo, comparando escalas y buscando qué pasa de verdad cuando ponemos el mito a prueba. Y lo mejor es que casi siempre la respuesta real es más interesante que el rumor.",
+    "male": "Yo lo escuché por primera vez hace años, en un mensaje que todo el mundo reenviaba con total seguridad. Sonaba tan lógico que nadie se detenía a dudarlo: si lo dice un experto en una cadena viral y la imagen tiene sentido, ¿por qué tendría alguien que comprobar si de verdad ocurre así?"
+  },
+  "briefs": [
+    {
+      "slug": "dato-narradora",
+      "role": "DATO (femenina, confronta el mito con evidencia científica)",
+      "target_f0_hz": [185, 235],
+      "description": "Mujer de 31 años, divulgadora científica cercana e inteligente, voz femenina clara, cálida y ágil, timbre limpio y ameno, tono curioso y respetuoso, nunca estridente ni infantil, dicción precisa, español neutro latinoamericano."
+    },
+    {
+      "slug": "dato-mito",
+      "role": "MITO (masculina, expone el mito popular con convicción natural)",
+      "target_f0_hz": [105, 145],
+      "description": "Hombre de 34 años, voz masculina natural y conversacional, timbre medio-grave cálido y cercano, habla como un amigo curioso que cuenta una idea popular con convicción tranquila, sin sonar a villano ni a locutor de terror, dicción clara, español neutro latinoamericano."
+    }
+  ]
+}

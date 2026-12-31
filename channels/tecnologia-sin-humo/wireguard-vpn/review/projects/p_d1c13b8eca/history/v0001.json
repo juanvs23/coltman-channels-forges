@@ -1,0 +1,48 @@
+{
+  "name": "wireguard-vpn-review",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "revision": 0,
+  "markers": [],
+  "media": [
+    {
+      "id": "m_master",
+      "name": "wireguard-v5-master.mp4",
+      "kind": "video",
+      "src": "/media/wireguard-v5-master.mp4",
+      "duration": 961.6,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "m_voice",
+      "name": "episode-master-v4.wav",
+      "kind": "audio",
+      "src": "/media/episode-master-v4.wav",
+      "duration": 961.6
+    }
+  ],
+  "clips": [
+    {
+      "id": "c_m_master",
+      "mediaId": "m_master",
+      "kind": "video",
+      "track": "V1",
+      "start": 0,
+      "in": 0,
+      "duration": 961.6,
+      "name": "wireguard-v5-master"
+    },
+    {
+      "id": "c_m_voice",
+      "mediaId": "m_voice",
+      "kind": "audio",
+      "track": "A1",
+      "start": 0,
+      "in": 0,
+      "duration": 961.6,
+      "name": "episode-master-v4"
+    }
+  ]
+}

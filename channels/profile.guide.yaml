@@ -210,6 +210,7 @@ image:
   styles_available: [sepia-recorded, noir-photo, charcoal]
                                       # [planned] roster the visual pass may draw from
   style_palette: default              # [wired]  read into the manifest
+  # visual_model: persistent-canvas   # [wired, optional] persistent-canvas | persistent-scene (craft/scenes.md)
   representation:
     scope: image                      # [wired] the side these instruments govern
     instruments: [violence-implied]   # [wired] names in catalogs/intensity/, scope: image

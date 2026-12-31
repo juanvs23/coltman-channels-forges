@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920,height=1080">
+<title>Acto III · El Acecho</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:#140a08;font-family:Georgia,'Times New Roman',serif}
+  #stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:#140a08}
+  .layer{position:absolute;inset:0;width:100%;height:100%;will-change:transform,opacity}
+  svg.layer{display:block}
+  .title-wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-end;justify-content:flex-end;padding:0 120px 92px 0;z-index:30;pointer-events:none}
+  .eyebrow{font-family:Georgia,serif;font-size:20px;letter-spacing:0.55em;color:rgba(255,170,120,0.62);text-transform:uppercase;margin-bottom:18px}
+  .title{font-family:Georgia,serif;font-size:62px;font-weight:400;letter-spacing:0.24em;color:rgba(250,232,220,0.92);text-transform:uppercase;text-shadow:0 4px 40px rgba(0,0,0,0.9)}
+  .rule{width:220px;height:1px;background:linear-gradient(90deg,rgba(255,140,80,0.0),rgba(255,140,80,0.6));margin-top:24px}
+  .vignette{position:absolute;inset:0;z-index:25;pointer-events:none;background:
+    radial-gradient(ellipse 75% 65% at 45% 50%, rgba(0,0,0,0) 0%, rgba(0,0,0,0.2) 45%, rgba(0,0,0,0.75) 100%),
+    linear-gradient(180deg,rgba(0,0,0,0.35) 0%,rgba(0,0,0,0.0) 25%,rgba(0,0,0,0.1) 60%,rgba(0,0,0,0.7) 100%)}
+  .grain{position:absolute;inset:-50px;z-index:26;pointer-events:none;opacity:0.09;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="4" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.55"/></feComponentTransfer></filter><rect width="100%" height="100%" filter="url(%23n)"/></svg>');mix-blend-mode:overlay}
+</style>
+</head>
+<body>
+<div id="stage">
+  <!-- L0 Crimson/amber horizon sky -->
+  <svg class="layer" id="lSky" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#120808"/>
+        <stop offset="25%" stop-color="#3a1210"/>
+        <stop offset="45%" stop-color="#8a2a1a"/>
+        <stop offset="58%" stop-color="#c44a22"/>
+        <stop offset="68%" stop-color="#d86a30"/>
+        <stop offset="80%" stop-color="#6a2818"/>
+        <stop offset="100%" stop-color="#1a0e0c"/>
+      </linearGradient>
+      <radialGradient id="hGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ffb06a" stop-opacity="0.55"/>
+        <stop offset="40%" stop-color="#e05a2a" stop-opacity="0.2"/>
+        <stop offset="100%" stop-color="#a02818" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="cloudB"><feGaussianBlur stdDeviation="7"/></filter>
+    </defs>
+    <rect width="1920" height="1080" fill="url(#sky)"/>
+    <ellipse id="horizonGlow" cx="760" cy="560" rx="500" ry="200" fill="url(#hGlow)"/>
+    <!-- dark clouds -->
+    <g id="clouds" fill="#3a1410" opacity="0.45" filter="url(#cloudB)">
+      <ellipse cx="300" cy="260" rx="280" ry="45"/>
+      <ellipse cx="600" cy="220" rx="220" ry="38"/>
+      <ellipse cx="1400" cy="240" rx="320" ry="50"/>
+      <ellipse cx="1700" cy="300" rx="240" ry="40"/>
+      <ellipse cx="960" cy="320" rx="260" ry="35"/>
+    </g>
+    <!-- faint stars above -->
+    <g fill="#e8c8b0" opacity="0.35">
+      <circle cx="200" cy="120" r="1.2"/><circle cx="500" cy="90" r="1"/><circle cx="1500" cy="110" r="1.3"/>
+      <circle cx="1750" cy="160" r="1"/><circle cx="1100" cy="80" r="1.1"/>
+    </g>
+  </svg>
+
+  <!-- L1 Far savanna -->
+  <svg class="layer" id="lFar" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="farG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#3a1a14"/>
+        <stop offset="100%" stop-color="#1a0e0c"/>
+      </linearGradient>
+    </defs>
+    <path d="M0 660 L0 590 C180 580 360 595 560 575 C780 555 980 585 1200 565 C1420 548 1620 575 1920 565 L1920 660 Z" fill="#2a1410"/>
+    <path d="M0 1080 L0 640 C200 628 420 645 660 622 C900 602 1120 632 1360 612 C1580 595 1760 620 1920 610 L1920 1080 Z" fill="url(#farG)"/>
+    <!-- distant sparse trees -->
+    <g fill="#1a0d0a">
+      <g transform="translate(320,620)">
+        <rect x="-5" y="-90" width="10" height="100"/>
+        <path d="M0-90 C-50-120 -80-105 -100-88 C-70-98 -35-102 0-90 Z"/>
+        <path d="M0-90 C50-120 80-105 100-88 C70-98 35-102 0-90 Z"/>
+        <path d="M0-90 C-20-140 -25-165 -18-190 C-8-155 5-135 0-90 Z"/>
+      </g>
+      <g transform="translate(1550,610) scale(0.8)">
+        <rect x="-5" y="-90" width="10" height="100"/>
+        <path d="M0-90 C-50-120 -80-105 -100-88 C-70-98 -35-102 0-90 Z"/>
+        <path d="M0-90 C50-120 80-105 100-88 C70-98 35-102 0-90 Z"/>
+      </g>
+    </g>
+  </svg>
+
+  <!-- L2 Mid ground camp area -->
+  <svg class="layer" id="lMid" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="midG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#2a1612"/>
+        <stop offset="100%" stop-color="#120a08"/>
+      </linearGradient>
+    </defs>
+    <path d="M0 1080 L0 740 C180 728 380 745 600 722 C820 700 1040 735 1260 715 C1480 698 1700 728 1920 715 L1920 1080 Z" fill="url(#midG)"/>
+    <!-- small camp tent/shelter silhouette -->
+    <g transform="translate(520,740)">
+      <path d="M0 0 L-140 0 L-10 -110 L120 -10 Z" fill="#1a0f0c"/>
+      <path d="M-10 -110 L-140 0 L-80 0 L-10 -90 Z" fill="#140b09"/>
+      <rect x="-20" y="-30" width="30" height="30" fill="#0e0806" opacity="0.8"/>
+    </g>
+    <!-- some scrub -->
+    <g fill="#140b09">
+      <path d="M150 800 C165 760 180 740 175 710 C190 750 205 770 220 800 Z"/>
+      <path d="M1700 790 C1715 750 1730 730 1725 700 C1740 740 1755 760 1770 790 Z"/>
+    </g>
+  </svg>
+
+  <!-- L3 Campfire / lantern glow + dog silhouette -->
+  <svg class="layer" id="lCamp" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <radialGradient id="fireGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ffd090" stop-opacity="0.95"/>
+        <stop offset="25%" stop-color="#ff8a3a" stop-opacity="0.55"/>
+        <stop offset="55%" stop-color="#e04020" stop-opacity="0.18"/>
+        <stop offset="100%" stop-color="#a02010" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="fireGlow2" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ffb060" stop-opacity="0.35"/>
+        <stop offset="45%" stop-color="#d04820" stop-opacity="0.12"/>
+        <stop offset="100%" stop-color="#a02010" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="fBlur"><feGaussianBlur stdDeviation="10"/></filter>
+      <filter id="fBlurBig"><feGaussianBlur stdDeviation="30"/></filter>
+    </defs>
+
+    <!-- fire/lantern glow pool -->
+    <ellipse id="glowBig" cx="760" cy="760" rx="340" ry="200" fill="url(#fireGlow2)" filter="url(#fBlurBig)"/>
+    <ellipse id="glowSmall" cx="760" cy="770" rx="160" ry="110" fill="url(#fireGlow)" filter="url(#fBlur)"/>
+
+    <!-- campfire -->
+    <g id="campfire" transform="translate(760,790)">
+      <!-- logs -->
+      <path d="M-55 20 L55 5 L58 20 L-52 35 Z" fill="#2a160e"/>
+      <path d="M-50 5 L50 25 L45 40 L-55 20 Z" fill="#3a2014"/>
+      <!-- stones -->
+      <ellipse cx="-65" cy="28" rx="14" ry="9" fill="#3a2a24"/>
+      <ellipse cx="65" cy="28" rx="14" ry="9" fill="#3a2a24"/>
+      <ellipse cx="-30" cy="38" rx="12" ry="8" fill="#332420"/>
+      <ellipse cx="30" cy="38" rx="12" ry="8" fill="#332420"/>
+      <ellipse cx="0" cy="42" rx="13" ry="8" fill="#2e201c"/>
+      <!-- flames -->
+      <g id="flames">
+        <path d="M0 10 C-25 0 -30 -30 -10 -55 C-5 -35 5 -30 10 -50 C20 -25 35 -10 20 10 Z" fill="#ff8a30" opacity="0.95"/>
+        <path d="M0 8 C-15 0 -18 -22 -6 -40 C-2 -25 4 -22 8 -38 C14 -20 22 -8 12 8 Z" fill="#ffc060" opacity="0.95"/>
+        <path d="M0 5 C-8 0 -8 -15 -2 -28 C2 -18 5 -16 7 -26 C10 -14 12 -5 6 5 Z" fill="#ffe8a0" opacity="0.95"/>
+      </g>
+    </g>
+
+    <!-- hanging lantern near camp (left) -->
+    <g id="lantern" transform="translate(620,700)">
+      <line x1="0" y1="-60" x2="0" y2="-10" stroke="#3a2a1a" stroke-width="2"/>
+      <path d="M-12 -10 L-16 25 L16 25 L12 -10 Z" fill="#5a3a22" opacity="0.9"/>
+      <rect x="-10" y="-10" width="20" height="30" fill="#ffcc70" opacity="0.25"/>
+      <ellipse cx="0" cy="8" rx="10" ry="14" fill="#ffb850" opacity="0.35"/>
+      <path d="M-16 25 L-20 32 L20 32 L16 25 Z" fill="#4a321c"/>
+    </g>
+    <ellipse id="lanternGlow" cx="620" cy="720" rx="70" ry="50" fill="#ffb060" opacity="0.12" filter="url(#fBlur)"/>
+
+    <!-- Dog silhouette (alert, looking outward) -->
+    <g id="dog" transform="translate(1080,800)">
+      <!-- body -->
+      <path d="M0 0 L70 0 L85 15 L80 45 L65 45 L60 20 L20 20 L15 50 L0 50 L-10 35 L-5 10 Z" fill="#120a08"/>
+      <!-- head raised, alert -->
+      <path d="M70 0 L95 -15 L110 -10 L115 5 L100 15 L85 15 Z" fill="#120a08"/>
+      <!-- ears up -->
+      <path d="M90 -15 L85 -40 L100 -20 Z" fill="#120a08"/>
+      <path d="M100 -12 L105 -35 L115 -15 Z" fill="#120a08"/>
+      <!-- tail up alert -->
+      <path d="M0 5 L-25 -20 L-20 -25 L5 0 Z" fill="#120a08"/>
+      <!-- legs -->
+      <rect x="8" y="45" width="6" height="30" fill="#120a08"/>
+      <rect x="22" y="45" width="6" height="28" fill="#120a08"/>
+      <rect x="58" y="45" width="6" height="30" fill="#120a08"/>
+      <rect x="72" y="40" width="6" height="32" fill="#120a08"/>
+    </g>
+  </svg>
+
+  <!-- L4 Foreground dark grass/savanna -->
+  <svg class="layer" id="lFg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="fgG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#1a100d"/>
+        <stop offset="100%" stop-color="#050303"/>
+      </linearGradient>
+    </defs>
+    <path d="M0 1080 L0 900 C200 885 420 905 640 882 C860 862 1080 892 1300 872 C1520 855 1720 882 1920 868 L1920 1080 Z" fill="url(#fgG)"/>
+    <g fill="#080505">
+      <path d="M-10 1080 C20 985 55 945 45 870 C70 955 100 990 130 1080 Z"/>
+      <path d="M80 1080 C105 1005 130 970 125 905 C145 975 170 1005 190 1080 Z"/>
+      <path d="M1760 1080 C1790 990 1825 950 1815 875 C1840 960 1875 995 1920 1080 Z"/>
+      <path d="M1860 1080 C1885 1015 1910 980 1905 920 C1920 980 1940 1015 1960 1080 Z"/>
+    </g>
+  </svg>
+
+  <!-- L5 Embers / dust motes -->
+  <svg class="layer" id="lEmbers" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <g id="embers">
+      <circle cx="740" cy="740" r="2.5" fill="#ffb060" opacity="0.7"/>
+      <circle cx="780" cy="720" r="1.8" fill="#ff9840" opacity="0.6"/>
+      <circle cx="760" cy="700" r="2.0" fill="#ffc070" opacity="0.65"/>
+      <circle cx="800" cy="760" r="1.4" fill="#ff8830" opacity="0.5"/>
+      <circle cx="730" cy="680" r="1.6" fill="#ffb060" opacity="0.55"/>
+      <circle cx="790" cy="660" r="1.2" fill="#ffd080" opacity="0.5"/>
+      <circle cx="750" cy="640" r="1.8" fill="#ff9040" opacity="0.45"/>
+      <circle cx="770" cy="620" r="1.0" fill="#ffb060" opacity="0.4"/>
+      <circle cx="810" cy="700" r="1.3" fill="#ff9840" opacity="0.45"/>
+      <circle cx="720" cy="760" r="1.1" fill="#ffc070" opacity="0.4"/>
+      <circle cx="745" cy="590" r="1.4" fill="#ffb060" opacity="0.35"/>
+      <circle cx="785" cy="570" r="1.0" fill="#ffd090" opacity="0.3"/>
+    </g>
+  </svg>
+
+  <div class="vignette"></div>
+  <div class="grain" id="grain"></div>
+  <div class="title-wrap" id="titleWrap">
+    <div class="eyebrow">Acto III</div>
+    <div class="title">El Acecho</div>
+    <div class="rule"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const DURATION = 16;
+  window.DURATION = DURATION;
+  window.__SCENE_DURATION__ = DURATION;
+
+  const lSky=document.getElementById('lSky');
+  const lFar=document.getElementById('lFar');
+  const lMid=document.getElementById('lMid');
+  const lCamp=document.getElementById('lCamp');
+  const lFg=document.getElementById('lFg');
+  const lEmbers=document.getElementById('lEmbers');
+  const titleWrap=document.getElementById('titleWrap');
+  const grain=document.getElementById('grain');
+  const flames=document.getElementById('flames');
+  const glowBig=document.getElementById('glowBig');
+  const glowSmall=document.getElementById('glowSmall');
+  const lanternGlow=document.getElementById('lanternGlow');
+  const horizonGlow=document.getElementById('horizonGlow');
+  const dog=document.getElementById('dog');
+  const embers = Array.from(document.querySelectorAll('#embers circle')).map((c,i)=>({
+    el:c, bx:parseFloat(c.getAttribute('cx')), by:parseFloat(c.getAttribute('cy')),
+    r:parseFloat(c.getAttribute('r')), phase:i*0.7, speed:0.55 + (i%5)*0.08, drift:(i%3-1)*18
+  }));
+
+  let currentT=0, playing=true, lastTs=null;
+  function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+  function lerp(a,b,t){return a+(b-a)*t;}
+  function smooth(t){return t*t*(3-2*t);}
+
+  function render(t){
+    currentT = clamp(t,0,DURATION);
+    const p = currentT / DURATION;
+
+    lSky.style.transform  = `translate3d(${lerp(0,-10,p).toFixed(2)}px, ${lerp(0,-4,p).toFixed(2)}px,0) scale(${lerp(1,1.02,p).toFixed(5)})`;
+    lFar.style.transform  = `translate3d(${lerp(0,-20,p).toFixed(2)}px, ${lerp(0,-2,p).toFixed(2)}px,0) scale(${lerp(1,1.03,p).toFixed(5)})`;
+    lMid.style.transform  = `translate3d(${lerp(0,-35,p).toFixed(2)}px, ${lerp(0,4,p).toFixed(2)}px,0) scale(${lerp(1,1.05,p).toFixed(5)})`;
+    lCamp.style.transform = `translate3d(${lerp(0,-35,p).toFixed(2)}px, ${lerp(0,4,p).toFixed(2)}px,0) scale(${lerp(1,1.05,p).toFixed(5)})`;
+    lFg.style.transform   = `translate3d(${lerp(0,-65,p).toFixed(2)}px, ${lerp(0,10,p).toFixed(2)}px,0) scale(${lerp(1,1.08,p).toFixed(5)})`;
+
+    // fire flicker
+    const flick = 0.86 + Math.sin(currentT*10.5)*0.06 + Math.sin(currentT*22.3)*0.03 + Math.sin(currentT*6.2)*0.05;
+    const flick2 = 0.88 + Math.sin(currentT*9.1+0.7)*0.06 + Math.sin(currentT*18.4)*0.03;
+    flames.style.transform = `translate(0px, ${Math.sin(currentT*12)*2}px) scale(${(1+Math.sin(currentT*11)*0.05).toFixed(3)}, ${flick.toFixed(3)})`;
+    flames.style.opacity = flick2.toFixed(3);
+    glowBig.style.opacity = (0.75*flick).toFixed(3);
+    glowSmall.style.opacity = (0.85*flick2).toFixed(3);
+    glowBig.setAttribute('rx', (340 + Math.sin(currentT*5.5)*15).toFixed(1));
+    lanternGlow.style.opacity = (0.10 + Math.sin(currentT*4.2)*0.03).toFixed(3);
+
+    // horizon glow slowly dims
+    horizonGlow.style.opacity = lerp(0.95,0.6,p).toFixed(3);
+
+    // dog subtle alert movement (head lift)
+    const dogBob = Math.sin(currentT*1.2)*1.5;
+    dog.setAttribute('transform', `translate(1080,${(800+dogBob).toFixed(2)})`);
+
+    // embers rise and drift
+    embers.forEach((e)=>{
+      const tt = (currentT * e.speed + e.phase) % 6; // 0..6s cycle
+      const life = tt/6;
+      const y = e.by - life*220;
+      const x = e.bx + Math.sin(currentT*1.5 + e.phase)*e.drift * (0.4 + life*0.6);
+      const alpha = (1-life) * 0.7 * (0.7 + Math.sin(currentT*3 + e.phase)*0.3);
+      e.el.setAttribute('cx', x.toFixed(1));
+      e.el.setAttribute('cy', y.toFixed(1));
+      e.el.setAttribute('opacity', clamp(alpha,0,0.8).toFixed(3));
+      e.el.setAttribute('r', (e.r * (1-life*0.4)).toFixed(2));
+    });
+
+    // title
+    let tAlpha = 0;
+    if(p < 0.12) tAlpha = smooth(p/0.12);
+    else if(p < 0.78) tAlpha = 1;
+    else tAlpha = 1 - smooth((p-0.78)/0.22);
+    const tY = lerp(18,0,smooth(clamp(p/0.18,0,1)));
+    titleWrap.style.opacity = tAlpha.toFixed(3);
+    titleWrap.style.transform = `translate3d(0, ${tY.toFixed(2)}px, 0)`;
+
+    grain.style.transform = `translate3d(${(Math.sin(currentT*1.1)*7).toFixed(1)}px, ${(Math.cos(currentT*0.85)*5).toFixed(1)}px, 0)`;
+  }
+
+  window.__hfSetTime = function(t){ playing=false; lastTs=null; render(Number(t)||0); };
+  window.hfSeek = window.__hfSetTime;
+  window.addEventListener('message',(e)=>{ const d=e.data||{}; if(d&&(d.type==='hf-seek'||d.type==='seek'||d.type==='setTime')){ playing=false; lastTs=null; render(Number(d.t??d.time??0)); } else if(typeof d==='number'){ playing=false; lastTs=null; render(d);} });
+
+  const params = new URLSearchParams(location.search);
+  if(params.has('t')){ playing=false; render(parseFloat(params.get('t'))||0); }
+  else { function loop(ts){ if(lastTs==null) lastTs=ts; const dt=(ts-lastTs)/1000; lastTs=ts; if(playing){ const nt=currentT+dt; if(nt>=DURATION){render(DURATION); playing=false;} else render(nt);} requestAnimationFrame(loop);} requestAnimationFrame(loop); }
+  render(0);
+})();
+</script>
+</body>
+</html>

@@ -53,6 +53,9 @@ structure:
     ratio: { long: 1, short: 3 }
     shorts_are: "Short 1: qué es <herramienta>; Short 2: cómo funciona (ref. breve); Short 3: cómo usarla y cómo te afecta (ref. breve y costo clave)"
     cut_from: "los bloques medidos del episodio largo"
+  branding_hooks:
+    greeting: true                    # prólogo breve que vende -> intro CRT oficial con logo + nombre del canal
+    outro: true                       # cierre CRT inverso por partes (sin tarjetas fijas de YouTube)
 
 # -----------------------------------------------------------------------------
 # RESEARCH
@@ -90,7 +93,10 @@ narrator:
     Nunca burlas ni desprecio.
     El tema es denso: mantén cercanía y ritmo, no te pongas frío ni distante.
     Ancla cada afirmación a la versión/doc del sistema; no inventas, no exageras.
-  reading_rate_wpm: 155
+    Arranca siempre con golpe o contradicción concreta en ≤12 palabras (nunca un índice tipo 'hoy veremos X, Y, Z').
+    Alterna frases cortas con explicación y deja pausas reales entre conceptos (715–935 ms entre ideas, 990–1210 ms antes de remates, 1980–2420 ms al cambiar de pilar).
+    Mantén rango emocional real: máximo 50% de líneas en calm ≤0.25; usa contraste (0.40–0.60) en ironía, riesgo y hallazgos clave respetando la rampa max_step ≤0.25.
+  reading_rate_wpm: 165
   pace_band:                          # [wired] global WPM guardrail + per-scene exaggerated-speed ceiling
     slow: [62, 126]
     measured: [126, 160]
@@ -110,6 +116,7 @@ image:
   default_style: charcoal
   styles_available: [charcoal, hard-shadows, realistic]
   style_palette: default
+  visual_model: persistent-canvas
   representation:
     scope: image
     instruments:
@@ -165,6 +172,7 @@ publication:
     timezone: "America/Bogota"
     review_buffer_hours: 24
     days: [tue, thu]
+    min_gap_days: 4
 
 analytics:
   targets:

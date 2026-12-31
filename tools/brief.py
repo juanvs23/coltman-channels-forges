@@ -110,14 +110,29 @@ def brief(channel_id: str) -> dict:
     # it may not, and who wins when the story and the record disagree. They
     # travel, because a driver that does not hold them decides wrongly.
     r = p.get("research") or {}
+    regime_data = _load(CATALOGS / "research" / f"{r.get('profile','')}.yaml")
     regime = _resolve("research", r.get("profile", ""),
                      ["verification", "clash_rule", "retelling_libre",
-                      "legend_policy", "rigid", "fluid"])
+                      "legend_policy", "rigid", "fluid", "dramatisation"])
     out["research"] = {
-        "content_ceiling": _load(CATALOGS / "research" / f"{r.get('profile','')}.yaml").get("content_ceiling"),
-        "content_override": _load(CATALOGS / "research" / f"{r.get('profile','')}.yaml").get("content_override"),
+        "content_ceiling": regime_data.get("content_ceiling"),
+        "content_override": regime_data.get("content_override"),
         "profile": regime,
         "question_template": r.get("question_template"),
+    }
+    # --- writing craft stack (4 layers) -----------------------------------
+    voice_register_path = CHANNELS / channel_id / "voice-register.md"
+    is_may = regime_data.get("dramatisation") == "may"
+    out["writing_stack"] = {
+        "oral_hygiene": "craft/prose.md",
+        "voice_register": f"channels/{channel_id}/voice-register.md" if voice_register_path.is_file() else None,
+        "allowed_genre_crafts": ["horror", "suspense", "sci-fi", "fantasy"] if is_may else [],
+        "allowed_nonfiction_crafts": ["explainer", "analysis"],
+        "allowed_lenses": (
+            ["hitchcock", "poe", "king", "jackson", "lovecraft", "chiang", "leguin", "serling", "sanderson", "tolkien", "martin", "scovell", "highsmith", "vandine", "mcphee", "feynman", "talese", "capote"]
+            if is_may
+            else ["mcphee", "feynman", "talese", "capote"]
+        ),
     }
 
     # --- narrative: the channel's own taste (this IS channel data) --------
@@ -151,6 +166,7 @@ def brief(channel_id: str) -> dict:
         "default_style": _resolve("styles", im.get("default_style", ""), ["anchor"]),
         "styles_available": im.get("styles_available"),
         "style_palette": im.get("style_palette"),
+        "visual_model": im.get("visual_model"),
         # the channel's instruments, resolved: each rule is short and travels,
         # because a driver that renders a frame without them invents its own
         "instruments": [

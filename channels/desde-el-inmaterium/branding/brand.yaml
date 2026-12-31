@@ -1,0 +1,61 @@
+# Branding — Desde el Inmaterium
+# Fuente de verdad para identidad visual del canal (marquesinas/overlays/thumbnails).
+# No logos oficiales de GW; usar assets propios/generados en branding/logos/.
+
+channel: desde-el-inmaterium
+version: 1
+
+palette:
+  # Grimdark imperial / Inquisición (WH40K-inspired, sin logo)
+  void: "#0A0A0A"        # fondo/base
+  obsidian: "#141210"    # fondo profundo
+  iron: "#1E1B18"        # paneles/bandas
+  iron_light: "#2A2520"  # borde/panel secundario
+  parchment: "#E6D8B5"   # texto destacado / pergamino
+  bone: "#F2E8D5"        # texto principal
+  auric_gold: "#D4AF37"  # acento principal (estructura/jerarquía)
+  brass: "#8A6A2F"       # acento secundario
+  wax_seal: "#7A1F1C"    # acento narrativo (sello/línea, uso mínimo)
+  verdigris: "#5D7F73"   # acento opcional (Mechanicus/archivo antiguo)
+  steel: "#B8B2A8"       # texto secundario
+
+typography:
+  title: "Cinzel"        # títulos/chapter cards (serif imperial)
+  body: "Arial"          # lower-third/captions/UI legible
+  numeral: "Cinzel"      # cifras/data cards
+
+marquesinas:
+  style: grimdark-archivo-imperial
+  rules_ref: docs/marquesinas.md
+  safe_area:
+    action_safe_pct: 90
+    title_safe_pct: 80
+  lower_third:
+    bg: iron @ 0.96 -> 0.55
+    border_left: auric_gold 4px
+    text_primary: bone
+    text_secondary: auric_gold (muted)
+    emblem_slot: true
+    emblem_by_narration: true
+  chapter_card:
+    eyebrow: auric_gold
+    title: bone
+    rule: auric_gold gradient
+    seal: wax_seal (optional)
+  data_card:
+    bg: iron @ 0.90
+    border: auric_gold @ 0.35
+    top_line: wax_seal -> auric_gold
+    value: parchment
+  caption:
+    color: bone
+    shadow: black
+
+emblems:
+  # Asignación por narración (cambiar según tema del bloque)
+  default: logos/emblema-imperio-generado-v1.jpg
+  inquisicion: logos/emblema-inquisicion-generado-v1.jpg
+  imperio: logos/emblema-imperio-generado-v1.jpg
+  mechanicus: logos/emblema-mechanicus-generado-v1.jpg
+  astartes: logos/emblema-astartes-generado-v1.jpg
+  # también disponible: logos/logo-inquisicion-I-v1.jpg (asset existente)

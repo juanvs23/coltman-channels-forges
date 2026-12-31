@@ -1,0 +1,10 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: riser
+category: build
+duration_s: 10.03
+recommended_volume: 0.15
+default_offset_s: -10.03
+asset: assets/sfx/riser.mp3
+license: Pixabay Content License
+use: Long cinematic riser (~10s build, peak at the end). Trigger at (climax_time −
+  10.03s) so it crests exactly on the reveal.

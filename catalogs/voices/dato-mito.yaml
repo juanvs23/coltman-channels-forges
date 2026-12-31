@@ -1,0 +1,10 @@
+# dato-mito — Dato vs Dato's secondary framing voice (MITO, male) since
+# 2026-12-24: warm, expressive, conversational male voice chosen by the
+# operator's ear (reference 149.0 Hz median pitch, 11.14 st robust span,
+# 2252 Hz spectral centroid, 0.678 voiced ratio; v1 take-3). Voices the
+# popular myth respectfully so `dato-narradora` can test it with evidence
+# (entered via explicit `--cast MITO=dato-mito`). Identity only; provenance
+# and rendering engine stay outside `catalogs/`.
+language: es
+pitch: medium
+timbre: [warm, expressive, conversational]

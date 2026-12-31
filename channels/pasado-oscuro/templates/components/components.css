@@ -1,0 +1,90 @@
+/* Pasado Oscuro — Official Brand v3 ("crónica de expediente") Components
+ * Promoted from peste-negra/remake-v3/composition/v3_components.py on 2026-12-29.
+ * Always import tokens.css first.
+ */
+.po-stage {
+  background: linear-gradient(160deg, var(--paper-cool) 0%, var(--paper-cool-shade) 100%);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  position: relative;
+  overflow: hidden;
+}
+.po-stage--leyenda {
+  background: linear-gradient(160deg, var(--paper) 0%, var(--paper-shade) 100%);
+}
+.po-frame {
+  position: absolute;
+  inset: 34px;
+  border: 1.2px solid rgba(69, 100, 109, 0.55);
+  pointer-events: none;
+}
+.po-marquee {
+  position: absolute;
+  top: 54px;
+  left: 64px;
+  padding: 12px 18px;
+  background: rgba(240, 230, 210, 0.88);
+  border-left: 3px solid var(--ember-ink);
+  border-bottom: 1px solid rgba(20, 17, 12, 0.22);
+}
+.po-marquee__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--slate);
+  margin-bottom: 4px;
+}
+.po-marquee__title {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--ink);
+}
+/* Blood (#7A332C) is reserved strictly for verdict stamps */
+.po-stamp {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  color: var(--blood);
+  border: 2px solid var(--blood);
+  padding: 5px 12px;
+  text-transform: uppercase;
+  display: inline-block;
+  transform: rotate(-3deg);
+}
+.po-tape {
+  position: absolute;
+  width: 92px;
+  height: 22px;
+  background: rgba(217, 198, 154, 0.72);
+  border: 1px solid rgba(20, 17, 12, 0.14);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+}
+.po-bumper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+}
+.po-bumper__brand {
+  font-family: var(--font-serif);
+  font-size: 46px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.po-bumper__rule {
+  width: 140px;
+  height: 2px;
+  background: var(--ember-ink);
+}
+.po-bumper__bridge {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 22px;
+  color: var(--ink-soft);
+  max-width: 720px;
+}

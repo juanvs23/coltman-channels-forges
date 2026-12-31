@@ -1,0 +1,137 @@
+title: EE. UU. ataca Cuba — 3 bloques extra (17 líneas)
+channel: en-contexto
+episode: eeuu-ataca-cuba
+language: es
+lines:
+- scene: s04d_venezuela_link
+  voice: en-contexto-narrador
+  text: 'Para entender cómo empezó el mapa de objetivos en La Habana, hay que retroceder
+    casi un año: tres de enero de dos mil veintiséis, Caracas.'
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 560
+- scene: s04d_venezuela_link
+  voice: en-contexto-narrador
+  text: Bajo el nombre Operación Absolute Resolve, unidades de élite como Delta Force
+    y el regimiento ciento sesenta de aviación especial capturaron a Nicolás Maduro
+    y a Cilia Flores en una incursión de unas dos horas y media.
+  emotion:
+    calm: 0.35
+  pause_after_ms: 580
+- scene: s04d_venezuela_link
+  voice: en-contexto-narrador
+  text: Los reportes registran cerca de ochenta fallecidos —incluidos militares venezolanos,
+    civiles y oficiales cubanos de seguridad destacados en el país— y siete militares
+    estadounidenses heridos.
+  emotion:
+    sad: 0.35
+  pause_after_ms: 580
+- scene: s04d_venezuela_link
+  voice: en-contexto-narrador
+  text: 'Aquí aparece el dato revelado hoy por Axios: citando fuentes anónimas de
+    inteligencia de Estados Unidos, Washington supo por primera vez los detalles y
+    coordenadas del presunto programa cubano de drones gracias a información recabada
+    en territorio venezolano tras esa operación.'
+  emotion:
+    surprised: 0.42
+  pause_after_ms: 600
+- scene: s04d_venezuela_link
+  voice: en-contexto-narrador
+  text: 'Ojo al matiz clave: los reportes hablan de datos y fuentes obtenidas en Venezuela
+    aprovechando la estrecha alianza militar Caracas-La Habana. No confirman una colaboración
+    institucional voluntaria de la inteligencia venezolana.'
+  emotion:
+    calm: 0.32
+  pause_after_ms: 560
+- scene: s04d_venezuela_link
+  voice: en-contexto-narrador
+  text: Esos mismos reportes atribuyen a Cuba cientos de drones militares de origen
+    ruso e iraní, pero al cierre de hoy sigue sin existir prueba pública independiente
+    que lo verifique.
+  emotion:
+    calm: 0.32
+  pause_after_ms: 760
+- scene: s04e_rhetoric_compare
+  voice: en-contexto-narrador
+  text: También llama la atención el espejo retórico entre Nicolás Maduro antes de
+    su captura y Miguel Díaz-Canel en los días previos al bombardeo.
+  emotion:
+    calm: 0.32
+  pause_after_ms: 540
+- scene: s04e_rhetoric_compare
+  voice: en-contexto-narrador
+  text: 'Ambos recurrieron al mismo guion disuasorio: desafío antiimperialista frontal,
+    ejercicios de milicias y movilización civil, uniforme verde oliva y promesas de
+    resistencia total.'
+  emotion:
+    calm: 0.32
+  pause_after_ms: 540
+- scene: s04e_rhetoric_compare
+  voice: en-contexto-narrador
+  text: Díaz-Canel llegó a advertir que Cuba sería un infierno en la tierra para cualquier
+    invasor, calificó la asfixia energética como una Gaza silenciosa y aseguró estar
+    dispuesto a pagar el precio final.
+  emotion:
+    surprised: 0.38
+  pause_after_ms: 580
+- scene: s04e_rhetoric_compare
+  voice: en-contexto-narrador
+  text: 'Pero parecido en el discurso no significa cuadros idénticos: centros como
+    el CSIS señalan que el aparato estatal cubano y el conglomerado militar GAESA
+    están más institucionalizados y no colapsan igual ante un golpe localizado.'
+  emotion:
+    calm: 0.35
+  pause_after_ms: 580
+- scene: s04e_rhetoric_compare
+  voice: en-contexto-narrador
+  text: 'Y tras las bombas, el tono de La Habana viró con cuidado: condena firme en
+    lo diplomático, pero evitando dar excusas para una escalada mayor.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 760
+- scene: s04f_osint_buildup
+  voice: en-contexto-narrador
+  text: Ahora miremos las pistas que ya venían siguiendo analistas de inteligencia
+    de fuentes abiertas antes de esta madrugada.
+  emotion:
+    calm: 0.32
+  pause_after_ms: 540
+- scene: s04f_osint_buildup
+  voice: en-contexto-narrador
+  text: Desde mediados de diciembre, rastreadores de vuelo y datos marítimos detectaron
+    una concentración inusual de aviones cisterna KC-135 y KC-46 en Florida, junto
+    con avisos aéreos de operaciones especiales.
+  emotion:
+    surprised: 0.38
+  pause_after_ms: 560
+- scene: s04f_osint_buildup
+  voice: en-contexto-narrador
+  text: En el mar, el movimiento clave fue el buque base expedicionario USS Hershel
+    Woody Williams operando frente a la costa norte de Cuba, cerca de Guantánamo.
+  emotion:
+    calm: 0.32
+  pause_after_ms: 540
+- scene: s04f_osint_buildup
+  voice: en-contexto-narrador
+  text: 'Fíjate en lo que NO estaba desplegado: no había un grupo de portaaviones
+    completo ni buques anfibios de desembarco masivo.'
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 560
+- scene: s04f_osint_buildup
+  voice: en-contexto-narrador
+  text: Para los analistas de defensa, esa huella corresponde exactamente al mínimo
+    material militar necesario para un ataque aéreo quirúrgico y de distancia, no
+    para una invasión.
+  emotion:
+    calm: 0.35
+  pause_after_ms: 580
+- scene: s04f_osint_buildup
+  voice: en-contexto-narrador
+  text: Al mismo tiempo, centros como Defense Priorities advierten que no se ha presentado
+    evidencia pública de una amenaza inminente contra territorio estadounidense, lo
+    que deja abierto el debate sobre si el golpe buscó disuadir o solo aumentar presión
+    política.
+  emotion:
+    calm: 0.32
+  pause_after_ms: 780

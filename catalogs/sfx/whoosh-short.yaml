@@ -1,0 +1,10 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: whoosh-short
+category: transition
+duration_s: 0.57
+recommended_volume: 0.22
+default_offset_s: -0.15
+asset: assets/sfx/whoosh-short.mp3
+license: Pixabay Content License
+use: Short whoosh — quick swipe/slide accent, fast element move, snappy transition.
+  Sync to the motion.

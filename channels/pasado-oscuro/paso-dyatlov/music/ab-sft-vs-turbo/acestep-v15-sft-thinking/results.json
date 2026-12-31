@@ -1,0 +1,16 @@
+{
+  "model": "acestep-v15-sft",
+  "lm": "acestep-5Hz-lm-0.6B (pt)",
+  "thinking": true,
+  "init_s": 37.46,
+  "elapsed_s": 83.98,
+  "peak_allocated_mb": 4964.9,
+  "peak_reserved_mb": 4986.0,
+  "success": true,
+  "path": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/paso-dyatlov/music/ab-sft-vs-turbo/acestep-v15-sft-thinking/cold-horror-two-notes-thinking.wav",
+  "status_message": "✅ LM chunk 1: phase1_time: 5.91s, phase2_time: 6.38s, total_time: 12.28s\nGeneration completed successfully!",
+  "extra_outputs": {
+    "lm_metadata": "{'bpm': 80, 'caption': 'An intense and dramatic orchestral piece driven entirely by synthesized orchestral hits. The track opens with an ominous low drone before introducing powerful, staccato string stabs that establish a tense motif. This is quickly overlaid by soaring legato string melodies playing rapid runs and trills over punchy, rhythmic chords from brass sections or horns. The arrangement builds through distinct thematic sections, shifting between forceful low-end statements, frantic mel"
+  },
+  "error": null
+}

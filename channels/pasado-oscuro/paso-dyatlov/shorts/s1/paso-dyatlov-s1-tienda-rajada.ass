@@ -1,0 +1,21 @@
+[Script Info]
+Title: paso-dyatlov-s1-tienda-rajada
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Brand,DejaVu Serif,34,&H0088CBE8,&H000000FF,&H00000000,&H90000000,1,0,0,0,100,100,4,0,1,3,2,8,80,80,145,1
+Style: Stamp,DejaVu Sans Mono,28,&H00D2E6F0,&H000000FF,&H002C337A,&HFF2C337A,1,0,0,0,100,100,3,0,3,12,0,5,80,80,0,1
+Style: Hook,DejaVu Serif,78,&H00D2E6F0,&H000000FF,&H00000000,&HAA000000,1,0,0,0,100,100,2,0,1,6,3,5,60,60,0,1
+Style: SubHook,DejaVu Sans,48,&H0088CBE8,&H000000FF,&H00000000,&HAA000000,1,0,0,0,100,100,3,0,1,4,2,5,60,60,0,1
+Style: CTA,DejaVu Sans,42,&H00D2E6F0,&H000000FF,&H002C337A,&HEE2C337A,1,0,0,0,100,100,1,0,3,18,0,2,70,70,220,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:01:27.31,Brand,,0,0,0,,PASADO OSCURO
+Dialogue: 3,0:00:00.00,0:00:03.60,Stamp,,0,0,0,,{\fad(120,300)\pos(540,680)}EXPEDIENTE 1959
+Dialogue: 3,0:00:00.00,0:00:03.60,Hook,,0,0,0,,{\fad(120,300)\pos(540,795)}LA TIENDA RAJADA
+Dialogue: 3,0:00:00.18,0:00:03.60,SubHook,,0,0,0,,{\fad(180,300)\pos(540,895)}DESDE ADENTRO
+Dialogue: 4,0:01:21.65,0:01:27.31,CTA,,0,0,0,,{\fad(200,150)}Suscríbete a PASADO OSCURO  ▼

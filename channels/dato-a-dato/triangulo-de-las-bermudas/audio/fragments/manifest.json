@@ -1,0 +1,581 @@
+{
+  "title": "triangulo-de-las-bermudas",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "dato-mito-v3",
+      "text": "¡Hola! Yo soy Mito.",
+      "file": "line-0000.wav",
+      "duration_s": 1.5,
+      "pause_after_ms": 260,
+      "trimmed_ms": 845
+    },
+    {
+      "index": 1,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "¡Y yo Dato! Hoy te hablaremos del Triángulo de las Bermudas. Spoiler: no vamos a necesitar casco de aluminio.",
+      "file": "line-0001.wav",
+      "duration_s": 8.026,
+      "pause_after_ms": 340,
+      "trimmed_ms": 751
+    },
+    {
+      "index": 2,
+      "voice": "dato-mito-v3",
+      "text": "En el Triángulo de las Bermudas desaparecen más barcos y aviones que en cualquier otro mar del mundo.",
+      "file": "line-0002.wav",
+      "duration_s": 8.189,
+      "pause_after_ms": 480,
+      "trimmed_ms": 437
+    },
+    {
+      "index": 3,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Eso nos repitieron durante décadas en libros, revistas y documentales.",
+      "file": "line-0003.wav",
+      "duration_s": 4.038,
+      "pause_after_ms": 450,
+      "trimmed_ms": 745
+    },
+    {
+      "index": 4,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Sin embargo, cuando revisas los registros oficiales de la Guardia Costera y de la agencia oceánica de Estados Unidos, el dato choca de frente.",
+      "file": "line-0004.wav",
+      "duration_s": 9.342,
+      "pause_after_ms": 480,
+      "trimmed_ms": 1154
+    },
+    {
+      "index": 5,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "No solo no hay pruebas de nada paranormal. Ni siquiera existe el Triángulo en un mapa geográfico oficial.",
+      "file": "line-0005.wav",
+      "duration_s": 8.594,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1031
+    },
+    {
+      "index": 6,
+      "voice": "dato-mito-v3",
+      "text": "Espera. Si no existe, ¿por qué tanta gente conoce desapariciones famosas justo ahí?",
+      "file": "line-0006.wav",
+      "duration_s": 6.57,
+      "pause_after_ms": 500,
+      "trimmed_ms": 570
+    },
+    {
+      "index": 7,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Buena pregunta. Antes de revisar los expedientes, dime qué piensas tú.",
+      "file": "line-0007.wav",
+      "duration_s": 4.52,
+      "pause_after_ms": 450,
+      "trimmed_ms": 426
+    },
+    {
+      "index": 8,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Opción A, una anomalía todavía sin explicación. Opción B, tráfico enorme, clima duro y errores humanos.",
+      "file": "line-0008.wav",
+      "duration_s": 8.892,
+      "pause_after_ms": 1400,
+      "trimmed_ms": 733
+    },
+    {
+      "index": 9,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Vamos por partes, empezando por el día en que alguien inventó ese nombre.",
+      "file": "line-0009.wav",
+      "duration_s": 4.2,
+      "pause_after_ms": 550,
+      "trimmed_ms": 1024
+    },
+    {
+      "index": 10,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "El término Triángulo de las Bermudas no viene de marinos antiguos ni de mapas militares.",
+      "file": "line-0010.wav",
+      "duration_s": 5.1,
+      "pause_after_ms": 460,
+      "trimmed_ms": 1367
+    },
+    {
+      "index": 11,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Nació en febrero de mil novecientos sesenta y cuatro, en un artículo de la revista Argosy escrito por Vincent Gaddis.",
+      "file": "line-0011.wav",
+      "duration_s": 6.558,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1825
+    },
+    {
+      "index": 12,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Gaddis trazó una línea entre Miami, Bermudas y San Juan de Puerto Rico, y agrupó allí accidentes de épocas muy distintas.",
+      "file": "line-0012.wav",
+      "duration_s": 7.478,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1380
+    },
+    {
+      "index": 13,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Diez años después, en mil novecientos setenta y cuatro, Charles Berlitz lanzó un éxito de ventas que mezcló esos casos con la Atlántida y ovnis. Básicamente, el combo completo de sobremesa.",
+      "file": "line-0013.wav",
+      "duration_s": 14.934,
+      "pause_after_ms": 520,
+      "trimmed_ms": 391
+    },
+    {
+      "index": 14,
+      "voice": "dato-mito-v3",
+      "text": "Bueno, pero aunque lo bautizaran tarde, un libro famoso no inventa barcos perdidos.",
+      "file": "line-0014.wav",
+      "duration_s": 5.32,
+      "pause_after_ms": 500,
+      "trimmed_ms": 903
+    },
+    {
+      "index": 15,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Exacto, los accidentes fueron reales. El problema estaba en cómo se contaron.",
+      "file": "line-0015.wav",
+      "duration_s": 5.151,
+      "pause_after_ms": 460,
+      "trimmed_ms": 1316
+    },
+    {
+      "index": 16,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En mil novecientos setenta y cinco, el bibliotecario Larry Kusche revisó periódicos, bitácoras y partes del clima de cada fecha.",
+      "file": "line-0016.wav",
+      "duration_s": 8.098,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1480
+    },
+    {
+      "index": 17,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Encontró tormentas omitidas en los libros, citas retocadas y hasta casos que ni siquiera ocurrieron dentro del supuesto triángulo.",
+      "file": "line-0017.wav",
+      "duration_s": 10.08,
+      "pause_after_ms": 580,
+      "trimmed_ms": 1611
+    },
+    {
+      "index": 18,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Ahora mira el dato más frío de todos, el mapa global de accidentes marítimos.",
+      "file": "line-0018.wav",
+      "duration_s": 4.976,
+      "pause_after_ms": 450,
+      "trimmed_ms": 1688
+    },
+    {
+      "index": 19,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En dos mil trece, un informe del Fondo Mundial para la Naturaleza revisó quince años de siniestros en los océanos.",
+      "file": "line-0019.wav",
+      "duration_s": 7.638,
+      "pause_after_ms": 500,
+      "trimmed_ms": 988
+    },
+    {
+      "index": 20,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "El resultado sorprendió a más de uno. El Triángulo de las Bermudas ni siquiera entró en los diez mares más peligrosos del planeta.",
+      "file": "line-0020.wav",
+      "duration_s": 9.095,
+      "pause_after_ms": 540,
+      "trimmed_ms": 1006
+    },
+    {
+      "index": 21,
+      "voice": "dato-mito-v3",
+      "text": "¿En serio? Entonces, ¿dónde se concentran de verdad los accidentes de barcos?",
+      "file": "line-0021.wav",
+      "duration_s": 6.089,
+      "pause_after_ms": 480,
+      "trimmed_ms": 854
+    },
+    {
+      "index": 22,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En el mar de China Meridional y las Indias Orientales, el Mediterráneo Oriental con el mar Negro, y el mar del Norte.",
+      "file": "line-0022.wav",
+      "duration_s": 6.52,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2385
+    },
+    {
+      "index": 23,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Solo el mar del Norte y las islas británicas superan los ciento veinte mil tránsitos de barcos al año.",
+      "file": "line-0023.wav",
+      "duration_s": 5.748,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1833
+    },
+    {
+      "index": 24,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Piénsalo como una autopista congestionada. Hay más choques en número total porque pasan miles de vehículos cada día, no porque el asfalto esté embrujado ni cobre peaje en almas.",
+      "file": "line-0024.wav",
+      "duration_s": 11.477,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1178
+    },
+    {
+      "index": 25,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Y la Guardia Costera de Estados Unidos lo resume sin rodeos. No halló nada que apunte a causas distintas de las físicas.",
+      "file": "line-0025.wav",
+      "duration_s": 7.386,
+      "pause_after_ms": 580,
+      "trimmed_ms": 312
+    },
+    {
+      "index": 26,
+      "voice": "dato-mito-v3",
+      "text": "De acuerdo con la estadística. Pero el caso del Vuelo diecinueve sí da escalofríos, ¿no?",
+      "file": "line-0026.wav",
+      "duration_s": 5.618,
+      "pause_after_ms": 520,
+      "trimmed_ms": 570
+    },
+    {
+      "index": 27,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Sí, y allí murieron personas reales. Conviene contarlo con rigor y sin adornos.",
+      "file": "line-0027.wav",
+      "duration_s": 5.877,
+      "pause_after_ms": 520,
+      "trimmed_ms": 903
+    },
+    {
+      "index": 28,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "El cinco de diciembre de mil novecientos cuarenta y cinco, cinco bombarderos navales salieron de Fort Lauderdale en una práctica de navegación.",
+      "file": "line-0028.wav",
+      "duration_s": 8.213,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1052
+    },
+    {
+      "index": 29,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Iban catorce hombres al mando del teniente Charles Taylor. En el segundo tramo, la escuadrilla perdió el rumbo y reportó fallos en sus brújulas.",
+      "file": "line-0029.wav",
+      "duration_s": 8.694,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1000
+    },
+    {
+      "index": 30,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Por la radio, Taylor creyó estar sobre los Cayos de Florida, cuando en realidad estaban desviándose hacia mar abierto.",
+      "file": "line-0030.wav",
+      "duration_s": 7.077,
+      "pause_after_ms": 520,
+      "trimmed_ms": 620
+    },
+    {
+      "index": 31,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Con la noche encima y el combustible agotándose, el contacto se cortó.",
+      "file": "line-0031.wav",
+      "duration_s": 4.341,
+      "pause_after_ms": 540,
+      "trimmed_ms": 1406
+    },
+    {
+      "index": 32,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Durante la búsqueda desapareció además un hidroavión de rescate con trece tripulantes, probablemente por una explosión en vuelo.",
+      "file": "line-0032.wav",
+      "duration_s": 7.825,
+      "pause_after_ms": 560,
+      "trimmed_ms": 2438
+    },
+    {
+      "index": 33,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En total, veintisiete vidas perdidas. Una tragedia humana causada por desorientación, mal tiempo y límites técnicos de la época, no por un portal.",
+      "file": "line-0033.wav",
+      "duration_s": 9.99,
+      "pause_after_ms": 620,
+      "trimmed_ms": 191
+    },
+    {
+      "index": 34,
+      "voice": "dato-mito-v3",
+      "text": "¿Y qué pasó con el barco enorme que se esfumó sin lanzar ni una señal de auxilio?",
+      "file": "line-0034.wav",
+      "duration_s": 5.152,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1593
+    },
+    {
+      "index": 35,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Hablas del carguero naval Cyclops, desaparecido en marzo de mil novecientos dieciocho.",
+      "file": "line-0035.wav",
+      "duration_s": 5.613,
+      "pause_after_ms": 480,
+      "trimmed_ms": 1654
+    },
+    {
+      "index": 36,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Medía casi quinientos cincuenta pies de largo y transportaba mineral pesado de manganeso desde Brasil, pasando por Barbados, hacia Baltimore.",
+      "file": "line-0036.wav",
+      "duration_s": 8.22,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1358
+    },
+    {
+      "index": 37,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Según el registro oficial de la Armada de Estados Unidos, iban trescientas seis personas a bordo. No dejó restos ni señal de socorro.",
+      "file": "line-0037.wav",
+      "duration_s": 9.015,
+      "pause_after_ms": 560,
+      "trimmed_ms": 1318
+    },
+    {
+      "index": 38,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Sigue siendo la mayor pérdida de vidas de la Armada estadounidense fuera de combate.",
+      "file": "line-0038.wav",
+      "duration_s": 5.552,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2389
+    },
+    {
+      "index": 39,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Allí está el detalle. Hoy nadie sabe con certeza dónde está el casco ni qué lo hundió exactamente.",
+      "file": "line-0039.wav",
+      "duration_s": 6.295,
+      "pause_after_ms": 500,
+      "trimmed_ms": 369
+    },
+    {
+      "index": 40,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Se discuten fallos estructurales, corrimiento de la carga pesada o una tormenta severa. Que falten pruebas no nos obliga a inventar extraterrestres.",
+      "file": "line-0040.wav",
+      "duration_s": 10.014,
+      "pause_after_ms": 580,
+      "trimmed_ms": 922
+    },
+    {
+      "index": 41,
+      "voice": "dato-mito-v3",
+      "text": "Pero si un barco así de grande se hunde en minutos, ¿qué fuerza natural logra partirlo?",
+      "file": "line-0041.wav",
+      "duration_s": 6.736,
+      "pause_after_ms": 480,
+      "trimmed_ms": 1043
+    },
+    {
+      "index": 42,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Durante siglos, los marineros hablaron de paredes de agua gigantes, y muchos ingenieros creían que eran exageraciones.",
+      "file": "line-0042.wav",
+      "duration_s": 6.481,
+      "pause_after_ms": 480,
+      "trimmed_ms": 903
+    },
+    {
+      "index": 43,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Hasta el primero de enero de mil novecientos noventa y cinco. En el mar del Norte, un láser en la plataforma Draupner registró una ola real de veinticinco coma seis metros.",
+      "file": "line-0043.wav",
+      "duration_s": 12.448,
+      "pause_after_ms": 540,
+      "trimmed_ms": 881
+    },
+    {
+      "index": 44,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Eso demostró que las olas vagabundas existen, y que nacen cuando varios sistemas de olas suman su energía en el mismo punto.",
+      "file": "line-0044.wav",
+      "duration_s": 6.977,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1846
+    },
+    {
+      "index": 45,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En dos mil dieciocho, un equipo de la Universidad de Southampton probó una maqueta del Cyclops en un tanque de olas para un documental.",
+      "file": "line-0045.wav",
+      "duration_s": 7.039,
+      "pause_after_ms": 500,
+      "trimmed_ms": 2376
+    },
+    {
+      "index": 46,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Cuando convergían tormentas desde distintas direcciones, el modelo mostró olas cercanas a treinta metros capaces de suspender y partir un barco de fondo plano.",
+      "file": "line-0046.wav",
+      "duration_s": 8.838,
+      "pause_after_ms": 520,
+      "trimmed_ms": 857
+    },
+    {
+      "index": 47,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Ojo, eso no prueba que una ola así hundiera al Cyclops. Solo demuestra que la física del océano alcanza de sobra, sin magia.",
+      "file": "line-0047.wav",
+      "duration_s": 7.901,
+      "pause_after_ms": 500,
+      "trimmed_ms": 202
+    },
+    {
+      "index": 48,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Súmale huracanes, la corriente del Golfo que cambia el mar en minutos, y arrecifes poco profundos cerca del Caribe.",
+      "file": "line-0048.wav",
+      "duration_s": 6.797,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1307
+    },
+    {
+      "index": 49,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "A veces también se mencionan burbujas de metano bajo el fondo marino. En teoría reducen la flotabilidad, pero no hay evidencia de que causen desapariciones frecuentes.",
+      "file": "line-0049.wav",
+      "duration_s": 9.975,
+      "pause_after_ms": 560,
+      "trimmed_ms": 880
+    },
+    {
+      "index": 50,
+      "voice": "dato-mito-v3",
+      "text": "¿Y eso de que las brújulas se vuelven locas y giran como ventilador en pleno agosto?",
+      "file": "line-0050.wav",
+      "duration_s": 5.995,
+      "pause_after_ms": 480,
+      "trimmed_ms": 1783
+    },
+    {
+      "index": 51,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La brújula no gira loca. Lo que ocurre es más sutil y está medido por los observatorios geomagnéticos.",
+      "file": "line-0051.wav",
+      "duration_s": 7.3,
+      "pause_after_ms": 480,
+      "trimmed_ms": 1117
+    },
+    {
+      "index": 52,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En casi todo el planeta, el norte magnético y el norte geográfico no coinciden. Los navegantes deben corregir esa diferencia todo el tiempo.",
+      "file": "line-0052.wav",
+      "duration_s": 9.12,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1421
+    },
+    {
+      "index": 53,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Pero existe una línea móvil, llamada línea agónica, donde esa diferencia cae a cero y la aguja apunta directo al norte real.",
+      "file": "line-0053.wav",
+      "duration_s": 7.7,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1205
+    },
+    {
+      "index": 54,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Esa línea cruzó históricamente cerca del Atlántico occidental y hoy se desplaza poco a poco hacia el oeste.",
+      "file": "line-0054.wav",
+      "duration_s": 8.288,
+      "pause_after_ms": 500,
+      "trimmed_ms": 408
+    },
+    {
+      "index": 55,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Si un piloto o capitán olvida ajustar su rumbo al cruzarla, puede desviarse kilómetros sin notarlo. No hace falta ningún campo misterioso.",
+      "file": "line-0055.wav",
+      "duration_s": 8.751,
+      "pause_after_ms": 560,
+      "trimmed_ms": 1071
+    },
+    {
+      "index": 56,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Si te gusta desmontar mitos famosos con física y datos reales, suscríbete a Dato vs Dato para no perderte el próximo.",
+      "file": "line-0056.wav",
+      "duration_s": 7.149,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1350
+    },
+    {
+      "index": 57,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Entonces, ¿qué sí resiste la evidencia cuando quitamos el sensacionalismo?",
+      "file": "line-0057.wav",
+      "duration_s": 5.51,
+      "pause_after_ms": 480,
+      "trimmed_ms": 829
+    },
+    {
+      "index": 58,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Primero, es una de las rutas con más tráfico del mundo, sin una tasa anormal de accidentes.",
+      "file": "line-0058.wav",
+      "duration_s": 6.06,
+      "pause_after_ms": 480,
+      "trimmed_ms": 848
+    },
+    {
+      "index": 59,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Segundo, junta clima extremo, olas vagabundas reales y una corriente capaz de borrar rastros rápido.",
+      "file": "line-0059.wav",
+      "duration_s": 7.42,
+      "pause_after_ms": 480,
+      "trimmed_ms": 324
+    },
+    {
+      "index": 60,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Tercero, los casos históricos siguen siendo lecciones duras de navegación y seguridad, no portales a otra dimensión.",
+      "file": "line-0060.wav",
+      "duration_s": 6.793,
+      "pause_after_ms": 520,
+      "trimmed_ms": 1113
+    },
+    {
+      "index": 61,
+      "voice": "dato-mito-v3",
+      "text": "O sea, el mar ya se sabe defender solo; no hace falta contratarle un guionista de terror.",
+      "file": "line-0061.wav",
+      "duration_s": 6.353,
+      "pause_after_ms": 480,
+      "trimmed_ms": 1113
+    },
+    {
+      "index": 62,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Justamente. Ahora cuéntame en los comentarios qué caso del Triángulo te intrigaba más de niño.",
+      "file": "line-0062.wav",
+      "duration_s": 5.2,
+      "pause_after_ms": 600,
+      "trimmed_ms": 628
+    },
+    {
+      "index": 63,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Y si quieres seguir poniendo a prueba creencias famosas, nos vemos en el siguiente episodio con las pirámides de Egipto y su supuesta alineación imposible.",
+      "file": "line-0063.wav",
+      "duration_s": 8.961,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1372
+    }
+  ]
+}

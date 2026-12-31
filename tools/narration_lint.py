@@ -76,8 +76,16 @@ from pathlib import Path
 import yaml
 
 SENTENCE_END = re.compile(r"(?<=[.!?…])\s+")
-# the writer marks who speaks (`NARRADOR (VO):`, `PERSONAJE (id):`): a mark is not said aloud
-SPEAKER_MARK = re.compile(r"(?m)^\s*(?:NARRADOR \(VO\)|PERSONAJE \([^)]*\)):\s*")
+# the writer marks who speaks (`NARRADOR (VO):`, `PERSONAJE (id):`, `CONTRAPARTE (id):`): a mark is not said aloud
+SPEAKER_MARK = re.compile(r"(?m)^\s*(?:NARRADOR \(VO\)|PERSONAJE \([^)]*\)|CONTRAPARTE \([^)]*\)):\s*")
+
+
+def scene_text(scene: dict) -> str:
+    """Return spoken text from either `scene.narration` or `facts-dual-writer` `scene.turns[]`."""
+    turns = scene.get("turns")
+    if isinstance(turns, list) and turns:
+        return "\n".join(str(t.get("text", "")) for t in turns if isinstance(t, dict))
+    return str(scene.get("narration", ""))
 
 
 def spoken_words(narration: str) -> int:
@@ -360,6 +368,7 @@ def lint(segmented: dict, ceiling: int = 22, long_line: int = 12,
         if words > long_line and not INNER_MARK.search(text.rstrip(".!?… ")):
             found.append(f"line {number}: breath — {words} words and no mark inside: {text[:60]}…")
     found += _repetition_violations(lines)
+    found += _connector_violations(lines)
     if floor_min is not None:
         found += lint_floor(lines, floor_min, articulation_wpm, reading_rate_wpm)
     hook = [line for line in lines if line.get("scene") == "hook"][:2]
@@ -424,7 +433,7 @@ def lint_ctas(ctas_doc: dict, plan: dict, script: dict, policy: dict, rate_wpm: 
     order = [s.get("id") for s in scenes]
     words, running = {}, 0
     for scene in scenes:
-        running += spoken_words(scene.get("narration", ""))
+        running += spoken_words(scene_text(scene))
         words[scene.get("id")] = running
     duration_s = running / rate_wpm * 60
     hooks = {h.get("id"): h for h in plan.get("hooks") or []}
@@ -510,15 +519,110 @@ def lint_ctas(ctas_doc: dict, plan: dict, script: dict, policy: dict, rate_wpm: 
     return found
 
 
+GENRE_CRAFTS = ("horror", "suspense", "sci-fi", "fantasy")
+NONFICTION_CRAFTS = ("explainer", "analysis")
+ALL_CRAFTS = GENRE_CRAFTS + NONFICTION_CRAFTS
+FICTION_LENSES = ("hitchcock", "poe", "king", "jackson", "lovecraft", "chiang", "leguin", "serling", "sanderson", "tolkien", "martin", "scovell", "highsmith", "vandine")
+NONFICTION_LENSES = ("mcphee", "feynman", "talese", "capote")
+ALL_LENSES = FICTION_LENSES + NONFICTION_LENSES
+FORBIDDEN_AI_CONNECTORS = (
+    "sin embargo", "no obstante", "por lo tanto", "por consiguiente",
+    "asimismo", "cabe señalar", "por otro lado", "en conclusión",
+    "en resumen", "en primer lugar",
+)
+_CONNECTOR_RE = re.compile(
+    r"\b(" + "|".join(re.escape(c) for c in FORBIDDEN_AI_CONNECTORS) + r")\b",
+    re.IGNORECASE,
+)
+
+
+def _connector_violations(lines: list) -> list[str]:
+    found: list[str] = []
+    for number, line in enumerate(lines, 1):
+        text = str(line.get("text", ""))
+        for match in _CONNECTOR_RE.finditer(text):
+            found.append(f"connector: line {number} uses written/AI connector {match.group(0)!r} (replace with oral link)")
+    return found
+
+
+HORROR_CLICHES = (
+    "sudor frío", "sangre helada", "se le heló", "tinieblas",
+    "oscuridad absoluta", "silencio sepulcral", "silencio absoluto",
+    "escalofrío", "heló la sangre", "corazón se detuvo", "noche eterna",
+    "puro terror", "terror puro", "invierno en el pecho",
+    "abrazo de la muerte", "sombra acecha",
+)
+
+
+def lint_crafts(data: dict, crafts: list[str], regime: str | None = None) -> list[str]:
+    """Validate opt-in genre/mode crafts against the channel regime, cap, and cheap text checks."""
+    found: list[str] = []
+    if not crafts:
+        return found
+    if len(crafts) > 3:
+        found.append(f"crafts: {len(crafts)} crafts declared (max 3; order is primary -> modifiers)")
+    dramatisation = None
+    if regime:
+        regime_path = Path(__file__).resolve().parents[1] / "catalogs" / "research" / f"{regime}.yaml"
+        if regime_path.is_file():
+            doc = yaml.safe_load(regime_path.read_text(encoding="utf-8"))
+            if isinstance(doc, dict):
+                dramatisation = doc.get("dramatisation")
+    for name in crafts:
+        if name not in ALL_CRAFTS:
+            found.append(f"crafts: unknown craft {name!r} (expected one of {', '.join(ALL_CRAFTS)})")
+            continue
+        if name in GENRE_CRAFTS and dramatisation is not None and dramatisation != "may":
+            found.append(f"crafts: {name!r} is not allowed on regime {regime!r} (dramatisation: {dramatisation})")
+    if "horror" in crafts:
+        lines = data.get("lines") if isinstance(data.get("lines"), list) else []
+        full_text = " ".join(str(ln.get("text", "")) for ln in lines if isinstance(ln, dict)).lower()
+        words = max(1, len(re.findall(r"\b[\wáéíóúüñÁÉÍÓÚÜÑ]+\b", full_text)))
+        cliche_hits = {c: full_text.count(c) for c in HORROR_CLICHES if c in full_text}
+        total = sum(cliche_hits.values())
+        per_1k = total / words * 1000.0
+        if per_1k > 2.0:
+            detail = ", ".join(f"{k!r}×{v}" for k, v in sorted(cliche_hits.items()))
+            found.append(f"crafts: horror cliché density {per_1k:.2f}/1k exceeds 2.00/1k ({detail})")
+    return found
+
+
+def lint_lenses(lenses: list[str], regime: str | None = None) -> list[str]:
+    """Validate opt-in author lenses against the channel regime and cap."""
+    found: list[str] = []
+    if not lenses:
+        return found
+    if len(lenses) > 3:
+        found.append(f"crafts: {len(lenses)} lenses declared (max 3; order is primary -> modifiers)")
+    dramatisation = None
+    if regime:
+        regime_path = Path(__file__).resolve().parents[1] / "catalogs" / "research" / f"{regime}.yaml"
+        if regime_path.is_file():
+            doc = yaml.safe_load(regime_path.read_text(encoding="utf-8"))
+            if isinstance(doc, dict):
+                dramatisation = doc.get("dramatisation")
+    for name in lenses:
+        if name not in ALL_LENSES:
+            found.append(f"crafts: unknown lens {name!r} (expected one of {', '.join(ALL_LENSES)})")
+            continue
+        if name in FICTION_LENSES and dramatisation is not None and dramatisation != "may":
+            found.append(f"crafts: lens {name!r} is not allowed on regime {regime!r} (dramatisation: {dramatisation})")
+    return found
+
+
 def main(argv: list[str]) -> int:
     args, ceiling, long_line, plan_path, i = [], 22, 12, None, 0
-    ctas_path = script_path = channel = None
+    ctas_path = script_path = channel = crafts_arg = lenses_arg = None
     while i < len(argv):
-        if argv[i] in ("--ctas", "--script", "--channel") and i + 1 < len(argv):
+        if argv[i] in ("--ctas", "--script", "--channel", "--crafts", "--lenses") and i + 1 < len(argv):
             if argv[i] == "--ctas":
                 ctas_path = argv[i + 1]
             elif argv[i] == "--script":
                 script_path = argv[i + 1]
+            elif argv[i] == "--crafts":
+                crafts_arg = argv[i + 1]
+            elif argv[i] == "--lenses":
+                lenses_arg = argv[i + 1]
             else:
                 channel = argv[i + 1]
             i += 2
@@ -540,10 +644,13 @@ def main(argv: list[str]) -> int:
         if not isinstance(data, dict):
             raise ValueError("the root is not a mapping")
         found = lint(data, ceiling, long_line)
+        regime_name = None
         if channel is not None:
             profile = yaml.safe_load((Path(__file__).resolve().parents[1] / "channels" / channel / "profile.yaml").read_text(encoding="utf-8"))
             if not isinstance(profile, dict):
                 raise ValueError(f"channel {channel!r} has no readable profile")
+            research = profile.get("research") if isinstance(profile.get("research"), dict) else {}
+            regime_name = research.get("profile") if isinstance(research.get("profile"), str) else None
             seo = profile.get("seo") if isinstance(profile.get("seo"), dict) else {}
             narrator = profile.get("narrator") if isinstance(profile.get("narrator"), dict) else {}
             if seo.get("chapter_floor_min") is not None:
@@ -567,6 +674,20 @@ def main(argv: list[str]) -> int:
                                              narrator.get("articulation_wpm"),
                                              narrator.get("reading_rate_wpm"),
                                              scene_max_wpm=scene_max)
+        active_crafts: list[str] = []
+        if crafts_arg is not None:
+            active_crafts = [c.strip() for c in crafts_arg.split(",") if c.strip()]
+        elif isinstance(data.get("crafts"), list):
+            active_crafts = [str(c).strip() for c in data["crafts"] if str(c).strip()]
+        if active_crafts:
+            found += lint_crafts(data, active_crafts, regime_name)
+        active_lenses: list[str] = []
+        if lenses_arg is not None:
+            active_lenses = [l.strip() for l in lenses_arg.split(",") if l.strip()]
+        elif isinstance(data.get("lenses"), list):
+            active_lenses = [str(l).strip() for l in data["lenses"] if str(l).strip()]
+        if active_lenses:
+            found += lint_lenses(active_lenses, regime_name)
         if plan_path is not None:
             found += lint_plan(json.loads(Path(plan_path).read_text(encoding="utf-8")))
         if ctas_path is not None:
@@ -594,8 +715,8 @@ def main(argv: list[str]) -> int:
         return 2
     for item in found:
         print(item)
-    by = {kind: sum(1 for f in found if f" {kind} " in f or f.startswith(kind)) for kind in ("ceiling", "breath", "hook", "plan", "ctas", "repetition", "floor", "pace")}
-    print(f"{len(found)} violation(s): ceiling {by['ceiling']}, breath {by['breath']}, hook {by['hook']}, plan {by['plan']}, ctas {by['ctas']}, repetition {by['repetition']}, floor {by['floor']}, pace {by['pace']}")
+    by = {kind: sum(1 for f in found if f" {kind} " in f or f.startswith(kind)) for kind in ("ceiling", "breath", "hook", "plan", "ctas", "repetition", "connector", "floor", "pace", "crafts")}
+    print(f"{len(found)} violation(s): ceiling {by['ceiling']}, breath {by['breath']}, hook {by['hook']}, plan {by['plan']}, ctas {by['ctas']}, repetition {by['repetition']}, connector {by['connector']}, floor {by['floor']}, pace {by['pace']}, crafts {by['crafts']}")
     return 1 if found else 0
 
 

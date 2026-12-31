@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>La Peste Negra remake v3 — Galería de SVGs y láminas</title>
+<style>
+  :root {
+    --bg: #12100d;
+    --card: #1d1a15;
+    --paper: #f0e6d2;
+    --ink-soft: #b8aa92;
+    --ember: #b87843;
+    --slate: #6f94a0;
+    --border: rgba(240, 230, 210, 0.14);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--paper);
+    font-family: Georgia, "Times New Roman", serif;
+    padding: 32px 36px 64px;
+    line-height: 1.45;
+  }
+  header {
+    max-width: 1480px;
+    margin: 0 auto 28px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  h1 { font-size: 30px; font-weight: 600; letter-spacing: 0.02em; }
+  .sub { color: var(--ink-soft); font-size: 15px; margin-top: 6px; font-family: monospace; }
+  .grid {
+    max-width: 1480px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(560px, 1fr));
+    gap: 24px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 14px 14px 16px;
+    cursor: zoom-in;
+    transition: border-color 0.15s ease;
+  }
+  .card:hover { border-color: var(--ember); }
+  .card img {
+    width: 100%;
+    display: block;
+    background: #0b0a09;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .card.vertical img {
+    max-height: 640px;
+    width: auto;
+    margin: 0 auto;
+  }
+  .meta {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .title { font-size: 17px; color: var(--paper); }
+  .tag {
+    font-family: monospace;
+    font-size: 12px;
+    color: var(--slate);
+    white-space: nowrap;
+  }
+  .note { color: var(--ink-soft); font-size: 13px; margin-top: 4px; }
+  #lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(8, 7, 6, 0.94);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 100;
+    cursor: zoom-out;
+  }
+  #lightbox.open { display: flex; }
+  #lightbox img { max-width: 96vw; max-height: 94vh; box-shadow: 0 12px 48px rgba(0,0,0,0.8); }
+  #lightbox-cap {
+    position: fixed;
+    bottom: 14px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-family: monospace;
+    font-size: 13px;
+    color: var(--paper);
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>La Peste Negra — remake v3 · SVGs y láminas HTML</h1>
+  <div class="sub">Pasado Oscuro · «crónica de expediente» · Natural Earth 1:110m · Cormorant Garamond + Special Elite · clic en cualquier lámina para ampliar</div>
+</header>
+<div class="grid">
+  <div class="card" onclick="openLB(this)">
+    <img src="frame-00-at-189.5s.png" alt="Recorte 01 — Dos salidas hacia Europa" />
+    <div class="meta"><span class="title">1. Recorte de ruta 01 — Dos salidas hacia Europa</span><span class="tag">L022 · 189.5s</span></div>
+    <div class="note">Tira rasgada integrada sobre la escena (Plan Híbrido): Mesina → Génova / Marsella.</div>
+  </div>
+  <div class="card" onclick="openLB(this)">
+    <img src="frame-01-at-206.5s.png" alt="Lámina 01 — El mar, una autopista" />
+    <div class="meta"><span class="title">2. Lámina 01 — El mar, una autopista</span><span class="tag">L024 · 206.5s</span></div>
+    <div class="note">Mapa completo Mediterráneo + Mar Negro (Génova, Venecia, Mesina, Constantinopla, Caffa).</div>
+  </div>
+  <div class="card" onclick="openLB(this)">
+    <img src="frame-02-at-368.5s.png" alt="Lámina 02 — La derrota del regreso" />
+    <div class="meta"><span class="title">3. Lámina 02 — La derrota del regreso</span><span class="tag">L045 · 368.5s</span></div>
+    <div class="note">Doce galeras: Caffa → Constantinopla → Egeo → Mesina (1346–1347).</div>
+  </div>
+  <div class="card" onclick="openLB(this)">
+    <img src="frame-03-at-611s.png" alt="Lámina 03 — Las puertas de Europa" />
+    <div class="meta"><span class="title">4. Lámina 03 — Las puertas de Europa</span><span class="tag">L074 · 611s</span></div>
+    <div class="note">Mesina → Córcega → Génova rechazada → desvío rojo a Marsella → Aviñón.</div>
+  </div>
+  <div class="card" onclick="openLB(this)">
+    <img src="frame-04-at-696s.png" alt="Pergamino — Notas del médico papal" />
+    <div class="meta"><span class="title">5. Pergamino HTML — Notas del médico papal</span><span class="tag">L085 · 696s</span></div>
+    <div class="note">Facsímil de expediente (Guy de Chauliac, Aviñón 1348).</div>
+  </div>
+  <div class="card" onclick="openLB(this)">
+    <img src="frame-05-at-1024.5s.png" alt="Recorte 02 — La mitad del camino" />
+    <div class="meta"><span class="title">6. Recorte de ruta 02 — La mitad del camino</span><span class="tag">L123 · 1024.5s</span></div>
+    <div class="note">Aviñón → París → Londres y Rin (1348). Fondo negro temporal mientras corre R4.</div>
+  </div>
+  <div class="card" onclick="openLB(this)">
+    <img src="frame-06-at-1440.5s.png" alt="Lámina 04 — Tierras heladas" />
+    <div class="meta"><span class="title">7. Lámina 04 — Tierras heladas</span><span class="tag">L170 · 1440.5s</span></div>
+    <div class="note">Noruega (1349) → Báltico → Moscú (1351).</div>
+  </div>
+  <div class="card" onclick="openLB(this)">
+    <img src="frame-07-at-1520s.png" alt="Lámina 05 — Cronología I Cuatro años" />
+    <div class="meta"><span class="title">8. Lámina 05 — Cronología I «Cuatro años»</span><span class="tag">L179 · 1520s</span></div>
+    <div class="note">Eje 1346–1352 con corchete de primera oleada.</div>
+  </div>
+  <div class="card" onclick="openLB(this)">
+    <img src="frame-08-at-1556s.png" alt="Pergamino — Nombres tachados con tinta" />
+    <div class="meta"><span class="title">9. Pergamino HTML — Nombres tachados con tinta</span><span class="tag">L183 · 1556s</span></div>
+    <div class="note">Esquema ilustrativo de registro parroquial con tachado animado (sin nombres reales inventados).</div>
+  </div>
+  <div class="card" onclick="openLB(this)">
+    <img src="frame-09-at-1820s.png" alt="Lámina 06 — Cronología II Las olas" />
+    <div class="meta"><span class="title">10. Lámina 06 — Cronología II «Las olas»</span><span class="tag">L212–213 · 1820s</span></div>
+    <div class="note">1347 → 1351 → 1361 → más de tres siglos.</div>
+  </div>
+  <div class="card vertical" onclick="openLB(this)">
+    <img src="../shorts/qa-svg-short-1/frame-00-at-26.5s.png" alt="Short 1 — Hacia el Mediterráneo" />
+    <div class="meta"><span class="title">11. Short 1 (9:16) — Hacia el Mediterráneo</span><span class="tag">S1 · 26.5s</span></div>
+    <div class="note">Recorte de mapa vertical integrado sobre la galera de Mesina.</div>
+  </div>
+</div>
+<div id="lightbox" onclick="closeLB()">
+  <img id="lightbox-img" src="" alt="" />
+  <div id="lightbox-cap"></div>
+</div>
+<script>
+  function openLB(el) {
+    const img = el.querySelector('img');
+    const title = el.querySelector('.title').textContent;
+    document.getElementById('lightbox-img').src = img.src;
+    document.getElementById('lightbox-cap').textContent = title + ' — clic o Esc para cerrar';
+    document.getElementById('lightbox').classList.add('open');
+  }
+  function closeLB() {
+    document.getElementById('lightbox').classList.remove('open');
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLB(); });
+</script>
+</body>
+</html>

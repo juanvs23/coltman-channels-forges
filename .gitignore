@@ -34,3 +34,10 @@ tools/youtube-multi/config/tokens/
 # self-contained SFX tagger weights & cache (rule: repo self-contained)
 tools/sfx-tagger/models/
 tools/sfx-tagger/cache/
+
+# self-contained local engines (not committed)
+engines/
+
+# local secrets (never commit; template lives in .env.example)
+.env
+.env.local

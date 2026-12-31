@@ -18,5 +18,9 @@ lucia_grave: lucia-grave
 storyteller_grave: storyteller-grave   # 2026-12-08: the operator's ear, Chatterbox cloning a generated 34 s reference
 narrador_qw_a: narrador-qw-a           # 2026-12-17: the operator's ear, IndexTTS-2.5 cloning a Qwen-designed
                                        # reference (voz-qwen take A; evidence tests/e2e/voz-qwen/)
-guardian-del-umbral: guardian-del-umbral  # 2026-12-20: El Umbral narrator-marco; Qwen-designed, IndexTTS-cloned (pending operator listen)
+guardian-del-umbral: guardian-del-umbral-v2  # 2026-12-27: El Umbral v2 dark baritone (take-2-radio-dark; F0 106.2/87.4 Hz, metal -19.6 dB, cent 1409 Hz; old guardian-del-umbral kept in voice-forge)
 bibliotecario-negro: bibliotecario-negro-v3  # 2026-12-22: Desde el Inmaterium (Inquisidor); storyteller-grave -2st, v3 approved (grave ok, less metallic)
+dato-narradora: res-f-joven-gruesa-152       # 2026-12-25: Dato vs Dato permanent host DATO (female); Qwen-designed v3/take-5 (prior v2/take-4 kept in voice-forge as dato-narradora)
+dato-mito: dato-mito-v3                       # 2026-12-25: Dato vs Dato permanent host MITO (male); Qwen-designed v3/take-4 (operator switched from res-m-protagonista-98; prior v1/take-3 dato-mito & v3/take-1 res-m-protagonista-98 kept in voice-forge)
+en-contexto-narrador: res-m-calida-125        # 2026-12-26: En Contexto single male host (ameno, ágil, sarcástico); approved by operator ear from reserve v2/take-0 (124.5 Hz, 10.80 st)
+tecnologia-sin-humo-narrador: tecnologia-sin-humo-narrador  # 2026-12-27: Tecnologia Sin Humo male host (take-0; metal -16.8 dB, cent 2156 Hz; ByteByteGo + dry sarcasm)

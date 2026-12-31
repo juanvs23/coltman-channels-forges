@@ -1,0 +1,77 @@
+{
+  "title": "Short 1 — ¿Por qué faltaban buques anfibios frente a Cuba? (OSINT)",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "res-m-calida-125",
+      "text": "Antes de que cayeran las bombas en La Habana, el mar ya daba una pista clave: no era una invasión.",
+      "file": "line-0000.wav",
+      "duration_s": 7.62,
+      "pause_after_ms": 480,
+      "trimmed_ms": 1436
+    },
+    {
+      "index": 1,
+      "voice": "res-m-calida-125",
+      "text": "Desde mediados de diciembre, analistas de fuentes abiertas vieron aviones cisterna KC-135 y KC-46 concentrándose en Florida, junto con avisos aéreos de operaciones especiales.",
+      "file": "line-0001.wav",
+      "duration_s": 13.167,
+      "pause_after_ms": 480,
+      "trimmed_ms": 405
+    },
+    {
+      "index": 2,
+      "voice": "res-m-calida-125",
+      "text": "En el mar, el movimiento visible fue el buque base expedicionario USS Hershel Woody Williams frente a la costa norte de Cuba, cerca de Guantánamo.",
+      "file": "line-0002.wav",
+      "duration_s": 9.62,
+      "pause_after_ms": 500,
+      "trimmed_ms": 678
+    },
+    {
+      "index": 3,
+      "voice": "res-m-calida-125",
+      "text": "Y ojo con este detalle geográfico: a apenas noventa millas de Florida, un portaaviones no hace falta porque los cazas operan desde tierra.",
+      "file": "line-0003.wav",
+      "duration_s": 11.28,
+      "pause_after_ms": 500,
+      "trimmed_ms": 620
+    },
+    {
+      "index": 4,
+      "voice": "res-m-calida-125",
+      "text": "Lo que SÍ delataba la escala real era lo que faltaba: cero buques anfibios de desembarco y cero concentración masiva de tropas.",
+      "file": "line-0004.wav",
+      "duration_s": 8.843,
+      "pause_after_ms": 540,
+      "trimmed_ms": 294
+    },
+    {
+      "index": 5,
+      "voice": "res-m-calida-125",
+      "text": "Eso apunta al mínimo material militar para un golpe aéreo quirúrgico desde fuera del espacio aéreo cubano, no a una invasión.",
+      "file": "line-0005.wav",
+      "duration_s": 9.244,
+      "pause_after_ms": 500,
+      "trimmed_ms": 56
+    },
+    {
+      "index": 6,
+      "voice": "res-m-calida-125",
+      "text": "Sin embargo, centros como Defense Priorities advierten que no hay prueba pública de una amenaza inminente.",
+      "file": "line-0006.wav",
+      "duration_s": 7.79,
+      "pause_after_ms": 520,
+      "trimmed_ms": 628
+    },
+    {
+      "index": 7,
+      "voice": "res-m-calida-125",
+      "text": "Tienes el informe especial completo en el enlace de aquí abajo, en En Contexto.",
+      "file": "line-0007.wav",
+      "duration_s": 5.785,
+      "pause_after_ms": 700,
+      "trimmed_ms": 519
+    }
+  ]
+}

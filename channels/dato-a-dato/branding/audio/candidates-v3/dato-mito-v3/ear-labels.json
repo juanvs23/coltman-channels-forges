@@ -1,0 +1,55 @@
+{
+  "folder": "dato-mito-v3",
+  "status": "completed",
+  "finished_at": "2026-12-25T18:22:07+00:00",
+  "labels": [
+    {
+      "file": "take-1.wav",
+      "perceived_gender": "male",
+      "decision": "official",
+      "slug": "",
+      "note": ""
+    },
+    {
+      "file": "take-2.wav",
+      "perceived_gender": "unlabeled",
+      "decision": "undecided",
+      "slug": "",
+      "note": ""
+    },
+    {
+      "file": "take-3.wav",
+      "perceived_gender": "unlabeled",
+      "decision": "undecided",
+      "slug": "",
+      "note": ""
+    },
+    {
+      "file": "take-4.wav",
+      "perceived_gender": "unlabeled",
+      "decision": "undecided",
+      "slug": "",
+      "note": ""
+    },
+    {
+      "file": "take-5.wav",
+      "perceived_gender": "female",
+      "decision": "official",
+      "slug": "",
+      "note": ""
+    }
+  ],
+  "summary": {
+    "total": 5,
+    "by_decision": {
+      "official": 2,
+      "undecided": 3
+    },
+    "by_gender": {
+      "female": 1,
+      "male": 1,
+      "unlabeled": 3
+    }
+  },
+  "updated_at": "2026-12-25T18:22:07+00:00"
+}

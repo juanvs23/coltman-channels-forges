@@ -1,0 +1,39 @@
+title: "Short 3 — Por qué demócratas Y republicanos objetan el ataque a Cuba"
+channel: en-contexto
+episode: eeuu-ataca-cuba
+short_id: s3-capitolio
+target_duration_s: 86
+language: es
+lines:
+  - voice: en-contexto-narrador
+    text: "Estados Unidos bombardeó La Habana sin autorización del Congreso — y esta vez la crítica llegó de los dos partidos."
+    emotion: {surprised: 0.45}
+    pause_after_ms: 480
+  - voice: en-contexto-narrador
+    text: "El ataque del veintiocho de diciembre se ejecutó sin declaración de guerra y sin votación previa del Legislativo."
+    emotion: {calm: 0.32}
+    pause_after_ms: 460
+  - voice: en-contexto-narrador
+    text: "Entre los demócratas, Tim Kaine, Ruben Gallego, Pramila Jayapal y Maxine Dexter calificaron la operación como ilegal y peligrosa."
+    emotion: {calm: 0.32}
+    pause_after_ms: 480
+  - voice: en-contexto-narrador
+    text: "Pero en el lado republicano también saltaron alarmas: Mike Lee exigió saber por qué no se pidió autorización, mientras Rand Paul y Jerry Moran cuestionaron la urgencia real del ataque."
+    emotion: {surprised: 0.40}
+    pause_after_ms: 500
+  - voice: en-contexto-narrador
+    text: "La ley clave aquí es la Resolución de Poderes de Guerra de mil novecientos setenta y tres."
+    emotion: {calm: 0.30}
+    pause_after_ms: 460
+  - voice: en-contexto-narrador
+    text: "Obliga a notificar al Congreso en cuarenta y ocho horas y activa un reloj de sesenta a noventa días: o se autoriza la fuerza, o hay que retirarse."
+    emotion: {calm: 0.35}
+    pause_after_ms: 500
+  - voice: en-contexto-narrador
+    text: "Con la nueva mayoría demócrata por asumir, ya se preparan audiencias para interrogar a Pete Hegseth."
+    emotion: {calm: 0.30}
+    pause_after_ms: 520
+  - voice: en-contexto-narrador
+    text: "Mira el informe especial completo en el enlace de aquí abajo, en En Contexto."
+    emotion: {happy: 0.38}
+    pause_after_ms: 700

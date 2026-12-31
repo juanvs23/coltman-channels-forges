@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>¿El marco de la puerta es el lugar más seguro?</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/components.css">
+<style>
+  html, body { margin:0; padding:0; width:1080px; height:1920px; overflow:hidden; background:#0E1217; color:var(--dd-ink); font-family:var(--dd-font-body); }
+  #root { position:relative; width:1080px; height:1920px; overflow:hidden; background:#0E1217; }
+  #cam { position:absolute; inset:0; transform-origin:540px 960px; }
+  .bg-base { position:absolute; inset:-180px; background:#10141A; }
+  .bg-mood { position:absolute; inset:-180px; opacity:0; }
+  #bgMyth { background:radial-gradient(circle at 28% 26%, rgba(253,139,3,0.34), transparent 52%), radial-gradient(circle at 80% 78%, rgba(214,88,18,0.20), transparent 50%), #151210; }
+  #bgScience { background:radial-gradient(circle at 72% 24%, rgba(3,247,253,0.28), transparent 52%), radial-gradient(circle at 20% 76%, rgba(24,168,122,0.18), transparent 50%), #0D1419; }
+  #bgDanger { background:radial-gradient(circle at 50% 34%, rgba(245,92,48,0.32), transparent 50%), radial-gradient(circle at 22% 80%, rgba(245,166,35,0.22), transparent 48%), #181010; }
+  .grid { position:absolute; inset:-180px; background-image:linear-gradient(rgba(255,255,255,0.032) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.032) 1px, transparent 1px); background-size:68px 68px; }
+  .vignette { position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse at 50% 48%, transparent 54%, rgba(0,0,0,0.58) 100%); z-index:20; }
+  .flash { position:absolute; inset:0; pointer-events:none; z-index:40; opacity:0; background:radial-gradient(circle at 50% 42%, rgba(255,255,255,0.55), rgba(253,139,3,0.16) 45%, transparent 75%); }
+  .top-bar { position:absolute; top:82px; left:68px; right:68px; display:flex; justify-content:space-between; align-items:center; z-index:30; }
+  .pill { font-family:var(--dd-font-mono); font-size:28px; font-weight:700; letter-spacing:0.08em; padding:10px 22px; border-radius:999px; background:rgba(14,18,24,0.92); border:2px solid var(--dd-dato); color:var(--dd-dato); }
+  .pill.myth { border-color:var(--dd-mito); color:var(--dd-mito); }
+  .pill.danger { border-color:#F5A623; color:#F5A623; }
+  .logo { width:76px; height:76px; }
+  .prog { position:absolute; top:184px; left:68px; right:68px; height:10px; border-radius:999px; background:rgba(255,255,255,0.14); overflow:hidden; z-index:30; }
+  .prog i { display:block; height:100%; width:0%; background:linear-gradient(90deg, var(--dd-mito), var(--dd-dato)); }
+  .title-box { position:absolute; top:214px; left:68px; right:68px; z-index:28; }
+  .title-box h1 { margin:0; font-family:var(--dd-font-title); font-size:54px; line-height:1.06; font-weight:800; color:#FFFFFF; text-shadow:0 8px 28px rgba(0,0,0,0.68); }
+  .fx-stage { position:absolute; top:382px; left:64px; right:64px; height:960px; display:flex; align-items:center; justify-content:center; z-index:16; }
+  .fx-stage.compact { height:500px; }
+  .fx-layer { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:28px; opacity:0; pointer-events:none; }
+  .kicker { font-family:var(--dd-font-mono); font-size:28px; font-weight:800; letter-spacing:0.12em; color:#D7E2E8; background:rgba(16,20,26,0.92); border:2px solid rgba(255,255,255,0.22); padding:10px 24px; border-radius:999px; text-transform:uppercase; }
+  .kicker.warn { border-color:#F5A623; color:#F5A623; }
+  .kicker.sci { border-color:#03F7FD; color:#03F7FD; }
+  .kicker.danger { border-color:#FF681D; color:#FF681D; }
+  .org-plate { background:#F6F8F9; border-radius:24px; padding:26px 40px; display:flex; align-items:center; justify-content:center; box-shadow:0 24px 56px rgba(0,0,0,0.58); }
+  .org-plate.lg img { height:106px; width:auto; display:block; }
+  .org-plate.neutral { background:rgba(24,29,36,0.96); border:3px solid #F5A623; color:#FFD079; font-family:var(--dd-font-title); font-weight:800; font-size:40px; text-align:center; }
+  .stamp-big { font-family:var(--dd-font-mono); font-size:46px; font-weight:800; padding:16px 38px; border-radius:18px; border:6px solid #FF681D; color:#FF681D; background:rgba(14,17,22,0.96); letter-spacing:0.06em; box-shadow:0 22px 54px rgba(0,0,0,0.62); text-align:center; }
+  .stamp-big.ok { border-color:#18A87A; color:#18A87A; font-size:38px; padding:14px 32px; }
+  .stamp-big.warn { border-color:#F5A623; color:#F5A623; font-size:44px; }
+  .panel-note { font-family:var(--dd-font-title); font-size:38px; font-weight:700; text-align:center; color:#F3F6F8; max-width:820px; line-height:1.22; }
+  .wave-card { width:100%; max-width:920px; background:#0E151C; border:5px solid #FD8B03; border-radius:28px; overflow:hidden; box-shadow:0 26px 64px rgba(0,0,0,0.62); }
+  .wave-card.cyan { border-color:#03F7FD; }
+  .wave-hdr { display:flex; justify-content:space-between; align-items:center; padding:22px 34px; background:rgba(253,139,3,0.14); border-bottom:3px solid rgba(253,139,3,0.45); font-family:var(--dd-font-mono); font-size:32px; font-weight:800; color:#FD8B03; letter-spacing:0.08em; }
+  .wave-hdr.cyan { background:rgba(3,247,253,0.12); border-bottom-color:rgba(3,247,253,0.45); color:#03F7FD; }
+  .wave-hdr span { color:#F3F6F8; font-size:26px; }
+  .stats-stack { display:flex; flex-direction:column; gap:28px; width:100%; max-width:900px; }
+  .stat-card { background:rgba(16,22,28,0.95); border:3px solid var(--dd-border-strong); border-radius:28px; padding:34px 40px; box-shadow:0 22px 54px rgba(0,0,0,0.55); }
+  .stat-top { display:flex; align-items:baseline; justify-content:space-between; gap:20px; margin-bottom:18px; }
+  .stat-num { font-family:var(--dd-font-title); font-size:90px; font-weight:900; line-height:0.95; color:#03F7FD; }
+  .stat-num.warn { color:#FD8B03; }
+  .stat-desc { font-family:var(--dd-font-title); font-size:36px; font-weight:700; color:#F2F6F7; text-align:right; max-width:500px; line-height:1.18; }
+  .bar-track { height:34px; border-radius:99px; background:rgba(255,255,255,0.10); overflow:hidden; }
+  .bar-fill { height:100%; border-radius:99px; }
+  .steps-v { display:grid; grid-template-columns:1fr 1fr 1fr; gap:20px; width:100%; }
+  .step-v { background:rgba(16,22,28,0.95); border:4px solid #18A87A; border-radius:24px; padding:30px 14px; text-align:center; box-shadow:0 18px 40px rgba(0,0,0,0.5); }
+  .step-v b { display:block; font-family:var(--dd-font-mono); font-size:54px; color:#18A87A; margin-bottom:6px; }
+  .step-v span { font-family:var(--dd-font-title); font-size:34px; font-weight:800; color:#FFFFFF; }
+  .cast-cam { position:absolute; left:0; right:0; top:760px; height:740px; z-index:15; pointer-events:none; }
+  .host-wrap { position:absolute; width:560px; height:608px; top:36px; filter:drop-shadow(0 28px 50px rgba(0,0,0,0.62)); transform-origin:280px 304px; }
+  .cap-zone { position:absolute; left:54px; right:54px; bottom:146px; z-index:32; display:flex; flex-direction:column; align-items:center; gap:12px; }
+  .role-chip { font-family:var(--dd-font-mono); font-size:28px; font-weight:800; letter-spacing:0.1em; padding:7px 22px; border-radius:999px; background:rgba(14,18,24,0.94); border:2.5px solid var(--dd-dato); color:var(--dd-dato); }
+  .role-chip.mito { border-color:var(--dd-mito); color:var(--dd-mito); }
+  .role-chip.sad { border-color:#F5A623; color:#F5A623; }
+  .karaoke-box { background:rgba(12,16,22,0.92); border:3.5px solid rgba(255,255,255,0.16); border-radius:26px; padding:26px 34px; min-height:154px; width:100%; box-sizing:border-box; display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:10px 16px; box-shadow:0 24px 56px rgba(0,0,0,0.68); }
+  .karaoke-box.mito { border-color:rgba(253,139,3,0.65); }
+  .karaoke-box.dato { border-color:rgba(3,247,253,0.60); }
+  .karaoke-box.sad { border-color:rgba(245,166,35,0.75); }
+  .kw { font-family:var(--dd-font-title); font-size:54px; font-weight:800; line-height:1.12; color:rgba(255,255,255,0.34); display:inline-block; padding:4px 10px; border-radius:12px; }
+  .kw.past { color:#FFFFFF; }
+  .kw.act { color:#0B0E12; background:#03F7FD; transform:scale(1.08); box-shadow:0 8px 24px rgba(3,247,253,0.38); }
+  .karaoke-box.mito .kw.act { background:#FD8B03; box-shadow:0 8px 24px rgba(253,139,3,0.42); }
+  .karaoke-box.sad .kw.act { background:#F5A623; box-shadow:0 8px 24px rgba(245,166,35,0.42); }
+  .cta-bar { position:absolute; left:68px; right:68px; bottom:50px; z-index:34; text-align:center; font-family:var(--dd-font-mono); font-size:29px; font-weight:800; color:#0b0d10; background:var(--dd-dato); padding:18px 26px; border-radius:18px; opacity:0; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="short-3-marco-puerta" data-no-timeline data-width="1080" data-height="1920" data-fps="30" data-duration="77.69">
+  <audio id="short-audio" src="assets/short-master.wav" data-start="0" data-duration="77.69" data-track-index="0"></audio>
+  <div id="cam">
+    <div class="bg-base"></div>
+    <div class="bg-mood" id="bgMyth"></div>
+    <div class="bg-mood" id="bgScience"></div>
+    <div class="bg-mood" id="bgDanger"></div>
+    <div class="grid" id="grid"></div>
+    <div class="fx-stage" id="fxStage">
+      <div class="fx-layer" id="fxOldAdobe">
+        <div class="kicker warn">Origen histórico del mito</div>
+        <svg width="860" height="380" viewBox="0 0 860 380">
+          <rect x="0" y="0" width="860" height="380" rx="26" fill="rgba(26,18,16,0.94)" stroke="#F5A623" stroke-width="5"/>
+          <line x1="60" y1="326" x2="800" y2="326" stroke="#7A8994" stroke-width="10" stroke-linecap="round"/>
+          <rect x="190" y="110" width="480" height="214" fill="#9D6B48" stroke="#0B0E12" stroke-width="8"/>
+          <rect x="365" y="150" width="130" height="174" fill="#2A1D16" stroke="#F5A623" stroke-width="12"/>
+          <text x="430" y="76" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-weight="800" font-size="30" fill="#FFC06E">ADOBE ANTIGUO · MARCO SÓLIDO</text>
+        </svg>
+      </div>
+
+      <div class="fx-layer" id="fxModern">
+        <div class="kicker sci">Construcción moderna</div>
+        <svg width="860" height="340" viewBox="0 0 860 340">
+          <rect x="0" y="0" width="860" height="340" rx="26" fill="rgba(14,20,26,0.94)" stroke="#03F7FD" stroke-width="5"/>
+          <line x1="60" y1="286" x2="800" y2="286" stroke="#7A8994" stroke-width="10"/>
+          <rect x="160" y="80" width="540" height="204" fill="#2B3742" stroke="#03F7FD" stroke-width="8"/>
+          <rect x="365" y="120" width="130" height="164" fill="#182028" stroke="#03F7FD" stroke-width="8"/>
+          <text x="430" y="54" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-weight="800" font-size="28" fill="#7BF9FF">MISMA RESISTENCIA QUE EL RESTO DEL MURO</text>
+        </svg>
+      </div>
+
+      <div class="fx-layer" id="fxSideHit">
+        <div class="kicker danger">Exposición lateral</div>
+        <svg width="860" height="360" viewBox="0 0 860 360">
+          <rect x="0" y="0" width="860" height="360" rx="26" fill="rgba(22,16,14,0.94)" stroke="#FF681D" stroke-width="5"/>
+          <rect x="365" y="84" width="130" height="226" fill="#1B2229" stroke="#C8D2D8" stroke-width="8"/>
+          <circle cx="430" cy="176" r="24" fill="#E8F4F6"/>
+          <rect x="406" y="206" width="48" height="72" rx="14" fill="#E8F4F6"/>
+          <g id="hitArrows">
+            <path d="M120,160 L345,160 M345,160 L315,142 M345,160 L315,178" stroke="#FF681D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M740,210 L515,210 M515,210 L545,192 M515,210 L545,228" stroke="#FF681D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <text x="430" y="54" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-weight="800" font-size="28" fill="#FFC06E">OBJETOS ENTRAN DE COSTADO</text>
+        </svg>
+      </div>
+
+      <div class="fx-layer" id="fxDoorSlam">
+        <div class="kicker danger">Riesgo de puerta batiente</div>
+        <svg width="860" height="380" viewBox="0 0 860 380">
+          <rect x="0" y="0" width="860" height="380" rx="26" fill="rgba(22,16,14,0.94)" stroke="#FF681D" stroke-width="5"/>
+          <rect x="355" y="70" width="150" height="256" fill="#181F26" stroke="#C8D2D8" stroke-width="9"/>
+          <g id="doorLeaf" transform="translate(362,76)">
+            <rect x="0" y="0" width="128" height="244" fill="#8C5633" stroke="#0B0E12" stroke-width="7"/>
+            <circle cx="104" cy="128" r="10" fill="#F5C76B"/>
+          </g>
+        </svg>
+        <div class="stamp-big" id="slamStamp">✕ GOLPEA FUERTE</div>
+      </div>
+
+      <div class="fx-layer" id="fxDoorOrgs">
+        <div class="kicker sci">Recomendación oficial</div>
+        <div class="org-plate lg"><img src="assets/orgs/usgs.svg" alt="USGS"></div>
+        <div class="org-plate neutral" id="lgEca">Earthquake Country Alliance</div>
+        <div class="stamp-big" id="rejectStamp">✕ DESACONSEJADO</div>
+      </div>
+
+      <div class="fx-layer" id="fxAdobeCrack">
+        <div class="stamp-big warn">! CON MATIZ · ADOBE</div>
+        <svg width="860" height="360" viewBox="0 0 860 360">
+          <rect x="0" y="0" width="860" height="360" rx="26" fill="rgba(26,18,16,0.94)" stroke="#F5A623" stroke-width="5"/>
+          <polygon points="190,140 430,48 670,140" fill="#8C4832" stroke="#0B0E12" stroke-width="8"/>
+          <rect x="220" y="140" width="420" height="176" fill="#B57B52" stroke="#0B0E12" stroke-width="8"/>
+          <path id="ac1" d="M310,142 L338,196 L300,248 L342,314" fill="none" stroke="#180E0C" stroke-width="10" stroke-linecap="round" stroke-dasharray="260" stroke-dashoffset="260"/>
+          <path id="ac2" d="M560,142 L532,202 L572,256 L530,314" fill="none" stroke="#180E0C" stroke-width="10" stroke-linecap="round" stroke-dasharray="260" stroke-dashoffset="260"/>
+        </svg>
+        <div class="panel-note">Requiere refuerzo estructural antes del sismo</div>
+      </div>
+
+      <div class="fx-layer" id="fxTable">
+        <div class="kicker sci">Escudo superior</div>
+        <svg width="860" height="340" viewBox="0 0 860 340">
+          <rect x="0" y="0" width="860" height="340" rx="26" fill="rgba(12,24,22,0.94)" stroke="#18A87A" stroke-width="5"/>
+          <line x1="60" y1="292" x2="800" y2="292" stroke="#7A8994" stroke-width="10"/>
+          <rect x="220" y="130" width="420" height="28" rx="6" fill="#5A6C78" stroke="#0B0E12" stroke-width="7"/>
+          <rect x="250" y="158" width="24" height="132" fill="#46545E" stroke="#0B0E12" stroke-width="6"/>
+          <rect x="586" y="158" width="24" height="132" fill="#46545E" stroke="#0B0E12" stroke-width="6"/>
+          <circle cx="430" cy="212" r="24" fill="#E8F4F6"/>
+          <rect x="394" y="236" width="72" height="52" rx="14" fill="#18A87A"/>
+          <path d="M310,44 L310,118 M430,34 L430,118 M550,44 L550,118" stroke="#F5A623" stroke-width="8" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="fx-layer" id="fxSteps">
+        <div class="steps-v">
+          <div class="step-v" id="st1"><b>01</b><span>Agáchate</span></div>
+          <div class="step-v" id="st2"><b>02</b><span>Cúbrete</span></div>
+          <div class="step-v" id="st3"><b>03</b><span>Sujétate</span></div>
+        </div>
+        <div class="stamp-big ok" id="okStamp">✓ VERIFICADO</div>
+      </div>
+</div>
+    <div class="cast-cam" id="castCam">
+      <div class="host-wrap" id="hMitoWrap"><div id="hMito"></div></div>
+      <div class="host-wrap" id="hDatoWrap"><div id="hDato"></div></div>
+    </div>
+  </div>
+  <div class="vignette"></div>
+  <div class="flash" id="flash"></div>
+  <div class="top-bar"><span class="pill" id="badge">DATO VS DATO</span><img class="logo" src="assets/logo-dd.png" alt="DD"></div>
+  <div class="prog"><i id="progFill"></i></div>
+  <div class="title-box" id="titleBox"><h1>¿El marco de la puerta es el lugar más seguro?</h1></div>
+  <div class="cap-zone"><div class="role-chip" id="roleTag">DATO</div><div class="karaoke-box" id="kBox"></div></div>
+  <div class="cta-bar" id="ctaBar">▶ MÁS MITOS VERIFICADOS EN EL CANAL</div>
+</div>
+<script src="assets/character-rig.js"></script>
+<script src="assets/cinema-motion.js"></script>
+<script>
+const DATA = {"title": "¿El marco de la puerta es el lugar más seguro?", "duration": 77.69, "rows": [{"n": 1, "voice": "dialogue", "speaker": "MITO", "emotion": "calm", "text": "Cuando tiembla, párate bajo el marco de la puerta. Siempre fue lo más fuerte.", "start": 0.0, "end": 5.026, "words": [{"w": "Cuando", "s": 0.03, "e": 0.346}, {"w": "tiembla,", "s": 0.346, "e": 0.76}, {"w": "párate", "s": 1.16, "e": 1.539}, {"w": "bajo", "s": 1.539, "e": 1.791}, {"w": "el", "s": 1.791, "e": 1.918}, {"w": "marco", "s": 1.918, "e": 2.203}, {"w": "de", "s": 2.203, "e": 2.329}, {"w": "la", "s": 2.329, "e": 2.456}, {"w": "puerta.", "s": 2.456, "e": 2.9}, {"w": "Siempre", "s": 3.46, "e": 3.92}, {"w": "fue", "s": 3.92, "e": 4.165}, {"w": "lo", "s": 4.165, "e": 4.306}, {"w": "más", "s": 4.306, "e": 4.484}, {"w": "fuerte.", "s": 4.484, "e": 4.98}]}, {"n": 2, "voice": "narration", "speaker": "DATO", "emotion": "happy", "text": "A mucha gente le enseñaron esto de niño, y tiene una razón histórica.", "start": 5.366, "end": 9.369, "words": [{"w": "A", "s": 5.411, "e": 5.507}, {"w": "mucha", "s": 5.507, "e": 5.8}, {"w": "gente", "s": 5.8, "e": 6.092}, {"w": "le", "s": 6.092, "e": 6.222}, {"w": "enseñaron", "s": 6.222, "e": 6.773}, {"w": "esto", "s": 6.773, "e": 7.032}, {"w": "de", "s": 7.032, "e": 7.161}, {"w": "niño,", "s": 7.161, "e": 7.506}, {"w": "y", "s": 7.806, "e": 7.899}, {"w": "tiene", "s": 7.899, "e": 8.242}, {"w": "una", "s": 8.242, "e": 8.46}, {"w": "razón", "s": 8.46, "e": 8.743}, {"w": "histórica.", "s": 8.743, "e": 9.341}]}, {"n": 3, "voice": "narration", "speaker": "DATO", "emotion": "happy", "text": "En casas antiguas de adobe o ladrillo sin refuerzo, el marco solía quedar de pie.", "start": 9.669, "end": 14.429, "words": [{"w": "En", "s": 9.669, "e": 9.789}, {"w": "casas", "s": 9.789, "e": 10.06}, {"w": "antiguas", "s": 10.06, "e": 10.539}, {"w": "de", "s": 10.539, "e": 10.659}, {"w": "adobe", "s": 10.659, "e": 10.988}, {"w": "o", "s": 10.988, "e": 11.077}, {"w": "ladrillo", "s": 11.077, "e": 11.498}, {"w": "sin", "s": 11.498, "e": 11.649}, {"w": "refuerzo,", "s": 11.649, "e": 12.209}, {"w": "el", "s": 12.709, "e": 12.844}, {"w": "marco", "s": 12.844, "e": 13.149}, {"w": "solía", "s": 13.149, "e": 13.519}, {"w": "quedar", "s": 13.519, "e": 13.924}, {"w": "de", "s": 13.924, "e": 14.059}, {"w": "pie.", "s": 14.059, "e": 14.364}]}, {"n": 4, "voice": "dialogue", "speaker": "MITO", "emotion": "surprised", "text": "Entonces, ¿por qué ahora dicen que no sirve?", "start": 14.769, "end": 18.405, "words": [{"w": "Entonces,", "s": 14.799, "e": 15.609}, {"w": "¿por", "s": 16.249, "e": 16.448}, {"w": "qué", "s": 16.448, "e": 16.723}, {"w": "ahora", "s": 16.723, "e": 17.156}, {"w": "dicen", "s": 17.156, "e": 17.512}, {"w": "que", "s": 17.512, "e": 17.787}, {"w": "no", "s": 17.787, "e": 17.945}, {"w": "sirve?", "s": 17.945, "e": 18.384}]}, {"n": 5, "voice": "narration", "speaker": "DATO", "emotion": "happy", "text": "Porque en edificios modernos de madera, acero u hormigón, el marco no es más fuerte.", "start": 18.745, "end": 23.551, "words": [{"w": "Porque", "s": 18.76, "e": 19.08}, {"w": "en", "s": 19.08, "e": 19.186}, {"w": "edificios", "s": 19.186, "e": 19.692}, {"w": "modernos", "s": 19.692, "e": 20.067}, {"w": "de", "s": 20.067, "e": 20.174}, {"w": "madera,", "s": 20.174, "e": 20.565}, {"w": "acero", "s": 20.905, "e": 21.262}, {"w": "u", "s": 21.262, "e": 21.359}, {"w": "hormigón,", "s": 21.359, "e": 21.905}, {"w": "el", "s": 22.245, "e": 22.371}, {"w": "marco", "s": 22.371, "e": 22.657}, {"w": "no", "s": 22.657, "e": 22.784}, {"w": "es", "s": 22.784, "e": 22.91}, {"w": "más", "s": 22.91, "e": 23.07}, {"w": "fuerte.", "s": 23.07, "e": 23.515}]}, {"n": 6, "voice": "narration", "speaker": "DATO", "emotion": "calm", "text": "Tiene la misma resistencia que el resto de la habitación.", "start": 23.851, "end": 26.742, "words": [{"w": "Tiene", "s": 23.881, "e": 24.206}, {"w": "la", "s": 24.206, "e": 24.325}, {"w": "misma", "s": 24.325, "e": 24.593}, {"w": "resistencia", "s": 24.593, "e": 25.216}, {"w": "que", "s": 25.216, "e": 25.423}, {"w": "el", "s": 25.423, "e": 25.541}, {"w": "resto", "s": 25.541, "e": 25.809}, {"w": "de", "s": 25.809, "e": 25.928}, {"w": "la", "s": 25.928, "e": 26.047}, {"w": "habitación.", "s": 26.047, "e": 26.701}]}, {"n": 7, "voice": "narration", "speaker": "DATO", "emotion": "afraid", "text": "Además, no te protege de objetos que caen de costado durante la sacudida.", "start": 27.042, "end": 32.082, "words": [{"w": "Además,", "s": 27.072, "e": 27.642}, {"w": "no", "s": 28.102, "e": 28.251}, {"w": "te", "s": 28.251, "e": 28.4}, {"w": "protege", "s": 28.4, "e": 28.886}, {"w": "de", "s": 28.886, "e": 29.035}, {"w": "objetos", "s": 29.035, "e": 29.521}, {"w": "que", "s": 29.521, "e": 29.78}, {"w": "caen", "s": 29.78, "e": 30.079}, {"w": "de", "s": 30.079, "e": 30.228}, {"w": "costado", "s": 30.228, "e": 30.714}, {"w": "durante", "s": 30.714, "e": 31.199}, {"w": "la", "s": 31.199, "e": 31.348}, {"w": "sacudida.", "s": 31.348, "e": 32.022}]}, {"n": 8, "voice": "narration", "speaker": "DATO", "emotion": "afraid", "text": "Además, te deja frente a una puerta que golpea fuerte al batir.", "start": 32.382, "end": 36.982, "words": [{"w": "Además,", "s": 32.412, "e": 32.982}, {"w": "te", "s": 33.642, "e": 33.789}, {"w": "deja", "s": 33.789, "e": 34.082}, {"w": "frente", "s": 34.082, "e": 34.451}, {"w": "a", "s": 34.451, "e": 34.559}, {"w": "una", "s": 34.559, "e": 34.814}, {"w": "puerta", "s": 34.814, "e": 35.254}, {"w": "que", "s": 35.254, "e": 35.509}, {"w": "golpea", "s": 35.509, "e": 35.949}, {"w": "fuerte", "s": 35.949, "e": 36.388}, {"w": "al", "s": 36.388, "e": 36.535}, {"w": "batir.", "s": 36.535, "e": 36.942}]}, {"n": 9, "voice": "narration", "speaker": "DATO", "emotion": "calm", "text": "Por eso, el Servicio Geológico de Estados Unidos y Earthquake Country Alliance lo desaconsejan.", "start": 37.282, "end": 43.651, "words": [{"w": "Por", "s": 37.297, "e": 37.464}, {"w": "eso,", "s": 37.464, "e": 37.782}, {"w": "el", "s": 38.342, "e": 38.486}, {"w": "Servicio", "s": 38.486, "e": 39.063}, {"w": "Geológico", "s": 39.063, "e": 39.746}, {"w": "de", "s": 39.746, "e": 39.89}, {"w": "Estados", "s": 39.89, "e": 40.36}, {"w": "Unidos", "s": 40.36, "e": 40.793}, {"w": "y", "s": 40.793, "e": 40.9}, {"w": "Earthquake", "s": 40.9, "e": 41.62}, {"w": "Country", "s": 41.62, "e": 42.021}, {"w": "Alliance", "s": 42.021, "e": 42.598}, {"w": "lo", "s": 42.598, "e": 42.742}, {"w": "desaconsejan.", "s": 42.742, "e": 43.612}]}, {"n": 10, "voice": "dialogue", "speaker": "MITO", "emotion": "surprised", "text": "Vale, en una casa moderna queda claro. ¿Y si vivo en adobe?", "start": 43.991, "end": 49.312, "words": [{"w": "Vale,", "s": 44.021, "e": 44.511}, {"w": "en", "s": 44.951, "e": 45.108}, {"w": "una", "s": 45.108, "e": 45.381}, {"w": "casa", "s": 45.381, "e": 45.694}, {"w": "moderna", "s": 45.694, "e": 46.205}, {"w": "queda", "s": 46.205, "e": 46.635}, {"w": "claro.", "s": 46.635, "e": 47.071}, {"w": "¿Y", "s": 47.951, "e": 48.072}, {"w": "si", "s": 48.072, "e": 48.235}, {"w": "vivo", "s": 48.235, "e": 48.561}, {"w": "en", "s": 48.561, "e": 48.724}, {"w": "adobe?", "s": 48.724, "e": 49.256}]}, {"n": 11, "voice": "narration", "speaker": "DATO", "emotion": "sad", "text": "Allí el riesgo real es el colapso total, que exige refuerzo antes del sismo.", "start": 49.772, "end": 55.876, "words": [{"w": "Allí", "s": 49.817, "e": 50.197}, {"w": "el", "s": 50.197, "e": 50.387}, {"w": "riesgo", "s": 50.387, "e": 50.957}, {"w": "real", "s": 50.957, "e": 51.337}, {"w": "es", "s": 51.337, "e": 51.527}, {"w": "el", "s": 51.527, "e": 51.717}, {"w": "colapso", "s": 51.717, "e": 52.337}, {"w": "total,", "s": 52.337, "e": 52.892}, {"w": "que", "s": 53.732, "e": 53.98}, {"w": "exige", "s": 53.98, "e": 54.369}, {"w": "refuerzo", "s": 54.369, "e": 54.938}, {"w": "antes", "s": 54.938, "e": 55.259}, {"w": "del", "s": 55.259, "e": 55.438}, {"w": "sismo.", "s": 55.438, "e": 55.832}]}, {"n": 12, "voice": "narration", "speaker": "DATO", "emotion": "calm", "text": "Cuando ya tiembla, ni el marco ni correr afuera te protegen mejor.", "start": 56.176, "end": 60.164, "words": [{"w": "Cuando", "s": 56.191, "e": 56.533}, {"w": "ya", "s": 56.533, "e": 56.647}, {"w": "tiembla,", "s": 56.647, "e": 57.096}, {"w": "ni", "s": 57.516, "e": 57.655}, {"w": "el", "s": 57.655, "e": 57.795}, {"w": "marco", "s": 57.795, "e": 58.11}, {"w": "ni", "s": 58.11, "e": 58.25}, {"w": "correr", "s": 58.25, "e": 58.601}, {"w": "afuera", "s": 58.601, "e": 59.087}, {"w": "te", "s": 59.087, "e": 59.227}, {"w": "protegen", "s": 59.227, "e": 59.718}, {"w": "mejor.", "s": 59.718, "e": 60.106}]}, {"n": 13, "voice": "narration", "speaker": "DATO", "emotion": "happy", "text": "Si estás cerca de una mesa firme, ese escudo superior frena lo que cae dentro.", "start": 60.464, "end": 65.564, "words": [{"w": "Si", "s": 60.509, "e": 60.638}, {"w": "estás", "s": 60.638, "e": 60.928}, {"w": "cerca", "s": 60.928, "e": 61.219}, {"w": "de", "s": 61.219, "e": 61.347}, {"w": "una", "s": 61.347, "e": 61.571}, {"w": "mesa", "s": 61.571, "e": 61.828}, {"w": "firme,", "s": 61.828, "e": 62.204}, {"w": "ese", "s": 63.264, "e": 63.475}, {"w": "escudo", "s": 63.475, "e": 63.838}, {"w": "superior", "s": 63.838, "e": 64.322}, {"w": "frena", "s": 64.322, "e": 64.595}, {"w": "lo", "s": 64.595, "e": 64.716}, {"w": "que", "s": 64.716, "e": 64.926}, {"w": "cae", "s": 64.926, "e": 65.137}, {"w": "dentro.", "s": 65.137, "e": 65.504}]}, {"n": 14, "voice": "narration", "speaker": "DATO", "emotion": "happy", "text": "La opción más sólida sigue siendo agacharte, cubrirte bajo una mesa firme y sujetarte.", "start": 65.864, "end": 70.796, "words": [{"w": "La", "s": 65.864, "e": 65.984}, {"w": "opción", "s": 65.984, "e": 66.342}, {"w": "más", "s": 66.342, "e": 66.492}, {"w": "sólida", "s": 66.492, "e": 66.851}, {"w": "sigue", "s": 66.851, "e": 67.178}, {"w": "siendo", "s": 67.178, "e": 67.536}, {"w": "agacharte,", "s": 67.536, "e": 68.124}, {"w": "cubrirte", "s": 68.644, "e": 69.08}, {"w": "bajo", "s": 69.08, "e": 69.328}, {"w": "una", "s": 69.328, "e": 69.543}, {"w": "mesa", "s": 69.543, "e": 69.791}, {"w": "firme", "s": 69.791, "e": 70.071}, {"w": "y", "s": 70.071, "e": 70.163}, {"w": "sujetarte.", "s": 70.163, "e": 70.754}]}, {"n": 15, "voice": "narration", "speaker": "DATO", "emotion": "happy", "text": "Si te gustan los mitos desmontados con evidencia real, pásate por el canal.", "start": 71.096, "end": 76.486, "words": [{"w": "Si", "s": 71.141, "e": 71.319}, {"w": "te", "s": 71.319, "e": 71.498}, {"w": "gustan", "s": 71.498, "e": 71.949}, {"w": "los", "s": 71.949, "e": 72.174}, {"w": "mitos", "s": 72.174, "e": 72.578}, {"w": "desmontados", "s": 72.578, "e": 73.433}, {"w": "con", "s": 73.433, "e": 73.658}, {"w": "evidencia", "s": 73.658, "e": 74.506}, {"w": "real,", "s": 74.506, "e": 74.983}, {"w": "pásate", "s": 74.983, "e": 75.52}, {"w": "por", "s": 75.52, "e": 75.745}, {"w": "el", "s": 75.745, "e": 75.924}, {"w": "canal.", "s": 75.924, "e": 76.421}]}], "foley": {"slam": {"at_s": 34.182}, "reject": {"at_s": 42.801}, "adobe": {"at_s": 49.772}, "steps": {"s1": 67.536, "s2": 68.644, "s3": 70.163, "ok": 70.763}}, "fps": 30, "mouth": [0, 0, 2, 3, 3, 2, 3, 3, 1, 0, 1, 3, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 0, 0, 3, 3, 2, 2, 2, 2, 1, 0, 1, 2, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 0, 1, 3, 2, 2, 2, 2, 2, 2, 0, 0, 1, 2, 2, 2, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 2, 3, 2, 2, 2, 1, 0, 1, 1, 2, 1, 0, 0, 0, 1, 2, 3, 2, 1, 2, 2, 1, 2, 2, 2, 1, 1, 0, 0, 0, 2, 3, 3, 2, 2, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 3, 3, 3, 3, 3, 0, 1, 2, 3, 3, 1, 1, 1, 3, 3, 3, 3, 3, 1, 2, 3, 3, 2, 3, 3, 3, 2, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 1, 0, 0, 0, 2, 2, 2, 3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 2, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 3, 3, 3, 1, 1, 1, 1, 3, 3, 3, 3, 3, 1, 1, 1, 1, 0, 0, 1, 2, 1, 1, 1, 1, 0, 0, 1, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 0, 1, 3, 3, 3, 1, 1, 3, 1, 1, 1, 3, 3, 3, 0, 0, 3, 3, 3, 1, 2, 3, 3, 2, 1, 0, 3, 3, 3, 2, 1, 3, 3, 3, 3, 2, 3, 3, 3, 3, 3, 3, 3, 3, 1, 2, 2, 3, 3, 1, 1, 3, 3, 1, 1, 2, 3, 3, 2, 2, 2, 0, 0, 1, 3, 3, 2, 1, 1, 1, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 0, 0, 2, 2, 2, 1, 1, 1, 2, 3, 3, 2, 2, 3, 3, 3, 3, 2, 0, 0, 2, 3, 2, 2, 3, 3, 2, 2, 2, 1, 2, 2, 0, 0, 0, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 3, 1, 0, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 3, 3, 0, 0, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 1, 1, 1, 2, 2, 2, 2, 1, 0, 1, 3, 3, 3, 3, 3, 3, 2, 1, 1, 1, 1, 1, 2, 3, 3, 3, 2, 3, 2, 1, 3, 3, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 1, 0, 1, 3, 3, 3, 3, 3, 3, 1, 2, 2, 1, 0, 1, 3, 3, 0, 0, 3, 3, 2, 1, 1, 3, 3, 3, 2, 3, 3, 2, 2, 3, 3, 3, 2, 1, 0, 2, 2, 2, 2, 2, 1, 3, 3, 3, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 1, 0, 0, 3, 3, 3, 2, 3, 3, 3, 3, 2, 3, 3, 2, 2, 3, 3, 3, 2, 2, 3, 3, 3, 3, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 1, 2, 2, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 1, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 1, 0, 2, 3, 3, 2, 2, 3, 2, 1, 1, 2, 2, 1, 0, 0, 2, 3, 3, 3, 3, 1, 1, 1, 2, 2, 0, 0, 2, 2, 2, 2, 1, 2, 2, 3, 3, 2, 1, 0, 0, 0, 3, 2, 1, 2, 2, 2, 2, 2, 2, 1, 2, 1, 0, 1, 2, 1, 1, 1, 1, 1, 2, 2, 2, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 1, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 3, 3, 0, 0, 3, 3, 1, 0, 2, 3, 3, 2, 0, 0, 2, 3, 3, 2, 0, 0, 1, 3, 2, 1, 3, 3, 3, 1, 0, 0, 1, 0, 0, 3, 3, 3, 0, 0, 0, 2, 2, 1, 1, 1, 0, 1, 3, 2, 0, 0, 1, 2, 2, 2, 3, 3, 3, 3, 2, 2, 3, 1, 0, 1, 2, 3, 1, 1, 1, 0, 0, 1, 3, 3, 3, 2, 2, 3, 3, 1, 1, 3, 3, 2, 3, 2, 2, 2, 1, 0, 2, 2, 2, 2, 2, 1, 1, 1, 2, 1, 0, 0, 1, 2, 0, 0, 2, 2, 2, 1, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 1, 2, 3, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 0, 2, 3, 2, 1, 0, 0, 2, 2, 1, 0, 0, 1, 3, 3, 3, 3, 3, 2, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 2, 0, 0, 0, 2, 2, 3, 2, 2, 1, 0, 0, 2, 2, 1, 0, 1, 2, 2, 0, 1, 2, 2, 2, 1, 0, 0, 2, 3, 3, 2, 2, 2, 1, 0, 0, 0, 1, 3, 3, 3, 2, 2, 1, 0, 0, 0, 1, 2, 2, 2, 1, 1, 2, 2, 1, 0, 0, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 2, 3, 2, 1, 1, 1, 1, 1, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 2, 1, 0, 1, 3, 3, 1, 1, 1, 3, 3, 1, 1, 1, 2, 3, 2, 0, 0, 1, 2, 3, 3, 3, 3, 3, 3, 2, 0, 0, 1, 2, 0, 0, 1, 3, 2, 0, 3, 3, 2, 1, 1, 0, 0, 3, 3, 2, 1, 3, 2, 1, 1, 1, 1, 2, 2, 2, 3, 3, 2, 1, 2, 2, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 3, 3, 1, 0, 0, 0, 0, 2, 3, 3, 1, 0, 1, 1, 1, 3, 3, 3, 3, 2, 1, 1, 1, 3, 3, 3, 2, 2, 3, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2, 1, 1, 2, 2, 1, 1, 1, 1, 0, 0, 1, 2, 2, 1, 1, 1, 1, 2, 2, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 3, 3, 2, 3, 3, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 0, 0, 1, 3, 3, 2, 1, 1, 1, 2, 3, 3, 3, 3, 3, 3, 2, 1, 3, 3, 3, 2, 2, 3, 3, 3, 3, 2, 0, 0, 1, 2, 3, 2, 1, 3, 2, 1, 0, 0, 0, 2, 3, 3, 2, 3, 3, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 2, 1, 1, 1, 1, 3, 3, 2, 1, 2, 3, 3, 3, 2, 1, 2, 3, 3, 3, 3, 3, 2, 2, 2, 2, 1, 2, 3, 3, 3, 2, 1, 3, 3, 3, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 1, 2, 1, 2, 2, 2, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 2, 2, 2, 2, 3, 3, 3, 3, 1, 1, 0, 3, 3, 2, 1, 2, 3, 3, 3, 3, 3, 3, 3, 2, 2, 1, 2, 2, 1, 0, 1, 2, 1, 0, 0, 1, 2, 2, 2, 3, 3, 2, 1, 0, 1, 1, 1, 3, 1, 0, 2, 2, 0, 0, 0, 2, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 1, 1, 1, 1, 1, 1, 3, 2, 0, 1, 1, 3, 2, 1, 1, 2, 2, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 0, 0, 2, 1, 1, 0, 0, 2, 2, 1, 1, 0, 1, 1, 2, 2, 1, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 2, 2, 2, 2, 1, 2, 2, 3, 2, 0, 0, 2, 2, 3, 3, 3, 2, 1, 1, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 0, 1, 2, 3, 3, 3, 3, 2, 0, 1, 2, 3, 2, 1, 2, 2, 2, 2, 2, 2, 1, 0, 0, 0, 2, 3, 3, 2, 2, 2, 1, 0, 1, 2, 0, 0, 1, 2, 2, 0, 0, 2, 2, 1, 0, 0, 0, 1, 2, 2, 2, 2, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 0, 0, 0, 2, 3, 2, 1, 1, 0, 0, 3, 3, 2, 2, 0, 1, 3, 3, 3, 3, 3, 3, 3, 2, 3, 3, 3, 2, 1, 1, 2, 2, 0, 0, 0, 2, 3, 3, 3, 2, 3, 3, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 1, 1, 1, 3, 2, 1, 0, 0, 0, 1, 3, 3, 3, 3, 3, 1, 1, 1, 2, 0, 0, 3, 3, 2, 3, 3, 3, 2, 1, 0, 0, 1, 2, 3, 3, 3, 3, 3, 3, 3, 2, 3, 2, 0, 1, 2, 1, 0, 1, 3, 2, 2, 2, 2, 1, 3, 3, 2, 2, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 1, 1, 1, 1, 2, 3, 3, 3, 3, 3, 3, 2, 1, 1, 1, 0, 3, 3, 2, 2, 3, 3, 3, 3, 3, 3, 2, 1, 0, 0, 0, 0, 0, 1, 1, 1, 3, 2, 2, 3, 2, 1, 1, 3, 3, 3, 2, 3, 3, 2, 2, 3, 2, 0, 1, 1, 3, 3, 2, 2, 0, 0, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 2, 2, 3, 3, 2, 2, 0, 3, 3, 2, 3, 3, 1, 0, 1, 3, 3, 3, 3, 3, 3, 2, 3, 3, 1, 1, 2, 3, 1, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 1, 2, 0, 1, 3, 2, 0, 0, 2, 3, 2, 2, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 0, 0, 3, 3, 2, 2, 2, 2, 1, 0, 0, 3, 3, 3, 3, 3, 2, 1, 2, 3, 3, 3, 0, 0, 3, 2, 1, 2, 3, 2, 2, 3, 2, 3, 3, 1, 0, 0, 3, 3, 3, 3, 3, 3, 1, 0, 0, 3, 3, 3, 3, 3, 3, 3, 2, 3, 3, 3, 3, 2, 1, 1, 3, 3, 2, 1, 3, 3, 3, 3, 3, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 3, 1, 1, 1, 3, 3, 1, 0, 3, 3, 0, 0, 3, 3, 3, 3, 2, 2, 0, 1, 3, 3, 3, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]};
+const CM = window.DDCinema;
+const FOLEY = DATA.foley || {};
+const el = (id) => document.getElementById(id);
+const rigM = window.DDCharacterRig.mount(el('hMito'), { role:'mito', blinkSeed:1.3 });
+const rigD = window.DDCharacterRig.mount(el('hDato'), { role:'dato', blinkSeed:0.0 });
+const PLAN = {
+  1:  { layout:'soloM',    fx:null,         mood:'myth',    cam:{x:0,y:8,scale:1.03,rot:-0.4} },
+  2:  { layout:'soloD',    fx:null,         mood:'science', cam:{x:0,y:6,scale:1.02,rot:0.2} },
+  3:  { layout:'evidence', fx:'oldAdobe',   mood:'myth',    cam:{x:0,y:0,scale:1.01,rot:0} },
+  4:  { layout:'soloM',    fx:null,         mood:'myth',    cam:{x:0,y:6,scale:1.03,rot:-0.3} },
+  5:  { layout:'evidence', fx:'modern',     mood:'science', cam:{x:0,y:0,scale:1.01,rot:0} },
+  6:  { layout:'soloD',    fx:'modern',     mood:'science', cam:{x:0,y:4,scale:1.01,rot:0.2} },
+  7:  { layout:'evidence', fx:'sideHit',    mood:'danger',  cam:{x:0,y:0,scale:1.01,rot:0} },
+  8:  { layout:'evidence', fx:'doorSlam',   mood:'danger',  cam:{x:0,y:0,scale:1.0,rot:0} },
+  9:  { layout:'evidence', fx:'doorOrgs',   mood:'science', cam:{x:0,y:0,scale:1.01,rot:0} },
+  10: { layout:'soloM',    fx:null,         mood:'myth',    cam:{x:0,y:6,scale:1.03,rot:-0.3} },
+  11: { layout:'evidence', fx:'adobeCrack', mood:'danger',  cam:{x:0,y:0,scale:1.01,rot:0} },
+  12: { layout:'soloD',    fx:null,         mood:'danger',  cam:{x:0,y:6,scale:1.03,rot:0.2} },
+  13: { layout:'evidence', fx:'table',      mood:'science', cam:{x:0,y:0,scale:1.01,rot:0} },
+  14: { layout:'duo',      fx:'steps',      mood:'science', cam:{x:0,y:0,scale:1.0,rot:0} },
+  15: { layout:'duo',      fx:'steps',      mood:'science', cam:{x:0,y:4,scale:1.02,rot:0} },
+};
+
+  const fxMap = { oldAdobe:el('fxOldAdobe'), modern:el('fxModern'), sideHit:el('fxSideHit'), doorSlam:el('fxDoorSlam'), doorOrgs:el('fxDoorOrgs'), adobeCrack:el('fxAdobeCrack'), table:el('fxTable'), steps:el('fxSteps') };
+  function updateFx(pl, row, t, lt) {
+    Object.entries(fxMap).forEach(([k, node]) => {
+      if (k === pl.fx) { node.style.opacity='1'; CM.applyTransform(node, CM.enterStyle(t, row.start, 0.24, {fromY:34,fromScale:0.94,back:true})); }
+      else node.style.opacity='0';
+    });
+    if (pl.fx === 'sideHit') {
+      const dx = Math.sin(t * 7) * 16;
+      el('hitArrows').setAttribute('transform', `translate(${dx.toFixed(1)},0)`);
+    } else if (pl.fx === 'doorSlam') {
+      const sw = Math.sin(t * 8.5) * 28;
+      el('doorLeaf').setAttribute('transform', `translate(362,76) rotate(${sw.toFixed(1)})`);
+      CM.applyTransform(el('slamStamp'), CM.stampPop(t, (FOLEY.slam && FOLEY.slam.at_s) || row.start + 1.5, 0.22));
+    } else if (pl.fx === 'doorOrgs') {
+      CM.applyTransform(el('lgEca'), CM.stampPop(t, row.start + 1.2, 0.24));
+      CM.applyTransform(el('rejectStamp'), CM.stampPop(t, (FOLEY.reject && FOLEY.reject.at_s) || row.start + 3.0, 0.22));
+    } else if (pl.fx === 'adobeCrack') {
+      const ap = CM.easeOutCubic(CM.clamp01(lt / 1.8));
+      el('ac1').setAttribute('stroke-dashoffset', (260 * (1 - ap)).toFixed(1));
+      el('ac2').setAttribute('stroke-dashoffset', (260 * (1 - Math.max(0, ap - 0.15) / 0.85)).toFixed(1));
+    } else if (pl.fx === 'steps') {
+      const st = FOLEY.steps || {}; const b = DATA.rows[13].start;
+      CM.applyTransform(el('st1'), CM.stampPop(t, st.s1 != null ? st.s1 : b + 1.5, 0.2));
+      CM.applyTransform(el('st2'), CM.stampPop(t, st.s2 != null ? st.s2 : b + 2.2, 0.2));
+      CM.applyTransform(el('st3'), CM.stampPop(t, st.s3 != null ? st.s3 : b + 2.9, 0.2));
+      CM.applyTransform(el('okStamp'), CM.stampPop(t, st.ok != null ? st.ok : b + 3.6, 0.22));
+    }
+  }
+const CHUNK_CACHE = DATA.rows.map(r => {
+  const ws = r.words && r.words.length ? r.words : r.text.split(/\s+/).map((w, i, arr) => { const d = (r.end - r.start) / Math.max(1, arr.length); return { w, s: r.start + i*d, e: r.start + (i+1)*d }; });
+  const chunks = []; let cur = [];
+  for (let i=0; i<ws.length; i++) {
+    cur.push(ws[i]);
+    const chars = cur.reduce((a,x)=>a+x.w.length+1,0);
+    if (cur.length>=5 || (cur.length>=3 && (/[.,!?;:]$/.test(ws[i].w) || chars>=24)) || i===ws.length-1) {
+      chunks.push({words:cur, s:cur[0].s, e:cur[cur.length-1].e}); cur=[];
+    }
+  }
+  return chunks;
+});
+let lastKey='', lastWi=-2;
+function renderKaraoke(rowIdx, row, t, isMito, emo) {
+  const chunks = CHUNK_CACHE[rowIdx] || []; if (!chunks.length) return;
+  let ci = chunks.findIndex(c => t < c.e + 0.08); if (ci<0) ci = chunks.length - 1;
+  const ch = chunks[ci];
+  let wi = ch.words.findIndex(w => t >= w.s - 0.03 && t < w.e + 0.03);
+  if (wi<0) wi = t >= ch.e ? ch.words.length : -1;
+  const key = `${rowIdx}-${ci}`;
+  el('kBox').className = 'karaoke-box ' + (emo==='sad' ? 'sad' : isMito ? 'mito' : 'dato');
+  el('roleTag').className = 'role-chip ' + (emo==='sad' ? 'sad' : isMito ? 'mito' : '');
+  el('roleTag').textContent = emo==='sad' ? 'CON MATIZ · RIESGO REAL' : isMito ? 'MITO' : 'DATO';
+  if (key!==lastKey || wi!==lastWi) {
+    lastKey=key; lastWi=wi;
+    el('kBox').innerHTML = ch.words.map((w,i)=>`<span class="${i<wi?'kw past':i===wi?'kw act':'kw'}">${w.w.replace(/</g,'&lt;')}</span>`).join('');
+  }
+  CM.applyTransform(el('kBox'), CM.enterStyle(t, Math.max(row.start, ch.s - 0.04), 0.14, {fromY:16,fromScale:0.96,back:true}));
+}
+function moodVec(m) { return m==='myth' ? [1,0,0] : m==='danger' ? [0,0,1] : [0,1,0]; }
+function mouthAt(t) { const a = DATA.mouth||[]; return a.length ? (a[Math.max(0,Math.min(a.length-1,Math.floor(t*(DATA.fps||30))))]||0) : 0; }
+function renderAt(t) {
+  const p = CM.clamp01(t / Math.max(0.1, DATA.duration));
+  el('progFill').style.width = `${(p*100).toFixed(1)}%`;
+  let idx = DATA.rows.findIndex(r => t < r.end + 0.34); if (idx<0) idx = DATA.rows.length - 1;
+  const row = DATA.rows[idx], prev = idx>0 ? DATA.rows[idx-1] : row;
+  const lt = Math.max(0, t - row.start);
+  const pl = PLAN[row.n] || PLAN[1], plPrev = PLAN[prev.n] || pl;
+  const isMito = row.voice==='dialogue', emo = row.emotion||'happy', mVal = mouthAt(t);
+  const mt = moodVec(pl.mood), mp = moodVec(plPrev.mood), mix = CM.easeOutCubic(Math.min(1, lt/0.55));
+  el('bgMyth').style.opacity = CM.lerp(mp[0],mt[0],mix).toFixed(3);
+  el('bgScience').style.opacity = CM.lerp(mp[1],mt[1],mix).toFixed(3);
+  el('bgDanger').style.opacity = CM.lerp(mp[2],mt[2],mix).toFixed(3);
+  const cb = CM.lerpCamera(plPrev.cam, pl.cam, lt/0.38);
+  const drift = Math.sin(t*0.65)*0.008;
+  const skS = CM.hitShake(t, FOLEY.slam && FOLEY.slam.at_s, 0.7, 22); const skR = CM.hitShake(t, FOLEY.reject && FOLEY.reject.at_s, 0.45, 16); const sx = skS.x + skR.x, sy = skS.y + skR.y, fl = Math.max(skS.env*0.5, skR.env*0.5);
+  el('cam').style.transform = `translate3d(${(cb.x+sx).toFixed(1)}px,${(cb.y+sy).toFixed(1)}px,0) scale(${(cb.scale+drift).toFixed(4)}) rotate(${cb.rot.toFixed(2)}deg)`;
+  el('grid').style.transform = `translate3d(${(-cb.x*0.14).toFixed(1)}px,0,0)`;
+  el('flash').style.opacity = fl.toFixed(2);
+  CM.applyTransform(el('titleBox'), CM.enterStyle(t, 0, 0.35, {fromY:-22,back:true}));
+  const lay = pl.layout;
+  el('fxStage').className = lay==='evidence' ? 'fx-stage' : 'fx-stage compact';
+  if (lay==='evidence') { el('castCam').style.opacity='0'; }
+  else if (lay==='soloM') {
+    el('castCam').style.opacity='1'; el('hMitoWrap').style.left='260px'; el('hMitoWrap').style.top=pl.fx?'170px':'-10px';
+    el('hMitoWrap').style.opacity='1'; el('hMitoWrap').style.transform=`scale(${pl.fx?0.90:1.18})`; el('hDatoWrap').style.opacity='0';
+  } else if (lay==='soloD') {
+    el('castCam').style.opacity='1'; el('hDatoWrap').style.left='260px'; el('hDatoWrap').style.top=pl.fx?'170px':'-10px';
+    el('hDatoWrap').style.opacity='1'; el('hDatoWrap').style.transform=`scale(${pl.fx?0.90:1.18})`; el('hMitoWrap').style.opacity='0';
+  } else {
+    el('castCam').style.opacity='1'; el('hMitoWrap').style.left='12px'; el('hMitoWrap').style.top='110px'; el('hMitoWrap').style.opacity='1'; el('hMitoWrap').style.transform='scale(0.92)';
+    el('hDatoWrap').style.left='508px'; el('hDatoWrap').style.top='110px'; el('hDatoWrap').style.opacity='1'; el('hDatoWrap').style.transform='scale(0.92)';
+  }
+  window.DDCharacterRig.setState(rigM, { t, emotion:isMito?emo:(lay==='duo'?'happy':'surprised'), speaking:isMito, mouth:isMito?mVal:0, gesture:lay==='duo'?'cheer':(isMito?'point':'idle') });
+  window.DDCharacterRig.setState(rigD, { t, emotion:!isMito?emo:'surprised', speaking:!isMito, mouth:!isMito?mVal:0, gesture:lay==='duo'?'cheer':(!isMito?((emo==='calm'||emo==='sad')?'idle':'point'):'think') });
+  updateFx(pl, row, t, lt);
+  renderKaraoke(idx, row, t, isMito, emo);
+  el('badge').className = 'pill ' + (pl.mood==='myth'?'myth':pl.mood==='danger'?'danger':'');
+  el('badge').textContent = p>0.88 ? 'SIGUE AL CANAL' : (pl.mood==='danger'?'ALERTA FÍSICA':pl.mood==='myth'?'MITO POPULAR':'DATO VS DATO');
+  el('ctaBar').style.opacity = p>0.88 ? '1' : '0';
+}
+window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
+renderAt(0);
+window.__hf = window.__hf || {};
+window.__hf.buildReady = window.__hf.buildReady || {};
+window.__hf.buildReady['short-3-marco-puerta'] = Promise.resolve(true);
+</script>
+</body>
+</html>

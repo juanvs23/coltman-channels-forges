@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Audición A/B — Diagnóstico voz metálica (voice-forge)</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #14191f; color: #f4f5f2; max-width: 960px; margin: 32px auto; padding: 0 20px; }
+  h1 { font-size: 22px; margin-bottom: 6px; }
+  p.sub { color: #9aa6b2; margin-top: 0; font-size: 14px; }
+  .card { background: #1e252d; border: 1px solid #303a46; border-radius: 12px; padding: 14px 18px; margin-bottom: 12px; }
+  .card.best { border-color: #167a5b; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 8px; }
+  .name { font-weight: 700; font-size: 15px; }
+  .stats { font-family: ui-monospace, monospace; font-size: 12px; color: #f2c94c; }
+  audio { width: 100%; height: 36px; }
+  .tag { font-size: 11px; padding: 2px 8px; border-radius: 6px; background: #2c3540; color: #d6e7f2; margin-left: 8px; }
+  .tag.ok { background: #167a5b; color: #fff; }
+</style>
+</head>
+<body>
+  <h1>Diagnóstico A/B — <code>voice-forge</code> / <code>line-0037</code></h1>
+  <p class="sub">«Cuarta pieza: músculo para castigar, duplicando sanciones civiles y subiendo la prescripción a diez años.»</p>
+
+  <div class="card">
+    <div class="row"><span class="name">A — Actual (<code>calm 0.26</code>, steps=25, cfg=0.7)</span><span class="stats">HNR 2.15 dB · Crest 18.8 · pres -20.6 · hi -21.8</span></div>
+    <audio controls src="evidence/line-0037_A_actual.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">C — A + EQ de-harsh (-3.5dB@2.8k, -3dB@5.2k, LP 9.8k)<span class="tag">prueba EQ</span></span><span class="stats">HNR 2.45 dB · Crest 18.9 · pres -22.7 · hi -23.6</span></div>
+    <audio controls src="evidence/line-0037_C_eq_deharsh.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">H — steps=50, cfg=0.3, <code>calm 0.26</code></span><span class="stats">HNR 3.05 dB · Crest 19.3 · pres -21.9 · hi -23.2</span></div>
+    <audio controls src="evidence/line-0037_H_s50_c03_calm.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">B — Neutral (SIN <code>emo_vector</code>), steps=25, cfg=0.7<span class="tag">+1.27 dB HNR</span></span><span class="stats">HNR 3.42 dB · Crest 18.5 · pres -21.4 · hi -22.1</span></div>
+    <audio controls src="evidence/line-0037_B_neutral_bf16.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">F — Neutral, steps=50, cfg=0.5</span><span class="stats">HNR 3.35 dB · Crest 18.2 · pres -21.6 · hi -22.6</span></div>
+    <audio controls src="evidence/line-0037_F_s50_c05_neutral.wav"></audio>
+  </div>
+  <div class="card best">
+    <div class="row"><span class="name">I — Mismo motor, otro <code>ref.wav</code> (<code>res-f-joven-gruesa-152</code>)<span class="tag ok">+3.29 dB HNR</span></span><span class="stats">HNR 5.44 dB · Crest 17.4 · sf_hf 0.267 (-24%) · pres -24.5</span></div>
+    <audio controls src="evidence/line-0037_I_refF_s25_c07_calm.wav"></audio>
+  </div>
+
+  <h2 style="font-size:17px;margin:26px 0 10px;color:#f2c94c;">Paso 1 — Prueba De-esser sobre «castigar» (5–11 kHz)</h2>
+  <p class="sub">En «castigar», la /s/ subía a -4.0 dB (hombre) / -4.5 dB (mujer) vs voz fundamental. Escucha cuál limpia el filo sin apagar la voz:</p>
+
+  <div class="card">
+    <div class="row"><span class="name">Hombre — Original (<code>A_actual</code>)</span><span class="stats">«castigar» 5–8k: -4.0 dB · 8–11k: -10.5 dB</span></div>
+    <audio controls src="evidence/line-0037_A_actual.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">Hombre — J: De-esser suave + LP 10.2 kHz<span class="tag">recomendado probar 1º</span></span><span class="stats">«castigar» 5–8k: -10.2 dB · 8–11k: -16.8 dB</span></div>
+    <audio controls src="evidence/line-0037_A_male_J_deess_soft.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">Hombre — K: De-esser fuerte + notch 3.2/7.6 kHz + LP 9.6 kHz</span><span class="stats">«castigar» 5–8k: -16.9 dB · 8–11k: -23.4 dB</span></div>
+    <audio controls src="evidence/line-0037_A_male_K_deess_strong.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">Hombre — L: De-esser + highshelf -3.5 dB @ 4.8 kHz + LP 9.8 kHz</span><span class="stats">«castigar» 5–8k: -19.2 dB · 8–11k: -26.3 dB</span></div>
+    <audio controls src="evidence/line-0037_A_male_L_shelf_deess.wav"></audio>
+  </div>
+
+  <div class="card">
+    <div class="row"><span class="name">Mujer — Original (<code>I_refF</code>)</span><span class="stats">«castigar» 5–8k: -4.5 dB · 8–11k: -4.6 dB</span></div>
+    <audio controls src="evidence/line-0037_I_refF_s25_c07_calm.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">Mujer — J: De-esser suave + LP 10.2 kHz</span><span class="stats">«castigar» 5–8k: -14.0 dB · 8–11k: -14.7 dB</span></div>
+    <audio controls src="evidence/line-0037_I_female_J_deess_soft.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">Mujer — K: De-esser fuerte + notch 3.2/7.6 kHz + LP 9.6 kHz</span><span class="stats">«castigar» 5–8k: -18.6 dB · 8–11k: -18.9 dB</span></div>
+    <audio controls src="evidence/line-0037_I_female_K_deess_strong.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">Mujer — L: De-esser + highshelf -3.5 dB @ 4.8 kHz + LP 9.8 kHz</span><span class="stats">«castigar» 5–8k: -20.2 dB · 8–11k: -21.3 dB</span></div>
+    <audio controls src="evidence/line-0037_I_female_L_shelf_deess.wav"></audio>
+  </div>
+
+  <h2 style="font-size:17px;margin:26px 0 10px;color:#f2c94c;">Paso 2 — Sampling / seed / puntuación dentro de IndexTTS-2.5</h2>
+  <p class="sub">Para probar si «castigar» falla por azar del sampling de GPT (`seed=1986`, `temp=0.8`), coma vs punto, o por el motor:</p>
+  <div class="card">
+    <div class="row"><span class="name">M — <code>seed=42</code></span><span class="stats">misma frase, otro seed</span></div>
+    <audio controls src="evidence/line-0037_M_seed42.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">N — <code>seed=777</code></span><span class="stats">misma frase, otro seed</span></div>
+    <audio controls src="evidence/line-0037_N_seed777.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">O — <code>temp=0.35, top_p=0.5, top_k=10</code></span><span class="stats">sampling conservador</span></div>
+    <audio controls src="evidence/line-0037_O_temp035.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">P — Punto tras «castigar.» (en vez de coma)</span><span class="stats">cambia entonación de cierre</span></div>
+    <audio controls src="evidence/line-0037_P_spell_castigahr.wav"></audio>
+  </div>
+  <div class="card">
+    <div class="row"><span class="name">Q — <code>temp=0.1, top_p=0.2, top_k=1</code> (greedy)</span><span class="stats">cero azar en GPT</span></div>
+    <audio controls src="evidence/line-0037_Q_no_deess_do_sample_false.wav"></audio>
+  </div>
+
+  <h2 style="font-size:17px;margin:26px 0 10px;color:#16c79a;">Paso 3 — Validación de modo Q (greedy) en 5 líneas seguidas</h2>
+  <p class="sub">Confirma que <code>temp=0.1, top_p=0.2, top_k=1</code> suena limpio y natural (sin bucles ni tono robótico) en otras líneas del Piloto #1:</p>
+  <div class="card best">
+    <div class="row"><span class="name">line-0001 — «No es un chiste, está en documentos judiciales…»</span><span class="stats">greedy</span></div>
+    <audio controls src="evidence/greedy_5lines/line-0001.wav"></audio>
+  </div>
+  <div class="card best">
+    <div class="row"><span class="name">line-0012 — «Todo eso para pasar la inspección de Comercio…»</span><span class="stats">greedy</span></div>
+    <audio controls src="evidence/greedy_5lines/line-0012.wav"></audio>
+  </div>
+  <div class="card best">
+    <div class="row"><span class="name">line-0027 — «Quince días de margen para que los legisladores…»</span><span class="stats">greedy</span></div>
+    <audio controls src="evidence/greedy_5lines/line-0027.wav"></audio>
+  </div>
+  <div class="card best">
+    <div class="row"><span class="name">line-0037 — «Cuarta pieza: músculo para castigar…»</span><span class="stats">greedy</span></div>
+    <audio controls src="evidence/greedy_5lines/line-0037.wav"></audio>
+  </div>
+  <div class="card best">
+    <div class="row"><span class="name">line-0039 — «Y falta el giro político: Donald Trump…»</span><span class="stats">greedy</span></div>
+    <audio controls src="evidence/greedy_5lines/line-0039.wav"></audio>
+  </div>
+
+  <h2 style="font-size:17px;margin:26px 0 10px;color:#60a5fa;">Paso 4 — OpenBMB/VoxCPM2 (Apache 2.0 · 48 kHz · 6.2 GiB VRAM · RTF 0.80)</h2>
+  <p class="sub">Mismo <code>ref.wav</code> (<code>res-m-calida-125</code>), fade-out 25 ms, clonación directa + control de estilo entre paréntesis en español e inglés:</p>
+  <div class="card" style="border-color:#3b82f6;">
+    <div class="row"><span class="name">VoxCPM2 — <code>line-0037</code> plain (sin estilo)</span><span class="stats">48 kHz · Apache 2.0</span></div>
+    <audio controls src="evidence/voxcpm2/line-0037_plain.wav"></audio>
+  </div>
+  <div class="card" style="border-color:#3b82f6;">
+    <div class="row"><span class="name">VoxCPM2 — <code>line-0037</code> (tono tranquilo, seco y editorial)</span><span class="stats">48 kHz · Apache 2.0</span></div>
+    <audio controls src="evidence/voxcpm2/line-0037_calm.wav"></audio>
+  </div>
+  <div class="card" style="border-color:#3b82f6;">
+    <div class="row"><span class="name">VoxCPM2 — <code>line-0037</code> (tono firme, indignado y serio)</span><span class="stats">48 kHz · Apache 2.0</span></div>
+    <audio controls src="evidence/voxcpm2/line-0037_angry.wav"></audio>
+  </div>
+  <div class="card" style="border-color:#3b82f6;">
+    <div class="row"><span class="name">VoxCPM2 — <code>line-0037</code> (tono irónico, ágil y sarcástico)</span><span class="stats">48 kHz · Apache 2.0</span></div>
+    <audio controls src="evidence/voxcpm2/line-0037_wry.wav"></audio>
+  </div>
+  <div class="card" style="border-color:#3b82f6;">
+    <div class="row"><span class="name">VoxCPM2 — <code>line-0027</code> plain («Quince días…»)</span><span class="stats">48 kHz · Apache 2.0</span></div>
+    <audio controls src="evidence/voxcpm2/line-0027_plain.wav"></audio>
+  </div>
+  <div class="card" style="border-color:#3b82f6;">
+    <div class="row"><span class="name">VoxCPM2 — Inglés (misma voz clonada, <code>calm editorial</code>)</span><span class="stats">48 kHz · EN</span></div>
+    <audio controls src="evidence/voxcpm2/en_editorial.wav"></audio>
+  </div>
+</body>
+</html>

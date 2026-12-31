@@ -1,0 +1,10 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: pop
+category: ui
+duration_s: 0.72
+recommended_volume: 0.24
+default_offset_s: 0.0
+asset: assets/sfx/pop.mp3
+license: Pixabay Content License
+use: Quick pop — element appear/spawn, chip/tag/badge in. Small precise accent, sync
+  to the pop-in.

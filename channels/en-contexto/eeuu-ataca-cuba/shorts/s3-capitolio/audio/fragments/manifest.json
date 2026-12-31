@@ -1,0 +1,77 @@
+{
+  "title": "Short 3 — Por qué demócratas Y republicanos objetan el ataque a Cuba",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "res-m-calida-125",
+      "text": "Estados Unidos bombardeó La Habana sin autorización del Congreso — y esta vez la crítica llegó de los dos partidos.",
+      "file": "line-0000.wav",
+      "duration_s": 9.62,
+      "pause_after_ms": 480,
+      "trimmed_ms": 1119
+    },
+    {
+      "index": 1,
+      "voice": "res-m-calida-125",
+      "text": "El ataque del veintiocho de diciembre se ejecutó sin declaración de guerra y sin votación previa del Legislativo.",
+      "file": "line-0001.wav",
+      "duration_s": 7.187,
+      "pause_after_ms": 460,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 2,
+      "voice": "res-m-calida-125",
+      "text": "Entre los demócratas, Tim Kaine, Ruben Gallego, Pramila Jayapal y Maxine Dexter calificaron la operación como ilegal y peligrosa.",
+      "file": "line-0002.wav",
+      "duration_s": 9.628,
+      "pause_after_ms": 480,
+      "trimmed_ms": 357
+    },
+    {
+      "index": 3,
+      "voice": "res-m-calida-125",
+      "text": "Pero en el lado republicano también saltaron alarmas: Mike Lee exigió saber por qué no se pidió autorización, mientras Rand Paul y Jerry Moran cuestionaron la urgencia real del ataque.",
+      "file": "line-0003.wav",
+      "duration_s": 13.151,
+      "pause_after_ms": 500,
+      "trimmed_ms": 1025
+    },
+    {
+      "index": 4,
+      "voice": "res-m-calida-125",
+      "text": "La ley clave aquí es la Resolución de Poderes de Guerra de mil novecientos setenta y tres.",
+      "file": "line-0004.wav",
+      "duration_s": 6.605,
+      "pause_after_ms": 460,
+      "trimmed_ms": 500
+    },
+    {
+      "index": 5,
+      "voice": "res-m-calida-125",
+      "text": "Obliga a notificar al Congreso en cuarenta y ocho horas y activa un reloj de sesenta a noventa días: o se autoriza la fuerza, o hay que retirarse.",
+      "file": "line-0005.wav",
+      "duration_s": 9.164,
+      "pause_after_ms": 500,
+      "trimmed_ms": 495
+    },
+    {
+      "index": 6,
+      "voice": "res-m-calida-125",
+      "text": "Con la nueva mayoría demócrata por asumir, ya se preparan audiencias para interrogar a Pete Hegseth.",
+      "file": "line-0006.wav",
+      "duration_s": 6.593,
+      "pause_after_ms": 520,
+      "trimmed_ms": 710
+    },
+    {
+      "index": 7,
+      "voice": "res-m-calida-125",
+      "text": "Mira el informe especial completo en el enlace de aquí abajo, en En Contexto.",
+      "file": "line-0007.wav",
+      "duration_s": 5.461,
+      "pause_after_ms": 700,
+      "trimmed_ms": 924
+    }
+  ]
+}

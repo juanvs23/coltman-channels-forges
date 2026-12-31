@@ -97,6 +97,11 @@ See `craft/scenes.md` rule 9.
   contain — and `craft/rubric.md` for the dimensions the retention agent scores.
 - **Register**: `craft/prose.md` — how the sentence sounds. Read it before every
   writing session; the exemplar is the target, the mechanisms reproduce it.
+- **Genre craft (read on genre)**: read the matching file(s) before writing and
+  run their self-check before delivering a draft — `craft/horror.md` (King,
+  Jackson, Lovecraft, Poe), `craft/suspense.md` (Hitchcock bomb-under-the-table,
+  dramatic irony, shrinking exits), `craft/sci-fi.md` (single *novum*, Chiang,
+  Le Guin, Serling).
 - **Intent**: `craft/scenes.md` § *Per-scene creative intent* — the writer
   authors `emotion`/`music`/`visual` intent within the profile bounds;
   downstream translates and validates, never decides.
@@ -125,6 +130,9 @@ an embedded tag is not a speaker.
 (`{emotion: <closed-eight axis>, intensity: 0..1}`), `music` (`{type:
 <cue-type>, mood: <short phrase>}`) and `visual` (`{shot: <one line>}`),
 authored within the channel profile's `narrator.emotion_policy` bounds.
+Author `emotion` per line from **event + perspective/context**
+(`emotion_context` when perspective inverts the expected tone — never a flat
+scene/channel rule, never naive keyword matching).
 Intent only —no music or image generation prompts, no dB/BPM/sample
 numbers. An omitted field is neutral/absent; downstream translates and
 validates, it never decides or invents.

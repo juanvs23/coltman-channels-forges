@@ -16,6 +16,7 @@
   "uses_ai": true,
   "synthetic_media_declared": true,
   "ai_disclosure_note": "Description includes AI disclosure; YouTube Studio synthetic-content toggle must be confirmed manually (API field set via mcyt synthetic_media=true).",
-  "render": "channels/pasado-oscuro/peste-negra/peste-negra.mp4",
+  "render": null,
+  "render_note": "old H.264 peste-negra.mp4 deleted by operator after upload (2026-12-27); superseded by remake-v3 delivery HEVC",
   "duration_s": 1956.8
 }

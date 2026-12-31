@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Dato vs Dato — Audición Final (Pareja Aprobada + Electrónica suave)</title>
+<style>
+  :root {
+    --board: #222326;
+    --stage: #15171A;
+    --dato: #03F7FD;
+    --mito: #FD8B03;
+    --verified: #18A87A;
+    --nuance: #F5A623;
+    --ink: #F2F6F7;
+    --soft: #9BB0B7;
+    --border: rgba(255,255,255,0.12);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 36px 24px 64px;
+    background: var(--stage); color: var(--ink);
+    font-family: Inter, system-ui, sans-serif;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  header {
+    display: flex; align-items: center; gap: 18px;
+    border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 28px;
+  }
+  header img { width: 64px; height: 64px; border-radius: 50%; }
+  h1 { margin: 0; font-size: 26px; letter-spacing: -0.02em; }
+  .sub { color: var(--soft); font-size: 14px; margin-top: 4px; }
+  h2 {
+    margin: 30px 0 12px; font-size: 13px; text-transform: uppercase;
+    letter-spacing: 0.08em; color: var(--soft);
+  }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--board); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px;
+  }
+  .card.dato { border-left: 4px solid var(--dato); }
+  .card.mito { border-left: 4px solid var(--mito); }
+  .card.mix { border-left: 4px solid var(--verified); }
+  .card.alt { border-left: 4px solid var(--nuance); }
+  .title { font-weight: 600; font-size: 15px; margin-bottom: 4px; }
+  .meta { color: var(--soft); font-size: 12px; font-family: "IBM Plex Mono", ui-monospace, monospace; margin-bottom: 10px; }
+  audio { width: 100%; height: 38px; margin-top: 4px; }
+  .badge {
+    display: inline-block; font-size: 11px; font-weight: 600; padding: 2px 7px;
+    border-radius: 99px; margin-left: 6px; vertical-align: middle;
+    background: rgba(3,247,253,0.15); color: var(--dato);
+  }
+  .badge.m { background: rgba(253,139,3,0.18); color: var(--mito); }
+  .badge.g { background: rgba(24,168,122,0.18); color: var(--verified); }
+  .note {
+    margin-top: 22px; padding: 14px 16px; border-radius: 10px;
+    background: rgba(24,168,122,0.10); border: 1px solid rgba(24,168,122,0.35);
+    font-size: 13px; color: var(--ink);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="../../assets/branding/avatar-800.png" alt="Dato vs Dato DD" onerror="this.style.display='none'">
+    <div>
+      <h1>Dato vs Dato — Duelo Final Aprobado</h1>
+      <div class="sub">MITO (v1/take-3, ~136 Hz) vs DATO (v2/take-4, ~215 Hz) · Separación ~79 Hz · 9 líneas limpias (71.4 s)</div>
+    </div>
+  </header>
+
+  <h2>1. Mezcla final — Tu pareja aprobada + Electrónica suave + SFX</h2>
+  <div class="card mix" style="margin-bottom: 14px; border-left: 4px solid var(--dato);">
+    <div class="title">Final + E2 + 11 SFX sincronizados <span class="badge">Completa (A/B)</span></div>
+    <div class="meta">pop · click-soft · whoosh-short · notification · ping · click · whoosh · chime · impact-bass-1 (Pixabay, 0.18–0.25 bajo voz)</div>
+    <audio controls preload="metadata" src="demo-final-con-sfx.wav"></audio>
+  </div>
+  <div class="grid">
+    <div class="card mix">
+      <div class="title">Final + E1 · Electrónica suave 4/4 (sin SFX) <span class="badge g">100 BPM</span></div>
+      <div class="meta">C major · LRA 12.9 · 71.4 s · -18.0 LUFS mix · cama ≥50% abajo</div>
+      <audio controls preload="metadata" src="demo-final-duelo-electronica-a.wav"></audio>
+    </div>
+    <div class="card mix">
+      <div class="title">Final + E2 · Downtempo minimal (sin SFX) <span class="badge g">106 BPM</span></div>
+      <div class="meta">D major · LRA 7.9 (más pareja) · 71.4 s · -18.0 LUFS mix</div>
+      <audio controls preload="metadata" src="demo-final-duelo-electronica-b.wav"></audio>
+    </div>
+  </div>
+
+  <h2>1b. Banco SFX de Dato vs Dato (catálogo global <code>assets/sfx/</code>)</h2>
+  <div class="grid">
+    <div class="card mito"><div class="title">pop.mp3 · Entrada tarjeta MITO</div><audio controls preload="metadata" src="../../../../assets/sfx/pop.mp3"></audio></div>
+    <div class="card dato"><div class="title">ping.mp3 · Dato clave / cifra</div><audio controls preload="metadata" src="../../../../assets/sfx/ping.mp3"></audio></div>
+    <div class="card mix"><div class="title">whoosh-short.mp3 · Giro MITO → DATO</div><audio controls preload="metadata" src="../../../../assets/sfx/whoosh-short.mp3"></audio></div>
+    <div class="card alt"><div class="title">notification.mp3 · ¿TÚ QUÉ CREES?</div><audio controls preload="metadata" src="../../../../assets/sfx/notification.mp3"></audio></div>
+    <div class="card mix"><div class="title">chime.mp3 · Sello VERIFICADO</div><audio controls preload="metadata" src="../../../../assets/sfx/chime.mp3"></audio></div>
+    <div class="card mito"><div class="title">error.mp3 · Sello MITO DESMONTADO</div><audio controls preload="metadata" src="../../../../assets/sfx/error.mp3"></audio></div>
+    <div class="card alt"><div class="title">click-soft.mp3 · Sello CON MATIZ / paso</div><audio controls preload="metadata" src="../../../../assets/sfx/click-soft.mp3"></audio></div>
+    <div class="card mix"><div class="title">impact-bass-1.mp3 · Golpe de título / DD</div><audio controls preload="metadata" src="../../../../assets/sfx/impact-bass-1.mp3"></audio></div>
+  </div>
+
+  <h2>2. Duelo final sin música y pareja oficial</h2>
+  <div class="card mix" style="margin-bottom: 14px;">
+    <div class="title">Duelo final voces solas (71.4 s · 9 líneas · 0 anomalías)</div>
+    <div class="meta">dato-mito (129–139 Hz, 8.0–10.8 st, 160–179 wpm) ↔ dato-narradora (212–221 Hz, 5.3–6.2 st, 125–165 wpm)</div>
+    <audio controls preload="metadata" src="duelo-sismos-final-voices.wav"></audio>
+  </div>
+  <div class="grid">
+    <div class="card dato">
+      <div class="title">DATO · dato-narradora (v2/take-4) <span class="badge">Oficial</span></div>
+      <div class="meta">ref 218.1 Hz · cent 2307 Hz · voiced 0.694</div>
+      <audio controls preload="metadata" src="selected-v2/dato-narradora-v2-alt-t4-oscura.wav"></audio>
+    </div>
+    <div class="card mito">
+      <div class="title">MITO · dato-mito (v1/take-3) <span class="badge m">Oficial</span></div>
+      <div class="meta">ref 149.0 Hz · span 11.14 st · cent 2252 Hz</div>
+      <audio controls preload="metadata" src="selected/dato-mito-alt-t3.wav"></audio>
+    </div>
+  </div>
+
+  <h2>3. Pistas electrónicas sueltas (60 s · -18.0 LUFS)</h2>
+  <div class="grid">
+    <div class="card mix">
+      <div class="title">E1 · Electrónica suave 4/4 (100 BPM · C major)</div>
+      <audio controls preload="metadata" src="music/electronica-suave-a-60s.wav"></audio>
+    </div>
+    <div class="card mix">
+      <div class="title">E2 · Downtempo minimal (106 BPM · D major)</div>
+      <audio controls preload="metadata" src="music/electronica-suave-b-60s.wav"></audio>
+    </div>
+  </div>
+
+  <h2>4. Banco de reserva guardado para otros canales (<code>tag: reserve</code>)</h2>
+  <div class="grid">
+    <div class="card alt">
+      <div class="title">res-f-agil-210 (v1/take-1)</div>
+      <div class="meta">Femenina · 209.5 Hz · span 10.31 st · cent 2662 Hz</div>
+      <audio controls preload="metadata" src="reserve/res-f-agil-210.wav"></audio>
+    </div>
+    <div class="card alt">
+      <div class="title">res-f-calida-210 (v2/take-1)</div>
+      <div class="meta">Femenina · 209.5 Hz · span 7.00 st · cent 2368 Hz</div>
+      <audio controls preload="metadata" src="reserve/res-f-calida-210.wav"></audio>
+    </div>
+    <div class="card alt">
+      <div class="title">res-f-grave-163 (v2/take-3)</div>
+      <div class="meta">Femenina · 163.4 Hz · span 11.67 st · cent 2406 Hz</div>
+      <audio controls preload="metadata" src="reserve/res-f-grave-163.wav"></audio>
+    </div>
+    <div class="card alt">
+      <div class="title">res-m-media-134 (v1/take-1)</div>
+      <div class="meta">Masculina · 133.5 Hz · span 10.09 st · cent 2666 Hz</div>
+      <audio controls preload="metadata" src="reserve/res-m-media-134.wav"></audio>
+    </div>
+    <div class="card alt">
+      <div class="title">res-m-calida-125 (v2/take-0)</div>
+      <div class="meta">Masculina · 124.5 Hz · span 10.80 st · cent 2307 Hz</div>
+      <audio controls preload="metadata" src="reserve/res-m-calida-125.wav"></audio>
+    </div>
+    <div class="card alt">
+      <div class="title">res-m-grave-114 (v2/take-1)</div>
+      <div class="meta">Masculina · 113.6 Hz · span 6.30 st · cent 2315 Hz</div>
+      <audio controls preload="metadata" src="reserve/res-m-grave-114.wav"></audio>
+    </div>
+  </div>
+
+  <div class="note">
+    <strong>Estado en el repo:</strong> <code>catalogs/voices/{dato-narradora,dato-mito}.yaml</code>,
+    <code>workers/voice-slugs.yaml</code> y <code>channels/dato-a-dato/profile.yaml</code> ya están
+    actualizados y validados (<code>python3 tools/validate.py dato-a-dato</code> → OK).
+    Las 6 voces de reserva están registradas en <code>voice-forge</code> con <code>tag: reserve</code>
+    e inventariadas en <code>branding/audio/voice-bank.md</code>.
+  </div>
+</div>
+</body>
+</html>

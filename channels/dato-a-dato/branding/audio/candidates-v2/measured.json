@@ -1,0 +1,114 @@
+{
+  "dato-narradora-v2": [
+    {
+      "take": "take-2",
+      "wav": "candidates-v2/dato-narradora-v2/take-2.wav",
+      "f0_hz": 247.7,
+      "p10": 217.7,
+      "p90": 313.8,
+      "span_st": 6.33,
+      "centroid_hz": 2256.0,
+      "voiced": 0.745,
+      "dur_s": 18.32,
+      "in_band": false
+    },
+    {
+      "take": "take-4",
+      "wav": "candidates-v2/dato-narradora-v2/take-4.wav",
+      "f0_hz": 218.1,
+      "p10": 185.5,
+      "p90": 258.5,
+      "span_st": 5.74,
+      "centroid_hz": 2307.0,
+      "voiced": 0.694,
+      "dur_s": 19.28,
+      "in_band": false
+    },
+    {
+      "take": "take-1",
+      "wav": "candidates-v2/dato-narradora-v2/take-1.wav",
+      "f0_hz": 209.5,
+      "p10": 179.2,
+      "p90": 268.5,
+      "span_st": 7.0,
+      "centroid_hz": 2368.0,
+      "voiced": 0.69,
+      "dur_s": 20.72,
+      "in_band": false
+    },
+    {
+      "take": "take-3",
+      "wav": "candidates-v2/dato-narradora-v2/take-3.wav",
+      "f0_hz": 163.4,
+      "p10": 113.1,
+      "p90": 221.9,
+      "span_st": 11.67,
+      "centroid_hz": 2406.0,
+      "voiced": 0.677,
+      "dur_s": 18.32,
+      "in_band": false
+    },
+    {
+      "take": "take-0",
+      "wav": "candidates-v2/dato-narradora-v2/take-0.wav",
+      "f0_hz": 209.5,
+      "p10": 156.9,
+      "p90": 279.6,
+      "span_st": 10.0,
+      "centroid_hz": 2480.0,
+      "voiced": 0.67,
+      "dur_s": 20.64,
+      "in_band": false
+    }
+  ],
+  "dato-mito-v2": [
+    {
+      "take": "take-0",
+      "wav": "candidates-v2/dato-mito-v2/take-0.wav",
+      "f0_hz": 124.5,
+      "p10": 93.3,
+      "p90": 174.1,
+      "span_st": 10.8,
+      "centroid_hz": 2307.0,
+      "voiced": 0.728,
+      "dur_s": 19.28,
+      "in_band": true
+    },
+    {
+      "take": "take-1",
+      "wav": "candidates-v2/dato-mito-v2/take-1.wav",
+      "f0_hz": 113.6,
+      "p10": 95.6,
+      "p90": 138.2,
+      "span_st": 6.3,
+      "centroid_hz": 2315.0,
+      "voiced": 0.657,
+      "dur_s": 20.24,
+      "in_band": true
+    },
+    {
+      "take": "take-2",
+      "wav": "candidates-v2/dato-mito-v2/take-2.wav",
+      "f0_hz": 154.2,
+      "p10": 128.9,
+      "p90": 181.3,
+      "span_st": 5.9,
+      "centroid_hz": 2179.0,
+      "voiced": 0.612,
+      "dur_s": 21.2,
+      "in_band": false
+    },
+    {
+      "take": "take-3",
+      "wav": "candidates-v2/dato-mito-v2/take-3.wav",
+      "f0_hz": 135.0,
+      "p10": 104.7,
+      "p90": 188.8,
+      "span_st": 10.2,
+      "centroid_hz": 2309.0,
+      "voiced": 0.59,
+      "dur_s": 21.28,
+      "in_band": false
+    }
+  ]
+}

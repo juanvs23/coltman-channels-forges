@@ -1,29 +1,33 @@
 # =============================================================================
-# en-contexto/profile.yaml — actualidad/efeméride explicada (mecanismo y consecuencia)
+# en-contexto/profile.yaml — noticias explicadas (contexto, mecanismo e impacto)
 #
 # Canal ACTIVO. Régimen: current-affairs.
 #
-# QUÉ ES: un canal de historia, geopolítica y economía que usa una noticia (de
-# hoy o de una fecha que se conmemora, histórica o de investigación) como gancho
-# para explicar cómo ocurrió y cómo funciona. No es noticiero de minuto a minuto.
+# QUÉ ES: un canal de noticias explicadas — de CUALQUIER tema (economía,
+# tecnología/IA, política, sociedad, ciencia, geopolítica) — siempre bajo el
+# mismo ángulo: se toma una noticia como base referencial, se explica el
+# contexto completo y cómo funciona, y se indica a quién afecta y cómo.
+# No es noticiero minuto a minuto ni un canal temático de geopolítica:
+# desmenuza la noticia desde un punto de vista editorial ágil (estilo
+# VisualPolitik, OnlyFonseca, Memorias de Pez, Vox).
 # La noticia ancla; la explicación queda viva.
 #
-# PROMESA (repetible): "Tomamos una noticia (de hoy o de una fecha que se
-# conmemora) y te explicamos qué pasó, cómo funciona y qué puede venir."
+# PROMESA (repetible): "Tomamos cualquier noticia relevante como punto de
+# partida y te explicamos qué pasó, cómo funciona y a quién afecta y cómo."
 #
-# FORMATO FIJO (analítico, modular): gancho-noticia → qué pasó (hechos) →
-# cómo funciona (mecanismo) → resultado / qué puede ocurrir / qué vigilar.
-# Sin 5 actos. Cada episodio responde: ¿cómo ocurrió? y ¿cómo funciona?
+# FORMATO FIJO (analítico, modular): ancla-noticia → contexto completo →
+# cómo funciona (mecanismo) → a quién afecta y cómo (impacto/ganadores/perdedores)
+# → qué vigilar / cierre. Sin 5 actos dramáticos.
 #
-# VOCES (opción 1): voz principal MASCULINA (narrador, identidad del canal) =
-# en-contexto-narrador. Voz secundaria canon FEMENINA (matiz/contraparte cuando
-# se defiende un punto) = en-contexto-contraparte; entra como voz de
-# dialogue/cast por episodio (nunca reemplaza al narrador).
+# VOZ (cerrado 2026-12-26): UN SOLO narrador masculino = en-contexto-narrador
+# (ameno, ágil, sarcástico con medida). Ángulo de contrapunto / doble voz
+# BLOQUEADO (ya se usa en dato-a-dato). Sin diálogo de reparto.
 #
 # DISCIPLINA (current-affairs): separar record/afirmación, locators (url+posición
 # +sha256), ancla temporal clara ("hoy..." / fecha del hecho). Si es efeméride,
 # el hecho es histórico pero el gancho es "hoy se conmemora". Corrección visible
-# cuando aplique. Sin sensacionalismo.
+# cuando aplique. El sarcasmo nace del contraste entre hechos verificables:
+# cero inventos, cero sensacionalismo, y tono sobrio ante víctimas o tragedias.
 # =============================================================================
 
 profile_version: 4
@@ -58,35 +62,39 @@ structure:
 # -----------------------------------------------------------------------------
 research:
   profile: current-affairs
-  question_template: "¿Qué pasó, cómo funciona y qué puede venir de este hecho/noticia?"
+  question_template: "¿Cuál es el contexto completo de esta noticia, cómo funciona el mecanismo y a quién afecta y cómo?"
 
 # -----------------------------------------------------------------------------
 # NARRATIVE
 # -----------------------------------------------------------------------------
 narrative:
   register: documentary
-  tone: "Sobrio y analítico, cercano y claro. Explica el mecanismo sin sensacionalismo; separa hecho de afirmación y marca la duda cuando no hay fuente."
+  tone: "Ameno, ágil y con sarcasmo fino apoyado en hechos verificables. Arma el contexto completo sin jerga ni solemnidad innecesaria; ironiza sobre el absurdo del sistema o las contradicciones documentadas, nunca sobre víctimas ni tragedias (donde baja a tono sobrio). Separa hecho de afirmación y marca la duda cuando no hay fuente."
   arc:
-    prologue: "Gancho-noticia: ancla temporal clara (hoy/fecha) y la pregunta. Qué pasó, de entrada."
-    act1: "Qué pasó: los hechos verificables, en orden, con contexto mínimo."
-    act2: "Cómo funciona: el mecanismo, la causa, la estructura detrás del hecho."
-    act3: "Resultado y qué puede venir: consecuencias, escenarios y qué vigilar (sin inventar)."
-    epilogue: "Cierre: síntesis sobria y una pregunta abierta; invita a seguir el contexto."
+    prologue: "Ancla-noticia: referencia temporal clara (hoy/fecha), el titular sin humo y la pregunta central."
+    act1: "Contexto completo: qué pasó realmente, antecedentes clave y piezas que el titular suele omitir."
+    act2: "Cómo funciona: el mecanismo, las reglas, los incentivos y el dinero o poder detrás del hecho."
+    act3: "A quién afecta y cómo: impacto concreto (ganadores, perdedores, efecto en la vida diaria) y qué vigilar."
+    epilogue: "Cierre ágil: síntesis clara, remate irónico si el tema lo permite (sobrio si hubo tragedia) y pregunta abierta."
   hooks_min: 3
   moods: [tense, calm]
 
 # -----------------------------------------------------------------------------
-# NARRATOR (principal, masculina; secundaria canon = en-contexto-contraparte via cast)
+# NARRATOR (voz única masculina; contrapunto/doble voz bloqueado 2026-12-26)
 # -----------------------------------------------------------------------------
 narrator:
   voice: en-contexto-narrador
   delivery: documentary
   instruct: >-
-    Hablas como un analista sobrio y claro: ritmo firme, frases concretas.
-    Explicas qué pasó, cómo funciona y qué puede venir, sin sensacionalismo.
-    Separa hecho de afirmación; si algo no está verificado, lo marcas.
-    Nunca inventas, nunca exageras, nunca rellenas.
-  reading_rate_wpm: 150
+    Hablas como un narrador masculino único, ameno, ágil y sarcástico: ritmo
+    vivo, frases cortas con filo e ironía inteligente que nace del contraste
+    entre hechos reales. Usas una noticia como punto de partida para explicar
+    el contexto completo, cómo funciona por dentro y a quién afecta y cómo.
+    Sin jerga pesada ni aire de noticiero rígido. Cuando hay víctimas, pérdidas
+    o riesgo grave, sueltas el sarcasmo y bajas a un tono sobrio y respetuoso.
+    Separas hecho de afirmación; si algo no está verificado, lo dices. Nunca
+    inventas, nunca dramatizas fuera del registro y nunca rellenas.
+  reading_rate_wpm: 152
   pace_band:                          # [wired] global WPM guardrail + per-scene exaggerated-speed ceiling
     slow: [62, 126]
     measured: [126, 160]
@@ -103,6 +111,7 @@ retention:
 
 image:
   direction: observational
+  visual_model: persistent-canvas
   default_style: hard-shadows
   styles_available: [hard-shadows, sepia-documentary, sepia-recorded]
   style_palette: default
@@ -120,19 +129,20 @@ audio:
     attack: 15
     release: 600
   music:
-    default_style: epica-estridente
-    styles_available: [epica-estridente]
-    bed_db: -4
-    status: proposed
+    default_style: electronica-downtempo
+    styles_available: [electronica-downtempo, electronica-suave-4x4, electronica-sobria, marcha-editorial-crisis, epica-estridente]
+    bed_db: -6
+    music_gain_db: -10.46
+    status: approved
 
 # -----------------------------------------------------------------------------
 # SEO
 # -----------------------------------------------------------------------------
 seo:
   intents: [educational]
-  keyword_lexicon: ["geopolítica explicada", "economía explicada", "qué pasó y por qué", "contexto internacional", "conflicto explicado"]
-  description_contrast: "No es noticiero ni rumor: toma un hecho/noticia y explica qué pasó, cómo funciona y qué puede venir, con fuentes."
-  hashtags: ["#EnContexto", "#Geopolitica"]
+  keyword_lexicon: ["noticias explicadas", "contexto de la noticia", "economía explicada", "tecnología e IA explicada", "a quién afecta y cómo"]
+  description_contrast: "No es noticiero ni rumor: toma cualquier noticia relevante — economía, tecnología, IA, sociedad o mundo — y explica qué pasó, cómo funciona y a quién afecta, con fuentes y sarcasmo fino."
+  hashtags: ["#EnContexto", "#NoticiasExplicadas"]
   max_hashtags: 3
   representation:
     scope: narration
@@ -142,7 +152,8 @@ seo:
       - injury-as-consequence
   brand_limits: >-
     Sin sensacionalismo ni desinformación. Separar hecho de afirmación; ancla temporal clara.
-    Sin locator no se afirma como hecho. Tono sobrio, no alarmista; firme pero respetuoso.
+    Sin locator no se afirma como hecho. El sarcasmo es agudo y ligero sobre mecanismos,
+    incentivos o contradicciones verificables — nunca burla sobre víctimas, pérdidas ni tragedias.
 
 publication:
   default_destination: youtube-main
@@ -156,10 +167,15 @@ publication:
       uses_ai: true
       default_visibility: private
   schedule:
-    slots: ["19:00", "21:00"]
-    timezone: "America/Bogota"
+    slots: ["19:00"]
+    timezone: "America/Panama"
     review_buffer_hours: 24
-    days: [tue, thu]
+    days: [tue, thu, sun]
+    min_gap_days: 2
+    slot_roles:
+      tue: news
+      thu: news
+      sun: special
 
 analytics:
   targets:

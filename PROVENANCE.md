@@ -20,6 +20,7 @@ for a live dependency.
 | `schemas/profile.schema.json` | `…/src/network/domain/schemas/` | 2026-11-29 |
 | `channels/pasado-oscuro/` | `…/channels/pasado-oscuro/` | 2026-11-29 |
 | `docs/contracts.md` | `…/docs/contracts.md` | 2026-11-29 |
+| `channels/pasado-oscuro/peste-negra/remake-v3/composition/assets-map-land.svg` | Natural Earth 1:110m coastlines (public domain, extracted from `remake-v3/samples/index.html`) | 2026-12-24 |
 
 ## What was deliberately NOT copied
 
@@ -76,3 +77,19 @@ here.
 The live project (`agentic-manages-network-channels`, no `-old`) has **no**
 regime files: its research stage is a stub that declares the gap. This
 repository therefore holds the only copy of the family on disk.
+
+## Global reusable SFX library (`assets/sfx/`, `catalogs/sfx/`)
+
+Copied once on 2026-12-25 from the repository's bundled media library
+(`tools/agent-skills/media-use/audio/assets/sfx/` — 19 curated MP3 effects,
+`manifest.json`, and `CREDITS.md`). Source license: **Pixabay Content License**
+(commercial and non-commercial use allowed without attribution required).
+Promoted out of `channels/dato-a-dato/assets/sfx/` so every channel shares one
+canonical asset library (`assets/sfx/`), rule catalog (`catalogs/sfx/`, served
+via `python3 tools/load.py sfx <name>`), and mixer (`tools/sfx_mix.py`).
+
+## Vendored Three.js (`channels/dato-a-dato/templates/threejs/vendor/`)
+
+Downloaded once on 2026-12-25 from jsDelivr (`three@0.170.0`, MIT License):
+`three.module.min.js` (676 KB) and `OrbitControls.js` (32 KB), pinned offline
+for self-contained WebGL2 rendering without CDN dependencies.

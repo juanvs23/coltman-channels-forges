@@ -1,0 +1,96 @@
+episode: ep2-short-2-brujulas
+title: ¿Las brújulas se vuelven locas en las Bermudas?
+channel: dato-a-dato
+target_duration_s: 80
+destination: channel
+lines:
+  - n: 1
+    scene: s1
+    voice: dialogue
+    speaker: MITO
+    text: ¡Hola! Soy Mito. Dicen que ahí las brújulas giran como ventilador en pleno agosto.
+    pause_after_ms: 280
+    emotion: { emotion: happy, intensity: 0.50 }
+    emotion_context: saludo rápido con humor ligero
+    claims: [c-linea-agonica]
+  - n: 2
+    scene: s1
+    voice: narration
+    text: ¡Y yo Dato! Tranquilo, ninguna brújula hace acrobacias. Lo que pasa sí está medido.
+    pause_after_ms: 300
+    emotion: { emotion: happy, intensity: 0.52 }
+    emotion_context: saludo ágil y aclaración científica
+    claims: [c-linea-agonica]
+  - n: 3
+    scene: s1
+    voice: narration
+    text: En casi toda la Tierra, el norte magnético y el norte geográfico no apuntan exactamente al mismo sitio.
+    pause_after_ms: 280
+    emotion: { emotion: happy, intensity: 0.48 }
+    claims: [c-linea-agonica]
+  - n: 4
+    scene: s1
+    voice: narration
+    text: Por eso, los pilotos y capitanes corrigen esa diferencia todo el tiempo en sus cartas.
+    pause_after_ms: 280
+    emotion: { emotion: happy, intensity: 0.48 }
+    claims: [c-linea-agonica]
+  - n: 5
+    scene: s1
+    voice: dialogue
+    speaker: MITO
+    text: Entonces, ¿qué tiene de especial el Atlántico cerca de las Bermudas?
+    pause_after_ms: 320
+    emotion: { emotion: surprised, intensity: 0.42 }
+    emotion_context: pregunta genuina del contrapunto
+  - n: 6
+    scene: s1
+    voice: narration
+    text: Una línea móvil llamada línea agónica, donde esa diferencia cae a cero.
+    pause_after_ms: 300
+    emotion: { emotion: surprised, intensity: 0.44 }
+    emotion_context: revelación geomagnética concreta
+    claims: [c-linea-agonica]
+  - n: 7
+    scene: s1
+    voice: narration
+    text: Ahí la aguja apunta directo al norte real, y no hay que sumar ni restar corrección.
+    pause_after_ms: 280
+    emotion: { emotion: happy, intensity: 0.48 }
+    claims: [c-linea-agonica]
+  - n: 8
+    scene: s1
+    voice: narration
+    text: Esa línea cruzó históricamente el Atlántico occidental y hoy se mueve despacio hacia el oeste.
+    pause_after_ms: 280
+    emotion: { emotion: happy, intensity: 0.48 }
+    claims: [c-linea-agonica]
+  - n: 9
+    scene: s1
+    voice: narration
+    text: Si alguien olvidaba ajustar su rumbo al cruzarla, podía desviarse kilómetros sin notarlo.
+    pause_after_ms: 320
+    emotion: { emotion: happy, intensity: 0.46 }
+    claims: [c-linea-agonica]
+  - n: 10
+    scene: s1
+    voice: dialogue
+    speaker: MITO
+    text: O sea, no era un campo misterioso. Era un error de cálculo que se acumulaba.
+    pause_after_ms: 300
+    emotion: { emotion: happy, intensity: 0.48 }
+    emotion_context: cierre lógico y cercano
+  - n: 11
+    scene: s1
+    voice: narration
+    text: Exacto. Y sin radio moderna ni GPS, perder el rumbo sobre mar abierto era facilísimo.
+    pause_after_ms: 300
+    emotion: { emotion: happy, intensity: 0.48 }
+    claims: [c-factores-ambientales]
+  - n: 12
+    scene: s1
+    voice: narration
+    text: La historia completa de los expedientes y las olas gigantes te espera en el canal.
+    pause_after_ms: 850
+    emotion: { emotion: happy, intensity: 0.50 }
+    emotion_context: CTA cálido hacia el canal

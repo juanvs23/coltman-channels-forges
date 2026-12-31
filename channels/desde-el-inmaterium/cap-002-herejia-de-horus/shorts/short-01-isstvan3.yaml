@@ -1,0 +1,21 @@
+meta:
+  title: "Horus borró a sus propios hermanos en Isstvan III"
+  source_case: "Isstvan III Atrocity (Horus Heresy)"
+  duration_target_s: 55
+  arc: "hook -> betrayal -> consequence -> cta"
+lines:
+  - voice: bibliotecario-negro-v3
+    text: "¿Y si tu propio general te ordenara ganar una guerra... solo para matarte cuando terminaras? Eso pasó en Isstvan Tres."
+    pause_after_ms: 700
+  - voice: bibliotecario-negro-v3
+    text: "Los leales lucharon y tomaron el planeta. Confiaban en Horus. Confiaban en la cadena de mando."
+    pause_after_ms: 800
+  - voice: bibliotecario-negro-v3
+    text: "Entonces cayeron bombas víricas y fuego orbital. No sobre el enemigo: sobre sus propios hermanos."
+    pause_after_ms: 1000
+  - voice: bibliotecario-negro-v3
+    text: "No murieron por ingenuos. Murieron por disciplina. Esa es la herida que abrió la Herejía de Horus."
+    pause_after_ms: 900
+  - voice: bibliotecario-negro-v3
+    text: "La historia completa está en el video largo de Desde el Inmaterium. Suscríbete para el siguiente tomo."
+    pause_after_ms: 500

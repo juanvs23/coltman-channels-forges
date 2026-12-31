@@ -1,0 +1,24 @@
+# electronica-downtempo — Dato vs Dato approved default bed (E2, operator 2026-12-24).
+# Tightest measured loudness range (LRA 7.9) for steady spoken dual-voice clarity.
+# RULES only: model prompts and exact captions live outside `catalogs/`.
+status: approved
+character: calm downtempo minimalist electronic underscore with a simple hypnotic groove
+anchor: sleek modern laboratory steadiness, even dynamic floor under spoken narration
+instrumentation:
+  - soft muted minimalist drum-machine kick
+  - subtle closed hi-hat
+  - airy warm analog synthesizer chords
+  - light bell-like synth arpeggio
+bpm_band: [100, 112]
+sample_bpm: 106
+key_suggestion: D major
+tension_curve: even, steady, quiet-to-moderate groove throughout; ideal under evidence, comparison, and nuance blocks
+forbidden:
+  - vocals
+  - lyrics
+  - heavy drops
+  - harsh treble
+  - acoustic folk
+  - heavy brass
+  - choirs
+  - horror dread

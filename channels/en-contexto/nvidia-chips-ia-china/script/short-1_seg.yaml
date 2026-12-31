@@ -1,0 +1,105 @@
+lines:
+- id: S1_01
+  voice: narration
+  text: Alguien usó un secador de pelo para colar chips de inteligencia artificial hacia China.
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: Hook C08.
+  pause_after_ms: 340
+- id: S1_02
+  voice: narration
+  text: 'No es un meme ni una teoría: sale de documentos del Departamento de Justicia de Estados Unidos.'
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: Dry confirmation C08.
+  pause_after_ms: 340
+- id: S1_03
+  voice: narration
+  text: En el centro de la trama estaba un intermediario llamado Ting-Wei Sun, conocido como Willy Sun.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Factual C08.
+  pause_after_ms: 340
+- id: S1_04
+  voice: narration
+  text: Se declaró culpable de conspiración para violar controles de exportación y cooperó con los fiscales.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Factual C08.
+  pause_after_ms: 340
+- id: S1_05
+  voice: narration
+  text: Según el expediente, antes de una inspección de Comercio, calentaron etiquetas de serie con un secador.
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Factual C08.
+  pause_after_ms: 340
+- id: S1_06
+  voice: narration
+  text: Las despegaron con cuidado de servidores reales y las pegaron en cajas falsas sin funcionar.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Reveal C08.
+  pause_after_ms: 340
+- id: S1_08
+  voice: narration
+  text: Mientras tanto, los servidores verdaderos con chips de Nvidia seguían camino hacia compradores chinos.
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Factual C08.
+  pause_after_ms: 340
+- id: S1_09
+  voice: narration
+  text: Sun hasta usó alias y fingió representar al bufete de abogados de la propia empresa.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Dry irony C08.
+  pause_after_ms: 340
+- id: S1_10
+  voice: narration
+  text: 'Y no fue un caso aislado: en Singapur saltó la firma de nube Megaspeed.'
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Factual C09.
+  pause_after_ms: 340
+- id: S1_11
+  voice: narration
+  text: Allí presentaron cargos penales por manejar fondos ilícitos bajo fuerte presión de Washington.
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Factual C09.
+  pause_after_ms: 340
+- id: S1_12
+  voice: narration
+  text: Por eso el Congreso aprobó el veintiuno de diciembre una ley nueva para endurecer el rastreo.
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Bridge C01/C04.
+  pause_after_ms: 340
+- id: S1_13
+  voice: narration
+  text: Alta tecnología de miles de millones, burlando controles con aire caliente de baño.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Punchline C08.
+  pause_after_ms: 340
+- id: S1_14
+  voice: narration
+  text: El contexto completo de la ley y a quién afecta está en el video del canal.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Short CTA.
+  pause_after_ms: 340

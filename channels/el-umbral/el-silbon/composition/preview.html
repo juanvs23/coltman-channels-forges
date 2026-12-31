@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Silbón — Preview de Escenas</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --bg:#080808; --bg2:#121110; --ink:#F4EFE6; --ink2:#A69B8D;
+    --amber:#FF9500; --border:rgba(255,149,0,0.20);
+  }
+  body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;padding:20px 20px 120px;min-height:100vh}
+  header{max-width:1280px;margin:0 auto 14px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .brand{font-size:13px;letter-spacing:0.45em;color:var(--amber);text-transform:uppercase;margin-bottom:6px}
+  h1{font-size:28px;font-weight:400;letter-spacing:0.12em;color:var(--ink)}
+  .meta{font-size:13px;color:var(--ink2);letter-spacing:0.06em;margin-top:6px}
+  .scene-tabs{display:flex;gap:8px;flex-wrap:wrap}
+  .tab{background:var(--bg2);color:var(--ink2);border:1px solid var(--border);padding:8px 14px;border-radius:6px;font-size:12px;font-family:Georgia,serif;letter-spacing:0.08em;cursor:pointer;transition:all .2s}
+  .tab:hover{color:var(--ink);border-color:rgba(255,149,0,0.45)}
+  .tab.active{background:var(--amber);color:#0a0806;border-color:var(--amber)}
+  .stage-wrap{max-width:1280px;margin:0 auto;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#000;box-shadow:0 20px 60px rgba(0,0,0,0.55)}
+  .stage-aspect{position:relative;width:100%;aspect-ratio:16/9;background:#000}
+  .stage-aspect iframe{position:absolute;inset:0;width:1920px;height:1080px;border:0;transform-origin:0 0;background:#000}
+  .scene-info{max-width:1280px;margin:12px auto 0;display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--ink2);font-size:13px;letter-spacing:0.04em}
+  .scene-info .name{color:var(--ink);font-size:15px}
+  /* Floating control dock */
+  .dock{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:100;background:rgba(18,17,16,0.96);backdrop-filter:blur(10px);border:1px solid var(--border);border-radius:999px;padding:10px 16px;display:flex;align-items:center;gap:10px;box-shadow:0 10px 30px rgba(0,0,0,0.6);width:min(980px,calc(100vw - 28px))}
+  .dock button{background:#1c1a18;color:var(--ink);border:1px solid var(--border);border-radius:999px;padding:8px 14px;font-size:13px;font-family:Georgia,serif;cursor:pointer;white-space:nowrap;min-width:44px}
+  .dock button:hover{border-color:rgba(255,149,0,0.5)}
+  .dock button.primary{background:var(--amber);color:#0a0806;border-color:var(--amber);font-weight:600}
+  .dock .scrub{flex:1;display:flex;align-items:center;gap:10px;min-width:120px}
+  .dock input[type=range]{flex:1;width:100%;accent-color:var(--amber);cursor:pointer}
+  .dock .time{font-family:ui-monospace,'SF Mono',monospace;font-size:12px;color:var(--ink2);min-width:110px;text-align:right}
+  .dock .idx{font-size:12px;color:var(--ink2);min-width:42px;text-align:center;letter-spacing:0.08em}
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="brand">El Umbral</div>
+      <h1>El Silbón — Escenas</h1>
+      <div class="meta">Persistent-scene 2.5D · 6 escenas · 1920×1080</div>
+    </div>
+    <div class="scene-tabs" id="tabs"></div>
+  </header>
+
+  <div class="stage-wrap">
+    <div class="stage-aspect" id="stageAspect">
+      <iframe id="sceneFrame" src="scenes/prologue.html" allow="autoplay"></iframe>
+    </div>
+  </div>
+  <div class="scene-info">
+    <div class="name" id="sceneName">Prólogo · El Llano de Noche</div>
+    <div id="sceneFile">scenes/prologue.html</div>
+  </div>
+
+  <div class="dock">
+    <button id="prevBtn" title="Escena anterior">◀ Anterior</button>
+    <button id="playBtn" class="primary" title="Play/Pausa">⏸ Pausa</button>
+    <button id="nextBtn" title="Escena siguiente">Siguiente ▶</button>
+    <div class="scrub">
+      <input type="range" id="scrubber" min="0" max="1" step="0.001" value="0">
+    </div>
+    <span class="time" id="timeLabel">0.00 / 0.00s</span>
+    <span class="idx" id="idxLabel">1 / 6</span>
+  </div>
+
+<script>
+(function(){
+  const SCENES = [
+    { id:'prologue', name:'Prólogo · El Llano de Noche',  file:'scenes/prologue.html',  duration:16 },
+    { id:'act1',     name:'Acto I · La Maldición',        file:'scenes/act1.html',      duration:15 },
+    { id:'act2',     name:'Acto II · El Silbido',         file:'scenes/act2.html',      duration:16 },
+    { id:'act3',     name:'Acto III · El Acecho',         file:'scenes/act3.html',      duration:16 },
+    { id:'act4',     name:'Acto IV · La Confusión',       file:'scenes/act4.html',      duration:16 },
+    { id:'epilogue', name:'Epílogo · El Umbral',          file:'scenes/epilogue.html',  duration:18 }
+  ];
+
+  const frame = document.getElementById('sceneFrame');
+  const tabs = document.getElementById('tabs');
+  const scrubber = document.getElementById('scrubber');
+  const timeLabel = document.getElementById('timeLabel');
+  const idxLabel = document.getElementById('idxLabel');
+  const sceneName = document.getElementById('sceneName');
+  const sceneFile = document.getElementById('sceneFile');
+  const playBtn = document.getElementById('playBtn');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const stageAspect = document.getElementById('stageAspect');
+
+  let current = 0;
+  let playing = true;
+  let t = 0;
+  let duration = SCENES[0].duration;
+  let lastTs = null;
+  let frameReady = false;
+
+  // Build tabs
+  SCENES.forEach((s, i) => {
+    const b = document.createElement('button');
+    b.className = 'tab' + (i===0 ? ' active' : '');
+    b.textContent = (i===0 ? 'Prólogo' : i===5 ? 'Epílogo' : 'Acto ' + i);
+    b.title = s.name;
+    b.addEventListener('click', () => loadScene(i, true));
+    tabs.appendChild(b);
+  });
+
+  function scaleFrame(){
+    const w = stageAspect.clientWidth;
+    const scale = w / 1920;
+    frame.style.transform = 'scale(' + scale + ')';
+    frame.style.width = '1920px';
+    frame.style.height = '1080px';
+  }
+  window.addEventListener('resize', scaleFrame);
+  scaleFrame();
+
+  function getDuration(){
+    try {
+      const w = frame.contentWindow;
+      if(w && (w.__SCENE_DURATION__ || w.DURATION)) return Number(w.__SCENE_DURATION__ || w.DURATION);
+    } catch(e) {}
+    return SCENES[current].duration;
+  }
+
+  function seekTo(time){
+    t = Math.max(0, Math.min(duration, time));
+    // postMessage
+    try { frame.contentWindow.postMessage({type:'hf-seek', t:t}, '*'); } catch(e) {}
+    // direct fallback (same-origin)
+    try {
+      const w = frame.contentWindow;
+      if(w && typeof w.__hfSetTime === 'function') w.__hfSetTime(t);
+      else if(w && typeof w.hfSeek === 'function') w.hfSeek(t);
+    } catch(e) {}
+    syncUI();
+  }
+
+  function syncUI(){
+    scrubber.value = duration > 0 ? (t / duration) : 0;
+    timeLabel.textContent = t.toFixed(2) + ' / ' + duration.toFixed(2) + 's';
+    idxLabel.textContent = (current+1) + ' / ' + SCENES.length;
+    playBtn.textContent = playing ? '⏸ Pausa' : '▶ Play';
+    playBtn.classList.toggle('primary', !playing);
+  }
+
+  function setActiveTab(){
+    Array.from(tabs.children).forEach((el, i) => el.classList.toggle('active', i===current));
+  }
+
+  function loadScene(index, autoplay){
+    current = (index + SCENES.length) % SCENES.length;
+    const s = SCENES[current];
+    duration = s.duration;
+    t = 0;
+    playing = !!autoplay;
+    lastTs = null;
+    frameReady = false;
+    sceneName.textContent = s.name;
+    sceneFile.textContent = s.file;
+    setActiveTab();
+    // Load with t=0 so it starts paused at 0; we drive it ourselves
+    frame.src = s.file + '?t=0';
+    syncUI();
+  }
+
+  frame.addEventListener('load', () => {
+    frameReady = true;
+    scaleFrame();
+    // give the scene a moment to initialize, then read duration and seek
+    setTimeout(() => {
+      duration = getDuration();
+      scrubber.max = 1;
+      seekTo(0);
+      syncUI();
+    }, 60);
+  });
+
+  playBtn.addEventListener('click', () => {
+    playing = !playing;
+    if(playing) lastTs = null;
+    syncUI();
+  });
+
+  prevBtn.addEventListener('click', () => loadScene(current - 1, true));
+  nextBtn.addEventListener('click', () => loadScene(current + 1, true));
+
+  scrubber.addEventListener('input', (e) => {
+    const p = parseFloat(e.target.value) || 0;
+    seekTo(p * duration);
+  });
+
+  // Keyboard shortcuts
+  window.addEventListener('keydown', (e) => {
+    if(e.target.tagName === 'INPUT') return;
+    if(e.code === 'Space'){ e.preventDefault(); playBtn.click(); }
+    if(e.code === 'ArrowRight'){ e.preventDefault(); nextBtn.click(); }
+    if(e.code === 'ArrowLeft'){ e.preventDefault(); prevBtn.click(); }
+  });
+
+  function tick(ts){
+    if(lastTs == null) lastTs = ts;
+    const dt = (ts - lastTs) / 1000;
+    lastTs = ts;
+    if(playing && frameReady){
+      t += dt;
+      if(t >= duration){
+        t = duration;
+        seekTo(t);
+        // auto-advance to next scene
+        if(current < SCENES.length - 1){
+          loadScene(current + 1, true);
+        } else {
+          playing = false;
+          syncUI();
+        }
+      } else {
+        seekTo(t);
+      }
+    } else {
+      // keep UI fresh
+    }
+    requestAnimationFrame(tick);
+  }
+
+  // Init
+  loadScene(0, true);
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+lines:
+- id: S2_01
+  voice: narration
+  text: La nueva ley de chips de inteligencia artificial prohíbe exigir un botón de apagado remoto.
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: Hook C04.
+  pause_after_ms: 380
+- id: S2_02
+  voice: narration
+  text: Mucho se habló de microchips que se apagan solos, pero el texto legal va en otra dirección.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Nuance C04.
+  pause_after_ms: 360
+- id: S2_03
+  voice: narration
+  text: El veintiuno de diciembre de dos mil veintiséis, la Cámara la aprobó trescientos treinta y uno a cero.
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Factual C01.
+  pause_after_ms: 380
+- id: S2_04
+  voice: narration
+  text: Antes eran órdenes ejecutivas; ahora cinco normas quedan soldadas en una sola ley federal.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Factual C02/C03.
+  pause_after_ms: 360
+- id: S2_05
+  voice: narration
+  text: 'Primero: para chips tope como Blackwell hacia China, rige la presunción de denegación.'
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Factual C03.
+  pause_after_ms: 360
+- id: S2_06
+  voice: narration
+  text: 'En español simple: si pides venderlos allá, la respuesta base es no.'
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Witty translation C03.
+  pause_after_ms: 380
+- id: S2_07
+  voice: narration
+  text: Los H doscientos pasan a revisión caso por caso con aviso de quince días al Congreso.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Factual C03.
+  pause_after_ms: 360
+- id: S2_08
+  voice: narration
+  text: 'Segundo: los chips exportados tendrán un año para aplicar verificación aprobada de ubicación.'
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Factual C04.
+  pause_after_ms: 360
+- id: S2_09
+  voice: narration
+  text: Sirven auditorías presenciales, certificaciones controladas por Estados Unidos, o señales hacia servidores de referencia.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Factual C04.
+  pause_after_ms: 380
+- id: S2_10
+  voice: narration
+  text: Pero nada de freír el chip a distancia si alguien lo cambia de bodega.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Dry irony C04.
+  pause_after_ms: 380
+- id: S2_11
+  voice: narration
+  text: 'Tercero: cierra la nube si cruzas doce millones de rendimiento total para clientes restringidos.'
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Factual C05.
+  pause_after_ms: 380
+- id: S2_12
+  voice: narration
+  text: Y duplica sanciones civiles con diez años de prescripción para investigar desvíos.
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Factual C06.
+  pause_after_ms: 380
+- id: S2_13
+  voice: narration
+  text: Quieren saber dónde duerme cada servidor, aunque el truco ya esté en la nube.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Closing punchline.
+  pause_after_ms: 400
+- id: S2_14
+  voice: narration
+  text: Quién gana y quién pierde con esta ley lo tienes completo en el canal.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Short CTA.
+  pause_after_ms: 300

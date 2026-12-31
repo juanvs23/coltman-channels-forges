@@ -2,6 +2,26 @@
 
 Dated, and honest: failures are entries, not footnotes.
 
+## 2026-12-31 · Factory hardening closed (`9/9` gates green), canvas lint & dynamic platform registry
+
+- **Staging layer, anti-leak & visual fidelity (`tools/compile_visual_prompts.py`, `tools/gflow_batch.py`, `tools/gflow_cast_sheets.py`, `channels/*/layout-contract.yaml`):**
+  - Fixed host portrait leakage on non-host shots (`host_assets[0]` was previously attached even when `host: false`) and added hard anti-leak refusal (also blocking `style_ref` from pointing to a host portrait).
+  - Removed hardcoded `STYLE_REF` via global mode-aware `tools/gflow_batch.py`; added `tools/gflow_cast_sheets.py` (`nano3` one-time character sheets → `nano21` `i2i` scene reuse).
+  - Added immutable English `host_traits` lock (`desde-el-inmaterium`), `rules.require_faction: true`, pre-render `rules.require_all_hosts` check (`dato-a-dato`), and `fidelity: canon | partial | era_social` with mandatory `era_context` for `partial`/`era_social`.
+  - Verified visually in `tests/e2e/staging-layer-smoke/` (`5/5 PASS`, zero host leakage).
+- **Persistent-canvas deterministic gate (`assets/sfx/animation-map.yaml`, `tools/canvas_lint.py`, `templates/episode/canvas-timeline.example.yaml`):**
+  - Enforces minimum beat count, `min_animations_per_minute`, `max_seconds_per_beat`, monotonic `at_s` + `line_id` narration anchor, anti-calco lexical overlap (`≤ 0.55` non-stopword overlap between `on_screen_text` and `narration_text`), and animation-to-SFX compatibility + `±0.25 s` sync against `assets/sfx/manifest.json` (`anchor_mode: cue_at_s` for builds such as `riser`).
+  - Wired into `tools/layout_lint.py` (Gate #9 for `persistent-canvas`; Gate #6 `min_plates_long` / `max_seconds_per_plate` restricted to `persistent-scene` so canvas episodes get zero false plate-count failures). Added Gate #10 running `emotion_lint.py` and `narration_lint.py --channel <id>` in `--stage pre-render` when `script/segmented.yaml` exists.
+  - Updated `tools/new_episode.py` to scaffold `assets/canvas-timeline.yaml` automatically for `persistent-canvas` channels.
+  - Added explicit `default_style` and `canvas_rules` to `en-contexto`, `tecnologia-sin-humo`, and `dato-a-dato` `layout-contract.yaml` (removed redundant `min_plates_long` / `max_seconds_per_plate`).
+- **Extensible multi-platform registry & zero-hardcode factory tools (`workers/platforms.yaml`, `tools/export_social_bundle.py`, `tools/dispatch_episode.py`, `tools/publish_episode.py`, `tools/build_short_endcard.py`):**
+  - `workers/platforms.yaml` is the single declarative source of truth (`youtube`, `facebook_reels`, `instagram_reels`, `tiktok`, `threads`, `x`, commented `rumble` template).
+  - Refactored `tools/export_social_bundle.py` to read short-capable platforms, `max_short_s`, `link_policy`, `ai_flag_field`, `max_caption_chars`, `forbid_url_in_caption`, and `forbid_words_in_caption` dynamically from `workers/platforms.yaml` with hard policy validation.
+  - Moved the last two channel hardcodes out of Python into `channels/<id>/layout-contract.yaml`: `disclosure_suffix` (`publish_episode.py`, zero-PyYAML regex read safe under `uv run`) and `short_endcard` (`build_short_endcard.py`, dynamic channel discovery).
+  - Added `manifest_integrity` gate in `publish_episode.py` (refuses lone-long without `shorts[] >= shorts_expected`), `shorts_script_lint.py`, `build_short_endcard.py` (`6/6` `1080×1920` RGBA end-cards), `apply_short_endcard.py`, and unified `dispatch_episode.py`.
+- **Master verification (`tests/test_factory_gates.py`):** expanded to **`ALL 9/9 FACTORY GATES GREEN`** (`py_compile`, `channel_status` 19/19 READY, `shorts_script_lint`, `compile_visual_prompts`, `publish_episode` integrity, `new_episode` scene+canvas & `layout_lint` wiring, `6/6` end-cards, `canvas_lint`, dynamic `export_social_bundle`).
+- **Legacy episode audit (`layout_lint.py --stage pre-upload`):** `pasado-oscuro/paso-dyatlov` is `PASS (0 violations)`; `tecnologia-sin-humo/wireguard-vpn` reports only `missing thumbnail (1280x720)`; older pre-v3 episodes remain flagged for optional remediation after deciding which pilot debt to retire.
+
 ## 2026-12-27 · Suite green: `humanize` stage, sockets/profile/rubric guards, and origin-scan pruning
 
 - **Dedicated `humanize` stage across all 6 regimes** (`flows/contract.yaml`, all 6 `flows/regimes/*.yaml`, `agents/humanizer/SKILL.md`, `tests/test_flows.py`): promoted `humanizer` from an inline rule to an explicit stage (`write → humanize → retention`, `9 → 10` stages) across all regimes. Renamed `agents/humanizer/SKILL.md`'s `## Inputs (only what is given)` section to `## World`, `## Hard constraints (project contract)` to `## Guard`, and set `stage: humanize`.

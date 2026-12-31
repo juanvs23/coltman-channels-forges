@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1280px; height: 720px; overflow: hidden; background: #0b0a09; position: relative; font-family: Georgia, serif; }
+  .bg { position: absolute; inset: 0; width: 1280px; height: 720px; object-fit: cover; object-position: 62% center; filter: contrast(1.12) brightness(0.88); }
+  .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,10,12,0.92) 0%, rgba(8,10,12,0.68) 44%, rgba(8,10,12,0.12) 78%, rgba(8,10,12,0.3) 100%); }
+  .panel { position: absolute; top: 0; left: 0; bottom: 0; width: 720px; display: flex; flex-direction: column; justify-content: center; padding: 54px 56px; gap: 18px; }
+  .tag { align-self: flex-start; font-family: "DejaVu Sans", sans-serif; font-size: 22px; font-weight: 700; letter-spacing: 0.16em; color: #0b0a09; background: #ff9500; padding: 8px 18px; box-shadow: 0 6px 20px rgba(0,0,0,0.55); }
+  .hook { font-size: 108px; font-weight: 700; line-height: 0.94; color: #f4efe6; text-shadow: 0 8px 30px rgba(0,0,0,0.9); }
+  .hook span { color: #ff9500; }
+  .sub { font-family: "DejaVu Sans", sans-serif; font-size: 26px; font-weight: 600; letter-spacing: 0.08em; color: #dce3e6; border-left: 4px solid #ff9500; padding-left: 16px; text-shadow: 0 2px 10px rgba(0,0,0,0.9); }
+  .brand { position: absolute; bottom: 26px; right: 34px; font-family: "DejaVu Sans", sans-serif; font-size: 20px; font-weight: 700; letter-spacing: 0.2em; color: rgba(244,239,230,0.85); }
+</style>
+</head>
+<body>
+  <img class="bg" src="../composition-v3/assets/s02_prologue_b.jpg" />
+  <div class="shade"></div>
+  <div class="panel">
+    <div class="tag">EL SILBÓN · RELATO</div>
+    <div class="hook">NO APAGUES<br/><span>LA LUZ</span></div>
+    <div class="sub">SI SUENA LEJOS… ESTÁ ENCIMA</div>
+  </div>
+  <div class="brand">EL UMBRAL</div>
+</body>
+</html>

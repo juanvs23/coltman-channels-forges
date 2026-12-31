@@ -1,0 +1,403 @@
+{
+  "project": "el-silbon",
+  "channel": "el-umbral",
+  "flow_project_id": "916e5a4f-0cdc-4393-92b5-d74d5f0ece75",
+  "generated_at": "2026-12-28",
+  "note": "Generated via gflow CLI (google-flow socket). One call at a time. No review/project.json touched. Expanded with 12 backgrounds + 2 Silbon poses (ref-guided).",
+  "assets": [
+    {
+      "name": "bg-prologue.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 389003115,
+      "media_name": "e6afdbef-323d-4770-9bb6-797b20d27a9d",
+      "workflow_id": "cd5ee47c-beb1-41e8-85a9-222929d66ac0",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Moonlit llanos savanna night, dirt path, moriche palms, wooden fence, mist; dark cinematic oil-painting; no people/text/watermark."
+    },
+    {
+      "name": "bg-act1.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 1347681378,
+      "media_name": "9d5eb0b1-5285-48b0-8521-ca31fbdfddb0",
+      "workflow_id": "38a894f6-03ba-4726-b1e1-5d5e51d5c9d2",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "1800s rural Venezuelan plains ranch porch at dusk/night, single oil lamp, wide flat horizon with zero electric poles/cities; no people/text/watermark."
+    },
+    {
+      "name": "bg-act2.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 947900850,
+      "media_name": "21dc686b-104a-4f8d-b80c-04a3f942b430",
+      "workflow_id": "992259dc-ce73-4c6c-8f5e-02135801d320",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Twisted dark gnarled tree on lonely hunting trail at night, ominous campfire smoke fading into darkness, deep shadows; no people/text/watermark."
+    },
+    {
+      "name": "bg-act3.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 661486850,
+      "media_name": "532630fa-b105-4fbe-b7ec-0eadeb5a5880",
+      "workflow_id": "5cac4033-5076-48a4-bd29-e8067e6bfa8b",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Colombian Eastern Plains Arauca/Casanare misty river crossing at night, dark gallery forest and wide open savanna under storm clouds; no people/text/watermark."
+    },
+    {
+      "name": "bg-act4.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 1289159128,
+      "media_name": "f26997fd-c7a0-4f58-9e8e-1d5c614248cd",
+      "workflow_id": "8667c6d1-16f8-429c-a986-256b95b7ed8b",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Old rustic wooden door/hearth interior edge with moonlit window showing distant night silhouette space, eerie folklore memory atmosphere; no people/text/watermark."
+    },
+    {
+      "name": "bg-epilogue.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 1351490339,
+      "media_name": "41eaf056-e227-4a75-a96c-98e1328f0c54",
+      "workflow_id": "81ef6823-9351-48de-b4ee-cb6cc2e7d797",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Vast llanos horizon just before cold blue dawn, thinning mist, quiet fading darkness, distant moriche palms; no people/text/watermark."
+    },
+    {
+      "name": "char-dog-tizoco.png",
+      "kind": "character_prop",
+      "model_alias": "nano3",
+      "model": "BELUGA_THINKING_MED",
+      "aspect": "9:16",
+      "seed": 550649901,
+      "media_name": "8f3cd144-9666-48b9-8c73-c373955f3fef",
+      "workflow_id": "aff7e1e2-6417-4a93-a9ec-fb0b9f4d0d06",
+      "dimensions": {
+        "width": 1530,
+        "height": 2720
+      },
+      "mode": "RGBA/PNG",
+      "alpha_pct_transparent": 76.87,
+      "prompt_summary": "Gaunt dark folklore hunting dog / perro tureco-tizoco baring ribs under cold moonlight, oil-painting horror style; pure transparent alpha background."
+    },
+    {
+      "name": "char-lantern-branch.png",
+      "kind": "character_prop",
+      "model_alias": "nano3",
+      "model": "BELUGA_THINKING_MED",
+      "aspect": "9:16",
+      "seed": 925265369,
+      "media_name": "8ca6bb6f-2d8b-4487-8041-7066a3b3289d",
+      "workflow_id": "105556cb-377b-48f6-a3cb-7c84996c5ed0",
+      "dimensions": {
+        "width": 1530,
+        "height": 2720
+      },
+      "mode": "RGBA/PNG",
+      "alpha_pct_transparent": 64.84,
+      "prompt_summary": "Weathered wooden ranch fence post with hanging glowing kerosene lantern and dried chili/aji branch; oil-painting horror style; pure transparent alpha background."
+    },
+    {
+      "name": "char-silbon-distant.png",
+      "kind": "character_prop",
+      "model_alias": "nano3",
+      "model": "BELUGA_THINKING_MED",
+      "aspect": "9:16",
+      "seed": 1857432691,
+      "media_name": "dbddb49a-3408-44cd-898a-61c0e77429f9",
+      "workflow_id": "5de75e8f-0892-47f0-b117-2b5da1a1d530",
+      "dimensions": {
+        "width": 1530,
+        "height": 2720
+      },
+      "mode": "RGBA/PNG",
+      "alpha_pct_transparent": 75.98,
+      "prompt_summary": "Very tall gaunt hat-and-sack silhouette of El Silbon seen from behind/side walking slowly; oil-painting horror style; pure transparent alpha background."
+    },
+    {
+      "name": "bg-prologue-02.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 1993137161,
+      "media_name": "24e91441-af73-4016-a6ba-fb0130d30a80",
+      "workflow_id": "999f997c-a42d-4dbd-994c-42b140367b3a",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Wide flat moonlit plain, wooden corral gate ajar, swirling ground fog; no people/text/watermark."
+    },
+    {
+      "name": "bg-act1-02.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 300400720,
+      "media_name": "84a96e1e-b2db-4d90-8761-b3ffe4743b07",
+      "workflow_id": "0d2e2cc1-d402-4553-9a6b-47684a38a31d",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "1800s llanos mud-and-thatch interior room with hammock and oil lamp shadows, no modern items; no people/text/watermark."
+    },
+    {
+      "name": "bg-act1-03.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 301709486,
+      "media_name": "e2ac709d-b766-4928-9e45-e978be0a5003",
+      "workflow_id": "53b9456b-6980-433e-9985-4af457373ff3",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Dark dirt cattle road between tall dry savanna grass under huge starry sky; no people/text/watermark."
+    },
+    {
+      "name": "bg-act1-04.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 413671936,
+      "media_name": "cb3393cb-582b-44eb-b7fb-f4581d0b836e",
+      "workflow_id": "0dac616d-8f0d-436b-8ebb-d1709db47d60",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Old wooden kitchen table with clay pitcher and tallow candle casting long shadows; no people/text/watermark."
+    },
+    {
+      "name": "bg-act2-02.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 1165833894,
+      "media_name": "b61424f7-10bc-4731-a6f4-0d8f35e7a051",
+      "workflow_id": "cea11d2e-331f-44c9-b2be-9c8e5ec88b14",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Dense dark gallery forest edge at night, gnarled roots and distant moonlight shafts; no people/text/watermark."
+    },
+    {
+      "name": "bg-act2-03.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 2104414897,
+      "media_name": "3876615f-f186-4da0-b3c9-de1f69716e58",
+      "workflow_id": "88d62d0a-25ef-4dc3-9df7-fefb049b71b1",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Deserted camp clearing with charred wood embers and pale smoke under storm clouds; no people/text/watermark."
+    },
+    {
+      "name": "bg-act2-04.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 798669615,
+      "media_name": "65a402e0-6f34-4512-b16c-eec534880e94",
+      "workflow_id": "239e31a1-99d3-4614-ae79-e852bd012aeb",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Lonely weathered stone cross and twisted tree on barren llanos hill at midnight; no people/text/watermark."
+    },
+    {
+      "name": "bg-act3-02.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 338479249,
+      "media_name": "603afc32-d668-4c99-9e57-1fc7a471d296",
+      "workflow_id": "cdfcba9c-314b-4ece-9d43-a3aa3dadcc99",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Wooden canoe tied to muddy bank of Arauca river at night, heavy mist over black water; no people/text/watermark."
+    },
+    {
+      "name": "bg-act3-03.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 985540561,
+      "media_name": "6ee94bda-ad0d-493f-a7c2-ca7af6ce221c",
+      "workflow_id": "76f63c3c-a0bd-4c3d-b922-e81e53cfb82c",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Open flooded estero/wetland reflecting crescent moon and distant palm silhouettes; no people/text/watermark."
+    },
+    {
+      "name": "bg-act3-04.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 1435005114,
+      "media_name": "6da3e7ef-bd3c-4ce0-b802-3cb5100dd96f",
+      "workflow_id": "4d69b058-7cb1-455e-b206-1d8e184bc7a8",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Narrow moonlit trail through tall reed marshes, oppressive darkness; no people/text/watermark."
+    },
+    {
+      "name": "bg-act4-02.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 487059550,
+      "media_name": "063f5c64-ee00-4acd-9b4b-5856dde0234f",
+      "workflow_id": "2b784062-bb60-4507-81bf-ab5ef0a2ddaa",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Old wooden village church facade at night with single dim candle window and empty plaza; no people/text/watermark."
+    },
+    {
+      "name": "bg-act4-03.jpg",
+      "kind": "background",
+      "model_alias": "nano2",
+      "model": "NARWHAL",
+      "aspect": "16:9",
+      "seed": 437074569,
+      "media_name": "1d1f6604-a448-47c8-8cb1-1da7c4a2f73f",
+      "workflow_id": "eae76cc3-03d2-485e-aa7e-7305e06a7177",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "mode": "RGB/JPEG",
+      "alpha_pct_transparent": null,
+      "prompt_summary": "Abandoned rustic veranda overlooking infinite dark savanna before dawn; no people/text/watermark."
+    },
+    {
+      "name": "char-silbon-whistling.png",
+      "kind": "character_prop",
+      "model_alias": "nano3",
+      "model": "BELUGA_THINKING_MED",
+      "aspect": "9:16",
+      "seed": 0,
+      "media_name": "6a232695-1ddb-42cd-909c-ef044a9b271d",
+      "workflow_id": "0f28fe77-86ec-46ae-9fb7-40741a577be6",
+      "dimensions": {
+        "width": 1530,
+        "height": 2720
+      },
+      "mode": "RGBA/PNG",
+      "alpha_pct_transparent": 70.65,
+      "ref_image": "channels/el-umbral/el-silbon/shorts/s1/layers-test/char-silbon.png",
+      "prompt_summary": "Same El Silbon (sombrero, skeletal face, tattered poncho, bone sack) tilting head up whistling ominously, side-3/4 view; pure transparent alpha."
+    },
+    {
+      "name": "char-silbon-crouched.png",
+      "kind": "character_prop",
+      "model_alias": "nano3",
+      "model": "BELUGA_THINKING_MED",
+      "aspect": "9:16",
+      "seed": 0,
+      "media_name": "b5204267-ce06-4f39-9ac9-81d63f503aba",
+      "workflow_id": "d2e80cba-bb70-43c1-b32a-2f854ebb5b90",
+      "dimensions": {
+        "width": 1530,
+        "height": 2720
+      },
+      "mode": "RGBA/PNG",
+      "alpha_pct_transparent": 63.77,
+      "ref_image": "channels/el-umbral/el-silbon/shorts/s1/layers-test/char-silbon.png",
+      "prompt_summary": "Same El Silbon (sombrero, skeletal face, tattered poncho, bone sack) hunched peering forward menacingly with bony hand extended; pure transparent alpha."
+    }
+  ],
+  "updated_at": "2026-12-28"
+}

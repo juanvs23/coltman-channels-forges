@@ -1,0 +1,39 @@
+{
+  "stage": "verify",
+  "channel": "en-contexto",
+  "episode": "nvidia-chips-ia-china",
+  "regime": "current-affairs",
+  "dramatisation": "may_not",
+  "status": "pass_with_gaps",
+  "verified_at": "2026-12-26",
+  "claims": [
+    {"id": "C01", "status": "verified", "source": "bakermckenzie.com / manufacturingdive.com / stocktitan.net"},
+    {"id": "C02", "status": "verified", "source": "legal500.com / kelleydrye.com / manufacturingdive.com"},
+    {"id": "C03", "status": "verified", "source": "tradingkey.com / lawcommentary.com / kharon.com"},
+    {"id": "C04", "status": "verified", "source": "kelleydrye.com / techtarget.com"},
+    {"id": "C05", "status": "verified", "source": "bakermckenzie.com / chipsact.com"},
+    {"id": "C06", "status": "verified_partial", "source": "legal500.com / manufacturingdive.com", "note": "Doubled civil penalties and 10-year statute verified; exact dollar cap omitted (G02)."},
+    {"id": "C07", "status": "verified", "source": "seekingalpha.com / axios.com / washingtonsun.com"},
+    {"id": "C08", "status": "verified", "source": "justice.gov / businessinsider.com / thenextweb.com / cnn.com"},
+    {"id": "C09", "status": "verified", "source": "cbsnews.com (60 Minutes) / cnn.com"},
+    {"id": "C10", "status": "verified", "source": "Senate Banking Committee Dec 3 2026 / tradingkey.com"},
+    {"id": "C11", "status": "verified", "source": "heygotrade.com / tradingkey.com"},
+    {"id": "C12", "status": "verified", "source": "corp-intl.com / news coverage"}
+  ],
+  "fixes": [
+    {
+      "field": "C06.civil_penalty_usd",
+      "before": "1.2 million USD (unverified snippet conflated with 12M TPP threshold)",
+      "after": "omitted — stated as 'duplicó las sanciones civiles' and tracked under G02",
+      "reason": "Prevented mixing remote-access 12M TPP metric with unverified penalty dollar figure."
+    },
+    {
+      "field": "C07.presidential_signature",
+      "before": "implied signed",
+      "after": "announced he would not veto and planned to sign (G01)",
+      "reason": "No verified final signature date on congress.gov as of 2026-12-26."
+    }
+  ],
+  "gaps": ["G01", "G02", "G03", "G04"],
+  "research_requests": []
+}

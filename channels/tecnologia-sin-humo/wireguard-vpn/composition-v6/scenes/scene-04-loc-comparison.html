@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=1920,height=1080">
+<title>scene-04-loc-comparison</title>
+<style>
+:root{--bg:#090D10;--surface:#10161B;--pass:#85E639;--tech:#5EEAD4;--warn:#F5A623;--fail:#F87171;--text:#F4F6F8;--muted:#8B98A5;--grid:#182128;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;}
+.scene{position:relative;width:1920px;height:1080px;background:radial-gradient(ellipse 900px 500px at 70% 30%, rgba(133,230,57,.06), transparent 70%), var(--bg);overflow:hidden;}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px;opacity:.25;}
+.tag{font:700 15px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+</style>
+</head>
+<body>
+<div class="scene">
+  <div class="grid-bg"></div>
+  <div style="position:absolute;top:48px;left:84px;display:flex;align-items:center;gap:18px;">
+    <div style="width:10px;height:40px;background:var(--pass);border-radius:4px;"></div>
+    <div>
+      <div class="tag">01 · SUPERFICIE DE ATAQUE</div>
+      <div style="font:800 48px/1.1 Inter,system-ui,sans-serif;margin-top:6px;">Menos código = menos escondites</div>
+    </div>
+  </div>
+  <div id="source" style="position:absolute;top:56px;right:84px;background:#10161B;border:1px solid #2A3A44;border-radius:12px;padding:14px 20px;opacity:0;">
+    <div style="font:700 12px ui-monospace,Menlo,monospace;color:#8B98A5;letter-spacing:.12em;">FUENTE</div>
+    <div style="font:800 22px Inter,system-ui,sans-serif;color:var(--tech);margin-top:4px;">NDSS 2017</div>
+    <div style="font:500 13px Inter,system-ui,sans-serif;color:#8B98A5;margin-top:2px;">WireGuard paper (Donenfeld)</div>
+  </div>
+
+  <!-- Main comparison -->
+  <div style="position:absolute;left:120px;top:200px;width:1680px;">
+    <!-- WireGuard -->
+    <div style="margin-bottom:60px;">
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:16px;">
+        <div>
+          <div style="font:800 34px/1 Inter,system-ui,sans-serif;color:var(--pass);">WireGuard</div>
+          <div style="font:500 18px Inter,system-ui,sans-serif;color:#A7C99A;margin-top:6px;">Kernel Linux · auditable por una persona</div>
+        </div>
+        <div id="numWG" style="font:900 68px/1 Inter,system-ui,sans-serif;color:var(--pass);letter-spacing:-.03em;">0</div>
+      </div>
+      <div style="position:relative;height:86px;background:#121A14;border:1px solid #254020;border-radius:14px;overflow:hidden;">
+        <div id="barWG" style="position:absolute;left:0;top:0;bottom:0;width:0%;background:linear-gradient(90deg,#2D7A1A,#85E639);border-radius:14px;box-shadow:0 0 40px rgba(133,230,57,.25);">
+          <div style="position:absolute;inset:0;background:repeating-linear-gradient(90deg, rgba(255,255,255,.06) 0, rgba(255,255,255,.06) 1px, transparent 1px, transparent 20px);"></div>
+        </div>
+        <div style="position:absolute;right:18px;top:50%;transform:translateY(-50%);font:700 14px ui-monospace,Menlo,monospace;color:#6A8A5A;">&lt; 4.000 líneas de código</div>
+      </div>
+    </div>
+
+    <!-- OpenVPN -->
+    <div style="margin-bottom:60px;">
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:16px;">
+        <div>
+          <div style="font:800 34px/1 Inter,system-ui,sans-serif;color:var(--warn);">OpenVPN</div>
+          <div style="font:500 18px Inter,system-ui,sans-serif;color:#C9B48A;margin-top:6px;">Userspace + TLS + certificados</div>
+        </div>
+        <div id="numOV" style="font:800 34px/1.1 Inter,system-ui,sans-serif;color:var(--warn);letter-spacing:-.01em;text-align:right;max-width:760px;">Stack heredado grande</div>
+      </div>
+      <div style="position:relative;height:86px;background:#1A1610;border:1px solid #4A3A1A;border-radius:14px;overflow:hidden;">
+        <div id="barOV" style="position:absolute;left:0;top:0;bottom:0;width:0%;background:linear-gradient(90deg,#A06A10,#F5A623);border-radius:14px;box-shadow:0 0 40px rgba(245,166,35,.18);">
+          <div style="position:absolute;inset:0;background:repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0, rgba(255,255,255,.05) 1px, transparent 1px, transparent 20px);"></div>
+        </div>
+        <div style="position:absolute;right:18px;top:50%;transform:translateY(-50%);font:700 14px ui-monospace,Menlo,monospace;color:#8A7A5A;">cifra exacta sin verificar</div>
+      </div>
+    </div>
+
+    <!-- IPsec -->
+    <div style="margin-bottom:30px;">
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:16px;">
+        <div>
+          <div style="font:800 34px/1 Inter,system-ui,sans-serif;color:var(--fail);">IPsec (Linux XFRM)</div>
+          <div style="font:500 18px Inter,system-ui,sans-serif;color:#C99A9A;margin-top:6px;">Múltiples capas heredadas · superficie enorme</div>
+        </div>
+        <div id="numIP" style="font:800 34px/1.1 Inter,system-ui,sans-serif;color:var(--fail);letter-spacing:-.01em;text-align:right;max-width:760px;">Stack heredado mucho más grande</div>
+      </div>
+      <div style="position:relative;height:86px;background:#1A1214;border:1px solid #4A2022;border-radius:14px;overflow:hidden;">
+        <div id="barIP" style="position:absolute;left:0;top:0;bottom:0;width:0%;background:linear-gradient(90deg,#8A2028,#F87171);border-radius:14px;box-shadow:0 0 40px rgba(248,113,113,.15);">
+          <div style="position:absolute;inset:0;background:repeating-linear-gradient(90deg, rgba(255,255,255,.04) 0, rgba(255,255,255,.04) 1px, transparent 1px, transparent 20px);"></div>
+        </div>
+        <div style="position:absolute;right:18px;top:50%;transform:translateY(-50%);font:700 14px ui-monospace,Menlo,monospace;color:#8A6A6A;">cifra exacta sin verificar</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Magnifier / bug callout -->
+  <div id="magnifier" style="position:absolute;right:120px;bottom:90px;width:520px;height:180px;background:#10161B;border:1px solid #2A3A44;border-radius:18px;padding:24px 28px;display:flex;gap:22px;align-items:center;opacity:0;transform:translateY(20px);">
+    <svg width="90" height="90" viewBox="0 0 90 90" style="flex:0 0 90px;">
+      <circle cx="38" cy="38" r="26" fill="none" stroke="#F4F6F8" stroke-width="4"/>
+      <line x1="58" y1="58" x2="80" y2="80" stroke="#F4F6F8" stroke-width="5" stroke-linecap="round"/>
+      <circle id="bug" cx="38" cy="38" r="8" fill="#F87171" opacity="0.9"/>
+      <text x="38" y="43" text-anchor="middle" fill="#1A0000" font-size="14" font-weight="900" font-family="ui-monospace,Menlo,monospace">!</text>
+    </svg>
+    <div>
+      <div style="font:800 24px/1.2 Inter,system-ui,sans-serif;color:#F4F6F8;">Más código = más lugares donde esconder un bug</div>
+      <div style="font:500 16px/1.4 Inter,system-ui,sans-serif;color:var(--muted);margin-top:8px;">WireGuard reduce la superficie auditable.</div>
+    </div>
+  </div>
+
+  <!-- scale note -->
+  <div style="position:absolute;left:120px;bottom:70px;font:600 15px ui-monospace,Menlo,monospace;color:#5A6A76;max-width:980px;line-height:1.5;">
+    <span style="color:#8B98A5;">NOTA:</span> WireGuard &lt; 4.000 líneas de código (excl. primitivas criptográficas; NDSS 2017). OpenVPN/IPsec: stacks heredados de múltiples capas, cifra exacta sin verificar en <span style="color:#8B98A5;">sources/verified.json</span>.
+  </div>
+</div>
+<script>
+const DURATION = 10;
+window.__SCENE_DURATION__ = DURATION;
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function lerp(a,b,p){return a+(b-a)*p;}
+function easeOut(x){return 1-Math.pow(1-x,3);}
+function inv(a,b,v){return clamp((v-a)/(b-a||1),0,1);}
+function fmt(n){ return Math.round(n).toLocaleString('es-ES'); }
+
+function render(t){
+  t=clamp(t,0,DURATION);
+  // WireGuard is verified (< 4,000 LOC). OpenVPN/IPsec are shown qualitatively (no invented exact counts).
+  const wg = 4000;
+  // Illustrative widths only (not numeric claims): show "large / much larger" legacy stacks.
+  const wgWidth = 8;   // visual reference for <4k
+  const ovWidth = 52;  // illustrative "large legacy stack"
+  const ipWidth = 92;  // illustrative "much larger legacy stack"
+
+  const pWG = easeOut(inv(0.4,2.0,t));
+  const pOV = easeOut(inv(1.8,4.0,t));
+  const pIP = easeOut(inv(3.2,5.8,t));
+
+  document.getElementById('barWG').style.width = (wgWidth*pWG) + '%';
+  document.getElementById('barOV').style.width = (ovWidth*pOV) + '%';
+  document.getElementById('barIP').style.width = (ipWidth*pIP) + '%';
+
+  document.getElementById('numWG').textContent = '< ' + fmt(lerp(0,wg,pWG)) + ' líneas de código';
+  // OpenVPN/IPsec: keep qualitative labels (no numeric animation / no invented totals)
+  document.getElementById('numOV').textContent = 'Stack heredado grande';
+  document.getElementById('numIP').textContent = 'Stack heredado mucho más grande';
+
+  const sP = easeOut(inv(0.2,1.0,t));
+  document.getElementById('source').style.opacity = sP;
+
+  const mP = easeOut(inv(6.2,7.2,t));
+  const mag = document.getElementById('magnifier');
+  mag.style.opacity = mP;
+  mag.style.transform = `translateY(${lerp(20,0,mP)}px)`;
+
+  // magnifier bug pulse (scan / bug hiding spots)
+  const bug = document.getElementById('bug');
+  const pulse = 1 + 0.2*Math.sin(t*5);
+  bug.setAttribute('r', 8*pulse);
+  bug.setAttribute('opacity', 0.7 + 0.3*Math.sin(t*5));
+}
+window.__hfSetTime = function(nt){ render(nt); };
+window.addEventListener('message',(e)=>{ if(e.data&&(e.data.type==='hf-seek'||e.data.type==='setTime')) window.__hfSetTime(e.data.t); });
+function getTFromUrl(){ try{const u=new URL(location.href); const v=parseFloat(u.searchParams.get('t')); if(!isNaN(v)) return v;}catch(e){} return 0; }
+window.__hfSetTime(getTFromUrl());
+</script>
+</body>
+</html>

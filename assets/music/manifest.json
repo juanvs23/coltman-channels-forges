@@ -1,0 +1,178 @@
+{
+  "distant-tension": {
+    "file": "suspense-horror/distant-tension.mp3",
+    "family": "suspense-horror",
+    "duration": 227.94,
+    "bpm_or_feel": "slow pulse / ~70 BPM feel",
+    "mood": "tense, uneasy, suspenseful",
+    "description": "Sparse, uneasy tension bed with lurking synths and slow pulse; ideal for suspenseful narration, mystery beats, and creeping dread.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Distant Tension\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Distant%20Tension.mp3"
+  },
+  "classic-horror-1": {
+    "file": "suspense-horror/classic-horror-1.mp3",
+    "family": "suspense-horror",
+    "duration": 90.57,
+    "bpm_or_feel": "slow build / ominous feel",
+    "mood": "ominous, dark, horror",
+    "description": "Classic horror atmosphere with ominous swells and dark texture; suits horror reveals, haunted scenes, and ominous narration beds.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Classic Horror 1\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Classic%20Horror%201.mp3"
+  },
+  "controlled-chaos": {
+    "file": "suspense-horror/controlled-chaos.mp3",
+    "family": "suspense-horror",
+    "duration": 352.26,
+    "bpm_or_feel": "driving / ~120 BPM feel",
+    "mood": "chaotic, frantic, suspenseful",
+    "description": "Driving, frantic percussion and dissonant energy; works for chase tension, panic moments, and high-stress horror sequences.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Controlled Chaos\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Controlled%20Chaos.mp3"
+  },
+  "anxiety": {
+    "file": "suspense-horror/anxiety.mp3",
+    "family": "suspense-horror",
+    "duration": 110.92,
+    "bpm_or_feel": "restless pulse / tense feel",
+    "mood": "anxious, nervous, dark",
+    "description": "Restless, nerve-jangling tension loop with a tight pulse; fits uneasy investigation scenes and anxious documentary narration.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Anxiety\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Anxiety.mp3"
+  },
+  "aftermath": {
+    "file": "documentary-cold/aftermath.mp3",
+    "family": "documentary-cold",
+    "duration": 192.73,
+    "bpm_or_feel": "slow / somber feel",
+    "mood": "somber, cold, reflective",
+    "description": "Somber, hollow atmosphere with a cold post-event mood; ideal for aftermath narration, serious documentary beats, and reflective pauses.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Aftermath\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aftermath.mp3"
+  },
+  "darkest-child": {
+    "file": "documentary-cold/darkest-child.mp3",
+    "family": "documentary-cold",
+    "duration": 238.68,
+    "bpm_or_feel": "slow / bleak feel",
+    "mood": "bleak, melancholic, cold",
+    "description": "Bleak, melancholic piano-led darkness; suits grim documentary storytelling, tragic reveals, and cold introspective moments.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Darkest Child\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3"
+  },
+  "ossuary-1-a-beginning": {
+    "file": "documentary-cold/ossuary-1-a-beginning.mp3",
+    "family": "documentary-cold",
+    "duration": 188.06,
+    "bpm_or_feel": "very slow / ambient feel",
+    "mood": "eerie, cold, ambient",
+    "description": "Sparse, eerie ambient opening with cavernous space; works for cold opens, forensic/documentary intros, and unsettling scene-setting.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Ossuary 1 - A Beginning\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%201%20-%20A%20Beginning.mp3"
+  },
+  "crypto": {
+    "file": "documentary-cold/crypto.mp3",
+    "family": "documentary-cold",
+    "duration": 204.07,
+    "bpm_or_feel": "mid-tempo / investigative feel",
+    "mood": "mysterious, investigative, cold",
+    "description": "Mysterious, investigative electronic bed with a cool procedural feel; fits true-crime/documentary analysis and clue-driven narration.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Crypto\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crypto.mp3"
+  },
+  "interloper": {
+    "file": "epic-climax/interloper.mp3",
+    "family": "epic-climax",
+    "duration": 262.66,
+    "bpm_or_feel": "building / driving feel",
+    "mood": "epic, urgent, intense",
+    "description": "Intense, driving build with urgent momentum; ideal for climactic reveals, escalation montages, and high-stakes turning points.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Interloper\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Interloper.mp3"
+  },
+  "rising": {
+    "file": "epic-climax/rising.mp3",
+    "family": "epic-climax",
+    "duration": 151.48,
+    "bpm_or_feel": "steady build / uplifting feel",
+    "mood": "rising, heroic, climactic",
+    "description": "Steady rising build that grows toward a heroic lift; suits climactic narration, triumph moments, and big reveal ramps.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Rising\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rising.mp3"
+  },
+  "impact-moderato": {
+    "file": "epic-climax/impact-moderato.mp3",
+    "family": "epic-climax",
+    "duration": 75.68,
+    "bpm_or_feel": "moderate / impactful feel",
+    "mood": "dramatic, impactful, cinematic",
+    "description": "Cinematic impact cues with dramatic weight and controlled pacing; fits dramatic transitions, chapter hits, and climactic emphasis.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Impact Moderato\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Moderato.mp3"
+  },
+  "volatile-reaction": {
+    "file": "epic-climax/volatile-reaction.mp3",
+    "family": "epic-climax",
+    "duration": 165.36,
+    "bpm_or_feel": "fast / aggressive feel",
+    "mood": "aggressive, explosive, intense",
+    "description": "Aggressive, high-energy reaction cue with explosive drive; works for action climaxes, shock reveals, and intense montage peaks.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Volatile Reaction\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3"
+  },
+  "clean-soul": {
+    "file": "warm-acoustic/clean-soul.mp3",
+    "family": "warm-acoustic",
+    "duration": 306.73,
+    "bpm_or_feel": "mid-tempo / relaxed feel",
+    "mood": "warm, calm, soulful",
+    "description": "Warm, relaxed groove with a clean soulful feel; ideal as a calm narration bed, reflective interlude, or gentle outro.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Clean Soul\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clean%20Soul.mp3"
+  },
+  "heartwarming": {
+    "file": "warm-acoustic/heartwarming.mp3",
+    "family": "warm-acoustic",
+    "duration": 72.02,
+    "bpm_or_feel": "slow / gentle feel",
+    "mood": "heartwarming, tender, calm",
+    "description": "Tender, gentle acoustic warmth with an uplifting emotional tone; suits heartfelt stories, human moments, and soft narration beds.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Heartwarming\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartwarming.mp3"
+  },
+  "carefree": {
+    "file": "warm-acoustic/carefree.mp3",
+    "family": "warm-acoustic",
+    "duration": 205.14,
+    "bpm_or_feel": "light / upbeat feel",
+    "mood": "light, carefree, warm",
+    "description": "Light, carefree melodic bed with easy warmth; works for friendly intros, light narration, and positive documentary transitions.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3"
+  },
+  "reawakening": {
+    "file": "warm-acoustic/reawakening.mp3",
+    "family": "warm-acoustic",
+    "duration": 214.07,
+    "bpm_or_feel": "slow build / hopeful feel",
+    "mood": "hopeful, warm, calm",
+    "description": "Gentle, hopeful build with warm acoustic texture; fits reflective openings, recovery moments, and calm inspirational narration.",
+    "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "credit": "\"Reawakening\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Reawakening.mp3"
+  }
+}

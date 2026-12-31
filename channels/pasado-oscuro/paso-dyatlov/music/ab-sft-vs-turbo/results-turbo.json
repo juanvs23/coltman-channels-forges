@@ -1,0 +1,28 @@
+{
+  "turbo": {
+    "model": "acestep-v15-turbo",
+    "steps": 8,
+    "guidance_scale": 1.0,
+    "init_s": 6.14,
+    "tracks": [
+      {
+        "id": "cold-archive",
+        "success": true,
+        "path": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/paso-dyatlov/music/ab-sft-vs-turbo/acestep-v15-turbo/cold-archive.wav",
+        "elapsed_s": 18.29,
+        "peak_allocated_mb": 4640.2,
+        "peak_reserved_mb": 4702.0,
+        "error": null
+      },
+      {
+        "id": "tension-urals",
+        "success": true,
+        "path": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/paso-dyatlov/music/ab-sft-vs-turbo/acestep-v15-turbo/tension-urals.wav",
+        "elapsed_s": 8.02,
+        "peak_allocated_mb": 4803.5,
+        "peak_reserved_mb": 4870.0,
+        "error": null
+      }
+    ]
+  }
+}

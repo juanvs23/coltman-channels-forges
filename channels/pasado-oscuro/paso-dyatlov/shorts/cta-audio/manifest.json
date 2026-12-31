@@ -1,0 +1,32 @@
+{
+  "title": "pasado-oscuro/paso-dyatlov-short-ctas",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "narrador-qw-a",
+      "text": "La historia completa está en el video relacionado. Suscríbete a Pasado Oscuro.",
+      "file": "line-0000.wav",
+      "duration_s": 5.307,
+      "pause_after_ms": 250,
+      "trimmed_ms": 835
+    },
+    {
+      "index": 1,
+      "voice": "narrador-qw-a",
+      "text": "Descubre qué hallaron bajo la nieve en el video relacionado. Suscríbete a Pasado Oscuro.",
+      "file": "line-0001.wav",
+      "duration_s": 6.68,
+      "pause_after_ms": 250,
+      "trimmed_ms": 182
+    },
+    {
+      "index": 2,
+      "voice": "narrador-qw-a",
+      "text": "Abre el expediente completo en el video relacionado. Suscríbete a Pasado Oscuro.",
+      "file": "line-0002.wav",
+      "duration_s": 5.64,
+      "pause_after_ms": 250,
+      "trimmed_ms": 664
+    }
+  ]
+}

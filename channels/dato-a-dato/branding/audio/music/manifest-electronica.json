@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "electronica-suave-a",
+    "label": "E1 — Electrónica suave, pulso cálido y ritmo sencillo (100 BPM, La menor / Do mayor)",
+    "library_wav": "/mnt/1TB/IA/music-library/2026-12-24/soft-minimal-electronic-background-music-7f7f7fe9/audio.wav",
+    "copied_wav": "/mnt/1TB/IA/video-channels/channel-studio/channels/dato-a-dato/branding/audio/music/electronica-suave-a-60s.wav",
+    "elapsed_s": 19.2,
+    "bpm": 100,
+    "key_scale": "C major",
+    "seed": null,
+    "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+        "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-14.88:measured_TP=-0.95:measured_LRA=12.80:measured_thresh=-25.59:offset=-2.58:linear=true",
+        "afade=t=in:st=0:d=0.500",
+        "afade=t=out:st=58.500:d=1.500"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": 0.01,
+      "measured_before": {
+        "integrated_lufs": -14.88,
+        "lra": 12.8,
+        "true_peak_dbtp": -0.95
+      },
+      "measured_after": {
+        "integrated_lufs": -17.99,
+        "lra": 12.9,
+        "true_peak_dbtp": -4.07
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.5,
+      "duration_seconds": 60.0,
+      "size_bytes": 11520078,
+      "elapsed_seconds": 3.11,
+      "warning": null
+    },
+    "prompt": "soft minimal electronic background music, simple steady four-on-the-floor gentle kick drum and light crisp shaker, warm rounded synth pad chords, delicate mellow analog synth pluck melody, clean modern relaxed science explainer feel, steady unobtrusive energy, spacious midrange leaving room for spoken narration, instrumental only, no vocals, no lyrics, no drops, no aggressive bass, no distortion, no orchestral strings, no guitars"
+  },
+  {
+    "slug": "electronica-suave-b",
+    "label": "E2 — Downtempo electrónico limpio y curioso (106 BPM, Re mayor)",
+    "library_wav": "/mnt/1TB/IA/music-library/2026-12-24/calm-downtempo-soft-electronic-underscor-ac62b448/audio.wav",
+    "copied_wav": "/mnt/1TB/IA/video-channels/channel-studio/channels/dato-a-dato/branding/audio/music/electronica-suave-b-60s.wav",
+    "elapsed_s": 19.2,
+    "bpm": 106,
+    "key_scale": "D major",
+    "seed": null,
+    "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+        "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-15.62:measured_TP=-0.87:measured_LRA=7.80:measured_thresh=-25.67:offset=-2.00:linear=true",
+        "afade=t=in:st=0:d=0.500",
+        "afade=t=out:st=58.500:d=1.500"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": 0.01,
+      "measured_before": {
+        "integrated_lufs": -15.62,
+        "lra": 7.8,
+        "true_peak_dbtp": -0.87
+      },
+      "measured_after": {
+        "integrated_lufs": -17.99,
+        "lra": 7.9,
+        "true_peak_dbtp": -3.25
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.5,
+      "duration_seconds": 60.0,
+      "size_bytes": 11520078,
+      "elapsed_seconds": 3.06,
+      "warning": null
+    },
+    "prompt": "calm downtempo soft electronic underscore, simple minimalist drum machine beat with soft muted kick and subtle closed hi-hat, airy warm analog synthesizer chords, light sparkling bell-like synth arpeggio, sleek dark-mode modern laboratory atmosphere, gentle hypnotic steady groove, even volume under voiceover, instrumental background music, no vocals, no lyrics, no heavy drops, no harsh treble, no acoustic folk, no brass, no choir"
+  }
+]

@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>S1 OSINT — En Contexto Short</title>
+<style>
+  :root{
+    --ec-bg:#F4F5F2; --ec-bg-grid:rgba(20,25,31,0.06); --ec-surface:#FFFFFF; --ec-surface-alt:#E8ECEF;
+    --ec-ink:#14191F; --ec-ink-soft:#4A5563; --ec-blue:#1E5B84; --ec-blue-soft:#D6E7F2;
+    --ec-red:#D63B2F; --ec-red-bg:#FDEAE8; --ec-green:#167A5B; --ec-green-bg:#E3F4EE;
+    --ec-yellow:#F2C94C;
+    --crisis:#B91C1C; --crisis-bg:#FBEAEA;
+    --ec-font-display:'Montserrat','Liberation Sans','Arial Black',sans-serif;
+    --ec-font-body:'Inter','Liberation Sans','Arial',sans-serif;
+    --ec-font-mono:'JetBrains Mono','Liberation Mono','Courier New',monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ec-bg);font-family:var(--ec-font-body);color:var(--ec-ink)}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden;background-color:var(--ec-bg);
+    background-image:linear-gradient(to right,var(--ec-bg-grid) 1.5px,transparent 1.5px),linear-gradient(to bottom,var(--ec-bg-grid) 1.5px,transparent 1.5px);
+    background-size:64px 64px;}
+  .edge-l{position:absolute;left:0;top:0;bottom:0;width:12px;background:var(--ec-blue);z-index:30}
+  .edge-r{position:absolute;right:0;top:0;bottom:0;width:12px;background:var(--crisis);z-index:30}
+  .progress-rail{position:absolute;top:150px;left:12px;right:12px;height:8px;background:rgba(20,25,31,.1);z-index:35}
+  .progress-fill{height:100%;width:0%;background:var(--ec-yellow)}
+  /* Safe zones: top 150, bottom 260 clear */
+  .safe-top{position:absolute;top:0;left:0;right:0;height:150px;pointer-events:none;z-index:1}
+  .safe-bottom{position:absolute;bottom:0;left:0;right:0;height:260px;pointer-events:none;z-index:1}
+
+  .topbar{position:absolute;top:175px;left:44px;right:44px;display:flex;justify-content:space-between;align-items:center;z-index:20}
+  .brand{position:relative;display:inline-flex;align-items:center;gap:12px;background:var(--ec-ink);color:#fff;font-family:var(--ec-font-display);font-weight:900;font-size:26px;letter-spacing:.04em;padding:10px 20px 10px 12px;border-radius:14px;box-shadow:6px 6px 0 var(--ec-blue)}
+  .brand::after{content:"";position:absolute;top:-6px;right:-6px;width:16px;height:16px;border-radius:50%;background:var(--crisis);border:3px solid var(--ec-bg)}
+  .brand-mark{width:40px;height:40px}
+  .sec-pill{background:var(--ec-surface);color:var(--ec-ink);border:3px solid var(--ec-ink);border-radius:14px;box-shadow:5px 5px 0 var(--crisis);padding:10px 16px;font-family:var(--ec-font-mono);font-weight:800;font-size:18px;letter-spacing:.04em;text-transform:uppercase}
+  .crisis-badge{display:inline-flex;align-items:center;gap:10px;margin-top:10px;background:var(--crisis);color:#fff;border:3px solid #7F1212;border-radius:10px;padding:8px 14px;font-family:var(--ec-font-mono);font-weight:900;font-size:16px;letter-spacing:.08em;box-shadow:4px 4px 0 rgba(20,25,31,.25)}
+  .crisis-badge .dot{width:10px;height:10px;border-radius:50%;background:#fff}
+
+  .headline-wrap{position:absolute;left:48px;right:48px;top:270px;z-index:10}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--ec-font-mono);font-size:16px;font-weight:800;color:var(--crisis);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+  .eyebrow i{width:14px;height:14px;border-radius:4px;background:var(--crisis);display:inline-block}
+  .h1{font-family:var(--ec-font-display);font-weight:900;font-size:56px;line-height:1.02;letter-spacing:-.025em;color:var(--ec-ink);max-width:980px}
+  .h1 .hl{background:linear-gradient(to bottom,transparent 12%,#F7D9D8 12%,#F7D9D8 92%,transparent 92%);padding:0 8px;border-radius:6px}
+  .dek{font-size:20px;color:var(--ec-ink-soft);margin-top:12px;max-width:940px;line-height:1.35}
+
+  .map-panel{position:absolute;left:44px;right:44px;top:500px;height:640px;background:var(--ec-surface);border:4px solid var(--ec-ink);border-radius:24px;box-shadow:8px 8px 0 var(--ec-blue);overflow:hidden;z-index:10}
+  .panel-head{padding:16px 20px;border-bottom:3px solid var(--ec-ink);display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(180deg,#F4F8FB 0%,#EAF2F8 100%)}
+  .ph-title{font-family:var(--ec-font-display);font-weight:900;font-size:28px;letter-spacing:-.01em}
+  .ph-sub{font-family:var(--ec-font-mono);font-size:12px;font-weight:800;color:var(--ec-ink-soft);margin-top:4px;text-transform:uppercase;letter-spacing:.05em}
+  .ph-tag{font-family:var(--ec-font-mono);font-size:12px;font-weight:900;padding:8px 12px;border-radius:8px;border:2px solid #A9C7DC;background:var(--ec-blue-soft);color:var(--ec-blue);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+  .map-area{position:absolute;left:0;right:0;top:84px;bottom:0;padding:10px 12px 12px}
+  .map-area svg{width:100%;height:100%;display:block}
+
+  .list-panel{position:absolute;left:44px;right:44px;top:1170px;bottom:310px;background:var(--ec-surface);border:4px solid var(--ec-ink);border-radius:24px;box-shadow:8px 8px 0 var(--crisis);overflow:hidden;z-index:10;display:flex;flex-direction:column}
+  .panel-head.red{background:linear-gradient(180deg,#FFF7F7 0%,#FBEFEF 100%)}
+  .ph-tag.red{background:var(--crisis-bg);color:var(--crisis);border-color:#E8BABA}
+  .list-body{padding:16px 20px 14px;display:flex;flex-direction:column;gap:10px;flex:1;min-height:0}
+  .section-label{font-family:var(--ec-font-mono);font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--ec-ink-soft);display:flex;align-items:center;gap:10px}
+  .section-label::after{content:"";height:2px;background:#D7DEE5;flex:1}
+  .check-item{display:flex;align-items:flex-start;gap:14px;padding:12px 14px;border-radius:14px;border:2.5px solid #D3DBE2;background:var(--ec-surface-alt)}
+  .check-item.present{background:#F4FAF7;border-color:#BBDACA}
+  .check-item.absent{background:#FFF8F7;border-color:#EBCACA}
+  .mark{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;flex-shrink:0;border:2px solid}
+  .mark.yes{background:var(--ec-green-bg);color:var(--ec-green);border-color:#9CCDB9}
+  .mark.no{background:#FDE8E8;color:var(--crisis);border-color:#E8BABA}
+  .ci-title{font-family:var(--ec-font-display);font-size:24px;font-weight:800;line-height:1.15;color:var(--ec-ink)}
+  .ci-desc{font-size:15px;color:var(--ec-ink-soft);line-height:1.35;margin-top:4px}
+  .ci-desc strong{color:var(--ec-ink)}
+  .crossed{text-decoration:line-through;text-decoration-color:var(--crisis);text-decoration-thickness:2px}
+  .stamp-row{margin-top:auto;padding-top:8px;display:flex;justify-content:center}
+  .stamp{border:5px solid var(--crisis);color:var(--crisis);background:rgba(251,234,234,0.72);border-radius:12px;padding:14px 22px;transform:rotate(-2.5deg);text-align:center;box-shadow:0 0 0 4px rgba(185,28,28,0.08) inset}
+  .stamp .big{font-family:var(--ec-font-display);font-weight:900;font-size:36px;line-height:1;letter-spacing:.02em;text-transform:uppercase}
+  .stamp .small{font-family:var(--ec-font-mono);font-weight:900;font-size:16px;letter-spacing:.16em;margin-top:8px;text-transform:uppercase}
+
+  .source-ribbon{position:absolute;left:48px;right:48px;bottom:276px;display:flex;align-items:center;gap:12px;font-family:var(--ec-font-mono);font-size:14px;color:var(--ec-ink-soft);z-index:20}
+  .source-pill{background:var(--ec-blue);color:#fff;font-weight:800;padding:5px 12px;border-radius:8px;font-size:13px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="edge-l"></div><div class="edge-r"></div>
+  <div class="progress-rail"><div class="progress-fill" id="pfill"></div></div>
+
+  <div class="topbar">
+    <div>
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 460 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="26" y="26" width="408" height="408" rx="64" fill="#14191F"/>
+          <rect x="78" y="274" width="268" height="58" rx="14" fill="#F2C94C"/>
+          <circle cx="204" cy="212" r="96" fill="#14191F" stroke="#FFFFFF" stroke-width="30"/>
+          <circle cx="204" cy="212" r="32" fill="#F2C94C"/>
+          <line x1="274" y1="282" x2="342" y2="350" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+          <circle cx="386" y="74" r="44" fill="#D63B2F" stroke="#F4F5F2" stroke-width="14"/>
+        </svg>
+        EN CONTEXTO
+      </div>
+      <div class="crisis-badge"><span class="dot" id="crisisDot"></span>OSINT</div>
+    </div>
+    <div class="sec-pill">S1 · PREPARATIVO</div>
+  </div>
+
+  <div class="headline-wrap" id="headline">
+    <div class="eyebrow"><i></i>Señales observables · dic 2026</div>
+    <div class="h1">Buildup real, pero de <span class="hl">escala quirúrgica</span></div>
+    <div class="dek">Lo visible antes del 28-dic: apoyo aéreo y logística naval, sin huella de invasión anfibia.</div>
+  </div>
+
+  <div class="map-panel" id="mapPanel">
+    <div class="panel-head">
+      <div>
+        <div class="ph-title">Mapa de señales (OSINT)</div>
+        <div class="ph-sub">Florida · Estrecho de Florida · norte de Cuba</div>
+      </div>
+      <div class="ph-tag">MID–LATE DEC</div>
+    </div>
+    <div class="map-area">
+      <svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg" aria-label="Mapa OSINT Florida-Cuba">
+        <defs>
+          <pattern id="sea" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+            <path d="M0 10 Q5 6 10 10 T20 10" fill="none" stroke="#A9C9DD" stroke-width="1.1"/>
+          </pattern>
+          <filter id="ds" x="-5%" y="-5%" width="120%" height="130%">
+            <feDropShadow dx="2" dy="3" stdDeviation="0" flood-color="#14191F" flood-opacity="0.18"/>
+          </filter>
+          <marker id="arrBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+            <polygon points="0 0,10 5,0 10" fill="#1E5B84"/>
+          </marker>
+        </defs>
+        <rect x="0" y="0" width="900" height="520" rx="14" fill="#DCECF6"/>
+        <rect x="0" y="0" width="900" height="520" rx="14" fill="url(#sea)" opacity="0.7"/>
+
+        <!-- Florida -->
+        <path d="M20,20 L310,20 L330,70 L360,110 L420,140 L470,170 L500,210 L470,235 L420,220 L360,210 L320,235 L280,250 L240,245 L200,220 L150,190 L100,150 L60,120 L30,70 Z" fill="#F3EFE6" stroke="#14191F" stroke-width="3" filter="url(#ds)"/>
+        <text x="170" y="110" font-family="Montserrat, sans-serif" font-weight="900" font-size="30" fill="#4A5563">FLORIDA</text>
+        <text x="170" y="136" font-family="JetBrains Mono, monospace" font-weight="800" font-size="13" fill="#6A7480" letter-spacing="2">EE. UU.</text>
+
+        <!-- Cuba -->
+        <path d="M80,410 L180,380 L280,370 L390,365 L500,375 L610,400 L700,435 L760,480 L720,510 L610,515 L500,505 L390,495 L280,490 L170,485 L90,465 Z" fill="#F3EFE6" stroke="#14191F" stroke-width="3" filter="url(#ds)"/>
+        <text x="360" y="452" font-family="Montserrat, sans-serif" font-weight="900" font-size="34" fill="#4A5563">CUBA</text>
+        <circle cx="235" cy="388" r="6" fill="#B91C1C"/>
+        <text x="235" y="375" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="800" fill="#B91C1C">LA HABANA</text>
+        <circle cx="700" cy="470" r="6" fill="#1E5B84"/>
+        <text x="700" y="457" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#1E5B84">GUANTÁNAMO</text>
+
+        <!-- Tankers box -->
+        <g id="tankers">
+          <rect x="300" y="58" width="240" height="108" rx="12" fill="#FFFFFF" stroke="#1E5B84" stroke-width="3"/>
+          <text x="420" y="84" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="900" fill="#1E5B84">TANQUEROS EN FLORIDA</text>
+          <text x="420" y="114" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="24" font-weight="900" fill="#14191F">KC-135 / KC-46</text>
+          <text x="420" y="138" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#4A5563">reabastecimiento aéreo</text>
+          <g transform="translate(378,150)"><path d="M0 0 L26 0 M13 -10 L13 10 M4 -5 L0 0 L4 5 M22 -5 L26 0 L22 5" stroke="#1E5B84" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+          <g transform="translate(436,150)"><path d="M0 0 L26 0 M13 -10 L13 10 M4 -5 L0 0 L4 5 M22 -5 L26 0 L22 5" stroke="#1E5B84" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+        </g>
+
+        <!-- Route -->
+        <path id="routeLine" d="M420 168 C430 225, 380 285, 320 330 C285 360, 255 378, 245 388" fill="none" stroke="#1E5B84" stroke-width="3.5" stroke-dasharray="10 8" marker-end="url(#arrBlue)"/>
+        <text x="392" y="270" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#1E5B84" transform="rotate(72 392 270)">APOYO / ALCANCE</text>
+
+        <!-- USS box -->
+        <g id="ship">
+          <rect x="430" y="330" width="420" height="120" rx="12" fill="#FFFFFF" stroke="#B91C1C" stroke-width="3"/>
+          <text x="640" y="356" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="900" fill="#B91C1C">POSICIÓN NAVAL OBSERVADA</text>
+          <text x="640" y="388" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="22" font-weight="900" fill="#14191F">USS Hershel “Woody” Williams</text>
+          <g transform="translate(610,396)">
+            <path d="M0 20 L15 20 L20 10 L45 10 L50 20 L60 20 L55 40 L5 40 Z" fill="#D6E7F2" stroke="#1E5B84" stroke-width="2"/>
+            <line x1="32" y1="10" x2="32" y2="0" stroke="#1E5B84" stroke-width="2"/>
+          </g>
+          <text x="640" y="442" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#4A5563">frente al norte de Cuba / Guantánamo</text>
+        </g>
+        <line x1="680" y1="450" x2="700" y2="464" stroke="#B91C1C" stroke-width="2.5" stroke-dasharray="6 5"/>
+        <circle cx="700" cy="464" r="4" fill="#B91C1C"/>
+
+        <!-- Strike marker -->
+        <g id="strikeMark">
+          <circle cx="235" cy="388" r="20" fill="none" stroke="#B91C1C" stroke-width="2.5"/>
+          <circle cx="235" cy="388" r="34" fill="none" stroke="#B91C1C" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.8"/>
+          <line x1="210" y1="388" x2="260" y2="388" stroke="#B91C1C" stroke-width="2"/>
+          <line x1="235" y1="363" x2="235" y2="413" stroke="#B91C1C" stroke-width="2"/>
+        </g>
+
+        <!-- Distance / no carriers note -->
+        <g id="noAmphib" transform="translate(30,250)">
+          <rect x="0" y="0" width="360" height="104" rx="12" fill="#FBEAEA" stroke="#B91C1C" stroke-width="3"/>
+          <line x1="18" y1="18" x2="342" y2="86" stroke="#B91C1C" stroke-width="3" opacity="0.28"/>
+          <text x="180" y="30" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="900" fill="#B91C1C">MARCO EDITORIAL</text>
+          <text x="180" y="56" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="17" font-weight="900" fill="#7F1D1D">NO portaaviones = prueba</text>
+          <text x="180" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#7F1D1D">a ~90 mi / 145 km de Florida,</text>
+          <text x="180" y="96" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight:800" fill="#7F1D1D">no hacen falta portaaviones</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="list-panel" id="listPanel">
+    <div class="panel-head red">
+      <div>
+        <div class="ph-title">Qué había / qué no</div>
+        <div class="ph-sub">Lectura OSINT antes del golpe del 28 dic 2026</div>
+      </div>
+      <div class="ph-tag red">CHECKLIST</div>
+    </div>
+    <div class="list-body">
+      <div class="section-label">Señales presentes</div>
+      <div class="check-item present" id="c1">
+        <div class="mark yes">✓</div>
+        <div>
+          <div class="ci-title">KC-135 / KC-46 en Florida</div>
+          <div class="ci-desc">Reabastecimiento aéreo para alcance y precisión. <strong>Consistente con operación standoff.</strong></div>
+        </div>
+      </div>
+      <div class="check-item present" id="c2">
+        <div class="mark yes">✓</div>
+        <div>
+          <div class="ci-title">USS Hershel “Woody” Williams</div>
+          <div class="ci-desc">Posición observada frente al norte de Cuba / Guantánamo. <strong>Logística/apoyo, no invasión.</strong></div>
+        </div>
+      </div>
+      <div class="section-label" style="margin-top:4px">Señal ausente clave</div>
+      <div class="check-item absent" id="c3">
+        <div class="mark no">✕</div>
+        <div>
+          <div class="ci-title"><span class="crossed">NO buques anfibios de desembarco ni tropas masivas</span></div>
+          <div class="ci-desc">La ausencia crítica para una invasión: no medios anfibios ni tropas masivas.</div>
+        </div>
+      </div>
+      <div class="stamp-row" id="stampWrap">
+        <div class="stamp">
+          <div class="big">GOLPE QUIRÚRGICO</div>
+          <div class="small">(NO INVASIÓN)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="source-ribbon"><span class="source-pill">FUENTE</span> OSINT / seguimiento aéreo-naval · FAA NOTAMs · USNI</div>
+</div>
+
+<script>
+  const DURATION = 12;
+  window.__SCENE_DURATION__ = DURATION;
+  const pfill = document.getElementById('pfill');
+  const crisisDot = document.getElementById('crisisDot');
+  const headline = document.getElementById('headline');
+  const mapPanel = document.getElementById('mapPanel');
+  const listPanel = document.getElementById('listPanel');
+  const c1 = document.getElementById('c1');
+  const c2 = document.getElementById('c2');
+  const c3 = document.getElementById('c3');
+  const stampWrap = document.getElementById('stampWrap');
+  const routeLine = document.getElementById('routeLine');
+  const strikeMark = document.getElementById('strikeMark');
+  const tankers = document.getElementById('tankers');
+  const ship = document.getElementById('ship');
+  const noAmphib = document.getElementById('noAmphib');
+  function clamp01(v){return Math.max(0,Math.min(1,v));}
+  function easeOut(t){t=clamp01(t);return 1-Math.pow(1-t,3);}
+  function pop(el,t,start,dur,dy){dy=dy||18;const p=easeOut((t-start)/dur);el.style.opacity=p.toFixed(3);el.style.transform=`translateY(${((1-p)*dy).toFixed(1)}px)`;}
+  function render(t){
+    t=Math.max(0,Math.min(DURATION,Number(t)||0));
+    pfill.style.width=((t/DURATION)*100).toFixed(2)+'%';
+    crisisDot.style.opacity=(0.35+0.65*(0.5+0.5*Math.sin(t*4.5))).toFixed(3);
+    pop(headline,t,0.05,0.7,20);
+    pop(mapPanel,t,0.2,0.8,28);
+    pop(listPanel,t,0.5,0.8,28);
+    pop(tankers,t,0.9,0.6,12);
+    pop(ship,t,1.4,0.6,12);
+    pop(noAmphib,t,2.0,0.7,12);
+    // route draw
+    const draw = easeOut((t-1.0)/1.8);
+    routeLine.style.strokeDasharray = '10 8';
+    routeLine.style.strokeDashoffset = ((1-draw)*120).toFixed(1);
+    routeLine.style.opacity = (0.25 + 0.75*easeOut((t-0.9)/0.5)).toFixed(3);
+    // strike pulse
+    const pulse = 0.5 + 0.5*Math.sin(t*3.2);
+    strikeMark.style.opacity = (0.45 + 0.55*easeOut((t-1.8)/0.6) * (0.75 + 0.25*pulse)).toFixed(3);
+    // checklist
+    pop(c1,t,2.4,0.5,12); pop(c2,t,2.9,0.5,12); pop(c3,t,3.5,0.5,12);
+    // stamp slam
+    const sp = easeOut((t-4.6)/0.45);
+    const slam = t>4.6 ? (1 + (1-sp)*0.18) : 0.7;
+    stampWrap.style.opacity = sp.toFixed(3);
+    stampWrap.style.transform = `scale(${slam.toFixed(3)}) rotate(${(-2.5 + (1-sp)*-6).toFixed(2)}deg)`;
+    stampWrap.style.transformOrigin = 'center center';
+  }
+  window.__hfSetTime = render;
+  window.addEventListener('message',(e)=>{const d=e.data||{}; if(d.type==='hf-seek'||d.type==='seek'||typeof d.t==='number'){ if(typeof d.t==='number') render(d.t); }});
+  const t0=parseFloat(new URLSearchParams(location.search).get('t')); render(isNaN(t0)?0:t0);
+</script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>S05 Qué vigilar — En Contexto</title>
+<style>
+  :root{
+    --ec-bg:#F4F5F2; --ec-bg-grid:rgba(20,25,31,0.06); --ec-surface:#FFFFFF; --ec-surface-alt:#E8ECEF;
+    --ec-ink:#14191F; --ec-ink-soft:#4A5563; --ec-blue:#1E5B84; --ec-blue-soft:#D6E7F2;
+    --ec-red:#D63B2F; --ec-red-bg:#FDEAE8; --ec-green:#167A5B; --ec-green-bg:#E3F4EE; --ec-yellow:#F2C94C;
+    --ec-font-display:'Montserrat','Liberation Sans','Arial Black',sans-serif;
+    --ec-font-body:'Inter','Liberation Sans','Arial',sans-serif;
+    --ec-font-mono:'JetBrains Mono','Liberation Mono','Courier New',monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:var(--ec-bg);font-family:var(--ec-font-body);color:var(--ec-ink)}
+  #stage{position:relative;width:1920px;height:1080px;overflow:hidden;background-color:var(--ec-bg);
+    background-image:linear-gradient(to right,var(--ec-bg-grid) 1.5px,transparent 1.5px),linear-gradient(to bottom,var(--ec-bg-grid) 1.5px,transparent 1.5px);
+    background-size:64px 64px;}
+  .edge-l{position:absolute;left:0;top:0;bottom:0;width:14px;background:var(--ec-blue);z-index:30}
+  .edge-r{position:absolute;right:0;top:0;bottom:0;width:14px;background:var(--ec-red);z-index:30}
+  .progress-rail{position:absolute;top:0;left:14px;right:14px;height:7px;background:rgba(20,25,31,.1);z-index:35}
+  .progress-fill{height:100%;width:0%;background:var(--ec-yellow)}
+  .topbar{position:absolute;top:34px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center;z-index:20}
+  .brand{position:relative;display:inline-flex;align-items:center;gap:14px;background:var(--ec-ink);color:#fff;font-family:var(--ec-font-display);font-weight:900;font-size:24px;letter-spacing:.04em;padding:10px 22px 10px 12px;border-radius:14px;box-shadow:6px 6px 0 var(--ec-blue)}
+  .brand::after{content:"";position:absolute;top:-6px;right:-6px;width:15px;height:15px;border-radius:50%;background:var(--ec-red);border:3px solid var(--ec-bg)}
+  .brand-mark{width:38px;height:38px}
+  .sec-pill{background:var(--ec-surface);color:var(--ec-ink);border:3px solid var(--ec-ink);border-radius:14px;box-shadow:5px 5px 0 var(--ec-ink);padding:10px 20px;font-family:var(--ec-font-mono);font-weight:800;font-size:20px;letter-spacing:.04em;text-transform:uppercase}
+  .main{position:absolute;left:80px;right:80px;top:130px;bottom:150px;display:flex;flex-direction:column;gap:26px}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--ec-font-mono);font-weight:800;font-size:20px;color:var(--ec-red);text-transform:uppercase;letter-spacing:.06em}
+  .kicker i{width:14px;height:14px;border-radius:4px;background:var(--ec-red);display:inline-block}
+  .headline{font-family:var(--ec-font-display);font-weight:900;font-size:64px;line-height:1.04;letter-spacing:-.03em;margin-top:10px}
+  .hl{display:inline;padding:0 10px 3px;background-image:linear-gradient(to bottom,transparent 10%,var(--ec-yellow) 10%,var(--ec-yellow) 93%,transparent 93%);background-repeat:no-repeat;background-size:calc(var(--p-hl,0)*100%) 100%;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:8px}
+  .sub{font-size:26px;color:var(--ec-ink-soft);line-height:1.35;margin-top:8px}
+  .grid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:6px}
+  .watch{position:relative;background:var(--ec-surface);border:4px solid var(--ec-ink);border-radius:22px;box-shadow:8px 8px 0 var(--ec-ink);padding:30px 30px 26px;display:flex;flex-direction:column}
+  .watch.w1{box-shadow:8px 8px 0 var(--ec-blue)} .watch.w2{box-shadow:8px 8px 0 #8A6A00} .watch.w3{box-shadow:8px 8px 0 var(--ec-red)}
+  .watch .num{width:64px;height:64px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-family:var(--ec-font-display);font-weight:900;font-size:34px;color:#fff;border:3px solid var(--ec-ink);box-shadow:4px 4px 0 rgba(20,25,31,0.2);margin-bottom:18px}
+  .watch.w1 .num{background:var(--ec-blue)} .watch.w2 .num{background:var(--ec-yellow);color:var(--ec-ink)} .watch.w3 .num{background:var(--ec-red)}
+  .watch .title{font-family:var(--ec-font-display);font-weight:900;font-size:38px;line-height:1.12;color:var(--ec-ink);margin-bottom:14px}
+  .watch .desc{font-size:24px;line-height:1.42;color:var(--ec-ink-soft)}
+  .watch .tag{margin-top:auto;padding-top:18px;font-family:var(--ec-font-mono);font-size:14px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+  .watch.w1 .tag{color:var(--ec-blue)} .watch.w2 .tag{color:#8A6A00} .watch.w3 .tag{color:var(--ec-red)}
+  .footer-note{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:4px}
+  .subscribe{display:inline-flex;align-items:center;gap:12px;background:var(--ec-ink);color:#fff;padding:14px 22px;border-radius:14px;font-family:var(--ec-font-display);font-weight:900;font-size:24px;box-shadow:6px 6px 0 var(--ec-blue)}
+  .subscribe .dot{width:12px;height:12px;border-radius:50%;background:var(--ec-red)}
+  .source{display:inline-flex;align-items:center;gap:12px;font-family:var(--ec-font-mono);font-size:17px;color:var(--ec-ink-soft)}
+  .source-pill{background:var(--ec-blue);color:#fff;font-weight:800;padding:5px 12px;border-radius:8px;font-size:15px}
+  .cap-wrap{position:absolute;left:86px;right:86px;bottom:34px;display:flex;justify-content:center;z-index:25}
+  .cap-box{background:rgba(20,25,31,.96);color:#fff;border:3px solid rgba(255,255,255,.16);border-radius:16px;box-shadow:0 10px 28px rgba(0,0,0,.28);padding:16px 30px;font-size:30px;font-weight:700;line-height:1.25;text-align:center;max-width:1700px}
+  .cap-box .kw{color:var(--ec-ink);background:var(--ec-yellow);border-radius:6px;padding:0 8px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="edge-l"></div><div class="edge-r"></div>
+  <div class="progress-rail"><div class="progress-fill" id="pfill"></div></div>
+  <div class="topbar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 460 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="26" y="26" width="408" height="408" rx="64" fill="#14191F"/>
+        <rect x="78" y="274" width="268" height="58" rx="14" fill="#F2C94C"/>
+        <circle cx="204" cy="212" r="96" fill="#14191F" stroke="#FFFFFF" stroke-width="30"/>
+        <circle cx="204" cy="212" r="32" fill="#F2C94C"/>
+        <line x1="274" y1="282" x2="342" y2="350" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+        <circle cx="386" y="74" r="44" fill="#D63B2F" stroke="#F4F5F2" stroke-width="14"/>
+      </svg>
+      EN CONTEXTO
+    </div>
+    <div class="sec-pill">05 · QUÉ VIGILAR</div>
+  </div>
+
+  <div class="main">
+    <div>
+      <div class="kicker"><i></i>CIERRE · PRÓXIMOS DÍAS</div>
+      <div class="headline">Tres cosas para <span class="hl" id="hl1">vigilar</span></div>
+      <div class="sub">Lo que puede confirmar (o escalar) la crisis después del 28 de diciembre.</div>
+    </div>
+
+    <div class="grid">
+      <div class="watch w1" id="w1">
+        <div class="num">1</div>
+        <div class="title">¿Hay pruebas verificables?</div>
+        <div class="desc">Si Washington publica evidencia pública e independiente de los supuestos drones y misiles destruidos en Casablanca.</div>
+        <div class="tag">Evidencia · verificación independiente</div>
+      </div>
+
+      <div class="watch w2" id="w2">
+        <div class="num">2</div>
+        <div class="title">El Congreso responde</div>
+        <div class="desc">Qué hace el nuevo Congreso estadounidense frente al uso de fuerza militar sin autorización previa.</div>
+        <div class="tag">Control legislativo · autorización</div>
+      </div>
+
+      <div class="watch w3" id="w3">
+        <div class="num">3</div>
+        <div class="title">¿Contención o escalada?</div>
+        <div class="desc">Si La Habana contiene la crisis por vía diplomática o si Moscú y Pekín elevan la apuesta.</div>
+        <div class="tag">Diplomacia · geopolítica</div>
+      </div>
+    </div>
+
+    <div class="footer-note">
+      <div class="subscribe" id="sub"><span class="dot"></span>EN CONTEXTO · Sigue el expediente</div>
+      <div class="source"><span class="source-pill">ACTUALIZACIÓN</span> Apenas salga información oficial confirmada</div>
+    </div>
+  </div>
+
+  <div class="cap-wrap">
+    <div class="cap-box" id="caption">Tres señales definirán el siguiente capítulo: <span class="kw">pruebas, Congreso y reacción global</span>.</div>
+  </div>
+</div>
+
+<script>
+  const DURATION=12; const pfill=document.getElementById('pfill');
+  const hl1=document.getElementById('hl1'); const w1=document.getElementById('w1'); const w2=document.getElementById('w2'); const w3=document.getElementById('w3'); const sub=document.getElementById('sub');
+  const caption=document.getElementById('caption');
+  function clamp01(v){return Math.max(0,Math.min(1,v));}
+  function easeOut(t){t=clamp01(t);return 1-Math.pow(1-t,3);}
+  function pop(el,t,start,dur=0.8){const p=easeOut((t-start)/dur); el.style.opacity=p.toFixed(3); el.style.transform=`translateY(${((1-p)*28).toFixed(1)}px) scale(${(0.96+0.04*p).toFixed(3)})`;}
+  function render(t){
+    t=Math.max(0,Math.min(DURATION,Number(t)||0)); pfill.style.width=((t/DURATION)*100).toFixed(2)+'%';
+    hl1.style.setProperty('--p-hl', easeOut((t-0.4)/1.0).toFixed(3));
+    pop(w1,t,0.8,0.8); pop(w2,t,1.8,0.8); pop(w3,t,2.8,0.8);
+    const sp=easeOut((t-4.2)/0.8); sub.style.opacity=sp.toFixed(3); sub.style.transform=`translateY(${((1-sp)*14).toFixed(1)}px)`;
+    if(t<4) caption.innerHTML='Tres señales definirán el siguiente capítulo: <span class="kw">pruebas, Congreso y reacción global</span>.';
+    else if(t<8) caption.innerHTML='La pregunta clave: ¿habrá <span class="kw">evidencia verificable</span> de lo que EE. UU. dice haber destruido?';
+    else caption.innerHTML='En Contexto actualiza este expediente cuando haya <span class="kw">información oficial confirmada</span>.';
+  }
+  window.__hfSetTime=render; window.addEventListener('message',(e)=>{const d=e.data||{}; if(typeof d.t==='number') render(d.t);});
+  const t0=parseFloat(new URLSearchParams(location.search).get('t')); render(isNaN(t0)?0:t0);
+</script>
+</body>
+</html>

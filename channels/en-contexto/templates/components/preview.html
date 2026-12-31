@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>En Contexto — Kit Visual Animado (Pizarra Editorial · v1)</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #171A1F;
+    color: #F1F3F5;
+    font-family: var(--ec-font-body);
+    padding: 26px 32px 110px;
+  }
+  .page-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 18px;
+    border-bottom: 1px solid #2E3440; padding-bottom: 16px; margin-bottom: 22px;
+  }
+  .head-left { display: flex; align-items: center; gap: 16px; }
+  .head-logo { width: 58px; height: 58px; border-radius: 50%; border: 2px solid #F4F5F2; }
+  .page-head h1 { font-family: var(--ec-font-display); font-weight: 900; font-size: 22px; letter-spacing: -0.02em; }
+  .page-head p { color: #9CA3AF; font-size: 13px; margin-top: 2px; }
+  .pill-meta {
+    font-family: var(--ec-font-mono); font-size: 11px; font-weight: 700;
+    color: #F2C94C; border: 1px solid rgba(242,201,76,0.4); background: rgba(242,201,76,0.1);
+    padding: 6px 10px; border-radius: 8px;
+  }
+  .grid-2 { display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; margin-bottom: 20px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 0.72fr; gap: 20px; align-items: start; }
+  .frame-label {
+    font-family: var(--ec-font-mono); font-size: 11px; color: #9CA3AF;
+    margin-bottom: 6px; display: flex; justify-content: space-between;
+  }
+  .inner-16x9 {
+    position: absolute; inset: 15% 3.4% 14% 3.4%;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+  }
+  .hero-split {
+    position: absolute; inset: 15% 3.4% 14% 3.4%;
+    display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 18px; align-items: stretch;
+  }
+  .viz-box {
+    background: var(--ec-surface);
+    border: var(--ec-border);
+    border-radius: var(--ec-radius-lg);
+    box-shadow: var(--ec-shadow-ink);
+    padding: 12px;
+    display: flex; flex-direction: column;
+  }
+  .viz-title {
+    font-family: var(--ec-font-mono); font-size: clamp(8px, 0.95cqi, 11px);
+    font-weight: 800; color: var(--ec-blue); text-transform: uppercase;
+    letter-spacing: 0.05em; margin-bottom: 4px;
+  }
+  .dock {
+    position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%);
+    display: flex; align-items: center; gap: 12px;
+    background: rgba(20, 23, 28, 0.95); backdrop-filter: blur(10px);
+    border: 1px solid #3A404A; border-radius: 14px;
+    padding: 9px 16px; box-shadow: 0 12px 30px rgba(0,0,0,0.45); z-index: 99;
+  }
+  .dock button {
+    background: #2B303A; color: #FFFFFF; border: 1px solid #444B57;
+    padding: 6px 12px; border-radius: 10px;
+    font-family: var(--ec-font-mono); font-size: 11px; font-weight: 800; cursor: pointer;
+  }
+  .dock button.active { background: #F2C94C; color: #14191F; border-color: #F2C94C; }
+  .dock input[type="range"] { width: 170px; accent-color: #F2C94C; }
+  .pct { font-family: var(--ec-font-mono); font-size: 11px; color: #9CA3AF; width: 38px; text-align: right; }
+</style>
+</head>
+<body>
+
+<div class="page-head">
+  <div class="head-left">
+    <img class="head-logo" src="../../branding/logos/avatar-800.png" alt="Logo Modelo C">
+    <div>
+      <h1>En Contexto — Kit Visual Animado (Pizarra Editorial)</h1>
+      <p>Logo Modelo C (universal ES/EN) · Bordes redondeados (10–18 px) · Sombra dura #1E5B84 · Punto REC rojo</p>
+    </div>
+  </div>
+  <div class="pill-meta">MAQUETA DE COMPONENTES — DATOS ILUSTRATIVOS</div>
+</div>
+
+<!-- Row 1: Hero News Anchor + Bar Chart (Tech/AI or Economy) & Flow + Impact -->
+<div class="grid-2">
+  <div>
+    <div class="frame-label"><span>01 · ANCLA-NOTICIA + GRÁFICO (EJ: ECONOMÍA / IA)</span><span>16:9</span></div>
+    <div class="ec-stage" id="s1">
+      <div class="ec-topbar">
+        <div class="ec-brand"><span class="ec-brand-slot"></span>EN CONTEXTO<span class="ec-rec-dot"></span></div>
+        <div class="ec-section-tag">01 · QUÉ PASÓ</div>
+      </div>
+      <div class="hero-split">
+        <div class="ec-card has-rec" style="display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <div class="ec-kicker">NOTICIA DE REFERENCIA · EJEMPLO</div>
+            <h2 class="ec-headline">Qué cambia con una <span class="ec-hl">nueva regla</span> y quién paga el ajuste</h2>
+            <p class="ec-lead">Sirve igual para inflación, IA, impuestos o leyes. La noticia ancla; el contexto explica el mecanismo completo.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <span class="ec-aside">«Sí, suena simple… hasta que ves el contrato.»</span>
+            <div class="ec-source"><span class="ec-source-pill">FUENTE</span> Documento oficial · URL + fecha</div>
+          </div>
+        </div>
+        <div class="viz-box">
+          <div class="viz-title">Ejemplo · Comparativa de datos (barras)</div>
+          <div class="ec-viz" id="viz-bars"></div>
+        </div>
+      </div>
+      <div class="ec-caption">El titular resume el golpe; <span class="kw">el contexto</span> muestra quién lo paga.</div>
+    </div>
+  </div>
+
+  <div>
+    <div class="frame-label"><span>02 · CÓMO FUNCIONA + A QUIÉN AFECTA Y CÓMO</span><span>16:9</span></div>
+    <div class="ec-stage" id="s2">
+      <div class="ec-topbar">
+        <div class="ec-brand"><span class="ec-brand-slot"></span>EN CONTEXTO<span class="ec-rec-dot"></span></div>
+        <div class="ec-section-tag">02 · MECANISMO + IMPACTO</div>
+      </div>
+      <div class="inner-16x9">
+        <div class="ec-viz" id="viz-flow" style="height:50%;"></div>
+        <div class="ec-impact-grid">
+          <div class="ec-impact win">
+            <div class="ec-impact-kicker">▲ QUIÉN GANA</div>
+            <div class="ec-impact-title">Actores ya adaptados</div>
+            <div class="ec-impact-note">Aprovechan la nueva regla</div>
+          </div>
+          <div class="ec-impact lose">
+            <div class="ec-impact-kicker">▼ QUIÉN PIERDE</div>
+            <div class="ec-impact-title">Quien depende del modelo viejo</div>
+            <div class="ec-impact-note">Sube su costo operativo</div>
+          </div>
+          <div class="ec-impact direct">
+            <div class="ec-impact-kicker">◆ EN TU DÍA A DÍA</div>
+            <div class="ec-impact-title">Precio, empleo o servicio</div>
+            <div class="ec-impact-note">Efecto gradual en meses</div>
+          </div>
+        </div>
+      </div>
+      <div class="ec-caption">Cuando alguien dice <span class="kw">«nos beneficia a todos»</span>, revisa la tarjeta roja.</div>
+    </div>
+  </div>
+</div>
+
+<!-- Row 2: Timeline + Network Nodes + Optional Map + 9:16 Short Safe Zone -->
+<div class="grid-3">
+  <div>
+    <div class="frame-label"><span>03 · CRONOLOGÍA + RED DE ACTORES</span><span>16:9</span></div>
+    <div class="ec-stage" id="s3">
+      <div class="ec-topbar">
+        <div class="ec-brand"><span class="ec-brand-slot"></span>EN CONTEXTO<span class="ec-rec-dot"></span></div>
+        <div class="ec-section-tag">03 · CONTEXTO HISTÓRICO</div>
+      </div>
+      <div class="inner-16x9" style="gap:8px;">
+        <div class="viz-box" style="padding:8px 12px;height:40%;">
+          <div class="ec-viz" id="viz-timeline"></div>
+        </div>
+        <div class="viz-box" style="padding:8px 12px;height:56%;">
+          <div class="viz-title">Relación entre actores (empresas · regulador · usuarios)</div>
+          <div class="ec-viz" id="viz-nodes"></div>
+        </div>
+      </div>
+      <div class="ec-caption">Ninguna noticia nace ayer: <span class="kw">mira el recorrido</span>.</div>
+    </div>
+  </div>
+
+  <div>
+    <div class="frame-label"><span>04 · MÓDULO MAPA (SOLO SI EL TEMA ES GEOGRÁFICO)</span><span>Opcional</span></div>
+    <div class="ec-stage" id="s4">
+      <div class="ec-topbar">
+        <div class="ec-brand"><span class="ec-brand-slot"></span>EN CONTEXTO<span class="ec-rec-dot"></span></div>
+        <div class="ec-section-tag">MÓDULO OPCIONAL · MAPA</div>
+      </div>
+      <div class="hero-split" style="grid-template-columns:1fr;">
+        <div class="viz-box" style="padding:0;overflow:hidden;">
+          <div class="ec-viz" id="viz-map"></div>
+        </div>
+      </div>
+      <div class="ec-caption">Solo se activa cuando la noticia <span class="kw">ocurre en un mapa</span>.</div>
+    </div>
+  </div>
+
+  <div>
+    <div class="frame-label"><span>05 · SHORT 9:16 (SAFE ZONE)</span><span>85–88 s</span></div>
+    <div class="ec-stage ec-short" id="s5" style="margin:0 auto;">
+      <div class="ec-safe-outline"></div>
+      <div class="ec-topbar">
+        <div class="ec-brand" style="font-size:10px;"><span class="ec-brand-slot"></span>EN CONTEXTO<span class="ec-rec-dot"></span></div>
+      </div>
+      <div class="ec-short-content">
+        <div class="ec-card has-rec sm">
+          <div class="ec-kicker">EN 85 SEGUNDOS</div>
+          <h3 class="ec-headline" style="font-size:20px;margin:8px 0;">Lo que <span class="ec-hl">no te contaron</span> del titular</h3>
+          <p class="ec-lead" style="font-size:11px;">Cómo funciona y a quién le pega primero.</p>
+        </div>
+        <div class="ec-impact direct" style="padding:10px 12px;">
+          <div class="ec-impact-kicker">◆ IMPACTO CLAVE</div>
+          <div class="ec-impact-title" style="font-size:13px;">Mismo diseño redondeado en vertical</div>
+        </div>
+        <div class="ec-source"><span class="ec-source-pill">VER COMPLETO</span> En el canal</div>
+      </div>
+      <div class="ec-caption" style="font-size:12px;">Re-maquetado en <span class="kw">9:16</span>, nunca recortado.</div>
+    </div>
+  </div>
+</div>
+
+<!-- Floating Play/Pause + Slider + Mood Switcher (AGENTS.md §9) -->
+<div class="dock">
+  <button id="btn-play">▶ Play</button>
+  <input id="slider" type="range" min="0" max="100" value="100">
+  <span class="pct" id="pct">100%</span>
+  <button id="btn-ed" class="active">Editorial</button>
+  <button id="btn-cr">Modo Crisis</button>
+</div>
+
+<script src="svg-kits.js"></script>
+<script>
+  document.querySelectorAll(".ec-brand-slot").forEach(el => {
+    el.outerHTML = ECKit.brandMarkSvg(20);
+  });
+
+  const barsEl = document.getElementById("viz-bars");
+  const flowEl = document.getElementById("viz-flow");
+  const timeEl = document.getElementById("viz-timeline");
+  const nodesEl = document.getElementById("viz-nodes");
+  const mapEl = document.getElementById("viz-map");
+
+  const barData = [
+    { label: "2022", value: 38, display: "38", highlight: "muted" },
+    { label: "2023", value: 54, display: "54", highlight: "blue" },
+    { label: "2024", value: 49, display: "49", highlight: "blue" },
+    { label: "2025", value: 78, display: "78", highlight: "yellow" },
+    { label: "2026", value: 92, display: "92", highlight: "red" },
+  ];
+  const flowData = [
+    { num: "PASO 01", title: "La noticia", sub: "Hecho con fecha", tone: "blue" },
+    { num: "PASO 02", title: "El mecanismo", sub: "Reglas e incentivos", tone: "yellow" },
+    { num: "PASO 03", title: "El efecto", sub: "Quién paga o gana", tone: "red" },
+  ];
+  const timeData = [
+    { date: "T-3", label: "Origen", accent: false },
+    { date: "T-2", label: "Cambio", accent: false },
+    { date: "T-1", label: "Señal", accent: false },
+    { date: "HOY", label: "Titular", accent: true },
+  ];
+  const nodes = [
+    { id: "a", x: 96, y: 120, label: "EMPRESA", tone: "blue" },
+    { id: "b", x: 260, y: 58, label: "REGULADOR", tone: "yellow" },
+    { id: "c", x: 424, y: 120, label: "USUARIOS", tone: "red" },
+    { id: "d", x: 260, y: 184, label: "MERCADO", tone: "ink" },
+  ];
+  const edges = [
+    { from: "a", to: "b", tone: "blue" },
+    { from: "b", to: "c", tone: "red" },
+    { from: "a", to: "d", tone: "blue" },
+    { from: "d", to: "c", tone: "red" },
+  ];
+
+  let prog = 1, playing = false, raf = null, lastTs = 0;
+  const slider = document.getElementById("slider");
+  const pct = document.getElementById("pct");
+  const btnPlay = document.getElementById("btn-play");
+
+  function render(p) {
+    prog = Math.max(0, Math.min(1, p));
+    slider.value = Math.round(prog * 100);
+    pct.textContent = Math.round(prog * 100) + "%";
+
+    const hl = Math.max(0, Math.min(1, (prog - 0.08) / 0.42));
+    document.querySelectorAll(".ec-hl").forEach(el => el.style.setProperty("--p-hl", hl.toFixed(3)));
+    document.querySelectorAll(".ec-impact").forEach((el, i) => {
+      const local = Math.max(0, Math.min(1, (prog - 0.25 - (i % 3) * 0.14) / 0.35));
+      el.style.setProperty("--p-card", local.toFixed(3));
+    });
+
+    ECKit.drawBarChart(barsEl, barData, prog);
+    ECKit.drawFlowDiagram(flowEl, flowData, prog);
+    ECKit.drawTimeline(timeEl, timeData, prog);
+    ECKit.drawNetworkNodes(nodesEl, nodes, edges, prog);
+    ECKit.drawRouteMap(mapEl, { label: "PASO CLAVE" }, prog);
+  }
+
+  function tick(ts) {
+    if (!playing) return;
+    if (!lastTs) lastTs = ts;
+    const dt = (ts - lastTs) / 1000;
+    lastTs = ts;
+    let next = prog + dt * 0.28;
+    if (next > 1) next = 0;
+    render(next);
+    raf = requestAnimationFrame(tick);
+  }
+
+  btnPlay.onclick = () => {
+    playing = !playing;
+    btnPlay.textContent = playing ? "⏸ Pausa" : "▶ Play";
+    lastTs = 0;
+    if (playing) raf = requestAnimationFrame(tick);
+  };
+  slider.oninput = () => {
+    playing = false; btnPlay.textContent = "▶ Play";
+    render(slider.value / 100);
+  };
+
+  const btnEd = document.getElementById("btn-ed");
+  const btnCr = document.getElementById("btn-cr");
+  btnEd.onclick = () => {
+    document.documentElement.removeAttribute("data-mood");
+    btnEd.classList.add("active"); btnCr.classList.remove("active");
+    render(prog);
+  };
+  btnCr.onclick = () => {
+    document.documentElement.setAttribute("data-mood", "crisis");
+    btnCr.classList.add("active"); btnEd.classList.remove("active");
+    render(prog);
+  };
+
+  if (location.hash === "#crisis") btnCr.click();
+  render(1);
+</script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+{
+  "channel": "dato-a-dato",
+  "channel_alias": "dato-a-dato",
+  "status": "approved_scheduled",
+  "uses_ai": true,
+  "category_id": "27",
+  "language": "es",
+  "privacy": "private",
+  "made_for_kids": false,
+  "long": {
+    "file": "renders/pilot-delivery.mp4",
+    "thumbnail": "thumbnail/thumb-1280x720.png",
+    "title": "¿Sirve el «Triángulo de la Vida» en un sismo? Lo que dicen los datos",
+    "description": "En un sismo fuerte, mucha gente repite que no debes meterte bajo una mesa sino acostarte junto al sofá. En este episodio ponemos a prueba el «triángulo de la vida» paso a paso: de dónde salió, cómo viajan las ondas P y S, qué muestran los datos de lesiones frente a muertes por colapso, qué ocurre en una simulación 3D lateral y dónde está el detalle en casas de adobe o mampostería sin refuerzo.\n\nCapítulos:\n00:00 — Mito vs rechazo oficial (¿A o B?)\n00:55 — De dónde salió el «triángulo de la vida»\n01:41 — Ondas P vs ondas S y alerta temprana (ShakeAlert)\n02:49 — Lesiones no estructurales (NZ) vs muertes por colapso (global)\n04:19 — Prueba 3D: sacudida lateral y desplazamiento del sofá\n05:24 — ¿Sirve el marco de la puerta?\n06:21 — El detalle del adobe y la mampostería sin refuerzo\n07:35 — Qué sí funciona: Agacharse, cubrirse y sujetarse\n\nFuentes consultadas:\n- Wikipedia — Triangle of Life: https://en.wikipedia.org/wiki/Triangle_of_Life\n- USGS — What is the \"Triangle of Life\" and is it legitimate?: https://www.usgs.gov/faqs/what-is-the-triangle-life-and-it-legitimate\n- USGS — Earthquake Early Warning: https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning\n- Earthquake Country Alliance — Step 5: Drop, Cover, and Hold On: https://www.earthquakecountry.org/step5/\n- USGS Open-File Report 2008-1160: https://pubs.usgs.gov/of/2008/1160/\n- USGS — What should I do during an earthquake?: https://www.usgs.gov/faqs/what-should-i-do-during-earthquake\n\nLímites declarados: no existe ensayo controlado en personas por imposibilidad ética. Las cifras de 61% / 42% provienen de edificios comerciales estudiados en Nueva Zelanda (~90% lesiones leves), no de un promedio global residencial.\n\n#ciencia #mitovsrealidad",
+    "publish_at": "2026-12-26T22:00:00Z",
+    "tags": [
+      "triangulo de la vida",
+      "sismos",
+      "terremoto",
+      "ciencia",
+      "mitos",
+      "dato vs dato"
+    ],
+    "uses_ai": true,
+    "video_id": "xPmJ3m1GUMc",
+    "url": "https://youtu.be/xPmJ3m1GUMc",
+    "replaced_video_id": "agOSzI4dogc"
+  },
+  "shorts": [
+    {
+      "id": "short-1",
+      "file": "shorts/s1/renders/short-1-delivery.mp4",
+      "title": "¿Por qué falla el Triángulo de la Vida? #Shorts",
+      "description": "Acostarte junto al sofá parece lógico… hasta que llegan las ondas S y el mueble se desliza. ¿Qué sí recomiendan USGS, FEMA y la Cruz Roja? #ciencia #sismos\n\nVideo completo: https://youtu.be/xPmJ3m1GUMc",
+      "tags": [
+        "triangulo de la vida",
+        "sismos",
+        "mito",
+        "dato vs dato",
+        "shorts"
+      ],
+      "publish_at": "2026-12-27T22:00:00Z",
+      "linked_long": true,
+      "uses_ai": true,
+      "video_id": "cbhTklq1vRI",
+      "url": "https://youtu.be/cbhTklq1vRI"
+    },
+    {
+      "id": "short-2",
+      "file": "shorts/s2/renders/short-2-delivery.mp4",
+      "title": "La onda P te avisa antes del golpe #Shorts",
+      "description": "Un terremoto no llega en un solo golpe: la onda P corre más rápido que la onda S y permite alertas como ShakeAlert. #ciencia #sismos\n\nVideo completo: https://youtu.be/xPmJ3m1GUMc",
+      "tags": [
+        "onda p",
+        "onda s",
+        "shakealert",
+        "sismos",
+        "dato vs dato",
+        "shorts"
+      ],
+      "publish_at": "2026-12-28T22:00:00Z",
+      "linked_long": true,
+      "uses_ai": true,
+      "video_id": "ot_hIxZr60Y",
+      "url": "https://youtu.be/ot_hIxZr60Y"
+    },
+    {
+      "id": "short-3",
+      "file": "shorts/s3/renders/short-3-delivery.mp4",
+      "title": "¿El marco de la puerta es el lugar más seguro? #Shorts",
+      "description": "De niño muchos aprendimos a pararnos bajo el marco de la puerta. En edificios modernos no es más fuerte y la puerta golpea fuerte al batir. #ciencia #sismos\n\nVideo completo: https://youtu.be/xPmJ3m1GUMc",
+      "tags": [
+        "marco de la puerta",
+        "sismos",
+        "mitos",
+        "dato vs dato",
+        "shorts"
+      ],
+      "publish_at": "2026-12-30T22:00:00Z",
+      "linked_long": true,
+      "uses_ai": true,
+      "video_id": "uzL_c5wYNDc",
+      "url": "https://youtu.be/uzL_c5wYNDc"
+    }
+  ],
+  "channel_id": "UCEkX9kpk9QY8WRvDxEmUwqw"
+}

@@ -1,0 +1,103 @@
+episode: ep2-short-1-wwf
+title: ¿Traga más barcos el Triángulo de las Bermudas?
+channel: dato-a-dato
+target_duration_s: 84
+destination: channel
+lines:
+  - n: 1
+    scene: s1
+    voice: dialogue
+    speaker: MITO
+    text: ¡Hola! Soy Mito. ¿Sabías que ahí desaparecen más barcos que en cualquier otro mar?
+    pause_after_ms: 280
+    emotion: { emotion: happy, intensity: 0.50 }
+    emotion_context: saludo rápido y mito popular
+  - n: 2
+    scene: s1
+    voice: narration
+    text: ¡Y yo Dato! Spoiler, ese mapa ni siquiera existe de forma oficial.
+    pause_after_ms: 300
+    emotion: { emotion: happy, intensity: 0.52 }
+    emotion_context: saludo y giro simpático
+    claims: [c-no-oficial-noaa]
+  - n: 3
+    scene: s1
+    voice: narration
+    text: La agencia oceánica de Estados Unidos confirma que ningún organismo geográfico reconoce al Triángulo de las Bermudas.
+    pause_after_ms: 300
+    emotion: { emotion: happy, intensity: 0.48 }
+    claims: [c-no-oficial-noaa]
+  - n: 4
+    scene: s1
+    voice: dialogue
+    speaker: MITO
+    text: Vale, pero aunque no esté en un mapa, ¿no se hunden más barcos ahí?
+    pause_after_ms: 320
+    emotion: { emotion: surprised, intensity: 0.42 }
+    emotion_context: duda razonable del espectador
+  - n: 5
+    scene: s1
+    voice: narration
+    text: En dos mil trece, el Fondo Mundial para la Naturaleza analizó quince años de accidentes marítimos.
+    pause_after_ms: 280
+    emotion: { emotion: happy, intensity: 0.48 }
+    claims: [c-wwf-2013-no-top10]
+  - n: 6
+    scene: s1
+    voice: narration
+    text: ¿El resultado? Ni siquiera entró en los diez mares más peligrosos del planeta.
+    pause_after_ms: 340
+    emotion: { emotion: surprised, intensity: 0.45 }
+    emotion_context: dato central sorprendente
+    claims: [c-wwf-2013-no-top10]
+  - n: 7
+    scene: s1
+    voice: narration
+    text: Los verdaderos puntos críticos fueron el mar de China Meridional, el Mediterráneo Oriental y el mar del Norte.
+    pause_after_ms: 280
+    emotion: { emotion: happy, intensity: 0.48 }
+    claims: [c-wwf-2013-no-top10]
+  - n: 8
+    scene: s1
+    voice: narration
+    text: Solo el mar del Norte supera los ciento veinte mil tránsitos de barcos al año.
+    pause_after_ms: 280
+    emotion: { emotion: happy, intensity: 0.48 }
+    claims: [c-wwf-2013-no-top10]
+  - n: 9
+    scene: s1
+    voice: narration
+    text: Es como una autopista llena. Hay más choques en total porque pasan miles, no porque el asfalto cobre peaje en almas.
+    pause_after_ms: 320
+    emotion: { emotion: happy, intensity: 0.50 }
+    emotion_context: analogía con humor ligero
+    claims: [c-no-oficial-noaa]
+  - n: 10
+    scene: s1
+    voice: dialogue
+    speaker: MITO
+    text: O sea, mucho tráfico y cero portales mágicos.
+    pause_after_ms: 320
+    emotion: { emotion: happy, intensity: 0.48 }
+    emotion_context: comprensión simpática
+  - n: 11
+    scene: s1
+    voice: narration
+    text: La Guardia Costera lo resume claro. No encontró nada distinto de causas físicas normales.
+    pause_after_ms: 300
+    emotion: { emotion: happy, intensity: 0.46 }
+    claims: [c-uscg-causas-fisicas]
+  - n: 12
+    scene: s1
+    voice: narration
+    text: El mito nació en mil novecientos sesenta y cuatro en una revista, y un bibliotecario lo desmontó en el setenta y cinco revisando bitácoras reales.
+    pause_after_ms: 300
+    emotion: { emotion: happy, intensity: 0.48 }
+    claims: [c-origen-mito]
+  - n: 13
+    scene: s1
+    voice: narration
+    text: En el video completo del canal revisamos Vuelo diecinueve, el Cyclops y las olas gigantes. Pásate a verlo.
+    pause_after_ms: 850
+    emotion: { emotion: happy, intensity: 0.50 }
+    emotion_context: CTA cálido hacia el video largo

@@ -1,0 +1,111 @@
+{
+  "total_duration_s": 1621.413,
+  "ffprobe_duration_s": 1620.595,
+  "diff_s": 0.818,
+  "scenes": [
+    {
+      "scene": "prologo",
+      "start_idx": 0,
+      "end_idx": 18,
+      "start_s": 0.0,
+      "end_s": 94.226,
+      "first_text": "Antes de que la humanidad encendiera su primer fuego, la galaxia ya conocía una guerra que no dejó nombre para los vivos.",
+      "duration_s": 94.226
+    },
+    {
+      "scene": "relato-1",
+      "start_idx": 19,
+      "end_idx": 83,
+      "start_s": 94.906,
+      "end_s": 497.239,
+      "first_text": "El viento de aquella dinastía no traía lluvia.",
+      "duration_s": 402.333
+    },
+    {
+      "scene": "relato-1-intervencion",
+      "start_idx": 84,
+      "end_idx": 95,
+      "start_s": 498.059,
+      "end_s": 582.177,
+      "first_text": "Mira qué fácil es engañarse cuando el sufrimiento no tiene respuesta.",
+      "duration_s": 84.118
+    },
+    {
+      "scene": "relato-2",
+      "start_idx": 96,
+      "end_idx": 166,
+      "start_s": 582.857,
+      "end_s": 1016.48,
+      "first_text": "Menkhur había pasado media vida entre el ruido de los martillos y el olor amargo de la ceniza mineral.",
+      "duration_s": 433.623
+    },
+    {
+      "scene": "relato-2-intervencion",
+      "start_idx": 167,
+      "end_idx": 181,
+      "start_s": 1017.16,
+      "end_s": 1104.791,
+      "first_text": "Escucha el peso de los hornos apagados.",
+      "duration_s": 87.631
+    },
+    {
+      "scene": "relato-3",
+      "start_idx": 182,
+      "end_idx": 236,
+      "start_s": 1105.471,
+      "end_s": 1478.782,
+      "first_text": "Ilyrae nunca conoció una galaxia en paz.",
+      "duration_s": 373.311
+    },
+    {
+      "scene": "relato-3-intervencion",
+      "start_idx": 237,
+      "end_idx": 245,
+      "start_s": 1479.602,
+      "end_s": 1541.081,
+      "first_text": "Ahí tienes el tercer espejo.",
+      "duration_s": 61.479
+    },
+    {
+      "scene": "epilogo",
+      "start_idx": 246,
+      "end_idx": 257,
+      "start_s": 1541.761,
+      "end_s": 1620.593,
+      "first_text": "Volvamos ahora al principio, aquí afuera, donde el tiempo se mira de un solo golpe.",
+      "duration_s": 78.832
+    }
+  ],
+  "spoken_cues": {
+    "intro_anchor": {
+      "index": 15,
+      "start_s": 71.584,
+      "end_s": 76.784,
+      "text": "Y aquí, en Desde el Inmaterium, no abrimos el pasado para admirar ruinas bonitas."
+    },
+    "relato1_moraleja": {
+      "index": 88,
+      "start_s": 538.678,
+      "end_s": 547.018,
+      "text": "Cuando una corte no sabe curar la herida de su propia casa, inventa un enemigo en el cielo para no mirar el polvo que tiene en las manos."
+    },
+    "relato2_moraleja": {
+      "index": 173,
+      "start_s": 1057.61,
+      "end_s": 1066.13,
+      "text": "Si entregas lo que te hace humano para ganar la guerra, cuando por fin caiga tu enemigo ya no quedará nadie dentro de la armadura para celebrar la paz."
+    },
+    "relato3_moraleja": {
+      "index": 241,
+      "start_s": 1512.872,
+      "end_s": 1524.246,
+      "text": "A veces el vencedor no conquista un mundo sano; hereda las ruinas envenenadas de la guerra que ganó y aprende demasiado tarde que el arma que te salvó sigue encendida dentro de casa."
+    },
+    "outro_cta": {
+      "index": 256,
+      "start_s": 1603.477,
+      "end_s": 1608.943,
+      "text": "Si quieres seguir abriendo estos archivos antiguos conmigo, suscríbete a Desde el Inmaterium."
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "channel_alias": "en-contexto",
+  "channel": "en-contexto",
+  "channel_id": "UCzvF7EI0u0_qZHATSyBtq9g",
+  "status": "uploaded_scheduled",
+  "privacy": "private",
+  "category_id": "25",
+  "language": "es",
+  "made_for_kids": false,
+  "uses_ai": true,
+  "long": {
+    "video_id": "Zr7lcDdrz_A",
+    "url": "https://youtu.be/Zr7lcDdrz_A",
+    "file": "renders/pilot-delivery.mp4",
+    "thumbnail": "thumbnail/thumb-1280x720.png",
+    "thumbnail_status": "pending_phone_verification_403",
+    "title": "Un secador de pelo burló controles de chips de IA: la ley 331–0 explicada",
+    "description": "Para burlar controles sobre chips de inteligencia artificial, alguien usó un secador de pelo — y está en documentos del Departamento de Justicia de Estados Unidos. El 21 de diciembre de 2026, el Congreso aprobó la ley S. 6088 (Export Controls Modernization Act) por unanimidad en el Senado y 331–0 en la Cámara.\n\nEn este episodio de En Contexto te explicamos qué pasó realmente, cómo funciona el nuevo candado (Blackwell, H200, verificación en 1 año sin botón de apagado remoto, cierre de la nube a 12M TPP y sanciones duplicadas) y a quién afecta y cómo: Nvidia, centros de datos, aliados europeos, China y el precio de los servicios de IA.\n\nFuentes principales (dic 2026):\n- U.S. Department of Justice (caso Ting-Wei \"Willy\" Sun)\n- CBS News / 60 Minutes (caso Megaspeed / Singapur)\n- Baker McKenzie, Kelley Drye, Legal500, Manufacturing Dive (S. 6088)\n- TradingKey / HeyGotrade (reacción NVDA, 22 dic 2026)\n- Corp-Intl (reacción UE / Países Bajos / China)\n\nCréditos fotográficos (CC / Dominio Público):\n- Jensen Huang: Anders Eidesvik (CC BY 4.0) via Wikimedia Commons\n- Donald Trump: White House / Daniel Torok (Dominio Público, LOC)\n- Capitolio EE. UU.: Bernt Rostad (CC BY 2.0) via Flickr\n- K. Shanmugam: UK FCDO (CC BY 2.0, recortada) via Flickr\n- Depto. de Justicia EE. UU.: Ken Lund (CC BY-SA 2.0) via Flickr\n- Nvidia HQ: Coolcaesar (CC BY-SA 4.0, redimensionada) via Wikimedia Commons\n- Singapur skyline: Jo@net (CC BY 2.0) via Flickr\n- UE / Berlaymont: Eoghan OLionnain (CC BY-SA 2.0) via Flickr\n- Gran Salón del Pueblo (Pekín): IQRemix (CC BY-SA 2.0) via Flickr\n\n#EnContexto #NoticiasExplicadas #Nvidia",
+    "tags": [
+      "en contexto",
+      "noticias explicadas",
+      "nvidia",
+      "chips ia",
+      "export controls modernization act",
+      "s 6088",
+      "trump",
+      "china",
+      "inteligencia artificial"
+    ],
+    "publish_at": "2026-12-28T00:00:00Z"
+  },
+  "shorts": [
+    {
+      "file": "shorts/short-1/renders/short-1-delivery.mp4",
+      "title": "Un secador de pelo burló los controles de chips de IA #Shorts",
+      "description": "Según documentos del Departamento de Justicia de EE. UU., usaron un secador de pelo para despegar etiquetas de serie y engañar inspecciones de chips de IA.\n\nAnálisis completo de la ley S. 6088 y a quién afecta en el video largo del canal En Contexto.\n\n#EnContexto #NoticiasExplicadas #Nvidia\n\nVideo completo: https://youtu.be/Zr7lcDdrz_A",
+      "tags": [
+        "en contexto",
+        "noticias explicadas",
+        "nvidia",
+        "chips ia",
+        "shorts"
+      ],
+      "linked_long": true,
+      "publish_at": "2026-12-29T00:00:00Z",
+      "video_id": "ZtrspC765Uk",
+      "url": "https://youtu.be/ZtrspC765Uk"
+    },
+    {
+      "file": "shorts/short-2/renders/short-2-delivery.mp4",
+      "title": "La nueva ley de chips IA NO trae botón de apagado #Shorts",
+      "description": "La ley S. 6088 exige verificación de ubicación en 1 año y cierra el atajo de la nube (12M TPP), pero prohíbe exigir botones de apagado remoto.\n\nDesglose completo con fuentes en el video largo del canal En Contexto.\n\n#EnContexto #NoticiasExplicadas #IA\n\nVideo completo: https://youtu.be/Zr7lcDdrz_A",
+      "tags": [
+        "en contexto",
+        "noticias explicadas",
+        "chips ia",
+        "inteligencia artificial",
+        "shorts"
+      ],
+      "linked_long": true,
+      "publish_at": "2026-12-30T00:00:00Z",
+      "video_id": "6u_FpjJepSg",
+      "url": "https://youtu.be/6u_FpjJepSg"
+    },
+    {
+      "file": "shorts/short-3/renders/short-3-delivery.mp4",
+      "title": "Trump amagó con vetar… y votaron 331 a 0 #Shorts",
+      "description": "Tras el voto unánime en el Senado y 331–0 en la Cámara, Trump anunció que planea firmarla. Nvidia cayó ~4,6% el 22 de diciembre y China amenazó represalias.\n\nMira el análisis completo en el video largo del canal En Contexto.\n\n#EnContexto #NoticiasExplicadas #Nvidia\n\nVideo completo: https://youtu.be/Zr7lcDdrz_A",
+      "tags": [
+        "en contexto",
+        "noticias explicadas",
+        "trump",
+        "nvidia",
+        "shorts"
+      ],
+      "linked_long": true,
+      "publish_at": "2027-01-01T00:00:00Z",
+      "video_id": "X0Xj4j7gtaE",
+      "url": "https://youtu.be/X0Xj4j7gtaE"
+    }
+  ]
+}

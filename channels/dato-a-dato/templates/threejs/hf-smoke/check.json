@@ -1,0 +1,205 @@
+[hyperframes] Could not persist telemetry config: ENOENT: no such file or directory, mkdir '/home/juanvs23/.hyperframes'. Canary cohort assignment will not be stable across runs.
+
+  Hyperframes collects usage data to improve the tool, anonymous until you sign in.
+  File paths and composition content are never collected.
+  If you sign in to HeyGen, your account (email and username) is linked to your usage.
+
+  Disable anytime: hyperframes telemetry disable
+
+[hyperframes] check: the report is saved to /mnt/1TB/IA/video-channels/channel-studio/channels/dato-a-dato/templates/threejs/hf-smoke/.hyperframes/artifacts/checks/42afa811-0738-4c86-a6da-ee9f40675470.json when the check ends, unless a warning says it could not be saved
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[hyperframes] check: starting Chrome
+[hyperframes] Chrome could not start with its sandbox on this host (user namespaces are likely restricted), so it runs without it. Set HYPERFRAMES_CHROME_SANDBOX=0 to skip the sandboxed attempt.
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Intel)" renderer="ANGLE (Intel, Mesa Intel(R) Graphics (RPL-P), OpenGL ES 3.2)")
+[hyperframes] check: loading the page
+[hyperframes] check: waiting for the page to be ready
+[hyperframes] check: checking samples
+[hyperframes] check: samples 1/9
+[hyperframes] check: samples 2/9
+[hyperframes] check: samples 3/9
+[hyperframes] check: samples 4/9
+[hyperframes] check: samples 5/9
+[hyperframes] check: samples 6/9
+[hyperframes] check: samples 7/9
+[hyperframes] check: samples 8/9
+[hyperframes] check: samples 9/9
+[hyperframes] check: running the overlap pass
+[hyperframes] check: craft 1/40
+[hyperframes] check: craft 2/40
+[hyperframes] check: craft 3/40
+[hyperframes] check: craft 4/40
+[hyperframes] check: craft 5/40
+[hyperframes] check: craft 6/40
+[hyperframes] check: craft 7/40
+[hyperframes] check: craft 8/40
+[hyperframes] check: craft 9/40
+[hyperframes] check: craft 10/40
+[hyperframes] check: craft 11/40
+[hyperframes] check: craft 12/40
+[hyperframes] check: craft 13/40
+[hyperframes] check: craft 14/40
+[hyperframes] check: craft 15/40
+[hyperframes] check: craft 16/40
+[hyperframes] check: craft 17/40
+[hyperframes] check: craft 18/40
+[hyperframes] check: craft 19/40
+[hyperframes] check: craft 20/40
+[hyperframes] check: craft 21/40
+[hyperframes] check: craft 22/40
+[hyperframes] check: craft 23/40
+[hyperframes] check: craft 24/40
+[hyperframes] check: craft 25/40
+[hyperframes] check: craft 26/40
+[hyperframes] check: craft 27/40
+[hyperframes] check: craft 28/40
+[hyperframes] check: craft 29/40
+[hyperframes] check: craft 30/40
+[hyperframes] check: craft 31/40
+[hyperframes] check: craft 32/40
+[hyperframes] check: craft 33/40
+[hyperframes] check: craft 34/40
+[hyperframes] check: craft 35/40
+[hyperframes] check: craft 36/40
+[hyperframes] check: craft 37/40
+[hyperframes] check: craft 38/40
+[hyperframes] check: craft 39/40
+[hyperframes] check: craft 40/40
+[hyperframes] check: overlap 1/5
+[hyperframes] check: overlap 2/5
+[hyperframes] check: overlap 3/5
+[hyperframes] check: overlap 4/5
+[hyperframes] check: overlap 5/5
+[hyperframes] check: checking samples
+[hyperframes] check: analyze 0/3
+[hyperframes] check: analyzing the samples
+[hyperframes] check: analyze 1/3
+[hyperframes] check: analyze 2/3
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 5,
+    "samples": [
+      0.278,
+      0.833,
+      1.389,
+      1.944,
+      2.5,
+      3.056,
+      3.611,
+      4.167,
+      4.722
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.278,
+      1.389,
+      2.5,
+      3.611,
+      4.722
+    ],
+    "checked": 15,
+    "passed": 15
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 40
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "42afa811-0738-4c86-a6da-ee9f40675470",
+    "revision": null,
+    "report": "/mnt/1TB/IA/video-channels/channel-studio/channels/dato-a-dato/templates/threejs/hf-smoke/.hyperframes/artifacts/checks/42afa811-0738-4c86-a6da-ee9f40675470.json",
+    "attribution": "inputs-changed"
+  },
+  "_meta": {
+    "version": "0.9.104",
+    "updateAvailable": false
+  }
+}
+[hyperframes] check: report saved to /mnt/1TB/IA/video-channels/channel-studio/channels/dato-a-dato/templates/threejs/hf-smoke/.hyperframes/artifacts/checks/42afa811-0738-4c86-a6da-ee9f40675470.json

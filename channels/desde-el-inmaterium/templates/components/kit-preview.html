@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Desde el Inmaterium — Kit Visual v1 (brand.yaml · Archivo Imperial)</title>
+<style>
+  @font-face {
+    font-family: 'Cinzel';
+    src: url('../../branding/fonts/cinzel-400-normal-latin.woff2') format('woff2');
+    font-weight: 400; font-display: block;
+  }
+  @font-face {
+    font-family: 'Cinzel';
+    src: url('../../branding/fonts/cinzel-700-normal-latin.woff2') format('woff2');
+    font-weight: 700; font-display: block;
+  }
+  @font-face {
+    font-family: 'Cinzel';
+    src: url('../../branding/fonts/cinzel-900-normal-latin.woff2') format('woff2');
+    font-weight: 900; font-display: block;
+  }
+  @font-face {
+    font-family: 'IM Fell English';
+    src: url('../../branding/fonts/imfellenglish-400-normal-latin.woff2') format('woff2');
+    font-weight: 400; font-display: block;
+  }
+  @font-face {
+    font-family: 'IM Fell English';
+    src: url('../../branding/fonts/imfellenglish-400-italic-latin.woff2') format('woff2');
+    font-weight: 400; font-style: italic; font-display: block;
+  }
+  :root {
+    --void: #0A0A0A;
+    --obsidian: #141210;
+    --iron: #1E1B18;
+    --iron-light: #2A2520;
+    --parchment: #E6D8B5;
+    --bone: #F2E8D5;
+    --auric-gold: #D4AF37;
+    --brass: #8A6A2F;
+    --wax-seal: #7A1F1C;
+    --verdigris: #5D7F73;
+    --steel: #B8B2A8;
+    --title: 'Cinzel', Georgia, serif;
+    --prose: 'IM Fell English', Georgia, serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0d0c0a; color: var(--bone); font-family: var(--prose); padding: 22px 24px 110px; min-height: 100vh; }
+  header { max-width: 1280px; margin: 0 auto 14px; display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid rgba(212,175,55,0.28); padding-bottom: 10px; }
+  header h1 { font-family: var(--title); font-size: 24px; letter-spacing: 0.08em; color: var(--bone); }
+  header .meta { font-family: var(--title); font-size: 11px; letter-spacing: 0.2em; color: var(--auric-gold); text-transform: uppercase; }
+  .bar { max-width: 1280px; margin: 0 auto 14px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .di-btn { background: var(--iron); color: var(--steel); border: 1px solid rgba(212,175,55,0.28); padding: 8px 14px; font-family: var(--title); font-size: 12px; letter-spacing: 0.08em; cursor: pointer; }
+  .di-btn.active, .di-btn:hover { background: var(--auric-gold); color: var(--void); border-color: var(--auric-gold); }
+
+  .stage {
+    max-width: 1280px; margin: 0 auto; aspect-ratio: 16/9; position: relative; overflow: hidden;
+    background:
+      radial-gradient(ellipse at 50% 42%, rgba(212,175,55,0.10), transparent 64%),
+      linear-gradient(160deg, var(--obsidian) 0%, var(--void) 100%);
+    border: 1px solid rgba(212,175,55,0.34);
+    box-shadow: 0 28px 70px rgba(0,0,0,0.8);
+  }
+  .scene { position: absolute; inset: 0; display: none; }
+  .scene.active { display: block; }
+  .border-frame { position: absolute; inset: 28px; border: 1px solid rgba(212,175,55,0.22); pointer-events: none; }
+
+  /* 1. Marquee */
+  .mq {
+    position: absolute; top: 58px; left: 68px;
+    background: linear-gradient(90deg, rgba(30,27,24,0.96) 0%, rgba(20,18,16,0.72) 100%);
+    border-left: 5px solid var(--auric-gold);
+    border-top: 1px solid rgba(212,175,55,0.32);
+    border-bottom: 1px solid rgba(212,175,55,0.32);
+    padding: 18px 46px 20px 28px;
+    box-shadow: 0 18px 44px rgba(0,0,0,0.72);
+  }
+  .mq-eye { font-family: var(--title); font-size: 14px; letter-spacing: 0.24em; color: var(--auric-gold); text-transform: uppercase; margin-bottom: 6px; }
+  .mq-title { font-family: var(--title); font-size: 42px; font-weight: 700; color: var(--bone); letter-spacing: 0.05em; }
+  .mq-rule { height: 2px; background: linear-gradient(90deg, var(--auric-gold), transparent); margin-top: 10px; transform-origin: left center; }
+
+  /* 2. Intro overlay */
+  .intro { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 14px; }
+  .seal-img { width: 118px; height: 118px; border-radius: 50%; object-fit: cover; border: 2px solid var(--auric-gold); box-shadow: 0 0 36px rgba(122,31,28,0.55); }
+  .in-eye { font-family: var(--title); font-size: 16px; letter-spacing: 0.28em; color: var(--auric-gold); text-transform: uppercase; }
+  .in-title { font-family: var(--title); font-size: 66px; font-weight: 900; letter-spacing: 0.1em; color: var(--bone); text-transform: uppercase; line-height: 1; }
+  .in-rule { width: 280px; height: 2px; background: linear-gradient(90deg, transparent, var(--auric-gold), transparent); }
+  .in-bridge { font-family: var(--prose); font-style: italic; font-size: 27px; color: var(--parchment); max-width: 780px; line-height: 1.3; }
+
+  /* 3. Moraleja / Intervención card */
+  .card {
+    position: absolute; bottom: 74px; left: 50%; transform: translateX(-50%);
+    width: 900px;
+    background: rgba(30,27,24,0.94);
+    border: 1px solid rgba(212,175,55,0.42);
+    border-top: 3px solid var(--wax-seal);
+    padding: 26px 40px;
+    text-align: center;
+    box-shadow: 0 22px 54px rgba(0,0,0,0.78);
+  }
+  .card-eye { font-family: var(--title); font-size: 13px; letter-spacing: 0.26em; color: var(--auric-gold); text-transform: uppercase; margin-bottom: 10px; }
+  .card-quote { font-family: var(--prose); font-style: italic; font-size: 28px; color: var(--bone); line-height: 1.35; }
+
+  /* 4. Outro 2 elem. */
+  .outro { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 72px 86px 74px; text-align: center; }
+  .outro-eye { font-family: var(--title); font-size: 15px; letter-spacing: 0.26em; color: var(--auric-gold); text-transform: uppercase; }
+  .outro-title { font-family: var(--title); font-size: 46px; font-weight: 700; color: var(--bone); margin-top: 8px; letter-spacing: 0.06em; }
+  .outro-grid { display: flex; align-items: center; justify-content: center; gap: 76px; }
+  .slot-next { width: 440px; height: 248px; border: 1.5px dashed rgba(212,175,55,0.58); background: rgba(30,27,24,0.65); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+  .slot-next .k { font-family: var(--title); font-size: 12px; letter-spacing: 0.22em; color: var(--auric-gold); }
+  .slot-next .v { font-family: var(--prose); font-size: 24px; color: var(--parchment); }
+  .slot-sub { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .sub-btn { font-family: var(--title); font-size: 17px; letter-spacing: 0.18em; color: var(--bone); border: 2px solid var(--wax-seal); background: rgba(122,31,28,0.82); padding: 12px 28px; }
+  .outro-foot { font-family: var(--prose); font-style: italic; font-size: 22px; color: var(--steel); }
+
+  .dock { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: rgba(20,18,16,0.94); border: 1px solid rgba(212,175,55,0.35); border-radius: 999px; padding: 10px 20px; display: flex; align-items: center; gap: 14px; z-index: 100; }
+  .dock button { background: var(--auric-gold); color: var(--void); border: none; border-radius: 999px; padding: 7px 16px; font-family: var(--title); font-size: 12px; font-weight: 700; cursor: pointer; min-width: 92px; }
+  .dock input[type=range] { width: 300px; accent-color: var(--auric-gold); cursor: pointer; }
+  .dock .pct { font-family: var(--title); font-size: 12px; color: var(--bone); min-width: 44px; text-align: right; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Desde el Inmaterium — Kit Visual v1</h1>
+    <div class="meta">Archivo Imperial · Cinzel + IM Fell English · brand.yaml</div>
+  </header>
+  <div class="bar">
+    <button class="di-btn" data-scene="0">1 · Marquesina de Relato</button>
+    <button class="di-btn active" data-scene="1">2 · Cortina Intro (post-prólogo)</button>
+    <button class="di-btn" data-scene="2">3 · Cartela del Bibliotecario</button>
+    <button class="di-btn" data-scene="3">4 · Cortina Outro (2 elem.)</button>
+  </div>
+  <div class="stage">
+    <div class="border-frame"></div>
+    <div class="scene" id="scene-0">
+      <div class="mq" id="mqBox">
+        <div class="mq-eye">Relato I · Guerra en el Cielo</div>
+        <div class="mq-title">La Primera Petición</div>
+        <div class="mq-rule" id="mqRule"></div>
+      </div>
+    </div>
+    <div class="scene active" id="scene-1">
+      <div class="intro" id="inBox">
+        <img class="seal-img" src="../../branding/logos/sello-lacre-v2.jpg" alt="Sello" />
+        <div class="in-eye">Archivo del Inmaterium</div>
+        <div class="in-title">Desde el Inmaterium</div>
+        <div class="in-rule"></div>
+        <div class="in-bridge">«Tres testigos distintos de una guerra que rompió el cielo antes de que la humanidad encendiera su primer fuego.»</div>
+      </div>
+    </div>
+    <div class="scene" id="scene-2">
+      <div class="card" id="cardBox">
+        <div class="card-eye">El Bibliotecario Negro</div>
+        <div class="card-quote">«Si entregas lo que te hace humano para ganar la guerra, cuando por fin caiga tu enemigo ya no quedará nadie dentro de la armadura para celebrar la paz.»</div>
+      </div>
+    </div>
+    <div class="scene" id="scene-3">
+      <div class="outro">
+        <div>
+          <div class="outro-eye">El archivo sigue abierto</div>
+          <div class="outro-title">Continúa en el Inmaterium</div>
+        </div>
+        <div class="outro-grid">
+          <div class="slot-next"><div class="k">SIGUIENTE ARCHIVO</div><div class="v">Espacio reservado para tarjeta</div></div>
+          <div class="slot-sub">
+            <img class="seal-img" style="width:110px;height:110px" src="../../branding/logos/sello-lacre-v2.jpg" alt="Sello" />
+            <div class="sub-btn">SUSCRIBIRSE</div>
+          </div>
+        </div>
+        <div class="outro-foot">«La próxima vez miraremos a quienes despiertan sesenta millones de años después.»</div>
+      </div>
+    </div>
+  </div>
+  <div class="dock">
+    <button id="playBtn">▶ PLAY</button>
+    <input id="slider" type="range" min="0" max="1000" value="1000" />
+    <span class="pct" id="pct">100%</span>
+  </div>
+<script>
+  let active = 1, p = 1, playing = false, lastT = null;
+  const DUR = 3600;
+  const btns = [...document.querySelectorAll('.di-btn')];
+  const scenes = [...document.querySelectorAll('.scene')];
+  const playBtn = document.getElementById('playBtn');
+  const slider = document.getElementById('slider');
+  const pct = document.getElementById('pct');
+  const clamp = (v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+  const ease = t => 1 - Math.pow(1 - t, 3);
+  function render(val) {
+    const e = ease(val);
+    document.getElementById('mqBox').style.opacity = e;
+    document.getElementById('mqRule').style.transform = `scaleX(${e})`;
+    document.getElementById('inBox').style.opacity = e;
+    document.getElementById('cardBox').style.opacity = e;
+  }
+  function setP(v){ p=clamp(v); slider.value=Math.round(p*1000); pct.textContent=Math.round(p*100)+'%'; render(p); }
+  function tick(ts){ if(!playing)return; if(lastT===null)lastT=ts; const n=p+(ts-lastT)/DUR; lastT=ts; if(n>=1){setP(1);playing=false;playBtn.textContent='▶ PLAY';lastT=null;return;} setP(n); requestAnimationFrame(tick); }
+  btns.forEach(b=>b.addEventListener('click',()=>{active=Number(b.dataset.scene);btns.forEach(x=>x.classList.toggle('active',x===b));scenes.forEach((s,i)=>s.classList.toggle('active',i===active));playing=false;playBtn.textContent='▶ PLAY';lastT=null;setP(1);}));
+  playBtn.addEventListener('click',()=>{if(p>=1)setP(0);playing=!playing;playBtn.textContent=playing?'⏸ PAUSA':'▶ PLAY';lastT=null;if(playing)requestAnimationFrame(tick);});
+  slider.addEventListener('input',()=>{playing=false;playBtn.textContent='▶ PLAY';lastT=null;setP(Number(slider.value)/1000);});
+  window.setKitProgress = setP; setP(1);
+</script>
+</body>
+</html>

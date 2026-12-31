@@ -1,0 +1,107 @@
+title: mito_v3_patch
+lines:
+- voice: dato-mito-v3
+  text: Si tiembla fuerte, nunca te metas bajo una mesa.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: dato-mito-v3
+  text: Acuéstate al lado del sofá, porque ahí queda un hueco.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: dato-mito-v3
+  text: Un momento.
+  pause_after_ms: 600
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: dato-mito-v3
+  text: ¿Por qué tanta gente lo sigue compartiendo para salvar vidas?
+  pause_after_ms: 750
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: dato-mito-v3
+  text: Y justo al costado de un sofá o un archivador pesado, la losa formaría un
+    triángulo vacío donde caber.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: dato-mito-v3
+  text: O sea, hay una pequeña ventana entre el primer aviso y la sacudida.
+  pause_after_ms: 600
+  emotion:
+    surprised: 1.0
+    intensity: 0.38
+- voice: dato-mito-v3
+  text: Entonces, cuando la gente muere en un gran terremoto, ¿qué causa esa diferencia
+    tan brutal?
+  pause_after_ms: 750
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: dato-mito-v3
+  text: Espera, si me meto bajo la mesa, ¿no quedo en peligro si cae todo?
+  pause_after_ms: 750
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: dato-mito-v3
+  text: ¿Y el marco de la puerta?
+  pause_after_ms: 750
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: dato-mito-v3
+  text: Claro, entonces el supuesto hueco ni siquiera está quieto mientras tiembla.
+  pause_after_ms: 600
+  emotion:
+    surprised: 1.0
+    intensity: 0.38
+- voice: dato-mito-v3
+  text: A muchos nos enseñaron eso.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: dato-mito-v3
+  text: Hasta en fotos viejas se ven marcos de puerta en pie.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.35
+- voice: dato-mito-v3
+  text: Vale, en un edificio moderno queda claro.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+- voice: dato-mito-v3
+  text: Pero ojo con esto.
+  pause_after_ms: 600
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: dato-mito-v3
+  text: ¿Qué pasa en una casa de adobe o ladrillo sin refuerzo?
+  pause_after_ms: 750
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: dato-mito-v3
+  text: Entonces, si el muro es frágil, ¿de qué sirve agacharse y cubrirse?
+  pause_after_ms: 750
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: dato-mito-v3
+  text: Al final el mito sonaba ingenioso, pero no aguantó el movimiento real de la
+    habitación.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4

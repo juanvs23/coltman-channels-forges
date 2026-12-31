@@ -1,0 +1,74 @@
+title: ep2-short-2-brujulas
+lines:
+- voice: dato-mito-v3
+  text: ¡Hola! Soy Mito. Dicen que ahí las brújulas giran como ventilador en pleno agosto.
+  pause_after_ms: 280
+  emotion:
+    happy: 1.0
+    intensity: 0.5
+- voice: res-f-joven-gruesa-152
+  text: ¡Y yo Dato! Tranquilo, ninguna brújula hace acrobacias. Lo que pasa sí está medido.
+  pause_after_ms: 300
+  emotion:
+    happy: 1.0
+    intensity: 0.52
+- voice: res-f-joven-gruesa-152
+  text: En casi toda la Tierra, el norte magnético y el norte geográfico no apuntan exactamente al mismo sitio.
+  pause_after_ms: 280
+  emotion:
+    happy: 1.0
+    intensity: 0.48
+- voice: res-f-joven-gruesa-152
+  text: Por eso, los pilotos y capitanes corrigen esa diferencia todo el tiempo en sus cartas.
+  pause_after_ms: 280
+  emotion:
+    happy: 1.0
+    intensity: 0.48
+- voice: dato-mito-v3
+  text: Entonces, ¿qué tiene de especial el Atlántico cerca de las Bermudas?
+  pause_after_ms: 320
+  emotion:
+    surprised: 1.0
+    intensity: 0.42
+- voice: res-f-joven-gruesa-152
+  text: Una línea móvil llamada línea agónica, donde esa diferencia cae a cero.
+  pause_after_ms: 300
+  emotion:
+    surprised: 1.0
+    intensity: 0.44
+- voice: res-f-joven-gruesa-152
+  text: Ahí la aguja apunta directo al norte real, y no hay que sumar ni restar corrección.
+  pause_after_ms: 280
+  emotion:
+    happy: 1.0
+    intensity: 0.48
+- voice: res-f-joven-gruesa-152
+  text: Esa línea cruzó históricamente el Atlántico occidental y hoy se mueve despacio hacia el oeste.
+  pause_after_ms: 280
+  emotion:
+    happy: 1.0
+    intensity: 0.48
+- voice: res-f-joven-gruesa-152
+  text: Si alguien olvidaba ajustar su rumbo al cruzarla, podía desviarse kilómetros sin notarlo.
+  pause_after_ms: 320
+  emotion:
+    happy: 1.0
+    intensity: 0.46
+- voice: dato-mito-v3
+  text: O sea, no era un campo misterioso. Era un error de cálculo que se acumulaba.
+  pause_after_ms: 300
+  emotion:
+    happy: 1.0
+    intensity: 0.48
+- voice: res-f-joven-gruesa-152
+  text: Exacto. Y sin radio moderna ni GPS, perder el rumbo sobre mar abierto era facilísimo.
+  pause_after_ms: 300
+  emotion:
+    happy: 1.0
+    intensity: 0.48
+- voice: res-f-joven-gruesa-152
+  text: La historia completa de los expedientes y las olas gigantes te espera en el canal.
+  pause_after_ms: 850
+  emotion:
+    happy: 1.0
+    intensity: 0.5

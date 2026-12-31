@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>S3 Capitolio — En Contexto Short</title>
+<style>
+  :root{
+    --ec-bg:#F4F5F2; --ec-bg-grid:rgba(20,25,31,0.06); --ec-surface:#FFFFFF; --ec-surface-alt:#E8ECEF;
+    --ec-ink:#14191F; --ec-ink-soft:#4A5563; --ec-blue:#1E5B84; --ec-blue-soft:#D6E7F2;
+    --ec-red:#D63B2F; --ec-red-bg:#FDEAE8; --ec-green:#167A5B; --ec-yellow:#F2C94C;
+    --crisis:#B91C1C; --crisis-bg:#FBEAEA;
+    --ec-font-display:'Montserrat','Liberation Sans','Arial Black',sans-serif;
+    --ec-font-body:'Inter','Liberation Sans','Arial',sans-serif;
+    --ec-font-mono:'JetBrains Mono','Liberation Mono','Courier New',monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ec-bg);font-family:var(--ec-font-body);color:var(--ec-ink)}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden;background-color:var(--ec-bg);
+    background-image:linear-gradient(to right,var(--ec-bg-grid) 1.5px,transparent 1.5px),linear-gradient(to bottom,var(--ec-bg-grid) 1.5px,transparent 1.5px);
+    background-size:64px 64px;}
+  .edge-l{position:absolute;left:0;top:0;bottom:0;width:12px;background:var(--ec-blue);z-index:30}
+  .edge-r{position:absolute;right:0;top:0;bottom:0;width:12px;background:var(--crisis);z-index:30}
+  .progress-rail{position:absolute;top:150px;left:12px;right:12px;height:8px;background:rgba(20,25,31,.1);z-index:35}
+  .progress-fill{height:100%;width:0%;background:var(--ec-yellow)}
+
+  .topbar{position:absolute;top:175px;left:44px;right:44px;display:flex;justify-content:space-between;align-items:flex-start;z-index:20}
+  .brand{position:relative;display:inline-flex;align-items:center;gap:12px;background:var(--ec-ink);color:#fff;font-family:var(--ec-font-display);font-weight:900;font-size:26px;letter-spacing:.04em;padding:10px 20px 10px 12px;border-radius:14px;box-shadow:6px 6px 0 var(--ec-blue)}
+  .brand::after{content:"";position:absolute;top:-6px;right:-6px;width:16px;height:16px;border-radius:50%;background:var(--crisis);border:3px solid var(--ec-bg)}
+  .brand-mark{width:40px;height:40px}
+  .sec-pill{background:var(--ec-surface);color:var(--ec-ink);border:3px solid var(--ec-ink);border-radius:14px;box-shadow:5px 5px 0 var(--crisis);padding:10px 16px;font-family:var(--ec-font-mono);font-weight:800;font-size:17px;letter-spacing:.04em;text-transform:uppercase}
+  .crisis-badge{display:inline-flex;align-items:center;gap:10px;margin-top:10px;background:var(--crisis);color:#fff;border:3px solid #7F1212;border-radius:10px;padding:8px 14px;font-family:var(--ec-font-mono);font-weight:900;font-size:16px;letter-spacing:.08em;box-shadow:4px 4px 0 rgba(20,25,31,.25)}
+  .crisis-badge .dot{width:10px;height:10px;border-radius:50%;background:#fff}
+
+  .headline-wrap{position:absolute;left:48px;right:48px;top:285px;z-index:10}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--ec-font-mono);font-size:16px;font-weight:800;color:var(--crisis);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+  .eyebrow i{width:14px;height:14px;border-radius:4px;background:var(--crisis);display:inline-block}
+  .h1{font-family:var(--ec-font-display);font-weight:900;font-size:50px;line-height:1.04;letter-spacing:-.025em;color:var(--ec-ink);max-width:980px}
+  .h1 .hl{background:linear-gradient(to bottom,transparent 12%,#F7D9D8 12%,#F7D9D8 92%,transparent 92%);padding:0 8px;border-radius:6px}
+  .dek{font-size:19px;color:var(--ec-ink-soft);margin-top:10px;max-width:940px;line-height:1.35}
+
+  .card{position:absolute;left:48px;right:48px;background:var(--ec-surface);border:4px solid var(--ec-ink);border-radius:22px;padding:20px 22px 16px;display:flex;flex-direction:column;min-height:0;overflow:hidden;z-index:10}
+  .card.dem{top:430px;height:320px;box-shadow:8px 8px 0 var(--ec-blue)}
+  .card.gop{top:770px;height:290px;box-shadow:8px 8px 0 var(--crisis)}
+  .card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:10px}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--ec-font-mono);font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:.06em}
+  .kicker i{width:14px;height:14px;border-radius:4px;display:inline-block}
+  .kicker.blue{color:var(--ec-blue)} .kicker.blue i{background:var(--ec-blue)}
+  .kicker.red{color:var(--crisis)} .kicker.red i{background:var(--crisis)}
+  .side-tag{font-family:var(--ec-font-mono);font-weight:900;font-size:13px;padding:6px 10px;border-radius:8px;letter-spacing:.05em;border:2px solid}
+  .side-tag.dem{color:var(--ec-blue);background:var(--ec-blue-soft);border-color:#A9C7DC}
+  .side-tag.gop{color:var(--crisis);background:var(--crisis-bg);border-color:#E8BABA}
+  .big-title{font-family:var(--ec-font-display);font-weight:900;font-size:36px;line-height:1.06;letter-spacing:-.02em;margin-bottom:2px}
+  .sub{font-size:16px;color:var(--ec-ink-soft);line-height:1.3;margin-bottom:10px;max-width:860px}
+  .names{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;flex:1;align-content:start}
+  .person{display:flex;align-items:center;gap:12px;background:var(--ec-surface-alt);border:2.5px solid #C9D2DA;border-radius:12px;padding:10px 12px;min-width:0}
+  .avatar{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-family:var(--ec-font-display);font-weight:900;font-size:16px;color:#fff;border:2.5px solid var(--ec-ink);flex-shrink:0}
+  .meta{flex:1;min-width:0}
+  .name{font-family:var(--ec-font-display);font-weight:800;font-size:22px;color:var(--ec-ink);line-height:1.1;white-space:nowrap}
+  .role{font-family:var(--ec-font-mono);font-size:11px;font-weight:800;color:var(--ec-ink-soft);text-transform:uppercase;letter-spacing:.03em;margin-top:4px;line-height:1.25}
+  .stance{margin-left:auto;font-family:var(--ec-font-mono);font-size:11px;font-weight:900;padding:6px 8px;border-radius:8px;white-space:nowrap;border:2px solid;flex-shrink:0}
+  .stance.no{color:#8A1A14;background:#FDEAE8;border-color:#E9B8B4}
+  .stance.warn{color:#7A5A00;background:#FFF6D6;border-color:#E8D48A}
+
+  .ruler-card{position:absolute;left:48px;right:48px;top:1085px;bottom:300px;background:var(--ec-surface);border:4px solid var(--ec-ink);border-radius:22px;box-shadow:8px 8px 0 #3A3F45;padding:20px 22px 18px;display:flex;flex-direction:column;min-height:0;overflow:hidden;z-index:10}
+  .ruler-title{font-family:var(--ec-font-display);font-weight:900;font-size:34px;letter-spacing:-.01em;line-height:1.1}
+  .ruler-title span{color:var(--crisis)}
+  .ruler-sub{font-family:var(--ec-font-mono);font-size:13px;font-weight:800;color:var(--ec-ink-soft);text-transform:uppercase;letter-spacing:.05em;margin-top:6px;margin-bottom:10px}
+  .ruler-svg-wrap{width:100%;height:170px;flex-shrink:0}
+  .ruler-svg-wrap svg{width:100%;height:100%;display:block}
+  .ruler-bottom{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px;align-items:stretch}
+  .fact-box{display:flex;gap:12px;align-items:flex-start;background:var(--ec-surface-alt);border:2.5px solid #D2D9E0;border-radius:12px;padding:12px 12px}
+  .fact-box .icon{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:var(--ec-font-display);font-weight:900;font-size:16px;flex-shrink:0;border:2.5px solid var(--ec-ink)}
+  .fact-box .txt{font-size:15px;line-height:1.35;color:var(--ec-ink-soft)}
+  .fact-box .txt strong{color:var(--ec-ink)}
+  .hearing-badge{grid-column:1 / span 2;display:flex;align-items:center;gap:14px;background:#1B2430;color:#fff;border:3px solid #0F141A;border-radius:14px;padding:14px 18px;font-family:var(--ec-font-mono);font-weight:900;font-size:16px;letter-spacing:.03em;box-shadow:4px 4px 0 rgba(20,25,31,.2)}
+  .hearing-badge .bell{width:40px;height:40px;border-radius:10px;background:var(--ec-yellow);color:var(--ec-ink);display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:900;flex-shrink:0}
+
+  .source-ribbon{position:absolute;left:48px;right:48px;bottom:270px;display:flex;align-items:center;gap:12px;font-family:var(--ec-font-mono);font-size:14px;color:var(--ec-ink-soft);z-index:20}
+  .source-pill{background:var(--ec-blue);color:#fff;font-weight:800;padding:5px 12px;border-radius:8px;font-size:13px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="edge-l"></div><div class="edge-r"></div>
+  <div class="progress-rail"><div class="progress-fill" id="pfill"></div></div>
+
+  <div class="topbar">
+    <div>
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 460 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="26" y="26" width="408" height="408" rx="64" fill="#14191F"/>
+          <rect x="78" y="274" width="268" height="58" rx="14" fill="#F2C94C"/>
+          <circle cx="204" cy="212" r="96" fill="#14191F" stroke="#FFFFFF" stroke-width="30"/>
+          <circle cx="204" cy="212" r="32" fill="#F2C94C"/>
+          <line x1="274" y1="282" x2="342" y2="350" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+          <circle cx="386" y="74" r="44" fill="#D63B2F" stroke="#F4F5F2" stroke-width="14"/>
+        </svg>
+        EN CONTEXTO
+      </div>
+      <div class="crisis-badge"><span class="dot" id="crisisDot"></span>CRISIS</div>
+    </div>
+    <div class="sec-pill">S3 · CAPITOLIO</div>
+  </div>
+
+  <div class="headline-wrap" id="headline">
+    <div class="eyebrow"><i></i>Choque en Washington · 2026</div>
+    <div class="h1">Bipartidismo raro: <span class="hl">¿quién autoriza la guerra?</span></div>
+    <div class="dek">Crítica cruzada al ataque sin voto del Congreso, mientras avanza el reloj de War Powers.</div>
+  </div>
+
+  <div class="card dem" id="demCard">
+    <div class="card-head">
+      <div>
+        <div class="kicker blue"><i></i>Crítica demócrata</div>
+        <div class="big-title">Exigen freno</div>
+        <div class="sub">Ataque lanzado sin autorización del Congreso.</div>
+      </div>
+      <div class="side-tag dem">DEM</div>
+    </div>
+    <div class="names">
+      <div class="person" id="d1">
+        <div class="avatar" style="background:#2F6FA0">TK</div>
+        <div class="meta"><div class="name">Tim Kaine</div><div class="role">Senador · Virginia</div></div>
+        <div class="stance no">SIN VOTO</div>
+      </div>
+      <div class="person" id="d2">
+        <div class="avatar" style="background:#3A7BA8">RG</div>
+        <div class="meta"><div class="name">Ruben Gallego</div><div class="role">Senador · Arizona</div></div>
+        <div class="stance no">SIN VOTO</div>
+      </div>
+      <div class="person" id="d3">
+        <div class="avatar" style="background:#4A86AD">PJ</div>
+        <div class="meta"><div class="name">Pramila Jayapal</div><div class="role">Rep. · Washington</div></div>
+        <div class="stance warn">EXIGE LÍMITE</div>
+      </div>
+      <div class="person" id="d4">
+        <div class="avatar" style="background:#5A93B5">MD</div>
+        <div class="meta"><div class="name">Maxine Dexter</div><div class="role">Rep. · Oregón</div></div>
+        <div class="stance warn">EXIGE LÍMITE</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card gop" id="gopCard">
+    <div class="card-head">
+      <div>
+        <div class="kicker red"><i></i>Ruptura en el GOP</div>
+        <div class="big-title">También objetan</div>
+        <div class="sub">El ala no intervencionista reclama la autoridad constitucional del Congreso.</div>
+      </div>
+      <div class="side-tag gop">GOP</div>
+    </div>
+    <div class="names">
+      <div class="person" id="r1">
+        <div class="avatar" style="background:#B34A42">ML</div>
+        <div class="meta"><div class="name">Mike Lee</div><div class="role">Senador · Utah</div></div>
+        <div class="stance no">SIN VOTO</div>
+      </div>
+      <div class="person" id="r2">
+        <div class="avatar" style="background:#C0544B">RP</div>
+        <div class="meta"><div class="name">Rand Paul</div><div class="role">Senador · Kentucky</div></div>
+        <div class="stance no">SIN VOTO</div>
+      </div>
+      <div class="person" id="r3">
+        <div class="avatar" style="background:#C9645A">JM</div>
+        <div class="meta"><div class="name">Jerry Moran</div><div class="role">Senador · Kansas</div></div>
+        <div class="stance warn">PIDE CONTROL</div>
+      </div>
+      <div class="person" id="r4" style="background:#FBF6F5;border-style:dashed">
+        <div class="avatar" style="background:#8B6A64">⚖</div>
+        <div class="meta"><div class="name" style="font-size:18px">Poder constitucional</div><div class="role">Congreso decide sobre guerra</div></div>
+        <div class="stance warn">ART. I</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ruler-card" id="rulerCard">
+    <div class="ruler-title">War Powers Resolution <span>(1973)</span></div>
+    <div class="ruler-sub">Notificación 48 h · límite 60 días · retiro a 90 días</div>
+    <div class="ruler-svg-wrap">
+      <svg id="rulerSvg" viewBox="0 0 980 170" xmlns="http://www.w3.org/2000/svg" aria-label="Reloj 60-90 días War Powers Resolution">
+        <defs>
+          <linearGradient id="rg" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#2A739D"/>
+            <stop offset="55%" stop-color="#D8A017"/>
+            <stop offset="100%" stop-color="#C0352B"/>
+          </linearGradient>
+        </defs>
+        <rect x="40" y="68" width="860" height="40" rx="10" fill="#DCE3E9" stroke="#14191F" stroke-width="3"/>
+        <rect id="rFill" x="40" y="68" width="0" height="40" rx="10" fill="url(#rg)"/>
+        <!-- 48h -->
+        <g transform="translate(92,0)">
+          <line x1="0" y1="50" x2="0" y2="124" stroke="#14191F" stroke-width="2.5" stroke-dasharray="5 4"/>
+          <rect x="-30" y="20" width="60" height="26" rx="6" fill="#FFFFFF" stroke="#14191F" stroke-width="2"/>
+          <text x="0" y="38" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="800" fill="#14191F">48 h</text>
+          <text x="0" y="154" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#4A5563">NOTIFICAR</text>
+        </g>
+        <!-- 60 day -->
+        <g transform="translate(613,0)">
+          <line x1="0" y1="48" x2="0" y2="124" stroke="#14191F" stroke-width="3.5"/>
+          <rect x="-44" y="16" width="88" height="30" rx="7" fill="#FFF6D6" stroke="#8A6A00" stroke-width="2.5"/>
+          <text x="0" y="37" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" font-weight="900" fill="#6A5200">60 DÍAS</text>
+          <text x="0" y="154" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#4A5563">RETIRO SIN AUTORIZACIÓN</text>
+        </g>
+        <!-- 90 day -->
+        <g transform="translate(900,0)">
+          <line x1="0" y1="48" x2="0" y2="124" stroke="#B91C1C" stroke-width="3.5"/>
+          <rect x="-44" y="16" width="88" height="30" rx="7" fill="#FDEAE8" stroke="#B91C1C" stroke-width="2.5"/>
+          <text x="0" y="37" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" font-weight="900" fill="#8A1A14">90 DÍAS</text>
+          <text x="0" y="154" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#8A1A14">LÍMITE MÁXIMO</text>
+        </g>
+        <!-- day 0 -->
+        <g transform="translate(40,0)">
+          <line x1="0" y1="50" x2="0" y2="124" stroke="#14191F" stroke-width="3"/>
+          <text x="0" y="154" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#4A5563">DÍA 0</text>
+        </g>
+        <g id="rMarker" transform="translate(40,88)">
+          <circle r="14" fill="#F2C94C" stroke="#14191F" stroke-width="3"/>
+          <circle r="4" fill="#14191F"/>
+        </g>
+        <text x="320" y="94" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" id="rLabel" opacity="0">VENTANA DE AUTORIZACIÓN</text>
+      </svg>
+    </div>
+    <div class="ruler-bottom">
+      <div class="fact-box" id="fact1">
+        <div class="icon" style="background:var(--ec-blue-soft);color:var(--ec-blue)">60</div>
+        <div class="txt"><strong>60 días</strong> para autorización; <strong>+30</strong> para retiro seguro.</div>
+      </div>
+      <div class="fact-box" id="fact2">
+        <div class="icon" style="background:#FFF6D6;color:#7A5A00">90</div>
+        <div class="txt"><strong>90 días</strong> límite máximo sin aval del Congreso.</div>
+      </div>
+      <div class="hearing-badge" id="hearingBadge">
+        <div class="bell">!</div>
+        <div>
+          <div style="font-size:11px;color:#F2C94C;letter-spacing:.08em;margin-bottom:2px">PRÓXIMO PASO</div>
+          AUDIENCIAS CON PETE HEGSETH
+          <div style="font-size:11px;color:#AEB8C2;margin-top:4px;letter-spacing:.03em">SECRETARIO DE DEFENSA · CONTROL DEL CONGRESO</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="source-ribbon"><span class="source-pill">FUENTE</span> CBS News · The Guardian · FT · War Powers Resolution (1973)</div>
+</div>
+
+<script>
+  const DURATION = 12;
+  window.__SCENE_DURATION__ = DURATION;
+  const pfill = document.getElementById('pfill');
+  const crisisDot = document.getElementById('crisisDot');
+  const headline = document.getElementById('headline');
+  const demCard = document.getElementById('demCard');
+  const gopCard = document.getElementById('gopCard');
+  const rulerCard = document.getElementById('rulerCard');
+  const rFill = document.getElementById('rFill');
+  const rMarker = document.getElementById('rMarker');
+  const rLabel = document.getElementById('rLabel');
+  const hearingBadge = document.getElementById('hearingBadge');
+  const leftIds = ['d1','d2','d3','d4'];
+  const rightIds = ['r1','r2','r3','r4'];
+  const fact1 = document.getElementById('fact1');
+  const fact2 = document.getElementById('fact2');
+
+  function clamp01(v){return Math.max(0,Math.min(1,v));}
+  function easeOut(t){t=clamp01(t);return 1-Math.pow(1-t,3);}
+  function easeInOut(t){t=clamp01(t);return t<0.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;}
+  function pop(el,t,start,dur,dy){dy=dy||18;const p=easeOut((t-start)/dur);el.style.opacity=p.toFixed(3);el.style.transform=`translateY(${((1-p)*dy).toFixed(1)}px)`;}
+
+  function render(t){
+    t=Math.max(0,Math.min(DURATION,Number(t)||0));
+    pfill.style.width=((t/DURATION)*100).toFixed(2)+'%';
+    crisisDot.style.opacity=(0.35+0.65*(0.5+0.5*Math.sin(t*4.5))).toFixed(3);
+
+    pop(headline,t,0.05,0.7,20);
+    pop(demCard,t,0.2,0.8,26);
+    pop(gopCard,t,0.45,0.8,26);
+    pop(rulerCard,t,0.7,0.8,28);
+
+    leftIds.forEach((id,i)=>{ pop(document.getElementById(id), t, 0.9 + i*0.25, 0.5, 12); });
+    rightIds.forEach((id,i)=>{ pop(document.getElementById(id), t, 1.2 + i*0.25, 0.5, 12); });
+
+    // ruler animates across 0 -> 60-day zone
+    const rP = easeInOut((t-2.2)/4.8);
+    const maxX = 573; // to 60-day tick (613-40)
+    const x = 40 + maxX * rP;
+    rFill.setAttribute('width', Math.max(0, x-40).toFixed(1));
+    rMarker.setAttribute('transform', `translate(${x.toFixed(1)},88)`);
+    rLabel.setAttribute('opacity', clamp01((t-3.5)/0.8).toFixed(3));
+
+    pop(fact1,t,3.0,0.6,12);
+    pop(fact2,t,3.3,0.6,12);
+    pop(hearingBadge,t,3.8,0.7,14);
+
+    // hearing badge pulse
+    const pulse = 0.5+0.5*Math.sin(t*3.2);
+    hearingBadge.style.boxShadow = `4px 4px 0 rgba(20,25,31,.2), 0 0 0 ${(4+6*pulse).toFixed(1)}px rgba(242,201,76,${(0.08+0.12*pulse).toFixed(3)})`;
+  }
+  window.__hfSetTime = render;
+  window.addEventListener('message',(e)=>{const d=e.data||{}; if(d.type==='hf-seek'||d.type==='seek'||typeof d.t==='number'){ if(typeof d.t==='number') render(d.t); }});
+  const t0=parseFloat(new URLSearchParams(location.search).get('t')); render(isNaN(t0)?0:t0);
+</script>
+</body>
+</html>

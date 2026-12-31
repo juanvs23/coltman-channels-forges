@@ -1,0 +1,113 @@
+{
+  "title": "ep2-short-2-brujulas",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "dato-mito-v3",
+      "text": "¡Hola! Soy Mito. Dicen que ahí las brújulas giran como ventilador en pleno agosto.",
+      "file": "line-0000.wav",
+      "duration_s": 5.329,
+      "pause_after_ms": 280,
+      "trimmed_ms": 1579
+    },
+    {
+      "index": 1,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "¡Y yo Dato! Tranquilo, ninguna brújula hace acrobacias. Lo que pasa sí está medido.",
+      "file": "line-0001.wav",
+      "duration_s": 6.04,
+      "pause_after_ms": 300,
+      "trimmed_ms": 1379
+    },
+    {
+      "index": 2,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En casi toda la Tierra, el norte magnético y el norte geográfico no apuntan exactamente al mismo sitio.",
+      "file": "line-0002.wav",
+      "duration_s": 6.9,
+      "pause_after_ms": 280,
+      "trimmed_ms": 1796
+    },
+    {
+      "index": 3,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Por eso, los pilotos y capitanes corrigen esa diferencia todo el tiempo en sus cartas.",
+      "file": "line-0003.wav",
+      "duration_s": 4.872,
+      "pause_after_ms": 280,
+      "trimmed_ms": 1073
+    },
+    {
+      "index": 4,
+      "voice": "dato-mito-v3",
+      "text": "Entonces, ¿qué tiene de especial el Atlántico cerca de las Bermudas?",
+      "file": "line-0004.wav",
+      "duration_s": 5.066,
+      "pause_after_ms": 320,
+      "trimmed_ms": 844
+    },
+    {
+      "index": 5,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Una línea móvil llamada línea agónica, donde esa diferencia cae a cero.",
+      "file": "line-0005.wav",
+      "duration_s": 6.861,
+      "pause_after_ms": 300,
+      "trimmed_ms": 1162
+    },
+    {
+      "index": 6,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Ahí la aguja apunta directo al norte real, y no hay que sumar ni restar corrección.",
+      "file": "line-0006.wav",
+      "duration_s": 5.204,
+      "pause_after_ms": 280,
+      "trimmed_ms": 1135
+    },
+    {
+      "index": 7,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Esa línea cruzó históricamente el Atlántico occidental y hoy se mueve despacio hacia el oeste.",
+      "file": "line-0007.wav",
+      "duration_s": 5.634,
+      "pause_after_ms": 280,
+      "trimmed_ms": 1587
+    },
+    {
+      "index": 8,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Si alguien olvidaba ajustar su rumbo al cruzarla, podía desviarse kilómetros sin notarlo.",
+      "file": "line-0008.wav",
+      "duration_s": 5.08,
+      "pause_after_ms": 320,
+      "trimmed_ms": 1665
+    },
+    {
+      "index": 9,
+      "voice": "dato-mito-v3",
+      "text": "O sea, no era un campo misterioso. Era un error de cálculo que se acumulaba.",
+      "file": "line-0009.wav",
+      "duration_s": 5.292,
+      "pause_after_ms": 300,
+      "trimmed_ms": 1256
+    },
+    {
+      "index": 10,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Exacto. Y sin radio moderna ni GPS, perder el rumbo sobre mar abierto era facilísimo.",
+      "file": "line-0010.wav",
+      "duration_s": 6.71,
+      "pause_after_ms": 300,
+      "trimmed_ms": 871
+    },
+    {
+      "index": 11,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La historia completa de los expedientes y las olas gigantes te espera en el canal.",
+      "file": "line-0011.wav",
+      "duration_s": 3.86,
+      "pause_after_ms": 850,
+      "trimmed_ms": 1411
+    }
+  ]
+}

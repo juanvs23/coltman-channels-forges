@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=1920,height=1080">
+<title>scene-14-crt-outro</title>
+<style>
+:root{--bg:#090D10;--lime:#8BE02C;--text:#F4F6F8;--muted:#8B98A5;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000;color:var(--text);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;}
+.scene{position:relative;width:1920px;height:1080px;background:#000;overflow:hidden;}
+.scanlines{position:absolute;inset:0;background:repeating-linear-gradient(to bottom, rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 1px, transparent 2px, transparent 4px);mix-blend-mode:screen;pointer-events:none;opacity:.35;}
+.vignette{position:absolute;inset:0;background:radial-gradient(ellipse 85% 85% at 50% 50%, transparent 40%, rgba(0,0,0,.6) 100%);pointer-events:none;}
+#content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;}
+#logoWrap{width:480px;height:480px;display:flex;align-items:center;justify-content:center;}
+#logoWrap img{width:480px;height:480px;display:block;}
+#title{font-weight:900;font-size:84px;letter-spacing:.06em;color:#F4F6F8;text-transform:uppercase;}
+#title span.lime{color:var(--lime);}
+#tagline{font:600 18px/1 ui-monospace,Menlo,monospace;letter-spacing:.38em;color:#8B98A5;text-transform:uppercase;}
+#crtCanvas{position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none;}
+#hline{position:absolute;left:0;top:540px;width:1920px;height:3px;background:linear-gradient(90deg,transparent, #d9ffd0 20%, #8BE02C 50%, #d9ffd0 80%, transparent);box-shadow:0 0 30px #8BE02C,0 0 80px rgba(139,224,44,.8);transform:scaleX(0);opacity:0;transform-origin:center;}
+#bloom{position:absolute;left:50%;top:50%;width:900px;height:900px;margin-left:-450px;margin-top:-450px;border-radius:50%;background:radial-gradient(circle, rgba(139,224,44,.30) 0%, rgba(139,224,44,.10) 25%, transparent 65%);filter:blur(10px);opacity:0.8;}
+</style>
+</head>
+<body>
+<div class="scene">
+  <div id="bloom"></div>
+  <div id="hline"></div>
+  <div id="content">
+    <div id="logoWrap"><img id="logo" src="../assets/logo-mark-animated.svg" alt="Tecnología Sin Humo logo"></div>
+    <div id="title">TECNOLOGÍA <span class="lime">SIN HUMO</span></div>
+    <div id="tagline">EVIDENCIA · NO HUMO</div>
+  </div>
+  <div class="scanlines"></div>
+  <div class="vignette"></div>
+  <canvas id="crtCanvas" width="1920" height="1080"></canvas>
+</div>
+<script>
+const DURATION = 5.0;
+window.__SCENE_DURATION__ = DURATION;
+let t=0;
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function lerp(a,b,p){return a+(b-a)*p;}
+function easeOut(x){return 1-Math.pow(1-x,3);}
+function easeIn(x){return x*x*x;}
+function easeInOut(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;}
+function inv(a,b,v){return clamp((v-a)/(b-a||1),0,1);}
+
+const canvas=document.getElementById('crtCanvas');
+const ctx=canvas.getContext('2d');
+const hline=document.getElementById('hline');
+const bloom=document.getElementById('bloom');
+const content=document.getElementById('content');
+const logoWrap=document.getElementById('logoWrap');
+const title=document.getElementById('title');
+const tagline=document.getElementById('tagline');
+
+function render(time){
+  t=clamp(time,0,DURATION);
+  ctx.clearRect(0,0,1920,1080);
+
+  // Reverse phases (t from 0 to 5):
+  // 0.0-1.0: full visible, hold
+  // 1.0-2.2: ring empties / check exits / pads retract feel -> logo+text fade & shrink
+  // 2.2-3.2: collapse to horizontal line
+  // 3.2-3.8: line shrinks
+  // 3.8-4.2: dot
+  // 4.2-5.0: black
+
+  const fadeP = 1 - easeInOut(inv(1.0,2.4,t)); // 1 -> 0
+  const collapseP = easeInOut(inv(2.0,3.2,t));  // 0 -> 1 (vertical collapse)
+  const lineShrink = 1 - easeInOut(inv(3.1,3.9,t)); // 1 -> 0
+  const dotP = inv(3.7,4.0,t) * (1-inv(4.0,4.4,t));
+  const finalBlack = easeOut(inv(4.0,4.8,t));
+
+  // content (logo/title) fades and shrinks slightly as it "powers down"
+  const contentScale = lerp(1.0,0.92, 1-fadeP);
+  const contentOpacity = fadeP;
+  content.style.opacity = contentOpacity;
+  content.style.transform = `scale(${contentScale})`;
+  logoWrap.style.filter = `drop-shadow(0 0 ${lerp(0,28,fadeP)}px rgba(139,224,44,${0.35*fadeP}))`;
+  title.style.textShadow = `0 0 ${lerp(0,30,fadeP)}px rgba(139,224,44,${0.2*fadeP})`;
+
+  // bloom fades
+  bloom.style.opacity = 0.75 * fadeP;
+
+  // CRT collapse mask: when collapsing, black bars close from top/bottom
+  if(collapseP > 0){
+    const openH = lerp(1080, 4, collapseP);
+    const topY = 540 - openH/2;
+    ctx.save();
+    ctx.fillStyle = '#000';
+    ctx.fillRect(0,0,1920,topY);
+    ctx.fillRect(0,topY+openH,1920,1080-(topY+openH));
+    // glow edge
+    const g=ctx.createLinearGradient(0,topY,0,topY+openH);
+    g.addColorStop(0,`rgba(139,224,44,${0.25*(1-collapseP*0.5)})`);
+    g.addColorStop(0.15,'rgba(139,224,44,0)');
+    g.addColorStop(0.85,'rgba(139,224,44,0)');
+    g.addColorStop(1,`rgba(139,224,44,${0.25*(1-collapseP*0.5)})`);
+    ctx.fillStyle=g;
+    ctx.fillRect(0,topY,1920,openH);
+    ctx.restore();
+  }
+
+  // horizontal line
+  const lineVisible = (collapseP > 0.7 && lineShrink > 0.01) ? 1 : 0;
+  hline.style.opacity = lineVisible * (0.6 + 0.4*lineShrink);
+  hline.style.transform = `scaleX(${Math.max(0.001, lineShrink)}) scaleY(${lerp(1,1.8,1-lineShrink)})`;
+
+  // dot
+  if(dotP > 0.001){
+    ctx.save();
+    const r = lerp(2,18,dotP);
+    const alpha = dotP;
+    const grad = ctx.createRadialGradient(960,540,0,960,540,r*4);
+    grad.addColorStop(0,`rgba(220,255,200,${alpha})`);
+    grad.addColorStop(0.3,`rgba(139,224,44,${alpha*0.8})`);
+    grad.addColorStop(1,'rgba(139,224,44,0)');
+    ctx.fillStyle=grad;
+    ctx.beginPath(); ctx.arc(960,540,r*4,0,Math.PI*2); ctx.fill();
+    ctx.fillStyle=`rgba(240,255,230,${alpha})`;
+    ctx.beginPath(); ctx.arc(960,540,Math.max(1,r*0.4),0,Math.PI*2); ctx.fill();
+    ctx.restore();
+  }
+
+  // final black overlay
+  if(finalBlack>0){
+    ctx.fillStyle=`rgba(0,0,0,${finalBlack})`;
+    ctx.fillRect(0,0,1920,1080);
+  }
+
+  // subtle phosphor fade noise near end
+  if(t>1.5 && t<3.8){
+    ctx.fillStyle=`rgba(139,224,44,${0.015*(1-collapseP)})`;
+    ctx.fillRect(0,0,1920,1080);
+  }
+}
+window.__hfSetTime = function(nt){ render(nt); };
+window.addEventListener('message',(e)=>{ if(e.data&&(e.data.type==='hf-seek'||e.data.type==='setTime')) window.__hfSetTime(e.data.t); });
+function getTFromUrl(){ try{const u=new URL(location.href); const v=parseFloat(u.searchParams.get('t')); if(!isNaN(v)) return v;}catch(e){} return 0; }
+window.__hfSetTime(getTFromUrl());
+</script>
+</body>
+</html>

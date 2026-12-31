@@ -1,0 +1,14 @@
+{
+  "title": "Cuba outro line",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "res-m-calida-125",
+      "text": "Esto fue un informe especial de En Contexto. Les mantendremos informados por este canal.",
+      "file": "line-0000.wav",
+      "duration_s": 6.254,
+      "pause_after_ms": 1400,
+      "trimmed_ms": 607
+    }
+  ]
+}

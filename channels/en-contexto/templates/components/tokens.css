@@ -1,0 +1,76 @@
+/* ============================================================================
+ * en-contexto / tokens.css — Official Pizarra Editorial Design Tokens (v1)
+ * Mirrors approved Model C logo: light grid, rounded dark ink square,
+ * atlas-blue offset shadow, yellow highlighter, top-right red REC dot.
+ * Border radii are ROUNDED (never sharp 0px, never full circular pills).
+ * ============================================================================ */
+
+:root {
+  /* Core Surfaces & Ink */
+  --ec-bg: #F4F5F2;
+  --ec-bg-grid: rgba(20, 25, 31, 0.06);
+  --ec-surface: #FFFFFF;
+  --ec-surface-alt: #E8ECEF;
+  --ec-ink: #14191F;
+  --ec-ink-soft: #4A5563;
+
+  /* Brand Accents (zero collision across network) */
+  --ec-blue: #1E5B84;
+  --ec-blue-soft: #D6E7F2;
+  --ec-red: #D63B2F;
+  --ec-red-bg: #FDEAE8;
+  --ec-green: #167A5B;
+  --ec-green-bg: #E3F4EE;
+  --ec-yellow: #F2C94C;
+  --ec-yellow-ink: #14191F;
+
+  /* Captions */
+  --ec-caption-bg: #14191F;
+  --ec-caption-ink: #FFFFFF;
+
+  /* Rounded-Square Geometry (echoing logo rx=52/420 ~ 12%) */
+  --ec-radius-xs: 6px;
+  --ec-radius-sm: 10px;
+  --ec-radius-md: 14px;
+  --ec-radius-lg: 18px;
+  --ec-border-w: 2.5px;
+  --ec-border: var(--ec-border-w) solid var(--ec-ink);
+
+  /* Hard Offset Shadows (echoing logo dark square + atlas blue shadow) */
+  --ec-shadow-sm: 3px 3px 0 #14191F;
+  --ec-shadow-ink: 5px 5px 0 #14191F;
+  --ec-shadow-blue: 5px 5px 0 #1E5B84;
+
+  /* Typography */
+  --ec-font-display: 'Montserrat', 'Liberation Sans', sans-serif;
+  --ec-font-body: 'Inter', 'Liberation Sans', sans-serif;
+  --ec-font-mono: 'JetBrains Mono', 'Liberation Mono', monospace;
+
+  /* Motion */
+  --ec-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Crisis / Grave Emotion Override Defaults */
+  --ec-crisis-bg: #14191F;
+  --ec-crisis-surface: #1E252D;
+  --ec-crisis-ink: #ECEEF0;
+  --ec-crisis-muted: #98A3AE;
+  --ec-crisis-accent: #C7493E;
+}
+
+/* Automatic visual switch for victims, losses, or grave risk (emotion_context) */
+[data-mood="crisis"] {
+  --ec-bg: var(--ec-crisis-bg);
+  --ec-bg-grid: rgba(255, 255, 255, 0.02);
+  --ec-surface: var(--ec-crisis-surface);
+  --ec-surface-alt: #181E25;
+  --ec-ink: var(--ec-crisis-ink);
+  --ec-ink-soft: var(--ec-crisis-muted);
+  --ec-blue: #6B9AB8;
+  --ec-red: var(--ec-crisis-accent);
+  --ec-yellow: #3A434E;        /* highlighter muted out */
+  --ec-yellow-ink: #ECEEF0;
+  --ec-border: 2px solid #303945;
+  --ec-shadow-sm: none;
+  --ec-shadow-ink: none;
+  --ec-shadow-blue: none;
+}

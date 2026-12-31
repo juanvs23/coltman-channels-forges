@@ -1,0 +1,65 @@
+cast:
+  bibliotecario:
+    kind: host
+    ref: channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg
+    traits: "Bibliotecario del Inmaterium, rostro curtido por mil archivos, ojos color ceniza que han leído cada folio, barba gris recortada, túnica oscura de archivero con bordados de hilo plateado en los puños, siempre bajo la luz tibia de una vela"
+  kaelen:
+    kind: character
+    ref: null
+    traits: "male, 20 years old, clean-shaven, short dark brown hair, humble olive wool tunic with worn leather accents, no monocle, no hood, no crimson robe, brass astrolabe with broken outer ring in hands"
+  lyra:
+    kind: character
+    ref: null
+    traits: "female, 30s, braided black hair, thin scar on left cheek, slate-gray lamellar armor, no monocle, no hood, no beard, captain of the void bearing quiet authority"
+
+locations:
+  archive_vault: "Archive vault of the Inmaterium, endless shelves of folios under warm candlelight, dust motes dancing in amber glow, the Bibliotecario's desk with an open minor register"
+  observatory_deck: "Ancient stone observatory terrace suspended over a sea of pale clouds and a cold nebula, vaulted arcades empty and silent, brass instruments frozen in the frigid air, vast sky dome above"
+
+props:
+  broken_astrolabe: "Brass astrolabe with the outer ring cleanly fractured, inner plates still turning but misaligned, catching cold starlight on the broken edge"
+
+scenes:
+  - id: opening
+    on_stage: [bibliotecario]
+    voice_mode: on_camera
+    location: archive_vault
+  - id: establishing
+    on_stage: []
+    voice_mode: vo
+    location: observatory_deck
+  - id: kaelen_beat
+    on_stage: [kaelen]
+    voice_mode: vo
+    location: observatory_deck
+    props: [broken_astrolabe]
+  - id: lyra_beat
+    on_stage: [lyra]
+    voice_mode: vo
+    location: observatory_deck
+  - id: closing
+    on_stage: [bibliotecario]
+    voice_mode: on_camera
+    location: archive_vault
+
+shots:
+  - id: t01_host_open
+    scene: opening
+    shot: "The Bibliotecario opens a minor register by candlelight in the archive vault, warm amber glow on weathered folio pages, dust motes drifting, his ash-gray eyes fixed on the camera as he begins to speak"
+    voice_mode: on_camera
+  - id: t02_observatory_wide
+    scene: establishing
+    shot: "Wide establishing view of the ancient stone observatory terrace suspended over a sea of pale clouds and a cold nebula, empty vaulted arcades stretching into mist, brass instruments frozen on balconies, vast star-strewn sky dome above, no figures present"
+    voice_mode: vo
+  - id: t03_kaelen_astrolabe
+    scene: kaelen_beat
+    shot: "Close on Kaelen, a twenty-year-old apprentice, clean-shaven with short dark brown hair, wearing a humble olive wool tunic and worn leather, holding a brass astrolabe with its outer ring fractured, the broken edge catching cold starlight, his face tense with quiet urgency"
+    voice_mode: vo
+  - id: t04_lyra_arrival
+    scene: lyra_beat
+    shot: "Lyra, a void captain in her thirties with braided black hair and a thin scar on her left cheek, clad in slate-gray lamellar armor, strides under the observatory's stone arch as twilight deepens, her gaze lifting to the open sky, the nebula's cold light outlining her face"
+    voice_mode: vo
+  - id: t05_host_close
+    scene: closing
+    shot: "The Bibliotecario closes the folio slowly under warm candlelight in the archive vault, the register settling with a soft sigh, amber glow on his weathered hands, ash-gray eyes holding the camera one last time before the scene fades"
+    voice_mode: on_camera

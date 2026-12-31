@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=1920,height=1080">
+<title>scene-01-crt-intro</title>
+<style>
+:root{--bg:#090D10;--lime:#8BE02C;--text:#F4F6F8;--muted:#8B98A5;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000;color:var(--text);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;}
+.scene{position:relative;width:1920px;height:1080px;background:#000;overflow:hidden;}
+#crtCanvas{position:absolute;inset:0;width:1920px;height:1080px;}
+/* scanlines overlay */
+.scanlines{position:absolute;inset:0;background:repeating-linear-gradient(to bottom, rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 1px, transparent 2px, transparent 4px);mix-blend-mode:screen;pointer-events:none;opacity:.35;}
+.vignette{position:absolute;inset:0;background:radial-gradient(ellipse 85% 85% at 50% 50%, transparent 40%, rgba(0,0,0,.55) 100%);pointer-events:none;}
+.noise{position:absolute;inset:0;opacity:.06;pointer-events:none;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/></filter><rect width="120" height="120" filter="url(%23n)" opacity="0.6"/></svg>');}
+#content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;}
+#logoWrap{width:520px;height:520px;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 0 0px rgba(139,224,44,0));transform:scale(0.96);opacity:0;}
+#logoWrap img{width:520px;height:520px;display:block;}
+#title{font-weight:900;font-size:96px;letter-spacing:.06em;color:#F4F6F8;text-transform:uppercase;text-shadow:0 0 0px rgba(139,224,44,0);opacity:0;transform:translateY(20px);}
+#title span.lime{color:var(--lime);}
+#subtitle{font:600 20px/1 ui-monospace,Menlo,monospace;letter-spacing:.45em;color:#8B98A5;text-transform:uppercase;opacity:0;margin-top:-6px;}
+#hline{position:absolute;left:0;top:540px;width:1920px;height:3px;background:linear-gradient(90deg,transparent, #d9ffd0 20%, #8BE02C 50%, #d9ffd0 80%, transparent);box-shadow:0 0 30px #8BE02C,0 0 80px rgba(139,224,44,.8);transform:scaleX(0);opacity:0;transform-origin:center;}
+#bloom{position:absolute;left:50%;top:50%;width:900px;height:900px;margin-left:-450px;margin-top:-450px;border-radius:50%;background:radial-gradient(circle, rgba(139,224,44,.35) 0%, rgba(139,224,44,.12) 25%, transparent 65%);filter:blur(10px);opacity:0;}
+</style>
+</head>
+<body>
+<div class="scene">
+  <div id="bloom"></div>
+  <div id="hline"></div>
+  <div id="content">
+    <div id="logoWrap"><img id="logo" src="../assets/logo-mark-animated.svg" alt="Tecnología Sin Humo logo"></div>
+    <div id="title">TECNOLOGÍA <span class="lime">SIN HUMO</span></div>
+    <div id="subtitle">ANÁLISIS TÉCNICO · SIN MARKETING</div>
+  </div>
+  <div class="scanlines"></div>
+  <div class="vignette"></div>
+  <div class="noise"></div>
+  <canvas id="crtCanvas" width="1920" height="1080"></canvas>
+</div>
+<script>
+const DURATION = 5.5;
+window.__SCENE_DURATION__ = DURATION;
+let t=0;
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function lerp(a,b,p){return a+(b-a)*p;}
+function easeOut(x){return 1-Math.pow(1-x,3);}
+function easeInOut(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;}
+function inv(a,b,v){return clamp((v-a)/(b-a||1),0,1);}
+
+const canvas=document.getElementById('crtCanvas');
+const ctx=canvas.getContext('2d');
+const hline=document.getElementById('hline');
+const bloom=document.getElementById('bloom');
+const logoWrap=document.getElementById('logoWrap');
+const title=document.getElementById('title');
+const subtitle=document.getElementById('subtitle');
+
+function render(time){
+  t=clamp(time,0,DURATION);
+  ctx.clearRect(0,0,1920,1080);
+
+  // Phase 1: horizontal line appears and expands (0.0 - 0.9)
+  const pLine = easeOut(inv(0.0,0.7,t));
+  const pLineFade = 1 - easeInOut(inv(0.9,1.4,t));
+  hline.style.opacity = (t<0.05?0:1) * pLineFade;
+  hline.style.transform = `scaleX(${lerp(0.02,1.1,pLine)}) scaleY(${lerp(0.5,1.0,pLine)})`;
+
+  // white flash at wake
+  const flash = Math.max(0, 1 - Math.abs(t-0.75)/0.35) * 0.35;
+  // screen open vertical reveal (0.5 - 1.4)
+  const openP = easeInOut(inv(0.5,1.4,t));
+  const openH = lerp(2,1080,openP);
+  const topY = 540 - openH/2;
+
+  // dark mask outside opening
+  ctx.save();
+  ctx.fillStyle = '#000';
+  if(openP < 1){
+    ctx.fillRect(0,0,1920,topY);
+    ctx.fillRect(0,topY+openH,1920,1080-(topY+openH));
+  }
+  // subtle glow band
+  if(openP>0 && openP<1){
+    const g=ctx.createLinearGradient(0,topY,0,topY+openH);
+    g.addColorStop(0,'rgba(139,224,44,0.18)');
+    g.addColorStop(0.1,'rgba(139,224,44,0.0)');
+    g.addColorStop(0.9,'rgba(139,224,44,0.0)');
+    g.addColorStop(1,'rgba(139,224,44,0.18)');
+    ctx.fillStyle=g;
+    ctx.fillRect(0,topY,1920,openH);
+  }
+  // flash
+  if(flash>0.001){
+    ctx.globalAlpha = flash;
+    ctx.fillStyle = '#d8ffb0';
+    ctx.fillRect(0,topY,1920,openH);
+    ctx.globalAlpha = 1;
+  }
+  ctx.restore();
+
+  // bloom
+  const bloomP = easeOut(inv(0.6,1.6,t)) * (1 - easeOut(inv(3.5,5.5,t))*0.4);
+  bloom.style.opacity = bloomP * 0.9;
+  bloom.style.transform = `scale(${lerp(0.3,1.1, easeOut(inv(0.6,1.8,t)))})`;
+
+  // logo reveal (1.1 - 2.2)
+  const logoP = easeOut(inv(1.1,2.0,t));
+  logoWrap.style.opacity = logoP;
+  const logoScale = lerp(0.88,1.0,easeOut(inv(1.1,2.2,t)));
+  logoWrap.style.transform = `scale(${logoScale})`;
+  const glowAmt = lerp(0,35,easeOut(inv(1.2,2.2,t))) * (0.7 + 0.3*Math.sin(t*2.2));
+  logoWrap.style.filter = `drop-shadow(0 0 ${glowAmt}px rgba(139,224,44,${0.25+0.25*Math.sin(t*2.2)*0.2}))`;
+
+  // title (1.8 - 2.8)
+  const titleP = easeOut(inv(1.8,2.6,t));
+  title.style.opacity = titleP;
+  title.style.transform = `translateY(${lerp(24,0,titleP)}px)`;
+  title.style.textShadow = `0 0 ${lerp(0,40,titleP)}px rgba(139,224,44,${0.15 + 0.1*Math.sin(t*1.8)})`;
+
+  // subtitle (2.6 - 3.4)
+  const subP = easeOut(inv(2.6,3.4,t));
+  subtitle.style.opacity = subP * 0.95;
+
+  // subtle horizontal jitter (CRT life) after open
+  if(openP > 0.9){
+    const jitter = Math.sin(t*60)*0.5 + Math.sin(t*23)*0.3;
+    document.getElementById('content').style.transform = `translateY(${jitter}px)`;
+  }
+}
+window.__hfSetTime = function(nt){ render(nt); };
+window.addEventListener('message',(e)=>{ if(e.data&&(e.data.type==='hf-seek'||e.data.type==='setTime')) window.__hfSetTime(e.data.t); });
+function getTFromUrl(){ try{const u=new URL(location.href); const v=parseFloat(u.searchParams.get('t')); if(!isNaN(v)) return v;}catch(e){} return 0; }
+window.__hfSetTime(getTFromUrl());
+</script>
+</body>
+</html>

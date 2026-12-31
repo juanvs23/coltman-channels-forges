@@ -1,0 +1,25 @@
+# electronica-suave-4x4 — Dato vs Dato approved bed (E1, operator 2026-12-24).
+# RULES only: instrumentation family, tempo band, dynamics and forbidden
+# elements. Model prompts and exact captions live outside `catalogs/`.
+status: approved
+character: soft minimal electronic background with a simple steady four-on-the-floor pulse
+anchor: clean, relaxed, modern electronic pulse leaving spacious midrange for two alternating voices
+instrumentation:
+  - gentle muted kick drum (simple four-on-the-floor)
+  - light crisp shaker
+  - warm rounded synthesizer pad chords
+  - delicate mellow analog synth pluck motif
+bpm_band: [96, 106]
+sample_bpm: 100
+key_suggestion: C major
+tension_curve: steady unobtrusive energy from start to finish; gentle pulse lifts engaging and explanatory blocks without harsh peaks or drops
+forbidden:
+  - vocals
+  - lyrics
+  - bass drops
+  - distortion
+  - aggressive percussion
+  - orchestral strings
+  - acoustic guitars
+  - heavy brass
+  - horror drone

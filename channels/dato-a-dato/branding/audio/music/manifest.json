@@ -1,0 +1,55 @@
+[
+  {
+    "slug": "laboratorio-curioso-a",
+    "label": "A — Pizzicato & Marimba (curiosidad investigativa, 108 BPM, Re menor / Fa mayor)",
+    "copied_wav": "/mnt/1TB/IA/video-channels/channel-studio/channels/dato-a-dato/branding/audio/music/laboratorio-curioso-a-60s.wav",
+    "skipped": "exists",
+    "bpm": 108,
+    "key_scale": "F major",
+    "prompt": "curious modern science explainer underscore, light pizzicato strings, warm wooden marimba arpeggios, soft muted analog bass pulse, subtle brushed hi-hat groove, clever investigative atmosphere, clean spacious midrange leaving room for narration, steady energy without harsh peaks, instrumental background music, no vocals, no lyrics, no choirs, no heavy brass, no horror drone, no medieval instruments, no folk instruments"
+  },
+  {
+    "slug": "laboratorio-curioso-b",
+    "label": "B — Synth-Lab Minimal (laboratorio oscuro moderno, 114 BPM, Sol mayor)",
+    "library_wav": "/mnt/1TB/IA/music-library/2026-12-24/sleek-minimalist-science-lab-underscore-82d87575/audio.wav",
+    "copied_wav": "/mnt/1TB/IA/video-channels/channel-studio/channels/dato-a-dato/branding/audio/music/laboratorio-curioso-b-60s.wav",
+    "elapsed_s": 19.3,
+    "bpm": 114,
+    "key_scale": "G major",
+    "seed": null,
+    "postprocess": {
+      "applied": true,
+      "engine": "ffmpeg",
+      "format": "wav",
+      "filters": [
+        "loudnorm=I=-18.0:TP=-1.0:LRA=13.0:measured_I=-16.01:measured_TP=-0.96:measured_LRA=4.20:measured_thresh=-26.43:offset=-0.59:linear=true",
+        "afade=t=in:st=0:d=0.500",
+        "afade=t=out:st=58.500:d=1.500"
+      ],
+      "normalized": true,
+      "passes": 2,
+      "linear_requested": true,
+      "lra_target": 13.0,
+      "target_lufs": -18.0,
+      "target_true_peak_dbtp": -1.0,
+      "loudness_error_lu": 0.0,
+      "measured_before": {
+        "integrated_lufs": -16.01,
+        "lra": 4.2,
+        "true_peak_dbtp": -0.96
+      },
+      "measured_after": {
+        "integrated_lufs": -18.0,
+        "lra": 4.2,
+        "true_peak_dbtp": -2.95
+      },
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 1.5,
+      "duration_seconds": 60.0,
+      "size_bytes": 11520078,
+      "elapsed_seconds": 3.12,
+      "warning": null
+    },
+    "prompt": "sleek minimalist science lab underscore, warm plucked analog synth arpeggios, soft glassy electric piano chords, subtle crisp rimshot and light shaker pulse, thoughtful discovery mood, clean modern dark-mode tech elegance, spacious midrange for spoken voiceover, steady unobtrusive bed, instrumental background music, no vocals, no lyrics, no choirs, no heavy brass, no aggressive drops, no horror dread, no folk instruments"
+  }
+]

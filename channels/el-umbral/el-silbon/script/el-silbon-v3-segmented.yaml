@@ -1,0 +1,5104 @@
+episode: el-silbon-v3
+speech_words: 4184
+pause_total_ms: 292950
+global_wpm: 127.63
+reading_rate_wpm: 150
+duration_estimate_s: 1967
+voice_set:
+- guardian-del-umbral-v2
+scene_order:
+- prologo
+- acto-1
+- acto-2
+- acto-3
+- epilogo
+ctas: []
+lines:
+- scene: prologo
+  text: El llano no se defiende con cercas de hierro ni
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id001
+    emotion: calm
+    intensity: 0.2
+  emotion_context: El narrador abre con una regla sobria del territorio; tono contenido y grave desde fuera de la escena.
+  music: null
+  visual: null
+  claims: &id002 []
+  gap: null
+  cta: null
+- scene: prologo
+  text: con cerraduras caras.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: *id001
+  emotion_context: El narrador abre con una regla sobria del territorio; tono contenido y grave desde fuera de la escena.
+  music: null
+  visual: null
+  claims: *id002
+  gap: null
+  cta: null
+- scene: prologo
+  text: En esa tierra plana, donde la noche cae de golpe y un grito no llega a la finca vecina,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id003
+    emotion: calm
+    intensity: 0.25
+  emotion_context: Se describe el llano desde la perspectiva del narrador-marco, estableciendo aislamiento y peligro latente con calma tensa.
+  music: null
+  visual: null
+  claims: &id004 []
+  gap: null
+  cta: null
+- scene: prologo
+  text: la gente obedece reglas más viejas que los pueblos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 750
+  emotion: *id003
+  emotion_context: Se describe el llano desde la perspectiva del narrador-marco, estableciendo aislamiento y peligro latente con calma tensa.
+  music: null
+  visual: null
+  claims: *id004
+  gap: null
+  cta: null
+- scene: prologo
+  text: No las explican a los de afuera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id005
+    emotion: calm
+    intensity: 0.25
+  emotion_context: El guardián subraya el secreto comunitario con sobriedad; silencio práctico, no dramatización.
+  music: null
+  visual: null
+  claims: &id006 []
+  gap: null
+  cta: null
+- scene: prologo
+  text: No las escriben en ningún papel.
+  voice: narration
+  speaker: null
+  pause_after_ms: 650
+  emotion: *id005
+  emotion_context: El guardián subraya el secreto comunitario con sobriedad; silencio práctico, no dramatización.
+  music: null
+  visual: null
+  claims: *id006
+  gap: null
+  cta: null
+- scene: prologo
+  text: Solo las cumplen en silencio, porque todos saben que hay algo caminando por los potreros cuando se apaga el último fogón.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  emotion_context: El narrador introduce la amenaza desde el temor colectivo de la gente de la sabana; miedo contenido, no pánico.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: prologo
+  text: Un mal con sombrero de paja y un saco pesado sobre el hombro,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id007
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: La imagen del Silbón se presenta desde el miedo comunitario; la amenaza se concreta con tensión contenida.
+  music: null
+  visual: null
+  claims: &id008 []
+  gap: null
+  cta: null
+- scene: prologo
+  text: que no pide permiso, no golpea la puerta y no busca a cualquiera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: *id007
+  emotion_context: La imagen del Silbón se presenta desde el miedo comunitario; la amenaza se concreta con tensión contenida.
+  music: null
+  visual: null
+  claims: *id008
+  gap: null
+  cta: null
+- scene: prologo
+  text: Le dicen El Silbón.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.4
+  emotion_context: Nombrar al ente funciona como revelación grave; el narrador lo entrega con temor respetuoso.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: prologo
+  text: La gente de la sabana lleva casi dos siglos manteniendo ciertas costumbres
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id009
+    emotion: melancholic
+    intensity: 0.25
+  emotion_context: El guardián mira la tradición con peso histórico y respeto melancólico por la costumbre heredada.
+  music: null
+  visual: null
+  claims: &id010 []
+  gap: null
+  cta: null
+- scene: prologo
+  text: para dejarlo pasar de largo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 750
+  emotion: *id009
+  emotion_context: El guardián mira la tradición con peso histórico y respeto melancólico por la costumbre heredada.
+  music: null
+  visual: null
+  claims: *id010
+  gap: null
+  cta: null
+- scene: prologo
+  text: Hasta que llega alguien de la ciudad, con dinero en la cartera y prisa por vender,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id011
+    emotion: melancholic
+    intensity: 0.3
+  emotion_context: El narrador anticipa la ruptura desde una tristeza advertida; ya se siente la falta de respeto que viene.
+  music: null
+  visual: null
+  claims: &id012 []
+  gap: null
+  cta: null
+- scene: prologo
+  text: y decide que las costumbres de su padre no sirven para nada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id011
+  emotion_context: El narrador anticipa la ruptura desde una tristeza advertida; ya se siente la falta de respeto que viene.
+  music: null
+  visual: null
+  claims: *id012
+  gap: null
+  cta: null
+- scene: prologo
+  text: Esa noche de octubre, cuando Darío Salcedo cruzó el portón de la finca, no rompió una superstición.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Giro de enfoque a la noche concreta; el narrador baja a precisión fría antes del golpe final del prólogo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: prologo
+  text: Rompió el trato.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion:
+    emotion: afraid
+    intensity: 0.4
+  emotion_context: 'Sentencia final del prólogo desde el narrador: la transgresión es real y peligrosa, no supersticiosa.'
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: prologo
+  text: Apaga lo que te distrae. Deja la puerta entreabierta. Hay historias que no vienen a asustarte… vienen a recordarte qué dejaste afuera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: calm
+    intensity: 0.35
+  emotion_context: El guardián del umbral habla directo al oyente en el bumper; invitación íntima y controlada, no amenaza agresiva.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: prologo
+  text: Estás cruzando… El Umbral.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Cierre ritual del bumper con calma grave; el narrador marca la entrada al relato.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: La carretera de Guanarito a la finca era tierra roja, pozo tras pozo, sin una sola lámpara en doce kilómetros.
+  voice: narration
+  speaker: null
+  pause_after_ms: 650
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Apertura de acto con descripción concreta del paisaje; tono neutro y observacional.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Darío manejaba con una mano en el volante y la otra buscando señal en el teléfono,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id013
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Se muestra la prisa práctica de Darío desde fuera; calma cotidiana sin sospecha.
+  music: null
+  visual: null
+  claims: &id014 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: porque quería confirmar la cita del comprador.
+  voice: narration
+  speaker: null
+  pause_after_ms: 650
+  emotion: *id013
+  emotion_context: Se muestra la prisa práctica de Darío desde fuera; calma cotidiana sin sospecha.
+  music: null
+  visual: null
+  claims: *id014
+  gap: null
+  cta: null
+- scene: acto-1
+  text: El comprador le había ofrecido veintiocho mil dólares en efectivo, sin preguntas, siempre que la escritura estuviera limpia antes del lunes.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Detalle material de la motivación de Darío; narración seca y factual.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Su padre, don Anselmo, había muerto un martes de septiembre, y Darío no había alcanzado a llegar al entierro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.35
+  emotion_context: El narrador expone la pérdida y la ausencia del hijo; tristeza sobria por el padre muerto y el duelo no atendido.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Tampoco había ido al séptimo día.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.4
+  emotion_context: Se remarca la segunda falta de Darío ante el duelo; tristeza más pesada por la distancia filial.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: En el asiento del copiloto llevaba una carpeta plástica con los planos,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id015
+    emotion: calm
+    intensity: 0.25
+  emotion_context: Inventario concreto que pinta al personaje; el narrador vuelve a un registro observacional.
+  music: null
+  visual: null
+  claims: &id016 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: una botella de ron añejo y el recibo del taxi que
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id015
+  emotion_context: Inventario concreto que pinta al personaje; el narrador vuelve a un registro observacional.
+  music: null
+  visual: null
+  claims: *id016
+  gap: null
+  cta: null
+- scene: acto-1
+  text: perdió en Valencia.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: *id015
+  emotion_context: Inventario concreto que pinta al personaje; el narrador vuelve a un registro observacional.
+  music: null
+  visual: null
+  claims: *id016
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Cuando la camioneta dobló por el portón de madera, las luces altas iluminaron el porche de barro y techo de palma.
+  voice: narration
+  speaker: null
+  pause_after_ms: 650
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Entrada visual a la finca; descripción neutra y clara.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Allí estaba Efraín, sentado en una banca baja,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id017
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Presentación de Efraín y el perro desde la mirada de escena; calma doméstica.
+  music: null
+  visual: null
+  claims: &id018 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: con un sombrero viejo en las rodillas y un perro negro echado
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id017
+  emotion_context: Presentación de Efraín y el perro desde la mirada de escena; calma doméstica.
+  music: null
+  visual: null
+  claims: *id018
+  gap: null
+  cta: null
+- scene: acto-1
+  text: junto a sus alpargatas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id017
+  emotion_context: Presentación de Efraín y el perro desde la mirada de escena; calma doméstica.
+  music: null
+  visual: null
+  claims: *id018
+  gap: null
+  cta: null
+- scene: acto-1
+  text: El perro no ladró cuando se acercó el motor. Levantó la cabeza, miró los faros, y volvió a pegarla al piso de tierra.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  emotion_context: El comportamiento extraño del perro se observa en silencio; inquietud leve teñida de sobriedad.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Llegó tarde, ingeniero —dijo Efraín, sin levantarse.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Efraín habla con sequedad contenida; el narrador reproduce la línea sin cargarla de agresión.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Había tráfico saliendo de Acarigua —contestó Darío, apagando el motor—. ¿El agua ya tiene luz?
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: Darío responde práctico y distraído; tono cotidiano, sin peso emocional.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —La planta prende a las siete. Pero el bombillo del porche déjelo así, directo de la batería.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  emotion_context: Efraín da una instrucción de cuidado; firmeza tranquila con intención protectora.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Darío bajó la maleta, miró la cerca de alambre que se perdía en la sabana plana,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id019
+    emotion: calm
+    intensity: 0.15
+  emotion_context: Acción física cotidiana; fastidio leve pero controlado.
+  music: null
+  visual: null
+  claims: &id020 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: y soltó una bocanada de aire caliente.
+  voice: narration
+  speaker: null
+  pause_after_ms: 650
+  emotion: *id019
+  emotion_context: Acción física cotidiana; fastidio leve pero controlado.
+  music: null
+  visual: null
+  claims: *id020
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —¿No tienes ni un abanico en ese cuarto?
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: disgusted
+    intensity: 0.2
+  emotion_context: Darío expresa incomodidad y desdén leve por la precariedad del lugar.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —El cuarto de su papá tiene ventana al norte.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id021
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Efraín responde con utilidad simple; calma práctica.
+  music: null
+  visual: null
+  claims: &id022 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Entra fresco después de las nueve.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id021
+  emotion_context: Efraín responde con utilidad simple; calma práctica.
+  music: null
+  visual: null
+  claims: *id022
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Entraron por el corredor angosto. Olor a madera vieja, a café frío en una olla de peltre, y a tabaco guardado en un cajón.
+  voice: narration
+  speaker: null
+  pause_after_ms: 750
+  emotion:
+    emotion: melancholic
+    intensity: 0.25
+  emotion_context: Los olores evocan la presencia ausente del padre; melancolía ambiental.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Sobre la mesa larga de madera, alguien había dejado el plato de su padre,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id023
+    emotion: sad
+    intensity: 0.3
+  emotion_context: Los objetos del padre permanecen intactos; tristeza silenciosa por la ausencia reciente.
+  music: null
+  visual: null
+  claims: &id024 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: un vaso boca abajo y dos sobres sin abrir.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id023
+  emotion_context: Los objetos del padre permanecen intactos; tristeza silenciosa por la ausencia reciente.
+  music: null
+  visual: null
+  claims: *id024
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Darío dejó la carpeta plástica justo encima de los sobres, sin mirarlos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Darío evita el rastro emocional del padre; gesto frío y práctico.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Mañana a las ocho viene el topógrafo —dijo—. Recoges tus herramientas, me dejas la llave del galpón y te liquido la quincena.
+  voice: narration
+  speaker: null
+  pause_after_ms: 750
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: Darío impone su plan de negocio con frialdad administrativa.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Efraín lo miró un segundo, con las manos cruzadas sobre el palo del machete.
+  voice: narration
+  speaker: null
+  pause_after_ms: 650
+  emotion:
+    emotion: sad
+    intensity: 0.25
+  emotion_context: Efraín recibe el desplazamiento con contención dolida; no hay agresión, hay golpe silencioso.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Yo llevo diecinueve años aquí, Darío.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.35
+  emotion_context: Efraín apela a la historia compartida; tristeza y dignidad herida.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Y te agradezco, viejo, de verdad. Pero esto se vende. Yo no vivo en un potrero.
+  voice: narration
+  speaker: null
+  pause_after_ms: 750
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: Darío cierra el tema con pragmatismo frío; desprecio suave, no rabia abierta.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Darío sacó una llave del bolsillo,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id025
+    emotion: calm
+    intensity: 0.15
+  emotion_context: Transición de acción cotidiana; el narrador mantiene ritmo neutro.
+  music: null
+  visual: null
+  claims: &id026 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: fue hasta la cocina y se detuvo frente a la puerta que
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id025
+  emotion_context: Transición de acción cotidiana; el narrador mantiene ritmo neutro.
+  music: null
+  visual: null
+  claims: *id026
+  gap: null
+  cta: null
+- scene: acto-1
+  text: daba al patio de atrás.
+  voice: narration
+  speaker: null
+  pause_after_ms: 650
+  emotion: *id025
+  emotion_context: Transición de acción cotidiana; el narrador mantiene ritmo neutro.
+  music: null
+  visual: null
+  claims: *id026
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Había una ristra de ocho ajíes rojos secos colgada del clavo superior, amarrada con un pedazo de cabuya deshilachada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 750
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Se presenta el objeto protector con detalle concreto; calma con leve atención.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —¿Esto qué es? —preguntó, jalándola con dos dedos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 450
+  emotion:
+    emotion: surprised
+    intensity: 0.15
+  emotion_context: Darío pregunta con curiosidad ligera y displicente, no con miedo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Ají chirel —dijo Efraín, desde la entrada—. No lo quite.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Efraín advierte con firmeza serena; es una instrucción de protección, no amenaza.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Darío soltó una risa corta, y con el filo de la llave cortó la cabuya. La ristra cayó en el suelo de ladrillo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: disgusted
+    intensity: 0.25
+  emotion_context: La burla de Darío se vuelve desprecio activo; el narrador marca la transgresión con tensión contenida.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —¿Por los murciélagos?
+  voice: narration
+  speaker: null
+  pause_after_ms: 450
+  emotion:
+    emotion: surprised
+    intensity: 0.15
+  emotion_context: Darío remata con ironía ligera; pregunta retórica desde su incredulidad.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —No es por los murciélagos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Efraín responde seco y grave; la negación carga más peso que una explicación.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Darío abrió la botella de ron, sirvió dos dedos en el vaso de la mesa, y no le ofreció a Efraín.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: disgusted
+    intensity: 0.2
+  emotion_context: Gesto egoísta de Darío; el narrador lo observa con distancia fría.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Dime entonces por qué me dejas el bombillo prendido toda la noche, si la batería apenas aguanta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  emotion_context: Darío presiona con molestia práctica; irritación leve, no estallido.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Efraín se quedó en silencio un momento. Afuera, por la ventana, el cielo empezaba a perder el último borde naranja.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  emotion_context: Pausa de aire antes del cuento; el narrador baja el ritmo y abre espacio al anochecer.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Se quitó el sombrero despacio, como cuando iba a hablar con don Anselmo de un asunto serio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.25
+  emotion_context: El gesto recuerda a don Anselmo; hay respeto y tristeza contenida en Efraín.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Aquí en esta sabana, ingeniero, antes de que usted naciera, la gente no cerraba la puerta por miedo a los bandidos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Efraín empieza el relato con solemnidad contenida; voz de memoria, no de espectáculo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Ajá —dijo Darío, sacando un cigarrillo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: disgusted
+    intensity: 0.2
+  emotion_context: Darío responde con displicencia; no toma en serio lo que oye.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Había un muchacho en un hato de este lado —siguió Efraín, en voz baja, sin mover las manos—. Era hijo único. Su papá le dio todo, y el muchacho nunca tuvo freno.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  emotion_context: Efraín cuenta el origen con gravedad triste; la historia del hijo desviado pesa en su voz.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Un malcriado —cortó Darío, encendiendo el cigarrillo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: disgusted
+    intensity: 0.25
+  emotion_context: Darío reduce la tragedia a una etiqueta vulgar; desprecio impaciente.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Una tarde de octubre le pidió carne de venado. El viejo salió sin luz, volvió sin nada, y el hijo lo mató en el monte.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: sad
+    intensity: 0.45
+  emotion_context: El parricidio cae como hecho seco; tristeza y horror moral desde la voz de Efraín.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Darío dejó el humo quieto en el aire, un segundo nada más, y volvió a sonreír de lado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Darío absorbe el golpe y lo rechaza; la calma es defensa cínica.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —¿Me vas a contar el cuento del saco?
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: disgusted
+    intensity: 0.25
+  emotion_context: Burla directa; Darío intenta ridiculizar la advertencia.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —No es cuento —dijo Efraín—.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id027
+    emotion: angry
+    intensity: 0.3
+  emotion_context: Efraín responde con firmeza dolida; la corrección lleva indignación contenida.
+  music: null
+  visual: null
+  claims: &id028 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: El abuelo le echó agua con ají en la espalda y le
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id027
+  emotion_context: Efraín responde con firmeza dolida; la corrección lleva indignación contenida.
+  music: null
+  visual: null
+  claims: *id028
+  gap: null
+  cta: null
+- scene: acto-1
+  text: soltó un perro tureco detrás.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id027
+  emotion_context: Efraín responde con firmeza dolida; la corrección lleva indignación contenida.
+  music: null
+  visual: null
+  claims: *id028
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Desde entonces camina con los huesos del padre en un saco, por toda la llanura.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: afraid
+    intensity: 0.4
+  emotion_context: La imagen del castigo queda suspendida; el narrador la entrega con miedo grave.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Y silba —remató Darío, burlón, alzando el vaso—. Sí, me lo sé. Si suena cerca está lejos, si suena lejos está detrás de ti.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: disgusted
+    intensity: 0.3
+  emotion_context: Darío se burla recitando la regla como chiste; desprecio y falsa superioridad.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Todo el país se lo sabe, Efraín.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: disgusted
+    intensity: 0.25
+  emotion_context: Remate burlón; Darío minimiza el peligro con suficiencia.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —No todo —dijo el viejo, mirándolo fijo a los ojos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: calm
+    intensity: 0.35
+  emotion_context: Efraín frena la burla con calma peligrosa; la mirada fija carga peso.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —¿Qué parte me falta?
+  voice: narration
+  speaker: null
+  pause_after_ms: 450
+  emotion:
+    emotion: surprised
+    intensity: 0.15
+  emotion_context: Darío pregunta con curiosidad retadora, todavía sin miedo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —A quiénes busca.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: Respuesta corta y ominosa; Efraín apunta al núcleo moral de la amenaza.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Darío se apoyó en la mesa, con una sonrisa ancha.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: disgusted
+    intensity: 0.2
+  emotion_context: Darío mantiene su actitud de burla; confianza cínica.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —A los niños que no comen la sopa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: happy
+    intensity: 0.2
+  emotion_context: Darío hace una broma desde su cinismo; la ligereza es suya, no del narrador ante la tragedia.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —No —respondió Efraín—.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id029
+    emotion: angry
+    intensity: 0.35
+  emotion_context: Efraín enumera culpas con indignación moral firme; cada categoría cae como sentencia.
+  music: null
+  visual: null
+  claims: &id030 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Al borracho que pega en su casa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id029
+  emotion_context: Efraín enumera culpas con indignación moral firme; cada categoría cae como sentencia.
+  music: null
+  visual: null
+  claims: *id030
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Al hombre que traiciona.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id029
+  emotion_context: Efraín enumera culpas con indignación moral firme; cada categoría cae como sentencia.
+  music: null
+  visual: null
+  claims: *id030
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Y al hijo que le da la espalda a su padre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion:
+    emotion: sad
+    intensity: 0.5
+  emotion_context: La última categoría apunta directo a Darío; tristeza y peso moral máximo en la escena.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: La cocina se quedó quieta un segundo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id031
+    emotion: calm
+    intensity: 0.25
+  emotion_context: Silencio físico tras la acusación; el narrador deja respirar la tensión.
+  music: null
+  visual: null
+  claims: &id032 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Se escuchó el goteo lento de la llave del lavaplatos
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id031
+  emotion_context: Silencio físico tras la acusación; el narrador deja respirar la tensión.
+  music: null
+  visual: null
+  claims: *id032
+  gap: null
+  cta: null
+- scene: acto-1
+  text: sobre el latón.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: *id031
+  emotion_context: Silencio físico tras la acusación; el narrador deja respirar la tensión.
+  music: null
+  visual: null
+  claims: *id032
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Darío se bebió el trago entero de un golpe, dejó el vaso sobre la carpeta plástica, y soltó una carcajada seca.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  emotion_context: Darío responde con risa defensiva y rabia encubierta; niega el golpe moral.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Ah, ya entendí —dijo—. Me estás tirando una pedrada porque no vine al entierro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  emotion_context: Darío convierte la advertencia en ataque personal; irritación herida.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Yo no le tiro nada, Darío.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  emotion_context: Efraín se repliega con tristeza; no pelea, se duele.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Mira, Efraín —dijo, sacando un billete de veinte dólares de la cartera y dejándolo junto a los sobres—.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: disgusted
+    intensity: 0.3
+  emotion_context: Darío responde con dinero al vínculo humano; gesto de desprecio práctico.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Si no te quieres ir el lunes, dímelo de frente. No me vengas con cuentos de espantos para asustarme la finca.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.35
+  emotion_context: Darío remata con desafío y burla; rechaza la advertencia con agresión verbal.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Efraín miró el billete, pero no lo tocó.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  emotion_context: La dignidad herida de Efraín se muestra en silencio; tristeza contenida.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Esa casa la cuidaba su papá dejando esa luz puesta —dijo—.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id033
+    emotion: calm
+    intensity: 0.35
+  emotion_context: Efraín insiste en las reglas de protección con calma firme; última advertencia práctica.
+  music: null
+  visual: null
+  claims: &id034 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Y ese ají no se corta antes de medianoche.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id033
+  emotion_context: Efraín insiste en las reglas de protección con calma firme; última advertencia práctica.
+  music: null
+  visual: null
+  claims: *id034
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Si oye al perro callarse, métase adentro y no salga.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: afraid
+    intensity: 0.4
+  emotion_context: La instrucción final de Efraín trae miedo concreto; no es superstición, es protocolo de supervivencia.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: —Mañana a las ocho —dijo Darío, caminando hacia el cuarto—. Deja la puerta de atrás tranquila.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: disgusted
+    intensity: 0.25
+  emotion_context: Darío despacha la advertencia con desprecio cansado.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Efraín se puso el sombrero, llamó al perro negro con un chasquido corto de la lengua,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id035
+    emotion: sad
+    intensity: 0.3
+  emotion_context: Salida silenciosa de Efraín; tristeza resignada por no haber sido escuchado.
+  music: null
+  visual: null
+  claims: &id036 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: y salió por el corredor hacia el rancho de los peones.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id035
+  emotion_context: Salida silenciosa de Efraín; tristeza resignada por no haber sido escuchado.
+  music: null
+  visual: null
+  claims: *id036
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Antes de perderse en el pasto, se detuvo junto al horcón y miró una sola vez el bombillo amarillo del porche.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: La última mirada de Efraín al bombillo anticipa peligro; temor por lo que queda desprotegido.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Darío lo vio desde la ventana, soltó otra risa por la nariz, salió al corredor y bajó la cuchilla de la luz.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: disgusted
+    intensity: 0.25
+  emotion_context: Darío consuma la transgresión con burla; desprecio ignorante hacia la regla.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: El patio quedó negro de golpe.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: afraid
+    intensity: 0.4
+  emotion_context: Corte visual abrupto; el narrador deja caer la oscuridad como amenaza inmediata.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Solo quedaba un pedazo de luna pálida detrás de los moriches,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id037
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Calma aparente después del corte; la noche parece normal por un momento.
+  music: null
+  visual: null
+  claims: &id038 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: y el sonido parejo de los grillos alrededor del tanque de agua.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id037
+  emotion_context: Calma aparente después del corte; la noche parece normal por un momento.
+  music: null
+  visual: null
+  claims: *id038
+  gap: null
+  cta: null
+- scene: acto-1
+  text: Darío volvió a la mesa, recogió el billete de veinte dólares que el viejo había dejado,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id039
+    emotion: disgusted
+    intensity: 0.25
+  emotion_context: Cierre de acto con un gesto mezquino; el narrador subraya la dureza moral de Darío.
+  music: null
+  visual: null
+  claims: &id040 []
+  gap: null
+  cta: null
+- scene: acto-1
+  text: y se lo metió otra vez en la cartera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: *id039
+  emotion_context: Cierre de acto con un gesto mezquino; el narrador subraya la dureza moral de Darío.
+  music: null
+  visual: null
+  claims: *id040
+  gap: null
+  cta: null
+- scene: acto-2
+  text: A las nueve y cuarenta, el motor de la planta eléctrica del galpón tosió dos veces y se apagó.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: La planta se apaga como algo rutinario; el narrador marca el inicio del aislamiento.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Era el horario normal.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id041
+    emotion: calm
+    intensity: 0.15
+  emotion_context: Explicación práctica que sostiene la normalidad aparente.
+  music: null
+  visual: null
+  claims: &id042 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Efraín la dejaba correr dos horas y media para llenar el tanque
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id041
+  emotion_context: Explicación práctica que sostiene la normalidad aparente.
+  music: null
+  visual: null
+  claims: *id042
+  gap: null
+  cta: null
+- scene: acto-2
+  text: y enfriar la nevera vieja.
+  voice: narration
+  speaker: null
+  pause_after_ms: 650
+  emotion: *id041
+  emotion_context: Explicación práctica que sostiene la normalidad aparente.
+  music: null
+  visual: null
+  claims: *id042
+  gap: null
+  cta: null
+- scene: acto-2
+  text: En la casa quedó solo la linterna recargable de Darío,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id043
+    emotion: calm
+    intensity: 0.25
+  emotion_context: Imagen de soledad doméstica; la luz pequeña hace más grande la oscuridad alrededor.
+  music: null
+  visual: null
+  claims: &id044 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: apoyada boca arriba en la esquina de la mesa, pintando un círculo blanco en el techo de palma.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: *id043
+  emotion_context: Imagen de soledad doméstica; la luz pequeña hace más grande la oscuridad alrededor.
+  music: null
+  visual: null
+  claims: *id044
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío se sentó en la silla de su padre,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id045
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Darío vuelve al negocio; calma utilitaria.
+  music: null
+  visual: null
+  claims: &id046 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: abrió la botella de ron otra vez, y sacó los papeles de la carpeta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: *id045
+  emotion_context: Darío vuelve al negocio; calma utilitaria.
+  music: null
+  visual: null
+  claims: *id046
+  gap: null
+  cta: null
+- scene: acto-2
+  text: La escritura estaba doblada por la mitad, manchada de café en la esquina inferior derecha.
+  voice: narration
+  speaker: null
+  pause_after_ms: 650
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Detalle material de los papeles; observación neutra.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Para revisar los linderos tenía que apartar los dos sobres que
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id047
+    emotion: calm
+    intensity: 0.2
+  emotion_context: El trámite obliga a tocar lo que evitó; tensión leve.
+  music: null
+  visual: null
+  claims: &id048 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: estaban al lado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 650
+  emotion: *id047
+  emotion_context: El trámite obliga a tocar lo que evitó; tensión leve.
+  music: null
+  visual: null
+  claims: *id048
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Los tomó con dos dedos, pensando que eran recibos de la luz o cartas del banco,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id049
+    emotion: sad
+    intensity: 0.3
+  emotion_context: Aparece la letra del padre; el narrador deja entrar una tristeza íntima.
+  music: null
+  visual: null
+  claims: &id050 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: y vio su propio nombre escrito con la letra torcida
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id049
+  emotion_context: Aparece la letra del padre; el narrador deja entrar una tristeza íntima.
+  music: null
+  visual: null
+  claims: *id050
+  gap: null
+  cta: null
+- scene: acto-2
+  text: de don Anselmo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id049
+  emotion_context: Aparece la letra del padre; el narrador deja entrar una tristeza íntima.
+  music: null
+  visual: null
+  claims: *id050
+  gap: null
+  cta: null
+- scene: acto-2
+  text: La fecha del primer sello era de marzo, seis meses atrás.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.35
+  emotion_context: El tiempo de la carta subraya la distancia; tristeza más concreta.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío lo abrió con la llave de la camioneta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Acción pequeña y cotidiana antes del golpe emocional.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Adentro no había ningún reclamo. Había un recibo viejo de una farmacia de Barinas y una hoja de cuaderno rayada, doblada en tres.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: sad
+    intensity: 0.35
+  emotion_context: Lo encontrado es humilde y humano; la expectativa de conflicto se vuelve ternura perdida.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío, hijo. Si ves que no contesto es porque el médico me quitó el teléfono de la sala por la presión.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.45
+  emotion_context: La voz del padre entra en la carta; tristeza directa por la vulnerabilidad de don Anselmo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Ven cuando puedas, aunque sea un domingo. Guardé el chinchorro tuyo en el cuarto del norte. —Papá.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: sad
+    intensity: 0.55
+  emotion_context: El pedido sencillo del padre y el cuidado guardado golpean con dolor contenido; es el núcleo emocional del acto.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío dobló la hoja despacio, la volvió a meter en el sobre,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id051
+    emotion: melancholic
+    intensity: 0.4
+  emotion_context: Darío evita sentir; el narrador observa la evasión con melancolía pesada.
+  music: null
+  visual: null
+  claims: &id052 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: y lo corrió hacia el borde de la mesa como si le
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id051
+  emotion_context: Darío evita sentir; el narrador observa la evasión con melancolía pesada.
+  music: null
+  visual: null
+  claims: *id052
+  gap: null
+  cta: null
+- scene: acto-2
+  text: estorbara para leer el plano.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id051
+  emotion_context: Darío evita sentir; el narrador observa la evasión con melancolía pesada.
+  music: null
+  visual: null
+  claims: *id052
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Abrió el segundo sobre. Fecha de agosto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.35
+  emotion_context: Segundo hallazgo; la fecha acerca más la ausencia.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Adentro había un boleto de autobús de Guanarito a Valencia, sin usar,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id053
+    emotion: sad
+    intensity: 0.5
+  emotion_context: La prueba concreta del intento del padre duele más que un reproche; tristeza abierta.
+  music: null
+  visual: null
+  claims: &id054 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: con el nombre de Darío en la esquina, y un billete pequeño para el taxi.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id053
+  emotion_context: La prueba concreta del intento del padre duele más que un reproche; tristeza abierta.
+  music: null
+  visual: null
+  claims: *id054
+  gap: null
+  cta: null
+- scene: acto-2
+  text: No había carta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: sad
+    intensity: 0.55
+  emotion_context: La ausencia de palabras pesa como silencio final; dolor sobrio.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío se sirvió otro trago de ron, más largo que el anterior, y miró su reloj de pulsera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: melancholic
+    intensity: 0.35
+  emotion_context: Darío intenta ahogar el golpe; melancolía turbia.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Diez y veinticinco.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Marca de tiempo seca; el narrador corta la emoción con un dato concreto.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Le entró un calor incómodo en el cuello.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id055
+    emotion: afraid
+    intensity: 0.25
+  emotion_context: La incomodidad corporal se mezcla con inquietud; Darío busca una presencia conocida.
+  music: null
+  visual: null
+  claims: &id056 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Se levantó, abrió el vidrio de la ventana de madera,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id055
+  emotion_context: La incomodidad corporal se mezcla con inquietud; Darío busca una presencia conocida.
+  music: null
+  visual: null
+  claims: *id056
+  gap: null
+  cta: null
+- scene: acto-2
+  text: y miró hacia el rancho de los peones buscando la
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id055
+  emotion_context: La incomodidad corporal se mezcla con inquietud; Darío busca una presencia conocida.
+  music: null
+  visual: null
+  claims: *id056
+  gap: null
+  cta: null
+- scene: acto-2
+  text: luz de Efraín.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: *id055
+  emotion_context: La incomodidad corporal se mezcla con inquietud; Darío busca una presencia conocida.
+  music: null
+  visual: null
+  claims: *id056
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Estaba apagada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  emotion_context: Confirmación breve de soledad; sube la inquietud.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: —Viejo testarudo —murmuró Darío, hablando solo—. Ni siquiera prende una vela.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: angry
+    intensity: 0.2
+  emotion_context: Darío disfraza el nerviosismo con fastidio.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: A las diez y cuarenta, mientras trazaba una raya con bolígrafo sobre el plano del potrero sur,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id057
+    emotion: surprised
+    intensity: 0.35
+  emotion_context: Primer quiebre concreto del entorno; sorpresa tensa ante un sonido pequeño y preciso.
+  music: null
+  visual: null
+  claims: &id058 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: escuchó el clic de la cuchilla afuera en el porche.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: *id057
+  emotion_context: Primer quiebre concreto del entorno; sorpresa tensa ante un sonido pequeño y preciso.
+  music: null
+  visual: null
+  claims: *id058
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Levantó la vista.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  emotion_context: Reacción mínima; la atención se fija con miedo incipiente.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Por debajo de la rendija inferior de la puerta principal entró una
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id059
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: La luz encendida confirma lo imposible cotidiano; miedo contenido.
+  music: null
+  visual: null
+  claims: &id060 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: línea fina de luz amarilla.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id059
+  emotion_context: La luz encendida confirma lo imposible cotidiano; miedo contenido.
+  music: null
+  visual: null
+  claims: *id060
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío dejó el bolígrafo sobre el mapa, resopló, y salió al corredor con la linterna apagada en la mano.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: angry
+    intensity: 0.25
+  emotion_context: Darío responde con molestia para no admitir miedo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: El bombillo del porche estaba encendido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: surprised
+    intensity: 0.35
+  emotion_context: Confirmación visual del hecho; sorpresa inquieta.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: —¿Qué haces despierto, Efraín? —gritó hacia el potrero oscuro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  emotion_context: Darío grita para recuperar control; la rabia tapa el temor.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Nadie contestó.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id061
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: La falta de respuesta deja el espacio vacío; miedo crece en silencio.
+  music: null
+  visual: null
+  claims: &id062 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Solo el viento moviendo una hoja suelta en el techo de
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id061
+  emotion_context: La falta de respuesta deja el espacio vacío; miedo crece en silencio.
+  music: null
+  visual: null
+  claims: *id062
+  gap: null
+  cta: null
+- scene: acto-2
+  text: zinc del galpón.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id061
+  emotion_context: La falta de respuesta deja el espacio vacío; miedo crece en silencio.
+  music: null
+  visual: null
+  claims: *id062
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío bajó la cuchilla de la luz otra vez. El mecanismo estaba duro, de plástico viejo, y tuvo que empujarlo hacia abajo hasta oír el golpe seco.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: angry
+    intensity: 0.25
+  emotion_context: Darío se aferra a una acción física concreta; irritación nerviosa.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: No se cayó solo. Era imposible que hubiera subido solo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: Pensamiento racional que ya no alcanza; miedo consciente.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Volvió a entrar, pasó el seguro de hierro de la puerta principal,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id063
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: Darío empieza a protegerse; acciones de control movidas por temor.
+  music: null
+  visual: null
+  claims: &id064 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: y comprobó que la ventana de la cocina tuviera su tranca puesta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: *id063
+  emotion_context: Darío empieza a protegerse; acciones de control movidas por temor.
+  music: null
+  visual: null
+  claims: *id064
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Se dijo que había sido un animal, o Efraín jugando a los fantasmas para cobrar una indemnización.
+  voice: narration
+  speaker: null
+  pause_after_ms: 750
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Intenta una explicación racional tranquilizadora; calma forzada.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: A las once y diez,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id065
+    emotion: calm
+    intensity: 0.15
+  emotion_context: Vuelve al papeleo para recuperar normalidad; tono práctico.
+  music: null
+  visual: null
+  claims: &id066 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: sacó una caja de madera de debajo del escritorio de su padre
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id065
+  emotion_context: Vuelve al papeleo para recuperar normalidad; tono práctico.
+  music: null
+  visual: null
+  claims: *id066
+  gap: null
+  cta: null
+- scene: acto-2
+  text: para buscar el título original de las hectáreas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: *id065
+  emotion_context: Vuelve al papeleo para recuperar normalidad; tono práctico.
+  music: null
+  visual: null
+  claims: *id066
+  gap: null
+  cta: null
+- scene: acto-2
+  text: El candado de la caja estaba abierto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: surprised
+    intensity: 0.3
+  emotion_context: Detalle menor pero extraño; sorpresa discreta.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Adentro había tres carpetas amarradas con pabilo, un rosario de semillas secas,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id067
+    emotion: melancholic
+    intensity: 0.3
+  emotion_context: Objetos íntimos del padre; melancolía por la vida guardada en la caja.
+  music: null
+  visual: null
+  claims: &id068 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: un par de espejuelos sin patilla, y una foto pequeña en blanco y negro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: *id067
+  emotion_context: Objetos íntimos del padre; melancolía por la vida guardada en la caja.
+  music: null
+  visual: null
+  claims: *id068
+  gap: null
+  cta: null
+- scene: acto-2
+  text: En la foto, un muchacho flaco de unos doce años estaba sentado sobre el lomo de una mula,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id069
+    emotion: sad
+    intensity: 0.4
+  emotion_context: La foto sugiere un pasado de cuidado paterno; tristeza tierna y dolorosa.
+  music: null
+  visual: null
+  claims: &id070 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: agarrado del sombrero de un hombre que le sostenía el estribo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id069
+  emotion_context: La foto sugiere un pasado de cuidado paterno; tristeza tierna y dolorosa.
+  music: null
+  visual: null
+  claims: *id070
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío dejó la foto boca abajo sobre la madera, sacó el título original,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id071
+    emotion: melancholic
+    intensity: 0.35
+  emotion_context: Otra evasión de Darío ante la memoria; melancolía mezclada con huida.
+  music: null
+  visual: null
+  claims: &id072 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: y se sirvió el último dedo de ron que quedaba
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id071
+  emotion_context: Otra evasión de Darío ante la memoria; melancolía mezclada con huida.
+  music: null
+  visual: null
+  claims: *id072
+  gap: null
+  cta: null
+- scene: acto-2
+  text: en la botella.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id071
+  emotion_context: Otra evasión de Darío ante la memoria; melancolía mezclada con huida.
+  music: null
+  visual: null
+  claims: *id072
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Tenía la cabeza pesada. No de sueño, sino de una rabia sorda que no sabía contra quién apuntar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: angry
+    intensity: 0.3
+  emotion_context: Rabia interna difusa; el narrador nombra su malestar sin aliviarlo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Fue entonces, a las once y cuarenta y cinco, cuando notó que faltaba algo en el cuarto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: surprised
+    intensity: 0.3
+  emotion_context: El narrador marca el momento exacto; anticipación inquieta.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Tardó unos segundos en darse cuenta de qué era.
+  voice: narration
+  speaker: null
+  pause_after_ms: 650
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  emotion_context: Demora breve que estira la tensión; miedo en ascenso.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Los grillos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: afraid
+    intensity: 0.45
+  emotion_context: Revelación mínima y fuerte; la ausencia de sonido se vuelve amenaza.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: No había un solo grillo en la pared de atrás.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.45
+  emotion_context: Confirmación del silencio anormal; miedo sostenido.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Dejó de escribir. Pegó el oído al lado de la ventana de madera, hacia donde estaba el tanque de agua.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: afraid
+    intensity: 0.4
+  emotion_context: Darío escucha activamente; tensión contenida.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Las ranas tampoco sonaban.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.45
+  emotion_context: Segunda confirmación; el vacío crece.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: En el llano, a esa hora, el silencio total no existe. Hasta en las noches frías se oye algún sapo en el caño o un zancudo contra la malla.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.45
+  emotion_context: El narrador explica la regla natural para hacer más anormal el silencio.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: El patio estaba mudo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id073
+    emotion: afraid
+    intensity: 0.5
+  emotion_context: Imagen de silencio total; miedo más alto, aún controlado.
+  music: null
+  visual: null
+  claims: &id074 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Como si alguien hubiera echado una manta gruesa encima de
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id073
+  emotion_context: Imagen de silencio total; miedo más alto, aún controlado.
+  music: null
+  visual: null
+  claims: *id074
+  gap: null
+  cta: null
+- scene: acto-2
+  text: la finca entera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: *id073
+  emotion_context: Imagen de silencio total; miedo más alto, aún controlado.
+  music: null
+  visual: null
+  claims: *id074
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío se levantó, agarró la linterna y caminó hasta la cocina para ver el patio por la rendija.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: afraid
+    intensity: 0.45
+  emotion_context: Acción cautelosa guiada por temor.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Cuando pasó frente a la puerta de atrás, sintió el olor.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.5
+  emotion_context: Nuevo sentido en alerta; el peligro se acerca por algo físico.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: No era olor a ron ni a tabaco.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id075
+    emotion: disgusted
+    intensity: 0.4
+  emotion_context: El olor es repulsivo y extraño; asco desde la percepción de Darío.
+  music: null
+  visual: null
+  claims: &id076 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Era olor a barro podrido de estero y a trapo húmedo
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id075
+  emotion_context: El olor es repulsivo y extraño; asco desde la percepción de Darío.
+  music: null
+  visual: null
+  claims: *id076
+  gap: null
+  cta: null
+- scene: acto-2
+  text: dejado al sol.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id075
+  emotion_context: El olor es repulsivo y extraño; asco desde la percepción de Darío.
+  music: null
+  visual: null
+  claims: *id076
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Miró hacia el suelo de ladrillo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: afraid
+    intensity: 0.45
+  emotion_context: Pausa visual antes del hallazgo; temor sostenido.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: La ristra de ajíes rojos que él había cortado horas antes seguía ahí, tirada junto al rodapié,
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: surprised
+    intensity: 0.45
+  emotion_context: Reconoce el objeto violado; sorpresa tensa al conectar la causa.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: pero la cabuya estaba deshecha y los ajíes aplastados contra el piso.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: La protección destruida confirma una presencia; miedo alto.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío no recordó haberlos pisado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.5
+  emotion_context: Intento de negación racional; el miedo no baja.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Justo entonces, detrás de la casa, del lado de la cerca del potrero, el perro negro soltó un solo gemido corto
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: El perro rompe el silencio con una señal animal de peligro.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: —ni ladrido ni gruñido— y después se oyó el ruido de sus
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id077
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La reacción del perro eleva el peligro al máximo permitido; terror contenido.
+  music: null
+  visual: null
+  claims: &id078 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: uñas raspando la tierra al meterse debajo de la tabla del piso.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: *id077
+  emotion_context: La reacción del perro eleva el peligro al máximo permitido; terror contenido.
+  music: null
+  visual: null
+  claims: *id078
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Y entonces llegó.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Umbral de aparición auditiva; suspensión máxima.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Un silbido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: El silbido entra como hecho; miedo pleno y quieto.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Alto. Claro. Largo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Descripción recortada del sonido; tensión sostenida.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Tan fuerte que parecía sonar justo al lado del tanque de agua, a diez metros del patio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: La cercanía aparente del sonido golpea la percepción de Darío.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Do… re… mi… fa… sol…
+  voice: narration
+  speaker: null
+  pause_after_ms: 1400
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La escala del silbido se oye cercana; el narrador la deja sonar con pavor contenido.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío soltó la respiración de golpe y hasta sintió una molestia ridícula
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id079
+    emotion: surprised
+    intensity: 0.35
+  emotion_context: Susto físico seguido de vergüenza; Darío intenta recuperar dominio.
+  music: null
+  visual: null
+  claims: &id080 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: por haberse asustado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id079
+  emotion_context: Susto físico seguido de vergüenza; Darío intenta recuperar dominio.
+  music: null
+  visual: null
+  claims: *id080
+  gap: null
+  cta: null
+- scene: acto-2
+  text: —¡Efraín! —gritó, pegando la cara a la malla metálica de la ventana—. ¡Déjate de pendejadas, viejo!
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: angry
+    intensity: 0.45
+  emotion_context: Darío convierte el miedo en agresión hacia Efraín; rabia defensiva.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: ¡Mañana no te pago ni un bolívar si sigues con ese juego!
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: angry
+    intensity: 0.45
+  emotion_context: Sigue la amenaza económica como escudo; enojo para no reconocer el peligro.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: El silbido se cortó en seco.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: surprised
+    intensity: 0.4
+  emotion_context: El corte abrupto descoloca; sorpresa helada.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: No siguió. No bajó de tono. Simplemente dejó de estar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: afraid
+    intensity: 0.45
+  emotion_context: La ausencia antinatural del sonido es más inquietante que su presencia.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío apretó los dientes, agarró una llave inglesa pesada de la repisa,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id081
+    emotion: angry
+    intensity: 0.4
+  emotion_context: Darío elige confrontar; rabia tensa para tapar el miedo.
+  music: null
+  visual: null
+  claims: &id082 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: quitó la tranca de la puerta de atrás y salió al patio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id081
+  emotion_context: Darío elige confrontar; rabia tensa para tapar el miedo.
+  music: null
+  visual: null
+  claims: *id082
+  gap: null
+  cta: null
+- scene: acto-2
+  text: La linterna abrió un cono blanco sobre la tierra húmeda, los bidones de plástico,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id083
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: Barrido visual del patio; el narrador muestra objetos comunes bajo amenaza.
+  music: null
+  visual: null
+  claims: &id084 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: la soga de colgar ropa, y la cerca de alambre que daba al potrero abierto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id083
+  emotion_context: Barrido visual del patio; el narrador muestra objetos comunes bajo amenaza.
+  music: null
+  visual: null
+  claims: *id084
+  gap: null
+  cta: null
+- scene: acto-2
+  text: No había nadie.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: surprised
+    intensity: 0.3
+  emotion_context: Vacío inesperado; la ausencia desconcierta.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Caminó hasta el tanque de agua.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id085
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Hallazgo banal que parece normalizar la escena; calma frágil.
+  music: null
+  visual: null
+  claims: &id086 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Alumbró detrás.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id085
+  emotion_context: Hallazgo banal que parece normalizar la escena; calma frágil.
+  music: null
+  visual: null
+  claims: *id086
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Solo un sapo quieto en el borde del desagüe y
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id085
+  emotion_context: Hallazgo banal que parece normalizar la escena; calma frágil.
+  music: null
+  visual: null
+  claims: *id086
+  gap: null
+  cta: null
+- scene: acto-2
+  text: dos tablas caídas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: *id085
+  emotion_context: Hallazgo banal que parece normalizar la escena; calma frágil.
+  music: null
+  visual: null
+  claims: *id086
+  gap: null
+  cta: null
+- scene: acto-2
+  text: —¡Efraín! —volvió a llamar, más bajo esta vez, caminando cinco pasos hacia la oscuridad del camino de tierra.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: La voz baja traiciona duda; ya no hay pura rabia.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: El camino se abría recto entre dos filas de postes torcidos, vacío, hasta perderse en la niebla baja de la sabana.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: El paisaje vacío agranda la sensación de exposición.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: El rancho de los peones quedaba a la izquierda.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id087
+    emotion: surprised
+    intensity: 0.3
+  emotion_context: Busca a Efraín y encuentra una señal contradictoria.
+  music: null
+  visual: null
+  claims: &id088 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío alumbró la puerta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id087
+  emotion_context: Busca a Efraín y encuentra una señal contradictoria.
+  music: null
+  visual: null
+  claims: *id088
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Estaba cerrada con cadena por fuera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 750
+  emotion: *id087
+  emotion_context: Busca a Efraín y encuentra una señal contradictoria.
+  music: null
+  visual: null
+  claims: *id088
+  gap: null
+  cta: null
+- scene: acto-2
+  text: No. No estaba cerrada. El candado colgaba abierto de la argolla, pero la tabla estaba emparejada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: surprised
+    intensity: 0.35
+  emotion_context: Corrección en tiempo real; detalle inquietante y raro.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Darío se dio media vuelta, regresó a paso rápido a la casa,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id089
+    emotion: afraid
+    intensity: 0.4
+  emotion_context: Retirada rápida; el cuerpo de Darío admite peligro.
+  music: null
+  visual: null
+  claims: &id090 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: cerró la puerta de atrás, echó la tranca de hierro, y volvió a la sala.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: *id089
+  emotion_context: Retirada rápida; el cuerpo de Darío admite peligro.
+  music: null
+  visual: null
+  claims: *id090
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Se sentó en la mesa respirando rápido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: afraid
+    intensity: 0.4
+  emotion_context: Secuela física del susto; respiración alterada.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: —Es un viejo loco —se dijo en voz alta—.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id091
+    emotion: angry
+    intensity: 0.3
+  emotion_context: Intenta recuperar control insultando a Efraín; negación nerviosa.
+  music: null
+  visual: null
+  claims: &id092 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Me está haciendo perder el sueño.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id091
+  emotion_context: Intenta recuperar control insultando a Efraín; negación nerviosa.
+  music: null
+  visual: null
+  claims: *id092
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Se pasó una mano por la frente, revisó que la escopeta vieja de don Anselmo siguiera en el rincón de la esquina,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id093
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Rutina de autocontrol; intenta bajar la tensión.
+  music: null
+  visual: null
+  claims: &id094 []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: y se sirvió agua del filtro de barro porque el ron ya
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id093
+  emotion_context: Rutina de autocontrol; intenta bajar la tensión.
+  music: null
+  visual: null
+  claims: *id094
+  gap: null
+  cta: null
+- scene: acto-2
+  text: se había acabado.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id093
+  emotion_context: Rutina de autocontrol; intenta bajar la tensión.
+  music: null
+  visual: null
+  claims: *id094
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Miró su reloj.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: Pausa breve de control temporal.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Doce y veinte.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Marca horaria seca; calma aparente.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-2
+  text: Todo seguía en silencio afuera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  emotion_context: El silencio ya no tranquiliza; queda como amenaza abierta.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Entre las doce y veinte y la una menos cuarto
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id095
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Pausa de calma aparente; el narrador baja la tensión para preparar la falsa seguridad.
+  music: null
+  visual: null
+  claims: &id096 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: no pasó nada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id095
+  emotion_context: Pausa de calma aparente; el narrador baja la tensión para preparar la falsa seguridad.
+  music: null
+  visual: null
+  claims: *id096
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Esa parte fue peor.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: El narrador comenta la espera como amenaza; la quietud se vuelve presión.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Darío guardó los papeles de venta dentro de la carpeta plástica. Recogió el boleto de autobús de agosto y lo dejó en un rincón de la mesa, separado de la basura.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.35
+  emotion_context: Darío guarda el boleto sin admitirlo; gesto pequeño de culpa y memoria.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Se puso a calcular en voz baja cuánto le quedaba libre después
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id097
+    emotion: calm
+    intensity: 0.15
+  emotion_context: Vuelve al cálculo mundano; defensa mental contra lo vivido.
+  music: null
+  visual: null
+  claims: &id098 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: de pagarle la quincena a Efraín y el flete de las vacas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: *id097
+  emotion_context: Vuelve al cálculo mundano; defensa mental contra lo vivido.
+  music: null
+  visual: null
+  claims: *id098
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Estaba sumando el último número cuando volvió a sonar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: surprised
+    intensity: 0.35
+  emotion_context: El sonido regresa y rompe la falsa normalidad.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: El silbido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: afraid
+    intensity: 0.5
+  emotion_context: Nombre corto del peligro; golpe de miedo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Pero esta vez no sonó junto al tanque.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: surprised
+    intensity: 0.35
+  emotion_context: Cambio de distancia percibida; el narrador planta el engaño.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Llegó muy bajito. Apagado. Como si alguien estuviera parado al final de la cerca, del otro lado del estero, a casi un kilómetro de la casa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: El sonido parece lejos; baja la alarma en la superficie.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Do… re… mi… fa…
+  voice: narration
+  speaker: null
+  pause_after_ms: 1300
+  emotion:
+    emotion: afraid
+    intensity: 0.45
+  emotion_context: La escala incompleta suena lejana; el narrador la deja como señal ominosa, no como alivio real.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Darío dejó el bolígrafo sobre el papel, se recostó en la silla de madera, y soltó una risa floja de alivio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: happy
+    intensity: 0.2
+  emotion_context: Darío siente alivio equivocado desde su ignorancia; la ligereza es su error, no seguridad real.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: —Bueno —dijo—. Ya se aburrió y se fue por el caño.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: happy
+    intensity: 0.15
+  emotion_context: Darío verbaliza su falsa conclusión con alivio ingenuo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Cerró la carpeta, la metió en su maleta de lona junto a la puerta del cuarto,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id099
+    emotion: calm
+    intensity: 0.15
+  emotion_context: Rutina doméstica; falsa normalidad.
+  music: null
+  visual: null
+  claims: &id100 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: y se quitó la camisa para lavarse la cara.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: *id099
+  emotion_context: Rutina doméstica; falsa normalidad.
+  music: null
+  visual: null
+  claims: *id100
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Nosotros escuchamos desde aquí cómo se confía.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: sad
+    intensity: 0.35
+  emotion_context: El guardián rompe la cuarta pared con tristeza advertida; sabe lo que viene.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Cómo apaga la rabia y vuelve a hablar de la venta del lunes,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id101
+    emotion: sad
+    intensity: 0.4
+  emotion_context: El narrador lamenta la confianza ciega de Darío; tristeza por la condena que se acerca.
+  music: null
+  visual: null
+  claims: &id102 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: convencido de que el viejo ya se alejó por el potrero.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id101
+  emotion_context: El narrador lamenta la confianza ciega de Darío; tristeza por la condena que se acerca.
+  music: null
+  visual: null
+  claims: *id102
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Darío no recordó lo que Efraín le dijo en la cocina
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id103
+    emotion: melancholic
+    intensity: 0.35
+  emotion_context: Recordatorio de la advertencia olvidada; tono de lamento contenido.
+  music: null
+  visual: null
+  claims: &id104 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: tres horas antes.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: *id103
+  emotion_context: Recordatorio de la advertencia olvidada; tono de lamento contenido.
+  music: null
+  visual: null
+  claims: *id104
+  gap: null
+  cta: null
+- scene: acto-3
+  text: O sí lo recordó, pero prefirió no creerlo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: sad
+    intensity: 0.4
+  emotion_context: La elección consciente de no creer duele más; tristeza moral.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: A la una menos cinco, justo cuando iba a cerrar la puerta del cuarto de su padre,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id105
+    emotion: surprised
+    intensity: 0.35
+  emotion_context: Nuevo ruido cercano dentro de la casa; sorpresa tensa.
+  music: null
+  visual: null
+  claims: &id106 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: escuchó un ruido debajo de la mesa del comedor.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id105
+  emotion_context: Nuevo ruido cercano dentro de la casa; sorpresa tensa.
+  music: null
+  visual: null
+  claims: *id106
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Pensó que era un ratón. Alumbró hacia abajo con la linterna.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Explicación cotidiana inmediata; intenta normalizar.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Era el perro negro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: surprised
+    intensity: 0.35
+  emotion_context: Hallazgo inesperado; sorpresa que abre inquietud.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: No tenía la cadena puesta. Se había arrastrado hasta adentro por el hueco debajo de la puerta del lavadero,
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.4
+  emotion_context: El perro huyendo hacia adentro señala peligro real afuera.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: y estaba metido contra la pared de barro, con la cola apretada entre las patas y la barriga pegada al piso.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.5
+  emotion_context: La postura de terror del animal transmite amenaza sin explicarla.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Darío se agachó un poco.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion:
+    emotion: surprised
+    intensity: 0.3
+  emotion_context: Movimiento cauteloso ante lo extraño.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: —¿Y tú cómo entraste aquí, Negro? —preguntó en voz baja—. Sal, pues. Sal para afuera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: surprised
+    intensity: 0.3
+  emotion_context: Darío habla bajo, confundido; todavía no entiende la señal.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: El perro no se movió. No lo miró ni una sola vez.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.45
+  emotion_context: La indiferencia aterrada del perro aumenta la tensión.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Tenía los ojos fijos en la madera del techo, justo encima de la puerta principal.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: La mirada del perro dirige el terror hacia arriba; revelación silenciosa.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: En ese mismo instante, arriba de las vigas del techo, una tabla vieja crujió bajo un peso que no era de gato.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Sonido de peso real sobre la casa; miedo máximo contenido.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Y después vino el olor.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Otro sentido confirma presencia; suspense físico.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Fuerte. Espeso. Barro negro de estero, carne vieja y cabuya mojada entrando por la rendija de la ventana cerrada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: disgusted
+    intensity: 0.5
+  emotion_context: El olor es putrefacto y cercano; asco y horror sensorial.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Darío se enderezó despacio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id107
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Darío pierde la máscara de burla; miedo desnudo.
+  music: null
+  visual: null
+  claims: &id108 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Apagó la voz.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id107
+  emotion_context: Darío pierde la máscara de burla; miedo desnudo.
+  music: null
+  visual: null
+  claims: *id108
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Ya no tenía ganas de bromear ni de nombrar a Efraín.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id107
+  emotion_context: Darío pierde la máscara de burla; miedo desnudo.
+  music: null
+  visual: null
+  claims: *id108
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Se quedó parado en mitad de la sala, con la linterna apuntando al suelo,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id109
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Escucha pasiva ante pasos reales; terror inmóvil.
+  music: null
+  visual: null
+  claims: &id110 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: oyendo cómo las tablas de afuera del porche recibían dos pisadas lentas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: *id109
+  emotion_context: Escucha pasiva ante pasos reales; terror inmóvil.
+  music: null
+  visual: null
+  claims: *id110
+  gap: null
+  cta: null
+- scene: acto-3
+  text: No eran pasos de botas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Detalle que vuelve inhumana la presencia.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Era el sonido blando de pies descalzos pisando el polvo del corredor.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La textura del sonido confirma cercanía corporal; miedo máximo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Y pegado a cada paso, otro sonido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Suspenso por el segundo sonido; anticipación.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Clac.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Sonido seco aislado; golpe de tensión.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Un paso.
+  voice: narration
+  speaker: null
+  pause_after_ms: 600
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Pausa entre impactos; ritmo de amenaza.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Clac.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Segundo impacto; confirma el patrón de huesos/saco.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Como palos secos chocando dentro de una bolsa gruesa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La imagen sonora completa el horror; miedo sostenido al límite.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Darío retrocedió hasta el rincón, agarró la escopeta vieja de don Anselmo, y la sostuvo contra el pecho con las dos manos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Búsqueda desesperada de defensa; miedo activo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: —¿Quién anda ahí? —preguntó. Le salió la voz corta, seca.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: La voz de Darío ya no domina; pregunta desde el temor.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Nadie respondió.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Silencio como respuesta hostil.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Los pasos se detuvieron exactamente frente a la puerta principal.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La amenaza se coloca en el umbral; máxima cercanía.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: La perilla de hierro no giró. El pasador no se movió.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: No hay intento humano de entrar; eso inquieta más.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Solo volvió a sonar el clic de la cuchilla afuera en la
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id111
+    emotion: surprised
+    intensity: 0.45
+  emotion_context: Repetición del gesto imposible; sorpresa aterrada.
+  music: null
+  visual: null
+  claims: &id112 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: pared del porche.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: *id111
+  emotion_context: Repetición del gesto imposible; sorpresa aterrada.
+  music: null
+  visual: null
+  claims: *id112
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Y la línea amarilla de luz volvió a entrar por debajo
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id113
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: La luz regresa como firma de presencia; miedo frío.
+  music: null
+  visual: null
+  claims: &id114 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: de la puerta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: *id113
+  emotion_context: La luz regresa como firma de presencia; miedo frío.
+  music: null
+  visual: null
+  claims: *id114
+  gap: null
+  cta: null
+- scene: acto-3
+  text: A Darío le tembló un poco la mano derecha.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id115
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Detalle corporal de pánico controlado.
+  music: null
+  visual: null
+  claims: &id116 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Dejó de respirar fuerte para poder oír.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: *id115
+  emotion_context: Detalle corporal de pánico controlado.
+  music: null
+  visual: null
+  claims: *id116
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Afuera, a través de la rendija, vio una sombra delgada cortando la luz amarilla.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La sombra confirma cuerpo; terror visual.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: No se parecía al ancho del cuerpo de Efraín.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: surprised
+    intensity: 0.4
+  emotion_context: Comparación que descarta la explicación humana esperada.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Era demasiado angosta. Y el borde de la sombra subía más allá del dintel de la madera, hasta perderse en el alero de palma.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La proporción imposible de la sombra dispara el horror.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Debajo de la mesa, el perro empezó a temblar tanto que sus uñas sonaban contra el cemento.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: El terror del perro refleja la magnitud de la amenaza.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Darío caminó en silencio hasta la puerta. No sabía para qué.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: afraid
+    intensity: 0.5
+  emotion_context: Impulso irracional bajo miedo; el narrador lo marca con desconcierto.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Quizás para convencerse de que era un hombre en zancos, o una rama caída,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id117
+    emotion: sad
+    intensity: 0.35
+  emotion_context: Último intento de racionalizar; tristeza por la fragilidad de su lógica urbana.
+  music: null
+  visual: null
+  claims: &id118 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: o cualquier explicación normal de las que sirven en la ciudad.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id117
+  emotion_context: Último intento de racionalizar; tristeza por la fragilidad de su lógica urbana.
+  music: null
+  visual: null
+  claims: *id118
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Apoyó la culata de la escopeta en la cadera,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id119
+    emotion: afraid
+    intensity: 0.5
+  emotion_context: Acción peligrosa tomada con miedo y necesidad de certeza.
+  music: null
+  visual: null
+  claims: &id120 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: quitó el seguro de hierro con la mano izquierda, y abrió la hoja de madera apenas un palmo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: *id119
+  emotion_context: Acción peligrosa tomada con miedo y necesidad de certeza.
+  music: null
+  visual: null
+  claims: *id120
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Apuntó la linterna al frente, a la altura de su propio pecho.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: afraid
+    intensity: 0.5
+  emotion_context: Preparación tensa antes de mirar.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: El porche estaba vacío.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: surprised
+    intensity: 0.45
+  emotion_context: Vacío inesperado; el susto cambia de forma.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: No había nadie en la banca baja.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id121
+    emotion: surprised
+    intensity: 0.4
+  emotion_context: El espacio parece normal; la sorpresa desorienta.
+  music: null
+  visual: null
+  claims: &id122 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: No había nadie junto al horcón.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id121
+  emotion_context: El espacio parece normal; la sorpresa desorienta.
+  music: null
+  visual: null
+  claims: *id122
+  gap: null
+  cta: null
+- scene: acto-3
+  text: El camino de tierra se perdía en la sabana vacía
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id121
+  emotion_context: El espacio parece normal; la sorpresa desorienta.
+  music: null
+  visual: null
+  claims: *id122
+  gap: null
+  cta: null
+- scene: acto-3
+  text: bajo la luna.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id121
+  emotion_context: El espacio parece normal; la sorpresa desorienta.
+  music: null
+  visual: null
+  claims: *id122
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Darío bajó la linterna un segundo hacia el piso.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: afraid
+    intensity: 0.45
+  emotion_context: Baja la mirada por instinto; la tensión vuelve.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: En el polvo seco del corredor, justo frente a su zapato, había dos huellas largas y estrechas de pies descalzos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Prueba física de presencia; miedo concreto.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Y junto a ellas, una marca honda de algo pesado que acababan de arrastrar desde la cerca.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La marca del saco confirma la realidad del monstruo; terror pleno.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Entonces Darío subió el rayo blanco de la linterna hasta los tirantes
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id123
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Movimiento lento hacia la revelación final; tensión máxima.
+  music: null
+  visual: null
+  claims: &id124 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: del techo de palma.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: *id123
+  emotion_context: Movimiento lento hacia la revelación final; tensión máxima.
+  music: null
+  visual: null
+  claims: *id124
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Allí estaba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1400
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Revelación desnuda; pausa de impacto.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Doblado en dos contra la madera del alero, para poder caber debajo de la teja.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La postura antinatural del ser confirma el horror; miedo extremo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Un sombrero de paja deshilachado, echado sobre la frente. Un poncho oscuro hecho tiras.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Detalles visuales del Silbón; descripción tensa y precisa.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Y encima del hombro flaco, hinchado y húmedo, el saco de lona amarrado con cabuya gruesa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: disgusted
+    intensity: 0.55
+  emotion_context: El saco húmedo e hinchado provoca repulsión física; asco-horror.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: De la boca abierta del saco asomaban dos extremos blancos, secos, manchados de tierra roja.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Los restos en el saco son la imagen más dura; terror y horror contenido al límite.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Y la cara debajo del sombrero miraba hacia abajo. Hacia Darío.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La mirada dirigida a Darío vuelve personal la amenaza.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Sin apuro. Como quien al fin encuentra la dirección que estaba buscando.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La calma del ente es peor que la prisa; certeza fatal.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Darío no gritó.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Shock mudo; el cuerpo supera al grito.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Tiró la puerta de golpe con todo el peso del hombro,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id125
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Pánico en acción; huida desesperada hacia adentro.
+  music: null
+  visual: null
+  claims: &id126 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: echó el pasador de hierro hacia adentro, y corrió hasta la mesa del comedor.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: *id125
+  emotion_context: Pánico en acción; huida desesperada hacia adentro.
+  music: null
+  visual: null
+  claims: *id126
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Buscó las llaves de la camioneta con las manos abiertas,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id127
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Desorden frenético; el miedo rompe toda coordinación.
+  music: null
+  visual: null
+  claims: &id128 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: tirando al piso la carpeta plástica, los planos y el billete de la cartera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id127
+  emotion_context: Desorden frenético; el miedo rompe toda coordinación.
+  music: null
+  visual: null
+  claims: *id128
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Las llaves no estaban en la mesa.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id129
+    emotion: surprised
+    intensity: 0.4
+  emotion_context: Pequeño giro práctico en medio del pánico; sorpresa breve.
+  music: null
+  visual: null
+  claims: &id130 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Estaban en el bolsillo de atrás del pantalón.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id129
+  emotion_context: Pequeño giro práctico en medio del pánico; sorpresa breve.
+  music: null
+  visual: null
+  claims: *id130
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Cuando las sintió con los dedos, el pasador de hierro de la puerta empezó a vibrar.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La amenaza toca la puerta; miedo máximo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: No lo golpeaban. No intentaban tumbar las tablas.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: La violencia contenida es más inquietante que un golpe.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Alguien afuera estaba pasando una sola uña larga por la junta de la madera, de arriba abajo, despacio.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Detalle sonoro íntimo y perverso; terror sostenido.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Riii… riii…
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Sonido onomatopéyico del roce; el narrador lo deja como punzada auditiva.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: El perro salió disparado de debajo de la mesa y se metió dentro del cuarto del norte, arañando la pared del fondo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La huida total del perro confirma peligro extremo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Darío levantó la escopeta hacia la puerta. Apretó el gatillo una vez.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Intento desesperado de defensa.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: No sonó nada.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id131
+    emotion: surprised
+    intensity: 0.45
+  emotion_context: Fallo del arma; sorpresa impotente.
+  music: null
+  visual: null
+  claims: &id132 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Solo el golpe seco de la aguja contra la recámara vacía.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion: *id131
+  emotion_context: Fallo del arma; sorpresa impotente.
+  music: null
+  visual: null
+  claims: *id132
+  gap: null
+  cta: null
+- scene: acto-3
+  text: La escopeta llevaba años sin cartuchos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.4
+  emotion_context: La inutilidad del arma subraya el desamparo; tristeza tensa.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Darío soltó el arma sobre la mesa, agarró la linterna y retrocedió hacia la cocina,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id133
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Huida hacia la única salida posible; miedo urgente.
+  music: null
+  visual: null
+  claims: &id134 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: buscando la puerta de atrás para llegar a la camioneta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id133
+  emotion_context: Huida hacia la única salida posible; miedo urgente.
+  music: null
+  visual: null
+  claims: *id134
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Pero cuando alumbró el marco de la puerta de la cocina, se frenó en seco.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: surprised
+    intensity: 0.5
+  emotion_context: Freno repentino ante un nuevo bloqueo; sorpresa aterrada.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Del otro lado del vidrio pequeño, pegada al marco donde él había cortado la cabuya, estaba la otra mitad de la sombra.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La sombra en la segunda salida cierra el cerco; terror total.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: El saco se había movido hacia atrás.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Movimiento mínimo del saco; amenaza viva.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Y entonces llegó el silbido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Regreso del silbido en el peor momento.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Ya no sonó en el estero. Ya no sonó junto al tanque.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Se niega la distancia segura; el sonido está aquí.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Sonó tan fino, tan cerca del oído,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id135
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Cercanía imposible del silbido; clímax sensorial de terror.
+  music: null
+  visual: null
+  claims: &id136 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: que el vidrio de la ventana vibró un segundo y dejó un
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id135
+  emotion_context: Cercanía imposible del silbido; clímax sensorial de terror.
+  music: null
+  visual: null
+  claims: *id136
+  gap: null
+  cta: null
+- scene: acto-3
+  text: círculo pequeño de vaho en el centro.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion: *id135
+  emotion_context: Cercanía imposible del silbido; clímax sensorial de terror.
+  music: null
+  visual: null
+  claims: *id136
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Do…
+  voice: narration
+  speaker: null
+  pause_after_ms: 1400
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: Una sola nota corta sella la presencia inmediata; silencio interno de pánico.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Darío dio un paso atrás.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id137
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: El cuerpo falla por miedo; pérdida de control físico.
+  music: null
+  visual: null
+  claims: &id138 []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: El talón le tropezó con el borde de la silla de madera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion: *id137
+  emotion_context: El cuerpo falla por miedo; pérdida de control físico.
+  music: null
+  visual: null
+  claims: *id138
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Cayó sentado contra la pared del cuarto, mirando hacia la puerta de la cocina, con la linterna apuntando al suelo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Caída y encierro; Darío queda reducido y vulnerable.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: En ese momento recordó el segundo sobre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.45
+  emotion_context: La memoria llega tarde; tristeza de reconocimiento.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: El boleto de autobús de agosto.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: sad
+    intensity: 0.5
+  emotion_context: Objeto concreto de la oportunidad perdida.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: El recibo del taxi.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: sad
+    intensity: 0.5
+  emotion_context: Segundo objeto que prueba el intento del padre.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Los seis años sin llamar un domingo.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: sad
+    intensity: 0.6
+  emotion_context: Confesión moral resumida; dolor máximo por la culpa y la ausencia.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: —Papá… —alcanzó a murmurar, con la voz rota, sin saber ni a quién le hablaba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion:
+    emotion: sad
+    intensity: 0.6
+  emotion_context: Darío pronuncia al padre en quiebre; arrepentimiento y desamparo.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: La hoja de madera del lavadero se abrió un centímetro hacia adentro, con un ruido lento de bisagra seca.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1000
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: La entrada física comienza; terror final sin estridencia.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: No entró aire caliente de octubre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.55
+  emotion_context: Detalle antinatural; lo que entra no es clima sino presencia.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: acto-3
+  text: Entró el sonido de la cabuya aflojándose.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1500
+  emotion:
+    emotion: afraid
+    intensity: 0.6
+  emotion_context: 'Última imagen sonora: el saco se abre; cierre de acto en horror máximo contenido.'
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: A las seis y media de la mañana,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id139
+    emotion: calm
+    intensity: 0.35
+  emotion_context: La mañana llega con calma grave tras la noche; el guardián baja la tensión sin borrar el peso de lo ocurrido.
+  music: null
+  visual: null
+  claims: &id140 []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Efraín subió por el camino de tierra cargando un termo de café
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id139
+  emotion_context: La mañana llega con calma grave tras la noche; el guardián baja la tensión sin borrar el peso de lo ocurrido.
+  music: null
+  visual: null
+  claims: *id140
+  gap: null
+  cta: null
+- scene: epilogo
+  text: caliente y el machete en la mano izquierda.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion: *id139
+  emotion_context: La mañana llega con calma grave tras la noche; el guardián baja la tensión sin borrar el peso de lo ocurrido.
+  music: null
+  visual: null
+  claims: *id140
+  gap: null
+  cta: null
+- scene: epilogo
+  text: El cielo de Guanarito estaba azul pálido, frío, con la neblina todavía baja encima de los moriches.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Imagen tranquila del llano; la calma no borra lo ocurrido.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Desde el portón de madera vio la camioneta de Darío estacionada frente al corral,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id141
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Detalle de normalidad aparente; el narrador observa sin anunciar todavía.
+  music: null
+  visual: null
+  claims: &id142 []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: con las dos puertas cerradas y los faros apagados.
+  voice: narration
+  speaker: null
+  pause_after_ms: 850
+  emotion: *id141
+  emotion_context: Detalle de normalidad aparente; el narrador observa sin anunciar todavía.
+  music: null
+  visual: null
+  claims: *id142
+  gap: null
+  cta: null
+- scene: epilogo
+  text: El bombillo amarillo del porche seguía encendido.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: melancholic
+    intensity: 0.3
+  emotion_context: La luz encendida queda como resto inútil; melancolía silenciosa.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Efraín se detuvo tres pasos antes del escalón.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  emotion_context: Efraín percibe que algo no está bien; cautela contenida.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: No llamó a Darío.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.3
+  emotion_context: La ausencia de llamado ya implica la respuesta; tristeza quieta.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Miró la tierra seca del corredor, donde había dos marcas profundas junto a la banca,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id143
+    emotion: sad
+    intensity: 0.35
+  emotion_context: Las huellas y el perro confirman la pérdida; dolor contenido, sin espectáculo.
+  music: null
+  visual: null
+  claims: &id144 []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: y el perro negro salió caminando despacio desde el galpón, sin mover la cola.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id143
+  emotion_context: Las huellas y el perro confirman la pérdida; dolor contenido, sin espectáculo.
+  music: null
+  visual: null
+  claims: *id144
+  gap: null
+  cta: null
+- scene: epilogo
+  text: La puerta principal de la casa estaba entreabierta.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  emotion_context: La puerta abierta mantiene un resto de amenaza; inquietud sobria.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Efraín entró sin apuro, dejó el termo sobre el borde de la mesa y miró alrededor.
+  voice: narration
+  speaker: null
+  pause_after_ms: 700
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  emotion_context: Efraín actúa con respeto y rutina; calma grave.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: No había sangre.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id145
+    emotion: calm
+    intensity: 0.25
+  emotion_context: La ausencia de desorden vuelve más extraña la desaparición; calma inquietante.
+  music: null
+  visual: null
+  claims: &id146 []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: No había vidrios rotos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id145
+  emotion_context: La ausencia de desorden vuelve más extraña la desaparición; calma inquietante.
+  music: null
+  visual: null
+  claims: *id146
+  gap: null
+  cta: null
+- scene: epilogo
+  text: No había sillas tiradas en la cocina.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id145
+  emotion_context: La ausencia de desorden vuelve más extraña la desaparición; calma inquietante.
+  music: null
+  visual: null
+  claims: *id146
+  gap: null
+  cta: null
+- scene: epilogo
+  text: La escopeta vacía seguía acostada sobre el mantel plástico,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id147
+    emotion: sad
+    intensity: 0.35
+  emotion_context: El contrato inconcluso resume la codicia interrumpida; tristeza moral.
+  music: null
+  visual: null
+  claims: &id148 []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: junto al contrato de venta firmado en la primera página y sin
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: *id147
+  emotion_context: El contrato inconcluso resume la codicia interrumpida; tristeza moral.
+  music: null
+  visual: null
+  claims: *id148
+  gap: null
+  cta: null
+- scene: epilogo
+  text: firma en la segunda.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion: *id147
+  emotion_context: El contrato inconcluso resume la codicia interrumpida; tristeza moral.
+  music: null
+  visual: null
+  claims: *id148
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Los planos estaban regados en el suelo, todos secos menos uno.
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: melancholic
+    intensity: 0.3
+  emotion_context: Rastro material del desorden final; melancolía seca.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: El boleto de autobús de agosto, con el nombre de Darío en la esquina,
+  voice: narration
+  speaker: null
+  pause_after_ms: 500
+  emotion: &id149
+    emotion: sad
+    intensity: 0.45
+  emotion_context: El boleto del padre queda como reliquia trágica; dolor silencioso por lo no reparado.
+  music: null
+  visual: null
+  claims: &id150 []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: estaba pegado a la tabla húmeda del umbral, cubierto de barro rojo de estero.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion: *id149
+  emotion_context: El boleto del padre queda como reliquia trágica; dolor silencioso por lo no reparado.
+  music: null
+  visual: null
+  claims: *id150
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Efraín se agachó, miró el boleto un segundo, y lo dejó exactamente donde estaba.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: sad
+    intensity: 0.4
+  emotion_context: Respeto de Efraín ante el rastro; duelo contenido.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Después salió al porche, recogió los restos de la ristra de ajíes chireles que habían quedado tirados junto a la cocina,
+  voice: narration
+  speaker: null
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  emotion_context: Efraín restaura el rito protector; acción práctica y ritual.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: los volvió a atar con un pedazo nuevo de cabuya, y los colgó otra vez del clavo superior.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Reparación de la regla violada; calma firme de quien sabe.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Antes de irse hacia el corral, apagó el bombillo amarillo del porche y cerró la puerta de la casa desde afuera.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: melancholic
+    intensity: 0.35
+  emotion_context: Cierre físico de la casa; melancolía final y orden restaurado.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Porque en los llanos se sabe bien que el saco no se lleva a cualquiera. Solo busca al que pega en casa, al que traiciona y al hijo que se olvida de quién le dio la vida.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1100
+  emotion:
+    emotion: calm
+    intensity: 0.35
+  emotion_context: El guardián entrega la moraleja con gravedad serena; sentencia moral, no escarnio.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Si alguna vez te toca dormir en un cuarto de afuera, fíjate en la ventana cuando se callen los grillos.
+  voice: narration
+  speaker: null
+  pause_after_ms: 900
+  emotion:
+    emotion: afraid
+    intensity: 0.3
+  emotion_context: Advertencia directa al oyente; miedo contenido como consejo práctico.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Y si el silbido suena lejos… no apagues la luz.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1200
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: Última regla de supervivencia; tensión final sostenida.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- scene: epilogo
+  text: Esta noche la puerta se cierra tras el silencio… y otras historias volverán a encontrarte aquí, en El Umbral.
+  voice: narration
+  speaker: null
+  pause_after_ms: 1400
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Despedida ritual del guardián; calma grave al cerrar el episodio.
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null

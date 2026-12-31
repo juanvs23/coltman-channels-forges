@@ -1,0 +1,183 @@
+title: "En Contexto Especial — EE. UU. ataca Cuba (28 dic 2026)"
+channel: en-contexto
+episode: eeuu-ataca-cuba
+language: es
+lines:
+  # ── 01 · ANCLA-NOTICIA (Hook + hecho central) ───────────────────────────────
+  - scene: s01_hook
+    voice: en-contexto-narrador
+    text: "La madrugada del veintiocho de diciembre de dos mil veintiséis, Estados Unidos bombardeó instalaciones militares en la bahía de La Habana."
+    emotion: {surprised: 0.45}
+    pause_after_ms: 580
+
+  - scene: s01_hook
+    voice: en-contexto-narrador
+    text: "Es la acción militar directa más grave de Washington contra Cuba desde la invasión de Bahía de Cochinos, hace sesenta y cinco años."
+    emotion: {calm: 0.35}
+    pause_after_ms: 680
+
+  - scene: s01_hook
+    voice: en-contexto-narrador
+    text: "Hoy en En Contexto: qué ocurrió exactamente, qué dice cada lado, y cómo ciento veintiocho años de historia explican esta madrugada."
+    emotion: {calm: 0.30}
+    pause_after_ms: 950
+
+  # ── 02 · QUÉ OCURRIÓ (Hechos + brechas) ────────────────────────────────────
+  - scene: s02_what_happened
+    voice: en-contexto-narrador
+    text: "Los reportes coinciden en el blanco: cuatro almacenes de una instalación militar y un astillero naval en Casablanca, municipio de Regla, frente a la bahía de La Habana."
+    emotion: {calm: 0.30}
+    pause_after_ms: 520
+
+  - scene: s02_what_happened
+    voice: en-contexto-narrador
+    text: "Según resúmenes estadounidenses, la operación fue ejecutada por cazas furtivos F-35 del Comando Sur, lanzando unas treinta y dos bombas guiadas desde fuera del espacio aéreo cubano."
+    emotion: {calm: 0.30}
+    pause_after_ms: 560
+
+  - scene: s02_what_happened
+    voice: en-contexto-narrador
+    text: "Sobre la hora exacta hay una pequeña diferencia entre fuentes: reportes en Estados Unidos la ubican cerca de las dos de la mañana hora del este, y el comunicado cubano cerca de las tres y diez hora local."
+    emotion: {calm: 0.25}
+    pause_after_ms: 540
+
+  - scene: s02_what_happened
+    voice: en-contexto-narrador
+    text: "El saldo humano reportado es bajo: La Habana confirmó al menos una persona herida y un incendio limitado que los bomberos lograron controlar."
+    emotion: {calm: 0.30}
+    pause_after_ms: 620
+
+  - scene: s02_what_happened
+    voice: en-contexto-narrador
+    text: "El dato que todavía nadie ha podido verificar de forma independiente es qué había realmente dentro de esos cuatro almacenes."
+    emotion: {surprised: 0.40}
+    pause_after_ms: 820
+
+  # ── 03 · VISIÓN DE AMBOS LADOS ─────────────────────────────────────────────
+  - scene: s03_us_view
+    voice: en-contexto-narrador
+    text: "Empecemos por Washington. El presidente Donald Trump anunció el ataque en Truth Social y lo calificó como un éxito rotundo."
+    emotion: {calm: 0.30}
+    pause_after_ms: 480
+
+  - scene: s03_us_view
+    voice: en-contexto-narrador
+    text: "Junto al secretario de Estado Marco Rubio y al secretario de Defensa Pete Hegseth, la Casa Blanca asegura que el objetivo era destruir un programa encubierto de drones aéreos, submarinos y misiles ofensivos."
+    emotion: {calm: 0.30}
+    pause_after_ms: 540
+
+  - scene: s03_us_view
+    voice: en-contexto-narrador
+    text: "Washington afirma que la operación fue limitada y que no planea nuevos ataques inmediatos, pero lanzó una advertencia: cualquier represalia cubana recibiría una respuesta mucho más severa."
+    emotion: {calm: 0.35}
+    pause_after_ms: 580
+
+  - scene: s03_us_view
+    voice: en-contexto-narrador
+    text: "Aun dentro de Estados Unidos no hubo consenso: varios legisladores criticaron que se lanzara el bombardeo sin autorización del Congreso, justo días antes de que asuma una nueva mayoría demócrata."
+    emotion: {surprised: 0.38}
+    pause_after_ms: 780
+
+  - scene: s03_cuba_view
+    voice: en-contexto-narrador
+    text: "Ahora miremos La Habana. Miguel Díaz-Canel calificó el ataque como un golpe limitado, pero totalmente injustificado y una violación del derecho internacional."
+    emotion: {calm: 0.35}
+    pause_after_ms: 520
+
+  - scene: s03_cuba_view
+    voice: en-contexto-narrador
+    text: "El gobierno cubano negó de plano poseer o desarrollar armas ofensivas contra Estados Unidos y tachó las acusaciones de calumniosas y falsas."
+    emotion: {calm: 0.35}
+    pause_after_ms: 540
+
+  - scene: s03_cuba_view
+    voice: en-contexto-narrador
+    text: "En el plano interno activó los Consejos de Defensa y pidió la intervención de la ONU, pero envió una señal calculada: evitará dar pretextos para escalar, sin renunciar a su derecho a la legítima defensa."
+    emotion: {calm: 0.30}
+    pause_after_ms: 760
+
+  - scene: s03_world
+    voice: en-contexto-narrador
+    text: "Fuera de los dos países, el tablero quedó partido en tres: Rusia, China y México condenaron el uso de la fuerza; Europa pidió contención y diplomacia; y sectores del exilio cubano en Miami celebraron la acción."
+    emotion: {calm: 0.30}
+    pause_after_ms: 850
+
+  # ── 04 · BREVE RESEÑA HISTÓRICA (1898–2026) ────────────────────────────────
+  - scene: s04_history
+    voice: en-contexto-narrador
+    text: "Para entender por qué esto sacude a todo el continente, hay que bajar un siglo atrás. En mil ochocientos noventa y ocho, Estados Unidos intervino en la guerra contra España y tomó el control de la isla."
+    emotion: {calm: 0.30}
+    pause_after_ms: 520
+
+  - scene: s04_history
+    voice: en-contexto-narrador
+    text: "La Enmienda Platt le dejó durante décadas el derecho formal de intervenir en asuntos cubanos, marcando una relación desigual desde el nacimiento de la república."
+    emotion: {calm: 0.25}
+    pause_after_ms: 540
+
+  - scene: s04_history
+    voice: en-contexto-narrador
+    text: "En mil novecientos cincuenta y nueve, la revolución liderada por Fidel Castro derrocó a Fulgencio Batista y abrió un choque ideológico frontal con Washington."
+    emotion: {calm: 0.30}
+    pause_after_ms: 520
+
+  - scene: s04_history
+    voice: en-contexto-narrador
+    text: "Mil novecientos sesenta y uno rompió todo: en enero se cortan relaciones diplomáticas y en abril fracasa la invasión de Bahía de Cochinos respaldada por la CIA."
+    emotion: {surprised: 0.38}
+    pause_after_ms: 540
+
+  - scene: s04_history
+    voice: en-contexto-narrador
+    text: "Un año después, en mil novecientos sesenta y dos, llegó el embargo comercial total en febrero y, en octubre, trece días al borde de la guerra nuclear durante la Crisis de los Misiles."
+    emotion: {afraid: 0.35}
+    pause_after_ms: 580
+
+  - scene: s04_history
+    voice: en-contexto-narrador
+    text: "Hubo una única tregua real: en diciembre de dos mil catorce, Barack Obama y Raúl Castro anunciaron el deshielo y la reapertura de embajadas."
+    emotion: {calm: 0.30}
+    pause_after_ms: 520
+
+  - scene: s04_history
+    voice: en-contexto-narrador
+    text: "Pero ese paréntesis se cerró rápido. Y en dos mil veintiséis la presión escaló al límite: tras la intervención estadounidense en Venezuela, se cortó el flujo clave de petróleo a Cuba y se impuso un bloqueo energético."
+    emotion: {calm: 0.35}
+    pause_after_ms: 600
+
+  - scene: s04_history
+    voice: en-contexto-narrador
+    text: "El bombardeo del veintiocho de diciembre no salió de la nada: es el eslabón militar de una escalada de todo un año."
+    emotion: {surprised: 0.40}
+    pause_after_ms: 880
+
+  # ── 05 · QUÉ VIGILAR (CIERRE) ──────────────────────────────────────────────
+  - scene: s05_outlook
+    voice: en-contexto-narrador
+    text: "Tres cosas para vigilar en los próximos días."
+    emotion: {calm: 0.30}
+    pause_after_ms: 480
+
+  - scene: s05_outlook
+    voice: en-contexto-narrador
+    text: "Primero: si Washington publica pruebas verificables de los supuestos drones y misiles destruidos en Casablanca."
+    emotion: {calm: 0.30}
+    pause_after_ms: 500
+
+  - scene: s05_outlook
+    voice: en-contexto-narrador
+    text: "Segundo: qué hace el nuevo Congreso estadounidense frente al uso de fuerza militar sin autorización previa."
+    emotion: {calm: 0.30}
+    pause_after_ms: 500
+
+  - scene: s05_outlook
+    voice: en-contexto-narrador
+    text: "Y tercero: si La Habana contiene la crisis por vía diplomática o si Moscú y Pekín elevan la apuesta."
+    emotion: {calm: 0.30}
+    pause_after_ms: 620
+
+  - scene: s05_outlook
+    voice: en-contexto-narrador
+    text: "En En Contexto actualizamos este expediente apenas salga información oficial confirmada. Suscríbete para seguirlo sin ruido."
+    emotion: {happy: 0.38}
+    pause_after_ms: 1100

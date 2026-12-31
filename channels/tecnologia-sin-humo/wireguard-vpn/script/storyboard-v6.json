@@ -1,0 +1,146 @@
+{
+  "episode": "wireguard-vpn-v6",
+  "channel": "tecnologia-sin-humo",
+  "visual_model": "persistent-canvas",
+  "palette": {
+    "bg": "#090D10",
+    "surface": "#10161B",
+    "pass": "#85E639",
+    "tech": "#5EEAD4",
+    "warn": "#F5A623",
+    "fail": "#F87171",
+    "text": "#F4F6F8",
+    "muted": "#8B98A5"
+  },
+  "reference_grammar": "Cognix (dark chalkboard bespoke infographics) + ByteByteGo (progressive architecture flows) + Jorge Marfil (giant metrics, cost bars, matrices, terminal proof). ZERO flat mind-map boxes.",
+  "scenes": [
+    {
+      "id": "scene-00-prologue",
+      "lines": [0, 1],
+      "layout": "hero_myth_strike",
+      "title": "Una VPN ≠ invisibilidad",
+      "visual_spec": "Dark canvas. Split metaphor: cloak icon struck through in red (#F87171) -> animated packet shifting owner from ISP node to VPN server node in amber (#F5A623). Giant crossed-out stamp: 'INVISIBLE'.",
+      "sfx": ["whoosh-short", "error"]
+    },
+    {
+      "id": "scene-01-crt-intro",
+      "lines": [2, 2],
+      "layout": "official_crt_intro_fullscreen",
+      "title": "TECNOLOGÍA SIN HUMO",
+      "visual_spec": "FULL-SCREEN official CRT wake animation using channels/tecnologia-sin-humo/branding/logos/logo-mark-animated.svg (bc4-8pads-breakout lime #8BE02C, outer dashed ring, horizontal scanline wake -> title TECNOLOGÍA SIN HUMO). ZERO subtitle box during this bumper.",
+      "sfx": ["ping", "click-soft", "chime", "notification"]
+    },
+    {
+      "id": "scene-02-base-network",
+      "lines": [3, 5],
+      "layout": "progressive_network_flow",
+      "title": "00 · Base: IP · Normal vs VPN · Firewall",
+      "visual_spec": "3 progressive states on one dark schematic: (1) envelope/packet routed to postal IP tag 192.0.2.10; (2) split top/bottom lane: Normal (red exposed ISP eyes) vs VPN (lime encrypted pipe to remote server); (3) vertical firewall gate blocking red bad packets, letting green valid packets pass.",
+      "sfx": ["whoosh-short", "pop", "chime"]
+    },
+    {
+      "id": "scene-03-what-is-kernel",
+      "lines": [6, 13],
+      "layout": "architecture_stack_plus_os_logos",
+      "title": "01 · Qué es WireGuard (Linux 5.6 · GPLv2)",
+      "visual_spec": "Layered OS stack diagram (User Space vs Kernel Space): classic VPN bouncing packets up/down (slow dashed red path) vs WireGuard living inside Kernel Space (fast direct lime path). Reveal Linux 5.6 (2020-03-29) badge, then official vector logos row: Linux, Windows, macOS, Android, iOS.",
+      "sfx": ["pop", "click-soft", "chime"]
+    },
+    {
+      "id": "scene-04-loc-comparison",
+      "lines": [14, 18],
+      "layout": "giant_metric_bars",
+      "title": "< 4,000 líneas de código vs stacks legados",
+      "visual_spec": "Hero giant metric: WireGuard '< 4,000 líneas de código' (excl. primitivas criptográficas, fuente NDSS 2017). Do NOT show unverified numeric LOC bars for OpenVPN or IPsec — label them qualitatively as 'Stacks heredados (múltiples capas, cifra exacta sin verificar en sources/verified.json)'. Animate magnifier scanning bug hiding spots.",
+      "sfx": ["riser", "impact-bass-1"]
+    },
+    {
+      "id": "scene-05-tor-and-limits",
+      "lines": [19, 23],
+      "layout": "dual_topology_plus_check_matrix",
+      "title": "WireGuard ≠ Tor · Qué NO frena",
+      "visual_spec": "Left: WireGuard 2-point encrypted pipe. Right: Tor 3-relay multi-hop onion path. Bottom: crisp 4-row matrix (red X): Cookies, Browser fingerprinting, Phishing, Logged-in account.",
+      "sfx": ["whoosh-short", "error"]
+    },
+    {
+      "id": "scene-06-udp-vs-tcp",
+      "lines": [24, 28],
+      "layout": "packet_meltdown_flow",
+      "title": "02 · Solo UDP (sin TCP-sobre-TCP)",
+      "visual_spec": "Two animated lanes: UDP clean fast stream (teal #5EEAD4) vs nested TCP-inside-TCP box causing retransmission pile-up & latency spike graph (red #F87171). Add restrictive firewall blocking UDP icon.",
+      "sfx": ["pop", "error"]
+    },
+    {
+      "id": "scene-07-crypto-suite",
+      "lines": [29, 32],
+      "layout": "fixed_crypto_pipeline",
+      "title": "Suite fija: Noise_IKpsk2 (RFC 7539)",
+      "visual_spec": "ByteByteGo-style struck-out 'pick 1 of 40 ciphers' menu replaced by 1 locked 5-stage crypto pipeline: Curve25519 (keys) -> ChaCha20+Poly1305 (AEAD) -> BLAKE2s (hash) -> SipHash-2-4 (tables) -> HKDF (derive).",
+      "sfx": ["click-soft", "chime"]
+    },
+    {
+      "id": "scene-08-timers-gauge",
+      "lines": [33, 43],
+      "layout": "horizontal_timeline_ruler_plus_counter",
+      "title": "Temporizadores oficiales y rotación de llaves",
+      "visual_spec": "Animated horizontal time ruler (0s -> 105s -> 120s rekey -> 180s reject drop -> 540s/9m wipe RAM) with sliding playhead, plus retry micro-loop (5s ±333ms up to 90s) and giant volume ceiling badge '2^60 msgs' / '2^64 - 8192'.",
+      "sfx": ["pop", "click-soft", "error"]
+    },
+    {
+      "id": "scene-09-stealth-dos",
+      "lines": [44, 50],
+      "layout": "bouncer_gate_sequence",
+      "title": "Silencio total · Anti-DoS · TAI64N",
+      "visual_spec": "Sequence diagram: unknown scanner packet -> DROPPED silently (zero bytes back, zero RAM allocated). Under load: mac1 gate -> mac2 IP-bound cookie challenge -> TAI64N timestamp replay rejection (stale packet struck red).",
+      "sfx": ["whoosh-short", "error", "chime"]
+    },
+    {
+      "id": "scene-10-mtu-and-allowedips",
+      "lines": [51, 60],
+      "layout": "byte_stack_bar_plus_routing_switch",
+      "title": "Cryptokey Routing · AllowedIPs · MTU",
+      "visual_spec": "Top: split-tunnel vs 0.0.0.0/0 full-tunnel traffic router with DNS leak warning lamp. Bottom: scaled packet byte anatomy showing +32 B WG + 8 B UDP + 20 B IPv4 = +60 B (+80 B IPv6) eating 1500 B frame -> 1420 B MTU.",
+      "sfx": ["pop", "warning"]
+    },
+    {
+      "id": "scene-10b-rivals-matrix",
+      "lines": [61, 64],
+      "layout": "three_column_protocol_compare",
+      "title": "WireGuard vs IPsec vs OpenVPN",
+      "visual_spec": "Crisp 3-column comparison scorecard (Jorge Marfil-style): IPsec (legacy layers, amber/red), OpenVPN (userspace + TLS certs, amber), WireGuard (kernel, fixed modern suite, <4k LOC, lime).",
+      "sfx": ["pop", "chime"]
+    },
+    {
+      "id": "scene-11-cost-and-cgnat",
+      "lines": [65, 84],
+      "layout": "cost_bars_plus_cgnat_wall",
+      "title": "03 · Costo real · VPS vs Mullvad vs CGNAT",
+      "visual_spec": "Giant '$0' license stamp -> 3 vertical cost/effort comparison columns: VPS propio (DigitalOcean $4-6/mo, Hetzner), Mullvad (€5/mo, account number only), Casa/Raspberry Pi (power + updates). Transition to CGNAT concrete wall blocking inbound UDP 51820 + manual text-config wrench + forward secrecy/PSK badge.",
+      "sfx": ["whoosh-short", "pop", "impact-bass-1"]
+    },
+    {
+      "id": "scene-12-terminal-config",
+      "lines": [85, 106],
+      "layout": "animated_terminal_diff",
+      "title": "04 · Paso a paso oficial (wg-quick)",
+      "visual_spec": "Clean syntax-highlighted terminal window revealing progressively: (1) wg genkey | tee private | wg pubkey; (2) wg0.conf split into [Interface] and [Peer] blocks with inline annotations (chmod 600, UDP 51820, AllowedIPs, PersistentKeepalive 1-65535); (3) wg-quick up wg0 & wg show live handshake output.",
+      "sfx": ["typing", "key-press", "chime"]
+    },
+    {
+      "id": "scene-13-verdict-use-cases",
+      "lines": [107, 117],
+      "layout": "impact_matrix_verdict",
+      "title": "Cuándo SÍ · Cuándo NO · Veredicto",
+      "visual_spec": "Crisp 4-card verdict grid: 3 green YES cards (Wi-Fi pública, Acceso remoto casa/oficina, Roaming Wi-Fi->4G/5G + servidores) vs 1 red NO card (Solo streaming/geo-salto). Final summary scorecard: <4,000 LOC · Noise_IKpsk2 · Stealth · Anti-DoS.",
+      "sfx": ["pop", "chime"]
+    },
+    {
+      "id": "scene-14-crt-outro",
+      "lines": [118, 118],
+      "layout": "official_crt_outro_reverse_fullscreen",
+      "title": "Cierre CRT inverso",
+      "visual_spec": "FULL-SCREEN reverse CRT outro (ring empties -> lime check exits -> 8 pads retract -> horizontal CRT collapse line to black). ZERO hardcoded YouTube end-screen cards.",
+      "sfx": ["whoosh-short", "click-soft", "ping"]
+    }
+  ]
+}

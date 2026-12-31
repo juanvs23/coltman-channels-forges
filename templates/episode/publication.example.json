@@ -1,0 +1,49 @@
+{
+  "_comment": "Master Template — publication.json (long + 3 Shorts + extensible long_urls). Validate with tools/publish_episode.py --dry-run.",
+  "channel": "example-channel",
+  "channel_alias": "example-channel",
+  "uses_ai": true,
+  "language": "es",
+  "category_id": "27",
+  "privacy": "private",
+  "long_urls": {
+    "youtube": ""
+  },
+  "long": {
+    "file": "renders/episode-delivery.mp4",
+    "thumbnail": "thumbnail/thumb-1280x720.png",
+    "title": "Título del episodio largo (promesa clara y verificable)",
+    "description": "Resumen del episodio largo.\n\nCapítulos:\n0:00 Prólogo\n\nDeclaración de IA: este video utiliza narración e ilustraciones asistidas por inteligencia artificial.",
+    "tags": ["tema", "canal"],
+    "publish_at": "2027-02-01T00:00:00Z"
+  },
+  "shorts": [
+    {
+      "id": "s1",
+      "file": "shorts/s1/episode-s1-delivery.mp4",
+      "linked_long": true,
+      "title": "Hook único del Short 1 #shorts",
+      "description": "Descripción propia del Short 1 (no repetir título del largo ni de otros Shorts).\n\nVideo completo: TBD",
+      "tags": ["tema", "shorts"],
+      "publish_at": "2027-02-03T00:00:00Z"
+    },
+    {
+      "id": "s2",
+      "file": "shorts/s2/episode-s2-delivery.mp4",
+      "linked_long": true,
+      "title": "Hook único del Short 2 #shorts",
+      "description": "Descripción propia del Short 2.\n\nVideo completo: TBD",
+      "tags": ["tema", "shorts"],
+      "publish_at": "2027-02-05T00:00:00Z"
+    },
+    {
+      "id": "s3",
+      "file": "shorts/s3/episode-s3-delivery.mp4",
+      "linked_long": true,
+      "title": "Hook único del Short 3 #shorts",
+      "description": "Descripción propia del Short 3.\n\nVideo completo: TBD",
+      "tags": ["tema", "shorts"],
+      "publish_at": "2027-02-07T00:00:00Z"
+    }
+  ]
+}

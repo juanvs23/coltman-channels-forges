@@ -1,0 +1,5 @@
+# Episode Backlog — Dato vs Dato
+# Add candidate topics during planning; mark selected ones `status: approved`.
+# Schema per item: { id, topic, angle, status (idea|approved|in_progress|done), priority (1-3), notes }
+channel: dato-a-dato
+items: []

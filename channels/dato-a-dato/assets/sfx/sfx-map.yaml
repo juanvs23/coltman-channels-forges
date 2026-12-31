@@ -1,0 +1,104 @@
+# Mapa semántico de SFX — Dato vs Dato
+# Usa el catálogo GLOBAL reutilizable de la fábrica (sin duplicar MP3s en el canal):
+#   - Binarios compartidos: assets/sfx/ (Pixabay Content License, CREDITS.md)
+#   - Reglas consultables:  python3 tools/load.py sfx <name> (catalogs/sfx/)
+#   - Mezclador global:     python3 tools/sfx_mix.py
+# Regla de sobriedad: volumen 0.15–0.26 bajo voz; máx. 1 SFX cada 2–4 s.
+
+channel: dato-a-dato
+catalog_root: catalogs/sfx
+assets_root: assets/sfx
+mix_ceiling_volume: 0.35
+
+cues:
+  mito_card_in:
+    sfx: pop
+    volume: 0.24
+    offset_s: 0.0
+    use: "Entrada de tarjeta MITO (#FD8B03) o chip/opción A–B"
+  dato_reveal_ping:
+    sfx: ping
+    volume: 0.22
+    offset_s: 0.0
+    use: "Aparición de cifra clave, medición o dato verificado (#03F7FD)"
+  turn_to_dato:
+    sfx: whoosh-short
+    volume: 0.22
+    offset_s: -0.15
+    use: "Cambio rápido de MITO a DATO o deslizamiento de lámina SVG"
+  scene_or_3d_cut:
+    sfx: whoosh
+    volume: 0.24
+    offset_s: -0.12
+    use: "Entrada de insert 3D o cambio de bloque principal"
+  interactive_pause:
+    sfx: notification
+    volume: 0.20
+    offset_s: 0.0
+    use: "Pausa amena ¿TÚ QUÉ CREES? (#F5A623)"
+  verdict_verificado:
+    sfx: chime
+    volume: 0.26
+    offset_s: 0.0
+    use: "Sello VERIFICADO (#18A87A) o cierre limpio del episodio"
+  verdict_desmontado:
+    sfx: error
+    volume: 0.18
+    offset_s: 0.0
+    use: "Sello MITO DESMONTADO (#FD8B03) — sutil, nunca burlón"
+  verdict_matiz:
+    sfx: click-soft
+    volume: 0.24
+    offset_s: 0.0
+    use: "Sello CON MATIZ (#F5A623) o paso de ítem en gráfica"
+  data_tick:
+    sfx: click
+    volume: 0.20
+    offset_s: 0.0
+    use: "Marcador en eje SVG, barra comparativa o toggle A/B"
+  label_typing:
+    sfx: typing
+    volume: 0.16
+    offset_s: 0.0
+    use: "Rótulo técnico IBM Plex Mono / cita de fuente al escribirse"
+  logo_or_hero_hit:
+    sfx: impact-bass-1
+    volume: 0.22
+    offset_s: 0.0
+    use: "Golpe limpio de título principal o cierre de logo DD (no en cada corte)"
+  subtle_build:
+    sfx: riser
+    volume: 0.15
+    offset_s: -10.03
+    use: "Anticipación muy sutil antes del veredicto principal (máx. 1–2 por episodio)"
+  glitch_myth_crack:
+    sfx: glitch-3
+    volume: 0.15
+    offset_s: 0.0
+    use: "Textura digital discreta cuando un supuesto visual falla en prueba"
+  # Diegetic physical foley (associated directly to on-screen motion)
+  quake_shake:
+    sfx: quake-rumble
+    volume: 0.24
+    offset_s: 0.0
+    use: "Temblor / cuarto o casa sacudiéndose en pantalla"
+  structure_creak:
+    sfx: wood-creak
+    volume: 0.20
+    offset_s: 0.0
+    use: "Crujido de techo, viga, mesa o marco bajo tensión"
+  object_fall:
+    sfx: fall-whistle
+    volume: 0.18
+    offset_s: 0.0
+    use: "Silbido de caída de objeto o descenso gráfico humorístico"
+  object_collision:
+    sfx: object-crash
+    volume: 0.22
+    offset_s: 0.0
+    use: "Choque, libros/objetos golpeándose o sofá deslizándose"
+  glass_shatter:
+    sfx: glass-break
+    volume: 0.19
+    offset_s: 0.0
+    use: "Vidrio, lámpara o estructura frágil rompiéndose"

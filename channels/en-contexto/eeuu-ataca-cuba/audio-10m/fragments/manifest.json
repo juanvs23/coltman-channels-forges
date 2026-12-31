@@ -1,0 +1,455 @@
+{
+  "title": "En Contexto Especial — EE. UU. ataca Cuba (edición 10 min, 28 dic 2026)",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "res-m-calida-125",
+      "text": "La madrugada del veintiocho de diciembre de dos mil veintiséis, Estados Unidos bombardeó instalaciones militares en la bahía de La Habana.",
+      "file": "line-0000.wav",
+      "duration_s": 10.175,
+      "pause_after_ms": 580,
+      "trimmed_ms": 1157
+    },
+    {
+      "index": 1,
+      "voice": "res-m-calida-125",
+      "text": "Es la acción militar directa más grave de Washington contra Cuba desde la invasión de Bahía de Cochinos, hace sesenta y cinco años.",
+      "file": "line-0001.wav",
+      "duration_s": 8.536,
+      "pause_after_ms": 680,
+      "trimmed_ms": 322
+    },
+    {
+      "index": 2,
+      "voice": "res-m-calida-125",
+      "text": "Hoy en En Contexto: qué ocurrió exactamente, qué dice cada lado, y cómo ciento veintiocho años de historia explican esta madrugada.",
+      "file": "line-0002.wav",
+      "duration_s": 8.44,
+      "pause_after_ms": 950,
+      "trimmed_ms": 662
+    },
+    {
+      "index": 3,
+      "voice": "res-m-calida-125",
+      "text": "Los reportes coinciden en el blanco: cuatro almacenes de una instalación militar y un astillero naval en Casablanca, municipio de Regla, frente a la bahía de La Habana.",
+      "file": "line-0003.wav",
+      "duration_s": 10.743,
+      "pause_after_ms": 520,
+      "trimmed_ms": 518
+    },
+    {
+      "index": 4,
+      "voice": "res-m-calida-125",
+      "text": "Según resúmenes estadounidenses, la operación fue ejecutada por cazas furtivos F-35 del Comando Sur, lanzando unas treinta y dos bombas guiadas desde fuera del espacio aéreo cubano.",
+      "file": "line-0004.wav",
+      "duration_s": 13.26,
+      "pause_after_ms": 560,
+      "trimmed_ms": 1032
+    },
+    {
+      "index": 5,
+      "voice": "res-m-calida-125",
+      "text": "Sobre la hora exacta hay una pequeña diferencia entre fuentes: reportes en Estados Unidos la ubican cerca de las dos de la mañana hora del este, y el comunicado cubano cerca de las tres y diez hora local.",
+      "file": "line-0005.wav",
+      "duration_s": 12.406,
+      "pause_after_ms": 540,
+      "trimmed_ms": 887
+    },
+    {
+      "index": 6,
+      "voice": "res-m-calida-125",
+      "text": "El saldo humano reportado es bajo: La Habana confirmó al menos una persona herida y un incendio limitado que los bomberos lograron controlar.",
+      "file": "line-0006.wav",
+      "duration_s": 10.602,
+      "pause_after_ms": 620,
+      "trimmed_ms": 811
+    },
+    {
+      "index": 7,
+      "voice": "res-m-calida-125",
+      "text": "El dato que todavía nadie ha podido verificar de forma independiente es qué había realmente dentro de esos cuatro almacenes.",
+      "file": "line-0007.wav",
+      "duration_s": 8.996,
+      "pause_after_ms": 820,
+      "trimmed_ms": 1941
+    },
+    {
+      "index": 8,
+      "voice": "res-m-calida-125",
+      "text": "Empecemos por Washington. El presidente Donald Trump anunció el ataque en Truth Social y lo calificó como un éxito rotundo.",
+      "file": "line-0008.wav",
+      "duration_s": 8.443,
+      "pause_after_ms": 480,
+      "trimmed_ms": 461
+    },
+    {
+      "index": 9,
+      "voice": "res-m-calida-125",
+      "text": "Junto al secretario de Estado Marco Rubio y al secretario de Defensa Pete Hegseth, la Casa Blanca asegura que el objetivo era destruir un programa encubierto de drones aéreos, submarinos y misiles ofensivos.",
+      "file": "line-0009.wav",
+      "duration_s": 12.998,
+      "pause_after_ms": 540,
+      "trimmed_ms": 690
+    },
+    {
+      "index": 10,
+      "voice": "res-m-calida-125",
+      "text": "Washington afirma que la operación fue limitada y que no planea nuevos ataques inmediatos, pero lanzó una advertencia: cualquier represalia cubana recibiría una respuesta mucho más severa.",
+      "file": "line-0010.wav",
+      "duration_s": 12.617,
+      "pause_after_ms": 580,
+      "trimmed_ms": 642
+    },
+    {
+      "index": 11,
+      "voice": "res-m-calida-125",
+      "text": "Aun dentro de Estados Unidos no hubo consenso: varios legisladores criticaron que se lanzara el bombardeo sin autorización del Congreso, justo días antes de que asuma una nueva mayoría demócrata.",
+      "file": "line-0011.wav",
+      "duration_s": 13.647,
+      "pause_after_ms": 780,
+      "trimmed_ms": 1202
+    },
+    {
+      "index": 12,
+      "voice": "res-m-calida-125",
+      "text": "Ahora miremos La Habana. Miguel Díaz-Canel calificó el ataque como un golpe limitado, pero totalmente injustificado y una violación del derecho internacional.",
+      "file": "line-0012.wav",
+      "duration_s": 9.966,
+      "pause_after_ms": 520,
+      "trimmed_ms": 297
+    },
+    {
+      "index": 13,
+      "voice": "res-m-calida-125",
+      "text": "El gobierno cubano negó de plano poseer o desarrollar armas ofensivas contra Estados Unidos y tachó las acusaciones de calumniosas y falsas.",
+      "file": "line-0013.wav",
+      "duration_s": 10.51,
+      "pause_after_ms": 540,
+      "trimmed_ms": 751
+    },
+    {
+      "index": 14,
+      "voice": "res-m-calida-125",
+      "text": "En el plano interno activó los Consejos de Defensa y pidió la intervención de la ONU, pero envió una señal calculada: evitará dar pretextos para escalar, sin renunciar a su derecho a la legítima defensa.",
+      "file": "line-0014.wav",
+      "duration_s": 13.577,
+      "pause_after_ms": 760,
+      "trimmed_ms": 158
+    },
+    {
+      "index": 15,
+      "voice": "res-m-calida-125",
+      "text": "Fuera de los dos países, el tablero quedó partido en tres: Rusia, China y México condenaron el uso de la fuerza; Europa pidió contención y diplomacia; y sectores del exilio cubano en Miami celebraron la acción.",
+      "file": "line-0015.wav",
+      "duration_s": 14.726,
+      "pause_after_ms": 850,
+      "trimmed_ms": 123
+    },
+    {
+      "index": 16,
+      "voice": "res-m-calida-125",
+      "text": "Pero el frente político más incómodo para la Casa Blanca no está solo en La Habana: está en el propio Capitolio.",
+      "file": "line-0016.wav",
+      "duration_s": 8.555,
+      "pause_after_ms": 560,
+      "trimmed_ms": 663
+    },
+    {
+      "index": 17,
+      "voice": "res-m-calida-125",
+      "text": "El ataque se ejecutó sin declaración de guerra y sin autorización previa del Congreso para el uso de la fuerza militar, algo que la Constitución reserva al Legislativo.",
+      "file": "line-0017.wav",
+      "duration_s": 10.709,
+      "pause_after_ms": 560,
+      "trimmed_ms": 471
+    },
+    {
+      "index": 18,
+      "voice": "res-m-calida-125",
+      "text": "Y la crítica no fue únicamente demócrata. Voces como Tim Kaine, Ruben Gallego, Pramila Jayapal y Maxine Dexter calificaron el bombardeo como ilegal y peligroso.",
+      "file": "line-0018.wav",
+      "duration_s": 11.193,
+      "pause_after_ms": 540,
+      "trimmed_ms": 266
+    },
+    {
+      "index": 19,
+      "voice": "res-m-calida-125",
+      "text": "Desde el lado republicano también saltaron alarmas: Mike Lee exigió saber por qué no se pidió autorización y cuánto duraría la operación, mientras Rand Paul y Jerry Moran cuestionaron la urgencia real y el riesgo de abrir otro conflicto.",
+      "file": "line-0019.wav",
+      "duration_s": 16.345,
+      "pause_after_ms": 600,
+      "trimmed_ms": 861
+    },
+    {
+      "index": 20,
+      "voice": "res-m-calida-125",
+      "text": "Aquí entra en juego la Resolución de Poderes de Guerra de mil novecientos setenta y tres.",
+      "file": "line-0020.wav",
+      "duration_s": 6.1,
+      "pause_after_ms": 500,
+      "trimmed_ms": 645
+    },
+    {
+      "index": 21,
+      "voice": "res-m-calida-125",
+      "text": "Esa ley obliga al Ejecutivo a notificar formalmente al Congreso y activa un reloj estricto de entre sesenta y noventa días: o se debate y autoriza la acción, o las fuerzas deben retirarse.",
+      "file": "line-0021.wav",
+      "duration_s": 11.746,
+      "pause_after_ms": 580,
+      "trimmed_ms": 874
+    },
+    {
+      "index": 22,
+      "voice": "res-m-calida-125",
+      "text": "Con el nuevo Congreso a punto de instalarse, varios comités ya adelantaron audiencias públicas para interrogar a Pete Hegseth y evaluar límites de financiamiento al Pentágono si la campaña se extiende.",
+      "file": "line-0022.wav",
+      "duration_s": 12.38,
+      "pause_after_ms": 760,
+      "trimmed_ms": 995
+    },
+    {
+      "index": 23,
+      "voice": "res-m-calida-125",
+      "text": "Para entender por qué esto sacude a todo el continente, hay que bajar un siglo atrás. En mil ochocientos noventa y ocho, Estados Unidos intervino en la guerra contra España y tomó el control de la isla.",
+      "file": "line-0023.wav",
+      "duration_s": 12.511,
+      "pause_after_ms": 520,
+      "trimmed_ms": 179
+    },
+    {
+      "index": 24,
+      "voice": "res-m-calida-125",
+      "text": "La Enmienda Platt le dejó durante décadas el derecho formal de intervenir en asuntos cubanos, marcando una relación desigual desde el nacimiento de la república.",
+      "file": "line-0024.wav",
+      "duration_s": 9.7,
+      "pause_after_ms": 540,
+      "trimmed_ms": 993
+    },
+    {
+      "index": 25,
+      "voice": "res-m-calida-125",
+      "text": "En mil novecientos cincuenta y nueve, la revolución liderada por Fidel Castro derrocó a Fulgencio Batista y abrió un choque ideológico frontal con Washington.",
+      "file": "line-0025.wav",
+      "duration_s": 9.867,
+      "pause_after_ms": 520,
+      "trimmed_ms": 872
+    },
+    {
+      "index": 26,
+      "voice": "res-m-calida-125",
+      "text": "Mil novecientos sesenta y uno rompió todo: en enero se cortan relaciones diplomáticas y en abril fracasa la invasión de Bahía de Cochinos respaldada por la CIA.",
+      "file": "line-0026.wav",
+      "duration_s": 11.969,
+      "pause_after_ms": 540,
+      "trimmed_ms": 964
+    },
+    {
+      "index": 27,
+      "voice": "res-m-calida-125",
+      "text": "Un año después, en mil novecientos sesenta y dos, llegó el embargo comercial total en febrero y, en octubre, trece días al borde de la guerra nuclear durante la Crisis de los Misiles.",
+      "file": "line-0027.wav",
+      "duration_s": 11.701,
+      "pause_after_ms": 580,
+      "trimmed_ms": 988
+    },
+    {
+      "index": 28,
+      "voice": "res-m-calida-125",
+      "text": "Hubo una única tregua real: en diciembre de dos mil catorce, Barack Obama y Raúl Castro anunciaron el deshielo y la reapertura de embajadas.",
+      "file": "line-0028.wav",
+      "duration_s": 9.182,
+      "pause_after_ms": 520,
+      "trimmed_ms": 872
+    },
+    {
+      "index": 29,
+      "voice": "res-m-calida-125",
+      "text": "Pero ese paréntesis se cerró rápido. Y en dos mil veintiséis la presión escaló al límite: tras la intervención estadounidense en Venezuela, se cortó el flujo clave de petróleo a Cuba y se impuso un bloqueo energético.",
+      "file": "line-0029.wav",
+      "duration_s": 13.808,
+      "pause_after_ms": 600,
+      "trimmed_ms": 449
+    },
+    {
+      "index": 30,
+      "voice": "res-m-calida-125",
+      "text": "El bombardeo del veintiocho de diciembre no salió de la nada: es el eslabón militar de una escalada de todo un año.",
+      "file": "line-0030.wav",
+      "duration_s": 8.245,
+      "pause_after_ms": 880,
+      "trimmed_ms": 1334
+    },
+    {
+      "index": 31,
+      "voice": "res-m-calida-125",
+      "text": "Para entender la fragilidad real de Cuba hoy, hay que mirar el golpe silencioso que llegó antes de las bombas: la energía.",
+      "file": "line-0031.wav",
+      "duration_s": 7.995,
+      "pause_after_ms": 560,
+      "trimmed_ms": 863
+    },
+    {
+      "index": 32,
+      "voice": "res-m-calida-125",
+      "text": "Durante décadas, Venezuela cubrió más del sesenta por ciento del suministro petrolero subsidiado de la isla a cambio de servicios médicos y técnicos.",
+      "file": "line-0032.wav",
+      "duration_s": 9.32,
+      "pause_after_ms": 540,
+      "trimmed_ms": 734
+    },
+    {
+      "index": 33,
+      "voice": "res-m-calida-125",
+      "text": "Ese salvavidas se cortó de golpe tras la intervención estadounidense en Venezuela y la captura de Nicolás Maduro.",
+      "file": "line-0033.wav",
+      "duration_s": 8.72,
+      "pause_after_ms": 560,
+      "trimmed_ms": 463
+    },
+    {
+      "index": 34,
+      "voice": "res-m-calida-125",
+      "text": "Al mismo tiempo, Washington declaró una emergencia nacional respecto a Cuba y combinó sanciones secundarias, amenazas de aranceles a terceros países y la interceptación marítima de petroleros.",
+      "file": "line-0034.wav",
+      "duration_s": 12.976,
+      "pause_after_ms": 560,
+      "trimmed_ms": 712
+    },
+    {
+      "index": 35,
+      "voice": "res-m-calida-125",
+      "text": "No fue un bloqueo naval total declarado, pero funcionó en la práctica como un embargo energético que frenó casi todas las importaciones de crudo.",
+      "file": "line-0035.wav",
+      "duration_s": 8.807,
+      "pause_after_ms": 580,
+      "trimmed_ms": 852
+    },
+    {
+      "index": 36,
+      "voice": "res-m-calida-125",
+      "text": "Con una producción interna insuficiente, el sistema eléctrico cubano sufrió varios colapsos totales que dejaron a casi diez millones de personas sin luz durante días.",
+      "file": "line-0036.wav",
+      "duration_s": 11.708,
+      "pause_after_ms": 580,
+      "trimmed_ms": 1272
+    },
+    {
+      "index": 37,
+      "voice": "res-m-calida-125",
+      "text": "Incluso fuera de los apagones nacionales, los cortes rotativos se volvieron rutina: entre doce y veintidós horas al día sin electricidad.",
+      "file": "line-0037.wav",
+      "duration_s": 10.869,
+      "pause_after_ms": 600,
+      "trimmed_ms": 671
+    },
+    {
+      "index": 38,
+      "voice": "res-m-calida-125",
+      "text": "Y sin electricidad se cae todo en cadena: hospitales operando con generadores y escasez de diésel, bombas de agua detenidas, transporte casi paralizado y alimentos perdidos sin refrigeración.",
+      "file": "line-0038.wav",
+      "duration_s": 11.814,
+      "pause_after_ms": 600,
+      "trimmed_ms": 678
+    },
+    {
+      "index": 39,
+      "voice": "res-m-calida-125",
+      "text": "La respuesta de La Habana ha sido acelerar parques solares con apoyo de China, pero cerrar una brecha energética de esa magnitud toma años, no semanas.",
+      "file": "line-0039.wav",
+      "duration_s": 9.999,
+      "pause_after_ms": 760,
+      "trimmed_ms": 264
+    },
+    {
+      "index": 40,
+      "voice": "res-m-calida-125",
+      "text": "Entonces, qué buscó realmente Washington con un golpe limitado que causó un herido y destruyó cuatro almacenes?",
+      "file": "line-0040.wav",
+      "duration_s": 8.7,
+      "pause_after_ms": 560,
+      "trimmed_ms": 1076
+    },
+    {
+      "index": 41,
+      "voice": "res-m-calida-125",
+      "text": "Primero: enviar una señal de fuerza y disuasión usando cazas furtivos desde fuera del espacio aéreo cubano, minimizando el riesgo propio.",
+      "file": "line-0041.wav",
+      "duration_s": 9.628,
+      "pause_after_ms": 540,
+      "trimmed_ms": 507
+    },
+    {
+      "index": 42,
+      "voice": "res-m-calida-125",
+      "text": "Segundo: probar hasta dónde pueden escalar la presión combinando asfixia energética y golpes tácticos sin desencadenar todavía una guerra abierta.",
+      "file": "line-0042.wav",
+      "duration_s": 9.775,
+      "pause_after_ms": 560,
+      "trimmed_ms": 488
+    },
+    {
+      "index": 43,
+      "voice": "res-m-calida-125",
+      "text": "Para Cuba, el margen militar es estrecho: una respuesta armada contra Estados Unidos invitaría una represalia desproporcionada, mientras que no responder tiene costos políticos internos.",
+      "file": "line-0043.wav",
+      "duration_s": 11.845,
+      "pause_after_ms": 580,
+      "trimmed_ms": 648
+    },
+    {
+      "index": 44,
+      "voice": "res-m-calida-125",
+      "text": "Por eso ambos gobiernos eligieron palabras cuidadosamente medidas: advertencia dura en Washington, condena firme pero contenida en La Habana.",
+      "file": "line-0044.wav",
+      "duration_s": 9.985,
+      "pause_after_ms": 780,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 45,
+      "voice": "res-m-calida-125",
+      "text": "Tres cosas para vigilar en los próximos días.",
+      "file": "line-0045.wav",
+      "duration_s": 3.401,
+      "pause_after_ms": 480,
+      "trimmed_ms": 430
+    },
+    {
+      "index": 46,
+      "voice": "res-m-calida-125",
+      "text": "Primero: si Washington publica pruebas verificables de los supuestos drones y misiles destruidos en Casablanca.",
+      "file": "line-0046.wav",
+      "duration_s": 7.678,
+      "pause_after_ms": 500,
+      "trimmed_ms": 542
+    },
+    {
+      "index": 47,
+      "voice": "res-m-calida-125",
+      "text": "Segundo: qué hace el nuevo Congreso estadounidense frente al uso de fuerza militar sin autorización previa.",
+      "file": "line-0047.wav",
+      "duration_s": 7.523,
+      "pause_after_ms": 500,
+      "trimmed_ms": 535
+    },
+    {
+      "index": 48,
+      "voice": "res-m-calida-125",
+      "text": "Y tercero: si La Habana contiene la crisis por vía diplomática o si Moscú y Pekín elevan la apuesta.",
+      "file": "line-0048.wav",
+      "duration_s": 6.602,
+      "pause_after_ms": 620,
+      "trimmed_ms": 422
+    },
+    {
+      "index": 49,
+      "voice": "res-m-calida-125",
+      "text": "En En Contexto actualizamos este expediente apenas salga información oficial confirmada. Suscríbete para seguirlo sin ruido.",
+      "file": "line-0049.wav",
+      "duration_s": 9.692,
+      "pause_after_ms": 1100,
+      "trimmed_ms": 641
+    }
+  ]
+}

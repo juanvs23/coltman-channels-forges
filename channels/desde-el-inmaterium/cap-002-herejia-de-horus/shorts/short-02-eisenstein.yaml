@@ -1,0 +1,21 @@
+meta:
+  title: "Una fragata huyó por el infierno para advertir la traición"
+  source_case: "Nathaniel Garro / The Flight of the Eisenstein (James Swallow)"
+  duration_target_s: 55
+  arc: "hook -> danger -> sacrifice -> cta"
+lines:
+  - voice: bibliotecario-negro-v3
+    text: "Una sola fragata tuvo que cruzar el infierno para avisar que el Imperio había sido traicionado."
+    pause_after_ms: 700
+  - voice: bibliotecario-negro-v3
+    text: "En Isstvan Tres, Nathaniel Garro vio la masacre de Horus y tomó una decisión imposible: desobedecer para ser leal."
+    pause_after_ms: 900
+  - voice: bibliotecario-negro-v3
+    text: "La Eisenstein escapó dañada, infectada, perseguida por la disformidad. Cada minuto era una pérdida."
+    pause_after_ms: 900
+  - voice: bibliotecario-negro-v3
+    text: "Garro no llevó una victoria. Llevó una verdad. Y esa verdad salvó la posibilidad de resistir."
+    pause_after_ms: 900
+  - voice: bibliotecario-negro-v3
+    text: "Mira el capítulo completo en Desde el Inmaterium. Suscríbete para abrir el siguiente archivo."
+    pause_after_ms: 500

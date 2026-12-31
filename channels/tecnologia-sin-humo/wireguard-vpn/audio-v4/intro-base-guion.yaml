@@ -1,0 +1,26 @@
+title: "WireGuard v4 — Prólogo, Intro del Canal y Bloque 00 Base"
+lines:
+  - voice: tecnologia-sin-humo-narrador
+    text: "¿Sabes qué es una VPN y que por mucho no te vuelve invisible? Y peor… WireGuard. Hoy te lo explicamos en…"
+    emotion: {surprised: 0.45}
+    pause_after_ms: 450
+  - voice: tecnologia-sin-humo-narrador
+    text: "¡Tecnología Sin Humo!"
+    emotion: {happy: 0.50}
+    pause_after_ms: 1400
+  - voice: tecnologia-sin-humo-narrador
+    text: "Antes de entrar al protocolo, pongamos tres bases rápidas en la mesa. Primera: una dirección IP es como tu dirección postal en internet. Sin ella, las páginas no saben a dónde devolver los paquetes."
+    emotion: {calm: 0.25}
+    pause_after_ms: 820
+  - voice: tecnologia-sin-humo-narrador
+    text: "Segunda: en una conexión normal, tu proveedor ve a dónde vas y el sitio web ve tu IP real. Con una VPN, todo viaja por un túnel cifrado hacia otro servidor, así que tu proveedor solo ve ruido y el sitio solo ve la IP de ese servidor."
+    emotion: {happy: 0.40}
+    pause_after_ms: 880
+  - voice: tecnologia-sin-humo-narrador
+    text: "Tercera: un firewall es un filtro en la puerta de una red. Decide qué paquetes entran y cuáles se bloquean antes de tocar tu sistema."
+    emotion: {calm: 0.25}
+    pause_after_ms: 950
+  - voice: tecnologia-sin-humo-narrador
+    text: "Con eso claro, ahora sí: desmontemos WireGuard pieza por pieza."
+    emotion: {happy: 0.45}
+    pause_after_ms: 1500

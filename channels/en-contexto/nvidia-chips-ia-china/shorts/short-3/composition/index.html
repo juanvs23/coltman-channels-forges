@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>nvidia-chips-ia-china short-3 — 9:16</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/components.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--ec-bg); }
+  #root {
+    position: relative; width: 1080px; height: 1920px; overflow: hidden;
+    background-color: var(--ec-bg);
+    background-image:
+      linear-gradient(to right, var(--ec-bg-grid) 1.5px, transparent 1.5px),
+      linear-gradient(to bottom, var(--ec-bg-grid) 1.5px, transparent 1.5px);
+    background-size: 54px 54px;
+    font-family: var(--ec-font-body); color: var(--ec-ink);
+  }
+  .edge-t { position: absolute; top: 0; left: 0; right: 0; height: 14px; background: var(--ec-blue); z-index: 20; }
+  .progress { position: absolute; top: 14px; left: 0; height: 10px; width: 0%; background: var(--ec-yellow); z-index: 25; }
+  /* Vertical safe zone: top 180..bottom 320 free of platform UI */
+  .brand-top {
+    position: absolute; top: 138px; left: 64px;
+    display: inline-flex; align-items: center; gap: 14px;
+    background: var(--ec-ink); color: #FFFFFF;
+    font-family: var(--ec-font-display); font-weight: 900; font-size: 28px;
+    padding: 12px 24px 12px 14px; border-radius: 16px;
+    box-shadow: 6px 6px 0 var(--ec-blue);
+  }
+  .brand-top::after {
+    content: ""; position: absolute; top: -7px; right: -7px;
+    width: 18px; height: 18px; border-radius: 50%;
+    background: var(--ec-red); border: 4px solid var(--ec-bg);
+  }
+  .brand-top img { width: 44px; height: 44px; border-radius: 9px; }
+
+  .safe-body {
+    position: absolute; left: 64px; right: 64px; top: 260px; bottom: 360px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 28px;
+  }
+  .hero-card {
+    position: relative; background: var(--ec-surface);
+    border: 5px solid var(--ec-ink); border-radius: 24px;
+    box-shadow: 9px 9px 0 var(--ec-blue); padding: 40px 38px;
+  }
+  .hero-card::after {
+    content: ""; position: absolute; top: -9px; right: -9px;
+    width: 24px; height: 24px; border-radius: 50%;
+    background: var(--ec-red); border: 4px solid var(--ec-bg);
+  }
+  .kicker {
+    font-family: var(--ec-font-mono); font-weight: 800; font-size: 24px;
+    color: var(--ec-red); letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  .htitle {
+    font-family: var(--ec-font-display); font-weight: 900; font-size: 56px;
+    line-height: 1.08; letter-spacing: -0.025em; margin-top: 14px;
+  }
+  .hl {
+    display: inline; padding: 0 8px 3px; color: var(--ec-ink);
+    background-image: linear-gradient(to bottom, transparent 10%, var(--ec-yellow) 10%, var(--ec-yellow) 93%, transparent 93%);
+    background-repeat: no-repeat; background-size: calc(var(--p-hl, 1) * 100%) 100%;
+    box-decoration-break: clone; -webkit-box-decoration-break: clone; border-radius: 8px;
+  }
+  .dyn-card {
+    background: var(--ec-surface); border: 5px solid var(--ec-ink);
+    border-radius: 24px; box-shadow: 8px 8px 0 var(--ec-ink);
+    padding: 40px 38px; flex: 1;
+    display: flex; flex-direction: column; justify-content: center; gap: 18px;
+  }
+  .dyn-card.blue { background: var(--ec-blue-soft); border-color: var(--ec-blue); box-shadow: 8px 8px 0 var(--ec-blue); }
+  .dyn-card.yellow { background: #FFF6D6; }
+  .dyn-card.red { background: var(--ec-red-bg); border-color: var(--ec-red); box-shadow: 8px 8px 0 var(--ec-red); }
+  .dyn-card.green { background: var(--ec-green-bg); border-color: var(--ec-green); box-shadow: 8px 8px 0 var(--ec-green); }
+  .dyn-num { font-family: var(--ec-font-mono); font-weight: 800; font-size: 26px; color: var(--ec-blue); }
+  .dyn-h { font-family: var(--ec-font-display); font-weight: 900; font-size: 48px; line-height: 1.1; }
+  .dyn-p { font-size: 32px; color: var(--ec-ink-soft); line-height: 1.32; }
+  .stat-strip {
+    background: var(--ec-ink); color: #FFFFFF; border-radius: 20px;
+    padding: 22px 30px; display: flex; align-items: center; justify-content: space-between;
+  }
+  .stat-strip b { font-family: var(--ec-font-display); font-size: 48px; color: var(--ec-yellow); }
+  .stat-strip span { font-family: var(--ec-font-mono); font-size: 22px; color: #CBD5E1; text-align: right; }
+  .cta-bar {
+    background: var(--ec-yellow); color: var(--ec-ink);
+    border: 4px solid var(--ec-ink); border-radius: 16px;
+    box-shadow: 6px 6px 0 var(--ec-ink);
+    padding: 18px 26px; text-align: center;
+    font-family: var(--ec-font-display); font-weight: 900; font-size: 30px;
+  }
+  .cap-wrap {
+    position: absolute; left: 64px; right: 64px; bottom: 185px;
+    display: flex; justify-content: center;
+  }
+  .cap-box {
+    background: rgba(20, 25, 31, 0.96); color: #FFFFFF;
+    border-radius: 18px; padding: 20px 28px;
+    font-size: 38px; font-weight: 800; line-height: 1.24;
+    text-align: center; width: 100%;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.3);
+  }
+  .cap-box .w { opacity: 0.6; }
+  .cap-box .w.done { opacity: 0.95; }
+  .cap-box .w.active { opacity: 1; color: var(--ec-ink); background: var(--ec-yellow); border-radius: 7px; padding: 0 7px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="nvidia-chips-ia-china-short-3-9x16" data-no-timeline data-width="1080" data-height="1920" data-fps="30" data-duration="82.33">
+  <audio id="sh-audio" src="assets/master.wav" data-start="0" data-duration="82.33" data-track-index="0"></audio>
+  <div class="edge-t"></div>
+  <div class="progress" id="pbar"></div>
+  <div class="brand-top"><img src="assets/logo.png" alt="EC">EN CONTEXTO</div>
+
+  <div class="safe-body">
+    <div class="hero-card">
+      <div class="kicker" id="kicker"></div>
+      <div class="htitle" id="htitle"></div>
+    </div>
+    <div class="dyn-card" id="dcard">
+      <div class="dyn-num" id="dnum"></div>
+      <div class="dyn-h" id="dh"></div>
+      <div class="dyn-p" id="dp"></div>
+    </div>
+    <div class="stat-strip" id="stat-strip">
+      <b id="stat-val"></b><span id="stat-lbl"></span>
+    </div>
+    <div class="cta-bar" id="cta-bar" style="opacity:0;"></div>
+  </div>
+
+  <div class="cap-wrap"><div class="cap-box" id="cap-box"></div></div>
+</div>
+
+<script>
+const DATA = {"duration": 82.33, "rows": [{"id": "S3_01", "text": "Donald Trump amagó con vetar la ley de chips, y el Congreso votó trescientos treinta y uno a cero.", "start": 0.0, "end": 5.779, "words": [{"w": "Donald", "s": 0.0, "e": 0.445}, {"w": "Trump", "s": 0.445, "e": 0.815}, {"w": "amagó", "s": 0.815, "e": 1.185}, {"w": "con", "s": 1.185, "e": 1.408}, {"w": "vetar", "s": 1.408, "e": 1.778}, {"w": "la", "s": 1.778, "e": 1.926}, {"w": "ley", "s": 1.926, "e": 2.149}, {"w": "de", "s": 2.149, "e": 2.297}, {"w": "chips,", "s": 2.297, "e": 2.667}, {"w": "y", "s": 2.667, "e": 2.741}, {"w": "el", "s": 2.741, "e": 2.889}, {"w": "Congreso", "s": 2.889, "e": 3.482}, {"w": "votó", "s": 3.482, "e": 3.779}, {"w": "trescientos", "s": 3.779, "e": 4.594}, {"w": "treinta", "s": 4.594, "e": 5.112}, {"w": "y", "s": 5.112, "e": 5.186}, {"w": "uno", "s": 5.186, "e": 5.408}, {"w": "a", "s": 5.408, "e": 5.483}, {"w": "cero.", "s": 5.483, "e": 5.779}]}, {"id": "S3_02", "text": "En Washington ya casi no se ponen de acuerdo ni en el clima, menos en comercio.", "start": 6.158, "end": 11.999, "words": [{"w": "En", "s": 6.158, "e": 6.346}, {"w": "Washington", "s": 6.346, "e": 7.288}, {"w": "ya", "s": 7.288, "e": 7.477}, {"w": "casi", "s": 7.477, "e": 7.854}, {"w": "no", "s": 7.854, "e": 8.042}, {"w": "se", "s": 8.042, "e": 8.23}, {"w": "ponen", "s": 8.23, "e": 8.702}, {"w": "de", "s": 8.702, "e": 8.89}, {"w": "acuerdo", "s": 8.89, "e": 9.55}, {"w": "ni", "s": 9.55, "e": 9.738}, {"w": "en", "s": 9.738, "e": 9.926}, {"w": "el", "s": 9.926, "e": 10.115}, {"w": "clima,", "s": 10.115, "e": 10.586}, {"w": "menos", "s": 10.586, "e": 11.057}, {"w": "en", "s": 11.057, "e": 11.246}, {"w": "comercio.", "s": 11.246, "e": 11.999}]}, {"id": "S3_03", "text": "Primero hubo consenso unánime en el Senado y después aplanadora total en la Cámara.", "start": 12.378, "end": 17.767, "words": [{"w": "Primero", "s": 12.378, "e": 12.925}, {"w": "hubo", "s": 12.925, "e": 13.237}, {"w": "consenso", "s": 13.237, "e": 13.862}, {"w": "unánime", "s": 13.862, "e": 14.409}, {"w": "en", "s": 14.409, "e": 14.565}, {"w": "el", "s": 14.565, "e": 14.721}, {"w": "Senado", "s": 14.721, "e": 15.19}, {"w": "y", "s": 15.19, "e": 15.268}, {"w": "después", "s": 15.268, "e": 15.814}, {"w": "aplanadora", "s": 15.814, "e": 16.595}, {"w": "total", "s": 16.595, "e": 16.986}, {"w": "en", "s": 16.986, "e": 17.142}, {"w": "la", "s": 17.142, "e": 17.298}, {"w": "Cámara.", "s": 17.298, "e": 17.767}]}, {"id": "S3_04", "text": "Cuando ambos partidos cierran filas así, las matemáticas mandan y el veto pierde fuerza.", "start": 18.125, "end": 23.686, "words": [{"w": "Cuando", "s": 18.125, "e": 18.582}, {"w": "ambos", "s": 18.582, "e": 18.963}, {"w": "partidos", "s": 18.963, "e": 19.573}, {"w": "cierran", "s": 19.573, "e": 20.106}, {"w": "filas", "s": 20.106, "e": 20.487}, {"w": "así,", "s": 20.487, "e": 20.715}, {"w": "las", "s": 20.715, "e": 20.944}, {"w": "matemáticas", "s": 20.944, "e": 21.782}, {"w": "mandan", "s": 21.782, "e": 22.239}, {"w": "y", "s": 22.239, "e": 22.315}, {"w": "el", "s": 22.315, "e": 22.467}, {"w": "veto", "s": 22.467, "e": 22.772}, {"w": "pierde", "s": 22.772, "e": 23.229}, {"w": "fuerza.", "s": 23.229, "e": 23.686}]}, {"id": "S3_05", "text": "Así que reculó y anunció que no la vetaría y que planea firmarla pese al temor comercial.", "start": 24.065, "end": 29.585, "words": [{"w": "Así", "s": 24.065, "e": 24.295}, {"w": "que", "s": 24.295, "e": 24.525}, {"w": "reculó", "s": 24.525, "e": 24.985}, {"w": "y", "s": 24.985, "e": 25.062}, {"w": "anunció", "s": 25.062, "e": 25.598}, {"w": "que", "s": 25.598, "e": 25.828}, {"w": "no", "s": 25.828, "e": 25.982}, {"w": "la", "s": 25.982, "e": 26.135}, {"w": "vetaría", "s": 26.135, "e": 26.672}, {"w": "y", "s": 26.672, "e": 26.748}, {"w": "que", "s": 26.748, "e": 26.978}, {"w": "planea", "s": 26.978, "e": 27.438}, {"w": "firmarla", "s": 27.438, "e": 28.052}, {"w": "pese", "s": 28.052, "e": 28.358}, {"w": "al", "s": 28.358, "e": 28.512}, {"w": "temor", "s": 28.512, "e": 28.895}, {"w": "comercial.", "s": 28.895, "e": 29.585}]}, {"id": "S3_06", "text": "El golpe inmediato se sintió en bolsa: Nvidia cayó cerca de cuatro coma seis por ciento.", "start": 29.964, "end": 35.674, "words": [{"w": "El", "s": 29.964, "e": 30.125}, {"w": "golpe", "s": 30.125, "e": 30.527}, {"w": "inmediato", "s": 30.527, "e": 31.251}, {"w": "se", "s": 31.251, "e": 31.412}, {"w": "sintió", "s": 31.412, "e": 31.894}, {"w": "en", "s": 31.894, "e": 32.055}, {"w": "bolsa:", "s": 32.055, "e": 32.457}, {"w": "Nvidia", "s": 32.457, "e": 32.94}, {"w": "cayó", "s": 32.94, "e": 33.262}, {"w": "cerca", "s": 33.262, "e": 33.664}, {"w": "de", "s": 33.664, "e": 33.825}, {"w": "cuatro", "s": 33.825, "e": 34.307}, {"w": "coma", "s": 34.307, "e": 34.629}, {"w": "seis", "s": 34.629, "e": 34.951}, {"w": "por", "s": 34.951, "e": 35.192}, {"w": "ciento.", "s": 35.192, "e": 35.674}]}, {"id": "S3_07", "text": "Cerró alrededor de ciento treinta y cuatro coma noventa y tres dólares el veintidós de diciembre.", "start": 36.033, "end": 41.493, "words": [{"w": "Cerró", "s": 36.033, "e": 36.37}, {"w": "alrededor", "s": 36.37, "e": 36.977}, {"w": "de", "s": 36.977, "e": 37.112}, {"w": "ciento", "s": 37.112, "e": 37.516}, {"w": "treinta", "s": 37.516, "e": 37.988}, {"w": "y", "s": 37.988, "e": 38.055}, {"w": "cuatro", "s": 38.055, "e": 38.46}, {"w": "coma", "s": 38.46, "e": 38.729}, {"w": "noventa", "s": 38.729, "e": 39.201}, {"w": "y", "s": 39.201, "e": 39.269}, {"w": "tres", "s": 39.269, "e": 39.538}, {"w": "dólares", "s": 39.538, "e": 40.01}, {"w": "el", "s": 40.01, "e": 40.145}, {"w": "veintidós", "s": 40.145, "e": 40.752}, {"w": "de", "s": 40.752, "e": 40.887}, {"w": "diciembre.", "s": 40.887, "e": 41.493}]}, {"id": "S3_08", "text": "Aunque la empresa ya excluía ingresos directos de gama alta en China de su guía oficial.", "start": 41.872, "end": 47.195, "words": [{"w": "Aunque", "s": 41.872, "e": 42.315}, {"w": "la", "s": 42.315, "e": 42.463}, {"w": "empresa", "s": 42.463, "e": 42.981}, {"w": "ya", "s": 42.981, "e": 43.129}, {"w": "excluía", "s": 43.129, "e": 43.646}, {"w": "ingresos", "s": 43.646, "e": 44.238}, {"w": "directos", "s": 44.238, "e": 44.829}, {"w": "de", "s": 44.829, "e": 44.977}, {"w": "gama", "s": 44.977, "e": 45.273}, {"w": "alta", "s": 45.273, "e": 45.569}, {"w": "en", "s": 45.569, "e": 45.717}, {"w": "China", "s": 45.717, "e": 46.086}, {"w": "de", "s": 46.086, "e": 46.234}, {"w": "su", "s": 46.234, "e": 46.382}, {"w": "guía", "s": 46.382, "e": 46.678}, {"w": "oficial.", "s": 46.678, "e": 47.195}]}, {"id": "S3_09", "text": "China condenó la ley y advirtió represalias comerciales si entran estas restricciones.", "start": 47.554, "end": 53.092, "words": [{"w": "China", "s": 47.554, "e": 47.928}, {"w": "condenó", "s": 47.928, "e": 48.452}, {"w": "la", "s": 48.452, "e": 48.602}, {"w": "ley", "s": 48.602, "e": 48.826}, {"w": "y", "s": 48.826, "e": 48.901}, {"w": "advirtió", "s": 48.901, "e": 49.5}, {"w": "represalias", "s": 49.5, "e": 50.323}, {"w": "comerciales", "s": 50.323, "e": 51.147}, {"w": "si", "s": 51.147, "e": 51.296}, {"w": "entran", "s": 51.296, "e": 51.745}, {"w": "estas", "s": 51.745, "e": 52.12}, {"w": "restricciones.", "s": 52.12, "e": 53.092}]}, {"id": "S3_10", "text": "Y Europa y Países Bajos también se molestaron por reglas extraterritoriales sobre equipos.", "start": 53.451, "end": 59.186, "words": [{"w": "Y", "s": 53.451, "e": 53.526}, {"w": "Europa", "s": 53.526, "e": 53.973}, {"w": "y", "s": 53.973, "e": 54.047}, {"w": "Países", "s": 54.047, "e": 54.494}, {"w": "Bajos", "s": 54.494, "e": 54.866}, {"w": "también", "s": 54.866, "e": 55.388}, {"w": "se", "s": 55.388, "e": 55.537}, {"w": "molestaron", "s": 55.537, "e": 56.282}, {"w": "por", "s": 56.282, "e": 56.505}, {"w": "reglas", "s": 56.505, "e": 56.952}, {"w": "extraterritoriales", "s": 56.952, "e": 58.293}, {"w": "sobre", "s": 58.293, "e": 58.665}, {"w": "equipos.", "s": 58.665, "e": 59.186}]}, {"id": "S3_11", "text": "Para centros de datos globales, esto significa más auditorías, más papeles y más costo.", "start": 59.565, "end": 65.521, "words": [{"w": "Para", "s": 59.565, "e": 59.9}, {"w": "centros", "s": 59.9, "e": 60.488}, {"w": "de", "s": 60.488, "e": 60.655}, {"w": "datos", "s": 60.655, "e": 61.075}, {"w": "globales,", "s": 61.075, "e": 61.746}, {"w": "esto", "s": 61.746, "e": 62.081}, {"w": "significa", "s": 62.081, "e": 62.836}, {"w": "más", "s": 62.836, "e": 63.088}, {"w": "auditorías,", "s": 63.088, "e": 63.927}, {"w": "más", "s": 63.927, "e": 64.179}, {"w": "papeles", "s": 64.179, "e": 64.766}, {"w": "y", "s": 64.766, "e": 64.85}, {"w": "más", "s": 64.85, "e": 65.101}, {"w": "costo.", "s": 65.101, "e": 65.521}]}, {"id": "S3_12", "text": "Y esa factura siempre baja hasta los servicios de inteligencia artificial que pagas cada mes.", "start": 65.899, "end": 71.443, "words": [{"w": "Y", "s": 65.899, "e": 65.97}, {"w": "esa", "s": 65.97, "e": 66.184}, {"w": "factura", "s": 66.184, "e": 66.681}, {"w": "siempre", "s": 66.681, "e": 67.179}, {"w": "baja", "s": 67.179, "e": 67.463}, {"w": "hasta", "s": 67.463, "e": 67.818}, {"w": "los", "s": 67.818, "e": 68.031}, {"w": "servicios", "s": 68.031, "e": 68.671}, {"w": "de", "s": 68.671, "e": 68.813}, {"w": "inteligencia", "s": 68.813, "e": 69.666}, {"w": "artificial", "s": 69.666, "e": 70.377}, {"w": "que", "s": 70.377, "e": 70.59}, {"w": "pagas", "s": 70.59, "e": 70.945}, {"w": "cada", "s": 70.945, "e": 71.23}, {"w": "mes.", "s": 71.23, "e": 71.443}]}, {"id": "S3_13", "text": "La pelea de titanes suena lejana, hasta que te llega en la suscripción de la nube.", "start": 71.822, "end": 76.643, "words": [{"w": "La", "s": 71.822, "e": 71.97}, {"w": "pelea", "s": 71.97, "e": 72.341}, {"w": "de", "s": 72.341, "e": 72.489}, {"w": "titanes", "s": 72.489, "e": 73.008}, {"w": "suena", "s": 73.008, "e": 73.379}, {"w": "lejana,", "s": 73.379, "e": 73.824}, {"w": "hasta", "s": 73.824, "e": 74.195}, {"w": "que", "s": 74.195, "e": 74.418}, {"w": "te", "s": 74.418, "e": 74.566}, {"w": "llega", "s": 74.566, "e": 74.937}, {"w": "en", "s": 74.937, "e": 75.085}, {"w": "la", "s": 75.085, "e": 75.234}, {"w": "suscripción", "s": 75.234, "e": 76.049}, {"w": "de", "s": 76.049, "e": 76.198}, {"w": "la", "s": 76.198, "e": 76.346}, {"w": "nube.", "s": 76.346, "e": 76.643}]}, {"id": "S3_14", "text": "El análisis completo con fuentes está publicado en el video largo del canal.", "start": 77.041, "end": 82.027, "words": [{"w": "El", "s": 77.041, "e": 77.2}, {"w": "análisis", "s": 77.2, "e": 77.833}, {"w": "completo", "s": 77.833, "e": 78.466}, {"w": "con", "s": 78.466, "e": 78.703}, {"w": "fuentes", "s": 78.703, "e": 79.257}, {"w": "está", "s": 79.257, "e": 79.574}, {"w": "publicado", "s": 79.574, "e": 80.286}, {"w": "en", "s": 80.286, "e": 80.444}, {"w": "el", "s": 80.444, "e": 80.602}, {"w": "video", "s": 80.602, "e": 80.998}, {"w": "largo", "s": 80.998, "e": 81.394}, {"w": "del", "s": 81.394, "e": 81.631}, {"w": "canal.", "s": 81.631, "e": 82.027}]}], "kicker": "EN CONTEXTO · 331–0", "title_html": "Trump amagó con vetar… y votaron <span class=\"hl\">331 a 0<\/span>", "cards": [{"from": 0, "num": "01 · ARITMÉTICA", "title": "Veto sin margen", "note": "Consenso unánime en Senado y 331–0 en la Cámara.", "tone": "yellow"}, {"from": 5, "num": "02 · IMPACTO GLOBAL", "title": "Bolsa, China y UE", "note": "NVDA cae; Pekín amenaza represalias; Europa protesta.", "tone": "red"}, {"from": 10, "num": "03 · TU BOLSILLO", "title": "Nube más cara", "note": "Auditorías y costos que bajan hasta los servicios de IA.", "tone": "blue"}], "stat": "-4.6%", "stat_label": "Nvidia · 22 dic 2026 ($134.93)", "cta": "Análisis completo con fuentes en el canal"};
+document.getElementById('kicker').textContent = DATA.kicker;
+document.getElementById('htitle').innerHTML = DATA.title_html;
+document.getElementById('cta-bar').textContent = DATA.cta;
+if (DATA.stat) {
+  document.getElementById('stat-val').textContent = DATA.stat;
+  document.getElementById('stat-lbl').textContent = DATA.stat_label || '';
+} else {
+  document.getElementById('stat-strip').style.display = 'none';
+}
+
+const pbar = document.getElementById('pbar');
+const dcard = document.getElementById('dcard');
+const dnum = document.getElementById('dnum');
+const dh = document.getElementById('dh');
+const dp = document.getElementById('dp');
+const ctaBar = document.getElementById('cta-bar');
+const capBox = document.getElementById('cap-box');
+
+const clamp01 = (v) => Math.max(0, Math.min(1, v));
+const easeOut = (t) => 1 - Math.pow(1 - clamp01(t), 3);
+
+function findRow(t) {
+  for (let i = 0; i < DATA.rows.length; i++) {
+    const r = DATA.rows[i];
+    if (t >= r.start && t <= r.end + 0.5) return i;
+    if (t < r.start) return Math.max(0, i - 1);
+  }
+  return DATA.rows.length - 1;
+}
+
+let lastCard = -1;
+function renderAt(t) {
+  const prog = clamp01(t / Math.max(1, DATA.duration));
+  pbar.style.width = `${(prog * 100).toFixed(2)}%`;
+
+  const hlp = easeOut(t / 0.85);
+  document.querySelectorAll('.hl').forEach(el => el.style.setProperty('--p-hl', hlp.toFixed(3)));
+
+  const ri = findRow(t);
+  const row = DATA.rows[ri] || DATA.rows[0];
+
+  const cards = DATA.cards || [];
+  let ci = 0;
+  for (let i = 0; i < cards.length; i++) {
+    if (ri >= cards[i].from) ci = i;
+  }
+  const c = cards[ci] || { num: '01', title: '', note: '', tone: 'blue' };
+  if (ci !== lastCard) {
+    lastCard = ci;
+    dcard.className = 'dyn-card ' + (c.tone || 'blue');
+    dnum.textContent = c.num || '';
+    dh.textContent = c.title || '';
+    dp.textContent = c.note || '';
+  }
+  const cStart = (DATA.rows[c.from] || row).start;
+  const ce = easeOut((t - cStart) / 0.32);
+  dcard.style.transform = `translateY(${((1 - ce) * 18).toFixed(1)}px)`;
+  dcard.style.opacity = (0.3 + ce * 0.7).toFixed(3);
+
+  ctaBar.style.opacity = prog >= 0.86 ? '1' : '0';
+
+  const words = row.words || [];
+  if (words.length) {
+    capBox.innerHTML = words.map(w => {
+      const cls = t >= w.s && t < w.e ? 'w active' : (t >= w.e ? 'w done' : 'w');
+      return `<span class="${cls}">${w.w}</span>`;
+    }).join(' ');
+  } else {
+    capBox.textContent = row.text || '';
+  }
+}
+
+window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
+renderAt(0);
+window.__hf = window.__hf || {};
+window.__hf.buildReady = window.__hf.buildReady || {};
+window.__hf.buildReady['nvidia-chips-ia-china-short-3-9x16'] = Promise.resolve(true);
+</script>
+</body>
+</html>

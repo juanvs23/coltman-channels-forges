@@ -1,0 +1,14 @@
+{
+  "model": "acestep-v15-sft",
+  "thinking": false,
+  "seed": 101,
+  "bpm": 60,
+  "keyscale": "D minor",
+  "init_s": 5.26,
+  "elapsed_s": 27.46,
+  "peak_allocated_mb": 4674.1,
+  "peak_reserved_mb": 4732.0,
+  "success": true,
+  "path": "/mnt/1TB/IA/video-channels/channel-studio/channels/pasado-oscuro/paso-dyatlov/music/ab-sft-vs-turbo/acestep-v15-sft-western-mechanics/western-duel-mechanics-nothink.wav",
+  "error": null
+}

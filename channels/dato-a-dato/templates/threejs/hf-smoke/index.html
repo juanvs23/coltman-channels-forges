@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Dato vs Dato — Three.js + Box3 HyperFrames Smoke</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 1280px; height: 720px; overflow: hidden; background: #15171A; }
+  #root { position: relative; width: 1280px; height: 720px; background: #15171A; overflow: hidden; }
+  #gl { position: absolute; inset: 0; width: 1280px; height: 720px; display: block; }
+  .tag {
+    position: absolute; top: 34px; left: 42px;
+    padding: 8px 14px; border-radius: 6px;
+    background: rgba(34,35,38,0.88); border-left: 4px solid #03F7FD;
+    color: #F2F6F7; font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 19px; letter-spacing: 0.04em;
+  }
+  .meter {
+    position: absolute; bottom: 34px; right: 42px;
+    padding: 8px 14px; border-radius: 6px;
+    background: rgba(34,35,38,0.88); border: 1px solid rgba(255,255,255,0.14);
+    color: #9BB0B7; font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 19px;
+  }
+  .meter b { color: #18A87A; }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "./assets/vendor/three.module.min.js"
+  }
+}
+</script>
+</head>
+<body>
+<div id="root" data-composition-id="three-smoke" data-no-timeline data-width="1280" data-height="720" data-fps="30" data-duration="5">
+  <canvas id="gl" width="1280" height="720"></canvas>
+  <div id="tag" class="clip tag" data-start="0" data-duration="5" data-track-index="1">
+    THREE.JS + WEBGL2 · ONDA S (SIMULACIÓN DETERMINISTA)
+  </div>
+  <div id="meter" class="clip meter" data-start="0" data-duration="5" data-track-index="2">
+    BOX3 GUARD: <b id="box3Status">INIT</b>
+  </div>
+</div>
+
+<script type="module">
+import * as THREE from 'three';
+import { evaluateBox3Timeline } from './assets/vendor/box3-guard.js';
+
+const W = 1280, H = 720;
+const canvas = document.getElementById('gl');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
+renderer.setPixelRatio(1);
+renderer.setSize(W, H, false);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.NoToneMapping;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x15171A);
+
+const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 60);
+camera.position.set(6.1, 4.15, 9.2);
+camera.lookAt(-0.05, 1.05, -0.15);
+
+const matte = (color, roughness = 0.78) =>
+  new THREE.MeshStandardMaterial({ color, roughness, metalness: 0.06 });
+const emit = (color) => new THREE.MeshBasicMaterial({ color });
+
+function addBox(parent, w, h, d, x, y, z, mat, rx = 0, ry = 0, rz = 0) {
+  const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
+  m.position.set(x, y, z);
+  m.rotation.set(rx, ry, rz);
+  m.castShadow = true;
+  m.receiveShadow = true;
+  parent.add(m);
+  return m;
+}
+
+const grid = new THREE.GridHelper(16, 16, 0x323842, 0x2B3038);
+grid.position.y = -0.62;
+scene.add(grid);
+
+const roomGroup = new THREE.Group();
+scene.add(roomGroup);
+
+const mPlinth = matte(0x22262D, 0.80);
+const mFloor = matte(0x2B3038, 0.74);
+const mWall = matte(0x383F49, 0.82);
+const mSlab = matte(0x444C57, 0.72);
+const mDesk = matte(0x56606E, 0.55);
+const mSofa = matte(0x434A56, 0.86);
+const mShelf = matte(0x2C323B, 0.78);
+const mBookA = matte(0x5A6577, 0.65);
+const mBookB = matte(0x728096, 0.62);
+const mPerson = matte(0xE2EAEE, 0.50);
+const mDato = emit(0x03F7FD);
+const mMito = emit(0xFD8B03);
+const mOk = emit(0x18A87A);
+
+addBox(scene, 6.4, 0.24, 3.8, 0, -0.46, 0, mPlinth);
+for (const sx of [-2.4, 2.4]) {
+  for (const sz of [-1.3, 1.3]) {
+    const cyl = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 0.26, 24), mSlab);
+    cyl.position.set(sx, -0.24, sz);
+    scene.add(cyl);
+  }
+}
+addBox(roomGroup, 5.8, 0.18, 3.2, 0, -0.05, 0, mFloor);
+const z0 = 0.04;
+addBox(roomGroup, 5.8, 2.80, 0.20, 0, z0 + 1.40, -1.50, mWall);
+addBox(roomGroup, 0.20, 2.80, 3.2, -2.80, z0 + 1.40, 0, mWall);
+addBox(roomGroup, 5.3, 0.03, 0.03, 0, z0 + 0.04, -1.38, mDato);
+addBox(roomGroup, 5.9, 0.22, 3.25, 0, z0 + 3.05, -0.05, mSlab, 0, 0, -THREE.MathUtils.degToRad(2.2));
+
+const lampPivot = new THREE.Group();
+lampPivot.position.set(0.15, z0 + 2.94, -0.15);
+roomGroup.add(lampPivot);
+const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, 0.85, 16), mSlab);
+rod.position.y = -0.425; lampPivot.add(rod);
+const shade = new THREE.Mesh(new THREE.ConeGeometry(0.34, 0.22, 24), mDesk);
+shade.position.y = -0.92; lampPivot.add(shade);
+const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.075, 16, 12), mMito);
+bulb.position.y = -1.01; lampPivot.add(bulb);
+const lampLight = new THREE.PointLight(0xFD9B2E, 2.8, 6.0, 1.5);
+lampLight.position.set(0, -1.12, 0); lampPivot.add(lampLight);
+
+const deskGroup = new THREE.Group();
+roomGroup.add(deskGroup);
+const dx = -1.42, dz = -0.05;
+addBox(deskGroup, 1.75, 0.09, 1.05, dx, z0 + 1.02, dz, mDesk);
+for (const lx of [dx - 0.78, dx + 0.78]) {
+  for (const lz of [dz - 0.44, dz + 0.44]) {
+    addBox(deskGroup, 0.08, 1.0, 0.08, lx, z0 + 0.50, lz, mSlab);
+  }
+}
+
+const personGroup = new THREE.Group();
+roomGroup.add(personGroup);
+for (const side of [-0.10, 0.10]) {
+  addBox(personGroup, 0.34, 0.12, 0.11, dx - 0.16, z0 + 0.08, dz - 0.04 + side, mPerson);
+  addBox(personGroup, 0.28, 0.14, 0.12, dx - 0.04, z0 + 0.22, dz - 0.04 + side, mPerson, 0, 0, THREE.MathUtils.degToRad(-22));
+}
+addBox(personGroup, 0.32, 0.34, 0.28, dx + 0.06, z0 + 0.44, dz - 0.04, mPerson, 0, 0, THREE.MathUtils.degToRad(38));
+const head = new THREE.Mesh(new THREE.SphereGeometry(0.145, 24, 16), mPerson);
+head.position.set(dx + 0.24, z0 + 0.63, dz - 0.04); head.castShadow = true; personGroup.add(head);
+addBox(personGroup, 0.28, 0.075, 0.075, dx + 0.16, z0 + 0.56, dz + 0.12, mPerson, 0, 0, THREE.MathUtils.degToRad(-28));
+addBox(personGroup, 0.42, 0.075, 0.075, dx + 0.38, z0 + 0.40, dz - 0.18, mPerson, 0, 0, THREE.MathUtils.degToRad(10));
+const ring = new THREE.Mesh(new THREE.TorusGeometry(0.58, 0.018, 12, 48), mOk);
+ring.rotation.x = Math.PI / 2; ring.position.set(dx + 0.05, z0 + 0.015, dz - 0.04); roomGroup.add(ring);
+
+const bx = 0.05, bz = -1.18;
+addBox(roomGroup, 1.28, 2.10, 0.05, bx, z0 + 1.05, bz - 0.16, mShelf);
+addBox(roomGroup, 0.06, 2.10, 0.36, bx - 0.61, z0 + 1.05, bz, mDesk);
+addBox(roomGroup, 0.06, 2.10, 0.36, bx + 0.61, z0 + 1.05, bz, mDesk);
+for (const sy of [0.04, 0.55, 1.05, 1.55, 2.07]) addBox(roomGroup, 1.26, 0.05, 0.36, bx, z0 + sy, bz, mDesk);
+const looseBooks = [];
+[[-0.42,0.72,0.11,0.30,mBookA],[-0.28,0.70,0.12,0.25,mBookB],[-0.12,0.74,0.10,0.32,mBookA],
+ [0.20,0.71,0.24,0.26,mBookB],[-0.34,1.22,0.13,0.28,mBookB],[-0.18,1.20,0.10,0.24,mDato],
+ [0.18,1.24,0.14,0.30,mBookA],[0.35,1.20,0.11,0.24,mBookB],[-0.26,1.72,0.12,0.28,mBookA],
+ [-0.10,1.69,0.14,0.22,mMito],[0.22,1.73,0.20,0.30,mBookB]].forEach(([ox, oy, w, h, m], i) => {
+  const b = addBox(roomGroup, w, h, 0.24, bx + ox, z0 + oy, bz + 0.02, m);
+  b.userData = { baseZ: bz + 0.02, phase: i * 0.7 };
+  if (i === 5 || i === 9) looseBooks.push(b);
+});
+
+const sofaGroup = new THREE.Group();
+const sx = 1.72, sz = -0.15;
+roomGroup.add(sofaGroup);
+addBox(sofaGroup, 1.48, 0.44, 0.92, sx, z0 + 0.26, sz, mSofa);
+addBox(sofaGroup, 1.48, 0.62, 0.24, sx, z0 + 0.70, sz - 0.35, mSofa);
+addBox(sofaGroup, 0.20, 0.52, 0.92, sx - 0.69, z0 + 0.48, sz, mSofa);
+addBox(sofaGroup, 0.20, 0.52, 0.92, sx + 0.69, z0 + 0.48, sz, mSofa);
+
+const wedgeGroup = new THREE.Group();
+roomGroup.add(wedgeGroup);
+const xR = sx - 0.86, xL = xR - 0.92, topY = z0 + 0.92;
+const triShape = new THREE.Shape();
+triShape.moveTo(xL, z0 + 0.02); triShape.lineTo(xR, z0 + 0.02); triShape.lineTo(xR, topY); triShape.closePath();
+const wedgeGeo = new THREE.ExtrudeGeometry(triShape, { depth: 0.84, bevelEnabled: false });
+wedgeGeo.translate(0, 0, sz - 0.42);
+wedgeGroup.add(new THREE.Mesh(wedgeGeo, new THREE.MeshBasicMaterial({
+  color: 0xFD8B03, transparent: true, opacity: 0.22, depthWrite: false, side: THREE.DoubleSide
+})));
+const edgePts = [
+  new THREE.Vector3(xL, z0 + 0.02, sz + 0.43),
+  new THREE.Vector3(xR, z0 + 0.02, sz + 0.43),
+  new THREE.Vector3(xR, topY, sz + 0.43),
+  new THREE.Vector3(xL, z0 + 0.02, sz + 0.43),
+];
+for (let i = 0; i < 3; i++) {
+  const a = edgePts[i], b = edgePts[i + 1];
+  const d = new THREE.Vector3().subVectors(b, a);
+  const cyl = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, d.length(), 12), mMito);
+  cyl.position.copy(a).addScaledVector(d, 0.5);
+  cyl.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.clone().normalize());
+  wedgeGroup.add(cyl);
+}
+
+function makeArrow(start, end, mat) {
+  const a = new THREE.Vector3(...start), b = new THREE.Vector3(...end);
+  const d = new THREE.Vector3().subVectors(b, a), dir = d.clone().normalize();
+  const g = new THREE.Group();
+  const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.048, 0.048, d.length() - 0.30, 16), mat);
+  shaft.position.copy(a).addScaledVector(dir, (d.length() - 0.30) / 2);
+  shaft.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
+  const headC = new THREE.Mesh(new THREE.ConeGeometry(0.115, 0.30, 16), mat);
+  headC.position.copy(a).addScaledVector(dir, d.length() - 0.15);
+  headC.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
+  g.add(shaft, headC); scene.add(g); return g;
+}
+const arrowL = makeArrow([-3.15, -0.05, 1.62], [-2.10, -0.05, 1.62], mDato);
+const arrowR = makeArrow([3.15, -0.05, 1.62], [2.10, -0.05, 1.62], mDato);
+
+scene.add(new THREE.AmbientLight(0xB8C7D4, 0.55));
+const key = new THREE.DirectionalLight(0xFFFFFF, 1.65);
+key.position.set(5.8, 7.2, 6.8); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); scene.add(key);
+const fill = new THREE.DirectionalLight(0xD4E8F2, 0.65);
+fill.position.set(-6.2, 4.2, 4.5); scene.add(fill);
+const rim = new THREE.DirectionalLight(0x8BE6EE, 0.90);
+rim.position.set(1.2, 5.4, -6.2); scene.add(rim);
+
+// Log active WebGL renderer + multi-instant Box3 collision guard (t=0, 1.2, 2.5, 4.5)
+const gl = renderer.getContext();
+const dbg = gl.getExtension('WEBGL_debug_renderer_info');
+const glRenderer = dbg ? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER);
+console.log('[THREE_GPU]', glRenderer);
+
+function renderAt(t) {
+  // Pure function of timeline time t (seconds) — exact HyperFrames determinism!
+  const env = Math.min(1, Math.max(0, (t - 0.5) / 0.6)); // ramp shake in at 0.5s
+  const s = env * (Math.sin(t * 15.0) * 0.14 + Math.sin(t * 23.0) * 0.05);
+  roomGroup.position.x = s;
+  lampPivot.rotation.z = env * Math.sin(t * 7.2) * 0.24;
+  sofaGroup.position.x = env * (-0.12 + Math.sin(t * 9.0) * 0.06);
+  arrowL.position.x = env * Math.sin(t * 10.0) * 0.12;
+  arrowR.position.x = env * -Math.sin(t * 10.0) * 0.12;
+  looseBooks.forEach((b) => {
+    b.position.z = b.userData.baseZ + env * ((Math.sin(t * 6.0 + b.userData.phase) * 0.5 + 0.5) * 0.28);
+    b.rotation.x = env * Math.sin(t * 11.0 + b.userData.phase) * 0.16;
+  });
+  // Gentle 1-axis camera drift across 5 s
+  const p = t / 5.0;
+  const ang = THREE.MathUtils.lerp(0.58, 0.42, p);
+  camera.position.set(Math.sin(ang) * 11.0, 4.15, Math.cos(ang) * 11.0);
+  camera.lookAt(-0.05, 1.05, -0.15);
+  renderer.render(scene, camera);
+}
+
+const guard = evaluateBox3Timeline(
+  THREE,
+  scene,
+  [
+    { id: 'desk_vs_sofa', a: deskGroup, b: sofaGroup },
+    { id: 'sofa_vs_wedge', a: wedgeGroup, b: sofaGroup, allowCollisionAt: (t) => t >= 0.8 },
+  ],
+  [0, 1.2, 2.5, 4.5],
+  renderAt
+);
+const restCheck = guard.samples[0].checks.find((c) => c.id === 'sofa_vs_wedge');
+document.getElementById('box3Status').textContent = guard.ok
+  ? `CLEAR (${restCheck.gap_x_m}m · 4t)`
+  : `VIOLATION (${guard.violations.length})`;
+window.__box3Report = { ...guard, gl_renderer: glRenderer };
+
+window.addEventListener('hf-seek', (e) => { renderAt(e.detail.time); });
+renderAt(0);
+window.__hf = window.__hf || {};
+window.__hf.buildReady = window.__hf.buildReady || {};
+window.__hf.buildReady['three-smoke'] = Promise.resolve(true);
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+# Canonical mapping: visual animation motion -> allowed SFX keys in assets/sfx/manifest.json.
+# Used by tools/canvas_lint.py to ensure every intentional animation is paired with
+# a semantically matching, frame-synced SFX cue (AGENTS.md §9).
+
+default_sync_tolerance_s: 0.25
+
+motions:
+  bounce:
+    sfx_required: true
+    allowed_sfx: [pop, notification, ping]
+  spawn:
+    sfx_required: true
+    allowed_sfx: [pop, notification, ping, click-soft]
+  badge_in:
+    sfx_required: true
+    allowed_sfx: [pop, notification, ping]
+  shake:
+    sfx_required: true
+    allowed_sfx: [error, impact-bass-1, impact-bass-2, glitch-1, quake-rumble]
+  error_state:
+    sfx_required: true
+    allowed_sfx: [error, glitch-1, glitch-2]
+  strike:
+    sfx_required: true
+    allowed_sfx: [error, impact-bass-1, glitch-1, whoosh]
+  slide:
+    sfx_required: true
+    allowed_sfx: [whoosh-short, whoosh, click-soft]
+  pan:
+    sfx_required: false
+    allowed_sfx: [whoosh-short, whoosh, whoosh-cinematic]
+  zoom:
+    sfx_required: false
+    allowed_sfx: [whoosh-short, whoosh, whoosh-cinematic]
+  board_transition:
+    sfx_required: true
+    allowed_sfx: [whoosh-short, whoosh, whoosh-cinematic, glitch-3]
+  check:
+    sfx_required: true
+    allowed_sfx: [chime, click, click-soft, ping, sparkle]
+  verify:
+    sfx_required: true
+    allowed_sfx: [chime, click, ping, sparkle]
+  highlight:
+    sfx_required: false
+    allowed_sfx: [ping, sparkle, click-soft, chime]
+  type:
+    sfx_required: true
+    allowed_sfx: [typing, key-press]
+  terminal:
+    sfx_required: true
+    allowed_sfx: [typing, key-press]
+  code_reveal:
+    sfx_required: true
+    allowed_sfx: [typing, key-press, click-soft, pop]
+  reveal:
+    sfx_required: true
+    allowed_sfx: [impact-bass-1, impact-bass-2, ping, sparkle, chime, glitch-1]
+  climax_build:
+    sfx_required: true
+    allowed_sfx: [riser, whoosh-cinematic]
+    # Anchor time for riser is the climax crest; cue offset_s should be negative (e.g. -10.03).
+    anchor_mode: cue_at_s

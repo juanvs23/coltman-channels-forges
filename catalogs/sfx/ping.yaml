@@ -1,0 +1,10 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: ping
+category: reveal
+duration_s: 1.32
+recommended_volume: 0.22
+default_offset_s: 0.0
+asset: assets/sfx/ping.mp3
+license: Pixabay Content License
+use: Sharp electronic ping — punchy accent on a key reveal or data point. Sync to
+  the beat.

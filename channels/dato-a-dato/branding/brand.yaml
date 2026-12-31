@@ -1,0 +1,76 @@
+# Branding — Dato vs Dato
+# Fuente de verdad para la identidad visual del canal (marquesinas/diagramas/shorts).
+# v3 (2026-12-24): alineado al logo doble-D oficial (`avatar-v1-portrait.jpg`)
+# y sus hex exactos medidos (`#222326`, `#03F7FD`, `#FD8B03`).
+# Dirección «tablero de laboratorio interactivo»: limpio, geométrico, moderno y
+# ameno — completamente distinto al papel envejecido de Pasado Oscuro y al HUD
+# grimdark de Desde el Inmaterium.
+# Stack visual: HTML + SVG (GSAP) en HyperFrames (principal, 85-90%) +
+# Three.js + Box3 para insertos 3D acotados (Blender solo casos extremos).
+
+channel: dato-a-dato
+version: 3
+mode: dark_always           # decisión operador 2026-12-24: modo oscuro siempre (tablero grafito #222326 / #15171A)
+
+palette:
+  # Medidos en avatar-v1-portrait.jpg (logo doble-D oficial, 2026-12-24)
+  board: "#222326"          # grafito principal del logo doble-D
+  stage_dark: "#15171A"     # escenario profundo (inserts 3D/espacio/física)
+  dato: "#03F7FD"           # cyan eléctrico del logo DD — DATO / CIENCIA
+  mito: "#FD8B03"           # naranja solar del logo DD — MITO / choque
+  # Neutros de lectura (modo oscuro único)
+  border_dark: "rgba(255,255,255,0.12)"
+  ink_light: "#F2F6F7"      # texto principal sobre fondo oscuro
+  ink_soft: "#9BB0B7"       # metadatos, fuentes, ejes
+  # Sellos semánticos
+  verified: "#18A87A"       # verde — VERIFICADO / REAL
+  nuance: "#F5A623"         # ámbar — CON MATIZ / ¿TÚ QUÉ CREES?
+
+typography:
+  title: "Outfit"             # geométrica moderna bundled en HyperFrames
+  label: "IBM Plex Mono"      # rótulos, cifras, ejes, sellos, fuentes (bundled)
+  body: "Inter"               # explicaciones y captions (bundled)
+  note: "las tres fuentes están integradas en HyperFrames sin depender de red"
+
+visual_stack:
+  primary: "HTML + SVG (GSAP) animados en HyperFrames (diagramas, física visual, escalas, comparativas, fuentes)"
+  secondary: "Three.js + THREE.Box3 (insertos 3D acotados dentro de HyperFrames; .glb CC0 / Rapier WASM bajo demanda; Blender solo extremos)"
+  generated_images: "mínimas (solo soporte puntual)"
+
+marquesinas:
+  style: tablero-laboratorio
+  safe_area:
+    action_safe_pct: 90
+    title_safe_pct: 80
+  mito_card:
+    name: tarjeta de mito
+    accent: mito
+    eyebrow: "MITO · IBM Plex Mono uppercase"
+    quote: "afirmación popular respetuosa, sin burla"
+  interactive_prompt:
+    name: pausa amena
+    accent: nuance
+    eyebrow: "¿TÚ QUÉ CREES?"
+    options: "A vs B breve antes de revelar la prueba"
+  evidence_plate:
+    name: lámina de prueba SVG
+    accent: dato
+    footer: "fuente verificable (organismo/año)"
+  verdict_stamp:
+    variants:
+      desmontado: "mito (#FF681D) — MITO DESMONTADO"
+      verificado: "verified (#18A87A) — VERIFICADO"
+      matiz: "nuance (#F5A623) — CON MATIZ"
+    motion: "golpe limpio (scale 1.12 -> 1, 140 ms)"
+  lower_third:
+    name: rótulo técnico
+    content: "barra izquierda 4px (dato o mito) + § paso · fuente"
+    use: "nunca en los primeros 15 s"
+  caption:
+    family: "Inter 600"
+    style: "alto contraste, limpio y centrado en zona segura"
+
+avatar_ref: assets/branding/avatar-800.png
+logo_mark_ref: assets/branding/logo-dd-transparent.png
+banner_ref: assets/branding/banner-2560x1440.png
+banner_note: "re-generado 2026-12-24 con logo doble-D oficial (avatar-v1-portrait.jpg) dentro del safe area 1235×338"

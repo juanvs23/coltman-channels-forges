@@ -1,0 +1,107 @@
+{
+  "source_manifest": "channels/en-contexto/eeuu-ataca-cuba/shorts/s1-osint/audio/fragments/manifest.json",
+  "narration_wav": "channels/en-contexto/eeuu-ataca-cuba/shorts/s1-osint/audio/narration.wav",
+  "line_count": 8,
+  "total_speech_s": 73.349,
+  "total_pause_applied_s": 3.52,
+  "total_timeline_s": 76.869,
+  "pause_policy": "pause_after_ms respected once per line; last line trailing pause not appended (matches join output)",
+  "lines": [
+    {
+      "index": 0,
+      "file": "line-0000.wav",
+      "voice": "res-m-calida-125",
+      "text": "Antes de que cayeran las bombas en La Habana, el mar ya daba una pista clave: no era una invasión.",
+      "start_s": 0.0,
+      "end_s": 7.62,
+      "duration_s": 7.62,
+      "pause_after_ms": 480,
+      "pause_applied_after_ms": 480,
+      "pause_applied_after_s": 0.48
+    },
+    {
+      "index": 1,
+      "file": "line-0001.wav",
+      "voice": "res-m-calida-125",
+      "text": "Desde mediados de diciembre, analistas de fuentes abiertas vieron aviones cisterna KC-135 y KC-46 concentrándose en Florida, junto con avisos aéreos de operaciones especiales.",
+      "start_s": 8.1,
+      "end_s": 21.267,
+      "duration_s": 13.167,
+      "pause_after_ms": 480,
+      "pause_applied_after_ms": 480,
+      "pause_applied_after_s": 0.48
+    },
+    {
+      "index": 2,
+      "file": "line-0002.wav",
+      "voice": "res-m-calida-125",
+      "text": "En el mar, el movimiento visible fue el buque base expedicionario USS Hershel Woody Williams frente a la costa norte de Cuba, cerca de Guantánamo.",
+      "start_s": 21.747,
+      "end_s": 31.367,
+      "duration_s": 9.62,
+      "pause_after_ms": 500,
+      "pause_applied_after_ms": 500,
+      "pause_applied_after_s": 0.5
+    },
+    {
+      "index": 3,
+      "file": "line-0003.wav",
+      "voice": "res-m-calida-125",
+      "text": "Y ojo con este detalle geográfico: a apenas noventa millas de Florida, un portaaviones no hace falta porque los cazas operan desde tierra.",
+      "start_s": 31.867,
+      "end_s": 43.147,
+      "duration_s": 11.28,
+      "pause_after_ms": 500,
+      "pause_applied_after_ms": 500,
+      "pause_applied_after_s": 0.5
+    },
+    {
+      "index": 4,
+      "file": "line-0004.wav",
+      "voice": "res-m-calida-125",
+      "text": "Lo que SÍ delataba la escala real era lo que faltaba: cero buques anfibios de desembarco y cero concentración masiva de tropas.",
+      "start_s": 43.647,
+      "end_s": 52.49,
+      "duration_s": 8.843,
+      "pause_after_ms": 540,
+      "pause_applied_after_ms": 540,
+      "pause_applied_after_s": 0.54
+    },
+    {
+      "index": 5,
+      "file": "line-0005.wav",
+      "voice": "res-m-calida-125",
+      "text": "Eso apunta al mínimo material militar para un golpe aéreo quirúrgico desde fuera del espacio aéreo cubano, no a una invasión.",
+      "start_s": 53.03,
+      "end_s": 62.274,
+      "duration_s": 9.244,
+      "pause_after_ms": 500,
+      "pause_applied_after_ms": 500,
+      "pause_applied_after_s": 0.5
+    },
+    {
+      "index": 6,
+      "file": "line-0006.wav",
+      "voice": "res-m-calida-125",
+      "text": "Sin embargo, centros como Defense Priorities advierten que no hay prueba pública de una amenaza inminente.",
+      "start_s": 62.774,
+      "end_s": 70.564,
+      "duration_s": 7.79,
+      "pause_after_ms": 520,
+      "pause_applied_after_ms": 520,
+      "pause_applied_after_s": 0.52
+    },
+    {
+      "index": 7,
+      "file": "line-0007.wav",
+      "voice": "res-m-calida-125",
+      "text": "Tienes el informe especial completo en el enlace de aquí abajo, en En Contexto.",
+      "start_s": 71.084,
+      "end_s": 76.869,
+      "duration_s": 5.785,
+      "pause_after_ms": 700,
+      "pause_applied_after_ms": 0,
+      "pause_applied_after_s": 0.0
+    }
+  ]
+}

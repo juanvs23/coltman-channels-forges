@@ -1,0 +1,86 @@
+{
+  "title": "emo_test",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Piénsalo un segundo. Si empieza un sismo ahora mismo, ¿qué eliges tú? Opción A, bajo una mesa firme.",
+      "file": "line-0000.wav",
+      "duration_s": 8.078,
+      "pause_after_ms": 400,
+      "trimmed_ms": 746
+    },
+    {
+      "index": 1,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Piénsalo un segundo. Si empieza un sismo ahora mismo, ¿qué eliges tú? Opción A, bajo una mesa firme.",
+      "file": "line-0001.wav",
+      "duration_s": 8.417,
+      "pause_after_ms": 400,
+      "trimmed_ms": 999
+    },
+    {
+      "index": 2,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Piénsalo un segundo. Si empieza un sismo ahora mismo, ¿qué eliges tú? Opción A, bajo una mesa firme.",
+      "file": "line-0002.wav",
+      "duration_s": 8.826,
+      "pause_after_ms": 400,
+      "trimmed_ms": 509
+    },
+    {
+      "index": 3,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La intuición abre buenas preguntas. Los datos y la física te dicen qué funciona.",
+      "file": "line-0003.wav",
+      "duration_s": 5.93,
+      "pause_after_ms": 400,
+      "trimmed_ms": 897
+    },
+    {
+      "index": 4,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La intuición abre buenas preguntas. Los datos y la física te dicen qué funciona.",
+      "file": "line-0004.wav",
+      "duration_s": 5.48,
+      "pause_after_ms": 400,
+      "trimmed_ms": 940
+    },
+    {
+      "index": 5,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La intuición abre buenas preguntas. Los datos y la física te dicen qué funciona.",
+      "file": "line-0005.wav",
+      "duration_s": 5.367,
+      "pause_after_ms": 400,
+      "trimmed_ms": 1495
+    },
+    {
+      "index": 6,
+      "voice": "res-m-protagonista-98",
+      "text": "Un momento. ¿Por qué tanta gente lo sigue compartiendo para salvar vidas?",
+      "file": "line-0006.wav",
+      "duration_s": 5.323,
+      "pause_after_ms": 400,
+      "trimmed_ms": 981
+    },
+    {
+      "index": 7,
+      "voice": "res-m-protagonista-98",
+      "text": "Un momento. ¿Por qué tanta gente lo sigue compartiendo para salvar vidas?",
+      "file": "line-0007.wav",
+      "duration_s": 5.652,
+      "pause_after_ms": 400,
+      "trimmed_ms": 1210
+    },
+    {
+      "index": 8,
+      "voice": "res-m-protagonista-98",
+      "text": "Un momento. ¿Por qué tanta gente lo sigue compartiendo para salvar vidas?",
+      "file": "line-0008.wav",
+      "duration_s": 7.501,
+      "pause_after_ms": 400,
+      "trimmed_ms": 278
+    }
+  ]
+}

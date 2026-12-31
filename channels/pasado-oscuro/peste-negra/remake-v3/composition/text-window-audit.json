@@ -1,0 +1,294 @@
+{
+  "episode": "pasado-oscuro/peste-negra/remake-v3",
+  "format": "hybrid",
+  "total_duration_s": 1956.785,
+  "unique_images_plan": 92,
+  "unique_images_real": 92,
+  "missing_images": [],
+  "dominant_overlays_count": 39,
+  "ctas_count": 4,
+  "portadillas_count": 4,
+  "maps_full_count": 4,
+  "route_strips_count": 2,
+  "timelines_full_count": 2,
+  "parchment_facsimiles_count": 2,
+  "data_cards_count": 6,
+  "lower_thirds_count": 15,
+  "first_15s_clear": true,
+  "overlaps": 0,
+  "windows": [
+    {
+      "id": "port-prologo",
+      "kind": "portadilla",
+      "start": 23.416,
+      "end": 27.216,
+      "dur": 3.8
+    },
+    {
+      "id": "strip-01-mesina",
+      "kind": "route_strip",
+      "start": 184.328,
+      "end": 191.128,
+      "dur": 6.8
+    },
+    {
+      "id": "map-01-med",
+      "kind": "map_full",
+      "start": 201.221,
+      "end": 207.452,
+      "dur": 6.231
+    },
+    {
+      "id": "lt-029",
+      "kind": "lower_third",
+      "start": 236.573,
+      "end": 241.973,
+      "dur": 5.4
+    },
+    {
+      "id": "lt-040",
+      "kind": "lower_third",
+      "start": 323.466,
+      "end": 328.866,
+      "dur": 5.4
+    },
+    {
+      "id": "map-02-regreso",
+      "kind": "map_full",
+      "start": 362.514,
+      "end": 369.719,
+      "dur": 7.205
+    },
+    {
+      "id": "lt-055",
+      "kind": "lower_third",
+      "start": 441.59,
+      "end": 446.99,
+      "dur": 5.4
+    },
+    {
+      "id": "cta-066",
+      "kind": "cta",
+      "start": 533.345,
+      "end": 539.145,
+      "dur": 5.8
+    },
+    {
+      "id": "lt-071",
+      "kind": "lower_third",
+      "start": 577.683,
+      "end": 583.083,
+      "dur": 5.4
+    },
+    {
+      "id": "map-03-desvio",
+      "kind": "map_full",
+      "start": 604.026,
+      "end": 612.849,
+      "dur": 8.823
+    },
+    {
+      "id": "port-acto2",
+      "kind": "portadilla",
+      "start": 613.049,
+      "end": 616.449,
+      "dur": 3.4
+    },
+    {
+      "id": "lt-079",
+      "kind": "lower_third",
+      "start": 642.424,
+      "end": 647.824,
+      "dur": 5.4
+    },
+    {
+      "id": "fac-chauliac",
+      "kind": "parchment_html",
+      "start": 691.47,
+      "end": 700.032,
+      "dur": 8.562
+    },
+    {
+      "id": "lt-093",
+      "kind": "lower_third",
+      "start": 762.144,
+      "end": 767.544,
+      "dur": 5.4
+    },
+    {
+      "id": "lt-105",
+      "kind": "lower_third",
+      "start": 866.321,
+      "end": 871.721,
+      "dur": 5.4
+    },
+    {
+      "id": "lt-113",
+      "kind": "lower_third",
+      "start": 932.663,
+      "end": 938.063,
+      "dur": 5.4
+    },
+    {
+      "id": "strip-02-mitad",
+      "kind": "route_strip",
+      "start": 1019.504,
+      "end": 1025.904,
+      "dur": 6.4
+    },
+    {
+      "id": "lt-126",
+      "kind": "lower_third",
+      "start": 1045.766,
+      "end": 1051.166,
+      "dur": 5.4
+    },
+    {
+      "id": "dc-131",
+      "kind": "data_card",
+      "start": 1083.181,
+      "end": 1088.181,
+      "dur": 5.0
+    },
+    {
+      "id": "dc-135",
+      "kind": "data_card",
+      "start": 1117.506,
+      "end": 1122.506,
+      "dur": 5.0
+    },
+    {
+      "id": "cta-137",
+      "kind": "cta",
+      "start": 1135.804,
+      "end": 1141.604,
+      "dur": 5.8
+    },
+    {
+      "id": "lt-139",
+      "kind": "lower_third",
+      "start": 1155.055,
+      "end": 1160.455,
+      "dur": 5.4
+    },
+    {
+      "id": "dc-149",
+      "kind": "data_card",
+      "start": 1246.605,
+      "end": 1251.605,
+      "dur": 5.0
+    },
+    {
+      "id": "dc-151",
+      "kind": "data_card",
+      "start": 1265.869,
+      "end": 1270.869,
+      "dur": 5.0
+    },
+    {
+      "id": "port-acto3",
+      "kind": "portadilla",
+      "start": 1292.86,
+      "end": 1297.06,
+      "dur": 4.2
+    },
+    {
+      "id": "lt-157",
+      "kind": "lower_third",
+      "start": 1319.281,
+      "end": 1324.681,
+      "dur": 5.4
+    },
+    {
+      "id": "cta-169",
+      "kind": "cta",
+      "start": 1425.807,
+      "end": 1431.607,
+      "dur": 5.8
+    },
+    {
+      "id": "map-04-norte",
+      "kind": "map_full",
+      "start": 1433.834,
+      "end": 1442.674,
+      "dur": 8.84
+    },
+    {
+      "id": "lt-171",
+      "kind": "lower_third",
+      "start": 1443.274,
+      "end": 1448.674,
+      "dur": 5.4
+    },
+    {
+      "id": "dc-178",
+      "kind": "data_card",
+      "start": 1503.948,
+      "end": 1508.948,
+      "dur": 5.0
+    },
+    {
+      "id": "tl-01-cuatro",
+      "kind": "timeline_full",
+      "start": 1512.152,
+      "end": 1522.043,
+      "dur": 9.891
+    },
+    {
+      "id": "fac-parroquia",
+      "kind": "parchment_html",
+      "start": 1549.353,
+      "end": 1558.336,
+      "dur": 8.983
+    },
+    {
+      "id": "lt-188",
+      "kind": "lower_third",
+      "start": 1592.96,
+      "end": 1598.36,
+      "dur": 5.4
+    },
+    {
+      "id": "dc-191",
+      "kind": "data_card",
+      "start": 1617.98,
+      "end": 1622.98,
+      "dur": 5.0
+    },
+    {
+      "id": "lt-195",
+      "kind": "lower_third",
+      "start": 1654.863,
+      "end": 1660.263,
+      "dur": 5.4
+    },
+    {
+      "id": "lt-206",
+      "kind": "lower_third",
+      "start": 1752.553,
+      "end": 1757.953,
+      "dur": 5.4
+    },
+    {
+      "id": "tl-02-oleadas",
+      "kind": "timeline_full",
+      "start": 1807.181,
+      "end": 1824.754,
+      "dur": 17.573
+    },
+    {
+      "id": "port-cierre",
+      "kind": "portadilla",
+      "start": 1906.059,
+      "end": 1909.659,
+      "dur": 3.6
+    },
+    {
+      "id": "cta-227",
+      "kind": "cta",
+      "start": 1939.539,
+      "end": 1945.339,
+      "dur": 5.8
+    }
+  ]
+}

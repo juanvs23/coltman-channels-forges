@@ -1,0 +1,9 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: glitch-2
+category: transition
+duration_s: 3.5
+recommended_volume: 0.14
+default_offset_s: 0.0
+asset: assets/sfx/glitch-2.mp3
+license: Pixabay Content License
+use: Harsh, longer glitch — chaotic / jarring transition or a distorted reveal.

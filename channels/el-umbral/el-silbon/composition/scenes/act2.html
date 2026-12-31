@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920,height=1080">
+<title>Acto II · El Silbido</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:#060a12;font-family:Georgia,'Times New Roman',serif}
+  #stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:#060a12}
+  .layer{position:absolute;inset:0;width:100%;height:100%;will-change:transform,opacity}
+  svg.layer{display:block}
+  .title-wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:92px;z-index:30;pointer-events:none}
+  .eyebrow{font-family:Georgia,serif;font-size:20px;letter-spacing:0.55em;color:rgba(190,210,235,0.6);text-transform:uppercase;margin-bottom:18px;text-indent:0.55em}
+  .title{font-family:Georgia,serif;font-size:62px;font-weight:400;letter-spacing:0.26em;color:rgba(232,238,248,0.92);text-transform:uppercase;text-indent:0.26em;text-shadow:0 4px 40px rgba(0,0,0,0.9)}
+  .rule{width:220px;height:1px;background:linear-gradient(90deg,transparent,rgba(170,200,235,0.5),transparent);margin-top:24px}
+  .vignette{position:absolute;inset:0;z-index:25;pointer-events:none;background:
+    radial-gradient(ellipse 72% 62% at 50% 45%, rgba(0,0,0,0) 0%, rgba(0,0,0,0.22) 50%, rgba(0,0,0,0.78) 100%),
+    linear-gradient(180deg,rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.0) 30%,rgba(0,0,0,0.15) 65%,rgba(0,0,0,0.65) 100%)}
+  .grain{position:absolute;inset:-50px;z-index:26;pointer-events:none;opacity:0.08;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.55"/></feComponentTransfer></filter><rect width="100%" height="100%" filter="url(%23n)"/></svg>');mix-blend-mode:overlay}
+</style>
+</head>
+<body>
+<div id="stage">
+  <!-- L0 Sky & moon -->
+  <svg class="layer" id="lSky" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#04070f"/>
+        <stop offset="30%" stop-color="#0b1630"/>
+        <stop offset="60%" stop-color="#162447"/>
+        <stop offset="100%" stop-color="#101828"/>
+      </linearGradient>
+      <radialGradient id="moonHaze" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#d8e8ff" stop-opacity="0.22"/>
+        <stop offset="35%" stop-color="#a8c4e8" stop-opacity="0.10"/>
+        <stop offset="100%" stop-color="#a8c4e8" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="moonDisk" cx="35%" cy="35%" r="65%">
+        <stop offset="0%" stop-color="#f6f8fb"/>
+        <stop offset="100%" stop-color="#cfd8e6"/>
+      </radialGradient>
+      <filter id="mBlur"><feGaussianBlur stdDeviation="1.5"/></filter>
+      <filter id="cloudB"><feGaussianBlur stdDeviation="8"/></filter>
+    </defs>
+    <rect width="1920" height="1080" fill="url(#sky)"/>
+    <g fill="#dce8ff">
+      <circle cx="180" cy="120" r="1.5" opacity="0.6"/><circle cx="420" cy="180" r="1" opacity="0.4"/>
+      <circle cx="700" cy="90" r="1.7" opacity="0.7"/><circle cx="1500" cy="140" r="1.4" opacity="0.55"/>
+      <circle cx="1700" cy="90" r="1.2" opacity="0.5"/><circle cx="240" cy="300" r="1" opacity="0.3"/>
+      <circle cx="1600" cy="280" r="1.1" opacity="0.35"/><circle cx="110" cy="240" r="1.3" opacity="0.45"/>
+    </g>
+    <g id="moon" transform="translate(960,240)">
+      <circle r="170" fill="url(#moonHaze)"/>
+      <circle r="52" fill="url(#moonDisk)" filter="url(#mBlur)" opacity="0.96"/>
+      <circle cx="-12" cy="-8" r="9" fill="#c2ccd8" opacity="0.25"/>
+      <circle cx="16" cy="14" r="6" fill="#c2ccd8" opacity="0.2"/>
+      <circle cx="8" cy="-18" r="4" fill="#c2ccd8" opacity="0.18"/>
+      <!-- thin clouds across moon -->
+      <g filter="url(#cloudB)" fill="#a8bed8" opacity="0.18">
+        <ellipse cx="-40" cy="20" rx="120" ry="18"/>
+        <ellipse cx="70" cy="-10" rx="100" ry="14"/>
+      </g>
+    </g>
+  </svg>
+
+  <!-- L1 Far plains/horizon -->
+  <svg class="layer" id="lFar" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <path d="M0 640 L0 560 C200 545 380 555 560 540 C760 522 920 545 1100 530 C1300 512 1500 540 1700 528 L1920 540 L1920 640 Z" fill="#111a2c"/>
+    <path d="M0 1080 L0 620 C240 605 420 620 640 602 C860 584 1060 610 1260 592 C1480 575 1680 602 1920 590 L1920 1080 Z" fill="#0d1422"/>
+  </svg>
+
+  <!-- L2 Road receding to horizon -->
+  <svg class="layer" id="lRoad" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="roadG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#1a2232"/>
+        <stop offset="100%" stop-color="#0a0e16"/>
+      </linearGradient>
+      <linearGradient id="roadEdge" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#26324a" stop-opacity="0.5"/>
+        <stop offset="100%" stop-color="#121826" stop-opacity="0.1"/>
+      </linearGradient>
+    </defs>
+    <!-- road surface -->
+    <path d="M960 575 L720 1080 L1200 1080 Z" fill="url(#roadG)" opacity="0.95"/>
+    <!-- road edges -->
+    <path d="M960 575 L720 1080 L745 1080 L962 590 Z" fill="url(#roadEdge)"/>
+    <path d="M960 575 L1200 1080 L1175 1080 L958 590 Z" fill="url(#roadEdge)"/>
+    <!-- center ruts -->
+    <path d="M952 600 L835 1080" fill="none" stroke="#202a3c" stroke-width="3" opacity="0.4"/>
+    <path d="M968 600 L1085 1080" fill="none" stroke="#202a3c" stroke-width="3" opacity="0.4"/>
+  </svg>
+
+  <!-- L3 Moriche/palm silhouettes framing the road -->
+  <svg class="layer" id="lPalms" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="palmG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0f1624"/>
+        <stop offset="100%" stop-color="#070a10"/>
+      </linearGradient>
+    </defs>
+    <g fill="url(#palmG)">
+      <!-- left near palm -->
+      <g transform="translate(260,760)">
+        <path d="M-18 320 L-10 -80 L10 -80 L18 320 Z" />
+        <path d="M0 -80 C-120 -150 -190 -140 -260 -110 C-170 -120 -90 -115 0 -80 Z"/>
+        <path d="M0 -80 C-80 -180 -110 -230 -120 -290 C-85 -220 -45 -170 0 -80 Z"/>
+        <path d="M0 -80 C40 -190 70 -240 110 -290 C80 -220 35 -165 0 -80 Z"/>
+        <path d="M0 -80 C120 -145 190 -130 260 -100 C170 -115 90 -112 0 -80 Z"/>
+        <path d="M0 -80 C-30 -120 -60 -130 -110 -120 C-65 -115 -35 -105 0 -80 Z"/>
+        <path d="M0 -80 C60 -130 100 -140 150 -125 C100 -120 50 -108 0 -80 Z"/>
+        <!-- hanging fronds -->
+        <path d="M-200 -120 C-210 -80 -220 -40 -210 10" fill="none" stroke="#0f1624" stroke-width="6"/>
+        <path d="M210 -110 C225 -70 235 -30 225 20" fill="none" stroke="#0f1624" stroke-width="6"/>
+      </g>
+      <!-- left mid palm -->
+      <g transform="translate(560,700) scale(0.65)">
+        <path d="M-14 320 L-8 -70 L8 -70 L14 320 Z" />
+        <path d="M0 -70 C-100 -130 -160 -120 -210 -95 C-145 -105 -75 -100 0 -70 Z"/>
+        <path d="M0 -70 C100 -130 160 -120 210 -95 C145 -105 75 -100 0 -70 Z"/>
+        <path d="M0 -70 C-50 -150 -70 -200 -75 -250 C-55 -190 -25 -140 0 -70 Z"/>
+        <path d="M0 -70 C50 -150 75 -200 85 -250 C60 -190 25 -140 0 -70 Z"/>
+      </g>
+      <!-- right near palm -->
+      <g transform="translate(1680,770) scale(1.05)">
+        <path d="M-18 320 L-10 -80 L10 -80 L18 320 Z" />
+        <path d="M0 -80 C-120 -150 -190 -140 -260 -110 C-170 -120 -90 -115 0 -80 Z"/>
+        <path d="M0 -80 C120 -145 190 -130 260 -100 C170 -115 90 -112 0 -80 Z"/>
+        <path d="M0 -80 C-40 -190 -70 -240 -90 -290 C-60 -220 -25 -165 0 -80 Z"/>
+        <path d="M0 -80 C50 -185 85 -235 120 -285 C90 -215 35 -160 0 -80 Z"/>
+        <path d="M0 -80 C-70 -125 -110 -130 -150 -115 C-100 -112 -50 -105 0 -80 Z"/>
+        <path d="M220 -110 C235 -70 245 -25 235 25" fill="none" stroke="#0f1624" stroke-width="6"/>
+        <path d="M-210 -120 C-225 -75 -235 -30 -225 20" fill="none" stroke="#0f1624" stroke-width="6"/>
+      </g>
+      <!-- right mid palm -->
+      <g transform="translate(1400,700) scale(0.6)">
+        <path d="M-14 320 L-8 -70 L8 -70 L14 320 Z" />
+        <path d="M0 -70 C-100 -130 -160 -120 -210 -95 C-145 -105 -75 -100 0 -70 Z"/>
+        <path d="M0 -70 C100 -130 160 -120 210 -95 C145 -105 75 -100 0 -70 Z"/>
+        <path d="M0 -70 C-40 -155 -60 -200 -70 -245 C-50 -190 -20 -140 0 -70 Z"/>
+        <path d="M0 -70 C45 -150 70 -200 85 -245 C60 -190 25 -140 0 -70 Z"/>
+      </g>
+    </g>
+  </svg>
+
+  <!-- L4 Whistle soundwave ripples (eerie visualization) -->
+  <svg class="layer" id="lWhistle" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <filter id="waveBlur"><feGaussianBlur stdDeviation="1.5"/></filter>
+    </defs>
+    <g id="waveGroup" transform="translate(960,470)" fill="none" stroke="#b8d4f0" filter="url(#waveBlur)">
+      <ellipse id="w1" rx="60" ry="18" stroke-width="2" opacity="0.0"/>
+      <ellipse id="w2" rx="60" ry="18" stroke-width="1.8" opacity="0.0"/>
+      <ellipse id="w3" rx="60" ry="18" stroke-width="1.5" opacity="0.0"/>
+      <ellipse id="w4" rx="60" ry="18" stroke-width="1.2" opacity="0.0"/>
+      <ellipse id="w5" rx="60" ry="18" stroke-width="1" opacity="0.0"/>
+    </g>
+    <!-- small musical/whistle note hints, very subtle -->
+    <g id="noteHints" fill="#c8dcf2" opacity="0.0">
+      <path d="M900 430 C905 420 920 420 925 430 C930 440 925 452 915 455 C905 458 895 450 900 440 Z"/>
+      <rect x="923" y="400" width="3" height="35"/>
+      <path d="M1040 455 C1045 445 1060 445 1065 455 C1070 465 1065 477 1055 480 C1045 483 1035 475 1040 465 Z"/>
+      <rect x="1063" y="425" width="3" height="35"/>
+    </g>
+  </svg>
+
+  <!-- L5 Mist -->
+  <svg class="layer" id="lMistA" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <filter id="mistBlur"><feGaussianBlur stdDeviation="20"/></filter>
+    </defs>
+    <g filter="url(#mistBlur)">
+      <ellipse cx="420" cy="720" rx="650" ry="90" fill="#9eb2cc" opacity="0.09"/>
+      <ellipse cx="1500" cy="760" rx="620" ry="95" fill="#a8bcd4" opacity="0.08"/>
+      <ellipse cx="960" cy="640" rx="500" ry="60" fill="#b0c4da" opacity="0.06"/>
+    </g>
+  </svg>
+  <svg class="layer" id="lMistB" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <g filter="url(#mistBlur)">
+      <ellipse cx="260" cy="900" rx="700" ry="110" fill="#8ea4be" opacity="0.07"/>
+      <ellipse cx="1500" cy="930" rx="700" ry="120" fill="#9eb2cc" opacity="0.07"/>
+    </g>
+  </svg>
+
+  <!-- L6 Foreground ground -->
+  <svg class="layer" id="lFg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="fgG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0b1018"/>
+        <stop offset="100%" stop-color="#020406"/>
+      </linearGradient>
+    </defs>
+    <path d="M0 1080 L0 900 C200 885 400 905 640 885 C860 868 1080 895 1300 878 C1520 862 1720 888 1920 875 L1920 1080 Z" fill="url(#fgG)"/>
+    <g fill="#05080c">
+      <path d="M-10 1080 C20 990 50 950 40 880 C65 955 90 990 120 1080 Z"/>
+      <path d="M1800 1080 C1830 995 1860 950 1850 880 C1875 960 1905 995 1940 1080 Z"/>
+    </g>
+  </svg>
+
+  <!-- L7 Dust motes -->
+  <svg class="layer" id="lMotes" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <g id="motes" fill="#c8d8ee">
+      <circle cx="480" cy="560" r="2" opacity="0.16"/><circle cx="700" cy="640" r="1.5" opacity="0.12"/>
+      <circle cx="960" cy="520" r="2.2" opacity="0.14"/><circle cx="1200" cy="600" r="1.6" opacity="0.13"/>
+      <circle cx="1400" cy="540" r="1.8" opacity="0.12"/><circle cx="860" cy="700" r="1.4" opacity="0.1"/>
+      <circle cx="1100" cy="720" r="1.7" opacity="0.1"/><circle cx="600" cy="760" r="1.3" opacity="0.09"/>
+    </g>
+  </svg>
+
+  <div class="vignette"></div>
+  <div class="grain" id="grain"></div>
+  <div class="title-wrap" id="titleWrap">
+    <div class="eyebrow">Acto II</div>
+    <div class="title">El Silbido</div>
+    <div class="rule"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const DURATION = 16;
+  window.DURATION = DURATION;
+  window.__SCENE_DURATION__ = DURATION;
+
+  const lSky = document.getElementById('lSky');
+  const lFar = document.getElementById('lFar');
+  const lRoad = document.getElementById('lRoad');
+  const lPalms = document.getElementById('lPalms');
+  const lWhistle = document.getElementById('lWhistle');
+  const lMistA = document.getElementById('lMistA');
+  const lMistB = document.getElementById('lMistB');
+  const lFg = document.getElementById('lFg');
+  const lMotes = document.getElementById('lMotes');
+  const titleWrap = document.getElementById('titleWrap');
+  const grain = document.getElementById('grain');
+  const waveGroup = document.getElementById('waveGroup');
+  const noteHints = document.getElementById('noteHints');
+
+  const waves = [document.getElementById('w1'),document.getElementById('w2'),document.getElementById('w3'),document.getElementById('w4'),document.getElementById('w5')];
+
+  let currentT=0, playing=true, lastTs=null;
+  function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+  function lerp(a,b,t){return a+(b-a)*t;}
+  function smooth(t){return t*t*(3-2*t);}
+
+  function render(t){
+    currentT = clamp(t,0,DURATION);
+    const p = currentT / DURATION;
+
+    lSky.style.transform   = `translate3d(0, ${lerp(0,-5,p).toFixed(2)}px,0) scale(${lerp(1,1.02,p).toFixed(5)})`;
+    lFar.style.transform   = `translate3d(0, ${lerp(0,-3,p).toFixed(2)}px,0) scale(${lerp(1,1.03,p).toFixed(5)})`;
+    lRoad.style.transform  = `translate3d(0, ${lerp(0,6,p).toFixed(2)}px,0) scale(${lerp(1,1.06,p).toFixed(5)})`;
+    lPalms.style.transform = `translate3d(${lerp(0,-30,p).toFixed(2)}px, ${lerp(0,8,p).toFixed(2)}px,0) scale(${lerp(1,1.06,p).toFixed(5)})`;
+    lMistA.style.transform = `translate3d(${lerp(-40,50,p).toFixed(2)}px, ${lerp(0,-8,p).toFixed(2)}px,0) scale(1.04)`;
+    lMistB.style.transform = `translate3d(${lerp(50,-40,p).toFixed(2)}px, ${lerp(0,5,p).toFixed(2)}px,0) scale(1.05)`;
+    lFg.style.transform    = `translate3d(${lerp(0,-55,p).toFixed(2)}px, ${lerp(0,12,p).toFixed(2)}px,0) scale(${lerp(1,1.08,p).toFixed(5)})`;
+
+    // whistle ripples: expanding concentric waves, looping in time
+    // each wave cycles every 4s with offset
+    for(let i=0;i<waves.length;i++){
+      const cycle = 4.5;
+      const offset = i * 0.9;
+      const tt = ((currentT + offset) % cycle) / cycle; // 0..1
+      const rx = lerp(30, 520, tt);
+      const ry = lerp(10, 120, tt);
+      const alpha = (1 - tt) * 0.38 * (p > 0.05 ? 1 : p/0.05);
+      waves[i].setAttribute('rx', rx.toFixed(1));
+      waves[i].setAttribute('ry', ry.toFixed(1));
+      waves[i].setAttribute('opacity', alpha.toFixed(3));
+    }
+    // subtle drift of wave origin (eerie "close/far" feel)
+    const wx = Math.sin(currentT*0.18)*30;
+    const wy = Math.sin(currentT*0.12)*10;
+    waveGroup.setAttribute('transform', `translate(${(960+wx).toFixed(1)},${(470+wy).toFixed(1)})`);
+
+    // note hints fade in/out
+    const noteAlpha = smooth(clamp((p-0.15)/0.1,0,1)) * (1 - smooth(clamp((p-0.75)/0.2,0,1))) * (0.18 + Math.sin(currentT*0.8)*0.06);
+    noteHints.setAttribute('opacity', clamp(noteAlpha,0,0.3).toFixed(3));
+    noteHints.setAttribute('transform', `translate(${Math.sin(currentT*0.3)*15}, ${lerp(0,-20,p)})`);
+
+    // motes
+    const mx = Math.sin(currentT*0.2)*12;
+    const my = lerp(15,-25,p);
+    lMotes.style.transform = `translate3d(${mx.toFixed(2)}px, ${my.toFixed(2)}px,0)`;
+    lMotes.style.opacity = (0.7 + Math.sin(currentT*0.5)*0.12).toFixed(3);
+
+    // title
+    let tAlpha = 0;
+    if(p < 0.12) tAlpha = smooth(p/0.12);
+    else if(p < 0.78) tAlpha = 1;
+    else tAlpha = 1 - smooth((p-0.78)/0.22);
+    const tY = lerp(18,0,smooth(clamp(p/0.18,0,1)));
+    titleWrap.style.opacity = tAlpha.toFixed(3);
+    titleWrap.style.transform = `translate3d(0, ${tY.toFixed(2)}px, 0)`;
+
+    grain.style.transform = `translate3d(${(Math.sin(currentT*1.2)*7).toFixed(1)}px, ${(Math.cos(currentT*0.85)*5).toFixed(1)}px, 0)`;
+  }
+
+  window.__hfSetTime = function(t){ playing=false; lastTs=null; render(Number(t)||0); };
+  window.hfSeek = window.__hfSetTime;
+  window.addEventListener('message',(e)=>{ const d=e.data||{}; if(d&&(d.type==='hf-seek'||d.type==='seek'||d.type==='setTime')){ playing=false; lastTs=null; render(Number(d.t??d.time??0)); } else if(typeof d==='number'){ playing=false; lastTs=null; render(d);} });
+
+  const params = new URLSearchParams(location.search);
+  if(params.has('t')){ playing=false; render(parseFloat(params.get('t'))||0); }
+  else { function loop(ts){ if(lastTs==null) lastTs=ts; const dt=(ts-lastTs)/1000; lastTs=ts; if(playing){ const nt=currentT+dt; if(nt>=DURATION){render(DURATION); playing=false;} else render(nt);} requestAnimationFrame(loop);} requestAnimationFrame(loop); }
+  render(0);
+})();
+</script>
+</body>
+</html>

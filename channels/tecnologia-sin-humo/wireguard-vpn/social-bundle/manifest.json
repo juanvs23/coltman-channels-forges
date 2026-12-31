@@ -1,0 +1,95 @@
+{
+  "channel": "tecnologia-sin-humo",
+  "episode": "wireguard-vpn",
+  "long_url": "https://youtu.be/CQgigpOeAUc",
+  "uses_ai": true,
+  "shorts": [
+    {
+      "index": 1,
+      "source_file": "shorts/s1/wireguard-s1-que-es-delivery.mp4",
+      "h264_file": "s1-wireguard-s1-que-es-h264.mp4",
+      "duration_s": 85.97,
+      "source_codec": "hevc",
+      "platforms": {
+        "facebook_reels": {
+          "caption": "WireGuard no es magia: es un túnel dentro del kernel\n\nMenos de 4,000 líneas dentro del kernel de Linux 5.6: qué es WireGuard de verdad y qué no hace (no te vuelve invisible como Tor).\nVideo completo en Tecnologia Sin Humo (link en el primer comentario). (Contenido asistido por IA.)\n\n#WireGuard #VPN #Linux #TecnologiaSinHumo",
+          "first_comment": "Video completo: https://youtu.be/CQgigpOeAUc",
+          "is_ai_generated": true
+        },
+        "instagram_reels": {
+          "caption": "WireGuard no es magia: es un túnel dentro del kernel\n\nMenos de 4,000 líneas dentro del kernel de Linux 5.6: qué es WireGuard de verdad y qué no hace (no te vuelve invisible como Tor).\nVideo completo en el link del perfil (Tecnologia Sin Humo). (Contenido asistido por IA.)\n\n#WireGuard #VPN #Linux #TecnologiaSinHumo",
+          "is_ai_generated": true
+        },
+        "tiktok": {
+          "title": "WireGuard no es magia: es un túnel dentro del kernel — Video completo en YouTube: Tecnologia Sin Humo. (Contenido asistido por IA.) #WireGuard #VPN #Linux #TecnologiaSinHumo #shorts",
+          "is_aigc": true
+        },
+        "threads": {
+          "text": "WireGuard no es magia: es un túnel dentro del kernel. Menos de 4,000 líneas dentro del kernel de Linux 5.6: qué es WireGuard de verdad y qué no hace (no te vuelve invisible como Tor). (Completo en YouTube: Tecnologia Sin Humo) (Contenido asistido por IA.)"
+        },
+        "x": {
+          "post_text": "WireGuard no es magia: es un túnel dentro del kernel\n\nMenos de 4,000 líneas dentro del kernel de Linux 5.6: qué es WireGuard de verdad y qué no hace (no te vuelve invisible como Tor). (Contenido asistido por IA.)",
+          "reply_text": "Video completo en Tecnologia Sin Humo: https://youtu.be/CQgigpOeAUc"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "source_file": "shorts/s2/wireguard-s2-como-funciona-delivery.mp4",
+      "h264_file": "s2-wireguard-s2-como-funciona-h264.mp4",
+      "duration_s": 87.33,
+      "source_codec": "hevc",
+      "platforms": {
+        "facebook_reels": {
+          "caption": "WireGuard por dentro: UDP, criptografía fija y silencio\n\nPor qué WireGuard responde en silencio ante escaneos, usa UDP con criptografía fija moderna y protege contra DoS sin complicarte.\nVideo completo en Tecnologia Sin Humo (link en el primer comentario). (Contenido asistido por IA.)\n\n#WireGuard #redes #ciberseguridad #TecnologiaSinHumo",
+          "first_comment": "Video completo: https://youtu.be/CQgigpOeAUc",
+          "is_ai_generated": true
+        },
+        "instagram_reels": {
+          "caption": "WireGuard por dentro: UDP, criptografía fija y silencio\n\nPor qué WireGuard responde en silencio ante escaneos, usa UDP con criptografía fija moderna y protege contra DoS sin complicarte.\nVideo completo en el link del perfil (Tecnologia Sin Humo). (Contenido asistido por IA.)\n\n#WireGuard #redes #ciberseguridad #TecnologiaSinHumo",
+          "is_ai_generated": true
+        },
+        "tiktok": {
+          "title": "WireGuard por dentro: UDP, criptografía fija y silencio — Video completo en YouTube: Tecnologia Sin Humo. (Contenido asistido por IA.) #WireGuard #redes #ciberseguridad #TecnologiaSinHumo #shorts",
+          "is_aigc": true
+        },
+        "threads": {
+          "text": "WireGuard por dentro: UDP, criptografía fija y silencio. Por qué WireGuard responde en silencio ante escaneos, usa UDP con criptografía fija moderna y protege contra DoS sin complicarte. (Completo en YouTube: Tecnologia Sin Humo) (Contenido asistido por IA.)"
+        },
+        "x": {
+          "post_text": "WireGuard por dentro: UDP, criptografía fija y silencio\n\nPor qué WireGuard responde en silencio ante escaneos, usa UDP con criptografía fija moderna y protege contra DoS sin complicarte. (Contenido asistido por IA.)",
+          "reply_text": "Video completo en Tecnologia Sin Humo: https://youtu.be/CQgigpOeAUc"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "source_file": "shorts/s3/wireguard-s3-costo-y-uso-delivery.mp4",
+      "h264_file": "s3-wireguard-s3-costo-y-uso-h264.mp4",
+      "duration_s": 87.9,
+      "source_codec": "hevc",
+      "platforms": {
+        "facebook_reels": {
+          "caption": "¿Cuánto cuesta WireGuard? $0 de licencia, pero sí el extremo\n\nWireGuard es software libre ($0), pero necesitas un extremo: comparativa real entre VPS propio, Mullvad y casa con CGNAT.\nVideo completo en Tecnologia Sin Humo (link en el primer comentario). (Contenido asistido por IA.)\n\n#WireGuard #VPS #selfhosted #TecnologiaSinHumo",
+          "first_comment": "Video completo: https://youtu.be/CQgigpOeAUc",
+          "is_ai_generated": true
+        },
+        "instagram_reels": {
+          "caption": "¿Cuánto cuesta WireGuard? $0 de licencia, pero sí el extremo\n\nWireGuard es software libre ($0), pero necesitas un extremo: comparativa real entre VPS propio, Mullvad y casa con CGNAT.\nVideo completo en el link del perfil (Tecnologia Sin Humo). (Contenido asistido por IA.)\n\n#WireGuard #VPS #selfhosted #TecnologiaSinHumo",
+          "is_ai_generated": true
+        },
+        "tiktok": {
+          "title": "¿Cuánto cuesta WireGuard? $0 de licencia, pero sí el extremo — Video completo en YouTube: Tecnologia Sin Humo. (Contenido asistido por IA.) #WireGuard #VPS #selfhosted #TecnologiaSinHumo #shorts",
+          "is_aigc": true
+        },
+        "threads": {
+          "text": "¿Cuánto cuesta WireGuard? $0 de licencia, pero sí el extremo. WireGuard es software libre ($0), pero necesitas un extremo: comparativa real entre VPS propio, Mullvad y casa con CGNAT. (Completo en YouTube: Tecnologia Sin Humo) (Contenido asistido por IA.)"
+        },
+        "x": {
+          "post_text": "¿Cuánto cuesta WireGuard? $0 de licencia, pero sí el extremo\n\nWireGuard es software libre ($0), pero necesitas un extremo: comparativa real entre VPS propio, Mullvad y casa con CGNAT. (Contenido asistido por IA.)",
+          "reply_text": "Video completo en Tecnologia Sin Humo: https://youtu.be/CQgigpOeAUc"
+        }
+      }
+    }
+  ]
+}

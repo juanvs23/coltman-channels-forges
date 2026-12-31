@@ -1,0 +1,436 @@
+/* ============================================================================
+ * en-contexto / components.css — Rounded-Corner Editorial News-Explainer Kit
+ * Every container, card, badge, and caption bar echoes the approved Model C logo.
+ * Deterministic CSS vars (--p-*) support HyperFrames hf-seek scrubbing.
+ * ============================================================================ */
+
+.ec-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: var(--ec-bg);
+  background-image:
+    linear-gradient(to right, var(--ec-bg-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--ec-bg-grid) 1px, transparent 1px);
+  background-size: 40px 40px;
+  color: var(--ec-ink);
+  font-family: var(--ec-font-body);
+  border-radius: var(--ec-radius-lg);
+  overflow: hidden;
+  container-type: inline-size;
+}
+
+.ec-stage.ec-short {
+  aspect-ratio: 9 / 16;
+  max-width: 360px;
+  background-size: 32px 32px;
+}
+
+/* ── Topbar (brand badge mirrors logo square + REC dot) ── */
+.ec-topbar {
+  position: absolute;
+  top: 4%;
+  left: 3.4%;
+  right: 3.4%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 5;
+}
+
+.ec-brand {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ec-ink);
+  color: #FFFFFF;
+  font-family: var(--ec-font-display);
+  font-weight: 900;
+  font-size: clamp(9px, 1.15cqi, 14px);
+  letter-spacing: 0.05em;
+  padding: 6px 12px 6px 8px;
+  border-radius: var(--ec-radius-sm);
+  box-shadow: var(--ec-shadow-blue);
+  text-transform: uppercase;
+}
+[data-mood="crisis"] .ec-brand {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--ec-crisis-ink);
+  box-shadow: none;
+}
+
+.ec-brand-mark {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.ec-rec-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--ec-red);
+  box-shadow: 0 0 0 2px var(--ec-bg);
+  position: absolute;
+  top: -4px;
+  right: -4px;
+}
+
+.ec-section-tag {
+  background: var(--ec-surface);
+  color: var(--ec-ink);
+  border: var(--ec-border);
+  border-radius: var(--ec-radius-sm);
+  box-shadow: var(--ec-shadow-sm);
+  padding: 5px 11px;
+  font-family: var(--ec-font-mono);
+  font-weight: 800;
+  font-size: clamp(8px, 0.96cqi, 12px);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ── Rounded Editorial Card (echoes logo dark square + offset blue/ink shadow) ── */
+.ec-card {
+  position: relative;
+  background: var(--ec-surface);
+  border: var(--ec-border);
+  border-radius: var(--ec-radius-lg);
+  box-shadow: var(--ec-shadow-blue);
+  padding: 4.5%;
+}
+.ec-card.ink-shadow { box-shadow: var(--ec-shadow-ink); }
+.ec-card.sm {
+  border-radius: var(--ec-radius-md);
+  box-shadow: var(--ec-shadow-sm);
+  padding: 6%;
+}
+
+/* Corner REC accent for primary news cards (mirrors logo top-right red dot) */
+.ec-card.has-rec::after {
+  content: "";
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--ec-red);
+  border: 2.5px solid var(--ec-bg);
+}
+
+/* ── News Anchor Clipping + Multi-line Highlighter Sweep ── */
+.ec-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--ec-font-mono);
+  font-weight: 800;
+  font-size: clamp(8px, 1.05cqi, 12px);
+  color: var(--ec-red);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.ec-kicker::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  background: var(--ec-red);
+}
+
+.ec-headline {
+  font-family: var(--ec-font-display);
+  font-weight: 900;
+  font-size: clamp(14px, 2.5cqi, 28px);
+  line-height: 1.14;
+  letter-spacing: -0.025em;
+  color: var(--ec-ink);
+  margin: 10px 0 12px;
+}
+
+.ec-hl {
+  display: inline;
+  padding: 0 5px 1px;
+  color: var(--ec-yellow-ink);
+  background-image: linear-gradient(
+    to bottom,
+    transparent 10%,
+    var(--ec-yellow) 10%,
+    var(--ec-yellow) 93%,
+    transparent 93%
+  );
+  background-repeat: no-repeat;
+  background-size: calc(var(--p-hl, 1) * 100%) 100%;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  border-radius: var(--ec-radius-xs);
+}
+
+.ec-lead {
+  font-size: clamp(9px, 1.2cqi, 14px);
+  color: var(--ec-ink-soft);
+  line-height: 1.4;
+  border-top: 1.5px dashed rgba(20, 25, 31, 0.25);
+  padding-top: 10px;
+}
+[data-mood="crisis"] .ec-lead {
+  border-top-color: rgba(255, 255, 255, 0.14);
+}
+
+/* ── Source Locator Badge (mandatory current-affairs discipline) ── */
+.ec-source {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--ec-font-mono);
+  font-size: clamp(7.5px, 0.9cqi, 11px);
+  color: var(--ec-ink-soft);
+  margin-top: 10px;
+}
+.ec-source-pill {
+  background: var(--ec-blue);
+  color: #FFFFFF;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: var(--ec-radius-xs);
+  letter-spacing: 0.04em;
+}
+[data-mood="crisis"] .ec-source-pill {
+  background: #2C3642;
+  color: var(--ec-crisis-ink);
+}
+
+/* ── Impact Cards (A quién afecta y cómo) ── */
+.ec-impact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.ec-impact {
+  border: var(--ec-border);
+  border-radius: var(--ec-radius-md);
+  box-shadow: var(--ec-shadow-sm);
+  padding: 12px 14px;
+  background: var(--ec-surface);
+  transform: translateY(calc((1 - var(--p-card, 1)) * 10px));
+  opacity: calc(0.2 + var(--p-card, 1) * 0.8);
+}
+.ec-impact.win { background: var(--ec-green-bg); border-color: var(--ec-green); }
+.ec-impact.lose { background: var(--ec-red-bg); border-color: var(--ec-red); }
+.ec-impact.direct { background: var(--ec-blue-soft); border-color: var(--ec-blue); }
+[data-mood="crisis"] .ec-impact {
+  background: var(--ec-crisis-surface);
+  border-color: #384352;
+  box-shadow: none;
+}
+
+.ec-impact-kicker {
+  font-family: var(--ec-font-mono);
+  font-weight: 800;
+  font-size: clamp(7.5px, 0.95cqi, 11px);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.ec-impact.win .ec-impact-kicker { color: var(--ec-green); }
+.ec-impact.lose .ec-impact-kicker { color: var(--ec-red); }
+.ec-impact.direct .ec-impact-kicker { color: var(--ec-blue); }
+
+.ec-impact-title {
+  font-family: var(--ec-font-display);
+  font-weight: 900;
+  font-size: clamp(10px, 1.4cqi, 16px);
+  line-height: 1.2;
+  margin-top: 5px;
+}
+.ec-impact-note {
+  font-size: clamp(8px, 1cqi, 12px);
+  color: var(--ec-ink-soft);
+  margin-top: 4px;
+}
+
+/* ── Rounded Editorial Caption Bar ── */
+.ec-caption {
+  position: absolute;
+  bottom: 3.6%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ec-caption-bg);
+  color: var(--ec-caption-ink);
+  font-family: var(--ec-font-body);
+  font-weight: 700;
+  font-size: clamp(9px, 1.35cqi, 16px);
+  padding: 6px 16px;
+  border-radius: var(--ec-radius-sm);
+  border: 2px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+  white-space: nowrap;
+  z-index: 6;
+}
+.ec-caption .kw { color: var(--ec-yellow); }
+[data-mood="crisis"] .ec-caption .kw { color: var(--ec-crisis-ink); }
+
+/* ── SVG Kit Host Containers ── */
+.ec-viz {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.ec-viz svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ── Sarcasm / Punchline Sticky Note (auto-hidden in crisis mood) ── */
+.ec-aside {
+  background: var(--ec-yellow);
+  color: var(--ec-yellow-ink);
+  border: var(--ec-border);
+  border-radius: var(--ec-radius-md);
+  box-shadow: var(--ec-shadow-sm);
+  padding: 8px 12px;
+  font-family: var(--ec-font-mono);
+  font-weight: 800;
+  font-size: clamp(8px, 1.05cqi, 12px);
+  display: inline-block;
+}
+[data-mood="crisis"] .ec-aside {
+  display: none;
+}
+
+/* ── 9:16 Short Safe-Zone Overlay Guide (only in preview mode) ── */
+.ec-short-content {
+  position: absolute;
+  inset: 11% 6% 18% 6%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+.ec-safe-outline {
+  position: absolute;
+  inset: 9% 5% 17% 5%;
+  border: 1.5px dashed rgba(214, 59, 47, 0.55);
+  border-radius: var(--ec-radius-md);
+  pointer-events: none;
+}
+
+/* ── Third-Party Clip/Photo/Audio Courtesy Badge (e.g. "Cortesía: CNN · 23 dic 2026") ── */
+.ec-credit-tag {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(20, 25, 31, 0.88);
+  color: #FFFFFF;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--ec-radius-xs);
+  padding: 4px 10px;
+  font-family: var(--ec-font-mono);
+  font-weight: 700;
+  font-size: clamp(8px, 0.9cqi, 12px);
+  letter-spacing: 0.03em;
+  z-index: 8;
+}
+.ec-credit-tag::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ec-yellow);
+  flex-shrink: 0;
+}
+
+/* ── Polaroid Editorial Photo Card (pinned on drafting-grid board) ── */
+.ec-polaroid {
+  position: relative;
+  background: #FFFFFF;
+  color: #14191F;
+  border: 3.5px solid #14191F;
+  border-radius: 14px;
+  padding: 12px 12px 14px 12px;
+  box-shadow: 0 12px 26px rgba(20, 25, 31, 0.22), 6px 6px 0 rgba(30, 91, 132, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+[data-mood="crisis"] .ec-polaroid {
+  background: #F1F2F4;
+  border-color: #2C3540;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+}
+.ec-polaroid-pin {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--ec-red);
+  border: 3px solid #14191F;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+  z-index: 4;
+}
+.ec-polaroid-pin.blue { background: var(--ec-blue); }
+.ec-polaroid-pin.yellow { background: var(--ec-yellow); }
+.ec-polaroid-frame {
+  position: relative;
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid rgba(20, 25, 31, 0.14);
+  background: #E4E7EC;
+}
+.ec-polaroid-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+.ec-polaroid-chin {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2px;
+  padding: 2px 4px 0;
+}
+.ec-polaroid-title {
+  font-family: var(--ec-font-mono);
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  color: #14191F;
+  text-transform: uppercase;
+}
+.ec-polaroid-sub {
+  font-family: var(--ec-font-body);
+  font-weight: 600;
+  font-size: 13px;
+  color: #4A5563;
+}
+.ec-board {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.ec-board-strings {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}

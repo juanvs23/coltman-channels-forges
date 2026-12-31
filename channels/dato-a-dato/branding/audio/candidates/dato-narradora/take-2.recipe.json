@@ -1,0 +1,7 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "instruct": "Mujer de 31 años, divulgadora científica cercana e inteligente, voz femenina clara, cálida y ágil, timbre limpio y ameno, tono curioso y respetuoso, nunca estridente ni infantil, dicción precisa, español neutro latinoamericano.",
+  "preview_text": "Cuando una idea se repite mil veces, parece sentido común. Pero la ciencia no funciona por mayoría de votos: funciona midiendo, comparando escalas y buscando qué pasa de verdad cuando ponemos el mito a prueba. Y lo mejor es que casi siempre la respuesta real es más interesante que el rumor.",
+  "language": "Spanish",
+  "seed": null
+}

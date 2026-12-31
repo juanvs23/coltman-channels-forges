@@ -1,0 +1,140 @@
+{
+  "title": "short-1-triangulo-vida",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "dato-mito-v3",
+      "text": "Si tiembla fuerte, nunca te metas bajo una mesa. Acuéstate junto al sofá.",
+      "file": "line-0000.wav",
+      "duration_s": 5.611,
+      "pause_after_ms": 550,
+      "trimmed_ms": 693
+    },
+    {
+      "index": 1,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Ese consejo se llama triángulo de la vida, y suena lógico a primera vista.",
+      "file": "line-0001.wav",
+      "duration_s": 4.393,
+      "pause_after_ms": 550,
+      "trimmed_ms": 948
+    },
+    {
+      "index": 2,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Pero el Servicio Geológico de Estados Unidos, FEMA y la Cruz Roja lo descartan.",
+      "file": "line-0002.wav",
+      "duration_s": 6.58,
+      "pause_after_ms": 600,
+      "trimmed_ms": 804
+    },
+    {
+      "index": 3,
+      "voice": "dato-mito-v3",
+      "text": "¿Por qué? Si el techo cae plano, ¿no queda un hueco al costado del sofá?",
+      "file": "line-0003.wav",
+      "duration_s": 5.421,
+      "pause_after_ms": 600,
+      "trimmed_ms": 721
+    },
+    {
+      "index": 4,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "El problema es real: un sismo no deja caer el techo recto.",
+      "file": "line-0004.wav",
+      "duration_s": 6.449,
+      "pause_after_ms": 550,
+      "trimmed_ms": 133
+    },
+    {
+      "index": 5,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Las ondas S sacuden el suelo de costado con fuerza.",
+      "file": "line-0005.wav",
+      "duration_s": 3.933,
+      "pause_after_ms": 550,
+      "trimmed_ms": 1176
+    },
+    {
+      "index": 6,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Un sofá pesado se desliza, y puede aplastar a quien se acostó a su lado.",
+      "file": "line-0006.wav",
+      "duration_s": 4.42,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1280
+    },
+    {
+      "index": 7,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Además, cruzar la habitación te expone a vidrios, lámparas y estanterías.",
+      "file": "line-0007.wav",
+      "duration_s": 5.91,
+      "pause_after_ms": 550,
+      "trimmed_ms": 1195
+    },
+    {
+      "index": 8,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En edificios comerciales estudiados en Nueva Zelanda, sesenta y uno por ciento de lesiones vino de daño no estructural.",
+      "file": "line-0008.wav",
+      "duration_s": 6.657,
+      "pause_after_ms": 600,
+      "trimmed_ms": 808
+    },
+    {
+      "index": 9,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Cerca del noventa por ciento fueron leves, pero agacharte y cubrirte te protege primero de eso.",
+      "file": "line-0009.wav",
+      "duration_s": 5.6,
+      "pause_after_ms": 550,
+      "trimmed_ms": 1738
+    },
+    {
+      "index": 10,
+      "voice": "dato-mito-v3",
+      "text": "Claro, el supuesto hueco ni siquiera se queda quieto.",
+      "file": "line-0010.wav",
+      "duration_s": 4.345,
+      "pause_after_ms": 550,
+      "trimmed_ms": 926
+    },
+    {
+      "index": 11,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Ojo con este detalle: en casas de adobe sin refuerzo, el riesgo de colapso sí es mayor.",
+      "file": "line-0011.wav",
+      "duration_s": 5.853,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1612
+    },
+    {
+      "index": 12,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Aun así, correr afuera suele empeorar las lesiones por fachadas que caen.",
+      "file": "line-0012.wav",
+      "duration_s": 4.655,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1092
+    },
+    {
+      "index": 13,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Cuando empiece a temblar, quédate con tres pasos: agáchate, cúbrete y sujétate.",
+      "file": "line-0013.wav",
+      "duration_s": 5.598,
+      "pause_after_ms": 700,
+      "trimmed_ms": 33
+    },
+    {
+      "index": 14,
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Si quieres más mitos puestos a prueba con datos reales, entra al canal.",
+      "file": "line-0014.wav",
+      "duration_s": 4.34,
+      "pause_after_ms": 900,
+      "trimmed_ms": 1442
+    }
+  ]
+}

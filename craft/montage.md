@@ -23,6 +23,7 @@ The law plus the checker is stronger than an agent that promises to comply.
 | M6 | The cut lands on a settled frame: a still fades out 0,25 s before its end, and the next is already up. | A crossfade on an overlapping frame is the only soft cut; anything else is a gap of black. | the transition check |
 | M7 | Nothing moves that is not a function of timeline time. | A clock, a random or a fetch makes the render non-reproducible. | the determinism rule |
 | M8 | The film is not silent. | The bed is what carries a mute-first viewer. | `film_silent` |
+| M9 | Execute state transitions on the persistent visual world (`image.visual_model`); never reset to a keyword-matched fallback template across consecutive beats. | Disconnected slides and repeated fallback cards break spatial memory. | visual QA / storyboard review |
 
 ## The measurement
 

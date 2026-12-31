@@ -1,0 +1,26 @@
+{
+  "agent": "verifier",
+  "stage": "verify",
+  "episode": "tecnologia-sin-humo/wireguard-vpn",
+  "verified_at": "2026-12-27",
+  "status": "passed_with_explicit_gaps",
+  "verified_claims": [
+    {"id": "C1.1", "source": "S1", "url": "https://www.wireguard.com/", "status": "verified"},
+    {"id": "C1.2", "source": "S6", "url": "https://kernelnewbies.org/Linux_5.6", "status": "verified", "note": "Linux 5.6 released 2020-03-29"},
+    {"id": "C1.3", "source": "S5", "url": "https://www.wireguard.com/papers/wireguard.pdf", "status": "verified", "note": "< 4,000 LOC excl. crypto primitives (NDSS 2017)"},
+    {"id": "C1.4", "source": "S1", "url": "https://www.wireguard.com/", "status": "verified", "note": "Kernel GPLv2"},
+    {"id": "C2.1", "source": "S2", "url": "https://www.wireguard.com/protocol/", "status": "verified", "note": "Noise_IKpsk2_25519_ChaChaPoly_BLAKE2s, SipHash24, HKDF RFC5869"},
+    {"id": "C2.2", "source": "S2", "url": "https://www.wireguard.com/protocol/", "status": "verified", "note": "UDP, time-based handshake, silent by default"},
+    {"id": "C2.3", "source": "S1", "url": "https://www.wireguard.com/", "status": "verified", "note": "Cryptokey Routing Table"},
+    {"id": "C3.1", "source": "S8/S9", "url": "https://www.hetzner.com/cloud", "status": "verified", "note": "Hetzner €5.49-5.99/mo excl. VAT; DigitalOcean $4-12/mo (2026-12-27)"},
+    {"id": "C3.2", "source": "S10", "url": "https://mullvad.net/en/pricing", "status": "verified", "note": "Mullvad €5/mo flat (2026-12-27)"},
+    {"id": "C4.1", "source": "S3/S7", "url": "https://www.wireguard.com/quickstart/", "status": "verified", "note": "wg genkey | tee privatekey | wg pubkey > publickey; wg-quick(8)"}
+  ],
+  "fixes": [],
+  "gaps": [
+    "Exact wireguard-tools release number omitted from script (not fixed in snapshot)",
+    "Exact Raspberry Pi retail price omitted from script (varies by store/model)",
+    "Third-party wg-easy version omitted from script (only noted as optional UI)"
+  ],
+  "research_requests": []
+}

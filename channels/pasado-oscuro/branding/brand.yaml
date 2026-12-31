@@ -1,0 +1,141 @@
+# Branding — Pasado Oscuro
+# Fuente de verdad para la identidad visual del canal (marquesinas/overlays/thumbnails).
+# Dirección «crónica de expediente» (v3, 2026-12-24): el canal no es un HUD sobre
+# la imagen; es una crónica impresa que se hojea sobre la escena. Páginas,
+# recortes pegados con cinta, fichas rayadas con clip y sellos de tinta — nunca
+# el panel negro translúcido con borde oro de Desde el Inmaterium. La luz del
+# bloque elige el papel y el acento: papel cálido + ember = leyenda/pasado;
+# papel de archivo frío + slate = registro/presente. Sin logos de terceros;
+# assets propios en branding/logos/ y fuentes en branding/fonts/.
+#
+# Fuentes (vendoreadas en branding/fonts/):
+#   Cormorant Garamond — SIL Open Font License 1.1 (fonts/OFL-cormorantgaramond.txt)
+#   Special Elite — Apache License 2.0 (fonts/LICENSE-specialelite.txt)
+
+channel: pasado-oscuro
+version: 3
+
+# La identidad es el FORMATO, no la época: una historia por capítulo, siempre
+# prólogo (leyenda + lo que se sabe) -> tres actos (resolver el mito) -> epílogo
+# (consecuencias). Las dos luces del arte cargan el arco: ember/paper cálido =
+# leyenda (lo que se contó); slate/paper frío = registro (lo que se investiga y
+# puede saberse).
+
+palette:
+  # Papel cálido — luz leyenda (medido en el arte del canal / overlays).
+  paper: "#F0E6D2"          # superficie de páginas y recortes (leyenda)
+  paper_shade: "#DED0B3"    # pliegue, borde rasgado, sombra de papel
+  # Papel de archivo — luz registro (frío, derivado de slate/bone).
+  paper_cool: "#E2E5DF"     # superficie de páginas y fichas (registro)
+  paper_cool_shade: "#CAD2CF"  # pliegue / borde / sombra de archivo
+  # Tinta — sepia oscuro para texto, bordes e impresión.
+  ink: "#14110C"            # tinta principal
+  ink_soft: "#4A3D2F"       # tinta secundaria (notas, epígrafes)
+  # Dos luces — acento estructural (uno solo por pieza).
+  ember: "#B87843"          # luz cálida: reglas, sellos, impresión (leyenda)
+  ember_ink: "#8E5226"      # texto cálido sobre papel (contraste AA)
+  amber: "#E8CB88"          # luz cálida de apoyo (medido en avatar)
+  slate: "#45646D"          # luz fría: texto y acento de registro
+  night: "#142F41"          # azul profundo (noche/registro)
+  # Marca — solo sellos de veredicto (SIN RESOLVER / ABIERTO).
+  blood: "#7A332C"
+  # Física del papel.
+  tape: "#D9C69A"           # cinta adhesiva translúcida
+  void: "#0B0A09"           # scrim de escena (no es superficie de panel)
+
+typography:
+  title: "Cormorant Garamond"   # títulos, epígrafes, cifras (serif editorial; 500–700 + italic)
+  label: "Special Elite"        # rótulos, folios, fechas (máquina de escribir)
+  body: "Arial"                 # captions de respaldo/UI legible
+  numeral: "Cormorant Garamond" # cifras / valores
+  display: "\"Arial Black\", Impact, sans-serif"  # SOLO portada: caps pesadas blancas con contorno negro
+  caption: "Cormorant Garamond" # subtítulos sobre escena: serif 600, paper, sombra negra fuerte
+  fonts_dir: fonts/             # woff2 locales (Cormorant Garamond OFL 1.1 · Special Elite Apache 2.0)
+
+marquesinas:
+  style: cronica-expediente
+  rules_ref: docs/marquesinas.md
+  system:
+    metaphor: "crónica impresa / expediente de archivo: páginas, recortes, fichas y sellos; nunca un HUD"
+    surfaces:
+      leyenda: "paper (#F0E6D2) + ember (#B87843) / ember_ink (#8E5226)"
+      registro: "paper_cool (#E2E5DF) + slate (#45646D)"
+    rule: "un solo acento por pieza (ember o slate); blood solo en sellos de veredicto"
+    print: "borde tinta 1–2px, grano de papel, sombra de objeto (drop-shadow offset dura)"
+    grain: "feTurbulence SVG @ ~0.16 multiply"
+    motion:
+      portadilla: "entra como página que se gira/desliza (240–320ms) y se retira (≥200ms); sin rebote"
+      recorte: "se pega y asienta con leve rotación; estático en pantalla"
+      sello: "cae rápido (escala 1.15→1, 120ms, ease-in)"
+      note: "animar hijos, nunca el .clip (docs/marquesinas.md)"
+  safe_area:
+    action_safe_pct: 90
+    title_safe_pct: 80
+  chapter_card:
+    name: portadilla
+    note: "página completa que cubre la escena (inset ~3–4%), rotada -0.7°, bordes rasgados, grano"
+    stock: "paper (leyenda) | paper_cool (registro)"
+    running_header: "Special Elite uppercase, ink_soft, regla inferior 1px ink"
+    stamp_top_right: "rectangular de tinta, acento de la luz, rotate 4°, multiply"
+    eyebrow: "Special Elite uppercase, acento"
+    title: "Cormorant Garamond 600, uppercase, ink, tracking .035em"
+    ornament: "regla ink + rombo acento + regla acento"
+    epigraph: "Cormorant Garamond italic 500, ink_soft"
+    roman_watermark: "numeral romano gigante, ink @ 0.075"
+    folio: "— NN —, Special Elite, ink_soft"
+    use: "1 por acto (5 base + apertura opcional); 2–4 s"
+  lower_third:
+    name: recorte pegado
+    note: "recorte rasgado con cinta adhesiva y leve rotación (-1.2°); nunca banda rectangular con borde lateral"
+    stock: "paper + ember_ink (leyenda) | paper_cool + slate (registro)"
+    emblem: "impresión recortada pegada como foto (papel 5px, borde ink, rotate +3.6°), solapada al borde izquierdo"
+    tape: "2 tiras translúcidas (tape) con extremos irregulares, multiply"
+    label: "Special Elite uppercase, acento: § bloque · lugar · año"
+    text_primary: "Cormorant Garamond 600, ink"
+    text_secondary: "Cormorant Garamond italic 500, ink_soft"
+    postmark: "sello oval de tinta con el año, rotate -7°, multiply"
+    emblem_by_narration: true
+  data_card:
+    name: ficha de evidencia
+    note: "ficha rayada de archivo (líneas ink @ .16), margen rojo, clip metálico; rotada +1.4°"
+    stock: "paper_cool + slate (registro) | paper + ember_ink (leyenda)"
+    label: "Special Elite uppercase, ink_soft"
+    value: "Cormorant Garamond 700, ink, cifra estampada"
+    note: "Cormorant Garamond italic 500, ink_soft"
+    verdict_stamp: "rectangular blood, rotate -3.5°, multiply (SIN RESOLVER / ABIERTO)"
+    use: "solo cuando la cifra es el punto; 2–5 s"
+  stamp:
+    note: "sellos de tinta con multiply; rectangulares (rótulo/veredicto) y oval (fecha/postmark)"
+    ring: "1.5–2px acento (o blood en veredicto), doble filete interior"
+    text: "Special Elite uppercase"
+  cta:
+    name: marcapáginas
+    note: "ficha recortada con cinta y cinta-marcador (ribbon) del acento; emblema como sello/foto"
+    stock: "paper_cool + slate | paper + ember"
+    label: "Special Elite uppercase, acento"
+    line: "Cormorant Garamond 600, ink"
+    sub: "Special Elite, ink_soft"
+    use: "short CTA al final del safe area; nunca en los primeros 15 s"
+  ticker:
+    name: teletipo
+    note: "EXCEPCIONAL (docs/marquesinas.md lo marca no-usar por defecto): tira rasgada inferior, texto Special Elite, separadores acento"
+    stock: "paper_cool"
+    text: ink
+  caption:
+    family: "Cormorant Garamond 600"
+    color: "#F6EDDA"
+    shadow: "negra fuerte (2 capas: offset corto + halo)"
+    fallback: "Arial 700 si el rendimiento o legibilidad en móvil lo exige"
+    note: "subtítulos palabra a palabra (sistema SRT aparte; no es marquesina)"
+
+emblems:
+  # Impresiones de xilografía/tinta sobre papel, asignadas por tema del bloque,
+  # nunca por época. Uso: foto pegada con cinta (lower-third), viñeta en la
+  # portadilla o sello; siempre como impresión sobre papel, no como medallón.
+  default: logos/emblema-luz-papel-v1.jpg
+  leyenda: logos/emblema-leyenda-papel-v1.jpg
+  archivo: logos/emblema-archivo-papel-v1.jpg
+  crimen: logos/emblema-crimen-papel-v1.jpg
+  guerra: logos/emblema-guerra-papel-v1.jpg
+  # Referencias de base: branding/avatar-original.jpg (split cálido/frío) y
+  # branding/banner-original.jpg (arte actual del canal).

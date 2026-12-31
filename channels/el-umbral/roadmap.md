@@ -13,6 +13,7 @@ Fecha base: 2026-12-20.
   3. **Terror / Suspense:** relatos oscuros autoconclusivos con giro y eco.
 - **Voz (decisión operador, 2026-12-27):** basada en modificación/inspiración de la cadencia y timbre de `Nuestro Insólito Universo — Huevo y el equinoccio.wav` (filtrada con `voice-forge voice-screen`, `metal_db <= -14 dB`).
 - **Música:** variada según la ambientación de cada episodio/categoría (folclore nocturno oscuro, synth sci-fi atmosférico, terror/suspense contenido).
+- **Duración objetivo largo (decisión operador, 2026-12-27):** **`~36 min`** (`35–38 min`, promedio recortado de la competencia `36.8 min` excluyendo mínimo `14.8` y máximo `52.7`). Ningún episodio se rellena con paja: la duración se sostiene con investigación folclórica/histórica profunda, contexto real y escenas dramatizadas multi-voz.
 - **Estructura base principal:** 5 secciones = **prólogo + 3 capítulos + epílogo** (arco `prologue/act1/act2/act3/epilogue` ya definido en el perfil). Es la base, no una camisa de fuerza: se valida por régimen.
 
 ## Bases ya plantadas
@@ -40,6 +41,7 @@ Fecha base: 2026-12-20.
 3. **Estilo musical propio.** Hoy placeholder `epica-estridente` (proposed). Definir estilo "umbral/misterio" (instrumentación, BPM, curva de tensión, prohibidos) + muestra ACE y escucha del operador.
 4. **Estilo visual / identidad de imagen.** Confirmar `default_style` (hoy `dark-fantasy-animated`) y roster para antología (terror/sci-fi/mito) sin perder identidad única.
 5. **Convención de elenco multi-voz.** Definir cómo se declaran voces de personaje (cast por episodio vía `tools/guion.py --cast`), y si se crea repertorio fijo de voces base.
+   - **[PENDIENTE — Catálogo de voces por perfil, 2026-12-27]:** construir/madurar el sistema de catálogo de voces para elegir fácilmente entre **voces masculinas, femeninas y creación/diseño de voces infantiles** (filtradas con `voice-forge voice-screen` antes de audición). Hasta que exista, los episodios usan **narrador único (`guardian-del-umbral-v2`)** modulando emoción/ritmo por línea.
 6. **Plantilla de estructura (alinear).** `structure.template` = `narrative-history` (3 segmentos: prologue/timeline/resolution) pero el arco es de 5 actos; decidir si se crea template `narrative-anthology-5` o se mantiene la desalineación consciente (template grueso + arco fino).
 7. **Primer episodio de prueba.** Elegir premisa (terror / "qué pasaría si" / mito recontado), correr flujo completo con agentes actuales, evaluar: voz, guion, pacing, giro, retención.
 8. **Evaluación de agentes de escritura.** Si el guion no convence (tono, giro, voz del Guardián, ritmo), probar oficio alternativo/ajuste de brief; registrar criterio de aceptación.

@@ -1,0 +1,35 @@
+title: emo_test
+lines:
+- voice: res-f-joven-gruesa-152
+  text: "Piénsalo un segundo. Si empieza un sismo ahora mismo, ¿qué eliges tú? Opción A, bajo una mesa firme."
+  pause_after_ms: 400
+- voice: res-f-joven-gruesa-152
+  text: "Piénsalo un segundo. Si empieza un sismo ahora mismo, ¿qué eliges tú? Opción A, bajo una mesa firme."
+  emotion: {surprised: 1.0, intensity: 0.30}
+  pause_after_ms: 400
+- voice: res-f-joven-gruesa-152
+  text: "Piénsalo un segundo. Si empieza un sismo ahora mismo, ¿qué eliges tú? Opción A, bajo una mesa firme."
+  emotion: {surprised: 1.0, intensity: 0.50}
+  pause_after_ms: 400
+- voice: res-f-joven-gruesa-152
+  text: "La intuición abre buenas preguntas. Los datos y la física te dicen qué funciona."
+  pause_after_ms: 400
+- voice: res-f-joven-gruesa-152
+  text: "La intuición abre buenas preguntas. Los datos y la física te dicen qué funciona."
+  emotion: {happy: 1.0, intensity: 0.30}
+  pause_after_ms: 400
+- voice: res-f-joven-gruesa-152
+  text: "La intuición abre buenas preguntas. Los datos y la física te dicen qué funciona."
+  emotion: {happy: 1.0, intensity: 0.50}
+  pause_after_ms: 400
+- voice: res-m-protagonista-98
+  text: "Un momento. ¿Por qué tanta gente lo sigue compartiendo para salvar vidas?"
+  pause_after_ms: 400
+- voice: res-m-protagonista-98
+  text: "Un momento. ¿Por qué tanta gente lo sigue compartiendo para salvar vidas?"
+  emotion: {surprised: 1.0, intensity: 0.35}
+  pause_after_ms: 400
+- voice: res-m-protagonista-98
+  text: "Un momento. ¿Por qué tanta gente lo sigue compartiendo para salvar vidas?"
+  emotion: {surprised: 1.0, intensity: 0.55}
+  pause_after_ms: 400

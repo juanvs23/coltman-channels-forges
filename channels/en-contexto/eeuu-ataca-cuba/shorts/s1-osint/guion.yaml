@@ -1,0 +1,39 @@
+title: "Short 1 — ¿Por qué faltaban buques anfibios frente a Cuba? (OSINT)"
+channel: en-contexto
+episode: eeuu-ataca-cuba
+short_id: s1-osint
+target_duration_s: 86
+language: es
+lines:
+  - voice: en-contexto-narrador
+    text: "Antes de que cayeran las bombas en La Habana, el mar ya daba una pista clave: no era una invasión."
+    emotion: {surprised: 0.45}
+    pause_after_ms: 480
+  - voice: en-contexto-narrador
+    text: "Desde mediados de diciembre, analistas de fuentes abiertas vieron aviones cisterna KC-135 y KC-46 concentrándose en Florida, junto con avisos aéreos de operaciones especiales."
+    emotion: {calm: 0.32}
+    pause_after_ms: 480
+  - voice: en-contexto-narrador
+    text: "En el mar, el movimiento visible fue el buque base expedicionario USS Hershel Woody Williams frente a la costa norte de Cuba, cerca de Guantánamo."
+    emotion: {calm: 0.32}
+    pause_after_ms: 500
+  - voice: en-contexto-narrador
+    text: "Y ojo con este detalle geográfico: a apenas noventa millas de Florida, un portaaviones no hace falta porque los cazas operan desde tierra."
+    emotion: {surprised: 0.40}
+    pause_after_ms: 500
+  - voice: en-contexto-narrador
+    text: "Lo que SÍ delataba la escala real era lo que faltaba: cero buques anfibios de desembarco y cero concentración masiva de tropas."
+    emotion: {calm: 0.38}
+    pause_after_ms: 540
+  - voice: en-contexto-narrador
+    text: "Eso apunta al mínimo material militar para un golpe aéreo quirúrgico desde fuera del espacio aéreo cubano, no a una invasión."
+    emotion: {calm: 0.32}
+    pause_after_ms: 500
+  - voice: en-contexto-narrador
+    text: "Sin embargo, centros como Defense Priorities advierten que no hay prueba pública de una amenaza inminente."
+    emotion: {calm: 0.30}
+    pause_after_ms: 520
+  - voice: en-contexto-narrador
+    text: "Tienes el informe especial completo en el enlace de aquí abajo, en En Contexto."
+    emotion: {happy: 0.38}
+    pause_after_ms: 700

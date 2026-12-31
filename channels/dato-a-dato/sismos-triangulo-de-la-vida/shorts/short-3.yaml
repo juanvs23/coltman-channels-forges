@@ -1,0 +1,164 @@
+episode: short-3-marco-puerta
+title: ¿El marco de la puerta es el lugar más seguro?
+channel: dato-a-dato
+target_duration_s: 86
+destination: channel
+lines:
+- n: 1
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: Cuando tiembla, párate bajo el marco de la puerta. Siempre fue lo más fuerte.
+  pause_after_ms: 550
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  emotion_context: creencia escolar repetida con naturalidad
+- n: 2
+  scene: s1
+  voice: narration
+  text: A mucha gente le enseñaron esto de niño, y tiene una razón histórica.
+  pause_after_ms: 550
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  claims:
+  - c-mito-marco-puerta
+- n: 3
+  scene: s1
+  voice: narration
+  text: En casas antiguas de adobe o ladrillo sin refuerzo, el marco solía quedar
+    de pie.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  claims:
+  - c-mito-marco-puerta
+- n: 4
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: Entonces, ¿por qué ahora dicen que no sirve?
+  pause_after_ms: 600
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+  emotion_context: pregunta genuina del interlocutor
+- n: 5
+  scene: s1
+  voice: narration
+  text: Porque en edificios modernos de madera, acero u hormigón, el marco no es más
+    fuerte.
+  pause_after_ms: 550
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  claims:
+  - c-mito-marco-puerta
+- n: 6
+  scene: s1
+  voice: narration
+  text: Tiene la misma resistencia que el resto de la habitación.
+  pause_after_ms: 550
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  claims:
+  - c-mito-marco-puerta
+- n: 7
+  scene: s1
+  voice: narration
+  text: Además, no te protege de objetos que caen de costado durante la sacudida.
+  pause_after_ms: 550
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: riesgo de golpes laterales
+  claims:
+  - c-mito-marco-puerta
+- n: 8
+  scene: s1
+  voice: narration
+  text: Además, te deja frente a una puerta que golpea fuerte al batir.
+  pause_after_ms: 600
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  emotion_context: riesgo físico con puerta batiente
+  claims:
+  - c-mito-marco-puerta
+- n: 9
+  scene: s1
+  voice: narration
+  text: Por eso, el Servicio Geológico de Estados Unidos y Earthquake Country Alliance
+    lo desaconsejan.
+  pause_after_ms: 550
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  claims:
+  - c-mito-marco-puerta
+- n: 10
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: Vale, en una casa moderna queda claro. ¿Y si vivo en adobe?
+  pause_after_ms: 600
+  emotion:
+    emotion: surprised
+    intensity: 0.36
+  emotion_context: duda honesta sobre viviendas frágiles
+- n: 11
+  scene: s1
+  voice: narration
+  text: Allí el riesgo real es el colapso total, que exige refuerzo antes del sismo.
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.35
+  emotion_context: gravedad real en estructuras vulnerables
+  claims:
+  - c-matiz-adobe-mamposteria
+- n: 12
+  scene: s1
+  voice: narration
+  text: Cuando ya tiembla, ni el marco ni correr afuera te protegen mejor.
+  pause_after_ms: 550
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: guía sobria y realista
+  claims:
+  - c-matiz-adobe-mamposteria
+- n: 13
+  scene: s1
+  voice: narration
+  text: Si estás cerca de una mesa firme, ese escudo superior frena lo que cae dentro.
+  pause_after_ms: 550
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  claims:
+  - c-usgs-rechaza
+- n: 14
+  scene: s1
+  voice: narration
+  text: La opción más sólida sigue siendo agacharte, cubrirte bajo una mesa firme
+    y sujetarte.
+  pause_after_ms: 650
+  emotion:
+    emotion: happy
+    intensity: 0.42
+  emotion_context: cierre útil y claro
+  claims:
+  - c-usgs-rechaza
+- n: 15
+  scene: s1
+  voice: narration
+  text: Si te gustan los mitos desmontados con evidencia real, pásate por el canal.
+  pause_after_ms: 900
+  emotion:
+    emotion: happy
+    intensity: 0.45
+  emotion_context: invitación cálida al canal

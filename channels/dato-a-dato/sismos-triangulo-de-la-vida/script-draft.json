@@ -1,0 +1,445 @@
+{
+  "agent": "facts-dual-writer",
+  "stage": "write",
+  "language": "es",
+  "cast": {
+    "narration": "dato-narradora",
+    "counterpart": {
+      "speaker": "MITO",
+      "role": "myth"
+    }
+  },
+  "planning": {
+    "title": "¿Sirve el Triángulo de la Vida en un sismo? Lo que dicen los datos",
+    "estimated_duration": "pendiente de conteo real tras humanizer y segmentación",
+    "topic": "El mito del triángulo de la vida frente a la física sísmica y las guías oficiales",
+    "contrast_frame": "myth_vs_evidence",
+    "claims_each": [
+      {"claim": "c-origen-mito", "locator": "https://en.wikipedia.org/wiki/Triangle_of_Life"},
+      {"claim": "c-usgs-rechaza", "locator": "https://www.usgs.gov/faqs/what-is-the-triangle-life-and-it-legitimate"},
+      {"claim": "c-ondas-p-s", "locator": "https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning"},
+      {"claim": "c-alerta-segundos", "locator": "https://www.earthquakecountry.org/step5/"},
+      {"claim": "c-lesiones-no-estructurales", "locator": "MBIE New Zealand / NZSEE report (commercial buildings)"},
+      {"claim": "c-muertes-colapso", "locator": "https://pubs.usgs.gov/of/2008/1160/"},
+      {"claim": "c-mito-marco-puerta", "locator": "https://www.usgs.gov/faqs/what-should-i-do-during-earthquake"},
+      {"claim": "c-matiz-adobe-mamposteria", "locator": "https://www.earthquakecountry.org/step5/ + Wikipedia Triangle_of_Life"}
+    ],
+    "gaps": [
+      "No existe un ensayo controlado que mida exactamente cuántas lesiones provocó seguir el triángulo de la vida, por razones éticas.",
+      "Las cifras de 61 por ciento y 42 por ciento corresponden a edificios comerciales estudiados en Nueva Zelanda, no a un promedio global de viviendas.",
+      "Las reglas locales de evacuación cambian cuando una alerta temprana oficial da treinta a sesenta segundos o más antes del temblor.",
+      "No se menciona el terremoto de México de 1985 vinculado a Doug Copp por falta de fuente primaria verificada."
+    ],
+    "hooks": [
+      {
+        "id": "h1",
+        "role": "prologue",
+        "intensity": "high",
+        "scene": "s1",
+        "summary": "Si el techo cae, ¿acostarse junto al sofá te salva o te deja más expuesto que meterse bajo la mesa?"
+      },
+      {
+        "id": "h2",
+        "role": "turn",
+        "intensity": "medium",
+        "scene": "s4",
+        "summary": "¿Qué pasa con el marco de la puerta que tanta gente aprendió en la escuela?"
+      },
+      {
+        "id": "h3",
+        "role": "turn",
+        "intensity": "high",
+        "scene": "s6",
+        "summary": "En casas de adobe o ladrillo sin refuerzo, ¿cambia la respuesta?"
+      }
+    ],
+    "resolutions": [
+      {
+        "id": "r1",
+        "pays": "h1",
+        "intensity": "high",
+        "scene": "s5",
+        "summary": "La sacudida lateral mueve los muebles y vuelve impredecible cualquier hueco; por eso las agencias descartan el triángulo."
+      },
+      {
+        "id": "r2",
+        "pays": "h2",
+        "intensity": "medium",
+        "scene": "s6",
+        "summary": "En construcciones modernas el marco no es más fuerte y la puerta batiente golpea."
+      },
+      {
+        "id": "r3",
+        "pays": "h3",
+        "intensity": "high",
+        "scene": "s7",
+        "summary": "En adobe o mampostería sin refuerzo el peligro real es el colapso previo; correr empeora el riesgo y la verdadera solución es reforzar la vivienda antes."
+      }
+    ],
+    "peak": "r3"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "function": "hook",
+      "turns": [
+        {
+          "role": "dialogue",
+          "speaker": "MITO",
+          "text": "Si tiembla fuerte, nunca te metas bajo una mesa. Acuéstate al lado del sofá, porque ahí queda un hueco."
+        },
+        {
+          "role": "narration",
+          "text": "Esa frase dio la vuelta al mundo por correo y redes. Es el famoso triángulo de la vida."
+        },
+        {
+          "role": "narration",
+          "text": "Suena muy lógico a primera vista. Si el techo cae plano, una mesa podría aplastarse."
+        },
+        {
+          "role": "narration",
+          "text": "Sin embargo, el Servicio Geológico de Estados Unidos, FEMA y la Cruz Roja lo descartan por completo."
+        },
+        {
+          "role": "dialogue",
+          "speaker": "MITO",
+          "text": "Un momento. ¿Entonces por qué tanta gente lo sigue compartiendo como un consejo para salvar vidas?"
+        },
+        {
+          "role": "narration",
+          "text": "Piénsalo un segundo. Si empieza un sismo ahora mismo, ¿qué eliges tú? Opción A, bajo una mesa firme."
+        },
+        {
+          "role": "narration",
+          "text": "Opción B, en el suelo junto al sofá. Quédate con tu respuesta, porque vamos a probarlo paso a paso."
+        }
+      ],
+      "claims": ["c-origen-mito", "c-usgs-rechaza"],
+      "emotion": {"emotion": "calm", "intensity": 0.0},
+      "music": {"type": "bed", "mood": "curious"},
+      "visual": {"shot": "Split opening card: orange myth statement on left vs cyan question on right, DD logo flash 0.8s, interactive A/B pause"}
+    },
+    {
+      "id": "s2",
+      "function": "context",
+      "turns": [
+        {
+          "role": "narration",
+          "text": "Primero veamos de dónde salió la idea. La popularizó Doug Copp, de un equipo llamado American Rescue Team International."
+        },
+        {
+          "role": "narration",
+          "text": "Desde finales de los años noventa y principios de los dos mil, el mensaje circuló en cadenas de correo."
+        },
+        {
+          "role": "narration",
+          "text": "Su punto central era sencillo. Cuando un edificio sufre un colapso en torta, los techos caen sobre los muebles."
+        },
+        {
+          "role": "dialogue",
+          "speaker": "MITO",
+          "text": "Y justo al costado de un sofá o un archivador pesado, la losa formaría un triángulo vacío donde caber."
+        },
+        {
+          "role": "narration",
+          "text": "Exacto, esa es la intuición. El problema empieza cuando comparamos ese dibujo mental con lo que ocurre en un sismo real."
+        },
+        {
+          "role": "narration",
+          "text": "Para entenderlo bien, necesitamos seguir el orden físico del temblor. Primero llega la onda, después el movimiento."
+        }
+      ],
+      "claims": ["c-origen-mito"],
+      "emotion": {"emotion": "calm", "intensity": 0.0},
+      "music": {"type": "bed", "mood": "curious"},
+      "visual": {"shot": "SVG timeline: viral email chain late 90s/2000s -> official rejection -> social media; IBM Plex Mono labels"}
+    },
+    {
+      "id": "s3",
+      "function": "evidence",
+      "turns": [
+        {
+          "role": "narration",
+          "text": "Un terremoto no llega en un solo golpe. Libera dos familias principales de ondas sísmicas dentro de la corteza."
+        },
+        {
+          "role": "narration",
+          "text": "Las primeras son las ondas P, de compresión. Viajan rápido, entre cinco y ocho kilómetros por segundo."
+        },
+        {
+          "role": "narration",
+          "text": "Las ondas P se sienten primero, pero normalmente causan poco daño."
+        },
+        {
+          "role": "narration",
+          "text": "Detrás vienen las ondas S, de corte. Son más lentas, entre tres y cinco kilómetros por segundo."
+        },
+        {
+          "role": "narration",
+          "text": "Y esas ondas S son las que sacuden el suelo de lado a lado, causando casi todo el daño estructural."
+        },
+        {
+          "role": "dialogue",
+          "speaker": "MITO",
+          "text": "O sea que hay una pequeña ventana entre el primer aviso y la sacudida fuerte."
+        },
+        {
+          "role": "narration",
+          "text": "Así es. Sistemas de alerta temprana como ShakeAlert, en California, detectan la onda P en cuanto nace."
+        },
+        {
+          "role": "narration",
+          "text": "Luego envían una señal electrónica casi a la velocidad de la luz. Así ganan segundos, o decenas de segundos, de aviso."
+        },
+        {
+          "role": "narration",
+          "text": "Pero fíjate en algo importante. La recomendación oficial supone que ya empezó el temblor, cuando apenas puedes dar unos pasos."
+        }
+      ],
+      "claims": ["c-ondas-p-s", "c-alerta-segundos"],
+      "emotion": {"emotion": "calm", "intensity": 0.0},
+      "music": {"type": "bed", "mood": "curious"},
+      "visual": {"shot": "Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar"}
+    },
+    {
+      "id": "s4",
+      "function": "evidence",
+      "turns": [
+        {
+          "role": "narration",
+          "text": "Ahora viene el dato que cambia el mapa. ¿Qué es lo que más lastima y qué es lo que más mata?"
+        },
+        {
+          "role": "narration",
+          "text": "No son lo mismo. Separar esas dos cifras aclara por qué existe tanta confusión."
+        },
+        {
+          "role": "narration",
+          "text": "Un estudio en edificios comerciales de Nueva Zelanda, hecho por MBIE y la sociedad de ingeniería sísmica, midió las lesiones."
+        },
+        {
+          "role": "narration",
+          "text": "Allí, el sesenta y uno por ciento de las lesiones ligadas al edificio vino de daño no estructural."
+        },
+        {
+          "role": "narration",
+          "text": "Y el cuarenta y dos por ciento del total provino de objetos del interior, como muebles, lámparas y cosas sueltas."
+        },
+        {
+          "role": "narration",
+          "text": "Ojo con el alcance. Esa cifra mide edificios comerciales en Nueva Zelanda, no todas las casas del mundo."
+        },
+        {
+          "role": "narration",
+          "text": "Además, cerca del noventa por ciento de esas lesiones no estructurales fueron leves."
+        },
+        {
+          "role": "dialogue",
+          "speaker": "MITO",
+          "text": "Entonces, cuando la gente muere en un gran terremoto, ¿qué causa esa diferencia tan brutal?"
+        },
+        {
+          "role": "narration",
+          "text": "El colapso del edificio. Un informe del Servicio Geológico de Estados Unidos, citando a Coburn y Spence, lo deja claro."
+        },
+        {
+          "role": "narration",
+          "text": "A escala global, más del setenta y cinco por ciento de las muertes sísmicas ocurre por derrumbes de estructuras."
+        },
+        {
+          "role": "narration",
+          "text": "En terremotos con mucho adobe sin refuerzo, como Bam en Irán en dos mil tres, superó el noventa por ciento."
+        },
+        {
+          "role": "dialogue",
+          "speaker": "MITO",
+          "text": "Espera, si me meto bajo la mesa, ¿no me quedo justo en peligro si se cae todo? ¿Y el marco de la puerta?"
+        }
+      ],
+      "claims": ["c-lesiones-no-estructurales", "c-muertes-colapso"],
+      "emotion": {"emotion": "calm", "intensity": 0.0},
+      "music": {"type": "bed", "mood": "curious"},
+      "visual": {"shot": "SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)"}
+    },
+    {
+      "id": "s5",
+      "function": "turn",
+      "turns": [
+        {
+          "role": "narration",
+          "text": "Buena pregunta. Vamos primero con la mesa y el sofá en nuestro cuarto en corte."
+        },
+        {
+          "role": "narration",
+          "text": "El triángulo de la vida imagina un techo que cae recto hacia abajo, sin moverse de lado."
+        },
+        {
+          "role": "narration",
+          "text": "En un sismo real, el suelo se sacude en horizontal. La lámpara se balancea y los libros salen volando."
+        },
+        {
+          "role": "narration",
+          "text": "Y un mueble pesado, como ese sofá, también se desliza y puede aplastar justo a quien se acostó a su lado."
+        },
+        {
+          "role": "dialogue",
+          "speaker": "MITO",
+          "text": "Claro, entonces el supuesto hueco ni siquiera está quieto mientras tiembla."
+        },
+        {
+          "role": "narration",
+          "text": "Exacto. No puedes predecir qué lado de un mueble quedará libre ni si el techo caerá inclinado."
+        },
+        {
+          "role": "narration",
+          "text": "Además, cruzar la habitación buscando el sofá correcto te expone a vidrios, estanterías y caídas durante la sacudida."
+        },
+        {
+          "role": "narration",
+          "text": "Por eso el Servicio Geológico de Estados Unidos llama al triángulo de la vida una idea equivocada."
+        },
+        {
+          "role": "narration",
+          "text": "La prueba bajo la mesa resuelve nuestra primera pregunta. Agacharse y cubrirse te protege primero de lo que más golpea adentro."
+        }
+      ],
+      "claims": ["c-usgs-rechaza", "c-matiz-adobe-mamposteria"],
+      "emotion": {"emotion": "calm", "intensity": 0.0},
+      "music": {"type": "bed", "mood": "curious"},
+      "visual": {"shot": "Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp"}
+    },
+    {
+      "id": "s6",
+      "function": "evidence",
+      "turns": [
+        {
+          "role": "narration",
+          "text": "Ahora vamos con tu segunda duda, la clásica del colegio. ¿Sirve pararse bajo el marco de la puerta?"
+        },
+        {
+          "role": "dialogue",
+          "speaker": "MITO",
+          "text": "A muchos nos enseñaron eso. Hasta en fotos viejas se ven casas caídas con el puro marco de pie."
+        },
+        {
+          "role": "narration",
+          "text": "Y tiene un origen real. En casas antiguas de adobe o ladrillo sin refuerzo, el marco solía ser la única pieza firme."
+        },
+        {
+          "role": "narration",
+          "text": "Pero en construcciones modernas de madera, acero u hormigón armado, el marco no es más fuerte que el resto."
+        },
+        {
+          "role": "narration",
+          "text": "No frena objetos que caen de costado. Y encima te deja frente a una puerta que puede golpearte fuerte al batir."
+        },
+        {
+          "role": "narration",
+          "text": "Tanto el Servicio Geológico de Estados Unidos como Earthquake Country Alliance desaconsejan quedarse en el marco."
+        },
+        {
+          "role": "dialogue",
+          "speaker": "MITO",
+          "text": "Vale, en un edificio moderno queda claro. Pero ojo con esto. ¿Qué pasa si vivo en una casa de adobe o ladrillo sin refuerzo?"
+        }
+      ],
+      "claims": ["c-mito-marco-puerta", "c-matiz-adobe-mamposteria"],
+      "emotion": {"emotion": "calm", "intensity": 0.0},
+      "music": {"type": "bed", "mood": "curious"},
+      "visual": {"shot": "SVG architectural cross-section: modern reinforced frame doorway swinging vs solid desk cover, MITO DESMONTADO stamp"}
+    },
+    {
+      "id": "s7",
+      "function": "turn",
+      "turns": [
+        {
+          "role": "narration",
+          "text": "Allí está el detalle, y vale la pena decirlo sin rodeos."
+        },
+        {
+          "role": "narration",
+          "text": "En viviendas de adobe, piedra o mampostería sin refuerzo, el riesgo de derrumbe total sí es mucho más alto."
+        },
+        {
+          "role": "narration",
+          "text": "Aquí tampoco hay estudios con grupos de control que comparen ambos métodos en personas. Hacer ese experimento sería imposible por ética."
+        },
+        {
+          "role": "narration",
+          "text": "Un estudio rural en Irán, citado en la revisión sobre el tema, concluyó algo duro."
+        },
+        {
+          "role": "narration",
+          "text": "En casas de ladrillo de barro, ninguna de las dos posturas fue realmente útil para la mayoría de los habitantes."
+        },
+        {
+          "role": "dialogue",
+          "speaker": "MITO",
+          "text": "Entonces, si el muro es frágil, ¿de qué sirve agacharse y cubrirse?"
+        },
+        {
+          "role": "narration",
+          "text": "Aun en ese escenario, las agencias mantienen la misma guía cuando ya está temblando."
+        },
+        {
+          "role": "narration",
+          "text": "Correr hacia afuera durante el sismo suele causar más lesiones por tejas, ladrillos y fachadas que caen."
+        },
+        {
+          "role": "narration",
+          "text": "Y el hueco al lado de un mueble sigue siendo una apuesta ciega. Nadie puede calcularlo en medio del ruido."
+        },
+        {
+          "role": "narration",
+          "text": "La solución real para el adobe y la mampostería vieja no ocurre durante el temblor. Ocurre antes, reforzando la estructura."
+        }
+      ],
+      "claims": ["c-matiz-adobe-mamposteria", "c-muertes-colapso"],
+      "emotion": {"emotion": "calm", "intensity": 0.0},
+      "music": {"type": "bed", "mood": "calm"},
+      "visual": {"shot": "Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame"}
+    },
+    {
+      "id": "s8",
+      "function": "closure",
+      "turns": [
+        {
+          "role": "narration",
+          "text": "Resumiendo lo que sí resiste los datos. Cuando empieza a temblar, tres pasos simples salvan tiempo y reducen golpes."
+        },
+        {
+          "role": "narration",
+          "text": "Primero, agacharte para no perder el equilibrio. Segundo, cubrirte cabeza y cuello bajo una mesa firme o junto a un muro interior."
+        },
+        {
+          "role": "narration",
+          "text": "Tercero, sujetarte hasta que pare la sacudida. Si tienes una alerta temprana oficial con decenas de segundos, sigue tu plan local."
+        },
+        {
+          "role": "dialogue",
+          "speaker": "MITO",
+          "text": "Al final el mito sonaba ingenioso, pero no aguantó el movimiento real de la habitación."
+        },
+        {
+          "role": "narration",
+          "text": "Exacto. La intuición sirve para hacer buenas preguntas, pero los datos y la física deciden qué funciona."
+        },
+        {
+          "role": "narration",
+          "text": "¿A ti qué consejo te enseñaron de niño en tu ciudad para los sismos? Déjalo abajo en los comentarios."
+        }
+      ],
+      "claims": ["c-usgs-rechaza", "c-alerta-segundos"],
+      "emotion": {"emotion": "calm", "intensity": 0.0},
+      "music": {"type": "bed", "mood": "calm"},
+      "visual": {"shot": "Three sequential step cards (Agacharse, Cubrirse, Sujetarse) + green VERIFICADO stamp (#18A87A) + DD logo"}
+    }
+  ],
+  "gaps": [
+    "No existe ensayo controlado del triángulo de la vida en personas reales por imposibilidad ética.",
+    "61% y 42% son cifras de edificios comerciales en Nueva Zelanda (MBIE/NZSEE), no promedio global residencial.",
+    "Protocolo local de evacuación varía si hay alerta oficial con 30–60+ s antes de la sacudida.",
+    "URL directa de PDF MBIE/NZSEE pendiente de copia final antes de la descripción de YouTube."
+  ],
+  "measurements": []
+}

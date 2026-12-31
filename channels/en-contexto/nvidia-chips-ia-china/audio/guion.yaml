@@ -1,0 +1,428 @@
+title: nvidia-chips-ia-china
+lines:
+- voice: res-m-calida-125
+  text: Para burlar controles millonarios sobre chips de inteligencia artificial, alguien usó un secador de pelo.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.28
+  music:
+    type: neutral-bed
+    mood: electronica-downtempo
+- voice: res-m-calida-125
+  text: No es un chiste, está en documentos judiciales del Departamento de Justicia de Estados Unidos.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.26
+- voice: res-m-calida-125
+  text: Y el veintiuno de diciembre de dos mil veintiséis, el Congreso estadounidense respondió a lo grande.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Aprobó la ley de modernización de controles de exportación, con votación unánime en el Senado.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Y trescientos treinta y uno a cero en la Cámara de Representantes, algo rarísimo en Washington.
+  pause_after_ms: 580
+  emotion:
+    calm: 1.0
+    intensity: 0.28
+- voice: res-m-calida-125
+  text: 'Hoy ponemos esto en contexto: qué pasó, cómo funciona la nueva ley y a quién le afecta.'
+  pause_after_ms: 820
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: 'Primero lo que casi nunca cabe en el titular: por qué esta pelea explotó en diciembre.'
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: El tres de diciembre, el director ejecutivo de Nvidia, Jensen Huang, compareció ante el Senado.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: 'La pregunta de fondo era incómoda: cómo terminan en China chips avanzados que estaban restringidos.'
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Ahí entró un intermediario llamado Ting-Wei Sun, conocido como Willy Sun, que cooperó con fiscales.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Según los documentos judiciales, él y un socio calentaron etiquetas de número de serie con un secador.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.26
+- voice: res-m-calida-125
+  text: Las despegaron de servidores reales y las pegaron en cajas falsas llenas de equipo sin funcionar.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Todo eso para pasar la inspección de Comercio en almacenes en países terceros, como Tailandia.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Mientras tanto, los servidores verdaderos con chips de Nvidia seguían camino hacia compradores en China.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.36
+- voice: res-m-calida-125
+  text: Sun incluso usó alias y fingió representar al bufete de abogados de la propia empresa.
+  pause_after_ms: 560
+  emotion:
+    calm: 1.0
+    intensity: 0.26
+- voice: res-m-calida-125
+  text: Sí, alta tecnología de punta, asegurada con una visita teatral y aire caliente de baño.
+  pause_after_ms: 680
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: 'Y no era un solo almacén aislado: en Singapur también saltó el caso de Megaspeed.'
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: Megaspeed se volvió uno de los mayores compradores asiáticos de semiconductores estadounidenses de última generación.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Estados Unidos puso presión fuerte sobre Singapur por el posible desvío hacia territorio chino.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: El ministro del Interior singapurense, Shanmugam, salió en televisión a prometer investigaciones y leyes más duras.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Y las autoridades de ese país presentaron cargos penales contra Megaspeed por manejar fondos ilícitos.
+  pause_after_ms: 560
+  emotion:
+    calm: 1.0
+    intensity: 0.36
+- voice: res-m-calida-125
+  text: 'Quédate con esto, porque ahora viene lo importante: qué cambia cuando el Congreso escribe el candado.'
+  pause_after_ms: 820
+  emotion:
+    calm: 1.0
+    intensity: 0.28
+- voice: res-m-calida-125
+  text: Antes, muchas restricciones dependían de órdenes ejecutivas, que un presidente podía ajustar cuando quisiera.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+  music:
+    type: neutral-bed
+    mood: electronica-suave-4x4
+- voice: res-m-calida-125
+  text: La ley de dos mil veintiséis junta cinco iniciativas previas en un solo candado federal.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: 'Primera pieza: los chips tope, como la línea Blackwell de Nvidia, quedan bajo presunción de denegación.'
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: 'Traducido al idioma de la calle: si pides venderlos a China, la respuesta base es no.'
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.28
+- voice: res-m-calida-125
+  text: Para modelos como el H doscientos, hay revisión caso por caso y aviso previo al Congreso.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Quince días de margen para que los legisladores vean exactamente qué permiso se quiere aprobar.
+  pause_after_ms: 540
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: 'Segunda pieza, y aquí viene el detalle técnico: la sección de seguridad de chips.'
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Los chips de centro de datos exportados tendrán un año para aplicar verificación aprobada de ubicación.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: Vale una auditoría presencial, certificación de una entidad controlada por Estados Unidos, o señales de ubicación.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: 'Pero ojo con el mito: la ley prohíbe exigir botones de apagado remoto dentro del hardware.'
+  pause_after_ms: 540
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Es decir, quieren saber dónde está el chip, no freírlo a distancia si se mueve.
+  pause_after_ms: 580
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: 'Tercera pieza: cerrar el truco más obvio, alquilar los chips por internet desde otro país.'
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Si un centro de datos ofrece acceso remoto a entidades restringidas, entra una regla clara.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Cuando la capacidad agregada cruza doce millones de unidades de rendimiento total, hace falta licencia.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Ya no basta con estacionar los servidores en el extranjero y vender tiempo de cómputo.
+  pause_after_ms: 540
+  emotion:
+    calm: 1.0
+    intensity: 0.26
+- voice: res-m-calida-125
+  text: 'Cuarta pieza: músculo para castigar, duplicando sanciones civiles y subiendo la prescripción a diez años.'
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.36
+- voice: res-m-calida-125
+  text: El tope exacto en dólares no lo repetimos aquí hasta revisar el texto final promulgado.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.28
+- voice: res-m-calida-125
+  text: 'Y falta el giro político: Donald Trump criticó la ley y amagó con vetarla.'
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Su argumento era el temor a una guerra comercial más dura y golpes al mercado.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Pero cuando ambos partidos votan juntos trescientos treinta y uno a cero, las matemáticas mandan.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Al final reculó y anunció que no la vetaría y que planea firmarla.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: 'Ojo con el dato exacto: al cierre de esta edición, la fecha final de firma seguía pendiente.'
+  pause_after_ms: 820
+  emotion:
+    calm: 1.0
+    intensity: 0.28
+- voice: res-m-calida-125
+  text: 'Ahora la pregunta que de verdad importa: ¿quién gana, quién pierde y cómo te toca?'
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+  music:
+    type: calm-resolve
+    mood: electronica-sobria
+- voice: res-m-calida-125
+  text: 'Empecemos por Nvidia: tras el voto unánime, la acción cayó cerca de cuatro coma seis por ciento.'
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.36
+- voice: res-m-calida-125
+  text: Cerró alrededor de ciento treinta y cuatro coma noventa y tres dólares el veintidós de diciembre.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Lo curioso es que Nvidia ya excluía de sus previsiones los ingresos directos de gama alta desde China.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: 'Pero el mercado odia los candados permanentes: una ley del Congreso no se borra de un plumazo.'
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.26
+- voice: res-m-calida-125
+  text: Cuánto pesa exactamente el flujo indirecto vía terceros países no aparece en las cifras públicas verificadas.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.28
+- voice: res-m-calida-125
+  text: 'Segundo grupo golpeado: los centros de datos y proveedores de nube fuera de Estados Unidos.'
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: Ahora cargan con auditorías, verificaciones en un año y controles sobre quién alquila sus servidores.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: 'Tercer frente: aliados cercanos, como la Unión Europea y los Países Bajos.'
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: No les hace ninguna gracia que Washington imponga reglas extraterritoriales sobre equipos para fabricar chips.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.26
+- voice: res-m-calida-125
+  text: 'Cuarto actor: China condenó la ley y advirtió posibles represalias comerciales.'
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.36
+- voice: res-m-calida-125
+  text: Además, cuando cierras la puerta de importación, empujas el incentivo hacia fabricar hardware propio.
+  pause_after_ms: 540
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: 'Y quinto: tú, aunque no compres un servidor de inteligencia artificial para tu sala.'
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Más trabas y auditorías encarecen el cómputo en la nube, y esa factura termina bajando por la cadena.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: También redefine quién controla la infraestructura que mueve las aplicaciones de trabajo que ya usas hoy.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: 'En resumen: los que ganan son los auditores, los rivales fuera de la sanción y la burocracia.'
+  pause_after_ms: 580
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Y los que pagan la fiesta son la cadena global, el acceso abierto barato y el margen de error.
+  pause_after_ms: 820
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: Qué vigilar en dos mil veintisiete, en tres puntos concretos.
+  pause_after_ms: 480
+  emotion:
+    calm: 1.0
+    intensity: 0.28
+  music:
+    type: neutral-bed
+    mood: electronica-downtempo
+- voice: res-m-calida-125
+  text: 'Uno: la firma definitiva de la ley y la reglamentación exacta de las nuevas sanciones.'
+  pause_after_ms: 460
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: 'Dos: cómo responden China y los aliados europeos frente a las reglas sobre equipos.'
+  pause_after_ms: 460
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: 'Y tres: si el rastreo de ubicación funciona de verdad cuando arranque el plazo de un año.'
+  pause_after_ms: 540
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Porque si la última barrera cayó con un secador de pelo, el listón quedó bastante bajo.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: ¿Crees que este candado frena el desvío o solo encarece el truco? Déjalo abajo en los comentarios.
+  pause_after_ms: 560
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: 'Suscríbete a En Contexto: cada domingo tomamos una noticia, explicamos el mecanismo y mostramos a quién afecta.'
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: La próxima semana te cuento otra noticia que todos comentan y casi nadie explica completa.
+  pause_after_ms: 420
+  emotion:
+    calm: 1.0
+    intensity: 0.28

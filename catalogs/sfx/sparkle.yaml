@@ -1,0 +1,10 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: sparkle
+category: reveal
+duration_s: 1.8
+recommended_volume: 0.2
+default_offset_s: 0.0
+asset: assets/sfx/sparkle.mp3
+license: Pixabay Content License
+use: Bright sparkle / shimmer — magical reveal or 'shine' highlight on a hero element.
+  Sync to the highlight.

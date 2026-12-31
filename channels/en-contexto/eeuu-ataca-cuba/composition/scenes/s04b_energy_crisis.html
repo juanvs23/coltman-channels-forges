@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>S04b Crisis energética — En Contexto</title>
+<style>
+  :root{
+    --ec-bg:#F4F5F2; --ec-bg-grid:rgba(20,25,31,0.06); --ec-surface:#FFFFFF; --ec-surface-alt:#E8ECEF;
+    --ec-ink:#14191F; --ec-ink-soft:#4A5563; --ec-blue:#1E5B84; --ec-blue-soft:#D6E7F2;
+    --ec-red:#D63B2F; --ec-red-bg:#FDEAE8; --ec-green:#167A5B; --ec-green-bg:#E3F4EE; --ec-yellow:#F2C94C;
+    --crisis:#B91C1C; --crisis-bg:#FBEAEA;
+    --ec-font-display:'Montserrat','Liberation Sans','Arial Black',sans-serif;
+    --ec-font-body:'Inter','Liberation Sans','Arial',sans-serif;
+    --ec-font-mono:'JetBrains Mono','Liberation Mono','Courier New',monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:var(--ec-bg);font-family:var(--ec-font-body);color:var(--ec-ink)}
+  #stage{position:relative;width:1920px;height:1080px;overflow:hidden;background-color:var(--ec-bg);
+    background-image:linear-gradient(to right,var(--ec-bg-grid) 1.5px,transparent 1.5px),linear-gradient(to bottom,var(--ec-bg-grid) 1.5px,transparent 1.5px);
+    background-size:64px 64px;}
+  .edge-l{position:absolute;left:0;top:0;bottom:0;width:14px;background:#2B2F33;z-index:30}
+  .edge-r{position:absolute;right:0;top:0;bottom:0;width:14px;background:var(--crisis);z-index:30}
+  .progress-rail{position:absolute;top:0;left:14px;right:14px;height:7px;background:rgba(20,25,31,.1);z-index:35}
+  .progress-fill{height:100%;width:0%;background:var(--ec-yellow)}
+  .topbar{position:absolute;top:32px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center;z-index:20}
+  .brand{position:relative;display:inline-flex;align-items:center;gap:14px;background:var(--ec-ink);color:#fff;font-family:var(--ec-font-display);font-weight:900;font-size:24px;letter-spacing:.04em;padding:10px 22px 10px 12px;border-radius:14px;box-shadow:6px 6px 0 var(--ec-blue)}
+  .brand::after{content:"";position:absolute;top:-6px;right:-6px;width:15px;height:15px;border-radius:50%;background:var(--crisis);border:3px solid var(--ec-bg)}
+  .brand-mark{width:38px;height:38px}
+  .sec-pill{background:var(--ec-surface);color:var(--ec-ink);border:3px solid var(--ec-ink);border-radius:14px;box-shadow:5px 5px 0 var(--crisis);padding:10px 20px;font-family:var(--ec-font-mono);font-weight:800;font-size:20px;letter-spacing:.04em;text-transform:uppercase}
+  .crisis-badge{display:inline-flex;align-items:center;gap:10px;margin-left:14px;background:var(--crisis);color:#fff;border:3px solid #7F1212;border-radius:10px;padding:8px 14px;font-family:var(--ec-font-mono);font-weight:900;font-size:16px;letter-spacing:.08em;box-shadow:4px 4px 0 rgba(20,25,31,.25)}
+  .crisis-badge .dot{width:10px;height:10px;border-radius:50%;background:#fff}
+  .main{position:absolute;left:64px;right:64px;top:118px;bottom:140px;display:grid;grid-template-columns:430px 1fr 520px;grid-template-rows:1fr auto;gap:20px 22px}
+  .panel{position:relative;background:var(--ec-surface);border:4px solid var(--ec-ink);border-radius:22px;padding:24px 26px;display:flex;flex-direction:column;min-height:0;overflow:hidden}
+  .panel.p1{box-shadow:8px 8px 0 #5A4A3A}
+  .panel.p2{box-shadow:8px 8px 0 var(--crisis)}
+  .panel.p3{box-shadow:8px 8px 0 #2F343A}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--ec-font-mono);font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+  .kicker i{width:13px;height:13px;border-radius:4px;display:inline-block}
+  .kicker.red{color:var(--crisis)} .kicker.red i{background:var(--crisis)}
+  .kicker.amber{color:#8A5A00} .kicker.amber i{background:#D89A1A}
+  .kicker.dark{color:#2F343A} .kicker.dark i{background:#2F343A}
+  .panel-title{font-family:var(--ec-font-display);font-weight:900;font-size:38px;line-height:1.06;letter-spacing:-.02em;margin-bottom:6px}
+  .panel-sub{font-size:18px;color:var(--ec-ink-soft);line-height:1.35;margin-bottom:14px}
+  .big-num{font-family:var(--ec-font-display);font-weight:900;font-size:96px;line-height:.9;letter-spacing:-.04em;color:var(--crisis)}
+  .big-num span{font-size:52px;letter-spacing:-.02em}
+  .big-label{font-family:var(--ec-font-mono);font-size:15px;font-weight:800;color:var(--ec-ink-soft);text-transform:uppercase;letter-spacing:.05em;margin-top:10px}
+  /* oil bar */
+  .oil-visual{margin-top:14px;flex:1;display:flex;flex-direction:column;justify-content:flex-end}
+  .bar-chart{display:flex;align-items:flex-end;gap:22px;height:260px;padding:0 10px;border-bottom:4px solid var(--ec-ink);position:relative}
+  .bar-col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+  .bar{width:100%;border:3px solid var(--ec-ink);border-bottom:none;border-radius:10px 10px 0 0;position:relative;min-height:0}
+  .bar.venezuela{background:linear-gradient(180deg,#D95B52 0%, #B94139 100%)}
+  .bar.others{background:linear-gradient(180deg,#7FA9C2 0%, #4F7F9C 100%)}
+  .bar-val{position:absolute;top:-34px;left:0;right:0;text-align:center;font-family:var(--ec-font-mono);font-size:18px;font-weight:900;color:var(--ec-ink)}
+  .bar-name{margin-top:10px;font-family:var(--ec-font-mono);font-size:14px;font-weight:800;color:var(--ec-ink);text-transform:uppercase;letter-spacing:.03em;text-align:center}
+  .bar-note{font-size:13px;color:var(--ec-ink-soft);text-align:center;margin-top:4px;line-height:1.25}
+  .cut-stamp{position:absolute;right:78px;top:0px;background:var(--crisis);color:#fff;border:3px solid #7F1212;border-radius:10px;padding:8px 14px;font-family:var(--ec-font-display);font-weight:900;font-size:24px;transform:rotate(-10deg);box-shadow:4px 4px 0 rgba(20,25,31,.2);z-index:5}
+  /* blockade */
+  .blockade-flow{display:flex;flex-direction:column;gap:14px;margin-top:8px;flex:1}
+  .flow-step{display:flex;align-items:center;gap:14px;background:var(--ec-surface-alt);border:2.5px solid #D0D7DE;border-radius:14px;padding:14px 16px}
+  .flow-step .ico{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;border:2.5px solid var(--ec-ink);flex-shrink:0}
+  .flow-step .ico svg{width:30px;height:30px;display:block}
+  .flow-step .t{font-family:var(--ec-font-display);font-weight:800;font-size:22px;color:var(--ec-ink);line-height:1.1}
+  .flow-step .d{font-size:15px;color:var(--ec-ink-soft);margin-top:4px;line-height:1.3}
+  .flow-arrow{display:flex;align-items:center;justify-content:center;height:20px;color:var(--crisis);font-family:var(--ec-font-mono);font-weight:900;font-size:20px}
+  .gate-banner{margin-top:auto;background:#1F252B;color:#fff;border-radius:14px;padding:14px 16px;border:3px solid #11161B;display:flex;align-items:center;gap:14px}
+  .gate-banner .lock{width:46px;height:46px;border-radius:10px;background:var(--crisis);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .gate-banner .lock svg{width:26px;height:26px}
+  .gate-banner .gt{font-family:var(--ec-font-display);font-weight:900;font-size:22px;line-height:1.1}
+  .gate-banner .gs{font-family:var(--ec-font-mono);font-size:11px;color:#D4DCE3;margin-top:4px;letter-spacing:.04em;text-transform:uppercase}
+  /* blackout */
+  .blackout-visual{flex:1;display:flex;flex-direction:column;gap:14px}
+  .blackout-stat{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;align-items:end;background:#1F252B;color:#fff;border-radius:16px;padding:18px 20px;border:3px solid #11161B}
+  .blackout-stat .n{font-family:var(--ec-font-display);font-weight:900;font-size:72px;line-height:.9;color:var(--ec-yellow)}
+  .blackout-stat .u{font-family:var(--ec-font-display);font-weight:900;font-size:28px;color:#fff;line-height:1.1;padding-bottom:8px}
+  .blackout-stat .l{grid-column:1 / span 2;font-family:var(--ec-font-mono);font-size:13px;font-weight:800;color:#D6DEE5;text-transform:uppercase;letter-spacing:.05em}
+  .hours-card{background:var(--crisis-bg);border:3px solid var(--crisis);border-radius:14px;padding:14px 16px;display:flex;align-items:center;gap:16px}
+  .hours-card .h{font-family:var(--ec-font-display);font-weight:900;font-size:44px;color:var(--crisis);line-height:1}
+  .hours-card .ht{font-size:18px;color:#6E1E19;line-height:1.3;font-weight:700}
+  .hours-card .ht small{display:block;font-family:var(--ec-font-mono);font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-top:4px;color:#8A3A35}
+  .mini-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:4px}
+  .mini-cell{height:26px;border-radius:5px;border:2px solid #2F343A;background:#3A4148}
+  .mini-cell.off{background:#1A1E22;border-color:#111417}
+  .mini-cell.on{background:var(--ec-yellow);border-color:#C9A63A}
+  /* impact strip */
+  .impact-strip{grid-column:1 / span 3;background:var(--ec-surface);border:4px solid var(--ec-ink);border-radius:20px;box-shadow:8px 8px 0 var(--ec-ink);padding:16px 22px;display:flex;align-items:center;gap:18px;min-height:0}
+  .impact-label{font-family:var(--ec-font-mono);font-weight:900;font-size:14px;color:var(--crisis);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;padding-right:10px;border-right:3px solid #D7DDE2}
+  .impact-items{display:flex;gap:14px;flex:1}
+  .impact-item{flex:1;display:flex;align-items:center;gap:12px;background:var(--ec-surface-alt);border:2.5px solid #D2D9E0;border-radius:12px;padding:10px 14px}
+  .impact-item .iico{width:42px;height:42px;border-radius:10px;background:#fff;border:2.5px solid var(--ec-ink);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .impact-item .iico svg{width:24px;height:24px;display:block}
+  .impact-item .it{font-family:var(--ec-font-display);font-weight:800;font-size:20px;color:var(--ec-ink)}
+  .impact-item .id{font-family:var(--ec-font-mono);font-size:10px;font-weight:800;color:var(--ec-ink-soft);text-transform:uppercase;letter-spacing:.04em;margin-top:2px}
+  .pivot-badge{display:flex;align-items:center;gap:12px;background:var(--ec-green-bg);border:3px solid var(--ec-green);border-radius:14px;padding:12px 16px;margin-left:auto;min-width:310px;box-shadow:4px 4px 0 rgba(22,122,91,.18)}
+  .pivot-badge .pico{width:44px;height:44px;border-radius:10px;background:var(--ec-green);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .pivot-badge .pico svg{width:24px;height:24px}
+  .pivot-badge .pt{font-family:var(--ec-font-display);font-weight:900;font-size:18px;color:#124D3A;line-height:1.15}
+  .pivot-badge .ps{font-family:var(--ec-font-mono);font-size:10px;font-weight:800;color:#2E6B58;text-transform:uppercase;letter-spacing:.04em;margin-top:3px}
+  .source-ribbon{position:absolute;left:64px;bottom:22px;display:inline-flex;align-items:center;gap:12px;font-family:var(--ec-font-mono);font-size:16px;color:var(--ec-ink-soft);z-index:20}
+  .source-pill{background:var(--ec-blue);color:#fff;font-weight:800;padding:5px 12px;border-radius:8px;font-size:14px}
+  .cap-wrap{position:absolute;left:86px;right:86px;bottom:56px;display:flex;justify-content:center;z-index:25}
+  .cap-box{background:rgba(20,25,31,.96);color:#fff;border:3px solid rgba(255,255,255,.16);border-radius:16px;box-shadow:0 10px 28px rgba(0,0,0,.28);padding:14px 28px;font-size:28px;font-weight:700;line-height:1.25;text-align:center;max-width:1700px}
+  .cap-box .kw{color:var(--ec-ink);background:var(--ec-yellow);border-radius:6px;padding:0 8px}
+  .cap-box .kw-red{color:#fff;background:var(--crisis);border-radius:6px;padding:0 8px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="edge-l"></div><div class="edge-r"></div>
+  <div class="progress-rail"><div class="progress-fill" id="pfill"></div></div>
+  <div class="topbar">
+    <div style="display:flex;align-items:center;gap:10px">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 460 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="26" y="26" width="408" height="408" rx="64" fill="#14191F"/>
+          <rect x="78" y="274" width="268" height="58" rx="14" fill="#F2C94C"/>
+          <circle cx="204" cy="212" r="96" fill="#14191F" stroke="#FFFFFF" stroke-width="30"/>
+          <circle cx="204" cy="212" r="32" fill="#F2C94C"/>
+          <line x1="274" y1="282" x2="342" y2="350" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+          <circle cx="386" y="74" r="44" fill="#D63B2F" stroke="#F4F5F2" stroke-width="14"/>
+        </svg>
+        EN CONTEXTO
+      </div>
+      <div class="crisis-badge" id="crisisBadge"><span class="dot" id="crisisDot"></span>CRISIS ENERGÉTICA</div>
+    </div>
+    <div class="sec-pill">04 · EL GOLPE SILENCIOSO</div>
+  </div>
+
+  <div class="main">
+    <!-- PANEL 1: OIL CUTOFF -->
+    <div class="panel p1" id="p1">
+      <div class="kicker amber"><i></i>Petróleo · dependencia</div>
+      <div class="panel-title">Se corta el flujo venezolano</div>
+      <div class="panel-sub">La intervención en Venezuela frenó el suministro clave que sostenía a Cuba.</div>
+      <div style="display:flex;align-items:flex-end;gap:10px;margin-top:4px">
+        <div class="big-num" id="pctNum">0<span>%</span></div>
+        <div class="big-label" style="padding-bottom:14px">del petróleo<br>venía de Venezuela</div>
+      </div>
+      <div class="oil-visual">
+        <div class="bar-chart">
+          <div class="cut-stamp" id="cutStamp">CORTADO</div>
+          <div class="bar-col">
+            <div class="bar venezuela" id="barVe" style="height:0%">
+              <div class="bar-val" id="barVeVal">>60%</div>
+            </div>
+            <div class="bar-name">Venezuela</div>
+            <div class="bar-note">suministro clave</div>
+          </div>
+          <div class="bar-col">
+            <div class="bar others" id="barOt" style="height:0%">
+              <div class="bar-val">~40%</div>
+            </div>
+            <div class="bar-name">Otros</div>
+            <div class="bar-note">insuficiente</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 2: BLOCKADE -->
+    <div class="panel p2" id="p2">
+      <div class="kicker red"><i></i>Bloqueo de facto</div>
+      <div class="panel-title">Asfixia sin invasión</div>
+      <div class="panel-sub">Presión económica y logística para cerrar el reemplazo del crudo perdido.</div>
+      <div class="blockade-flow">
+        <div class="flow-step" id="b1">
+          <div class="ico" style="background:#FDEAE8">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#B91C1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <div>
+            <div class="t">Sanciones secundarias</div>
+            <div class="d">Castigo a quien venda o transporte petróleo a Cuba.</div>
+          </div>
+        </div>
+        <div class="flow-arrow" id="arr1">▼</div>
+        <div class="flow-step" id="b2">
+          <div class="ico" style="background:#FFF6D6">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#8A5A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+          </div>
+          <div>
+            <div class="t">Aranceles / presión financiera</div>
+            <div class="d">Encarece cualquier ruta alternativa de suministro.</div>
+          </div>
+        </div>
+        <div class="flow-arrow" id="arr2">▼</div>
+        <div class="flow-step" id="b3">
+          <div class="ico" style="background:#E8ECEF">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#2F343A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M12 10v4"/><path d="M12 2v3"/></svg>
+          </div>
+          <div>
+            <div class="t">Tanqueros disuadidos</div>
+            <div class="d">Barcos evitan cargar y entregar crudo a la isla.</div>
+          </div>
+        </div>
+      </div>
+      <div class="gate-banner" id="gateBanner">
+        <div class="lock">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <div>
+          <div class="gt">BLOQUEO ENERGÉTICO DE FACTO</div>
+          <div class="gs">Sin petróleo suficiente, la red eléctrica colapsa</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 3: BLACKOUT -->
+    <div class="panel p3" id="p3">
+      <div class="kicker dark"><i></i>Apagón nacional</div>
+      <div class="panel-title">La isla se queda a oscuras</div>
+      <div class="panel-sub">El déficit de combustible dispara cortes masivos y prolongados.</div>
+      <div class="blackout-visual">
+        <div class="blackout-stat">
+          <div class="n" id="mNum">0M</div>
+          <div class="u">personas<br>afectadas</div>
+          <div class="l">Apagón nacional / cortes simultáneos en todo el país</div>
+        </div>
+        <div class="hours-card" id="hoursCard">
+          <div class="h">12–22 h</div>
+          <div class="ht">cortes rodantes por día
+            <small>apagones diarios · fuera de La Habana</small>
+          </div>
+        </div>
+        <div>
+          <div style="font-family:var(--ec-font-mono);font-size:11px;font-weight:800;color:var(--ec-ink-soft);margin-bottom:8px;letter-spacing:.05em;text-transform:uppercase">Red eléctrica · inestabilidad</div>
+          <div class="mini-grid" id="miniGrid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- IMPACT STRIP -->
+    <div class="impact-strip" id="impactStrip">
+      <div class="impact-label">Impacto<br>en cadena</div>
+      <div class="impact-items">
+        <div class="impact-item" id="im1">
+          <div class="iico"><svg viewBox="0 0 24 24" fill="none" stroke="#B91C1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9Z"/><path d="m3 9 2.45-4.9A2 2 0 0 1 7.24 3h9.52a2 2 0 0 1 1.8 1.1L21 9"/><path d="M12 3v6"/><path d="M8 14h.01M16 14h.01"/></svg></div>
+          <div><div class="it">Hospitales</div><div class="id">cirugías / cuidados</div></div>
+        </div>
+        <div class="impact-item" id="im2">
+          <div class="iico"><svg viewBox="0 0 24 24" fill="none" stroke="#1E5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+          <div><div class="it">Agua</div><div class="id">bombeo interrumpido</div></div>
+        </div>
+        <div class="impact-item" id="im3">
+          <div class="iico"><svg viewBox="0 0 24 24" fill="none" stroke="#6A5A2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M16 8h.01M8 8h.01M8 16h.01M16 16h.01M12 12h.01"/></svg></div>
+          <div><div class="it">Transporte</div><div class="id">movilidad limitada</div></div>
+        </div>
+        <div class="impact-item" id="im4">
+          <div class="iico"><svg viewBox="0 0 24 24" fill="none" stroke="#167A5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+          <div><div class="it">Alimentos</div><div class="id">cadena de frío rota</div></div>
+        </div>
+      </div>
+      <div class="pivot-badge" id="pivot">
+        <div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></div>
+        <div>
+          <div class="pt">Pivote solar con China</div>
+          <div class="ps">paneles y baterías para aliviar la red</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="source-ribbon"><span class="source-pill">FUENTE</span> AP · The Guardian · WEF · reportes de red eléctrica en Cuba (2026)</div>
+
+  <div class="cap-wrap">
+    <div class="cap-box" id="caption">Antes de las bombas, el golpe fue <span class="kw-red">energético</span>: cortar el petróleo para apagar la isla.</div>
+  </div>
+</div>
+
+<script>
+  const DURATION = 14;
+  const pfill = document.getElementById('pfill');
+  const caption = document.getElementById('caption');
+  const crisisDot = document.getElementById('crisisDot');
+  const p1=document.getElementById('p1'), p2=document.getElementById('p2'), p3=document.getElementById('p3');
+  const pctNum=document.getElementById('pctNum');
+  const barVe=document.getElementById('barVe'), barOt=document.getElementById('barOt');
+  const cutStamp=document.getElementById('cutStamp');
+  const b1=document.getElementById('b1'), b2=document.getElementById('b2'), b3=document.getElementById('b3');
+  const arr1=document.getElementById('arr1'), arr2=document.getElementById('arr2');
+  const gateBanner=document.getElementById('gateBanner');
+  const mNum=document.getElementById('mNum');
+  const hoursCard=document.getElementById('hoursCard');
+  const miniGrid=document.getElementById('miniGrid');
+  const im1=document.getElementById('im1'), im2=document.getElementById('im2'), im3=document.getElementById('im3'), im4=document.getElementById('im4');
+  const pivot=document.getElementById('pivot');
+  const impactStrip=document.getElementById('impactStrip');
+
+  // build mini grid cells
+  const cells=[];
+  for(let i=0;i<24;i++){const d=document.createElement('div'); d.className='mini-cell on'; miniGrid.appendChild(d); cells.push(d);}
+
+  function clamp01(v){return Math.max(0,Math.min(1,v));}
+  function easeOut(t){t=clamp01(t);return 1-Math.pow(1-t,3);}
+  function easeInOut(t){t=clamp01(t);return t<0.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;}
+  function pop(el,t,start,dur,dy){dy=dy||18;const p=easeOut((t-start)/dur);el.style.opacity=p.toFixed(3);el.style.transform=`translateY(${((1-p)*dy).toFixed(1)}px)`;}
+
+  function render(t){
+    t=Math.max(0,Math.min(DURATION,Number(t)||0));
+    pfill.style.width=((t/DURATION)*100).toFixed(2)+'%';
+    crisisDot.style.opacity=(0.35+0.65*(0.5+0.5*Math.sin(t*4.5))).toFixed(3);
+
+    pop(p1,t,0.1,0.7,24);
+    pop(p2,t,0.3,0.7,24);
+    pop(p3,t,0.5,0.7,24);
+    pop(impactStrip,t,0.8,0.7,20);
+
+    // oil bars
+    const oilP=easeOut((t-0.8)/1.2);
+    const veH = 72 * oilP; // >60% visual
+    const otH = 40 * oilP;
+    barVe.style.height = veH.toFixed(1)+'%';
+    barOt.style.height = otH.toFixed(1)+'%';
+    const pct = Math.round(60*easeOut((t-0.8)/1.4));
+    pctNum.innerHTML = `&gt;${pct}<span>%</span>`;
+    barVeVal.style.opacity = easeOut((t-1.2)/0.5).toFixed(3);
+
+    // cut stamp slams
+    const cutP=easeOut((t-2.2)/0.35);
+    cutStamp.style.opacity=cutP.toFixed(3);
+    cutStamp.style.transform=`rotate(-10deg) scale(${(1.4-0.4*cutP).toFixed(3)})`;
+
+    // blockade steps
+    pop(b1,t,2.0,0.5,12);
+    pop(arr1,t,2.4,0.4,8);
+    pop(b2,t,2.6,0.5,12);
+    pop(arr2,t,3.0,0.4,8);
+    pop(b3,t,3.2,0.5,12);
+    pop(gateBanner,t,3.8,0.6,12);
+
+    // blackout
+    const mP=easeOut((t-4.2)/1.2);
+    const mVal = Math.round(10*mP);
+    mNum.textContent = (mP>0.95? '10M' : (mVal + (mP>0.1?'.0M':'')));
+    if(mP>0.95) mNum.textContent='~10M';
+
+    pop(hoursCard,t,5.0,0.6,10);
+
+    // grid flicker / outages
+    const outageStart=4.6;
+    cells.forEach((cell,i)=>{
+      const threshold = outageStart + (i%6)*0.25 + Math.floor(i/6)*0.12;
+      const on = t < threshold ? true : (Math.sin(t*2.2 + i*1.7) > 0.15 ? false : true);
+      // make a deterministic pattern: more off as time grows
+      const prog = clamp01((t-4.8)/3.5);
+      const patternOff = ((i*7 + 3) % 10) < (prog*7);
+      const finalOn = t < 4.8 ? true : !patternOff;
+      cell.className = 'mini-cell ' + (finalOn ? 'on' : 'off');
+      cell.style.opacity = (0.4 + 0.6*easeOut((t-4.2)/0.5)).toFixed(3);
+    });
+
+    // impact chain
+    pop(im1,t,6.2,0.45,12);
+    pop(im2,t,6.6,0.45,12);
+    pop(im3,t,7.0,0.45,12);
+    pop(im4,t,7.4,0.45,12);
+    pop(pivot,t,8.2,0.7,14);
+
+    if(t < 4.0) caption.innerHTML='Antes de las bombas, el golpe fue <span class="kw-red">energético</span>: cortar el petróleo para apagar la isla.';
+    else if(t < 8.0) caption.innerHTML='Bloqueo de facto: <span class="kw">sanciones secundarias, aranceles y tanqueros</span> disuadidos. La red colapsa.';
+    else caption.innerHTML='Apagones de <span class="kw">12–22 h/día</span> golpean hospitales, agua, transporte y alimentos. Pivote: <span class="kw">solar con China</span>.';
+  }
+  window.__hfSetTime = render;
+  window.addEventListener('message',(e)=>{const d=e.data||{}; if(d.type==='hf-seek'||d.type==='seek'||typeof d.t==='number'){ if(typeof d.t==='number') render(d.t); }});
+  const t0=parseFloat(new URLSearchParams(location.search).get('t')); render(isNaN(t0)?0:t0);
+</script>
+</body>
+</html>

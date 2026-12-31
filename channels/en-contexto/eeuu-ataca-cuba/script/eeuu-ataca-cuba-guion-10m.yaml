@@ -1,0 +1,374 @@
+title: En Contexto Especial — EE. UU. ataca Cuba (edición 10 min, 28 dic 2026)
+channel: en-contexto
+episode: eeuu-ataca-cuba
+language: es
+lines:
+- scene: s01_hook
+  voice: en-contexto-narrador
+  text: La madrugada del veintiocho de diciembre de dos mil veintiséis, Estados Unidos
+    bombardeó instalaciones militares en la bahía de La Habana.
+  emotion:
+    surprised: 0.45
+  pause_after_ms: 580
+- scene: s01_hook
+  voice: en-contexto-narrador
+  text: Es la acción militar directa más grave de Washington contra Cuba desde la
+    invasión de Bahía de Cochinos, hace sesenta y cinco años.
+  emotion:
+    calm: 0.35
+  pause_after_ms: 680
+- scene: s01_hook
+  voice: en-contexto-narrador
+  text: 'Hoy en En Contexto: qué ocurrió exactamente, qué dice cada lado, y cómo ciento
+    veintiocho años de historia explican esta madrugada.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 950
+- scene: s02_what_happened
+  voice: en-contexto-narrador
+  text: 'Los reportes coinciden en el blanco: cuatro almacenes de una instalación
+    militar y un astillero naval en Casablanca, municipio de Regla, frente a la bahía
+    de La Habana.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 520
+- scene: s02_what_happened
+  voice: en-contexto-narrador
+  text: Según resúmenes estadounidenses, la operación fue ejecutada por cazas furtivos
+    F-35 del Comando Sur, lanzando unas treinta y dos bombas guiadas desde fuera del
+    espacio aéreo cubano.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 560
+- scene: s02_what_happened
+  voice: en-contexto-narrador
+  text: 'Sobre la hora exacta hay una pequeña diferencia entre fuentes: reportes en
+    Estados Unidos la ubican cerca de las dos de la mañana hora del este, y el comunicado
+    cubano cerca de las tres y diez hora local.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 540
+- scene: s02_what_happened
+  voice: en-contexto-narrador
+  text: 'El saldo humano reportado es bajo: La Habana confirmó al menos una persona
+    herida y un incendio limitado que los bomberos lograron controlar.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 620
+- scene: s02_what_happened
+  voice: en-contexto-narrador
+  text: El dato que todavía nadie ha podido verificar de forma independiente es qué
+    había realmente dentro de esos cuatro almacenes.
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 820
+- scene: s03_us_view
+  voice: en-contexto-narrador
+  text: Empecemos por Washington. El presidente Donald Trump anunció el ataque en
+    Truth Social y lo calificó como un éxito rotundo.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 480
+- scene: s03_us_view
+  voice: en-contexto-narrador
+  text: Junto al secretario de Estado Marco Rubio y al secretario de Defensa Pete
+    Hegseth, la Casa Blanca asegura que el objetivo era destruir un programa encubierto
+    de drones aéreos, submarinos y misiles ofensivos.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 540
+- scene: s03_us_view
+  voice: en-contexto-narrador
+  text: 'Washington afirma que la operación fue limitada y que no planea nuevos ataques
+    inmediatos, pero lanzó una advertencia: cualquier represalia cubana recibiría
+    una respuesta mucho más severa.'
+  emotion:
+    calm: 0.35
+  pause_after_ms: 580
+- scene: s03_us_view
+  voice: en-contexto-narrador
+  text: 'Aun dentro de Estados Unidos no hubo consenso: varios legisladores criticaron
+    que se lanzara el bombardeo sin autorización del Congreso, justo días antes de
+    que asuma una nueva mayoría demócrata.'
+  emotion:
+    surprised: 0.38
+  pause_after_ms: 780
+- scene: s03_cuba_view
+  voice: en-contexto-narrador
+  text: Ahora miremos La Habana. Miguel Díaz-Canel calificó el ataque como un golpe
+    limitado, pero totalmente injustificado y una violación del derecho internacional.
+  emotion:
+    calm: 0.35
+  pause_after_ms: 520
+- scene: s03_cuba_view
+  voice: en-contexto-narrador
+  text: El gobierno cubano negó de plano poseer o desarrollar armas ofensivas contra
+    Estados Unidos y tachó las acusaciones de calumniosas y falsas.
+  emotion:
+    calm: 0.35
+  pause_after_ms: 540
+- scene: s03_cuba_view
+  voice: en-contexto-narrador
+  text: 'En el plano interno activó los Consejos de Defensa y pidió la intervención
+    de la ONU, pero envió una señal calculada: evitará dar pretextos para escalar,
+    sin renunciar a su derecho a la legítima defensa.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 760
+- scene: s03_world
+  voice: en-contexto-narrador
+  text: 'Fuera de los dos países, el tablero quedó partido en tres: Rusia, China y
+    México condenaron el uso de la fuerza; Europa pidió contención y diplomacia; y
+    sectores del exilio cubano en Miami celebraron la acción.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 850
+- scene: s03b_war_powers
+  voice: en-contexto-narrador
+  text: 'Pero el frente político más incómodo para la Casa Blanca no está solo en
+    La Habana: está en el propio Capitolio.'
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 560
+- scene: s03b_war_powers
+  voice: en-contexto-narrador
+  text: El ataque se ejecutó sin declaración de guerra y sin autorización previa del
+    Congreso para el uso de la fuerza militar, algo que la Constitución reserva al
+    Legislativo.
+  emotion:
+    calm: 0.35
+  pause_after_ms: 560
+- scene: s03b_war_powers
+  voice: en-contexto-narrador
+  text: Y la crítica no fue únicamente demócrata. Voces como Tim Kaine, Ruben Gallego,
+    Pramila Jayapal y Maxine Dexter calificaron el bombardeo como ilegal y peligroso.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 540
+- scene: s03b_war_powers
+  voice: en-contexto-narrador
+  text: 'Desde el lado republicano también saltaron alarmas: Mike Lee exigió saber
+    por qué no se pidió autorización y cuánto duraría la operación, mientras Rand
+    Paul y Jerry Moran cuestionaron la urgencia real y el riesgo de abrir otro conflicto.'
+  emotion:
+    surprised: 0.38
+  pause_after_ms: 600
+- scene: s03b_war_powers
+  voice: en-contexto-narrador
+  text: Aquí entra en juego la Resolución de Poderes de Guerra de mil novecientos
+    setenta y tres.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 500
+- scene: s03b_war_powers
+  voice: en-contexto-narrador
+  text: 'Esa ley obliga al Ejecutivo a notificar formalmente al Congreso y activa
+    un reloj estricto de entre sesenta y noventa días: o se debate y autoriza la acción,
+    o las fuerzas deben retirarse.'
+  emotion:
+    calm: 0.35
+  pause_after_ms: 580
+- scene: s03b_war_powers
+  voice: en-contexto-narrador
+  text: Con el nuevo Congreso a punto de instalarse, varios comités ya adelantaron
+    audiencias públicas para interrogar a Pete Hegseth y evaluar límites de financiamiento
+    al Pentágono si la campaña se extiende.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 760
+- scene: s04_history
+  voice: en-contexto-narrador
+  text: Para entender por qué esto sacude a todo el continente, hay que bajar un siglo
+    atrás. En mil ochocientos noventa y ocho, Estados Unidos intervino en la guerra
+    contra España y tomó el control de la isla.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 520
+- scene: s04_history
+  voice: en-contexto-narrador
+  text: La Enmienda Platt le dejó durante décadas el derecho formal de intervenir
+    en asuntos cubanos, marcando una relación desigual desde el nacimiento de la república.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 540
+- scene: s04_history
+  voice: en-contexto-narrador
+  text: En mil novecientos cincuenta y nueve, la revolución liderada por Fidel Castro
+    derrocó a Fulgencio Batista y abrió un choque ideológico frontal con Washington.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 520
+- scene: s04_history
+  voice: en-contexto-narrador
+  text: 'Mil novecientos sesenta y uno rompió todo: en enero se cortan relaciones
+    diplomáticas y en abril fracasa la invasión de Bahía de Cochinos respaldada por
+    la CIA.'
+  emotion:
+    surprised: 0.38
+  pause_after_ms: 540
+- scene: s04_history
+  voice: en-contexto-narrador
+  text: Un año después, en mil novecientos sesenta y dos, llegó el embargo comercial
+    total en febrero y, en octubre, trece días al borde de la guerra nuclear durante
+    la Crisis de los Misiles.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 580
+- scene: s04_history
+  voice: en-contexto-narrador
+  text: 'Hubo una única tregua real: en diciembre de dos mil catorce, Barack Obama
+    y Raúl Castro anunciaron el deshielo y la reapertura de embajadas.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 520
+- scene: s04_history
+  voice: en-contexto-narrador
+  text: 'Pero ese paréntesis se cerró rápido. Y en dos mil veintiséis la presión escaló
+    al límite: tras la intervención estadounidense en Venezuela, se cortó el flujo
+    clave de petróleo a Cuba y se impuso un bloqueo energético.'
+  emotion:
+    calm: 0.35
+  pause_after_ms: 600
+- scene: s04_history
+  voice: en-contexto-narrador
+  text: 'El bombardeo del veintiocho de diciembre no salió de la nada: es el eslabón
+    militar de una escalada de todo un año.'
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 880
+- scene: s04b_energy_crisis
+  voice: en-contexto-narrador
+  text: 'Para entender la fragilidad real de Cuba hoy, hay que mirar el golpe silencioso
+    que llegó antes de las bombas: la energía.'
+  emotion:
+    calm: 0.35
+  pause_after_ms: 560
+- scene: s04b_energy_crisis
+  voice: en-contexto-narrador
+  text: Durante décadas, Venezuela cubrió más del sesenta por ciento del suministro
+    petrolero subsidiado de la isla a cambio de servicios médicos y técnicos.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 540
+- scene: s04b_energy_crisis
+  voice: en-contexto-narrador
+  text: Ese salvavidas se cortó de golpe tras la intervención estadounidense en Venezuela
+    y la captura de Nicolás Maduro.
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 560
+- scene: s04b_energy_crisis
+  voice: en-contexto-narrador
+  text: Al mismo tiempo, Washington declaró una emergencia nacional respecto a Cuba
+    y combinó sanciones secundarias, amenazas de aranceles a terceros países y la
+    interceptación marítima de petroleros.
+  emotion:
+    calm: 0.35
+  pause_after_ms: 560
+- scene: s04b_energy_crisis
+  voice: en-contexto-narrador
+  text: No fue un bloqueo naval total declarado, pero funcionó en la práctica como
+    un embargo energético que frenó casi todas las importaciones de crudo.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 580
+- scene: s04b_energy_crisis
+  voice: en-contexto-narrador
+  text: Con una producción interna insuficiente, el sistema eléctrico cubano sufrió
+    varios colapsos totales que dejaron a casi diez millones de personas sin luz durante
+    días.
+  emotion:
+    sad: 0.35
+  pause_after_ms: 580
+- scene: s04b_energy_crisis
+  voice: en-contexto-narrador
+  text: 'Incluso fuera de los apagones nacionales, los cortes rotativos se volvieron
+    rutina: entre doce y veintidós horas al día sin electricidad.'
+  emotion:
+    sad: 0.32
+  pause_after_ms: 600
+- scene: s04b_energy_crisis
+  voice: en-contexto-narrador
+  text: 'Y sin electricidad se cae todo en cadena: hospitales operando con generadores
+    y escasez de diésel, bombas de agua detenidas, transporte casi paralizado y alimentos
+    perdidos sin refrigeración.'
+  emotion:
+    calm: 0.35
+  pause_after_ms: 600
+- scene: s04b_energy_crisis
+  voice: en-contexto-narrador
+  text: La respuesta de La Habana ha sido acelerar parques solares con apoyo de China,
+    pero cerrar una brecha energética de esa magnitud toma años, no semanas.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 760
+- scene: s04c_asymmetry
+  voice: en-contexto-narrador
+  text: Entonces, qué buscó realmente Washington con un golpe limitado que causó un
+    herido y destruyó cuatro almacenes?
+  emotion:
+    surprised: 0.42
+  pause_after_ms: 560
+- scene: s04c_asymmetry
+  voice: en-contexto-narrador
+  text: 'Primero: enviar una señal de fuerza y disuasión usando cazas furtivos desde
+    fuera del espacio aéreo cubano, minimizando el riesgo propio.'
+  emotion:
+    calm: 0.32
+  pause_after_ms: 540
+- scene: s04c_asymmetry
+  voice: en-contexto-narrador
+  text: 'Segundo: probar hasta dónde pueden escalar la presión combinando asfixia
+    energética y golpes tácticos sin desencadenar todavía una guerra abierta.'
+  emotion:
+    calm: 0.35
+  pause_after_ms: 560
+- scene: s04c_asymmetry
+  voice: en-contexto-narrador
+  text: 'Para Cuba, el margen militar es estrecho: una respuesta armada contra Estados
+    Unidos invitaría una represalia desproporcionada, mientras que no responder tiene
+    costos políticos internos.'
+  emotion:
+    calm: 0.35
+  pause_after_ms: 580
+- scene: s04c_asymmetry
+  voice: en-contexto-narrador
+  text: 'Por eso ambos gobiernos eligieron palabras cuidadosamente medidas: advertencia
+    dura en Washington, condena firme pero contenida en La Habana.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 780
+- scene: s05_outlook
+  voice: en-contexto-narrador
+  text: Tres cosas para vigilar en los próximos días.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 480
+- scene: s05_outlook
+  voice: en-contexto-narrador
+  text: 'Primero: si Washington publica pruebas verificables de los supuestos drones
+    y misiles destruidos en Casablanca.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 500
+- scene: s05_outlook
+  voice: en-contexto-narrador
+  text: 'Segundo: qué hace el nuevo Congreso estadounidense frente al uso de fuerza
+    militar sin autorización previa.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 500
+- scene: s05_outlook
+  voice: en-contexto-narrador
+  text: 'Y tercero: si La Habana contiene la crisis por vía diplomática o si Moscú
+    y Pekín elevan la apuesta.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 620
+- scene: s05_outlook
+  voice: en-contexto-narrador
+  text: En En Contexto actualizamos este expediente apenas salga información oficial
+    confirmada. Suscríbete para seguirlo sin ruido.
+  emotion:
+    happy: 0.38
+  pause_after_ms: 1100

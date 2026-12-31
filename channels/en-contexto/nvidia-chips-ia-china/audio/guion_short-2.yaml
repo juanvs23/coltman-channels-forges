@@ -1,0 +1,86 @@
+title: ''
+lines:
+- voice: res-m-calida-125
+  text: La nueva ley de chips de inteligencia artificial prohíbe exigir un botón de apagado remoto.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.28
+- voice: res-m-calida-125
+  text: Mucho se habló de microchips que se apagan solos, pero el texto legal va en otra dirección.
+  pause_after_ms: 360
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: El veintiuno de diciembre de dos mil veintiséis, la Cámara la aprobó trescientos treinta y uno a cero.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.36
+- voice: res-m-calida-125
+  text: Antes eran órdenes ejecutivas; ahora cinco normas quedan soldadas en una sola ley federal.
+  pause_after_ms: 360
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: 'Primero: para chips tope como Blackwell hacia China, rige la presunción de denegación.'
+  pause_after_ms: 360
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: 'En español simple: si pides venderlos allá, la respuesta base es no.'
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Los H doscientos pasan a revisión caso por caso con aviso de quince días al Congreso.
+  pause_after_ms: 360
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: 'Segundo: los chips exportados tendrán un año para aplicar verificación aprobada de ubicación.'
+  pause_after_ms: 360
+  emotion:
+    calm: 1.0
+    intensity: 0.36
+- voice: res-m-calida-125
+  text: Sirven auditorías presenciales, certificaciones controladas por Estados Unidos, o señales hacia servidores de referencia.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Pero nada de freír el chip a distancia si alguien lo cambia de bodega.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: 'Tercero: cierra la nube si cruzas doce millones de rendimiento total para clientes restringidos.'
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: Y duplica sanciones civiles con diez años de prescripción para investigar desvíos.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.36
+- voice: res-m-calida-125
+  text: Quieren saber dónde duerme cada servidor, aunque el truco ya esté en la nube.
+  pause_after_ms: 400
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Quién gana y quién pierde con esta ley lo tienes completo en el canal.
+  pause_after_ms: 300
+  emotion:
+    calm: 1.0
+    intensity: 0.3

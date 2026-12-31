@@ -1,0 +1,73 @@
+# Master Template — Staging Layer (`breakdown.yaml`)
+# Lives between the prose script (`write`/`humanize`) and `tools/compile_visual_prompts.py`.
+# Use Mode A (`dramatic-stage`) for channels with `visual_model: persistent-scene`.
+# Use Mode B (`persistent-canvas`) for channels with `visual_model: persistent-canvas`.
+
+# -----------------------------------------------------------------------------
+# MODE A: dramatic-stage (e.g. desde-el-inmaterium, pasado-oscuro, el-umbral)
+# -----------------------------------------------------------------------------
+cast:
+  host_narrator:
+    kind: host
+    # Must match layout-contract.yaml `host_assets[0]` (and `host_traits` overrides prose)
+    ref: channels/<channel-id>/branding/<host-portrait>.jpg
+  protagonist_a:
+    kind: character
+    # Visual fidelity tier (canon | partial | era_social):
+    #   canon      = exact documented description from verified episode sources
+    #   partial    = partial source description + era/region context
+    #   era_social = archetype grounded in region, era, rank/occupation, and faction
+    fidelity: partial
+    era_context: "<region, historical era, social rank/occupation, or faction aesthetic>"
+    # Required when channel layout-contract sets `rules.require_faction: true`.
+    # Use explicit `faction: null` when a character genuinely has no faction.
+    faction: "<Universe / Faction name, or null>"
+    # Episode-specific sheet: channels/<id>/<ep>/assets/characters/<id>.jpg
+    # Series-recurring canon sheet: channels/<id>/assets/characters/<id>.jpg
+    ref: null # null -> t2i (or generate sheet with tools/gflow_cast_sheets.py using nano3!)
+    traits: "<age, gender, species, exact wardrobe/gear, distinct visual traits>"
+
+locations:
+  archive_room: "<physical setting, era/tech language, lighting — NO faces/people>"
+  courtyard: "<physical setting, era/tech language, lighting — NO faces/people>"
+
+props:
+  key_object: "<short physical description of recurring plot object>"
+
+scenes:
+  - id: prologue
+    slugline: "INT. ARCHIVE ROOM - NIGHT"
+    location: archive_room
+    on_stage: [host_narrator]
+    voice_mode: on_camera
+  - id: act1
+    slugline: "EXT. COURTYARD - DUSK"
+    location: courtyard
+    on_stage: [protagonist_a] # host is in V.O. — NOT on stage!
+    props: [key_object]
+    voice_mode: vo
+
+shots:
+  - id: p01_host_open
+    scene: prologue
+    shot: "Medium shot of the host seated at the desk opening an old register by candlelight"
+  - id: p02_act1_protagonist
+    scene: act1
+    shot: "Medium shot of protagonist_a inspecting key_object under dusk shadows"
+
+# -----------------------------------------------------------------------------
+# MODE B: persistent-canvas (e.g. en-contexto, tecnologia-sin-humo, dato-a-dato)
+# Replace cast/locations/scenes/shots above with:
+#
+# presenters:
+#   presenter_a:
+#     kind: presenter
+#     ref: channels/<channel-id>/assets/branding/<host-ref>.png
+# boards:
+#   main_board: "dark studio infographic board with clean geometric grid, no text"
+# beats:
+#   - id: b01_intro
+#     board: main_board
+#     presenter_on_screen: presenter_a   # or false for pure diagram/canvas
+#     visual_action: "presenter introduces the central question beside an empty diagram frame"
+# -----------------------------------------------------------------------------

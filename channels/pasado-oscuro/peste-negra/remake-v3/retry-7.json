@@ -1,0 +1,65 @@
+[
+  {
+    "id": "line-012",
+    "line": 12,
+    "category": "ciudad",
+    "seed": 8112,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. Full-bleed edge-to-edge wide shot spanning the entire 16:9 canvas with no margins or borders. Setting: 14th-century fortified stone town ramparts, 1347, limestone battlements, plain steel kettle helmets, wooden spears, wool tunics, zero anachronisms. Scene: Two anxious medieval watchmen leaning over a rugged wet stone parapet looking out across an empty fog-draped dirt road curving through barren hills with no army in sight, cold gray overcast daylight. no text, no lettering, no numbers, no captions, no watermark, no logo, no frame, no border, no split screen, no vertical bars, no collage, no modern objects, no photorealistic 3D, no beak plague mask."
+  },
+  {
+    "id": "line-121",
+    "line": 121,
+    "category": "paisaje",
+    "seed": 8221,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. Full-bleed edge-to-edge wide shot reaching all four corners of the 16:9 image with no white margin, no paper frame, and no borders. Setting: 14th-century European rural dirt crossroads, 1348, weathered mossy stone wayside cross, abandoned timber market stalls, misty rolling hills, zero anachronisms. Scene: Desolate empty medieval country road branching past a simple dark stone wayside cross into rolling fog-filled hills beneath heavy overcast pale gray clouds, quiet empty wheel-tracks across damp mud. no text, no lettering, no numbers, no captions, no watermark, no logo, no frame, no border, no cream margin, no split screen, no vertical bars, no collage, no modern objects, no photorealistic 3D."
+  },
+  {
+    "id": "line-148",
+    "line": 148,
+    "category": "paisaje",
+    "seed": 8248,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. Full-bleed edge-to-edge widescreen painting reaching every corner of the 16:9 frame. Pure visual artwork with completely blank clean dark sky and foreground. Setting: 14th-century Rhine river medieval walled town, winter twilight 1349, high limestone ramparts, snow-dusted dry fields, dark distant smoke, zero anachronisms. Scene: Wide somber establishing view outside medieval stone city walls at dusk as dark plumes of smoke and faint muted orange fireglow rise behind shadowed battlements against heavy slate-gray clouds and gentle falling ash. no text, no lettering, no words, no dates, no numbers, no captions, no subtitles, no watermark, no logo, no border, no frame, no split screen, no modern objects, no photorealistic 3D."
+  },
+  {
+    "id": "line-157",
+    "line": 157,
+    "category": "macro-cientifica",
+    "seed": 8257,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle silver rim light, restrained color saturation, deep atmospheric shadows, cinematic hand-painted animation still, antique natural-history ink-wash aesthetic. Continuous seamless dark slate background filling the entire 16:9 edge-to-edge canvas with no vertical bars, no frames, and no divided panels. Scene: Centered luminous translucent glass drop suspended against a smooth brooding charcoal-blue mist backdrop containing delicate faint pale rod-shaped microscopic silhouettes softly illuminated from the side, quiet scientific mystery. no text, no lettering, no numbers, no labels, no diagram, no chart, no watermark, no logo, no border, no frame, no split screen, no vertical bars, no collage, no photorealistic 3D."
+  },
+  {
+    "id": "line-159",
+    "line": 159,
+    "category": "macro-cientifica",
+    "seed": 8259,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, cool diffused side lighting, restrained color saturation, deep atmospheric shadows, cinematic hand-painted animation still, antique natural-history ink-wash aesthetic. Single continuous edge-to-edge wide macro view filling the entire 16:9 frame with no split panels, no vertical dividers, and no borders. Scene: Intimate single-frame close-up of a tiny dark medieval flea crouched sharply among coarse bristled charcoal-brown rodent fur strands over dusty pale straw in a dim wooden ship hold, crisp ink contours and cool muted silver light. no text, no lettering, no numbers, no labels, no diagram, no chart, no watermark, no logo, no border, no frame, no split screen, no vertical bars, no triptych, no collage, no photorealistic 3D."
+  },
+  {
+    "id": "line-167",
+    "line": 167,
+    "category": "paisaje",
+    "seed": 8267,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient twilight lighting, restrained color saturation, deep atmospheric shadows, cinematic hand-painted animation still. Single continuous edge-to-edge widescreen panorama filling the entire 16:9 frame with no vertical bars, no borders, and no split panels. Scene: Bleak wide medieval hilltop crossroads shrouded in cold rolling twilight fog, one lone tall dark cloaked silhouette standing quietly near an ancient weathered stone way-marker overlooking empty misty valleys, timeless somber stillness. no text, no lettering, no numbers, no captions, no watermark, no logo, no border, no frame, no split screen, no vertical bars, no triptych, no collage, no modern objects, no photorealistic 3D."
+  },
+  {
+    "id": "line-220",
+    "line": 220,
+    "category": "interior",
+    "seed": 8320,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, diffused cool evening window light with subtle warm amber accent, restrained color saturation, deep atmospheric shadows, cinematic hand-painted animation still. Single continuous full-bleed edge-to-edge wide interior shot filling all four edges of the 16:9 frame with no margins, no gray strips, no vertical bars, and no borders. Setting: 14th-century medieval wooden archive study at dusk, oak desk, thick closed leather-bound chronicle with brass clasps, rolled blank parchment, stone wall, tall mullioned window, zero anachronisms. Scene: Quiet contemplative wide view of a historian's oak table holding a heavy closed leather chronicle secured with aged brass clasps beside blank rolled parchment and stone bookshelves in calm evening light. no text, no lettering, no numbers, no captions, no watermark, no logo, no border, no frame, no gray bar, no split screen, no vertical bars, no collage, no modern objects, no photorealistic 3D."
+  }
+]

@@ -1,0 +1,158 @@
+{
+  "title": "mito_v3_patch",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "dato-mito-v3",
+      "text": "Si tiembla fuerte, nunca te metas bajo una mesa.",
+      "file": "line-0000.wav",
+      "duration_s": 3.492,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1013
+    },
+    {
+      "index": 1,
+      "voice": "dato-mito-v3",
+      "text": "Acuéstate al lado del sofá, porque ahí queda un hueco.",
+      "file": "line-0001.wav",
+      "duration_s": 3.202,
+      "pause_after_ms": 600,
+      "trimmed_ms": 908
+    },
+    {
+      "index": 2,
+      "voice": "dato-mito-v3",
+      "text": "Un momento.",
+      "file": "line-0002.wav",
+      "duration_s": 2.652,
+      "pause_after_ms": 600,
+      "trimmed_ms": 494
+    },
+    {
+      "index": 3,
+      "voice": "dato-mito-v3",
+      "text": "¿Por qué tanta gente lo sigue compartiendo para salvar vidas?",
+      "file": "line-0003.wav",
+      "duration_s": 5.573,
+      "pause_after_ms": 750,
+      "trimmed_ms": 290
+    },
+    {
+      "index": 4,
+      "voice": "dato-mito-v3",
+      "text": "Y justo al costado de un sofá o un archivador pesado, la losa formaría un triángulo vacío donde caber.",
+      "file": "line-0004.wav",
+      "duration_s": 6.331,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1088
+    },
+    {
+      "index": 5,
+      "voice": "dato-mito-v3",
+      "text": "O sea, hay una pequeña ventana entre el primer aviso y la sacudida.",
+      "file": "line-0005.wav",
+      "duration_s": 4.65,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1050
+    },
+    {
+      "index": 6,
+      "voice": "dato-mito-v3",
+      "text": "Entonces, cuando la gente muere en un gran terremoto, ¿qué causa esa diferencia tan brutal?",
+      "file": "line-0006.wav",
+      "duration_s": 6.034,
+      "pause_after_ms": 750,
+      "trimmed_ms": 514
+    },
+    {
+      "index": 7,
+      "voice": "dato-mito-v3",
+      "text": "Espera, si me meto bajo la mesa, ¿no quedo en peligro si cae todo?",
+      "file": "line-0007.wav",
+      "duration_s": 5.298,
+      "pause_after_ms": 750,
+      "trimmed_ms": 809
+    },
+    {
+      "index": 8,
+      "voice": "dato-mito-v3",
+      "text": "¿Y el marco de la puerta?",
+      "file": "line-0008.wav",
+      "duration_s": 1.49,
+      "pause_after_ms": 750,
+      "trimmed_ms": 1018
+    },
+    {
+      "index": 9,
+      "voice": "dato-mito-v3",
+      "text": "Claro, entonces el supuesto hueco ni siquiera está quieto mientras tiembla.",
+      "file": "line-0009.wav",
+      "duration_s": 5.899,
+      "pause_after_ms": 600,
+      "trimmed_ms": 846
+    },
+    {
+      "index": 10,
+      "voice": "dato-mito-v3",
+      "text": "A muchos nos enseñaron eso.",
+      "file": "line-0010.wav",
+      "duration_s": 2.075,
+      "pause_after_ms": 600,
+      "trimmed_ms": 920
+    },
+    {
+      "index": 11,
+      "voice": "dato-mito-v3",
+      "text": "Hasta en fotos viejas se ven marcos de puerta en pie.",
+      "file": "line-0011.wav",
+      "duration_s": 3.67,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1078
+    },
+    {
+      "index": 12,
+      "voice": "dato-mito-v3",
+      "text": "Vale, en un edificio moderno queda claro.",
+      "file": "line-0012.wav",
+      "duration_s": 2.779,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1087
+    },
+    {
+      "index": 13,
+      "voice": "dato-mito-v3",
+      "text": "Pero ojo con esto.",
+      "file": "line-0013.wav",
+      "duration_s": 2.47,
+      "pause_after_ms": 600,
+      "trimmed_ms": 595
+    },
+    {
+      "index": 14,
+      "voice": "dato-mito-v3",
+      "text": "¿Qué pasa en una casa de adobe o ladrillo sin refuerzo?",
+      "file": "line-0014.wav",
+      "duration_s": 5.554,
+      "pause_after_ms": 750,
+      "trimmed_ms": 356
+    },
+    {
+      "index": 15,
+      "voice": "dato-mito-v3",
+      "text": "Entonces, si el muro es frágil, ¿de qué sirve agacharse y cubrirse?",
+      "file": "line-0015.wav",
+      "duration_s": 4.545,
+      "pause_after_ms": 750,
+      "trimmed_ms": 320
+    },
+    {
+      "index": 16,
+      "voice": "dato-mito-v3",
+      "text": "Al final el mito sonaba ingenioso, pero no aguantó el movimiento real de la habitación.",
+      "file": "line-0016.wav",
+      "duration_s": 5.52,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1341
+    }
+  ]
+}

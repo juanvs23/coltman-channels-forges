@@ -1,0 +1,7 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "instruct": "Hombre de 34 años, voz masculina natural y conversacional, timbre medio-grave cálido y cercano, habla como un amigo curioso que cuenta una idea popular con convicción tranquila, sin sonar a villano ni a locutor de terror, dicción clara, español neutro latinoamericano.",
+  "preview_text": "Yo lo escuché por primera vez hace años, en un mensaje que todo el mundo reenviaba con total seguridad. Sonaba tan lógico que nadie se detenía a dudarlo: si lo dice un experto en una cadena viral y la imagen tiene sentido, ¿por qué tendría alguien que comprobar si de verdad ocurre así?",
+  "language": "Spanish",
+  "seed": null
+}

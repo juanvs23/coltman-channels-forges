@@ -1,0 +1,75 @@
+{
+  "channel": "el-umbral",
+  "channel_alias": "el-umbral",
+  "uses_ai": true,
+  "language": "es",
+  "category_id": "24",
+  "privacy": "private",
+  "long": {
+    "file": "renders/el-silbon-v3-delivery.mp4",
+    "thumbnail": "thumbnail/thumb-1280x720.png",
+    "title": "El Silbón: si el silbido suena lejos, ya está encima | Relato de terror llanero",
+    "description": "En los llanos no se defiende una casa con cercas de hierro ni con cerraduras caras. Cuando Darío Salcedo volvió a la finca de su padre para venderla rápido, decidió que las viejas costumbres no servían para nada. Esa noche de octubre no rompió una superstición: rompió el trato.\n\nCapítulos:\n0:00 Prólogo — Lo que el llano no perdona\n1:48 Acto I — La herencia y la risa\n11:41 Acto II — La casa a solas\n24:08 Acto III — El alivio equivocado\n37:45 Epílogo — La mañana siguiente\n\nEstás cruzando El Umbral.\nSuscríbete para más relatos de mitos, terror y suspenso.\n\nDeclaración de IA: este video utiliza narración, arte visual y música asistidos por inteligencia artificial.",
+    "tags": [
+      "El Silbon",
+      "terror llanero",
+      "leyendas de terror",
+      "relatos de terror",
+      "El Umbral",
+      "mitos latinoamericanos",
+      "suspenso"
+    ],
+    "publish_at": "2026-12-30T23:00:00Z",
+    "video_id": "E451bzMDqk4",
+    "url": "https://youtu.be/E451bzMDqk4",
+    "thumbnail_status": "uploaded"
+  },
+  "shorts": [
+    {
+      "file": "shorts/s1/el-silbon-s1-rompio-el-trato-delivery.mp4",
+      "linked_long": true,
+      "title": "El Silbón: no rompió una superstición, rompió el trato #shorts #terror",
+      "description": "El llano tiene reglas más viejas que los pueblos. Darío decidió ignorarlas la noche equivocada.\n\nSuscríbete a El Umbral.\n\nVideo completo: https://youtu.be/E451bzMDqk4",
+      "tags": [
+        "El Silbon",
+        "shorts",
+        "terror",
+        "El Umbral"
+      ],
+      "publish_at": "2027-01-01T23:00:00Z",
+      "video_id": "p13iFiUEkr4",
+      "url": "https://youtu.be/p13iFiUEkr4"
+    },
+    {
+      "file": "shorts/s2/el-silbon-s2-el-silbido-lejano-delivery.mp4",
+      "linked_long": true,
+      "title": "Si el silbido suena lejos… ya está encima | El Silbón #shorts #terror",
+      "description": "Entre las doce y veinte y la una menos cuarto no pasó nada. Esa parte fue peor.\n\nSuscríbete a El Umbral.\n\nVideo completo: https://youtu.be/E451bzMDqk4",
+      "tags": [
+        "El Silbon",
+        "shorts",
+        "terror",
+        "El Umbral"
+      ],
+      "publish_at": "2027-01-03T23:00:00Z",
+      "video_id": "xWwFid8SfWA",
+      "url": "https://youtu.be/xWwFid8SfWA"
+    },
+    {
+      "file": "shorts/s3/el-silbon-s3-el-boleto-en-el-umbral-delivery.mp4",
+      "linked_long": true,
+      "title": "No había sangre… solo un boleto con barro en la puerta #shorts #terror",
+      "description": "Efraín entró sin apuro a la mañana siguiente y encontró el boleto pegado a la tabla húmeda del umbral.\n\nSuscríbete a El Umbral.\n\nVideo completo: https://youtu.be/E451bzMDqk4",
+      "tags": [
+        "El Silbon",
+        "shorts",
+        "terror",
+        "El Umbral"
+      ],
+      "publish_at": "2027-01-05T23:00:00Z",
+      "video_id": "1DTIAL5BXfY",
+      "url": "https://youtu.be/1DTIAL5BXfY"
+    }
+  ],
+  "channel_id": "UCrTqmNjwyq_OyQ2FPeCImnA"
+}

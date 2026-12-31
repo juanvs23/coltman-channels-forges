@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>En Contexto — Audición de Voces Masculinas en Reserva</title>
+<link rel="stylesheet" href="../../templates/components/tokens.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background-color: var(--ec-bg);
+    background-image:
+      linear-gradient(to right, var(--ec-bg-grid) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--ec-bg-grid) 1px, transparent 1px);
+    background-size: 40px 40px;
+    color: var(--ec-ink);
+    font-family: var(--ec-font-body);
+    padding: 30px 36px 48px;
+    max-width: 980px;
+    margin: 0 auto;
+  }
+  .head {
+    display: flex; align-items: center; gap: 16px;
+    border-bottom: 2.5px solid var(--ec-ink);
+    padding-bottom: 16px; margin-bottom: 22px;
+  }
+  .head img { width: 58px; height: 58px; border-radius: 50%; border: 2px solid var(--ec-blue); }
+  .head h1 { font-family: var(--ec-font-display); font-weight: 900; font-size: 24px; letter-spacing: -0.02em; }
+  .head p { font-size: 13px; color: var(--ec-ink-soft); margin-top: 2px; }
+  .card {
+    position: relative;
+    background: var(--ec-surface);
+    border: var(--ec-border);
+    border-radius: var(--ec-radius-lg);
+    box-shadow: var(--ec-shadow-blue);
+    padding: 18px 20px;
+    margin-bottom: 16px;
+  }
+  .card.top { border-color: var(--ec-ink); background: #FFFDF2; }
+  .card.top::after {
+    content: ""; position: absolute; top: -6px; right: -6px;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--ec-red); border: 2.5px solid var(--ec-bg);
+  }
+  .row { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; }
+  .title { font-family: var(--ec-font-display); font-weight: 900; font-size: 17px; display: flex; align-items: center; gap: 10px; }
+  .tag {
+    font-family: var(--ec-font-mono); font-size: 10px; font-weight: 800;
+    padding: 3px 8px; border-radius: var(--ec-radius-xs);
+    text-transform: uppercase; letter-spacing: 0.04em;
+  }
+  .tag.rec { background: var(--ec-yellow); color: var(--ec-ink); border: 1.5px solid var(--ec-ink); }
+  .tag.alt { background: var(--ec-blue-soft); color: var(--ec-blue); }
+  .tag.dim { background: var(--ec-surface-alt); color: var(--ec-ink-soft); }
+  .metrics { font-family: var(--ec-font-mono); font-size: 11px; color: var(--ec-ink-soft); }
+  .desc { font-size: 13px; color: var(--ec-ink-soft); margin-bottom: 12px; line-height: 1.4; }
+  audio { width: 100%; height: 40px; border-radius: 8px; }
+  .note {
+    margin-top: 20px; padding: 14px 16px;
+    background: var(--ec-ink); color: #FFFFFF;
+    border-radius: var(--ec-radius-md); font-size: 12.5px; line-height: 1.5;
+  }
+  .note b { color: var(--ec-yellow); }
+</style>
+</head>
+<body>
+  <div class="head">
+    <img src="../logos/avatar-800.png" alt="En Contexto">
+    <div>
+      <h1>En Contexto — Audición de Voces Masculinas (en reserva)</h1>
+      <p>Muestras reales existentes en disco (sin duplicar WAVs) · Decide siempre por oído: cercanía, agilidad, chispa sarcástica y caída a modo crisis.</p>
+    </div>
+  </div>
+
+  <div class="card top">
+    <div class="row">
+      <div class="title">1. res-m-calida-125 <span class="tag rec">★ #1 Recomendada</span></div>
+      <div class="metrics">124.5 Hz · span 10.80 st · 19.3 s</div>
+    </div>
+    <p class="desc">Mejor encaje teórico para noticias explicadas: medio-cálida, expresiva, buen rango para ironía y solidez para modo crisis.</p>
+    <audio controls preload="metadata" src="../../../dato-a-dato/branding/audio/reserve/res-m-calida-125.wav"></audio>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <div class="title">2. res-m-media-134 <span class="tag alt">#2 Alternativa ágil</span></div>
+      <div class="metrics">133.5 Hz · span 10.09 st</div>
+    </div>
+    <p class="desc">Más joven, limpia y conversacional (estilo <i>Noticias Ilustradas / Vox</i>). Escuchar si mantiene peso en modo crisis.</p>
+    <audio controls preload="metadata" src="../../../dato-a-dato/branding/audio/reserve/res-m-media-134.wav"></audio>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <div class="title">3. dato-mito (v1/take-3) <span class="tag alt">#3 Máximo rango</span></div>
+      <div class="metrics">149.0 Hz · span 11.14 st · sin EQ</div>
+    </div>
+    <p class="desc">Ex-oficial de reserva (no salió en los episodios v3 de <i>Dato vs Dato</i>). Mayor variación tonal para ironía.</p>
+    <audio controls preload="metadata" src="../../../dato-a-dato/branding/audio/selected/dato-mito-ref.wav"></audio>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <div class="title">res-m-grave-114 <span class="tag dim">Comparativa (plana)</span></div>
+      <div class="metrics">113.6 Hz · span 6.30 st</div>
+    </div>
+    <p class="desc">Grave y sobria; menor variación tonal (riesgo de sonar a telediario rígido).</p>
+    <audio controls preload="metadata" src="../../../dato-a-dato/branding/audio/reserve/res-m-grave-114.wav"></audio>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <div class="title">res-m-protagonista-98 <span class="tag dim">Comparativa (muy grave)</span></div>
+      <div class="metrics">97.5 Hz · span 8.10 st</div>
+    </div>
+    <p class="desc">Más cerca del registro solemne de <i>Pasado Oscuro / Inmaterium</i>.</p>
+    <audio controls preload="metadata" src="../../../dato-a-dato/branding/audio/reserve/res-m-protagonista-98.wav"></audio>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <div class="title">res-m-suave-219 <span class="tag dim">Comparativa (suave)</span></div>
+      <div class="metrics">oído: masculina suave · span 7.90 st</div>
+    </div>
+    <p class="desc">Tono muy suave; puede faltarle filo para el sarcasmo ágil.</p>
+    <audio controls preload="metadata" src="../../../dato-a-dato/branding/audio/reserve/res-m-suave-219.wav"></audio>
+  </div>
+
+  <div class="note">
+    <b>Nota:</b> Estas son las tomas de referencia ya guardadas en <code>voice-forge</code>. Cuando elijas tu favorita (o si ninguna te convence), el siguiente paso es probarla leyendo un <b>mini guion real de En Contexto</b> (hook-noticia + remate sarcástico + frase sobria de modo crisis) o diseñar una toma nueva.
+  </div>
+</body>
+</html>

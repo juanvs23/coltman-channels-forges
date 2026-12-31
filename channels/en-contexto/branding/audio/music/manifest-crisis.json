@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "epica-crisis-a",
+    "bpm": 96,
+    "key_scale": "D minor",
+    "duration": 60,
+    "elapsed_s": 16.3,
+    "library_wav": "/mnt/1TB/IA/music-library/2026-12-26/strong-epic-dark-cinematic-war-march-und-33212745/audio.wav",
+    "copied_wav": "/mnt/1TB/IA/video-channels/channel-studio/channels/en-contexto/branding/audio/music/epica-crisis-a-60s.wav",
+    "normalization": {
+      "measured_lufs": -13.8,
+      "applied_gain_db": -4.2,
+      "target_lufs": -18.0
+    },
+    "prompt": "strong epic dark cinematic war march underscore, intense geopolitical conflict documentary music, heavy pounding taiko war drums and deep booming timpani, fierce driving low string staccato ostinato, bold powerful low brass horn swells and dramatic hits, serious imposing urgency from the very first second, tense dark dramatic orchestra, high impact news crisis energy, instrumental orchestral music only, no vocals, no lyrics, no soft ambient pads, no electronic chill beat, no cheerful major triumph, no pop"
+  },
+  {
+    "slug": "epica-crisis-b",
+    "bpm": 108,
+    "key_scale": "C minor",
+    "duration": 60,
+    "elapsed_s": 15.2,
+    "library_wav": "/mnt/1TB/IA/music-library/2026-12-26/powerful-urgent-epic-orchestral-crisis-u-52b426ea/audio.wav",
+    "copied_wav": "/mnt/1TB/IA/video-channels/channel-studio/channels/en-contexto/branding/audio/music/epica-crisis-b-60s.wav",
+    "normalization": {
+      "measured_lufs": -14.0,
+      "applied_gain_db": -4.0,
+      "target_lufs": -18.0
+    },
+    "prompt": "powerful urgent epic orchestral crisis underscore, dramatic breaking war news documentary tension, relentless heavy cinematic percussion hits and rhythmic snare march, aggressive fast string ensemble ostinato, soaring tense violin motif over dark massive brass stabs, sub-bass cinematic weight, strong commanding energy right from the start, serious high-stakes atmosphere, instrumental background music only, no vocals, no lyrics, no soft synth chill, no upbeat happy fanfare, no acoustic guitar"
+  }
+]

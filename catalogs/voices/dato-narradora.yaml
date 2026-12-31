@@ -1,0 +1,9 @@
+# dato-narradora — Dato vs Dato's primary narrator (DATO, female) since
+# 2026-12-24: warm, round, darker-timbred female science communicator chosen
+# by the operator's ear (reference 218.1 Hz median pitch, 2307 Hz spectral
+# centroid, 0.694 voiced ratio; v2 take-4). Confronts the popular myth with
+# verifiable scientific evidence. Identity only; delivery pacing lives in
+# `deliveries/`. Provenance and rendering engine stay outside `catalogs/`.
+language: es
+pitch: medium
+timbre: [warm, smooth, clear]

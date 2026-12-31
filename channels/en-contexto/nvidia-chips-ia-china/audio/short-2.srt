@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:05,645
+La nueva ley de chips de inteligencia artificial prohíbe exigir un botón de apagado remoto.
+
+2
+00:00:06,024 --> 00:00:11,656
+Mucho se habló de microchips que se apagan solos, pero el texto legal va en otra dirección.
+
+3
+00:00:12,015 --> 00:00:18,156
+El veintiuno de diciembre de dos mil veintiséis, la Cámara la aprobó trescientos treinta y uno a cero.
+
+4
+00:00:18,535 --> 00:00:25,372
+Antes eran órdenes ejecutivas; ahora cinco normas quedan soldadas en una sola ley federal.
+
+5
+00:00:25,730 --> 00:00:31,457
+Primero: para chips tope como Blackwell hacia China, rige la presunción de denegación.
+
+6
+00:00:31,816 --> 00:00:36,254
+En español simple: si pides venderlos allá, la respuesta base es no.
+
+7
+00:00:36,632 --> 00:00:41,927
+Los H doscientos pasan a revisión caso por caso con aviso de quince días al Congreso.
+
+8
+00:00:42,286 --> 00:00:48,445
+Segundo: los chips exportados tendrán un año para aplicar verificación aprobada de ubicación.
+
+9
+00:00:48,803 --> 00:00:57,423
+Sirven auditorías presenciales, certificaciones controladas por Estados Unidos, o señales hacia servidores de referencia.
+
+10
+00:00:57,802 --> 00:01:02,129
+Pero nada de freír el chip a distancia si alguien lo cambia de bodega.
+
+11
+00:01:02,508 --> 00:01:08,318
+Tercero: cierra la nube si cruzas doce millones de rendimiento total para clientes restringidos.
+
+12
+00:01:08,697 --> 00:01:14,138
+Y duplica sanciones civiles con diez años de prescripción para investigar desvíos.
+
+13
+00:01:14,517 --> 00:01:18,921
+Quieren saber dónde duerme cada servidor, aunque el truco ya esté en la nube.
+
+14
+00:01:19,320 --> 00:01:23,358
+Quién gana y quién pierde con esta ley lo tienes completo en el canal.

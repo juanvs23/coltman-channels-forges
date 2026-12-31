@@ -1,0 +1,24 @@
+{
+  "agent": "retention",
+  "stage": "retention",
+  "channel": "dato-a-dato",
+  "ctas": [
+    {
+      "id": "cta1",
+      "kind": "subscribe",
+      "after_scene": "s7",
+      "after_resolution": "r3",
+      "gap_ms": 1200,
+      "personalised_to": "h3",
+      "text": "Si te ayudó ver dónde cambia la respuesta en casas de adobe, suscríbete para probar el próximo mito."
+    },
+    {
+      "id": "cta2",
+      "kind": "end_screen",
+      "after_scene": "end",
+      "gap_ms": 1200,
+      "personalised_to": null,
+      "text": "Y si quieres seguir desmontando creencias con física y fuentes verificables, aquí tienes el siguiente episodio."
+    }
+  ]
+}

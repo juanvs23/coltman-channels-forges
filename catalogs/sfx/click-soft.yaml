@@ -1,0 +1,10 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: click-soft
+category: ui
+duration_s: 0.37
+recommended_volume: 0.22
+default_offset_s: 0.0
+asset: assets/sfx/click-soft.mp3
+license: Pixabay Content License
+use: Quiet short click — low-key UI tap / soft selection. Short accent, sync exactly
+  to the on-screen action.

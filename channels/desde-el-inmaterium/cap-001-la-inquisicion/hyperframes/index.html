@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/cinzel-400-normal-latin.woff2') format('woff2');}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/cinzel-700-normal-latin.woff2') format('woff2');}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:900;font-display:swap;src:url('assets/fonts/cinzel-900-normal-latin.woff2') format('woff2');}
+@font-face{font-family:'IM Fell English';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/imfellenglish-400-normal-latin.woff2') format('woff2');}
+@font-face{font-family:'IM Fell English';font-style:italic;font-weight:400;font-display:swap;src:url('assets/fonts/imfellenglish-400-italic-latin.woff2') format('woff2');}
+:root{--ground:#050505;--ink:#efe4cf;--muted:#b8a88a;--gold:#d4af37;--red:#8b1e1e;--font-display:'Cinzel',Georgia,serif;--font-body:'IM Fell English',Georgia,serif;}
+*{margin:0;padding:0;box-sizing:border-box} html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:var(--ground)}
+#root{width:100%;height:100%;position:relative;overflow:hidden;background:var(--ground);font-family:var(--font-display)}
+.clip{position:absolute;inset:0}.layer{position:absolute;inset:0}
+.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vignette{position:absolute;inset:0;box-shadow:inset 0 0 240px rgba(0,0,0,.9);pointer-events:none}
+.grain{position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0,rgba(255,255,255,.018) 1px,transparent 1px,transparent 3px);mix-blend-mode:overlay;opacity:.35;pointer-events:none}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px 160px}
+.titlecard{position:absolute;left:96px;top:72px;max-width:1000px}.titlecard .k{font-size:18px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;font-weight:700;margin-bottom:8px}
+.titlecard .t{font-size:64px;line-height:1.0;color:var(--ink);text-transform:uppercase;font-weight:700;text-shadow:0 4px 24px rgba(0,0,0,.9)}.titlecard .s{margin-top:10px;font-size:24px;color:#d8ccb8;font-family:var(--font-body)}
+.emblem-sm{position:absolute;right:96px;top:72px;width:96px;height:96px;border-radius:50%;object-fit:cover;border:1px solid rgba(212,175,55,.5)}
+.lt{position:absolute;left:96px;bottom:96px;max-width:980px}.lt .bar{display:flex;gap:16px;align-items:center;background:linear-gradient(90deg,rgba(20,16,14,.96),rgba(20,16,14,.58));border-left:6px solid var(--gold);padding:18px 28px 18px 20px;box-shadow:0 8px 30px rgba(0,0,0,.6)}.lt .lt-emblem{width:64px;height:64px;object-fit:cover;border:1px solid rgba(212,175,55,.35);flex:0 0 auto}
+.lt .lt-k{font-size:16px;letter-spacing:.26em;color:#d4af37;text-transform:uppercase;font-weight:700;margin-bottom:6px}.lt .lt-t{font-size:38px;line-height:1.1;color:#f0e6d2;text-transform:uppercase;font-weight:700}
+.lt .lt-s{margin-top:8px;font-size:24px;color:#d8ccb8;font-family:var(--font-body);line-height:1.25}
+.folio{position:absolute;inset:120px 180px;border:1px solid rgba(212,175,55,.35);background:linear-gradient(180deg,rgba(32,26,22,.88),rgba(12,10,9,.94));padding:54px 64px}
+.folio .case{font-size:24px;letter-spacing:.32em;color:var(--gold);text-transform:uppercase;font-weight:700}.folio h3{margin:18px 0 14px;font-size:68px;line-height:1.06;color:var(--ink);text-transform:uppercase;font-weight:700;max-width:1200px}
+.meta{margin-top:26px;display:grid;grid-template-columns:260px 1fr;gap:14px 24px;font-size:30px;font-family:var(--font-body)}.meta .k{color:var(--gold);letter-spacing:.08em;text-transform:uppercase;font-size:20px;align-self:center;font-family:var(--font-display);font-weight:700}.meta .v{color:#ddd0b7;border-bottom:1px solid rgba(212,175,55,.18);padding-bottom:6px}
+.redline{position:absolute;left:34px;top:30px;bottom:30px;width:3px;background:linear-gradient(var(--red),transparent);opacity:.75}.stamp{position:absolute;top:34px;right:38px;width:150px;height:150px;border-radius:50%;object-fit:cover;mix-blend-mode:lighten;opacity:.95}
+.seal-wrap{position:relative;width:420px;height:420px;margin:0 auto 18px}.seal-wrap img{width:100%;height:100%;object-fit:cover;border-radius:50%;box-shadow:0 10px 40px rgba(0,0,0,.75)}
+.crack{position:absolute;left:50%;top:10%;bottom:12%;width:5px;background:linear-gradient(180deg,transparent,#0f0a0a 10%,#2a1212 50%,#120808 90%,transparent);transform:translateX(-50%) rotate(7deg)}
+.crack:before,.crack:after{content:"";position:absolute;background:#1a0d0d;height:4px}.crack:before{width:92px;top:35%;left:-14px;transform:rotate(-35deg)}.crack:after{width:62px;top:62%;right:-10px;transform:rotate(28deg)}
+.motto{font-size:42px;letter-spacing:.18em;color:#e7d8b8;text-transform:uppercase;margin-top:8px;font-weight:700}.motto-sub{font-size:22px;letter-spacing:.24em;color:var(--muted);margin-top:14px;text-transform:uppercase}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="1815" data-width="1920" data-height="1080" data-fps="30">
+  <div id="scene-s1" class="clip" data-start="0.0" data-duration="19.17" data-track-index="0"><div id="s1-inner" class="layer" style="opacity:0"><img id="s1" class="bgimg" src="assets/images/protagonista-archivo-01.jpg" alt="s1" /></div></div>
+  <div id="scene-s2" class="clip" data-start="19.17" data-duration="19.17" data-track-index="0"><div id="s2-inner" class="layer" style="opacity:0"><img id="s2" class="bgimg" src="assets/images/protagonista-tomo-01.jpg" alt="s2" /></div></div>
+  <div id="scene-s3" class="clip" data-start="38.34" data-duration="19.17" data-track-index="0"><div id="s3-inner" class="layer" style="opacity:0"><img id="s3" class="bgimg" src="assets/images/remake/p01-archivo-oscuro.jpg" alt="s3" /></div></div>
+  <div id="scene-s4" class="clip" data-start="57.5" data-duration="19.17" data-track-index="0"><div id="s4-inner" class="layer" style="opacity:0"><img id="s4" class="bgimg" src="assets/images/remake/p02-sello-inquisicion.jpg" alt="s4" /></div></div>
+  <div id="scene-s5" class="clip" data-start="76.67" data-duration="19.17" data-track-index="0"><div id="s5-inner" class="layer" style="opacity:0"><img id="s5" class="bgimg" src="assets/images/remake/p03-multitud-imperial.jpg" alt="s5" /></div></div>
+  <div id="scene-s6" class="clip" data-start="95.84" data-duration="19.17" data-track-index="0"><div id="s6-inner" class="layer" style="opacity:0"><img id="s6" class="bgimg" src="assets/images/03-wh40k-cathedral-nano2.jpg" alt="s6" /></div></div>
+  <div id="scene-s7" class="clip" data-start="115.0" data-duration="19.17" data-track-index="0"><div id="s7-inner" class="layer" style="opacity:0"><img id="s7" class="bgimg" src="assets/images/04-wh40k-void-war-nano2.jpg" alt="s7" /></div></div>
+  <div id="scene-s8" class="clip" data-start="134.17" data-duration="19.17" data-track-index="0"><div id="s8-inner" class="layer" style="opacity:0"><img id="s8" class="bgimg" src="assets/images/emblema-archivo-v1.jpg" alt="s8" /></div></div>
+  <div id="scene-s9" class="clip" data-start="153.34" data-duration="22.12" data-track-index="0"><div id="s9-inner" class="layer" style="opacity:0"><img id="s9" class="bgimg" src="assets/images/remake/c1-callejon-disturbios.jpg" alt="s9" /></div></div>
+  <div id="scene-s10" class="clip" data-start="175.46" data-duration="22.12" data-track-index="0"><div id="s10-inner" class="layer" style="opacity:0"><img id="s10" class="bgimg" src="assets/images/remake/c1-limusina.jpg" alt="s10" /></div></div>
+  <div id="scene-s11" class="clip" data-start="197.58" data-duration="22.12" data-track-index="0"><div id="s11-inner" class="layer" style="opacity:0"><img id="s11" class="bgimg" src="assets/images/remake/c1-vendedor-atrapado.jpg" alt="s11" /></div></div>
+  <div id="scene-s12" class="clip" data-start="219.7" data-duration="22.12" data-track-index="0"><div id="s12-inner" class="layer" style="opacity:0"><img id="s12" class="bgimg" src="assets/images/remake/c1-emboscada.jpg" alt="s12" /></div></div>
+  <div id="scene-s13" class="clip" data-start="241.82" data-duration="22.12" data-track-index="0"><div id="s13-inner" class="layer" style="opacity:0"><img id="s13" class="bgimg" src="assets/images/remake/c1-escolta-superada.jpg" alt="s13" /></div></div>
+  <div id="scene-s14" class="clip" data-start="263.94" data-duration="22.12" data-track-index="0"><div id="s14-inner" class="layer" style="opacity:0"><img id="s14" class="bgimg" src="assets/images/remake/c1-%20servoarmadura.jpg" alt="s14" /></div></div>
+  <div id="scene-s15" class="clip" data-start="286.07" data-duration="22.12" data-track-index="0"><div id="s15-inner" class="layer" style="opacity:0"><img id="s15" class="bgimg" src="assets/images/remake/c1-vail-dispara.jpg" alt="s15" /></div></div>
+  <div id="scene-s16" class="clip" data-start="308.19" data-duration="22.12" data-track-index="0"><div id="s16-inner" class="layer" style="opacity:0"><img id="s16" class="bgimg" src="assets/images/remake/c1-vail-rostro.jpg" alt="s16" /></div></div>
+  <div id="scene-s17" class="clip" data-start="330.31" data-duration="22.12" data-track-index="0"><div id="s17-inner" class="layer" style="opacity:0"><img id="s17" class="bgimg" src="assets/images/remake/c1-granada-fuego.jpg" alt="s17" /></div></div>
+  <div id="scene-s18" class="clip" data-start="352.43" data-duration="22.12" data-track-index="0"><div id="s18-inner" class="layer" style="opacity:0"><img id="s18" class="bgimg" src="assets/images/remake/c1-fuego-purga.jpg" alt="s18" /></div></div>
+  <div id="scene-s19" class="clip" data-start="374.55" data-duration="22.12" data-track-index="0"><div id="s19-inner" class="layer" style="opacity:0"><img id="s19" class="bgimg" src="assets/images/remake/vail-rescue.jpg" alt="s19" /></div></div>
+  <div id="scene-s20" class="clip" data-start="396.67" data-duration="22.12" data-track-index="0"><div id="s20-inner" class="layer" style="opacity:0"><img id="s20" class="bgimg" src="assets/images/remake/c1-mano-extendida.jpg" alt="s20" /></div></div>
+  <div id="scene-s21" class="clip" data-start="418.79" data-duration="22.12" data-track-index="0"><div id="s21-inner" class="layer" style="opacity:0"><img id="s21" class="bgimg" src="assets/images/remake/c1-evacuacion.jpg" alt="s21" /></div></div>
+  <div id="scene-s22" class="clip" data-start="440.91" data-duration="22.12" data-track-index="0"><div id="s22-inner" class="layer" style="opacity:0"><img id="s22" class="bgimg" src="assets/images/remake/c1-lanzadera.jpg" alt="s22" /></div></div>
+  <div id="scene-s23" class="clip" data-start="463.03" data-duration="22.12" data-track-index="0"><div id="s23-inner" class="layer" style="opacity:0"><img id="s23" class="bgimg" src="assets/images/remake/c1-horizonte-tiranido.jpg" alt="s23" /></div></div>
+  <div id="scene-s24" class="clip" data-start="485.15" data-duration="22.12" data-track-index="0"><div id="s24-inner" class="layer" style="opacity:0"><img id="s24" class="bgimg" src="assets/images/remake/c1-callejon-vacio.jpg" alt="s24" /></div></div>
+  <div id="scene-s25" class="clip" data-start="507.28" data-duration="22.12" data-track-index="0"><div id="s25-inner" class="layer" style="opacity:0"><img id="s25" class="bgimg" src="assets/images/caso1-vail-genestealers.jpg" alt="s25" /></div></div>
+  <div id="scene-s26" class="clip" data-start="529.4" data-duration="22.12" data-track-index="0"><div id="s26-inner" class="layer" style="opacity:0"><img id="s26" class="bgimg" src="assets/images/caso1-vail-servoarmadura.jpg" alt="s26" /></div></div>
+  <div id="scene-s27" class="clip" data-start="551.52" data-duration="22.12" data-track-index="0"><div id="s27-inner" class="layer" style="opacity:0"><img id="s27" class="bgimg" src="assets/images/caso1-evacuacion-rampa.jpg" alt="s27" /></div></div>
+  <div id="scene-s28" class="clip" data-start="573.64" data-duration="22.12" data-track-index="0"><div id="s28-inner" class="layer" style="opacity:0"><img id="s28" class="bgimg" src="assets/images/remake/short-hook-vail.jpg" alt="s28" /></div></div>
+  <div id="scene-s29" class="clip" data-start="595.76" data-duration="22.12" data-track-index="0"><div id="s29-inner" class="layer" style="opacity:0"><img id="s29" class="bgimg" src="assets/images/remake/short-hook-vail-2.jpg" alt="s29" /></div></div>
+  <div id="scene-s30" class="clip" data-start="617.88" data-duration="22.13" data-track-index="0"><div id="s30-inner" class="layer" style="opacity:0"><img id="s30" class="bgimg" src="assets/images/remake/c2-flota-tiranida.jpg" alt="s30" /></div></div>
+  <div id="scene-s31" class="clip" data-start="640.01" data-duration="22.13" data-track-index="0"><div id="s31-inner" class="layer" style="opacity:0"><img id="s31" class="bgimg" src="assets/images/remake/c2-planeta-muere.jpg" alt="s31" /></div></div>
+  <div id="scene-s32" class="clip" data-start="662.14" data-duration="22.13" data-track-index="0"><div id="s32-inner" class="layer" style="opacity:0"><img id="s32" class="bgimg" src="assets/images/remake/c2-kryptman-estratega.jpg" alt="s32" /></div></div>
+  <div id="scene-s33" class="clip" data-start="684.27" data-duration="22.13" data-track-index="0"><div id="s33-inner" class="layer" style="opacity:0"><img id="s33" class="bgimg" src="assets/images/remake/c2-mapa-enjambre.jpg" alt="s33" /></div></div>
+  <div id="scene-s34" class="clip" data-start="706.4" data-duration="22.13" data-track-index="0"><div id="s34-inner" class="layer" style="opacity:0"><img id="s34" class="bgimg" src="assets/images/remake/c2-cordones-asteroide.jpg" alt="s34" /></div></div>
+  <div id="scene-s35" class="clip" data-start="728.53" data-duration="22.13" data-track-index="0"><div id="s35-inner" class="layer" style="opacity:0"><img id="s35" class="bgimg" src="assets/images/remake/c2-corredores-mina.jpg" alt="s35" /></div></div>
+  <div id="scene-s36" class="clip" data-start="750.66" data-duration="22.13" data-track-index="0"><div id="s36-inner" class="layer" style="opacity:0"><img id="s36" class="bgimg" src="assets/images/remake/c2-genestealers-sombras.jpg" alt="s36" /></div></div>
+  <div id="scene-s37" class="clip" data-start="772.79" data-duration="22.13" data-track-index="0"><div id="s37-inner" class="layer" style="opacity:0"><img id="s37" class="bgimg" src="assets/images/remake/c2-civiles-mineros.jpg" alt="s37" /></div></div>
+  <div id="scene-s38" class="clip" data-start="794.92" data-duration="22.13" data-track-index="0"><div id="s38-inner" class="layer" style="opacity:0"><img id="s38" class="bgimg" src="assets/images/remake/c2-boton-exterminatus.jpg" alt="s38" /></div></div>
+  <div id="scene-s39" class="clip" data-start="817.05" data-duration="22.13" data-track-index="0"><div id="s39-inner" class="layer" style="opacity:0"><img id="s39" class="bgimg" src="assets/images/remake/c2-orden-final.jpg" alt="s39" /></div></div>
+  <div id="scene-s40" class="clip" data-start="839.18" data-duration="22.13" data-track-index="0"><div id="s40-inner" class="layer" style="opacity:0"><img id="s40" class="bgimg" src="assets/images/remake/c2-torpedos-lanzados.jpg" alt="s40" /></div></div>
+  <div id="scene-s41" class="clip" data-start="861.31" data-duration="22.13" data-track-index="0"><div id="s41-inner" class="layer" style="opacity:0"><img id="s41" class="bgimg" src="assets/images/remake/c2-virus-orbita.jpg" alt="s41" /></div></div>
+  <div id="scene-s42" class="clip" data-start="883.44" data-duration="22.13" data-track-index="0"><div id="s42-inner" class="layer" style="opacity:0"><img id="s42" class="bgimg" src="assets/images/remake/c2-corredores-gas.jpg" alt="s42" /></div></div>
+  <div id="scene-s43" class="clip" data-start="905.56" data-duration="22.13" data-track-index="0"><div id="s43-inner" class="layer" style="opacity:0"><img id="s43" class="bgimg" src="assets/images/remake/chordelis-exterminatus.jpg" alt="s43" /></div></div>
+  <div id="scene-s44" class="clip" data-start="927.69" data-duration="22.13" data-track-index="0"><div id="s44-inner" class="layer" style="opacity:0"><img id="s44" class="bgimg" src="assets/images/remake/c2-enjambre-desvia.jpg" alt="s44" /></div></div>
+  <div id="scene-s45" class="clip" data-start="949.82" data-duration="22.13" data-track-index="0"><div id="s45-inner" class="layer" style="opacity:0"><img id="s45" class="bgimg" src="assets/images/remake/c2-sala-vacia.jpg" alt="s45" /></div></div>
+  <div id="scene-s46" class="clip" data-start="971.95" data-duration="22.13" data-track-index="0"><div id="s46-inner" class="layer" style="opacity:0"><img id="s46" class="bgimg" src="assets/images/remake/c2-ventanal-vacio.jpg" alt="s46" /></div></div>
+  <div id="scene-s47" class="clip" data-start="994.08" data-duration="22.13" data-track-index="0"><div id="s47-inner" class="layer" style="opacity:0"><img id="s47" class="bgimg" src="assets/images/remake/c2-manos-manchadas.jpg" alt="s47" /></div></div>
+  <div id="scene-s48" class="clip" data-start="1016.21" data-duration="22.13" data-track-index="0"><div id="s48-inner" class="layer" style="opacity:0"><img id="s48" class="bgimg" src="assets/images/remake/c2-balanza-planeta.jpg" alt="s48" /></div></div>
+  <div id="scene-s49" class="clip" data-start="1038.34" data-duration="22.13" data-track-index="0"><div id="s49-inner" class="layer" style="opacity:0"><img id="s49" class="bgimg" src="assets/images/caso2-hive-world-astilleros.jpg" alt="s49" /></div></div>
+  <div id="scene-s50" class="clip" data-start="1060.47" data-duration="22.13" data-track-index="0"><div id="s50-inner" class="layer" style="opacity:0"><img id="s50" class="bgimg" src="assets/images/caso2-evacuacion-muelles.jpg" alt="s50" /></div></div>
+  <div id="scene-s51" class="clip" data-start="1082.6" data-duration="22.13" data-track-index="0"><div id="s51-inner" class="layer" style="opacity:0"><img id="s51" class="bgimg" src="assets/images/caso2-niebla-devoravida.jpg" alt="s51" /></div></div>
+  <div id="scene-s52" class="clip" data-start="1104.73" data-duration="22.13" data-track-index="0"><div id="s52-inner" class="layer" style="opacity:0"><img id="s52" class="bgimg" src="assets/images/caso2-chordelis-virus.jpg" alt="s52" /></div></div>
+  <div id="scene-s53" class="clip" data-start="1126.86" data-duration="22.13" data-track-index="0"><div id="s53-inner" class="layer" style="opacity:0"><img id="s53" class="bgimg" src="assets/images/remake/short-hook-kryptman.jpg" alt="s53" /></div></div>
+  <div id="scene-s54" class="clip" data-start="1148.99" data-duration="22.13" data-track-index="0"><div id="s54-inner" class="layer" style="opacity:0"><img id="s54" class="bgimg" src="assets/images/remake/short-hook-kryptman-2.jpg" alt="s54" /></div></div>
+  <div id="scene-s55" class="clip" data-start="1171.12" data-duration="23.19" data-track-index="0"><div id="s55-inner" class="layer" style="opacity:0"><img id="s55" class="bgimg" src="assets/images/remake/c3-planeta-lluvia.jpg" alt="s55" /></div></div>
+  <div id="scene-s56" class="clip" data-start="1194.31" data-duration="23.19" data-track-index="0"><div id="s56-inner" class="layer" style="opacity:0"><img id="s56" class="bgimg" src="assets/images/remake/c3-lluvia-eterna.jpg" alt="s56" /></div></div>
+  <div id="scene-s57" class="clip" data-start="1217.5" data-duration="23.19" data-track-index="0"><div id="s57-inner" class="layer" style="opacity:0"><img id="s57" class="bgimg" src="assets/images/remake/c3-crucius-cansado.jpg" alt="s57" /></div></div>
+  <div id="scene-s58" class="clip" data-start="1240.69" data-duration="23.19" data-track-index="0"><div id="s58-inner" class="layer" style="opacity:0"><img id="s58" class="bgimg" src="assets/images/remake/c3-interrogatorio.jpg" alt="s58" /></div></div>
+  <div id="scene-s59" class="clip" data-start="1263.88" data-duration="23.19" data-track-index="0"><div id="s59-inner" class="layer" style="opacity:0"><img id="s59" class="bgimg" src="assets/images/remake/c3-documentos-caso.jpg" alt="s59" /></div></div>
+  <div id="scene-s60" class="clip" data-start="1287.07" data-duration="23.19" data-track-index="0"><div id="s60-inner" class="layer" style="opacity:0"><img id="s60" class="bgimg" src="assets/images/remake/c3-duda.jpg" alt="s60" /></div></div>
+  <div id="scene-s61" class="clip" data-start="1310.25" data-duration="23.19" data-track-index="0"><div id="s61-inner" class="layer" style="opacity:0"><img id="s61" class="bgimg" src="assets/images/remake/c3-liberacion-celda.jpg" alt="s61" /></div></div>
+  <div id="scene-s62" class="clip" data-start="1333.44" data-duration="23.19" data-track-index="0"><div id="s62-inner" class="layer" style="opacity:0"><img id="s62" class="bgimg" src="assets/images/remake/c3-sonrisa-ambigua.jpg" alt="s62" /></div></div>
+  <div id="scene-s63" class="clip" data-start="1356.63" data-duration="23.19" data-track-index="0"><div id="s63-inner" class="layer" style="opacity:0"><img id="s63" class="bgimg" src="assets/images/remake/c3-sombras-demonio.jpg" alt="s63" /></div></div>
+  <div id="scene-s64" class="clip" data-start="1379.82" data-duration="23.19" data-track-index="0"><div id="s64-inner" class="layer" style="opacity:0"><img id="s64" class="bgimg" src="assets/images/remake/greta-cell.jpg" alt="s64" /></div></div>
+  <div id="scene-s65" class="clip" data-start="1403.01" data-duration="23.19" data-track-index="0"><div id="s65-inner" class="layer" style="opacity:0"><img id="s65" class="bgimg" src="assets/images/remake/c3-culto-ciudad.jpg" alt="s65" /></div></div>
+  <div id="scene-s66" class="clip" data-start="1426.2" data-duration="23.19" data-track-index="0"><div id="s66-inner" class="layer" style="opacity:0"><img id="s66" class="bgimg" src="assets/images/remake/c3-ciudad-caos.jpg" alt="s66" /></div></div>
+  <div id="scene-s67" class="clip" data-start="1449.39" data-duration="23.19" data-track-index="0"><div id="s67-inner" class="layer" style="opacity:0"><img id="s67" class="bgimg" src="assets/images/remake/c3-crucius-horror.jpg" alt="s67" /></div></div>
+  <div id="scene-s68" class="clip" data-start="1472.58" data-duration="23.19" data-track-index="0"><div id="s68-inner" class="layer" style="opacity:0"><img id="s68" class="bgimg" src="assets/images/remake/c3-mascara-cae.jpg" alt="s68" /></div></div>
+  <div id="scene-s69" class="clip" data-start="1495.77" data-duration="23.19" data-track-index="0"><div id="s69-inner" class="layer" style="opacity:0"><img id="s69" class="bgimg" src="assets/images/remake/c3-mirada-culpa.jpg" alt="s69" /></div></div>
+  <div id="scene-s70" class="clip" data-start="1518.96" data-duration="23.19" data-track-index="0"><div id="s70-inner" class="layer" style="opacity:0"><img id="s70" class="bgimg" src="assets/images/remake/c3-pergamino-manchado.jpg" alt="s70" /></div></div>
+  <div id="scene-s71" class="clip" data-start="1542.15" data-duration="23.19" data-track-index="0"><div id="s71-inner" class="layer" style="opacity:0"><img id="s71" class="bgimg" src="assets/images/caso3-k4-rain.jpg" alt="s71" /></div></div>
+  <div id="scene-s72" class="clip" data-start="1565.33" data-duration="23.19" data-track-index="0"><div id="s72-inner" class="layer" style="opacity:0"><img id="s72" class="bgimg" src="assets/images/caso3-crucius-lluvia.jpg" alt="s72" /></div></div>
+  <div id="scene-s73" class="clip" data-start="1588.52" data-duration="23.19" data-track-index="0"><div id="s73-inner" class="layer" style="opacity:0"><img id="s73" class="bgimg" src="assets/images/caso3-greta-prisionera.jpg" alt="s73" /></div></div>
+  <div id="scene-s74" class="clip" data-start="1611.71" data-duration="23.19" data-track-index="0"><div id="s74-inner" class="layer" style="opacity:0"><img id="s74" class="bgimg" src="assets/images/caso3-vigilante-sombra.jpg" alt="s74" /></div></div>
+  <div id="scene-s75" class="clip" data-start="1634.9" data-duration="23.19" data-track-index="0"><div id="s75-inner" class="layer" style="opacity:0"><img id="s75" class="bgimg" src="assets/images/remake/short-hook-greta.jpg" alt="s75" /></div></div>
+  <div id="scene-s76" class="clip" data-start="1658.09" data-duration="23.19" data-track-index="0"><div id="s76-inner" class="layer" style="opacity:0"><img id="s76" class="bgimg" src="assets/images/remake/short-hook-greta-2.jpg" alt="s76" /></div></div>
+  <div id="scene-s77" class="clip" data-start="1681.28" data-duration="16.72" data-track-index="0"><div id="s77-inner" class="layer" style="opacity:0"><img id="s77" class="bgimg" src="assets/images/remake/ep-archivo-infinito.jpg" alt="s77" /></div></div>
+  <div id="scene-s78" class="clip" data-start="1697.99" data-duration="16.72" data-track-index="0"><div id="s78-inner" class="layer" style="opacity:0"><img id="s78" class="bgimg" src="assets/images/remake/ep-protagonista-frente.jpg" alt="s78" /></div></div>
+  <div id="scene-s79" class="clip" data-start="1714.71" data-duration="16.72" data-track-index="0"><div id="s79-inner" class="layer" style="opacity:0"><img id="s79" class="bgimg" src="assets/images/remake/ep-tres-tomos.jpg" alt="s79" /></div></div>
+  <div id="scene-s80" class="clip" data-start="1731.42" data-duration="16.72" data-track-index="0"><div id="s80-inner" class="layer" style="opacity:0"><img id="s80" class="bgimg" src="assets/images/remake/ep-vela-craneo.jpg" alt="s80" /></div></div>
+  <div id="scene-s81" class="clip" data-start="1748.14" data-duration="16.72" data-track-index="0"><div id="s81-inner" class="layer" style="opacity:0"><img id="s81" class="bgimg" src="assets/images/remake/ep-mano-salva-condena.jpg" alt="s81" /></div></div>
+  <div id="scene-s82" class="clip" data-start="1764.86" data-duration="16.72" data-track-index="0"><div id="s82-inner" class="layer" style="opacity:0"><img id="s82" class="bgimg" src="assets/images/remake/ep-libro-cierra.jpg" alt="s82" /></div></div>
+  <div id="scene-s83" class="clip" data-start="1781.57" data-duration="16.72" data-track-index="0"><div id="s83-inner" class="layer" style="opacity:0"><img id="s83" class="bgimg" src="assets/images/remake/ep-sello-humo.jpg" alt="s83" /></div></div>
+  <div id="scene-s84" class="clip" data-start="1798.29" data-duration="16.72" data-track-index="0"><div id="s84-inner" class="layer" style="opacity:0"><img id="s84" class="bgimg" src="assets/images/protagonista-cierre-01.jpg" alt="s84" /></div></div>
+  <div id="scene-title" class="clip" data-start="0.2" data-duration="5" data-track-index="3"><div id="title-inner" class="layer" style="opacity:0"><img class="emblem-sm" src="assets/images/emblema-imperio-generado-v1.jpg" alt="Emblema" /><div class="titlecard"><div class="k">Desde el Inmaterium</div><div class="t">La Inquisición</div><div class="s">El juez que puede borrar tu mundo</div></div></div></div>
+  <div id="scene-case1" class="clip" data-start="153.34" data-duration="7" data-track-index="4"><div id="case1-inner" class="layer" style="opacity:0"><div class="folio"><div class="redline"></div><img class="stamp" src="assets/images/sello-lacre-v2.jpg" alt="Sello" /><div class="case">Caso I — Registro de archivo</div><h3>La luz en la emboscada</h3><div class="line" style="margin:8px 0 0;width:260px;height:2px;background:linear-gradient(90deg,transparent,#d4af37,transparent)"></div><div class="meta"><div class="k">Mundo</div><div class="v">Periremunda</div><div class="k">Inquisidora</div><div class="v">Amberley Vail — Ordo Xenos</div><div class="k">Amenaza</div><div class="v">Genestealers / Leviatán</div><div class="k">Fuente</div><div class="v">Duty Calls (S. Mitchell, 2007)</div></div></div></div></div>
+  <div id="scene-case2" class="clip" data-start="617.88" data-duration="7" data-track-index="4"><div id="case2-inner" class="layer" style="opacity:0"><div class="folio"><div class="redline"></div><img class="stamp" src="assets/images/sello-lacre-v2.jpg" alt="Sello" /><div class="case">Caso II — Registro de archivo</div><h3>El silencio de Chordelis</h3><div class="line" style="margin:8px 0 0;width:260px;height:2px;background:linear-gradient(90deg,transparent,#d4af37,transparent)"></div><div class="meta"><div class="k">Mundo</div><div class="v">Chordelis</div><div class="k">Inquisidor</div><div class="v">Fidus Kryptman — Ordo Xenos</div><div class="k">Acción</div><div class="v">Exterminatus (virus) / negar biomasa</div><div class="k">Fuente</div><div class="v">Warriors of Ultramar (G. McNeill, 2003)</div></div></div></div></div>
+  <div id="scene-case3" class="clip" data-start="1171.12" data-duration="7" data-track-index="4"><div id="case3-inner" class="layer" style="opacity:0"><div class="folio"><div class="redline"></div><img class="stamp" src="assets/images/sello-lacre-v2.jpg" alt="Sello" /><div class="case">Caso III — Registro de archivo</div><h3>La prisionera en la lluvia</h3><div class="line" style="margin:8px 0 0;width:260px;height:2px;background:linear-gradient(90deg,transparent,#d4af37,transparent)"></div><div class="meta"><div class="k">Mundo</div><div class="v">K4</div><div class="k">Interrogador</div><div class="v">Stefan Crucius — Inquisición</div><div class="k">Presencia</div><div class="v">Greta Vern / Vigilante en la Lluvia</div><div class="k">Fuente</div><div class="v">The Watcher in the Rain (A. Worley, 2019)</div></div></div></div></div>
+  <div id="lt-m1" class="clip" data-start="577.88" data-duration="7" data-track-index="3"><div id="lt-m1-inner" class="lt" style="opacity:0"><div class="bar"><img class="lt-emblem" src="assets/images/emblema-inquisicion-generado-v1.jpg" alt="emblema"/><div><div class="lt-k">Moraleja — Caso I</div><div class="lt-t">El Inquisidor como escudo</div><div class="lt-s">Salvar también es juzgar: hoy tu vida sirve al Imperio.</div></div></div></div></div>
+  <div id="lt-cta1" class="clip" data-start="600" data-duration="6" data-track-index="3"><div id="lt-cta1-inner" class="lt" style="opacity:0"><div class="bar"><img class="lt-emblem" src="assets/images/emblema-imperio-generado-v1.jpg" alt="emblema"/><div><div class="lt-k">Archivo abierto</div><div class="lt-t">Quédate: el siguiente caso pesa más</div><div class="lt-s">No salva a nadie... y aun así puede ser la única opción.</div></div></div></div></div>
+  <div id="lt-m2" class="clip" data-start="1125.33" data-duration="7" data-track-index="3"><div id="lt-m2-inner" class="lt" style="opacity:0"><div class="bar"><img class="lt-emblem" src="assets/images/emblema-inquisicion-generado-v1.jpg" alt="emblema"/><div><div class="lt-k">Moraleja — Caso II</div><div class="lt-t">La aritmética del horror</div><div class="lt-s">A veces mata por cálculo, y entiende lo que hace.</div></div></div></div></div>
+  <div id="lt-cta2" class="clip" data-start="1145" data-duration="6" data-track-index="3"><div id="lt-cta2-inner" class="lt" style="opacity:0"><div class="bar"><img class="lt-emblem" src="assets/images/emblema-imperio-generado-v1.jpg" alt="emblema"/><div><div class="lt-k">Archivo abierto</div><div class="lt-t">Quédate: la respuesta más cruel</div><div class="lt-s">El último caso responde a todo lo que acabas de sentir.</div></div></div></div></div>
+  <div id="lt-m3" class="clip" data-start="1668.1" data-duration="7" data-track-index="3"><div id="lt-m3-inner" class="lt" style="opacity:0"><div class="bar"><img class="lt-emblem" src="assets/images/emblema-inquisicion-generado-v1.jpg" alt="emblema"/><div><div class="lt-k">Moraleja — Caso III</div><div class="lt-t">El precio de confiar</div><div class="lt-s">La inocencia puede ser máscara. Paga mundos.</div></div></div></div></div>
+  <div id="lt-sub" class="clip" data-start="1692" data-duration="8" data-track-index="3"><div id="lt-sub-inner" class="lt" style="opacity:0"><div class="bar"><img class="lt-emblem" src="assets/images/emblema-imperio-generado-v1.jpg" alt="emblema"/><div><div class="lt-k">Desde el Inmaterium</div><div class="lt-t">Suscríbete al archivo</div><div class="lt-s">Más tomos del grimdark del 40K.</div></div></div></div></div>
+  <div id="scene-close" class="clip" data-start="1681.28" data-duration="135" data-track-index="4"><div id="close-inner" class="layer" style="opacity:0"><div class="center"><div class="seal-wrap"><img src="assets/images/sello-lacre-v2.jpg" alt="Sello" /><div class="crack"></div></div><div class="motto">Innocentia Nihil Probat</div><div class="motto-sub">La inocencia no prueba nada</div></div></div></div>
+  <div id="overlay-vignette" class="clip" data-start="0" data-duration="1815" data-track-index="2"><div class="layer"><div class="vignette"></div></div></div>
+  <div id="overlay-grain" class="clip" data-start="0" data-duration="1815" data-track-index="2"><div class="layer"><div class="grain"></div></div></div>
+  <audio id="mix" class="clip" data-start="0" data-duration="1815" data-track-index="1" data-volume="1" src="assets/audio/mix-cap-001-v2b.wav" preload="auto"></audio>
+</div>
+<script>
+const tl = gsap.timeline({paused:true});
+tl.fromTo('#s1-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},0.0);
+tl.fromTo('#s1',{scale:1.0,x:0,y:0},{scale:1.12,x:25,y:-10,duration:19.17,ease:'none'},0.0);
+tl.to('#s1-inner',{opacity:0,duration:1.0,ease:'power2.in'},18.17);
+tl.fromTo('#s2-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},19.17);
+tl.fromTo('#s2',{scale:1.0,x:0,y:0},{scale:1.12,x:-20,y:18,duration:19.17,ease:'none'},19.17);
+tl.to('#s2-inner',{opacity:0,duration:1.0,ease:'power2.in'},37.34);
+tl.fromTo('#s3-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},38.34);
+tl.fromTo('#s3',{scale:1.0,x:0,y:0},{scale:1.12,x:18,y:12,duration:19.17,ease:'none'},38.34);
+tl.to('#s3-inner',{opacity:0,duration:1.0,ease:'power2.in'},56.51);
+tl.fromTo('#s4-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},57.5);
+tl.fromTo('#s4',{scale:1.0,x:0,y:0},{scale:1.12,x:-35,y:-8,duration:19.17,ease:'none'},57.5);
+tl.to('#s4-inner',{opacity:0,duration:1.0,ease:'power2.in'},75.67);
+tl.fromTo('#s5-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},76.67);
+tl.fromTo('#s5',{scale:1.0,x:0,y:0},{scale:1.12,x:10,y:-20,duration:19.17,ease:'none'},76.67);
+tl.to('#s5-inner',{opacity:0,duration:1.0,ease:'power2.in'},94.84);
+tl.fromTo('#s6-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},95.84);
+tl.fromTo('#s6',{scale:1.0,x:0,y:0},{scale:1.12,x:-15,y:20,duration:19.17,ease:'none'},95.84);
+tl.to('#s6-inner',{opacity:0,duration:1.0,ease:'power2.in'},114.01);
+tl.fromTo('#s7-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},115.0);
+tl.fromTo('#s7',{scale:1.0,x:0,y:0},{scale:1.12,x:30,y:-12,duration:19.17,ease:'none'},115.0);
+tl.to('#s7-inner',{opacity:0,duration:1.0,ease:'power2.in'},133.17);
+tl.fromTo('#s8-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},134.17);
+tl.fromTo('#s8',{scale:1.0,x:0,y:0},{scale:1.12,x:-30,y:-15,duration:19.17,ease:'none'},134.17);
+tl.to('#s8-inner',{opacity:0,duration:1.0,ease:'power2.in'},152.34);
+tl.fromTo('#s9-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},153.34);
+tl.fromTo('#s9',{scale:1.0,x:0,y:0},{scale:1.12,x:25,y:-10,duration:22.12,ease:'none'},153.34);
+tl.to('#s9-inner',{opacity:0,duration:1.0,ease:'power2.in'},174.46);
+tl.fromTo('#s10-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},175.46);
+tl.fromTo('#s10',{scale:1.0,x:0,y:0},{scale:1.12,x:-20,y:18,duration:22.12,ease:'none'},175.46);
+tl.to('#s10-inner',{opacity:0,duration:1.0,ease:'power2.in'},196.58);
+tl.fromTo('#s11-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},197.58);
+tl.fromTo('#s11',{scale:1.0,x:0,y:0},{scale:1.12,x:18,y:12,duration:22.12,ease:'none'},197.58);
+tl.to('#s11-inner',{opacity:0,duration:1.0,ease:'power2.in'},218.7);
+tl.fromTo('#s12-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},219.7);
+tl.fromTo('#s12',{scale:1.0,x:0,y:0},{scale:1.12,x:-35,y:-8,duration:22.12,ease:'none'},219.7);
+tl.to('#s12-inner',{opacity:0,duration:1.0,ease:'power2.in'},240.82);
+tl.fromTo('#s13-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},241.82);
+tl.fromTo('#s13',{scale:1.0,x:0,y:0},{scale:1.12,x:10,y:-20,duration:22.12,ease:'none'},241.82);
+tl.to('#s13-inner',{opacity:0,duration:1.0,ease:'power2.in'},262.94);
+tl.fromTo('#s14-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},263.94);
+tl.fromTo('#s14',{scale:1.0,x:0,y:0},{scale:1.12,x:-15,y:20,duration:22.12,ease:'none'},263.94);
+tl.to('#s14-inner',{opacity:0,duration:1.0,ease:'power2.in'},285.06);
+tl.fromTo('#s15-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},286.07);
+tl.fromTo('#s15',{scale:1.0,x:0,y:0},{scale:1.12,x:30,y:-12,duration:22.12,ease:'none'},286.07);
+tl.to('#s15-inner',{opacity:0,duration:1.0,ease:'power2.in'},307.19);
+tl.fromTo('#s16-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},308.19);
+tl.fromTo('#s16',{scale:1.0,x:0,y:0},{scale:1.12,x:-30,y:-15,duration:22.12,ease:'none'},308.19);
+tl.to('#s16-inner',{opacity:0,duration:1.0,ease:'power2.in'},329.31);
+tl.fromTo('#s17-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},330.31);
+tl.fromTo('#s17',{scale:1.0,x:0,y:0},{scale:1.12,x:25,y:-10,duration:22.12,ease:'none'},330.31);
+tl.to('#s17-inner',{opacity:0,duration:1.0,ease:'power2.in'},351.43);
+tl.fromTo('#s18-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},352.43);
+tl.fromTo('#s18',{scale:1.0,x:0,y:0},{scale:1.12,x:-20,y:18,duration:22.12,ease:'none'},352.43);
+tl.to('#s18-inner',{opacity:0,duration:1.0,ease:'power2.in'},373.55);
+tl.fromTo('#s19-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},374.55);
+tl.fromTo('#s19',{scale:1.0,x:0,y:0},{scale:1.12,x:18,y:12,duration:22.12,ease:'none'},374.55);
+tl.to('#s19-inner',{opacity:0,duration:1.0,ease:'power2.in'},395.67);
+tl.fromTo('#s20-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},396.67);
+tl.fromTo('#s20',{scale:1.0,x:0,y:0},{scale:1.12,x:-35,y:-8,duration:22.12,ease:'none'},396.67);
+tl.to('#s20-inner',{opacity:0,duration:1.0,ease:'power2.in'},417.79);
+tl.fromTo('#s21-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},418.79);
+tl.fromTo('#s21',{scale:1.0,x:0,y:0},{scale:1.12,x:10,y:-20,duration:22.12,ease:'none'},418.79);
+tl.to('#s21-inner',{opacity:0,duration:1.0,ease:'power2.in'},439.91);
+tl.fromTo('#s22-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},440.91);
+tl.fromTo('#s22',{scale:1.0,x:0,y:0},{scale:1.12,x:-15,y:20,duration:22.12,ease:'none'},440.91);
+tl.to('#s22-inner',{opacity:0,duration:1.0,ease:'power2.in'},462.03);
+tl.fromTo('#s23-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},463.03);
+tl.fromTo('#s23',{scale:1.0,x:0,y:0},{scale:1.12,x:30,y:-12,duration:22.12,ease:'none'},463.03);
+tl.to('#s23-inner',{opacity:0,duration:1.0,ease:'power2.in'},484.15);
+tl.fromTo('#s24-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},485.15);
+tl.fromTo('#s24',{scale:1.0,x:0,y:0},{scale:1.12,x:-30,y:-15,duration:22.12,ease:'none'},485.15);
+tl.to('#s24-inner',{opacity:0,duration:1.0,ease:'power2.in'},506.27);
+tl.fromTo('#s25-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},507.28);
+tl.fromTo('#s25',{scale:1.0,x:0,y:0},{scale:1.12,x:25,y:-10,duration:22.12,ease:'none'},507.28);
+tl.to('#s25-inner',{opacity:0,duration:1.0,ease:'power2.in'},528.4);
+tl.fromTo('#s26-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},529.4);
+tl.fromTo('#s26',{scale:1.0,x:0,y:0},{scale:1.12,x:-20,y:18,duration:22.12,ease:'none'},529.4);
+tl.to('#s26-inner',{opacity:0,duration:1.0,ease:'power2.in'},550.52);
+tl.fromTo('#s27-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},551.52);
+tl.fromTo('#s27',{scale:1.0,x:0,y:0},{scale:1.12,x:18,y:12,duration:22.12,ease:'none'},551.52);
+tl.to('#s27-inner',{opacity:0,duration:1.0,ease:'power2.in'},572.64);
+tl.fromTo('#s28-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},573.64);
+tl.fromTo('#s28',{scale:1.0,x:0,y:0},{scale:1.12,x:-35,y:-8,duration:22.12,ease:'none'},573.64);
+tl.to('#s28-inner',{opacity:0,duration:1.0,ease:'power2.in'},594.76);
+tl.fromTo('#s29-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},595.76);
+tl.fromTo('#s29',{scale:1.0,x:0,y:0},{scale:1.12,x:10,y:-20,duration:22.12,ease:'none'},595.76);
+tl.to('#s29-inner',{opacity:0,duration:1.0,ease:'power2.in'},616.88);
+tl.fromTo('#s30-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},617.88);
+tl.fromTo('#s30',{scale:1.0,x:0,y:0},{scale:1.12,x:-15,y:20,duration:22.13,ease:'none'},617.88);
+tl.to('#s30-inner',{opacity:0,duration:1.0,ease:'power2.in'},639.01);
+tl.fromTo('#s31-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},640.01);
+tl.fromTo('#s31',{scale:1.0,x:0,y:0},{scale:1.12,x:30,y:-12,duration:22.13,ease:'none'},640.01);
+tl.to('#s31-inner',{opacity:0,duration:1.0,ease:'power2.in'},661.14);
+tl.fromTo('#s32-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},662.14);
+tl.fromTo('#s32',{scale:1.0,x:0,y:0},{scale:1.12,x:-30,y:-15,duration:22.13,ease:'none'},662.14);
+tl.to('#s32-inner',{opacity:0,duration:1.0,ease:'power2.in'},683.27);
+tl.fromTo('#s33-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},684.27);
+tl.fromTo('#s33',{scale:1.0,x:0,y:0},{scale:1.12,x:25,y:-10,duration:22.13,ease:'none'},684.27);
+tl.to('#s33-inner',{opacity:0,duration:1.0,ease:'power2.in'},705.4);
+tl.fromTo('#s34-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},706.4);
+tl.fromTo('#s34',{scale:1.0,x:0,y:0},{scale:1.12,x:-20,y:18,duration:22.13,ease:'none'},706.4);
+tl.to('#s34-inner',{opacity:0,duration:1.0,ease:'power2.in'},727.53);
+tl.fromTo('#s35-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},728.53);
+tl.fromTo('#s35',{scale:1.0,x:0,y:0},{scale:1.12,x:18,y:12,duration:22.13,ease:'none'},728.53);
+tl.to('#s35-inner',{opacity:0,duration:1.0,ease:'power2.in'},749.66);
+tl.fromTo('#s36-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},750.66);
+tl.fromTo('#s36',{scale:1.0,x:0,y:0},{scale:1.12,x:-35,y:-8,duration:22.13,ease:'none'},750.66);
+tl.to('#s36-inner',{opacity:0,duration:1.0,ease:'power2.in'},771.79);
+tl.fromTo('#s37-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},772.79);
+tl.fromTo('#s37',{scale:1.0,x:0,y:0},{scale:1.12,x:10,y:-20,duration:22.13,ease:'none'},772.79);
+tl.to('#s37-inner',{opacity:0,duration:1.0,ease:'power2.in'},793.92);
+tl.fromTo('#s38-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},794.92);
+tl.fromTo('#s38',{scale:1.0,x:0,y:0},{scale:1.12,x:-15,y:20,duration:22.13,ease:'none'},794.92);
+tl.to('#s38-inner',{opacity:0,duration:1.0,ease:'power2.in'},816.05);
+tl.fromTo('#s39-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},817.05);
+tl.fromTo('#s39',{scale:1.0,x:0,y:0},{scale:1.12,x:30,y:-12,duration:22.13,ease:'none'},817.05);
+tl.to('#s39-inner',{opacity:0,duration:1.0,ease:'power2.in'},838.18);
+tl.fromTo('#s40-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},839.18);
+tl.fromTo('#s40',{scale:1.0,x:0,y:0},{scale:1.12,x:-30,y:-15,duration:22.13,ease:'none'},839.18);
+tl.to('#s40-inner',{opacity:0,duration:1.0,ease:'power2.in'},860.31);
+tl.fromTo('#s41-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},861.31);
+tl.fromTo('#s41',{scale:1.0,x:0,y:0},{scale:1.12,x:25,y:-10,duration:22.13,ease:'none'},861.31);
+tl.to('#s41-inner',{opacity:0,duration:1.0,ease:'power2.in'},882.44);
+tl.fromTo('#s42-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},883.44);
+tl.fromTo('#s42',{scale:1.0,x:0,y:0},{scale:1.12,x:-20,y:18,duration:22.13,ease:'none'},883.44);
+tl.to('#s42-inner',{opacity:0,duration:1.0,ease:'power2.in'},904.57);
+tl.fromTo('#s43-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},905.56);
+tl.fromTo('#s43',{scale:1.0,x:0,y:0},{scale:1.12,x:18,y:12,duration:22.13,ease:'none'},905.56);
+tl.to('#s43-inner',{opacity:0,duration:1.0,ease:'power2.in'},926.69);
+tl.fromTo('#s44-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},927.69);
+tl.fromTo('#s44',{scale:1.0,x:0,y:0},{scale:1.12,x:-35,y:-8,duration:22.13,ease:'none'},927.69);
+tl.to('#s44-inner',{opacity:0,duration:1.0,ease:'power2.in'},948.82);
+tl.fromTo('#s45-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},949.82);
+tl.fromTo('#s45',{scale:1.0,x:0,y:0},{scale:1.12,x:10,y:-20,duration:22.13,ease:'none'},949.82);
+tl.to('#s45-inner',{opacity:0,duration:1.0,ease:'power2.in'},970.95);
+tl.fromTo('#s46-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},971.95);
+tl.fromTo('#s46',{scale:1.0,x:0,y:0},{scale:1.12,x:-15,y:20,duration:22.13,ease:'none'},971.95);
+tl.to('#s46-inner',{opacity:0,duration:1.0,ease:'power2.in'},993.08);
+tl.fromTo('#s47-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},994.08);
+tl.fromTo('#s47',{scale:1.0,x:0,y:0},{scale:1.12,x:30,y:-12,duration:22.13,ease:'none'},994.08);
+tl.to('#s47-inner',{opacity:0,duration:1.0,ease:'power2.in'},1015.21);
+tl.fromTo('#s48-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1016.21);
+tl.fromTo('#s48',{scale:1.0,x:0,y:0},{scale:1.12,x:-30,y:-15,duration:22.13,ease:'none'},1016.21);
+tl.to('#s48-inner',{opacity:0,duration:1.0,ease:'power2.in'},1037.34);
+tl.fromTo('#s49-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1038.34);
+tl.fromTo('#s49',{scale:1.0,x:0,y:0},{scale:1.12,x:25,y:-10,duration:22.13,ease:'none'},1038.34);
+tl.to('#s49-inner',{opacity:0,duration:1.0,ease:'power2.in'},1059.47);
+tl.fromTo('#s50-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1060.47);
+tl.fromTo('#s50',{scale:1.0,x:0,y:0},{scale:1.12,x:-20,y:18,duration:22.13,ease:'none'},1060.47);
+tl.to('#s50-inner',{opacity:0,duration:1.0,ease:'power2.in'},1081.6);
+tl.fromTo('#s51-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1082.6);
+tl.fromTo('#s51',{scale:1.0,x:0,y:0},{scale:1.12,x:18,y:12,duration:22.13,ease:'none'},1082.6);
+tl.to('#s51-inner',{opacity:0,duration:1.0,ease:'power2.in'},1103.73);
+tl.fromTo('#s52-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1104.73);
+tl.fromTo('#s52',{scale:1.0,x:0,y:0},{scale:1.12,x:-35,y:-8,duration:22.13,ease:'none'},1104.73);
+tl.to('#s52-inner',{opacity:0,duration:1.0,ease:'power2.in'},1125.86);
+tl.fromTo('#s53-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1126.86);
+tl.fromTo('#s53',{scale:1.0,x:0,y:0},{scale:1.12,x:10,y:-20,duration:22.13,ease:'none'},1126.86);
+tl.to('#s53-inner',{opacity:0,duration:1.0,ease:'power2.in'},1147.99);
+tl.fromTo('#s54-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1148.99);
+tl.fromTo('#s54',{scale:1.0,x:0,y:0},{scale:1.12,x:-15,y:20,duration:22.13,ease:'none'},1148.99);
+tl.to('#s54-inner',{opacity:0,duration:1.0,ease:'power2.in'},1170.12);
+tl.fromTo('#s55-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1171.12);
+tl.fromTo('#s55',{scale:1.0,x:0,y:0},{scale:1.12,x:30,y:-12,duration:23.19,ease:'none'},1171.12);
+tl.to('#s55-inner',{opacity:0,duration:1.0,ease:'power2.in'},1193.31);
+tl.fromTo('#s56-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1194.31);
+tl.fromTo('#s56',{scale:1.0,x:0,y:0},{scale:1.12,x:-30,y:-15,duration:23.19,ease:'none'},1194.31);
+tl.to('#s56-inner',{opacity:0,duration:1.0,ease:'power2.in'},1216.5);
+tl.fromTo('#s57-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1217.5);
+tl.fromTo('#s57',{scale:1.0,x:0,y:0},{scale:1.12,x:25,y:-10,duration:23.19,ease:'none'},1217.5);
+tl.to('#s57-inner',{opacity:0,duration:1.0,ease:'power2.in'},1239.69);
+tl.fromTo('#s58-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1240.69);
+tl.fromTo('#s58',{scale:1.0,x:0,y:0},{scale:1.12,x:-20,y:18,duration:23.19,ease:'none'},1240.69);
+tl.to('#s58-inner',{opacity:0,duration:1.0,ease:'power2.in'},1262.88);
+tl.fromTo('#s59-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1263.88);
+tl.fromTo('#s59',{scale:1.0,x:0,y:0},{scale:1.12,x:18,y:12,duration:23.19,ease:'none'},1263.88);
+tl.to('#s59-inner',{opacity:0,duration:1.0,ease:'power2.in'},1286.07);
+tl.fromTo('#s60-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1287.07);
+tl.fromTo('#s60',{scale:1.0,x:0,y:0},{scale:1.12,x:-35,y:-8,duration:23.19,ease:'none'},1287.07);
+tl.to('#s60-inner',{opacity:0,duration:1.0,ease:'power2.in'},1309.26);
+tl.fromTo('#s61-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1310.25);
+tl.fromTo('#s61',{scale:1.0,x:0,y:0},{scale:1.12,x:10,y:-20,duration:23.19,ease:'none'},1310.25);
+tl.to('#s61-inner',{opacity:0,duration:1.0,ease:'power2.in'},1332.44);
+tl.fromTo('#s62-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1333.44);
+tl.fromTo('#s62',{scale:1.0,x:0,y:0},{scale:1.12,x:-15,y:20,duration:23.19,ease:'none'},1333.44);
+tl.to('#s62-inner',{opacity:0,duration:1.0,ease:'power2.in'},1355.63);
+tl.fromTo('#s63-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1356.63);
+tl.fromTo('#s63',{scale:1.0,x:0,y:0},{scale:1.12,x:30,y:-12,duration:23.19,ease:'none'},1356.63);
+tl.to('#s63-inner',{opacity:0,duration:1.0,ease:'power2.in'},1378.82);
+tl.fromTo('#s64-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1379.82);
+tl.fromTo('#s64',{scale:1.0,x:0,y:0},{scale:1.12,x:-30,y:-15,duration:23.19,ease:'none'},1379.82);
+tl.to('#s64-inner',{opacity:0,duration:1.0,ease:'power2.in'},1402.01);
+tl.fromTo('#s65-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1403.01);
+tl.fromTo('#s65',{scale:1.0,x:0,y:0},{scale:1.12,x:25,y:-10,duration:23.19,ease:'none'},1403.01);
+tl.to('#s65-inner',{opacity:0,duration:1.0,ease:'power2.in'},1425.2);
+tl.fromTo('#s66-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1426.2);
+tl.fromTo('#s66',{scale:1.0,x:0,y:0},{scale:1.12,x:-20,y:18,duration:23.19,ease:'none'},1426.2);
+tl.to('#s66-inner',{opacity:0,duration:1.0,ease:'power2.in'},1448.39);
+tl.fromTo('#s67-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1449.39);
+tl.fromTo('#s67',{scale:1.0,x:0,y:0},{scale:1.12,x:18,y:12,duration:23.19,ease:'none'},1449.39);
+tl.to('#s67-inner',{opacity:0,duration:1.0,ease:'power2.in'},1471.58);
+tl.fromTo('#s68-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1472.58);
+tl.fromTo('#s68',{scale:1.0,x:0,y:0},{scale:1.12,x:-35,y:-8,duration:23.19,ease:'none'},1472.58);
+tl.to('#s68-inner',{opacity:0,duration:1.0,ease:'power2.in'},1494.77);
+tl.fromTo('#s69-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1495.77);
+tl.fromTo('#s69',{scale:1.0,x:0,y:0},{scale:1.12,x:10,y:-20,duration:23.19,ease:'none'},1495.77);
+tl.to('#s69-inner',{opacity:0,duration:1.0,ease:'power2.in'},1517.96);
+tl.fromTo('#s70-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1518.96);
+tl.fromTo('#s70',{scale:1.0,x:0,y:0},{scale:1.12,x:-15,y:20,duration:23.19,ease:'none'},1518.96);
+tl.to('#s70-inner',{opacity:0,duration:1.0,ease:'power2.in'},1541.15);
+tl.fromTo('#s71-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1542.15);
+tl.fromTo('#s71',{scale:1.0,x:0,y:0},{scale:1.12,x:30,y:-12,duration:23.19,ease:'none'},1542.15);
+tl.to('#s71-inner',{opacity:0,duration:1.0,ease:'power2.in'},1564.34);
+tl.fromTo('#s72-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1565.33);
+tl.fromTo('#s72',{scale:1.0,x:0,y:0},{scale:1.12,x:-30,y:-15,duration:23.19,ease:'none'},1565.33);
+tl.to('#s72-inner',{opacity:0,duration:1.0,ease:'power2.in'},1587.52);
+tl.fromTo('#s73-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1588.52);
+tl.fromTo('#s73',{scale:1.0,x:0,y:0},{scale:1.12,x:25,y:-10,duration:23.19,ease:'none'},1588.52);
+tl.to('#s73-inner',{opacity:0,duration:1.0,ease:'power2.in'},1610.71);
+tl.fromTo('#s74-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1611.71);
+tl.fromTo('#s74',{scale:1.0,x:0,y:0},{scale:1.12,x:-20,y:18,duration:23.19,ease:'none'},1611.71);
+tl.to('#s74-inner',{opacity:0,duration:1.0,ease:'power2.in'},1633.9);
+tl.fromTo('#s75-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1634.9);
+tl.fromTo('#s75',{scale:1.0,x:0,y:0},{scale:1.12,x:18,y:12,duration:23.19,ease:'none'},1634.9);
+tl.to('#s75-inner',{opacity:0,duration:1.0,ease:'power2.in'},1657.09);
+tl.fromTo('#s76-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1658.09);
+tl.fromTo('#s76',{scale:1.0,x:0,y:0},{scale:1.12,x:-35,y:-8,duration:23.19,ease:'none'},1658.09);
+tl.to('#s76-inner',{opacity:0,duration:1.0,ease:'power2.in'},1680.28);
+tl.fromTo('#s77-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1681.28);
+tl.fromTo('#s77',{scale:1.0,x:0,y:0},{scale:1.12,x:10,y:-20,duration:16.72,ease:'none'},1681.28);
+tl.to('#s77-inner',{opacity:0,duration:1.0,ease:'power2.in'},1697.0);
+tl.fromTo('#s78-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1697.99);
+tl.fromTo('#s78',{scale:1.0,x:0,y:0},{scale:1.12,x:-15,y:20,duration:16.72,ease:'none'},1697.99);
+tl.to('#s78-inner',{opacity:0,duration:1.0,ease:'power2.in'},1713.71);
+tl.fromTo('#s79-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1714.71);
+tl.fromTo('#s79',{scale:1.0,x:0,y:0},{scale:1.12,x:30,y:-12,duration:16.72,ease:'none'},1714.71);
+tl.to('#s79-inner',{opacity:0,duration:1.0,ease:'power2.in'},1730.43);
+tl.fromTo('#s80-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1731.42);
+tl.fromTo('#s80',{scale:1.0,x:0,y:0},{scale:1.12,x:-30,y:-15,duration:16.72,ease:'none'},1731.42);
+tl.to('#s80-inner',{opacity:0,duration:1.0,ease:'power2.in'},1747.14);
+tl.fromTo('#s81-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1748.14);
+tl.fromTo('#s81',{scale:1.0,x:0,y:0},{scale:1.12,x:25,y:-10,duration:16.72,ease:'none'},1748.14);
+tl.to('#s81-inner',{opacity:0,duration:1.0,ease:'power2.in'},1763.86);
+tl.fromTo('#s82-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1764.86);
+tl.fromTo('#s82',{scale:1.0,x:0,y:0},{scale:1.12,x:-20,y:18,duration:16.72,ease:'none'},1764.86);
+tl.to('#s82-inner',{opacity:0,duration:1.0,ease:'power2.in'},1780.58);
+tl.fromTo('#s83-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1781.57);
+tl.fromTo('#s83',{scale:1.0,x:0,y:0},{scale:1.12,x:18,y:12,duration:16.72,ease:'none'},1781.57);
+tl.to('#s83-inner',{opacity:0,duration:1.0,ease:'power2.in'},1797.29);
+tl.fromTo('#s84-inner',{opacity:0},{opacity:1,duration:1.0,ease:'power2.out'},1798.29);
+tl.fromTo('#s84',{scale:1.0,x:0,y:0},{scale:1.12,x:-35,y:-8,duration:16.72,ease:'none'},1798.29);
+tl.to('#s84-inner',{opacity:0,duration:1.0,ease:'power2.in'},1814.01);
+tl.fromTo('#title-inner',{opacity:0,y:20},{opacity:1,y:0,duration:0.8,ease:'power2.out'},0.2);
+tl.to('#title-inner',{opacity:0,duration:0.7,ease:'power2.in'},6.5);
+tl.fromTo('#case1-inner',{opacity:0,y:20},{opacity:1,y:0,duration:0.8,ease:'power2.out'},153.34);
+tl.to('#case1-inner',{opacity:0,duration:0.7,ease:'power2.in'},159.64);
+tl.fromTo('#case2-inner',{opacity:0,y:20},{opacity:1,y:0,duration:0.8,ease:'power2.out'},617.88);
+tl.to('#case2-inner',{opacity:0,duration:0.7,ease:'power2.in'},624.18);
+tl.fromTo('#case3-inner',{opacity:0,y:20},{opacity:1,y:0,duration:0.8,ease:'power2.out'},1171.12);
+tl.to('#case3-inner',{opacity:0,duration:0.7,ease:'power2.in'},1177.42);
+tl.fromTo('#lt-m1-inner',{opacity:0,x:-60},{opacity:1,x:0,duration:0.45,ease:'power3.out'},577.88);
+tl.to('#lt-m1-inner',{opacity:0,x:-40,duration:0.35,ease:'power2.in'},584.53);
+tl.fromTo('#lt-cta1-inner',{opacity:0,x:-60},{opacity:1,x:0,duration:0.45,ease:'power3.out'},600);
+tl.to('#lt-cta1-inner',{opacity:0,x:-40,duration:0.35,ease:'power2.in'},605.65);
+tl.fromTo('#lt-m2-inner',{opacity:0,x:-60},{opacity:1,x:0,duration:0.45,ease:'power3.out'},1125.33);
+tl.to('#lt-m2-inner',{opacity:0,x:-40,duration:0.35,ease:'power2.in'},1131.98);
+tl.fromTo('#lt-cta2-inner',{opacity:0,x:-60},{opacity:1,x:0,duration:0.45,ease:'power3.out'},1145);
+tl.to('#lt-cta2-inner',{opacity:0,x:-40,duration:0.35,ease:'power2.in'},1150.65);
+tl.fromTo('#lt-m3-inner',{opacity:0,x:-60},{opacity:1,x:0,duration:0.45,ease:'power3.out'},1668.1);
+tl.to('#lt-m3-inner',{opacity:0,x:-40,duration:0.35,ease:'power2.in'},1674.75);
+tl.fromTo('#lt-sub-inner',{opacity:0,x:-60},{opacity:1,x:0,duration:0.45,ease:'power3.out'},1692);
+tl.to('#lt-sub-inner',{opacity:0,x:-40,duration:0.35,ease:'power2.in'},1699.65);
+tl.fromTo('#close-inner',{opacity:0,scale:0.98},{opacity:1,scale:1,duration:1.0,ease:'power2.out'},1681.28);
+window.__timelines['main']=tl; tl.seek(0);
+</script></body></html>

@@ -1,0 +1,697 @@
+title: WireGuard v6 — Tecnología Sin Humo (guion continuo calibrado)
+lines:
+- voice: tecnologia-sin-humo-narrador
+  text: Una VPN no te vuelve invisible. Solo le cambia el dueño a tus datos.
+  emotion:
+    disgusted: 0.45
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: Y hoy desmontamos WireGuard pieza por pieza. Bienvenido a…
+  emotion:
+    surprised: 0.45
+  pause_after_ms: 380
+- voice: tecnologia-sin-humo-narrador
+  text: ¡Tecnología Sin Humo!
+  emotion:
+    happy: 0.5
+  pause_after_ms: 1400
+- voice: tecnologia-sin-humo-narrador
+  text: 'Antes del protocolo, tres bases rápidas. Primera: una dirección IP es tu
+    dirección postal en internet.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 560
+- voice: tecnologia-sin-humo-narrador
+  text: 'Segunda: sin VPN, tu proveedor ve a dónde vas. Con VPN, solo ve un túnel
+    cifrado hacia otro servidor.'
+  emotion:
+    happy: 0.4
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: 'Tercera: un firewall decide qué paquetes entran y cuáles se bloquean antes
+    de tocar tu sistema.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 950
+- voice: tecnologia-sin-humo-narrador
+  text: Y aun así, medio internet paga suscripciones mensuales por algo que Linux
+    ya trae gratis dentro del kernel.
+  emotion:
+    surprised: 0.45
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: Se llama WireGuard. Veamos qué hace de verdad, sin marketing.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1350
+- voice: tecnologia-sin-humo-narrador
+  text: Empecemos por la definición seca, sin adjetivos inflados.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 540
+- voice: tecnologia-sin-humo-narrador
+  text: WireGuard es un protocolo y túnel VPN de capa tres diseñado para ser simple,
+    rápido y moderno.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: Vive integrado en el núcleo oficial de Linux desde la versión cinco punto
+    seis, lanzada el veintinueve de marzo de dos mil veinte, bajo licencia GPL versión
+    dos.
+  emotion:
+    happy: 0.4
+  pause_after_ms: 680
+- voice: tecnologia-sin-humo-narrador
+  text: ¿Qué significa que viva dentro del kernel?
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 540
+- voice: tecnologia-sin-humo-narrador
+  text: Que no tiene que estar saltando paquetes todo el tiempo entre el espacio de
+    usuario y el núcleo como hacen los túneles clásicos.
+  emotion:
+    happy: 0.4
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: Además tienes clientes oficiales para Windows, macOS, Android, iOS y las distribuciones
+    de Linux más usadas.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 680
+- voice: tecnologia-sin-humo-narrador
+  text: Aquí aparece el número que hizo ruido en toda la industria.
+  emotion:
+    surprised: 0.45
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: Según su artículo técnico publicado en NDSS dos mil diecisiete, su código
+    entero para Linux cabe en menos de cuatro mil líneas.
+  emotion:
+    surprised: 0.5
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: 'Para ponerlo en perspectiva: OpenVPN e IPsec son catedrales de código heredado.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 540
+- voice: tecnologia-sin-humo-narrador
+  text: Si un fallo tonto se esconde ahí, buena suerte encontrándolo antes que el
+    atacante.
+  emotion:
+    disgusted: 0.45
+  pause_after_ms: 850
+- voice: tecnologia-sin-humo-narrador
+  text: Menos líneas no significa menos seguridad. Significa menos escondites para
+    los errores y una auditoría externa mucho más rápida.
+  emotion:
+    happy: 0.45
+  pause_after_ms: 730
+- voice: tecnologia-sin-humo-narrador
+  text: Ahora bien, antes de enamorarte del protocolo, corta el humo.
+  emotion:
+    disgusted: 0.45
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: WireGuard es un túnel cifrado de red. No es una herramienta de anonimato ni
+    reemplaza a Tor.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: Tor enruta tu tráfico por varios saltos independientes. WireGuard solo une
+    dos puntos o una malla de equipos con un túnel cifrado.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 650
+- voice: tecnologia-sin-humo-narrador
+  text: Cambia quién ve tu dirección IP y protege el camino entre tu dispositivo y
+    el servidor.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: Pero no borra cookies, no frena el rastreo del navegador, no te protege del
+    phishing y no esconde quién eres si entras con tu cuenta personal.
+  emotion:
+    disgusted: 0.45
+  pause_after_ms: 1350
+- voice: tecnologia-sin-humo-narrador
+  text: Vamos al motor. Todo el tráfico de WireGuard viaja sobre UDP.
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: 'La página de limitaciones conocidas lo dice sin rodeos: no soporta túnel
+    sobre TCP.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 540
+- voice: tecnologia-sin-humo-narrador
+  text: Meter TCP dentro de TCP degrada el rendimiento y dispara retransmisiones cuando
+    se pierden paquetes.
+  emotion:
+    disgusted: 0.4
+  pause_after_ms: 680
+- voice: tecnologia-sin-humo-narrador
+  text: 'El costo práctico es simple: si estás en una red que bloquea UDP por completo,
+    WireGuard por sí solo no pasa.'
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: Tendrías que envolverlo en una herramienta externa de ofuscación, añadiendo
+    justo la complejidad que querías evitar.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 730
+- voice: tecnologia-sin-humo-narrador
+  text: A diferencia de protocolos antiguos llenos de menús para elegir cifrados,
+    WireGuard fija una sola suite moderna.
+  emotion:
+    happy: 0.45
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: Sin negociación de algoritmos obsoletos. Sin puertas traseras por mala configuración.
+  emotion:
+    happy: 0.4
+  pause_after_ms: 650
+- voice: tecnologia-sin-humo-narrador
+  text: 'La receta exacta es Noise IK psk dos: Curve dos cinco cinco uno nueve para
+    llaves, ChaCha veinte con Poly trece cero cinco según el RFC siete mil quinientos
+    treinta y nueve.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: Además usa BLAKE dos s para hash, SipHash veinticuatro en tablas internas
+    y HKDF para derivar claves.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 730
+- voice: tecnologia-sin-humo-narrador
+  text: 'Ahora viene una parte que casi nadie explica fuera de la documentación: los
+    temporizadores.'
+  emotion:
+    surprised: 0.45
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: WireGuard no mantiene una sesión eterna con la misma llave.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 540
+- voice: tecnologia-sin-humo-narrador
+  text: Según la tabla oficial del paper, cada ciento veinte segundos dispara un nuevo
+    saludo para rotar claves.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: Y si es el iniciador original y recibe un paquete cuando la clave ya tiene
+    ciento cinco segundos —es decir, ciento veinte menos quince—, también pide renovación.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: 'También existe límite por volumen: tras dos elevado a sesenta mensajes con
+    la misma clave, fuerza rotación antes de seguir.'
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: Y si una llave alcanza ciento ochenta segundos sin renovarse, los paquetes
+    se descartan sin piedad.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: 'El contador de mensajes también tiene techo duro: dos elevado a sesenta y
+    cuatro menos ocho mil ciento noventa y tres. Llegado ahí, no pasa ni un paquete
+    más.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: Si el saludo falla, reintenta cada cinco segundos con un desfase aleatorio
+    de hasta trescientos treinta y tres milisegundos, y a los noventa segundos se
+    rinde.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: 'No bombardea la red en bucle como otros clientes mal hechos: aplica límite
+    estricto de un saludo cada cinco segundos.'
+  emotion:
+    happy: 0.4
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: Y tras nueve minutos sin llaves nuevas, borra de memoria las claves efímeras
+    y de sesión.
+  emotion:
+    happy: 0.4
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: Si mandas datos y nadie contesta durante diez segundos más el tiempo de reintento,
+    inicia un saludo nuevo.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 730
+- voice: tecnologia-sin-humo-narrador
+  text: 'Y aquí viene mi parte favorita: cómo se defiende de escaneos y ataques de
+    denegación de servicio.'
+  emotion:
+    surprised: 0.45
+  pause_after_ms: 790
+- voice: tecnologia-sin-humo-narrador
+  text: WireGuard es silencioso por defecto.
+  emotion:
+    happy: 0.45
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: Si no traes la llave correcta, ni te contesta. No reserva memoria, no abre
+    estado y no delata que está escuchando. Como un portero que ni abre la mirilla.
+  emotion:
+    happy: 0.45
+  pause_after_ms: 850
+- voice: tecnologia-sin-humo-narrador
+  text: Cada mensaje lleva un código de autenticación mac uno.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 540
+- voice: tecnologia-sin-humo-narrador
+  text: Cuando el servidor entra bajo carga, exige también mac dos con una cookie
+    atada a tu IP, calculada con un secreto que cambia cada dos minutos.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: Así las operaciones matemáticas caras solo se gastan en quien ya demostró
+    tener esa dirección.
+  emotion:
+    happy: 0.4
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: Y contra ataques de repetición, el primer saludo lleva una marca de tiempo
+    TAI sesenta y cuatro N. Si mandas un saludo viejo, va directo a la basura.
+  emotion:
+    disgusted: 0.4
+  pause_after_ms: 730
+- voice: tecnologia-sin-humo-narrador
+  text: La pieza conceptual más limpia es el enrutamiento por clave criptográfica.
+  emotion:
+    happy: 0.45
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: Cada clave pública se asocia directamente a las IP permitidas de ese compañero.
+    Nada de listas eternas de reglas cruzadas.
+  emotion:
+    happy: 0.4
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: 'En AllowedIPs decides si haces túnel dividido: por ejemplo, solo diez punto
+    cero punto cero punto cero barra veinticuatro entra al túnel.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: 'O túnel completo: cero punto cero punto cero punto cero barra cero y dos
+    puntos dos puntos barra cero para mandar todo tu tráfico de salida por la VPN.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 680
+- voice: tecnologia-sin-humo-narrador
+  text: Pero cuidado con dos trampas clásicas de la vida real.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 790
+- voice: tecnologia-sin-humo-narrador
+  text: 'Primera: las fugas DNS. Si usas túnel dividido o olvidas apuntar el DNS al
+    resolver interno, tus consultas siguen saliendo por tu proveedor de siempre.'
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: 'Segunda: el MTU. Cuando una página se queda colgada sin explicación, casi
+    siempre es sobrecarga de paquetes.'
+  emotion:
+    disgusted: 0.4
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: WireGuard suma treinta y dos bytes propios entre cabecera y etiqueta, más
+    relleno hasta múltiplo de dieciséis.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 540
+- voice: tecnologia-sin-humo-narrador
+  text: 'Súmale ocho bytes de UDP y veinte de IP versión cuatro: son sesenta bytes
+    extra. Sobre IP versión seis sube a ochenta bytes.'
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: Por eso la utilidad wg-quick intenta calcular automáticamente el MTU correcto.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: Compáralo en frío con sus dos rivales históricos.
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 540
+- voice: tecnologia-sin-humo-narrador
+  text: IPsec arrastra décadas de capas separadas, políticas complejas y negociación
+    de parámetros.
+  emotion:
+    disgusted: 0.4
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: OpenVPN vive en espacio de usuario y carga con toda la maquinaria de TLS y
+    certificados.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: 'WireGuard corta por lo sano: pocas piezas, un solo camino moderno y mucho
+    menos margen para equivocarte.'
+  emotion:
+    happy: 0.45
+  pause_after_ms: 1350
+- voice: tecnologia-sin-humo-narrador
+  text: 'Ahora pasemos a la parte que casi todos los videos se saltan: dinero, mantenimiento
+    y límites reales.'
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: La licencia cuesta cero dólares. Punto para ellos.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 540
+- voice: tecnologia-sin-humo-narrador
+  text: Lo que sí cuesta es el extremo donde termina el túnel.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: En VPS básicos, DigitalOcean arranca entre cuatro y seis dólares al mes. Hetzner
+    Cloud va desde cinco euros con cuarenta y nueve o cinco noventa y nueve al mes,
+    sin impuestos.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: Frente a eso, una VPN comercial transparente como Mullvad cobra tarifa plana
+    de cinco euros al mes.
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: 'Por cierto, Mullvad tampoco usa tu correo ni tu nombre para crear cuenta:
+    te da un número aleatorio. Es una referencia limpia cuando comparas costo contra
+    esfuerzo.'
+  emotion:
+    happy: 0.4
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: 'En dinero puro empatan. La diferencia es otra: la comercial te da salida
+    en varios países y mantenimiento hecho.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: La tuya te da control total. Y si algo se rompe a medianoche, el soporte técnico
+    eres tú.
+  emotion:
+    disgusted: 0.4
+  pause_after_ms: 850
+- voice: tecnologia-sin-humo-narrador
+  text: La tercera ruta es montarlo en casa con una mini PC o una Raspberry Pi que
+    ya tengas.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: Te ahorras la cuota mensual, pero asumes equipo, electricidad y actualizaciones.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: 'Pero aquí es donde a muchos se les cae el plan en casa: el CGNAT.'
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 850
+- voice: tecnologia-sin-humo-narrador
+  text: Tu proveedor te mete detrás de una IP compartida y, de repente, no puedes
+    abrir un solo puerto.
+  emotion:
+    disgusted: 0.5
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: Aunque existe PersistentKeepalive para sostener el túnel tras NAT, muchas
+    veces tu servidor gratis acaba necesitando igual un VPS de cinco euros al mes.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 880
+- voice: tecnologia-sin-humo-narrador
+  text: Y el otro costo invisible es gestionar llaves y usuarios.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: WireGuard de fábrica es excelente, pero parece que se les cayó de la mesa
+    el panel gráfico porque no trae ninguno.
+  emotion:
+    disgusted: 0.45
+  pause_after_ms: 790
+- voice: tecnologia-sin-humo-narrador
+  text: Todo vive en archivos de texto. Para crear o revocar dispositivos con un clic
+    dependes de herramientas externas por encima.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 680
+- voice: tecnologia-sin-humo-narrador
+  text: En seguridad avanzada también conviene hablar claro.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 540
+- voice: tecnologia-sin-humo-narrador
+  text: Los datos sí tienen forward secrecy gracias a la rotación rápida de claves.
+    Pero el saludo inicial cifra tu clave pública usando la estática del servidor.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: Si alguien te roba una llave privada estática, toca rotarla y actualizar todos
+    los equipos que confiaban en ella.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: Además, no es post-cuántico por defecto. Si quieres esa capa extra, añade
+    una PresharedKey con wg genpsk por par de equipos.
+  emotion:
+    happy: 0.4
+  pause_after_ms: 1350
+- voice: tecnologia-sin-humo-narrador
+  text: Veamos cómo se arma un túnel real usando solo la documentación oficial de
+    wg-quick. Sin atajos mágicos.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: 'Primer paso: generas llaves con wg genkey conectado a wg pubkey.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 540
+- voice: tecnologia-sin-humo-narrador
+  text: La llave privada nunca sale de tu equipo. Ni por correo, ni por chat, ni para
+    hacer una prueba rápida.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 650
+- voice: tecnologia-sin-humo-narrador
+  text: La pública es la única que compartes con el otro extremo.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: 'Segundo paso: creas wg cero punto conf. Solo tiene dos bloques.'
+  emotion:
+    happy: 0.4
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: En Interface defines PrivateKey, Address, ListenPort y, si hace falta, DNS,
+    MTU o comandos PostUp y PostDown.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: 'ListenPort incluso es opcional: si no lo escribes en un cliente, el sistema
+    elige uno automático al azar.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: En el ejemplo oficial de la página manual, el cliente lleva una dirección
+    diez punto doscientos punto cien punto ocho barra veinticuatro y apunta su DNS
+    a diez punto doscientos punto cien punto uno.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: Y también existen PreUp y PreDown para correr comandos antes de levantar o
+    bajar la interfaz, usando la variable porcentaje i para referirte al nombre del
+    túnel.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: Si necesitas ajustes en caliente, SaveConfig igual a true guarda cambios al
+    bajar la interfaz. Y FwMark o Table ayudan en rutas avanzadas.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: En Peer pones la PublicKey del otro extremo, la PresharedKey opcional, AllowedIPs,
+    Endpoint y PersistentKeepalive si estás tras NAT.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: PersistentKeepalive acepta cualquier valor en segundos entre uno y sesenta
+    y cinco mil quinientos treinta y cinco. En cero queda desactivado.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: 'Y ojo al detalle: AllowedIPs hace doble trabajo. Sirve de filtro para lo
+    que entra desde ese compañero y de tabla de rutas para lo que sale hacia él.'
+  emotion:
+    surprised: 0.45
+  pause_after_ms: 650
+- voice: tecnologia-sin-humo-narrador
+  text: Si te equivocas ahí y pones dos veces la misma subred en dos compañeros distintos,
+    solo uno recibe el tráfico. Así de literal es.
+  emotion:
+    disgusted: 0.4
+  pause_after_ms: 730
+- voice: tecnologia-sin-humo-narrador
+  text: 'Tercer paso: levantas el túnel con wg-quick up wg cero y lo apagas con wg-quick
+    down wg cero.'
+  emotion:
+    happy: 0.45
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: 'La misma herramienta trae dos subcomandos muy útiles que casi nadie recuerda:
+    save, para volcar el estado actual al archivo, y strip, para mostrar la configuración
+    limpia lista para el comando wg base.'
+  emotion:
+    happy: 0.4
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: Un comando crea la interfaz, asigna la IP, ajusta rutas y toca el DNS por
+    ti.
+  emotion:
+    happy: 0.4
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: Antes de darlo por bueno, revisa tres detalles básicos en el servidor.
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: 'Primero: permisos estrictos al archivo de configuración, porque ahí vive
+    tu llave privada en texto plano.'
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: 'Segundo: abre únicamente el puerto UDP cinco uno ocho dos cero en tu firewall,
+    no medio servidor.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: 'Tercero: ejecuta wg show. Si ves un latest handshake reciente y tráfico subiendo
+    y bajando en transfer, el túnel está vivo.'
+  emotion:
+    happy: 0.45
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: Si latest handshake nunca aparece, el fallo casi siempre está en una llave
+    pegada mal, un puerto cerrado o el CGNAT de tu proveedor.
+  emotion:
+    disgusted: 0.4
+  pause_after_ms: 850
+- voice: tecnologia-sin-humo-narrador
+  text: ¿Cómo te afecta esto en tu día a día? Tres casos reales y uno que nadie te
+    vende.
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 650
+- voice: tecnologia-sin-humo-narrador
+  text: 'Uno: Wi-Fi públicas en cafeterías, hoteles o aeropuertos. Cifras la salida
+    hasta tu servidor y nadie en esa red local ve tu tráfico en claro.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: 'Dos: acceso remoto a tu casa u oficina. En vez de exponer escritorios remotos
+    o paneles a todo internet, abres solo un puerto silencioso.'
+  emotion:
+    happy: 0.45
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: 'Además, WireGuard soporta movilidad nativa: si pasas del Wi-Fi de casa a
+    datos móviles, actualiza el endpoint en silencio apenas llega el siguiente paquete
+    autenticado.'
+  emotion:
+    happy: 0.45
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: No tienes que reconectar manualmente ni comerte una caída eterna cada vez
+    que sales por la puerta.
+  emotion:
+    happy: 0.4
+  pause_after_ms: 600
+- voice: tecnologia-sin-humo-narrador
+  text: 'Tres: teletrabajo y conexión entre servidores. Baja sobrecarga en kernel
+    y direcciones privadas estables.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 650
+- voice: tecnologia-sin-humo-narrador
+  text: 'Y cuatro: cuando NO necesitas una VPN propia. Si solo quieres cambiar de
+    país para streaming o no deseas mantener un Linux actualizado, pagar una comercial
+    simple o usar HTTPS normal es totalmente válido.'
+  emotion:
+    disgusted: 0.4
+  pause_after_ms: 850
+- voice: tecnologia-sin-humo-narrador
+  text: Hagamos el cierre con evidencia en la mesa.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 570
+- voice: tecnologia-sin-humo-narrador
+  text: WireGuard no te hace invisible ni reemplaza buenos hábitos.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 560
+- voice: tecnologia-sin-humo-narrador
+  text: Pero con menos de cuatro mil líneas en Linux, criptografía moderna y fija,
+    silencio ante escaneos y defensa anti-DoS, pocas herramientas resuelven tanto
+    con tan poco.
+  emotion:
+    happy: 0.5
+  pause_after_ms: 860
+- voice: tecnologia-sin-humo-narrador
+  text: 'En el siguiente episodio desmontamos la pieza que arregla justo su parte
+    más molesta: cómo armar una red en malla sin abrir puertos ni pelearte con CGNAT.'
+  emotion:
+    surprised: 0.4
+  pause_after_ms: 620
+- voice: tecnologia-sin-humo-narrador
+  text: Si te sirvió ver la tecnología sin humo, suscríbete y nos vemos allí.
+  emotion:
+    happy: 0.4
+  pause_after_ms: 1350

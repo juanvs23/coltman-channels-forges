@@ -1,0 +1,392 @@
+{
+  "title": "pasado-oscuro/paso-dyatlov-v3-act4",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "narrador-qw-a",
+      "text": "Pero existe una segunda historia detrás de la montaña.",
+      "file": "line-0000.wav",
+      "duration_s": 3.819,
+      "pause_after_ms": 650,
+      "trimmed_ms": 605
+    },
+    {
+      "index": 1,
+      "voice": "narrador-qw-a",
+      "text": "Una que no ocurrió en la nieve, sino en las oficinas grises de Sverdlovsk, cuando las actas ya estaban escritas.",
+      "file": "line-0001.wav",
+      "duration_s": 8.266,
+      "pause_after_ms": 750,
+      "trimmed_ms": 1359
+    },
+    {
+      "index": 2,
+      "voice": "narrador-qw-a",
+      "text": "En mayo de mil novecientos cincuenta y nueve, apenas dos semanas después de recuperar los últimos cuerpos en el barranco, el investigador Lev Ivanov firmó el cierre del caso.",
+      "file": "line-0002.wav",
+      "duration_s": 11.982,
+      "pause_after_ms": 700,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 3,
+      "voice": "narrador-qw-a",
+      "text": "La orden no buscaba responder todas las preguntas.",
+      "file": "line-0003.wav",
+      "duration_s": 4.159,
+      "pause_after_ms": 550,
+      "trimmed_ms": 114
+    },
+    {
+      "index": 4,
+      "voice": "narrador-qw-a",
+      "text": "Buscaba archivar un expediente incómodo, antes de que creciera en la prensa.",
+      "file": "line-0004.wav",
+      "duration_s": 5.373,
+      "pause_after_ms": 950,
+      "trimmed_ms": 931
+    },
+    {
+      "index": 5,
+      "voice": "narrador-qw-a",
+      "text": "Para entender ese apuro conviene mirar la época.",
+      "file": "line-0005.wav",
+      "duration_s": 3.418,
+      "pause_after_ms": 550,
+      "trimmed_ms": 646
+    },
+    {
+      "index": 6,
+      "voice": "narrador-qw-a",
+      "text": "En la Unión Soviética de finales de los cincuenta, la muerte de nueve universitarios del Politécnico era una mancha política difícil de digerir.",
+      "file": "line-0006.wav",
+      "duration_s": 9.056,
+      "pause_after_ms": 680,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 7,
+      "voice": "narrador-qw-a",
+      "text": "Los diarios locales apenas publicaron notas breves.",
+      "file": "line-0007.wav",
+      "duration_s": 3.848,
+      "pause_after_ms": 550,
+      "trimmed_ms": 575
+    },
+    {
+      "index": 8,
+      "voice": "narrador-qw-a",
+      "text": "Las familias recibieron pocas respuestas directas.",
+      "file": "line-0008.wav",
+      "duration_s": 5.027,
+      "pause_after_ms": 600,
+      "trimmed_ms": 638
+    },
+    {
+      "index": 9,
+      "voice": "narrador-qw-a",
+      "text": "Y la zona del paso quedó restringida, para otros excursionistas, durante años.",
+      "file": "line-0009.wav",
+      "duration_s": 5.513,
+      "pause_after_ms": 950,
+      "trimmed_ms": 269
+    },
+    {
+      "index": 10,
+      "voice": "narrador-qw-a",
+      "text": "Cuando el Estado guarda las actas en un estante cerrado, ocurre algo previsible.",
+      "file": "line-0010.wav",
+      "duration_s": 5.18,
+      "pause_after_ms": 650,
+      "trimmed_ms": 521
+    },
+    {
+      "index": 11,
+      "voice": "narrador-qw-a",
+      "text": "Los rumores dejan de competir con los hechos.",
+      "file": "line-0011.wav",
+      "duration_s": 2.766,
+      "pause_after_ms": 550,
+      "trimmed_ms": 624
+    },
+    {
+      "index": 12,
+      "voice": "narrador-qw-a",
+      "text": "Empiezan a reemplazarlos.",
+      "file": "line-0012.wav",
+      "duration_s": 1.919,
+      "pause_after_ms": 1000,
+      "trimmed_ms": 1076
+    },
+    {
+      "index": 13,
+      "voice": "narrador-qw-a",
+      "text": "Las fotografías de la búsqueda pasaron de mano en mano, en copias borrosas.",
+      "file": "line-0013.wav",
+      "duration_s": 5.677,
+      "pause_after_ms": 620,
+      "trimmed_ms": 464
+    },
+    {
+      "index": 14,
+      "voice": "narrador-qw-a",
+      "text": "Cada copia perdía contraste, fecha y contexto.",
+      "file": "line-0014.wav",
+      "duration_s": 3.704,
+      "pause_after_ms": 620,
+      "trimmed_ms": 1045
+    },
+    {
+      "index": 15,
+      "voice": "narrador-qw-a",
+      "text": "Los testimonios de los rescatistas se mezclaron con relatos de segunda o tercera boca.",
+      "file": "line-0015.wav",
+      "duration_s": 5.892,
+      "pause_after_ms": 650,
+      "trimmed_ms": 215
+    },
+    {
+      "index": 16,
+      "voice": "narrador-qw-a",
+      "text": "Y lo que empezó siendo un vacío documental, terminó pareciendo un encubrimiento perfecto.",
+      "file": "line-0016.wav",
+      "duration_s": 8.454,
+      "pause_after_ms": 950,
+      "trimmed_ms": 567
+    },
+    {
+      "index": 17,
+      "voice": "narrador-qw-a",
+      "text": "El mismo patrón afectó a los hallazgos médicos del arroyo.",
+      "file": "line-0017.wav",
+      "duration_s": 4.007,
+      "pause_after_ms": 620,
+      "trimmed_ms": 463
+    },
+    {
+      "index": 18,
+      "voice": "narrador-qw-a",
+      "text": "En los años noventa y dos mil, decenas de libros destacaron la falta de tejidos blandos en algunos cuerpos hallados en mayo.",
+      "file": "line-0018.wav",
+      "duration_s": 7.862,
+      "pause_after_ms": 650,
+      "trimmed_ms": 718
+    },
+    {
+      "index": 19,
+      "voice": "narrador-qw-a",
+      "text": "Presentados fuera de contexto, esos detalles sonaban a mutilación imposible.",
+      "file": "line-0019.wav",
+      "duration_s": 6.273,
+      "pause_after_ms": 750,
+      "trimmed_ms": 588
+    },
+    {
+      "index": 20,
+      "voice": "narrador-qw-a",
+      "text": "Sin embargo, el propio expediente recordaba un dato elemental, que casi nunca aparecía en los titulares.",
+      "file": "line-0020.wav",
+      "duration_s": 7.033,
+      "pause_after_ms": 650,
+      "trimmed_ms": 270
+    },
+    {
+      "index": 21,
+      "voice": "narrador-qw-a",
+      "text": "Los cuatro últimos jóvenes pasaron tres meses sumergidos en agua corriente, bajo cuatro metros de nieve en pleno deshielo.",
+      "file": "line-0021.wav",
+      "duration_s": 9.385,
+      "pause_after_ms": 750,
+      "trimmed_ms": 1307
+    },
+    {
+      "index": 22,
+      "voice": "narrador-qw-a",
+      "text": "En esas condiciones, la descomposición natural ataca primero las zonas más blandas y expuestas.",
+      "file": "line-0022.wav",
+      "duration_s": 6.062,
+      "pause_after_ms": 650,
+      "trimmed_ms": 683
+    },
+    {
+      "index": 23,
+      "voice": "narrador-qw-a",
+      "text": "Cuando el dato se lee junto a la fecha real del hallazgo, el horror no desaparece.",
+      "file": "line-0023.wav",
+      "duration_s": 5.57,
+      "pause_after_ms": 650,
+      "trimmed_ms": 1372
+    },
+    {
+      "index": 24,
+      "voice": "narrador-qw-a",
+      "text": "Pero deja de necesitar monstruos o armas secretas.",
+      "file": "line-0024.wav",
+      "duration_s": 3.731,
+      "pause_after_ms": 950,
+      "trimmed_ms": 100
+    },
+    {
+      "index": 25,
+      "voice": "narrador-qw-a",
+      "text": "Algo parecido ocurrió con el diario del grupo, y las últimas imágenes reveladas de sus cámaras.",
+      "file": "line-0025.wav",
+      "duration_s": 6.78,
+      "pause_after_ms": 650,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 26,
+      "voice": "narrador-qw-a",
+      "text": "Durante décadas se buscó en cada línea una advertencia oculta, o el presentimiento del final.",
+      "file": "line-0026.wav",
+      "duration_s": 6.893,
+      "pause_after_ms": 650,
+      "trimmed_ms": 1408
+    },
+    {
+      "index": 27,
+      "voice": "narrador-qw-a",
+      "text": "Lo que aparece en esas páginas es mucho más sencillo y, quizá por eso, más duro de leer.",
+      "file": "line-0027.wav",
+      "duration_s": 7.837,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1184
+    },
+    {
+      "index": 28,
+      "voice": "narrador-qw-a",
+      "text": "Jóvenes cansados por el viento.",
+      "file": "line-0028.wav",
+      "duration_s": 3.238,
+      "pause_after_ms": 520,
+      "trimmed_ms": 465
+    },
+    {
+      "index": 29,
+      "voice": "narrador-qw-a",
+      "text": "Bromas internas sobre la comida fría y el peso de las mochilas.",
+      "file": "line-0029.wav",
+      "duration_s": 5.221,
+      "pause_after_ms": 600,
+      "trimmed_ms": 1362
+    },
+    {
+      "index": 30,
+      "voice": "narrador-qw-a",
+      "text": "Un apunte cotidiano sobre la temperatura bajando al anochecer.",
+      "file": "line-0030.wav",
+      "duration_s": 4.676,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1466
+    },
+    {
+      "index": 31,
+      "voice": "narrador-qw-a",
+      "text": "Ninguno escribió la palabra peligro, como si esperara la muerte.",
+      "file": "line-0031.wav",
+      "duration_s": 4.441,
+      "pause_after_ms": 650,
+      "trimmed_ms": 1341
+    },
+    {
+      "index": 32,
+      "voice": "narrador-qw-a",
+      "text": "Actuaron hasta el último momento como amigos convencidos de que, al día siguiente, seguirían subiendo hacia Otorten.",
+      "file": "line-0032.wav",
+      "duration_s": 8.866,
+      "pause_after_ms": 950,
+      "trimmed_ms": 2117
+    },
+    {
+      "index": 33,
+      "voice": "narrador-qw-a",
+      "text": "Y ahí reside la verdadera razón por la que este caso sigue abierto en la memoria.",
+      "file": "line-0033.wav",
+      "duration_s": 5.02,
+      "pause_after_ms": 680,
+      "trimmed_ms": 646
+    },
+    {
+      "index": 34,
+      "voice": "narrador-qw-a",
+      "text": "No es solo porque la ciencia tardara sesenta años en modelar una losa pequeña de nieve.",
+      "file": "line-0034.wav",
+      "duration_s": 5.371,
+      "pause_after_ms": 650,
+      "trimmed_ms": 619
+    },
+    {
+      "index": 35,
+      "voice": "narrador-qw-a",
+      "text": "Es porque la cadena humana de aquella noche no dejó un solo testigo vivo, para ordenar las piezas en el reloj.",
+      "file": "line-0035.wav",
+      "duration_s": 7.343,
+      "pause_after_ms": 950,
+      "trimmed_ms": 761
+    },
+    {
+      "index": 36,
+      "voice": "narrador-qw-a",
+      "text": "Sabemos cómo terminó la historia en el fondo del barranco.",
+      "file": "line-0036.wav",
+      "duration_s": 4.0,
+      "pause_after_ms": 620,
+      "trimmed_ms": 748
+    },
+    {
+      "index": 37,
+      "voice": "narrador-qw-a",
+      "text": "Sabemos por qué la tienda quedó rajada desde adentro.",
+      "file": "line-0037.wav",
+      "duration_s": 3.78,
+      "pause_after_ms": 620,
+      "trimmed_ms": 725
+    },
+    {
+      "index": 38,
+      "voice": "narrador-qw-a",
+      "text": "Sabemos que el cierre precipitado de mil novecientos cincuenta y nueve alimentó seis décadas de sospechas.",
+      "file": "line-0038.wav",
+      "duration_s": 6.905,
+      "pause_after_ms": 850,
+      "trimmed_ms": 641
+    },
+    {
+      "index": 39,
+      "voice": "narrador-qw-a",
+      "text": "Lo que nunca entró en ningún sello oficial fue el momento exacto en que la calma del campamento se rompió para siempre.",
+      "file": "line-0039.wav",
+      "duration_s": 7.552,
+      "pause_after_ms": 800,
+      "trimmed_ms": 1306
+    },
+    {
+      "index": 40,
+      "voice": "narrador-qw-a",
+      "text": "La decisión de salir sin botas.",
+      "file": "line-0040.wav",
+      "duration_s": 2.84,
+      "pause_after_ms": 650,
+      "trimmed_ms": 666
+    },
+    {
+      "index": 41,
+      "voice": "narrador-qw-a",
+      "text": "El instante en que el viento cerró la visibilidad detrás de sus espaldas.",
+      "file": "line-0041.wav",
+      "duration_s": 4.979,
+      "pause_after_ms": 700,
+      "trimmed_ms": 1163
+    },
+    {
+      "index": 42,
+      "voice": "narrador-qw-a",
+      "text": "El silencio de nueve compañeros, intentando no perderse unos a otros, en una noche de cuarenta grados bajo cero.",
+      "file": "line-0042.wav",
+      "duration_s": 7.693,
+      "pause_after_ms": 1400,
+      "trimmed_ms": 1850
+    }
+  ]
+}

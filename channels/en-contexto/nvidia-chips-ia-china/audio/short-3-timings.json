@@ -1,0 +1,132 @@
+{
+  "name": "short-3",
+  "duration_s": 82.326,
+  "items": [
+    {
+      "id": "S3_01",
+      "scene": null,
+      "start_s": 0.0,
+      "end_s": 5.779,
+      "duration_s": 5.779,
+      "pause_after_ms": 380,
+      "text": "Donald Trump amagó con vetar la ley de chips, y el Congreso votó trescientos treinta y uno a cero."
+    },
+    {
+      "id": "S3_02",
+      "scene": null,
+      "start_s": 6.158,
+      "end_s": 11.999,
+      "duration_s": 5.842,
+      "pause_after_ms": 380,
+      "text": "En Washington ya casi no se ponen de acuerdo ni en el clima, menos en comercio."
+    },
+    {
+      "id": "S3_03",
+      "scene": null,
+      "start_s": 12.378,
+      "end_s": 17.767,
+      "duration_s": 5.389,
+      "pause_after_ms": 360,
+      "text": "Primero hubo consenso unánime en el Senado y después aplanadora total en la Cámara."
+    },
+    {
+      "id": "S3_04",
+      "scene": null,
+      "start_s": 18.125,
+      "end_s": 23.686,
+      "duration_s": 5.561,
+      "pause_after_ms": 380,
+      "text": "Cuando ambos partidos cierran filas así, las matemáticas mandan y el veto pierde fuerza."
+    },
+    {
+      "id": "S3_05",
+      "scene": null,
+      "start_s": 24.065,
+      "end_s": 29.585,
+      "duration_s": 5.52,
+      "pause_after_ms": 380,
+      "text": "Así que reculó y anunció que no la vetaría y que planea firmarla pese al temor comercial."
+    },
+    {
+      "id": "S3_06",
+      "scene": null,
+      "start_s": 29.964,
+      "end_s": 35.674,
+      "duration_s": 5.711,
+      "pause_after_ms": 360,
+      "text": "El golpe inmediato se sintió en bolsa: Nvidia cayó cerca de cuatro coma seis por ciento."
+    },
+    {
+      "id": "S3_07",
+      "scene": null,
+      "start_s": 36.033,
+      "end_s": 41.493,
+      "duration_s": 5.46,
+      "pause_after_ms": 380,
+      "text": "Cerró alrededor de ciento treinta y cuatro coma noventa y tres dólares el veintidós de diciembre."
+    },
+    {
+      "id": "S3_08",
+      "scene": null,
+      "start_s": 41.872,
+      "end_s": 47.195,
+      "duration_s": 5.324,
+      "pause_after_ms": 360,
+      "text": "Aunque la empresa ya excluía ingresos directos de gama alta en China de su guía oficial."
+    },
+    {
+      "id": "S3_09",
+      "scene": null,
+      "start_s": 47.554,
+      "end_s": 53.092,
+      "duration_s": 5.538,
+      "pause_after_ms": 360,
+      "text": "China condenó la ley y advirtió represalias comerciales si entran estas restricciones."
+    },
+    {
+      "id": "S3_10",
+      "scene": null,
+      "start_s": 53.451,
+      "end_s": 59.186,
+      "duration_s": 5.735,
+      "pause_after_ms": 380,
+      "text": "Y Europa y Países Bajos también se molestaron por reglas extraterritoriales sobre equipos."
+    },
+    {
+      "id": "S3_11",
+      "scene": null,
+      "start_s": 59.565,
+      "end_s": 65.521,
+      "duration_s": 5.956,
+      "pause_after_ms": 380,
+      "text": "Para centros de datos globales, esto significa más auditorías, más papeles y más costo."
+    },
+    {
+      "id": "S3_12",
+      "scene": null,
+      "start_s": 65.899,
+      "end_s": 71.443,
+      "duration_s": 5.544,
+      "pause_after_ms": 380,
+      "text": "Y esa factura siempre baja hasta los servicios de inteligencia artificial que pagas cada mes."
+    },
+    {
+      "id": "S3_13",
+      "scene": null,
+      "start_s": 71.822,
+      "end_s": 76.643,
+      "duration_s": 4.821,
+      "pause_after_ms": 400,
+      "text": "La pelea de titanes suena lejana, hasta que te llega en la suscripción de la nube."
+    },
+    {
+      "id": "S3_14",
+      "scene": null,
+      "start_s": 77.041,
+      "end_s": 82.027,
+      "duration_s": 4.985,
+      "pause_after_ms": 300,
+      "text": "El análisis completo con fuentes está publicado en el video largo del canal."
+    }
+  ]
+}

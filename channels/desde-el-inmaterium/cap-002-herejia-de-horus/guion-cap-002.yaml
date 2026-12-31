@@ -1,0 +1,417 @@
+meta:
+  title: 'La Herejía de Horus: la traición que partió el Imperio'
+  channel: desde-el-inmaterium
+  chapter: cap-002
+  regime: lore-narrativo (canon como base, fandom como índice; sin paperwork claim-by-claim)
+  narrator: Inquisidor (bibliotecario-negro-v3) — vive en la biblioteca/archivo
+  target_duration_min: 30
+  hook_timing:
+    visual_start_s: 0
+    music_start_s: 0.2
+    voice_start_s: 0.5
+    promise_window_s: 3-7
+  sources:
+  - 'The Horus Heresy Book One: Betrayal, Forge World, 2012 (Isstvan III Atrocity)'
+  - Horus Rising, Dan Abnett, Black Library, 2006
+  - False Gods, Graham McNeill, Black Library, 2006
+  - Galaxy in Flames, Ben Counter, Black Library, 2006
+  - The Flight of the Eisenstein, James Swallow, Black Library, 2007
+  - Fulgrim, Graham McNeill, Black Library, 2007
+  - Warhammer 40,000 core lore (Horus Heresy, Isstvan III/V, Legiones Astartes)
+  - 'Lexicanum (índice, no fuente primaria): Horus Heresy, Isstvan III Atrocity, Drop Site Massacre, Eisenstein'
+  - A Thousand Sons, Graham McNeill, Black Library, 2010 (Magnus/Prospero/Webway context)
+  - Prospero Burns, Dan Abnett, Black Library, 2011
+lines:
+- voice: bibliotecario-negro-v3
+  text: El Imperio casi conquistó la galaxia... y entonces su hijo favorito lo apuñaló por la espalda.
+  pause_after_ms: 900
+- voice: bibliotecario-negro-v3
+  text: 'Esta noche vas a ver cómo empezó la Herejía de Horus. Tres momentos. Tres traiciones. Y una sola pregunta: ¿cómo se rompe un imperio hecho para durar para siempre?'
+  pause_after_ms: 1500
+- voice: bibliotecario-negro-v3
+  text: 'Bienvenido al archivo. Soy el Inquisidor que guarda estos tomos. Y este nombre... este nombre todavía quema cuando se pronuncia: Horus.'
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Horus Lupercal. Primarca de los Hijos de Horus. Señor de la Guerra. El general más brillante del Emperador. El hijo que todos miraban cuando querían entender la victoria.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Durante la Gran Cruzada, las legiones Astartes arrancaron mundos a la oscuridad y los devolvieron al dominio humano. Parecía el amanecer definitivo. Parecía que nada podía detenerlos.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Mundos cumplían. Flotas avanzaban. Los primarcas eran semidioses al servicio de una visión humana. ¿Quién iba a imaginar que la ruina vendría desde dentro?
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Pero la grandeza también es una puerta. Y algo, en las sombras de la disformidad, llevaba mucho tiempo esperando a que alguien orgulloso la cruzara.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: La Herejía de Horus no fue una sola batalla. Fue una caída lenta que de pronto se volvió avalancha. Y cuando terminó, el Imperio ya no fue un sueño. Fue una cicatriz.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: 'Te voy a mostrar tres relatos de esa caída. En cada uno, escucha bien al narrador: porque la traición nunca llega sola. Siempre deja una lección escrita en sangre.'
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: No te los cuento como un erudito distante. Te los cuento como quien sabe que toda civilización guarda su propio Isstvan en algún cajón.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: Antes de Isstvan, hubo señales. Grietas pequeñas en la armadura del orgullo. Horus había sido herido, manipulado, tentado con visiones donde el Emperador era adorado como dios y los primarcas olvidados.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: El resentimiento es una semilla humilde. No necesita gritar. Solo necesita tiempo.
+  pause_after_ms: 1500
+- voice: bibliotecario-negro-v3
+  text: Y cuando un hombre poderoso empieza a creer que merece más, el caos no tiene que inventar una mentira completa. Solo tiene que empujar la verdad un poco.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Relato primero. Isstvan Tres. La traición se quita la máscara.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: 'Horus ya había caído en secreto. La semilla de la corrupción, plantada en Davin, había crecido dentro de él. Pero al resto de la galaxia todavía les ofrecía la misma cara: la del Señor de la Guerra leal.'
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: 'Isstvan Tres era un mundo rebelde, o eso se dijo. La excusa perfecta. Horus reunió fuerzas de cuatro legiones: Hijos de Horus, Guardia de la Muerte, Devoradores de Mundos e Hijos del Emperador.'
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: En la superficie, la guerra fue brutal y cercana. Hermano contra hermano de armas, ciudad por ciudad, pasillo por pasillo. Los Astartes leales lucharon con la ferocidad de siempre, creyendo que cumplían la voluntad del Imperio.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Los leales que bajaron a Isstvan Tres vieron ciudades fortificadas y resistencia desesperada. Lucharon con profesionalidad brutal. Para ellos, era una campaña más.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Los Devoradores de Mundos rugían en la vanguardia. Los Hijos del Emperador avanzaban con una precisión casi artística. La Guardia de la Muerte soportaba el castigo como una pared de plaga futura. Todos parecían hermanos.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: 'Esa es la imagen que hace daño: no monstruos obvios, sino héroes conocidos haciendo su trabajo... un minuto antes de convertirse en verdugos.'
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: No sabían que la verdadera guerra no estaba delante de ellos. Estaba en órbita.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: Horus había hecho su selección. A los que podían dudar, a los que no se arrodillarían ante los dioses oscuros, los puso en la primera ola. Los envió abajo. Los dejó ganar.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Fue una purga disfrazada de honor. Les dio a los leales el puesto más peligroso y los llamó necesarios. Ese es el lenguaje de los traidores elegantes.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Entre los traidores también había conflictos. No todos disfrutaban la máscara. Pero la maquinaria ya estaba en marcha. La órbita esperaba la orden.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: Y cuando la resistencia de Isstvan Tres se quebró, llegó la recompensa.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: Cápsulas cayeron desde el cielo. No eran suministros. No eran refuerzos. Eran bombas víricas.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: Hubo un segundo de silencio. El tipo de silencio que precede a los desastres que no tienen vuelta atrás.
+  pause_after_ms: 1200
+- voice: bibliotecario-negro-v3
+  text: El virus devorador de vida recorrió las calles como una niebla hambrienta. La carne se disolvía. Los pulmones colapsaban. Los leales morían sin entender por qué su propio bando les había apagado el sol.
+  pause_after_ms: 2300
+- voice: bibliotecario-negro-v3
+  text: 'Imagina la escena: armaduras marcadas por la guerra, hermanos de batalla cubiertos de polvo, comunicaciones de victoria hace minutos... y ahora el aire mismo convirtiéndose en asesinato.'
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: No hay gloria en el virus. No hay duelo. Solo convulsión, disolución y sorpresa. Morir a manos de un enemigo puede tener sentido. Morir por orden de tu hermano rompe algo más profundo que el cuerpo.
+  pause_after_ms: 2300
+- voice: bibliotecario-negro-v3
+  text: Pero no todos murieron en silencio. Algunos sobrevivieron a la primera ola. Capitanes como Saul Tarvitz, entre otros, comprendieron la magnitud de la traición y lucharon para resistir, para avisar, para arrancarle tiempo a la muerte.
+  pause_after_ms: 2300
+- voice: bibliotecario-negro-v3
+  text: 'Entonces llegó el segundo golpe: fuego orbital. Bombardeo. La superficie de Isstvan Tres ardió hasta convertirse en una tumba de ceniza.'
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Saul Tarvitz logró dar la alarma en la superficie. Su acto no salvó al planeta, pero salvó la verdad dentro del planeta. Incluso condenados, algunos leales eligieron resistir.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Ese gesto pequeño rompió la perfección del plan de Horus. No mucho. Solo lo suficiente para que la verdad encontrara una grieta por donde escapar.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: Eso importa. Porque la Herejía quiso borrar también la dignidad de los traicionados. Y no pudo.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: Desde el puente de una nave, Horus miró el planeta quemarse. No había duda ya. El Señor de la Guerra había elegido. Y el precio de su ambición eran sus propios hermanos.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: 'Moraleja del primer relato: la traición más peligrosa no es la del enemigo lejano. Es la del líder que todavía sonríe mientras cuenta tus cadáveres.'
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Pausa aquí. Mira el método. Horus no atacó de frente primero. Usó la confianza. Usó la cadena de mando. Usó la costumbre de obedecer.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Eso vuelve a Isstvan Tres insoportable. Los leales no murieron por ingenuos. Murieron por disciplina. Murieron haciendo exactamente lo que se esperaba de ellos.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Y cuando la bomba vírica cayó, no cayó sobre herejes. Cayó sobre la idea misma de lealtad.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Pausa aquí. Mira el método. Horus no atacó de frente primero. Usó la confianza. Usó la cadena de mando. Usó la costumbre de obedecer.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Eso es lo que vuelve a Isstvan Tres tan insoportable. Los leales no murieron por ingenuos. Murieron por disciplina. Murieron haciendo exactamente lo que se esperaba de ellos.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Y cuando la bomba vírica cayó, no cayó sobre herejes. Cayó sobre la idea misma de lealtad.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Si crees que la traición terminó en ese planeta, quédate. Lo peor fue que un hombre tuvo que cruzar el infierno solo para avisar que el Imperio ya estaba ardiendo.
+  pause_after_ms: 1200
+- voice: bibliotecario-negro-v3
+  text: Relato segundo. La fragata Eisenstein. Una advertencia atravesando el infierno.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: 'En medio de la masacre de Isstvan Tres, unos pocos comprendieron algo vital: morir peleando no bastaba. Alguien tenía que sobrevivir. Alguien tenía que llevar la verdad a Terra.'
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: El capitán Nathaniel Garro, de la Guardia de la Muerte, no era un rebelde por naturaleza. Era un soldado duro, leal, casi terco en su sentido del deber. Y por eso mismo la traición le dolió más.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Garro vio lo que Horus había hecho. Vio a hermanos condenados por orden de su propio Señor de la Guerra. Y entendió que si la noticia no llegaba al Emperador, la galaxia caería dormida.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Piénsalo desde dentro de Garro. Habías servido al Emperador durante siglos de guerra. Habías confiado en tu primarca. Habías obedecido. Y de pronto la obediencia se convierte en complicidad.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Garro eligió la conciencia. Y esa elección, simple en palabras, pesaba como una nave entera.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: ¿Qué hace un soldado cuando la cadena de mando se pudre? Obedecer es traición. Desobedecer también parece traición. Solo queda la conciencia.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Con la fragata Eisenstein, dañada y perseguida, Garro y otros supervivientes —como Iacton Qruze— rompieron el bloqueo y saltaron al warp.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: La Eisenstein no era la nave más fuerte. Estaba dañada, improvisada, cargada de heridos. Era un mensaje con motores.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Pero escapar de una flota traidora era solo la primera mitad de la pesadilla.
+  pause_after_ms: 1300
+- voice: bibliotecario-negro-v3
+  text: Las naves leales que no pudieron huir quedaron atrás. Algunas fueron destruidas. Otras, tragadas por la tragedia. La Eisenstein cargaba no solo supervivientes, sino la culpa de seguir con vida.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: La disformidad no es un camino vacío. Es un océano de hambre consciente. La nave llegó herida, infectada, cargando muerte en sus entrañas. Y aun así siguió adelante.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Dentro del Eisenstein, la corrupción intentó echar raíces. La plaga, la mutación, la desesperación. Los hombres se enfermaron. La realidad se volvió delgada. El viaje a Terra se transformó en una prueba de fe y carne.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: En el warp, las luces parpadeaban. Los pasillos olían a metal, enfermedad y miedo. La tripulación escuchaba susurros que no venían de ninguna boca humana.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: El tiempo dejó de comportarse. Los relojes mentían. El sueño traía voces. Algunos tripulantes sentían que la nave respiraba con ellos.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Garro tuvo que tomar decisiones duras. Separar infectados. Sellar secciones. Mantener la misión por encima del consuelo. La lealtad, otra vez, dolía.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Cada sección sellada era una despedida. Cada decisión salvaba la misión y condenaba a alguien cercano. Así suena de verdad el deber.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: La plaga buscaba convertir la fuga en ofrenda. Pero cada puerta sellada, cada acto de resistencia, cada oración desesperada mantenía la nave en movimiento.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Hubo un momento en que la nave parecía perdida. Pero la voluntad de advertir fue más fuerte que el miedo. Garro resistió. Sus hermanos resistieron. Y la Eisenstein llegó.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Cuando por fin Terra apareció en la distancia, no era solo un planeta. Era la última puerta donde la verdad podía golpear antes de que el engaño ganara la guerra.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Garro no llegó como héroe triunfante. Llegó como mensajero herido. Y aun así, cambió la historia.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Rogal Dorn escuchó. El Emperador recibió la noticia. La guerra de sombras terminó y empezó la guerra abierta. Ya no había forma de fingir.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: La respuesta imperial fue enorme, pero llegó tarde. El daño ya estaba dentro. Cuando el enemigo duerme en tu casa, despertar no basta.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: La advertencia alcanzó Terra. El Imperio supo la verdad. Horus era traidor.
+  pause_after_ms: 1500
+- voice: bibliotecario-negro-v3
+  text: Parece una victoria pequeña, ¿verdad? Una sola nave. Un puñado de supervivientes. Pero sin esa advertencia, la Herejía habría llegado como un cuchillo en la garganta dormida.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Porque un imperio no cae solo por naves. Cae por lo que sabe y por lo que no sabe. La información, en la guerra, vale tanto como una legión.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: Sin Garro, quizá Dorn no prepara Terra a tiempo. Quizá el golpe de Horus entra limpio. La historia no perdona los 'quizá', pero el archivo los guarda.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Cuando la noticia llegó al Palacio Imperial, la incredulidad fue el primer enemigo. ¿Cómo podía traicionar el hijo favorito? Esa pregunta costó tiempo precioso.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: 'Moraleja del segundo relato: en una era de traiciones gigantes, la lealtad puede parecer un acto insignificante. No lo es. A veces una sola voz honesta salva a un imperio entero... o le da tiempo para morir de pie.'
+  pause_after_ms: 2300
+- voice: bibliotecario-negro-v3
+  text: 'Guarda ese nombre: Garro. En muchos archivos se celebra al guerrero que mata mil enemigos. Yo prefiero recordar al que se negó a callar.'
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Porque la traición prospera en el silencio. Y la verdad, cuando llega a tiempo, también es un arma.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: 'Guarda ese nombre: Garro. En muchos archivos se celebra al guerrero que mata mil enemigos. Yo prefiero recordar al que se negó a callar.'
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Porque la traición prospera en el silencio. Y la verdad, cuando llega a tiempo, también es un arma.
+  pause_after_ms: 1600
+- voice: bibliotecario-negro-v3
+  text: Y ahora viene la tragedia más amarga. No nació de la traición, sino de una advertencia. Quédate para ver cómo Prospero ardió por intentar salvar al Imperio.
+  pause_after_ms: 1200
+- voice: bibliotecario-negro-v3
+  text: Relato tercero. Prospero. La advertencia que incendió un mundo.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: 'Para entender Prospero hay que mirar a otro hijo del Emperador: Magnus el Rojo, primarca de los Mil Hijos. Brillante, curioso, hambriento de conocimiento. Un gigante que quería entender el universo para salvarlo.'
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: 'Pero en el Imperio había una línea prohibida: la disformidad no debía tocarse. En Nikea, el Emperador y el Consejo habían advertido contra la hechicería. Magnus escuchó... y no dejó de mirar.'
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: 'Cuando Horus cayó, Magnus lo vio. No con naves ni con espías, sino con el don que tanto amaba: la visión psíquica. Comprendió que el Señor de la Guerra iba a traicionar al Emperador.'
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Quiso advertir. Quiso llegar antes de la catástrofe. Y tomó la decisión que cambiaría todo.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Aquí entra la telaraña.
+  pause_after_ms: 1200
+- voice: bibliotecario-negro-v3
+  text: 'El Emperador había construido en secreto un proyecto colosal bajo el Palacio Imperial: una entrada humana a la Telaraña, la red antigua que permite viajar sin cruzar el warp. Era una esperanza para liberar a la humanidad de la disformidad.'
+  pause_after_ms: 2300
+- voice: bibliotecario-negro-v3
+  text: Era, quizá, el sueño más ambicioso del Emperador. Un futuro donde la humanidad no dependiera del warp. Y Magnus, sin saberlo del todo, estaba a punto de tocar el corazón de ese secreto.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Para sostener ese proyecto había barreras, sellos y defensas psíquicas. Un muro invisible que mantenía a los demonios afuera.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Magnus, desesperado por avisar a su padre, usó su poder para proyectar su mensaje a Terra. No llegó por la puerta. Llegó rompiendo el muro.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: 'Imagina el acto: un alma titánica empujando a través del espacio y del tiempo, gritando una advertencia de traición. Magnus logró llegar. Consiguió decir la verdad: Horus ha caído.'
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Pero el precio fue el mecanismo mismo. Al forzar la entrada, quebró las defensas del proyecto de la Telaraña. El muro cayó. El pasillo secreto quedó abierto.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: En el instante en que la advertencia llegó, también llegó la invasión demoníaca. El Palacio Imperial tembló por dentro. La obra maestra del Emperador se convirtió en frente de guerra.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: La advertencia cruzó... pero también cruzó la ruina.
+  pause_after_ms: 1400
+- voice: bibliotecario-negro-v3
+  text: Los sellos se quebraron. La brecha en la Telaraña se abrió como una herida. Y por esa herida, las criaturas del warp encontraron un camino hacia el corazón mismo del proyecto imperial.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: El Emperador vio su obra secreta ardiendo. Vio demonios entrando por el hueco que Magnus había abierto. Y lo que Magnus intentó como salvación, el Emperador lo sintió como traición.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Desde la mirada de Magnus, era un hijo salvando a su padre. Desde la mirada del Emperador, era un hijo desobediente destruyendo la única puerta de salida de la humanidad.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Ambos tenían una parte de razón. Y esa es la tragedia.
+  pause_after_ms: 1500
+- voice: bibliotecario-negro-v3
+  text: Horus, siempre atento a las grietas, susurró veneno en el oído correcto. Convenció a Leman Russ de que Magnus era un hechicero traidor que debía ser castigado.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: La orden no fue una conversación. Fue una sentencia.
+  pause_after_ms: 1300
+- voice: bibliotecario-negro-v3
+  text: Russ llegó a Prospero con los Lobos Espaciales, acompañados por Custodios y Hermanas del Silencio. El planeta de los Mil Hijos, una ciudad de cultura, bibliotecas y torres de cristal, esperaba juicio.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: 'Tizca, la Ciudad de la Luz, brillaba como una joya de mármol y cristal. Era la prueba de que los Mil Hijos no solo eran guerreros: eran eruditos, buscadores de saber.'
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Pero cuando el cielo se llenó de naves de castigo, el saber no sirvió de escudo.
+  pause_after_ms: 1500
+- voice: bibliotecario-negro-v3
+  text: Lo que recibió fue fuego.
+  pause_after_ms: 1000
+- voice: bibliotecario-negro-v3
+  text: Prospero ardió. Sus bibliotecas cayeron. Sus calles se llenaron de ceniza y sangre. Los Mil Hijos lucharon por sobrevivir en el planeta que habían hecho hermoso.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Los Lobos Espaciales descendieron como una tormenta blanca. Donde los Mil Hijos usaban hechicería y disciplina, los Lobos respondían con furia, hacha y colmillo.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: La guerra en Prospero fue íntima y cruel. No contra un xeno incomprensible, sino entre hermanos que hablaban idiomas distintos de lealtad.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Los silencios de las Hermanas anulaban poderes psíquicos. Los Custodios avanzaban como estatuas doradas de muerte. Los Mil Hijos, sorprendidos, resistían entre ruinas de cristal.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Magnus, destrozado por la culpa y por la ira, vio su legado morir. El lobo y el mago se enfrentaron en un duelo brutal. Y al final, cuando Prospero ya no podía salvarse, Magnus y sus hijos cayeron hacia el abrazo de Tzeentch.
+  pause_after_ms: 2300
+- voice: bibliotecario-negro-v3
+  text: 'Magnus pudo haber luchado hasta el final por orgullo. Pero al ver a sus hijos condenados, tomó otra decisión: salvar lo que quedaba, aunque eso significara entregarse al poder que siempre lo había acechado.'
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Prospero murió. Tizca se quebró. Y una legión entera fue empujada al lado equivocado de la historia.
+  pause_after_ms: 1900
+- voice: bibliotecario-negro-v3
+  text: La tragedia estaba completa. Magnus quiso advertir... y rompió la puerta que protegía a Terra. Russ quiso obedecer... y destruyó a un hermano que quizá aún podía volver.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: 'Moraleja del tercer relato: la tragedia no siempre nace de la maldad pura. A veces nace de una buena intención, un secreto roto y un mensajero que llega por el camino equivocado.'
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: Este es el matiz que duele, oyente. Magnus no abrió la Telaraña por odio al Emperador. La abrió por amor desesperado y por orgullo. Quiso ser el que salvaba el día... y provocó el desastre que el enemigo necesitaba.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: 'Desde entonces, el Palacio Imperial guarda una herida que nunca terminó de cerrarse. Y la Herejía ganó otra legión sin disparar una sola mentira más: bastó una verdad mal entregada.'
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Mira el círculo completo de esta noche.
+  pause_after_ms: 1000
+- voice: bibliotecario-negro-v3
+  text: En Isstvan Tres, la traición se ocultó detrás de la obediencia.
+  pause_after_ms: 1200
+- voice: bibliotecario-negro-v3
+  text: En la Eisenstein, una chispa de lealtad atravesó la disformidad para advertir al Imperio.
+  pause_after_ms: 1300
+- voice: bibliotecario-negro-v3
+  text: Y en Prospero, una advertencia nacida del amor y del orgullo terminó en fuego y condena.
+  pause_after_ms: 1300
+- voice: bibliotecario-negro-v3
+  text: Así nació la larga noche de la Herejía. No de un solo disparo, sino de muchas decisiones rotas. Orgullo. Mentira. Silencio. Fe mal puesta.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: 'Si escuchaste con atención, cada relato tuvo la misma herida: la fe puesta en el lugar equivocado.'
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Horus cayó por orgullo. Los leales murieron por confiar. Garro salvó la verdad por negarse a obedecer a la mentira. Y el Imperio aprendió a sobrevivir desconfiando de todo.
+  pause_after_ms: 2200
+- voice: bibliotecario-negro-v3
+  text: 'Ese es el costo real de la Herejía: no solo mundos quemados, sino una humanidad obligada a vivir en guardia eterna.'
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: El Trono Dorado. La Inquisición. La desconfianza eterna. Todo eso también es herencia de Horus.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Por eso estudio estos tomos. No para admirar la caída, sino para reconocer sus formas cuando vuelven a aparecer.
+  pause_after_ms: 1800
+- voice: bibliotecario-negro-v3
+  text: Cada sello que abro aquí es una advertencia. Cada historia, una cicatriz que todavía enseña.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: 'Y tú, que escuchas desde el otro lado del archivo, recuerda esto: los imperios no mueren solo por enemigos externos. Mueren cuando dejan de mirarse por dentro.'
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Guarda esta lección en tu propio archivo, mortal. La próxima traición nunca se presenta como traición. Se presenta como necesidad.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: La próxima vez que escuches hablar de lealtad, recuerda Isstvan. Recuerda la nave que huyó con una advertencia. Recuerda Prospero ardiendo por un mensaje roto.
+  pause_after_ms: 2000
+- voice: bibliotecario-negro-v3
+  text: Porque en este universo, el heroísmo rara vez es brillante. Casi siempre es cansado, sucio y desesperado.
+  pause_after_ms: 1700
+- voice: bibliotecario-negro-v3
+  text: Yo cierro este tomo aquí, en el archivo. La vela chisporrotea. La tinta seca. Y el nombre de Horus sigue ahí, como una grieta que no termina de cerrarse.
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: 'Antes de apagar la vela, recuerda los tres nombres: Isstvan Tres, la Eisenstein, Prospero. Traición, advertencia y fuego. El mapa completo de una caída.'
+  pause_after_ms: 2100
+- voice: bibliotecario-negro-v3
+  text: Si quieres el siguiente tomo, suscríbete. El Inmaterium siempre tiene otra historia... y casi ninguna termina bien.
+  pause_after_ms: 2500

@@ -47,6 +47,9 @@ OPTIONAL_COMMENTED = {
     "structure.delivery.ratio.long",
     "structure.delivery.ratio.short",
     "structure.delivery.shorts_are",
+    "structure.branding_hooks",  # [planned, optional] commented in the guide
+    "structure.branding_hooks.greeting",
+    "structure.branding_hooks.outro",
     "seo.chapter_floor_min",  # [wired, optional] floor-declaring channels only;
     # shown commented in the guide; pasado-oscuro declares it, inmaterium does not
     "narrator.emotion_policy.base",  # [wired, optional] shown commented in the guide
@@ -90,6 +93,7 @@ OPTIONAL_COMMENTED = {
     "format.duration_range_min",
     "format.duration_range_min[]",
     "format.image_budget_max",
+    "image.visual_model",  # [wired, optional] commented in the guide
 }
 
 # Dotted literals that are not profile paths.

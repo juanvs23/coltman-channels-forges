@@ -1,0 +1,1685 @@
+episode: sismos-triangulo-de-la-vida
+title: ¿Sirve el Triángulo de la Vida en un sismo? Lo que dicen los datos
+channel: dato-a-dato
+regime: curious-facts
+language: es
+measurements:
+  speech_words: 1141
+  line_count: 107
+  narration_lines: 90
+  dialogue_lines: 17
+  sum_pause_s: 69.05
+  reading_rate_wpm: 155
+  duration_estimate_s: 441.7
+scene_order:
+- s1
+- s2
+- s3
+- s4
+- s5
+- s6
+- s7
+- s8
+ctas:
+- id: cta1
+  line: 96
+  placed_by: retention
+- id: cta2
+  line: 107
+  placed_by: retention
+sources:
+- claim: c-origen-mito
+  locator: https://en.wikipedia.org/wiki/Triangle_of_Life
+- claim: c-usgs-rechaza
+  locator: https://www.usgs.gov/faqs/what-is-the-triangle-life-and-it-legitimate
+- claim: c-ondas-p-s
+  locator: https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning
+- claim: c-alerta-segundos
+  locator: https://www.earthquakecountry.org/step5/
+- claim: c-lesiones-no-estructurales
+  locator: MBIE New Zealand / NZSEE report (commercial buildings)
+- claim: c-muertes-colapso
+  locator: https://pubs.usgs.gov/of/2008/1160/
+- claim: c-mito-marco-puerta
+  locator: https://www.usgs.gov/faqs/what-should-i-do-during-earthquake
+- claim: c-matiz-adobe-mamposteria
+  locator: https://www.earthquakecountry.org/step5/ + Wikipedia Triangle_of_Life
+gaps:
+- No existe ensayo controlado del triángulo de la vida en personas reales por imposibilidad
+  ética.
+- 61% y 42% son cifras de edificios comerciales en Nueva Zelanda (MBIE/NZSEE), no
+  promedio global residencial.
+- Protocolo local de evacuación varía si hay alerta oficial con 30–60+ s antes de
+  la sacudida.
+- URL directa de PDF MBIE/NZSEE pendiente de copia final antes de la descripción de
+  YouTube.
+lines:
+- n: 1
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: Si tiembla fuerte, nunca te metas bajo una mesa.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  music: null
+  visual: null
+  claims:
+  - c-origen-mito
+  gap: null
+  cta: null
+  emotion_context: consejo popular repetido con calma
+- n: 2
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: Acuéstate al lado del sofá, porque ahí queda un hueco.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  music: null
+  visual: null
+  claims:
+  - c-origen-mito
+  gap: null
+  cta: null
+  emotion_context: premisa del mito
+- n: 3
+  scene: s1
+  voice: narration
+  speaker: null
+  text: Esa frase dio la vuelta al mundo por correo y redes.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: &id001
+    type: bed
+    mood: curious
+  visual: &id002
+    shot: 'Split opening card: orange myth statement on left vs cyan question on right,
+      DD logo flash 0.8s, interactive A/B pause'
+  claims: &id003
+  - c-origen-mito
+  - c-usgs-rechaza
+  gap: null
+  cta: null
+- n: 4
+  scene: s1
+  voice: narration
+  speaker: null
+  text: Es el famoso triángulo de la vida.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id001
+  visual: *id002
+  claims: []
+  gap: null
+  cta: null
+- n: 5
+  scene: s1
+  voice: narration
+  speaker: null
+  text: A primera vista suena lógico.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id001
+  visual: *id002
+  claims: *id003
+  gap: null
+  cta: null
+- n: 6
+  scene: s1
+  voice: narration
+  speaker: null
+  text: Si el techo cae plano, una mesa podría aplastarse.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music: *id001
+  visual: *id002
+  claims: []
+  gap: null
+  cta: null
+- n: 7
+  scene: s1
+  voice: narration
+  speaker: null
+  text: Pero el Servicio Geológico de Estados Unidos, FEMA y la Cruz Roja lo descartan
+    por completo.
+  pause_after_ms: 600
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+  music: *id001
+  visual: *id002
+  claims: *id003
+  gap: null
+  cta: null
+  emotion_context: 'giro: agencias descartan lo que parece lógico'
+- n: 8
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: Un momento.
+  pause_after_ms: 600
+  emotion:
+    emotion: surprised
+    intensity: 0.35
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: duda súbita del interlocutor
+- n: 9
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: ¿Por qué tanta gente lo sigue compartiendo para salvar vidas?
+  pause_after_ms: 750
+  emotion:
+    emotion: surprised
+    intensity: 0.4
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: 'pregunta genuina: por qué persiste el mito'
+- n: 10
+  scene: s1
+  voice: narration
+  speaker: null
+  text: Piénsalo un segundo.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id001
+  visual: *id002
+  claims: *id003
+  gap: null
+  cta: null
+- n: 11
+  scene: s1
+  voice: narration
+  speaker: null
+  text: Si empieza un sismo ahora mismo, ¿qué eliges tú?
+  pause_after_ms: 750
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+  music: *id001
+  visual: *id002
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: pregunta directa al oyente
+- n: 12
+  scene: s1
+  voice: narration
+  speaker: null
+  text: Opción A, bajo una mesa firme.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id001
+  visual: *id002
+  claims: []
+  gap: null
+  cta: null
+- n: 13
+  scene: s1
+  voice: narration
+  speaker: null
+  text: Opción B, en el suelo junto al sofá.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id001
+  visual: *id002
+  claims: *id003
+  gap: null
+  cta: null
+- n: 14
+  scene: s1
+  voice: narration
+  speaker: null
+  text: Quédate con tu respuesta, porque vamos a probarlo paso a paso.
+  pause_after_ms: 800
+  emotion:
+    emotion: happy
+    intensity: 0.45
+  music: *id001
+  visual: *id002
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: invitación amena a comprobarlo juntos
+- n: 15
+  scene: s2
+  voice: narration
+  speaker: null
+  text: ¿De dónde salió la idea?
+  pause_after_ms: 750
+  emotion:
+    emotion: surprised
+    intensity: 0.36
+  music: &id004
+    type: bed
+    mood: curious
+  visual: &id005
+    shot: 'SVG timeline: viral email chain late 90s/2000s -> official rejection ->
+      social media; IBM Plex Mono labels'
+  claims: &id006
+  - c-origen-mito
+  gap: null
+  cta: null
+  emotion_context: pregunta de origen / curiosidad
+- n: 16
+  scene: s2
+  voice: narration
+  speaker: null
+  text: La popularizó Doug Copp, de un equipo llamado American Rescue Team International.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id004
+  visual: *id005
+  claims: []
+  gap: null
+  cta: null
+- n: 17
+  scene: s2
+  voice: narration
+  speaker: null
+  text: Desde finales de los años noventa y principios de los dos mil, el mensaje
+    circuló en cadenas de correo.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id004
+  visual: *id005
+  claims: *id006
+  gap: null
+  cta: null
+- n: 18
+  scene: s2
+  voice: narration
+  speaker: null
+  text: Su argumento era simple.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id004
+  visual: *id005
+  claims: *id006
+  gap: null
+  cta: null
+- n: 19
+  scene: s2
+  voice: narration
+  speaker: null
+  text: En un derrumbe plano, piso sobre piso, los techos caen sobre los muebles.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: *id004
+  visual: *id005
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: descripción sobria del derrumbe plano
+- n: 20
+  scene: s2
+  voice: dialogue
+  speaker: MITO
+  text: Y justo al costado de un sofá o un archivador pesado, la losa formaría un
+    triángulo vacío donde caber.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: intuición espacial de la contraparte
+- n: 21
+  scene: s2
+  voice: narration
+  speaker: null
+  text: Esa es la intuición.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id004
+  visual: *id005
+  claims: *id006
+  gap: null
+  cta: null
+- n: 22
+  scene: s2
+  voice: narration
+  speaker: null
+  text: El problema empieza cuando comparamos ese dibujo mental con un sismo real.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id004
+  visual: *id005
+  claims: []
+  gap: null
+  cta: null
+- n: 23
+  scene: s2
+  voice: narration
+  speaker: null
+  text: Para entenderlo bien, sigamos el orden físico del temblor.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id004
+  visual: *id005
+  claims: *id006
+  gap: null
+  cta: null
+- n: 24
+  scene: s2
+  voice: narration
+  speaker: null
+  text: Primero llega la onda, después el movimiento.
+  pause_after_ms: 800
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id004
+  visual: *id005
+  claims: []
+  gap: null
+  cta: null
+- n: 25
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Un terremoto no llega en un solo golpe.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: &id007
+    type: bed
+    mood: curious
+  visual: &id008
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange
+      S-wave (3-5 km/s) with early warning bar'
+  claims: &id009
+  - c-ondas-p-s
+  - c-alerta-segundos
+  gap: null
+  cta: null
+- n: 26
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Libera dos familias principales de ondas sísmicas dentro de la corteza.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- n: 27
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Las primeras son las ondas P, de compresión.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.42
+  music: *id007
+  visual: *id008
+  claims: *id009
+  gap: null
+  cta: null
+- n: 28
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Viajan rápido, entre cinco y ocho kilómetros por segundo.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- n: 29
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Esas ondas P se sienten primero, pero normalmente causan poco daño.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id007
+  visual: *id008
+  claims: *id009
+  gap: null
+  cta: null
+- n: 30
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Detrás vienen las ondas S, de corte.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music: *id007
+  visual: *id008
+  claims: *id009
+  gap: null
+  cta: null
+- n: 31
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Son más lentas, entre tres y cinco kilómetros por segundo.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+- n: 32
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Esas ondas S sacuden el suelo de lado a lado, y provocan casi todo el daño
+    estructural.
+  pause_after_ms: 600
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  music: *id007
+  visual: *id008
+  claims: *id009
+  gap: null
+  cta: null
+  emotion_context: 'amenaza física: sacudida lateral que causa daño'
+- n: 33
+  scene: s3
+  voice: dialogue
+  speaker: MITO
+  text: O sea, hay una pequeña ventana entre el primer aviso y la sacudida.
+  pause_after_ms: 600
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: descubrimiento de la ventana entre ondas
+- n: 34
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Así es.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: *id007
+  visual: *id008
+  claims: *id009
+  gap: null
+  cta: null
+- n: 35
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Sistemas de alerta temprana como ShakeAlert, en California, detectan la onda
+    P apenas nace.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: 'avance positivo: alerta temprana detecta onda P'
+- n: 36
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Envían una señal electrónica casi a la velocidad de la luz.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.45
+  music: *id007
+  visual: *id008
+  claims: *id009
+  gap: null
+  cta: null
+  emotion_context: ventaja de velocidad electrónica
+- n: 37
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Así ganan segundos, o decenas de segundos, de aviso.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.42
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: 'alivio: segundos ganados de aviso'
+- n: 38
+  scene: s3
+  voice: narration
+  speaker: null
+  text: Pero ojo con este detalle.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id007
+  visual: *id008
+  claims: *id009
+  gap: null
+  cta: null
+- n: 39
+  scene: s3
+  voice: narration
+  speaker: null
+  text: La recomendación oficial aplica cuando ya empezó el temblor, y solo alcanzas
+    a dar unos pasos.
+  pause_after_ms: 800
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  music: *id007
+  visual: *id008
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: límite práctico cuando ya empezó el temblor
+- n: 40
+  scene: s4
+  voice: narration
+  speaker: null
+  text: Aquí conviene separar dos cosas.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: &id010
+    type: bed
+    mood: curious
+  visual: &id011
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor)
+      vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+  claims: &id012
+  - c-lesiones-no-estructurales
+  - c-muertes-colapso
+  gap: null
+  cta: null
+- n: 41
+  scene: s4
+  voice: narration
+  speaker: null
+  text: ¿Qué lastima más y qué mata más?
+  pause_after_ms: 750
+  emotion:
+    emotion: surprised
+    intensity: 0.36
+  music: *id010
+  visual: *id011
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: pregunta clave que separa lesiones de muertes
+- n: 42
+  scene: s4
+  voice: narration
+  speaker: null
+  text: No son lo mismo.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id010
+  visual: *id011
+  claims: *id012
+  gap: null
+  cta: null
+- n: 43
+  scene: s4
+  voice: narration
+  speaker: null
+  text: Distinguir esas dos cifras aclara por qué existe tanta confusión.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id010
+  visual: *id011
+  claims: []
+  gap: null
+  cta: null
+- n: 44
+  scene: s4
+  voice: narration
+  speaker: null
+  text: En Nueva Zelanda, un estudio oficial y la sociedad de ingeniería sísmica midieron
+    lesiones en edificios comerciales.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id010
+  visual: *id011
+  claims: *id012
+  gap: null
+  cta: null
+- n: 45
+  scene: s4
+  voice: narration
+  speaker: null
+  text: Allí, el sesenta y uno por ciento de las lesiones ligadas al edificio vino
+    de daño no estructural.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id010
+  visual: *id011
+  claims: *id012
+  gap: null
+  cta: null
+- n: 46
+  scene: s4
+  voice: narration
+  speaker: null
+  text: Y el cuarenta y dos por ciento del total provino de objetos interiores, como
+    muebles, lámparas y cosas sueltas.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id010
+  visual: *id011
+  claims: *id012
+  gap: null
+  cta: null
+- n: 47
+  scene: s4
+  voice: narration
+  speaker: null
+  text: Pero ojo con lo que mide ese estudio.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id010
+  visual: *id011
+  claims: *id012
+  gap: null
+  cta: null
+- n: 48
+  scene: s4
+  voice: narration
+  speaker: null
+  text: Habla de edificios comerciales en Nueva Zelanda, no de todas las casas del
+    mundo.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id010
+  visual: *id011
+  claims: []
+  gap: null
+  cta: null
+- n: 49
+  scene: s4
+  voice: narration
+  speaker: null
+  text: Además, cerca del noventa por ciento de esas lesiones no estructurales fueron
+    leves.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id010
+  visual: *id011
+  claims: *id012
+  gap: null
+  cta: null
+- n: 50
+  scene: s4
+  voice: dialogue
+  speaker: MITO
+  text: Entonces, cuando la gente muere en un gran terremoto, ¿qué causa esa diferencia
+    tan brutal?
+  pause_after_ms: 750
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: pregunta seria sobre pérdida de vidas
+- n: 51
+  scene: s4
+  voice: narration
+  speaker: null
+  text: El colapso del edificio.
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.15
+  music: *id010
+  visual: *id011
+  claims: *id012
+  gap: null
+  cta: null
+  emotion_context: 'causa fatal: colapso del edificio'
+- n: 52
+  scene: s4
+  voice: narration
+  speaker: null
+  text: Un informe del Servicio Geológico de Estados Unidos, citando a Coburn y Spence,
+    lo deja claro.
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.35
+  music: *id010
+  visual: *id011
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: evidencia sobria USGS / Coburn y Spence
+- n: 53
+  scene: s4
+  voice: narration
+  speaker: null
+  text: A escala global, más del setenta y cinco por ciento de las muertes sísmicas
+    ocurre por derrumbes de estructuras.
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.4
+  music: *id010
+  visual: *id011
+  claims: *id012
+  gap: null
+  cta: null
+  emotion_context: pérdida humana global >75% por colapso
+- n: 54
+  scene: s4
+  voice: narration
+  speaker: null
+  text: En terremotos con mucho adobe sin refuerzo, como Bam en Irán en dos mil tres,
+    superó el noventa por ciento.
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.4
+  music: *id010
+  visual: *id011
+  claims: *id012
+  gap: null
+  cta: null
+  emotion_context: tragedia Bam 2003 >90%
+- n: 55
+  scene: s4
+  voice: dialogue
+  speaker: MITO
+  text: Espera, si me meto bajo la mesa, ¿no quedo en peligro si cae todo?
+  pause_after_ms: 750
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: temor humano contenido ante el peligro
+- n: 56
+  scene: s4
+  voice: dialogue
+  speaker: MITO
+  text: ¿Y el marco de la puerta?
+  pause_after_ms: 750
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: 'duda adicional: el marco de la puerta'
+- n: 57
+  scene: s5
+  voice: narration
+  speaker: null
+  text: Vamos primero con la mesa y el sofá, en nuestro cuarto en corte.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: &id013
+    type: bed
+    mood: curious
+  visual: &id014
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging
+      lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO
+      stamp'
+  claims: &id015
+  - c-usgs-rechaza
+  - c-matiz-adobe-mamposteria
+  gap: null
+  cta: null
+- n: 58
+  scene: s5
+  voice: narration
+  speaker: null
+  text: El triángulo de la vida imagina un techo que cae recto hacia abajo, sin moverse
+    de lado.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id013
+  visual: *id014
+  claims: *id015
+  gap: null
+  cta: null
+- n: 59
+  scene: s5
+  voice: narration
+  speaker: null
+  text: En un sismo real, el suelo se sacude de costado.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id013
+  visual: *id014
+  claims: *id015
+  gap: null
+  cta: null
+- n: 60
+  scene: s5
+  voice: narration
+  speaker: null
+  text: La lámpara se balancea y los libros salen volando.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id013
+  visual: *id014
+  claims: []
+  gap: null
+  cta: null
+- n: 61
+  scene: s5
+  voice: narration
+  speaker: null
+  text: Un mueble pesado, como ese sofá, también se desliza.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: *id013
+  visual: *id014
+  claims: *id015
+  gap: null
+  cta: null
+- n: 62
+  scene: s5
+  voice: narration
+  speaker: null
+  text: Puede aplastar justo a quien se acostó a su lado.
+  pause_after_ms: 600
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  music: *id013
+  visual: *id014
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: 'riesgo físico súbito: sofá deslizando sobre quien se acuesta'
+- n: 63
+  scene: s5
+  voice: dialogue
+  speaker: MITO
+  text: Claro, entonces el supuesto hueco ni siquiera está quieto mientras tiembla.
+  pause_after_ms: 600
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: 'revelación: el hueco tampoco está quieto'
+- n: 64
+  scene: s5
+  voice: narration
+  speaker: null
+  text: Justo por eso.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: *id013
+  visual: *id014
+  claims: *id015
+  gap: null
+  cta: null
+- n: 65
+  scene: s5
+  voice: narration
+  speaker: null
+  text: Nadie puede predecir qué lado quedará libre, ni si el techo caerá inclinado.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  music: *id013
+  visual: *id014
+  claims: []
+  gap: null
+  cta: null
+- n: 66
+  scene: s5
+  voice: narration
+  speaker: null
+  text: Además, cruzar la habitación buscando el sofá correcto te expone a vidrios,
+    estanterías y caídas durante la sacudida.
+  pause_after_ms: 600
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  music: *id013
+  visual: *id014
+  claims: *id015
+  gap: null
+  cta: null
+  emotion_context: peligro al cruzar la habitación temblando
+- n: 67
+  scene: s5
+  voice: narration
+  speaker: null
+  text: Por eso, el Servicio Geológico de Estados Unidos lo llama una idea equivocada.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: *id013
+  visual: *id014
+  claims: *id015
+  gap: null
+  cta: null
+- n: 68
+  scene: s5
+  voice: narration
+  speaker: null
+  text: La prueba bajo la mesa cierra nuestra primera pregunta.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id013
+  visual: *id014
+  claims: *id015
+  gap: null
+  cta: null
+- n: 69
+  scene: s5
+  voice: narration
+  speaker: null
+  text: Agacharse y cubrirse te protege de lo que más golpea adentro.
+  pause_after_ms: 800
+  emotion:
+    emotion: happy
+    intensity: 0.45
+  music: *id013
+  visual: *id014
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: 'alivio práctico: protección frente a golpes interiores'
+- n: 70
+  scene: s6
+  voice: narration
+  speaker: null
+  text: Ahora vamos con la duda clásica del colegio.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: &id016
+    type: bed
+    mood: curious
+  visual: &id017
+    shot: 'SVG architectural cross-section: modern reinforced frame doorway swinging
+      vs solid desk cover, MITO DESMONTADO stamp'
+  claims: &id018
+  - c-mito-marco-puerta
+  - c-matiz-adobe-mamposteria
+  gap: null
+  cta: null
+- n: 71
+  scene: s6
+  voice: narration
+  speaker: null
+  text: ¿Sirve pararse bajo el marco de la puerta?
+  pause_after_ms: 750
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+  music: *id016
+  visual: *id017
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: pregunta escolar clásica
+- n: 72
+  scene: s6
+  voice: dialogue
+  speaker: MITO
+  text: A muchos nos enseñaron eso.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- n: 73
+  scene: s6
+  voice: dialogue
+  speaker: MITO
+  text: Hasta en fotos viejas se ven marcos de puerta en pie.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.35
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- n: 74
+  scene: s6
+  voice: narration
+  speaker: null
+  text: Y tiene un origen real.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id016
+  visual: *id017
+  claims: *id018
+  gap: null
+  cta: null
+- n: 75
+  scene: s6
+  voice: narration
+  speaker: null
+  text: En casas antiguas de adobe o ladrillo sin refuerzo, el marco solía ser la
+    única pieza firme.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id016
+  visual: *id017
+  claims: []
+  gap: null
+  cta: null
+- n: 76
+  scene: s6
+  voice: narration
+  speaker: null
+  text: Pero en construcciones modernas de madera, acero u hormigón armado, el marco
+    no es más fuerte que el resto.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id016
+  visual: *id017
+  claims: *id018
+  gap: null
+  cta: null
+- n: 77
+  scene: s6
+  voice: narration
+  speaker: null
+  text: No frena objetos que caen de costado.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: *id016
+  visual: *id017
+  claims: *id018
+  gap: null
+  cta: null
+- n: 78
+  scene: s6
+  voice: narration
+  speaker: null
+  text: Además, te deja frente a una puerta que golpea al batir.
+  pause_after_ms: 600
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  music: *id016
+  visual: *id017
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: 'riesgo físico: puerta batiente golpeando'
+- n: 79
+  scene: s6
+  voice: narration
+  speaker: null
+  text: El Servicio Geológico de Estados Unidos lo desaconseja, igual que Earthquake
+    Country Alliance.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: *id016
+  visual: *id017
+  claims: *id018
+  gap: null
+  cta: null
+- n: 80
+  scene: s6
+  voice: dialogue
+  speaker: MITO
+  text: Vale, en un edificio moderno queda claro.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+- n: 81
+  scene: s6
+  voice: dialogue
+  speaker: MITO
+  text: Pero ojo con esto.
+  pause_after_ms: 600
+  emotion:
+    emotion: surprised
+    intensity: 0.35
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: giro de duda hacia adobe/mampostería
+- n: 82
+  scene: s6
+  voice: dialogue
+  speaker: MITO
+  text: ¿Qué pasa en una casa de adobe o ladrillo sin refuerzo?
+  pause_after_ms: 750
+  emotion:
+    emotion: surprised
+    intensity: 0.4
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: pregunta seria sobre viviendas frágiles
+- n: 83
+  scene: s7
+  voice: narration
+  speaker: null
+  text: Allí está el detalle.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: &id019
+    type: bed
+    mood: calm
+  visual: &id020
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced
+      wall vs retrofitted frame
+  claims: &id021
+  - c-matiz-adobe-mamposteria
+  - c-muertes-colapso
+  gap: null
+  cta: null
+  emotion_context: matiz de entrada, sobrio
+- n: 84
+  scene: s7
+  voice: narration
+  speaker: null
+  text: En viviendas de adobe, piedra o mampostería sin refuerzo, el riesgo de derrumbe
+    total sí es mucho más alto.
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.35
+  music: *id019
+  visual: *id020
+  claims: *id021
+  gap: null
+  cta: null
+  emotion_context: mayor riesgo de derrumbe total en viviendas vulnerables
+- n: 85
+  scene: s7
+  voice: narration
+  speaker: null
+  text: Tampoco hay estudios controlados en personas para comparar ambos métodos.
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.35
+  music: *id019
+  visual: *id020
+  claims: *id021
+  gap: null
+  cta: null
+  emotion_context: ausencia de ensayos en personas
+- n: 86
+  scene: s7
+  voice: narration
+  speaker: null
+  text: Hacer esa prueba sería imposible por ética.
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.38
+  music: *id019
+  visual: *id020
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: imposibilidad ética por vidas humanas
+- n: 87
+  scene: s7
+  voice: narration
+  speaker: null
+  text: Un estudio rural en Irán, citado en la revisión sobre el tema, concluyó algo
+    duro.
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.4
+  music: *id019
+  visual: *id020
+  claims: *id021
+  gap: null
+  cta: null
+  emotion_context: conclusión dura del estudio rural en Irán
+- n: 88
+  scene: s7
+  voice: narration
+  speaker: null
+  text: En casas de ladrillo de barro, ninguna de las dos posturas fue realmente útil
+    para la mayoría de la gente.
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.4
+  music: *id019
+  visual: *id020
+  claims: *id021
+  gap: null
+  cta: null
+  emotion_context: ninguna postura protegió a la mayoría
+- n: 89
+  scene: s7
+  voice: dialogue
+  speaker: MITO
+  text: Entonces, si el muro es frágil, ¿de qué sirve agacharse y cubrirse?
+  pause_after_ms: 750
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: duda seria ante muros frágiles
+- n: 90
+  scene: s7
+  voice: narration
+  speaker: null
+  text: Aun así, cuando ya tiembla, las agencias mantienen la misma guía.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: *id019
+  visual: *id020
+  claims: *id021
+  gap: null
+  cta: null
+- n: 91
+  scene: s7
+  voice: narration
+  speaker: null
+  text: Correr hacia afuera durante el sismo suele causar más lesiones por tejas,
+    ladrillos y fachadas que caen.
+  pause_after_ms: 600
+  emotion:
+    emotion: afraid
+    intensity: 0.35
+  music: *id019
+  visual: *id020
+  claims: *id021
+  gap: null
+  cta: null
+  emotion_context: peligro súbito de fachadas y tejas al correr fuera
+- n: 92
+  scene: s7
+  voice: narration
+  speaker: null
+  text: Y el hueco junto a un mueble sigue siendo una apuesta ciega.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  music: *id019
+  visual: *id020
+  claims: *id021
+  gap: null
+  cta: null
+- n: 93
+  scene: s7
+  voice: narration
+  speaker: null
+  text: Nadie puede calcularlo en medio del ruido.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.2
+  music: *id019
+  visual: *id020
+  claims: []
+  gap: null
+  cta: null
+- n: 94
+  scene: s7
+  voice: narration
+  speaker: null
+  text: Para el adobe y la mampostería vieja, la solución no ocurre durante el temblor.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.25
+  music: *id019
+  visual: *id020
+  claims: *id021
+  gap: null
+  cta: null
+- n: 95
+  scene: s7
+  voice: narration
+  speaker: null
+  text: Ocurre antes, reforzando la estructura.
+  pause_after_ms: 1200
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  music: *id019
+  visual: *id020
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: 'solución firme previa: reforzar la estructura'
+- n: 96
+  scene: cta
+  voice: narration
+  speaker: null
+  text: Si te ayudó ver dónde cambia la respuesta en casas de adobe, suscríbete para
+    probar el próximo mito.
+  pause_after_ms: 1200
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id019
+  visual:
+    shot: CTA card (Dato vs Dato dark_always) — subscribe invitation
+  claims: []
+  gap: null
+  cta: cta1
+  emotion_context: invitación cálida a suscribirse tras el cierre
+- n: 97
+  scene: s8
+  voice: narration
+  speaker: null
+  text: En concreto, cuando empieza a temblar, tres pasos simples salvan tiempo y
+    reducen golpes.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.42
+  music: &id022
+    type: bed
+    mood: calm
+  visual: &id023
+    shot: Three sequential step cards (Agacharse, Cubrirse, Sujetarse) + green VERIFICADO
+      stamp (#18A87A) + DD logo
+  claims: &id024
+  - c-usgs-rechaza
+  - c-alerta-segundos
+  gap: null
+  cta: null
+  emotion_context: 'utilidad positiva: tres pasos claros'
+- n: 98
+  scene: s8
+  voice: narration
+  speaker: null
+  text: Primero, agacharte para no perder el equilibrio.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id022
+  visual: *id023
+  claims: *id024
+  gap: null
+  cta: null
+- n: 99
+  scene: s8
+  voice: narration
+  speaker: null
+  text: Segundo, cubrirte cabeza y cuello bajo una mesa firme o junto a un muro interior.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id022
+  visual: *id023
+  claims: []
+  gap: null
+  cta: null
+- n: 100
+  scene: s8
+  voice: narration
+  speaker: null
+  text: Tercero, sujetarte hasta que pare la sacudida.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id022
+  visual: *id023
+  claims: *id024
+  gap: null
+  cta: null
+- n: 101
+  scene: s8
+  voice: narration
+  speaker: null
+  text: Si recibes una alerta oficial con decenas de segundos, sigue tu plan local.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: *id022
+  visual: *id023
+  claims: []
+  gap: null
+  cta: null
+- n: 102
+  scene: s8
+  voice: dialogue
+  speaker: MITO
+  text: Al final el mito sonaba ingenioso, pero no aguantó el movimiento real de la
+    habitación.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  music: null
+  visual: null
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: cierre ameno de la contraparte
+- n: 103
+  scene: s8
+  voice: narration
+  speaker: null
+  text: La intuición abre buenas preguntas.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.45
+  music: *id022
+  visual: *id023
+  claims: *id024
+  gap: null
+  cta: null
+  emotion_context: reconocimiento cálido a la intuición
+- n: 104
+  scene: s8
+  voice: narration
+  speaker: null
+  text: Los datos y la física te dicen qué funciona.
+  pause_after_ms: 600
+  emotion:
+    emotion: happy
+    intensity: 0.48
+  music: *id022
+  visual: *id023
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: cierre positivo basado en física y datos
+- n: 105
+  scene: s8
+  voice: narration
+  speaker: null
+  text: Y a ti, ¿qué consejo te enseñaron de niño para los sismos?
+  pause_after_ms: 750
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+  music: *id022
+  visual: *id023
+  claims: *id024
+  gap: null
+  cta: null
+  emotion_context: pregunta abierta al espectador
+- n: 106
+  scene: s8
+  voice: narration
+  speaker: null
+  text: Déjalo abajo en los comentarios.
+  pause_after_ms: 1200
+  emotion:
+    emotion: happy
+    intensity: 0.42
+  music: *id022
+  visual: *id023
+  claims: []
+  gap: null
+  cta: null
+  emotion_context: invitación cercana a comentar
+- n: 107
+  scene: cta
+  voice: narration
+  speaker: null
+  text: Y si quieres seguir desmontando creencias con física y fuentes verificables,
+    aquí tienes el siguiente episodio.
+  pause_after_ms: 1200
+  emotion:
+    emotion: happy
+    intensity: 0.45
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: End screen card (next episode) + DD logo
+  claims: []
+  gap: null
+  cta: cta2
+  emotion_context: despedida amena hacia el siguiente episodio

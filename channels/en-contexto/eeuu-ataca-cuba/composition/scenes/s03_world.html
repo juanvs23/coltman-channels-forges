@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>S03 Reacción mundial — En Contexto</title>
+<style>
+  :root{
+    --ec-bg:#F4F5F2; --ec-bg-grid:rgba(20,25,31,0.06); --ec-surface:#FFFFFF; --ec-surface-alt:#E8ECEF;
+    --ec-ink:#14191F; --ec-ink-soft:#4A5563; --ec-blue:#1E5B84; --ec-blue-soft:#D6E7F2;
+    --ec-red:#D63B2F; --ec-red-bg:#FDEAE8; --ec-green:#167A5B; --ec-green-bg:#E3F4EE; --ec-yellow:#F2C94C;
+    --ec-font-display:'Montserrat','Liberation Sans','Arial Black',sans-serif;
+    --ec-font-body:'Inter','Liberation Sans','Arial',sans-serif;
+    --ec-font-mono:'JetBrains Mono','Liberation Mono','Courier New',monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:var(--ec-bg);font-family:var(--ec-font-body);color:var(--ec-ink)}
+  #stage{position:relative;width:1920px;height:1080px;overflow:hidden;background-color:var(--ec-bg);
+    background-image:linear-gradient(to right,var(--ec-bg-grid) 1.5px,transparent 1.5px),linear-gradient(to bottom,var(--ec-bg-grid) 1.5px,transparent 1.5px);
+    background-size:64px 64px;}
+  .edge-l{position:absolute;left:0;top:0;bottom:0;width:14px;background:var(--ec-blue);z-index:30}
+  .edge-r{position:absolute;right:0;top:0;bottom:0;width:14px;background:var(--ec-red);z-index:30}
+  .progress-rail{position:absolute;top:0;left:14px;right:14px;height:7px;background:rgba(20,25,31,.1);z-index:35}
+  .progress-fill{height:100%;width:0%;background:var(--ec-yellow)}
+  .topbar{position:absolute;top:34px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center;z-index:20}
+  .brand{position:relative;display:inline-flex;align-items:center;gap:14px;background:var(--ec-ink);color:#fff;font-family:var(--ec-font-display);font-weight:900;font-size:24px;letter-spacing:.04em;padding:10px 22px 10px 12px;border-radius:14px;box-shadow:6px 6px 0 var(--ec-blue)}
+  .brand::after{content:"";position:absolute;top:-6px;right:-6px;width:15px;height:15px;border-radius:50%;background:var(--ec-red);border:3px solid var(--ec-bg)}
+  .brand-mark{width:38px;height:38px}
+  .sec-pill{background:var(--ec-surface);color:var(--ec-ink);border:3px solid var(--ec-ink);border-radius:14px;box-shadow:5px 5px 0 var(--ec-ink);padding:10px 20px;font-family:var(--ec-font-mono);font-weight:800;font-size:20px;letter-spacing:.04em;text-transform:uppercase}
+  .main{position:absolute;left:70px;right:70px;top:128px;bottom:150px;display:flex;flex-direction:column;gap:22px}
+  .title-row{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--ec-font-mono);font-weight:800;font-size:20px;color:var(--ec-red);text-transform:uppercase;letter-spacing:.06em}
+  .kicker i{width:14px;height:14px;border-radius:4px;background:var(--ec-red);display:inline-block}
+  .headline{font-family:var(--ec-font-display);font-weight:900;font-size:58px;line-height:1.05;letter-spacing:-.03em;margin-top:10px}
+  .hl{display:inline;padding:0 10px 3px;background-image:linear-gradient(to bottom,transparent 10%,var(--ec-yellow) 10%,var(--ec-yellow) 93%,transparent 93%);background-repeat:no-repeat;background-size:calc(var(--p-hl,0)*100%) 100%;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:8px}
+  .board{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .panel{position:relative;border:4px solid var(--ec-ink);border-radius:22px;box-shadow:8px 8px 0 var(--ec-ink);padding:28px 28px 24px;display:flex;flex-direction:column;overflow:hidden}
+  .panel.condemn{background:var(--ec-red-bg);border-color:var(--ec-red);box-shadow:8px 8px 0 var(--ec-red)}
+  .panel.restraint{background:var(--ec-blue-soft);border-color:var(--ec-blue);box-shadow:8px 8px 0 var(--ec-blue)}
+  .panel.celebrate{background:#E8F6EE;border-color:var(--ec-green);box-shadow:8px 8px 0 var(--ec-green)}
+  .panel .pin{position:absolute;top:-10px;left:28px;width:20px;height:20px;border-radius:50%;border:3px solid var(--ec-bg);background:var(--ec-ink)}
+  .panel.condemn .pin{background:var(--ec-red)} .panel.restraint .pin{background:var(--ec-blue)} .panel.celebrate .pin{background:var(--ec-green)}
+  .panel .tag{font-family:var(--ec-font-mono);font-weight:900;font-size:18px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px}
+  .panel.condemn .tag{color:var(--ec-red)} .panel.restraint .tag{color:var(--ec-blue)} .panel.celebrate .tag{color:var(--ec-green)}
+  .panel .big{font-family:var(--ec-font-display);font-weight:900;font-size:44px;line-height:1.08;color:var(--ec-ink);margin-bottom:18px}
+  .flags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+  .flag-chip{background:#fff;border:2.5px solid var(--ec-ink);border-radius:10px;padding:8px 14px;font-family:var(--ec-font-mono);font-size:16px;font-weight:800;box-shadow:3px 3px 0 rgba(20,25,31,0.15)}
+  .panel .desc{font-size:24px;line-height:1.4;color:var(--ec-ink-soft);margin-top:auto}
+  .panel .icon{position:absolute;right:18px;bottom:12px;font-family:var(--ec-font-display);font-weight:900;font-size:120px;line-height:1;opacity:0.08;color:var(--ec-ink)}
+  .source{display:inline-flex;align-items:center;gap:12px;font-family:var(--ec-font-mono);font-size:17px;color:var(--ec-ink-soft)}
+  .source-pill{background:var(--ec-blue);color:#fff;font-weight:800;padding:5px 12px;border-radius:8px;font-size:15px}
+  .cap-wrap{position:absolute;left:86px;right:86px;bottom:34px;display:flex;justify-content:center;z-index:25}
+  .cap-box{background:rgba(20,25,31,.96);color:#fff;border:3px solid rgba(255,255,255,.16);border-radius:16px;box-shadow:0 10px 28px rgba(0,0,0,.28);padding:16px 30px;font-size:30px;font-weight:700;line-height:1.25;text-align:center;max-width:1700px}
+  .cap-box .kw{color:var(--ec-ink);background:var(--ec-yellow);border-radius:6px;padding:0 8px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="edge-l"></div><div class="edge-r"></div>
+  <div class="progress-rail"><div class="progress-fill" id="pfill"></div></div>
+  <div class="topbar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 460 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="26" y="26" width="408" height="408" rx="64" fill="#14191F"/>
+        <rect x="78" y="274" width="268" height="58" rx="14" fill="#F2C94C"/>
+        <circle cx="204" cy="212" r="96" fill="#14191F" stroke="#FFFFFF" stroke-width="30"/>
+        <circle cx="204" cy="212" r="32" fill="#F2C94C"/>
+        <line x1="274" y1="282" x2="342" y2="350" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+        <circle cx="386" y="74" r="44" fill="#D63B2F" stroke="#F4F5F2" stroke-width="14"/>
+      </svg>
+      EN CONTEXTO
+    </div>
+    <div class="sec-pill">03 · REACCIÓN MUNDIAL</div>
+  </div>
+
+  <div class="main">
+    <div class="title-row">
+      <div>
+        <div class="kicker"><i></i>TABLERO INTERNACIONAL</div>
+        <div class="headline">El mundo quedó <span class="hl" id="hl1">partido en tres</span></div>
+      </div>
+      <div class="source"><span class="source-pill">FUENTE</span> El País · El Español · The Hindu · Lexis</div>
+    </div>
+
+    <div class="board">
+      <div class="panel condemn" id="p1">
+        <div class="pin"></div>
+        <div class="tag">▲ Condena al uso de la fuerza</div>
+        <div class="big">Rusia, China y México</div>
+        <div class="flags">
+          <span class="flag-chip">🇷🇺 Rusia</span>
+          <span class="flag-chip">🇨🇳 China</span>
+          <span class="flag-chip">🇲🇽 México</span>
+        </div>
+        <div class="desc">Rechazaron la acción militar y la calificaron como violación de soberanía / uso ilegítimo de la fuerza.</div>
+        <div class="icon">!</div>
+      </div>
+
+      <div class="panel restraint" id="p2">
+        <div class="pin"></div>
+        <div class="tag">◆ Contención y diplomacia</div>
+        <div class="big">Europa pidió freno</div>
+        <div class="flags">
+          <span class="flag-chip">🇪🇺 Líderes europeos</span>
+          <span class="flag-chip">Canales diplomáticos</span>
+        </div>
+        <div class="desc">Llamados a la moderación, desescalada y salida diplomática para evitar una crisis mayor en el Caribe.</div>
+        <div class="icon">=</div>
+      </div>
+
+      <div class="panel celebrate" id="p3">
+        <div class="pin"></div>
+        <div class="tag">● Celebración</div>
+        <div class="big">Exilio cubano en Miami</div>
+        <div class="flags">
+          <span class="flag-chip">🇺🇸 Miami</span>
+          <span class="flag-chip">Comunidad del exilio</span>
+        </div>
+        <div class="desc">Sectores del exilio celebraron el golpe como una presión directa contra el gobierno de La Habana.</div>
+        <div class="icon">★</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cap-wrap">
+    <div class="cap-box" id="caption">Tres lecturas del mismo hecho: <span class="kw">condena</span>, contención y celebración.</div>
+  </div>
+</div>
+
+<script>
+  const DURATION=12; const pfill=document.getElementById('pfill');
+  const hl1=document.getElementById('hl1'); const p1=document.getElementById('p1'); const p2=document.getElementById('p2'); const p3=document.getElementById('p3');
+  const caption=document.getElementById('caption');
+  function clamp01(v){return Math.max(0,Math.min(1,v));}
+  function easeOut(t){t=clamp01(t);return 1-Math.pow(1-t,3);}
+  function pop(el,t,start,dur=0.8){const p=easeOut((t-start)/dur); el.style.opacity=p.toFixed(3); el.style.transform=`translateY(${((1-p)*26).toFixed(1)}px) scale(${(0.96+0.04*p).toFixed(3)})`;}
+  function render(t){
+    t=Math.max(0,Math.min(DURATION,Number(t)||0)); pfill.style.width=((t/DURATION)*100).toFixed(2)+'%';
+    hl1.style.setProperty('--p-hl', easeOut((t-0.5)/1.0).toFixed(3));
+    pop(p1,t,0.6,0.8); pop(p2,t,1.4,0.8); pop(p3,t,2.2,0.8);
+    if(t<5) caption.innerHTML='Tres lecturas del mismo hecho: <span class="kw">condena</span>, contención y celebración.';
+    else if(t<9) caption.innerHTML='Rusia, China y México condenaron. Europa pidió <span class="kw">contención y diplomacia</span>.';
+    else caption.innerHTML='En Miami, parte del exilio cubano <span class="kw">celebró</span> la acción contra La Habana.';
+  }
+  window.__hfSetTime=render; window.addEventListener('message',(e)=>{const d=e.data||{}; if(typeof d.t==='number') render(d.t);});
+  const t0=parseFloat(new URLSearchParams(location.search).get('t')); render(isNaN(t0)?0:t0);
+</script>
+</body>
+</html>

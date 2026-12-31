@@ -1,0 +1,159 @@
+episode: short-1-triangulo-vida
+title: ¿Por qué falla el Triángulo de la Vida?
+channel: dato-a-dato
+target_duration_s: 86
+destination: channel
+lines:
+- n: 1
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: Si tiembla fuerte, nunca te metas bajo una mesa. Acuéstate junto al sofá.
+  pause_after_ms: 550
+  emotion:
+    emotion: surprised
+    intensity: 0.36
+  emotion_context: premisa popular repetida con calma
+- n: 2
+  scene: s1
+  voice: narration
+  text: Ese consejo se llama triángulo de la vida, y suena lógico a primera vista.
+  pause_after_ms: 550
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  claims:
+  - c-origen-mito
+- n: 3
+  scene: s1
+  voice: narration
+  text: Pero el Servicio Geológico de Estados Unidos, FEMA y la Cruz Roja lo descartan.
+  pause_after_ms: 600
+  emotion:
+    emotion: surprised
+    intensity: 0.42
+  emotion_context: 'giro: rechazo oficial frente a intuición popular'
+  claims:
+  - c-usgs-rechaza
+- n: 4
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: ¿Por qué? Si el techo cae plano, ¿no queda un hueco al costado del sofá?
+  pause_after_ms: 600
+  emotion:
+    emotion: surprised
+    intensity: 0.42
+  emotion_context: duda genuina del interlocutor
+- n: 5
+  scene: s1
+  voice: narration
+  text: 'El problema es real: un sismo no deja caer el techo recto.'
+  pause_after_ms: 550
+  emotion:
+    emotion: surprised
+    intensity: 0.38
+- n: 6
+  scene: s1
+  voice: narration
+  text: Las ondas S sacuden el suelo de costado con fuerza.
+  pause_after_ms: 550
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: 'riesgo físico súbito: sacudida lateral'
+  claims:
+  - c-ondas-p-s
+- n: 7
+  scene: s1
+  voice: narration
+  text: Un sofá pesado se desliza, y puede aplastar a quien se acostó a su lado.
+  pause_after_ms: 600
+  emotion:
+    emotion: afraid
+    intensity: 0.38
+  emotion_context: peligro físico real de aplastamiento lateral
+  claims:
+  - c-matiz-adobe-mamposteria
+- n: 8
+  scene: s1
+  voice: narration
+  text: Además, cruzar la habitación te expone a vidrios, lámparas y estanterías.
+  pause_after_ms: 550
+  emotion:
+    emotion: afraid
+    intensity: 0.38
+  emotion_context: riesgo de objetos que caen durante la sacudida
+- n: 9
+  scene: s1
+  voice: narration
+  text: En edificios comerciales estudiados en Nueva Zelanda, sesenta y uno por ciento
+    de lesiones vino de daño no estructural.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  claims:
+  - c-lesiones-no-estructurales
+- n: 10
+  scene: s1
+  voice: narration
+  text: Cerca del noventa por ciento fueron leves, pero agacharte y cubrirte te protege
+    primero de eso.
+  pause_after_ms: 550
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  claims:
+  - c-lesiones-no-estructurales
+- n: 11
+  scene: s1
+  voice: dialogue
+  speaker: MITO
+  text: Claro, el supuesto hueco ni siquiera se queda quieto.
+  pause_after_ms: 550
+  emotion:
+    emotion: surprised
+    intensity: 0.42
+  emotion_context: comprensión de la falla del mito
+- n: 12
+  scene: s1
+  voice: narration
+  text: 'Ojo con este detalle: en casas de adobe sin refuerzo, el riesgo de colapso
+    sí es mayor.'
+  pause_after_ms: 600
+  emotion:
+    emotion: sad
+    intensity: 0.35
+  emotion_context: riesgo real para viviendas vulnerables
+  claims:
+  - c-matiz-adobe-mamposteria
+- n: 13
+  scene: s1
+  voice: narration
+  text: Aun así, correr afuera suele empeorar las lesiones por fachadas que caen.
+  pause_after_ms: 600
+  emotion:
+    emotion: calm
+    intensity: 0.15
+  emotion_context: advertencia sobria y clara
+- n: 14
+  scene: s1
+  voice: narration
+  text: 'Cuando empiece a temblar, quédate con tres pasos: agáchate, cúbrete y sujétate.'
+  pause_after_ms: 700
+  emotion:
+    emotion: happy
+    intensity: 0.4
+  emotion_context: cierre práctico y útil
+  claims:
+  - c-usgs-rechaza
+- n: 15
+  scene: s1
+  voice: narration
+  text: Si quieres más mitos puestos a prueba con datos reales, entra al canal.
+  pause_after_ms: 900
+  emotion:
+    emotion: happy
+    intensity: 0.5
+  emotion_context: invitación cálida al canal

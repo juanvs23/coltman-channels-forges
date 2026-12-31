@@ -1,0 +1,302 @@
+/* El Umbral — Reusable Animated Episode Components (HyperFrames / hf-seek ready) */
+* { box-sizing: border-box; }
+
+.eu-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: radial-gradient(circle at 50% 44%, #181410 0%, var(--eu-bg) 58%, var(--eu-bg-deep) 100%);
+  overflow: hidden;
+  color: var(--eu-ink);
+  font-family: var(--eu-font-body);
+  border: 1px solid var(--eu-border);
+  border-radius: 10px;
+  --accent: var(--eu-cat-mitos);
+}
+
+.eu-stage[data-cat="mitos"]  { --accent: var(--eu-cat-mitos); }
+.eu-stage[data-cat="scifi"]  { --accent: var(--eu-cat-scifi); }
+.eu-stage[data-cat="terror"] { --accent: var(--eu-cat-terror); }
+
+.eu-bg-layer {
+  position: absolute;
+  inset: -4%;
+  background:
+    radial-gradient(ellipse at 50% 108%, rgba(255, 149, 0, 0.14) 0%, transparent 52%),
+    linear-gradient(180deg, rgba(4,4,4,0.35) 0%, rgba(4,4,4,0.12) 45%, rgba(4,4,4,0.82) 100%);
+  pointer-events: none;
+}
+
+.eu-vignette {
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 180px rgba(0, 0, 0, 0.88);
+  pointer-events: none;
+}
+
+.eu-grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.06;
+  background-image: radial-gradient(#fff 0.6px, transparent 0.6px);
+  background-size: 3px 3px;
+  pointer-events: none;
+}
+
+/* 1. Subtle Act Marquesina (top-left safe zone, never overlaps captions) */
+.eu-act-marquee {
+  position: absolute;
+  top: 7%;
+  left: 5%;
+  padding: 12px 22px 12px 18px;
+  background: linear-gradient(90deg, rgba(12, 11, 10, 0.86) 0%, rgba(12, 11, 10, 0.42) 100%);
+  border-left: 3px solid var(--accent);
+  backdrop-filter: blur(4px);
+  max-width: 48%;
+  will-change: transform, opacity;
+}
+
+.eu-act-eyebrow {
+  font-family: var(--eu-font-mono);
+  font-size: clamp(10px, 1.05vw, 15px);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.eu-act-title {
+  font-family: var(--eu-font-display);
+  font-size: clamp(16px, 2.0vw, 30px);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--eu-ink);
+  line-height: 1.15;
+}
+
+.eu-act-rule {
+  height: 1px;
+  margin-top: 8px;
+  background: linear-gradient(90deg, var(--accent) 0%, transparent 100%);
+  transform-origin: left center;
+}
+
+/* 2. Post-prologue Brand Bumper ("Estás cruzando… El Umbral.") */
+.eu-bumper {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: radial-gradient(circle at 50% 48%, rgba(255, 149, 0, 0.13) 0%, rgba(4, 4, 4, 0.94) 55%);
+  padding: 6%;
+  pointer-events: none;
+}
+
+.eu-arch-svg {
+  width: clamp(92px, 12vw, 170px);
+  height: auto;
+  margin-bottom: 18px;
+  filter: drop-shadow(0 0 22px rgba(255, 149, 0, 0.35));
+}
+
+.eu-bumper-eyebrow {
+  font-family: var(--eu-font-mono);
+  font-size: clamp(10px, 1.1vw, 16px);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--eu-ink-soft);
+  margin-bottom: 8px;
+}
+
+.eu-bumper-title {
+  font-family: var(--eu-font-display);
+  font-size: clamp(28px, 4.6vw, 70px);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--eu-ink);
+  text-shadow: 0 2px 30px rgba(255, 149, 0, 0.25);
+}
+
+.eu-bumper-sub {
+  margin-top: 10px;
+  font-family: var(--eu-font-mono);
+  font-size: clamp(10px, 1.0vw, 14px);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--eu-amber);
+}
+
+/* 3. Cinematic Spoken Caption (bottom safe zone) */
+.eu-caption-wrap {
+  position: absolute;
+  left: 9%;
+  right: 9%;
+  bottom: 7.5%;
+  text-align: center;
+  pointer-events: none;
+}
+
+.eu-caption {
+  display: inline-block;
+  padding: 8px 18px;
+  font-family: var(--eu-font-display);
+  font-size: clamp(15px, 1.95vw, 30px);
+  line-height: 1.32;
+  color: var(--eu-ink);
+  background: rgba(8, 8, 8, 0.56);
+  border-radius: 6px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
+}
+
+/* 4. Research-backed 2-element Outro Bridge (Next Video + Subscribe) */
+.eu-outro {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(255, 149, 0, 0.09) 0%, rgba(4, 4, 4, 0.94) 68%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 6% 7%;
+}
+
+.eu-outro-header {
+  text-align: center;
+}
+
+.eu-outro-eyebrow {
+  font-family: var(--eu-font-mono);
+  font-size: clamp(10px, 1.0vw, 14px);
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.eu-outro-line {
+  font-family: var(--eu-font-display);
+  font-size: clamp(18px, 2.3vw, 34px);
+  color: var(--eu-ink);
+  margin-top: 6px;
+}
+
+.eu-outro-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 0.75fr;
+  gap: 5%;
+  align-items: center;
+  margin: 0 auto;
+  width: 88%;
+}
+
+.eu-next-card {
+  aspect-ratio: 16 / 9;
+  border: 1.5px solid var(--eu-amber);
+  border-radius: 8px;
+  background: rgba(18, 17, 16, 0.84);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 36px rgba(255, 149, 0, 0.14);
+}
+
+.eu-next-label {
+  font-family: var(--eu-font-mono);
+  font-size: clamp(10px, 0.95vw, 13px);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--eu-amber);
+  margin-bottom: 6px;
+}
+
+.eu-next-title {
+  font-family: var(--eu-font-display);
+  font-size: clamp(13px, 1.5vw, 22px);
+  color: var(--eu-ink-soft);
+}
+
+.eu-sub-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.eu-sub-ring {
+  width: clamp(72px, 10vw, 146px);
+  height: clamp(72px, 10vw, 146px);
+  border-radius: 50%;
+  border: 2px solid var(--eu-amber);
+  background: var(--eu-amber-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--eu-font-display);
+  font-size: clamp(11px, 1.15vw, 16px);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--eu-ink);
+  box-shadow: 0 0 28px rgba(255, 149, 0, 0.18);
+}
+
+.eu-outro-foot {
+  text-align: center;
+  font-family: var(--eu-font-mono);
+  font-size: clamp(9px, 0.9vw, 13px);
+  letter-spacing: 0.2em;
+  color: var(--eu-ink-soft);
+  text-transform: uppercase;
+}
+
+/* 5. Floating Playback Dock (preview.html / kit-preview.html) */
+.eu-dock {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  width: min(920px, 94vw);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: rgba(18, 17, 16, 0.92);
+  border: 1px solid var(--eu-border);
+  border-radius: 999px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.65);
+  z-index: 100;
+  font-family: var(--eu-font-mono);
+  font-size: 12px;
+  color: var(--eu-ink);
+}
+
+.eu-btn {
+  background: var(--eu-surface);
+  color: var(--eu-ink);
+  border: 1px solid var(--eu-border);
+  border-radius: 999px;
+  padding: 6px 13px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.eu-btn.primary {
+  background: var(--eu-amber);
+  color: #080808;
+  border-color: var(--eu-amber);
+  font-weight: 700;
+}
+
+.eu-btn.active {
+  border-color: var(--eu-amber);
+  color: var(--eu-amber);
+}
+
+.eu-slider {
+  flex: 1;
+  accent-color: var(--eu-amber);
+  cursor: pointer;
+}

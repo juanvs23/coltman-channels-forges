@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>WireGuard v5 — Persistent Canvas (Tecnología Sin Humo)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1920px; height: 1080px; overflow: hidden;
+    background: #090D10; color: #F4F6F8;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+  .root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+  .bg-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(133,230,57,0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(133,230,57,0.045) 1px, transparent 1px);
+    background-size: 64px 64px;
+    pointer-events: none;
+  }
+  .pbar-wrap { position: absolute; top: 0; left: 0; width: 1920px; height: 6px; background: #141A1F; z-index: 40; }
+  .pbar { height: 100%; width: 0%; background: linear-gradient(90deg, #85E639, #5EEAD4, #F5A623); }
+
+  /* Top breadcrumb across the whole persistent infographic */
+  .hud-top {
+    position: absolute; top: 26px; left: 56px; right: 56px; z-index: 30;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .brand-pill {
+    font-family: "JetBrains Mono", monospace; font-size: 18px; font-weight: 800;
+    letter-spacing: 0.08em; color: #85E639;
+    background: rgba(14,19,24,0.92); border: 1.5px solid #2A3A28;
+    border-radius: 999px; padding: 8px 20px;
+  }
+  .crumbs { display: flex; gap: 10px; }
+  .crumb {
+    font-family: "JetBrains Mono", monospace; font-size: 15px; font-weight: 700;
+    color: #6B7785; padding: 7px 14px; border-radius: 8px;
+    border: 1px solid #1E2A33; background: rgba(12,17,22,0.88);
+  }
+  .crumb.active { color: #090D10; background: #85E639; border-color: #85E639; }
+  .crumb.done { color: #A6B4C0; border-color: #365038; }
+
+  /* Persistent boards */
+  .board {
+    position: absolute; inset: 0; opacity: 0; pointer-events: none;
+    z-index: 5;
+  }
+  .board.active { opacity: 1; z-index: 10; }
+  .camera {
+    position: absolute; inset: 0; width: 1920px; height: 1080px;
+    transform-origin: center center;
+  }
+  .board-header {
+    position: absolute; top: 96px; left: 86px; display: flex; align-items: center; gap: 18px;
+  }
+  .board-kicker {
+    font-family: "JetBrains Mono", monospace; font-size: 18px; font-weight: 800;
+    border: 2px solid; border-radius: 8px; padding: 6px 14px;
+    background: rgba(9,13,16,0.92);
+  }
+  .board-title { font-size: 32px; font-weight: 800; color: #E2E8F0; letter-spacing: -0.02em; }
+  .edges { position: absolute; inset: 0; pointer-events: none; }
+
+  .node {
+    position: absolute; background: #10161B; border: 2.5px solid #26333F;
+    border-radius: 18px; padding: 18px 22px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    opacity: 0.30;
+  }
+  .node.visited {
+    opacity: 0.72; border-color: #334654;
+  }
+  .node.active {
+    opacity: 1; border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(133,230,57,0.16), 0 18px 46px rgba(0,0,0,0.55);
+    transform: scale(1.06);
+    z-index: 15;
+  }
+  .node-head { display: flex; justify-content: space-between; align-items: center; }
+  .node-ico { font-size: 28px; line-height: 1; }
+  .node-tick {
+    font-family: "JetBrains Mono", monospace; font-size: 18px; font-weight: 900;
+    color: var(--accent); opacity: 0;
+  }
+  .node.visited .node-tick { opacity: 1; }
+  .node-title { font-size: 26px; font-weight: 900; color: #F8FAFC; letter-spacing: -0.02em; line-height: 1.1; }
+  .node-sub { font-family: "JetBrains Mono", monospace; font-size: 15px; color: #9BA6B2; line-height: 1.25; }
+
+  /* Evidence chip + subtitle HUD (bottom safe area) */
+  .hud-bottom {
+    position: absolute; left: 86px; right: 86px; bottom: 44px; z-index: 30;
+    display: flex; flex-direction: column; align-items: center; gap: 14px;
+  }
+  .chip {
+    font-family: "JetBrains Mono", monospace; font-size: 20px; font-weight: 800;
+    color: #090D10; background: #85E639; border-radius: 999px;
+    padding: 8px 24px; letter-spacing: 0.02em;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+  }
+  .caption-box {
+    max-width: 1560px; background: rgba(9,13,16,0.94);
+    border: 1.5px solid #26333F; border-radius: 14px;
+    padding: 15px 30px; font-size: 25px; font-weight: 600;
+    text-align: center; line-height: 1.32; color: #F4F6F8;
+  }
+
+  /* Floating interactive preview bar (hidden during HyperFrames capture) */
+  .preview-bar {
+    position: fixed; right: 20px; bottom: 16px; z-index: 100;
+    display: flex; align-items: center; gap: 10px;
+    background: rgba(12,17,22,0.92); border: 1px solid #2E3D4B;
+    border-radius: 999px; padding: 8px 16px; font-family: "JetBrains Mono", monospace;
+    font-size: 13px; color: #CBD5E1;
+  }
+  .preview-bar button {
+    background: #85E639; color: #090D10; border: 0; border-radius: 999px;
+    padding: 5px 12px; font-weight: 800; cursor: pointer;
+  }
+  .preview-bar input[type="range"] { width: 220px; accent-color: #85E639; }
+</style>
+</head>
+<body>
+<div class="root" data-hf-root data-composition-id="wireguard-v5" data-width="1920" data-height="1080" data-fps="30" data-duration="961.60">
+  <div class="bg-grid"></div>
+  <div class="pbar-wrap"><div class="pbar" id="pbar"></div></div>
+  <audio id="master-audio" src="assets/episode-master-v4.wav" data-start="0" data-duration="961.60"></audio>
+
+  <div class="hud-top">
+    <div class="brand-pill">TECNOLOGÍA SIN HUMO · WIREGUARD v5</div>
+    <div class="crumbs"><span class="crumb" id="crumb-b0">00 · BASE</span><span class="crumb" id="crumb-b1">01 · QUÉ ES</span><span class="crumb" id="crumb-b2">02 · MOTOR</span><span class="crumb" id="crumb-b3">03 · COSTO</span><span class="crumb" id="crumb-b4">04 · USO</span></div>
+  </div>
+
+  
+    <div class="board" id="board-b0" data-color="#85E639">
+      <div class="camera" id="cam-b0">
+        <div class="board-header">
+          <span class="board-kicker" style="color:#85E639;border-color:#85E639">00 · BASE</span>
+          <span class="board-title">Base de red antes de WireGuard</span>
+        </div>
+        <svg class="edges" viewBox="0 0 1920 1080" width="1920" height="1080"><line x1="310" y1="480" x2="620" y2="480" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="880" y1="480" x2="1080" y2="480" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="1340" y1="480" x2="1580" y2="480" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="460" y1="260" x2="460" y2="395" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="750" y1="260" x2="750" y2="395" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="1210" y1="260" x2="1210" y2="395" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/></svg>
+        
+        <div class="node" id="node-b0-hook"
+             data-board="b0" data-cx="310" data-cy="245"
+             style="left:160px;top:175px;width:300px;height:140px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">⚡</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Mito VPN</div>
+          <div class="node-sub">No te hace invisible</div>
+        </div>
+        <div class="node" id="node-b0-crt"
+             data-board="b0" data-cx="750" data-cy="245"
+             style="left:600px;top:155px;width:300px;height:180px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">▣</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">TECNOLOGÍA SIN HUMO</div>
+          <div class="node-sub">Intro oficial CRT</div>
+        </div>
+        <div class="node" id="node-b0-bridge"
+             data-board="b0" data-cx="1210" data-cy="245"
+             style="left:1060px;top:175px;width:300px;height:140px;--accent:#5EEAD4">
+          <div class="node-head">
+            <span class="node-ico">→</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Desmontar</div>
+          <div class="node-sub">WireGuard pieza a pieza</div>
+        </div>
+        <div class="node" id="node-b0-ip"
+             data-board="b0" data-cx="290" data-cy="492"
+             style="left:140px;top:410px;width:300px;height:165px;--accent:#5EEAD4">
+          <div class="node-head">
+            <span class="node-ico">⌂</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Dirección IP</div>
+          <div class="node-sub">Tu dirección postal</div>
+        </div>
+        <div class="node" id="node-b0-vpn"
+             data-board="b0" data-cx="740" data-cy="492"
+             style="left:580px;top:410px;width:320px;height:165px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">🔒</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Normal vs VPN</div>
+          <div class="node-sub">ISP ve ruido · túnel cifrado</div>
+        </div>
+        <div class="node" id="node-b0-fw"
+             data-board="b0" data-cx="1190" data-cy="492"
+             style="left:1040px;top:410px;width:300px;height:165px;--accent:#F5A623">
+          <div class="node-head">
+            <span class="node-ico">⛨</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Firewall</div>
+          <div class="node-sub">Filtro de paquetes</div>
+        </div>
+        <div class="node" id="node-b0-ready"
+             data-board="b0" data-cx="1615" data-cy="492"
+             style="left:1470px;top:410px;width:290px;height:165px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">✓</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Base lista</div>
+          <div class="node-sub">Entramos al protocolo</div>
+        </div>
+      </div>
+    </div>
+    <div class="board" id="board-b1" data-color="#85E639">
+      <div class="camera" id="cam-b1">
+        <div class="board-header">
+          <span class="board-kicker" style="color:#85E639;border-color:#85E639">01 · QUÉ ES</span>
+          <span class="board-title">WireGuard: identidad, kernel y límites</span>
+        </div>
+        <svg class="edges" viewBox="0 0 1920 1080" width="1920" height="1080"><line x1="310" y1="290" x2="560" y2="290" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="840" y1="290" x2="1080" y2="290" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="1360" y1="290" x2="1520" y2="290" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="460" y1="540" x2="740" y2="540" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="1020" y1="540" x2="1280" y2="540" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="700" y1="360" x2="700" y2="460" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="1220" y1="360" x2="1220" y2="460" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/></svg>
+        
+        <div class="node" id="node-b1-myth"
+             data-board="b1" data-cx="290" data-cy="285"
+             style="left:140px;top:210px;width:300px;height:150px;--accent:#F87171">
+          <div class="node-head">
+            <span class="node-ico">✕</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Sin invisibilidad</div>
+          <div class="node-sub">Solo cambia el dueño</div>
+        </div>
+        <div class="node" id="node-b1-def"
+             data-board="b1" data-cx="700" data-cy="285"
+             style="left:540px;top:210px;width:320px;height:150px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">◈</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Túnel Capa 3</div>
+          <div class="node-sub">Simple · rápido · moderno</div>
+        </div>
+        <div class="node" id="node-b1-kernel"
+             data-board="b1" data-cx="1130" data-cy="285"
+             style="left:960px;top:210px;width:340px;height:150px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">🐧</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Linux 5.6 · GPLv2</div>
+          <div class="node-sub">29 mar 2020 · en kernel</div>
+        </div>
+        <div class="node" id="node-b1-os"
+             data-board="b1" data-cx="1580" data-cy="285"
+             style="left:1400px;top:210px;width:360px;height:150px;--accent:#5EEAD4">
+          <div class="node-head">
+            <span class="node-ico">⊞</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Clientes oficiales</div>
+          <div class="node-sub">Win · macOS · Android · iOS · Linux</div>
+        </div>
+        <div class="node" id="node-b1-loc"
+             data-board="b1" data-cx="395" data-cy="547"
+             style="left:220px;top:465px;width:350px;height:165px;--accent:#F5A623">
+          <div class="node-head">
+            <span class="node-ico">▤</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">&lt; 4,000 líneas</div>
+          <div class="node-sub">NDSS 2017 vs OpenVPN/IPsec</div>
+        </div>
+        <div class="node" id="node-b1-tor"
+             data-board="b1" data-cx="875" data-cy="547"
+             style="left:700px;top:465px;width:350px;height:165px;--accent:#5EEAD4">
+          <div class="node-head">
+            <span class="node-ico">◎</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">WireGuard ≠ Tor</div>
+          <div class="node-sub">2 puntos vs multi-salto</div>
+        </div>
+        <div class="node" id="node-b1-limits"
+             data-board="b1" data-cx="1385" data-cy="547"
+             style="left:1190px;top:465px;width:390px;height:165px;--accent:#F87171">
+          <div class="node-head">
+            <span class="node-ico">⚠</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">No frena todo</div>
+          <div class="node-sub">Cookies · tracking · phishing</div>
+        </div>
+      </div>
+    </div>
+    <div class="board" id="board-b2" data-color="#5EEAD4">
+      <div class="camera" id="cam-b2">
+        <div class="board-header">
+          <span class="board-kicker" style="color:#5EEAD4;border-color:#5EEAD4">02 · MOTOR</span>
+          <span class="board-title">El motor por dentro: paquetes, cripto y defensa</span>
+        </div>
+        <svg class="edges" viewBox="0 0 1920 1080" width="1920" height="1080"><line x1="300" y1="290" x2="560" y2="290" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="840" y1="290" x2="1100" y2="290" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="1380" y1="290" x2="1520" y2="290" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="300" y1="560" x2="620" y2="560" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="920" y1="560" x2="1220" y2="560" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="700" y1="365" x2="700" y2="480" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/></svg>
+        
+        <div class="node" id="node-b2-udp"
+             data-board="b2" data-cx="285" data-cy="287"
+             style="left:130px;top:210px;width:310px;height:155px;--accent:#5EEAD4">
+          <div class="node-head">
+            <span class="node-ico">⇄</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Solo UDP</div>
+          <div class="node-sub">Sin túnel sobre TCP</div>
+        </div>
+        <div class="node" id="node-b2-suite"
+             data-board="b2" data-cx="710" data-cy="287"
+             style="left:540px;top:210px;width:340px;height:155px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">⚿</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Noise_IKpsk2</div>
+          <div class="node-sub">Curve25519 · ChaCha20 · Poly1305</div>
+        </div>
+        <div class="node" id="node-b2-hash"
+             data-board="b2" data-cx="1140" data-cy="287"
+             style="left:980px;top:210px;width:320px;height:155px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">#</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">BLAKE2s · HKDF</div>
+          <div class="node-sub">SipHash-2-4 interno</div>
+        </div>
+        <div class="node" id="node-b2-timers"
+             data-board="b2" data-cx="1585" data-cy="287"
+             style="left:1400px;top:210px;width:370px;height:155px;--accent:#F5A623">
+          <div class="node-head">
+            <span class="node-ico">⏱</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Temporizadores</div>
+          <div class="node-sub">120s rekey · 180s reject · 90s</div>
+        </div>
+        <div class="node" id="node-b2-stealth"
+             data-board="b2" data-cx="340" data-cy="562"
+             style="left:170px;top:480px;width:340px;height:165px;--accent:#5EEAD4">
+          <div class="node-head">
+            <span class="node-ico">◌</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Silencio total</div>
+          <div class="node-sub">Sin llave = sin respuesta</div>
+        </div>
+        <div class="node" id="node-b2-dos"
+             data-board="b2" data-cx="800" data-cy="562"
+             style="left:620px;top:480px;width:360px;height:165px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">🛡</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Anti-DoS / Replay</div>
+          <div class="node-sub">mac1 · mac2 · cookies · TAI64N</div>
+        </div>
+        <div class="node" id="node-b2-mtu"
+             data-board="b2" data-cx="1250" data-cy="562"
+             style="left:1090px;top:480px;width:320px;height:165px;--accent:#F5A623">
+          <div class="node-head">
+            <span class="node-ico">▣</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">MTU / Overhead</div>
+          <div class="node-sub">60 B IPv4 · 80 B IPv6</div>
+        </div>
+        <div class="node" id="node-b2-routes"
+             data-board="b2" data-cx="1640" data-cy="562"
+             style="left:1490px;top:480px;width:300px;height:165px;--accent:#F87171">
+          <div class="node-head">
+            <span class="node-ico">⑂</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">AllowedIPs</div>
+          <div class="node-sub">Split vs Full · DNS</div>
+        </div>
+      </div>
+    </div>
+    <div class="board" id="board-b3" data-color="#F5A623">
+      <div class="camera" id="cam-b3">
+        <div class="board-header">
+          <span class="board-kicker" style="color:#F5A623;border-color:#F5A623">03 · COSTO</span>
+          <span class="board-title">Costo real, opciones y cuello de botella CGNAT</span>
+        </div>
+        <svg class="edges" viewBox="0 0 1920 1080" width="1920" height="1080"><line x1="310" y1="290" x2="580" y2="290" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="880" y1="290" x2="1180" y2="290" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="460" y1="540" x2="820" y2="540" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="1140" y1="540" x2="1440" y2="540" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="720" y1="365" x2="720" y2="465" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/></svg>
+        
+        <div class="node" id="node-b3-lic"
+             data-board="b3" data-cx="300" data-cy="287"
+             style="left:140px;top:210px;width:320px;height:155px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">$0</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Licencia GPLv2</div>
+          <div class="node-sub">Protocolo gratis · extremo no</div>
+        </div>
+        <div class="node" id="node-b3-vps"
+             data-board="b3" data-cx="740" data-cy="287"
+             style="left:570px;top:210px;width:340px;height:155px;--accent:#5EEAD4">
+          <div class="node-head">
+            <span class="node-ico">☁</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">VPS propio</div>
+          <div class="node-sub">~$4/mes · control total</div>
+        </div>
+        <div class="node" id="node-b3-mullvad"
+             data-board="b3" data-cx="1190" data-cy="287"
+             style="left:1020px;top:210px;width:340px;height:155px;--accent:#F5A623">
+          <div class="node-head">
+            <span class="node-ico">●</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Mullvad / Comercial</div>
+          <div class="node-sub">€5/mes · cero mantenimiento</div>
+        </div>
+        <div class="node" id="node-b3-home"
+             data-board="b3" data-cx="1610" data-cy="287"
+             style="left:1450px;top:210px;width:320px;height:155px;--accent:#5EEAD4">
+          <div class="node-head">
+            <span class="node-ico">⌘</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Casa / Raspberry Pi</div>
+          <div class="node-sub">Luz + equipo + updates</div>
+        </div>
+        <div class="node" id="node-b3-cgnat"
+             data-board="b3" data-cx="410" data-cy="547"
+             style="left:220px;top:465px;width:380px;height:165px;--accent:#F87171">
+          <div class="node-head">
+            <span class="node-ico">🧱</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Muro CGNAT</div>
+          <div class="node-sub">IP compartida · sin puertos</div>
+        </div>
+        <div class="node" id="node-b3-keys"
+             data-board="b3" data-cx="930" data-cy="547"
+             style="left:740px;top:465px;width:380px;height:165px;--accent:#F5A623">
+          <div class="node-head">
+            <span class="node-ico">📄</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Sin panel gráfico</div>
+          <div class="node-sub">Gestión manual en texto</div>
+        </div>
+        <div class="node" id="node-b3-fwdsec"
+             data-board="b3" data-cx="1475" data-cy="547"
+             style="left:1260px;top:465px;width:430px;height:165px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">↻</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Forward secrecy + PSK</div>
+          <div class="node-sub">Rotar llave si se filtra</div>
+        </div>
+      </div>
+    </div>
+    <div class="board" id="board-b4" data-color="#85E639">
+      <div class="camera" id="cam-b4">
+        <div class="board-header">
+          <span class="board-kicker" style="color:#85E639;border-color:#85E639">04 · USO</span>
+          <span class="board-title">Configuración oficial wg-quick y veredicto</span>
+        </div>
+        <svg class="edges" viewBox="0 0 1920 1080" width="1920" height="1080"><line x1="310" y1="290" x2="560" y2="290" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="840" y1="290" x2="1080" y2="290" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="1360" y1="290" x2="1500" y2="290" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="310" y1="545" x2="620" y2="545" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/><line x1="920" y1="545" x2="1220" y2="545" stroke="#24323D" stroke-width="4" stroke-dasharray="10 8"/></svg>
+        
+        <div class="node" id="node-b4-genkey"
+             data-board="b4" data-cx="295" data-cy="287"
+             style="left:140px;top:210px;width:310px;height:155px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">$</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">1 · wg genkey</div>
+          <div class="node-sub">Privada local · pública compartida</div>
+        </div>
+        <div class="node" id="node-b4-iface"
+             data-board="b4" data-cx="705" data-cy="287"
+             style="left:540px;top:210px;width:330px;height:155px;--accent:#5EEAD4">
+          <div class="node-head">
+            <span class="node-ico">{}</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">2 · [Interface]</div>
+          <div class="node-sub">PrivateKey · Address · ListenPort</div>
+        </div>
+        <div class="node" id="node-b4-peer"
+             data-board="b4" data-cx="1125" data-cy="287"
+             style="left:960px;top:210px;width:330px;height:155px;--accent:#5EEAD4">
+          <div class="node-head">
+            <span class="node-ico">⇄</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">2 · [Peer]</div>
+          <div class="node-sub">PublicKey · AllowedIPs · Endpoint</div>
+        </div>
+        <div class="node" id="node-b4-up"
+             data-board="b4" data-cx="1570" data-cy="287"
+             style="left:1380px;top:210px;width:380px;height:155px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">▶</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">3 · wg-quick up wg0</div>
+          <div class="node-sub">Interfaz + rutas + DNS</div>
+        </div>
+        <div class="node" id="node-b4-audit"
+             data-board="b4" data-cx="340" data-cy="547"
+             style="left:170px;top:465px;width:340px;height:165px;--accent:#F5A623">
+          <div class="node-head">
+            <span class="node-ico">✓</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Checklist servidor</div>
+          <div class="node-sub">chmod 600 · UDP 51820 · wg show</div>
+        </div>
+        <div class="node" id="node-b4-useyes"
+             data-board="b4" data-cx="800" data-cy="547"
+             style="left:620px;top:465px;width:360px;height:165px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">📶</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Sí vale la pena</div>
+          <div class="node-sub">Wi-Fi pública · remoto · roaming</div>
+        </div>
+        <div class="node" id="node-b4-useno"
+             data-board="b4" data-cx="1255" data-cy="547"
+             style="left:1090px;top:465px;width:330px;height:165px;--accent:#F87171">
+          <div class="node-head">
+            <span class="node-ico">✕</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Cuándo NO</div>
+          <div class="node-sub">Solo streaming / geo-salto</div>
+        </div>
+        <div class="node" id="node-b4-outro"
+             data-board="b4" data-cx="1635" data-cy="547"
+             style="left:1500px;top:465px;width:270px;height:165px;--accent:#85E639">
+          <div class="node-head">
+            <span class="node-ico">▣</span>
+            <span class="node-tick">✓</span>
+          </div>
+          <div class="node-title">Cierre CRT</div>
+          <div class="node-sub">Sin humo · Siguiente ep.</div>
+        </div>
+      </div>
+    </div>
+
+  <div class="hud-bottom">
+    <div class="chip" id="chip">Prólogo · ¿Una VPN te hace invisible?</div>
+    <div class="caption-box" id="caption"></div>
+  </div>
+</div>
+
+<div class="preview-bar" id="preview-bar">
+  <button id="play-btn">▶ Play</button>
+  <input id="scrub" type="range" min="0" max="961.60" step="0.1" value="0"/>
+  <span id="time-lbl">0.0 / 961.6s</span>
+</div>
+
+<script>
+const TOTAL = 961.60;
+const BOARD_ORDER = ["b0", "b1", "b2", "b3", "b4"];
+const EVENTS = [{"id": "op-0", "start": 0.35, "end": 10.067, "board": "b0", "node": "hook", "chip": "Prólogo · ¿Una VPN te hace invisible?", "text": "¿Sabes qué es una VPN y que por mucho no te vuelve invisible? Y peor… WireGuard. Hoy te lo explicamos en…", "is_intro_crt": false, "is_outro_crt": false}, {"id": "op-1", "start": 10.067, "end": 13.052, "board": "b0", "node": "crt", "chip": "TECNOLOGÍA SIN HUMO · Intro oficial", "text": "¡Tecnología Sin Humo!", "is_intro_crt": true, "is_outro_crt": false}, {"id": "op-2", "start": 13.052, "end": 27.717, "board": "b0", "node": "ip", "chip": "Base 1/3 · IP = dirección postal", "text": "Antes de entrar al protocolo, pongamos tres bases rápidas en la mesa. Primera: una dirección IP es como tu dirección postal en internet. Sin ella, las páginas no saben a dónde devolver los paquetes.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "op-3", "start": 27.717, "end": 45.297, "board": "b0", "node": "vpn", "chip": "Base 2/3 · Normal vs túnel VPN", "text": "Segunda: en una conexión normal, tu proveedor ve a dónde vas y el sitio web ve tu IP real. Con una VPN, todo viaja por un túnel cifrado hacia otro servidor, así que tu proveedor solo ve ruido y el sitio solo ve la IP de ese servidor.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "op-4", "start": 45.297, "end": 53.702, "board": "b0", "node": "fw", "chip": "Base 3/3 · Firewall filtra paquetes", "text": "Tercera: un firewall es un filtro en la puerta de una red. Decide qué paquetes entran y cuáles se bloquean antes de tocar tu sistema.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "op-5", "start": 53.702, "end": 59.306, "board": "b0", "node": "ready", "chip": "Base completa · Entramos a WireGuard", "text": "Con eso claro, ahora sí: desmontemos WireGuard pieza por pieza.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-0", "start": 60.006, "end": 65.553, "board": "b1", "node": "myth", "chip": "VPN ≠ invisibilidad · solo cambia el extremo", "text": "Una VPN no te vuelve invisible. Solo le cambia el dueño a tus datos.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-1", "start": 65.553, "end": 74.126, "board": "b1", "node": "myth", "chip": "VPN ≠ invisibilidad · solo cambia el extremo", "text": "Y aun así, medio internet paga suscripciones mensuales por algo que Linux ya trae gratis dentro del kernel.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-2", "start": 74.126, "end": 80.058, "board": "b1", "node": "def", "chip": "Protocolo y túnel VPN · Capa 3", "text": "Se llama WireGuard. Veamos qué hace de verdad, sin marketing.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-3", "start": 80.058, "end": 84.341, "board": "b1", "node": "def", "chip": "Protocolo y túnel VPN · Capa 3", "text": "Empecemos por la definición seca, sin adjetivos inflados.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-4", "start": 84.341, "end": 90.83, "board": "b1", "node": "def", "chip": "Protocolo y túnel VPN · Capa 3", "text": "WireGuard es un protocolo y túnel VPN de capa tres diseñado para ser simple, rápido y moderno.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-5", "start": 90.83, "end": 101.541, "board": "b1", "node": "kernel", "chip": "Linux 5.6 (2020-03-29) · GPLv2 · espacio kernel", "text": "Vive integrado en el núcleo oficial de Linux desde la versión 5.6, lanzada el 29 mar 2020, bajo licencia GPLv2.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-6", "start": 101.541, "end": 105.495, "board": "b1", "node": "kernel", "chip": "Linux 5.6 (2020-03-29) · GPLv2 · espacio kernel", "text": "¿Qué significa que viva dentro del kernel?", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-7", "start": 105.495, "end": 112.923, "board": "b1", "node": "kernel", "chip": "Linux 5.6 (2020-03-29) · GPLv2 · espacio kernel", "text": "Que no tiene que estar saltando paquetes todo el tiempo entre el espacio de usuario y el núcleo como hacen los túneles clásicos.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-8", "start": 112.923, "end": 120.446, "board": "b1", "node": "os", "chip": "Clientes oficiales: 5 plataformas", "text": "Además tienes clientes oficiales para Windows, macOS, Android, iOS y las distribuciones de Linux más usadas.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-9", "start": 120.446, "end": 124.923, "board": "b1", "node": "loc", "chip": "< 4,000 líneas · NDSS 2017 vs stacks legados", "text": "Aquí aparece el número que hizo ruido en toda la industria.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-10", "start": 124.923, "end": 134.631, "board": "b1", "node": "loc", "chip": "< 4,000 líneas · NDSS 2017 vs stacks legados", "text": "Según su artículo técnico publicado en NDSS 2017, su código entero para Linux cabe en menos de 4,000 líneas.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-11", "start": 134.631, "end": 140.752, "board": "b1", "node": "loc", "chip": "< 4,000 líneas · NDSS 2017 vs stacks legados", "text": "Para ponerlo en perspectiva: OpenVPN e IPsec son catedrales de código heredado.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-12", "start": 140.752, "end": 146.993, "board": "b1", "node": "loc", "chip": "< 4,000 líneas · NDSS 2017 vs stacks legados", "text": "Si un fallo tonto se esconde ahí, buena suerte encontrándolo antes que el atacante.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-13", "start": 146.993, "end": 157.364, "board": "b1", "node": "loc", "chip": "< 4,000 líneas · NDSS 2017 vs stacks legados", "text": "Menos líneas no significa menos seguridad. Significa menos escondites para los errores y una auditoría externa mucho más rápida.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-14", "start": 157.364, "end": 162.122, "board": "b1", "node": "tor", "chip": "Túnel punto a punto ≠ red multi-salto Tor", "text": "Ahora bien, antes de enamorarte del protocolo, corta el humo.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-15", "start": 162.122, "end": 168.387, "board": "b1", "node": "tor", "chip": "Túnel punto a punto ≠ red multi-salto Tor", "text": "WireGuard es un túnel cifrado de red. No es una herramienta de anonimato ni reemplaza a Tor.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-16", "start": 168.387, "end": 177.336, "board": "b1", "node": "tor", "chip": "Túnel punto a punto ≠ red multi-salto Tor", "text": "Tor enruta tu tráfico por varios saltos independientes. WireGuard solo une dos puntos o una malla de equipos con un túnel cifrado.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-17", "start": 177.336, "end": 182.812, "board": "b1", "node": "limits", "chip": "No borra cookies · no frena phishing", "text": "Cambia quién ve tu dirección IP y protege el camino entre tu dispositivo y el servidor.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-18", "start": 182.812, "end": 194.472, "board": "b1", "node": "limits", "chip": "No borra cookies · no frena phishing", "text": "Pero no borra cookies, no frena el rastreo del navegador, no te protege del phishing y no esconde quién eres si entras con tu cuenta personal.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-19", "start": 195.972, "end": 201.302, "board": "b2", "node": "udp", "chip": "Solo UDP · evita TCP-sobre-TCP", "text": "Vamos al motor. Todo el tráfico de WireGuard viaja sobre UDP.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-20", "start": 201.302, "end": 207.014, "board": "b2", "node": "udp", "chip": "Solo UDP · evita TCP-sobre-TCP", "text": "La página de limitaciones conocidas lo dice sin rodeos: no soporta túnel sobre TCP.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-21", "start": 207.014, "end": 214.687, "board": "b2", "node": "udp", "chip": "Solo UDP · evita TCP-sobre-TCP", "text": "Meter TCP dentro de TCP degrada el rendimiento y dispara retransmisiones cuando se pierden paquetes.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-22", "start": 214.687, "end": 222.787, "board": "b2", "node": "udp", "chip": "Solo UDP · evita TCP-sobre-TCP", "text": "El costo práctico es simple: si estás en una red que bloquea UDP por completo, WireGuard por sí solo no pasa.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-23", "start": 222.787, "end": 229.94, "board": "b2", "node": "udp", "chip": "Solo UDP · evita TCP-sobre-TCP", "text": "Tendrías que envolverlo en una herramienta externa de ofuscación, añadiendo justo la complejidad que querías evitar.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-24", "start": 229.94, "end": 237.743, "board": "b2", "node": "suite", "chip": "Noise_IKpsk2 · Curve25519 · ChaCha20-Poly1305", "text": "A diferencia de protocolos antiguos llenos de menús para elegir cifrados, WireGuard fija una sola suite moderna.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-25", "start": 237.743, "end": 244.169, "board": "b2", "node": "suite", "chip": "Noise_IKpsk2 · Curve25519 · ChaCha20-Poly1305", "text": "Sin negociación de algoritmos obsoletos. Sin puertas traseras por mala configuración.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-26", "start": 244.169, "end": 256.35, "board": "b2", "node": "suite", "chip": "Noise_IKpsk2 · Curve25519 · ChaCha20-Poly1305", "text": "La receta exacta es Noise_IKpsk2: Curve25519 para llaves, ChaCha20 con Poly1305 según el RFC 7539.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-27", "start": 256.35, "end": 263.721, "board": "b2", "node": "hash", "chip": "BLAKE2s · SipHash-2-4 · HKDF", "text": "Además usa BLAKE2s para hash, SipHash-2-4 en tablas internas y HKDF para derivar claves.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-28", "start": 263.721, "end": 270.292, "board": "b2", "node": "timers", "chip": "Temporizadores oficiales del paper", "text": "Ahora viene una parte que casi nadie explica fuera de la documentación: los temporizadores.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-29", "start": 270.292, "end": 274.191, "board": "b2", "node": "timers", "chip": "Sin sesiones eternas con una llave", "text": "WireGuard no mantiene una sesión eterna con la misma llave.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-30", "start": 274.191, "end": 280.841, "board": "b2", "node": "timers", "chip": "Rekey-After-Time: 120 s", "text": "Según la tabla oficial del paper, cada 120 s dispara un nuevo saludo para rotar claves.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-31", "start": 280.841, "end": 291.321, "board": "b2", "node": "timers", "chip": "Iniciador: ventana 105 s", "text": "Y si es el iniciador original y recibe un paquete cuando la clave ya tiene 105 s —es decir, ciento veinte menos quince—, también pide renovación.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-32", "start": 291.321, "end": 301.07, "board": "b2", "node": "timers", "chip": "Límite volumen: 2⁶⁰ mensajes", "text": "También existe límite por volumen: tras 2⁶⁰ mensajes con la misma clave, fuerza rotación antes de seguir.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-33", "start": 301.07, "end": 307.71, "board": "b2", "node": "timers", "chip": "Reject-After-Time: 180 s", "text": "Y si una llave alcanza 180 s sin renovarse, los paquetes se descartan sin piedad.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-34", "start": 307.71, "end": 318.676, "board": "b2", "node": "timers", "chip": "Techo duro contador: 2⁶⁴ - 8192", "text": "El contador de mensajes también tiene techo duro: 2⁶⁰ y cuatro menos ocho mil ciento noventa y tres. Llegado ahí, no pasa ni un paquete más.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-35", "start": 318.676, "end": 328.39, "board": "b2", "node": "timers", "chip": "Reintento: 5 s (+333 ms) · tope 90 s", "text": "Si el saludo falla, reintenta cada 5 s con un desfase aleatorio de hasta 333 ms, y a los 90 s se rinde.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-36", "start": 328.39, "end": 336.01, "board": "b2", "node": "timers", "chip": "Rate-limit estricto de handshake", "text": "No bombardea la red en bucle como otros clientes mal hechos: aplica límite estricto de un saludo cada 5 s.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-37", "start": 336.01, "end": 342.809, "board": "b2", "node": "timers", "chip": "9 min sin rotación -> borra claves en RAM", "text": "Y tras 9 min sin llaves nuevas, borra de memoria las claves efímeras y de sesión.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-38", "start": 342.809, "end": 349.919, "board": "b2", "node": "timers", "chip": "Keepalive reactivo: 10 s sin respuesta", "text": "Si mandas datos y nadie contesta durante 10 s más el tiempo de reintento, inicia un saludo nuevo.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-39", "start": 349.919, "end": 357.466, "board": "b2", "node": "stealth", "chip": "Silencio ante escaneos sin llave válida", "text": "Y aquí viene mi parte favorita: cómo se defiende de escaneos y ataques de denegación de servicio.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-40", "start": 357.466, "end": 360.755, "board": "b2", "node": "stealth", "chip": "Silencio ante escaneos sin llave válida", "text": "WireGuard es silencioso por defecto.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-41", "start": 360.755, "end": 372.196, "board": "b2", "node": "stealth", "chip": "Silencio ante escaneos sin llave válida", "text": "Si no traes la llave correcta, ni te contesta. No reserva memoria, no abre estado y no delata que está escuchando. Como un portero que ni abre la mirilla.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-42", "start": 372.196, "end": 376.776, "board": "b2", "node": "dos", "chip": "mac1 · mac2 cookie por IP · TAI64N", "text": "Cada mensaje lleva un código de autenticación mac1.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-43", "start": 376.776, "end": 385.887, "board": "b2", "node": "dos", "chip": "mac1 · mac2 cookie por IP · TAI64N", "text": "Cuando el servidor entra bajo carga, exige también mac2 con una cookie atada a tu IP, calculada con un secreto que cambia cada 2 min.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-44", "start": 385.887, "end": 392.21, "board": "b2", "node": "dos", "chip": "mac1 · mac2 cookie por IP · TAI64N", "text": "Así las operaciones matemáticas caras solo se gastan en quien ya demostró tener esa dirección.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-45", "start": 392.21, "end": 403.908, "board": "b2", "node": "dos", "chip": "mac1 · mac2 cookie por IP · TAI64N", "text": "Y contra ataques de repetición, el primer saludo lleva una marca de tiempo TAI64N. Si mandas un saludo viejo, va directo a la basura.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-46", "start": 403.908, "end": 408.996, "board": "b2", "node": "dos", "chip": "mac1 · mac2 cookie por IP · TAI64N", "text": "La pieza conceptual más limpia es el enrutamiento por clave criptográfica.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-47", "start": 408.996, "end": 416.905, "board": "b2", "node": "mtu", "chip": "Overhead: 60 B (IPv4) · 80 B (IPv6)", "text": "Cada clave pública se asocia directamente a las IP permitidas de ese compañero. Nada de listas eternas de reglas cruzadas.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-48", "start": 416.905, "end": 426.048, "board": "b2", "node": "mtu", "chip": "Overhead: 60 B (IPv4) · 80 B (IPv6)", "text": "En AllowedIPs decides si haces túnel dividido: por ejemplo, solo 10.0.0.0/24 entra al túnel.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-49", "start": 426.048, "end": 437.191, "board": "b2", "node": "mtu", "chip": "Overhead: 60 B (IPv4) · 80 B (IPv6)", "text": "O túnel completo: 0.0.0.0/0 y ::/0 para mandar todo tu tráfico de salida por la VPN.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-50", "start": 437.191, "end": 441.429, "board": "b2", "node": "mtu", "chip": "Overhead: 60 B (IPv4) · 80 B (IPv6)", "text": "Pero cuidado con dos trampas clásicas de la vida real.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-51", "start": 441.429, "end": 452.251, "board": "b2", "node": "mtu", "chip": "Overhead: 60 B (IPv4) · 80 B (IPv6)", "text": "Primera: las fugas DNS. Si usas túnel dividido o olvidas apuntar el DNS al resolver interno, tus consultas siguen saliendo por tu proveedor de siempre.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-52", "start": 452.251, "end": 460.265, "board": "b2", "node": "mtu", "chip": "Overhead: 60 B (IPv4) · 80 B (IPv6)", "text": "Segunda: el MTU. Cuando una página se queda colgada sin explicación, casi siempre es sobrecarga de paquetes.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-53", "start": 460.265, "end": 467.161, "board": "b2", "node": "routes", "chip": "AllowedIPs: split vs full · fugas DNS", "text": "WireGuard suma 32 B propios entre cabecera y etiqueta, más relleno hasta múltiplo de 16.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-54", "start": 467.161, "end": 477.392, "board": "b2", "node": "routes", "chip": "AllowedIPs: split vs full · fugas DNS", "text": "Súmale 8 B de UDP y 20 B (IPv4): son 60 B extra. Sobre IPv6 sube a 80 B.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-55", "start": 477.392, "end": 483.661, "board": "b2", "node": "routes", "chip": "AllowedIPs: split vs full · fugas DNS", "text": "Por eso la utilidad wg-quick intenta calcular automáticamente el MTU correcto.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-56", "start": 483.661, "end": 487.552, "board": "b2", "node": "routes", "chip": "AllowedIPs: split vs full · fugas DNS", "text": "Compáralo en frío con sus dos rivales históricos.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-57", "start": 487.552, "end": 494.468, "board": "b2", "node": "routes", "chip": "AllowedIPs: split vs full · fugas DNS", "text": "IPsec arrastra décadas de capas separadas, políticas complejas y negociación de parámetros.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-58", "start": 494.468, "end": 500.698, "board": "b2", "node": "routes", "chip": "AllowedIPs: split vs full · fugas DNS", "text": "OpenVPN vive en espacio de usuario y carga con toda la maquinaria de TLS y certificados.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-59", "start": 502.198, "end": 510.744, "board": "b3", "node": "lic", "chip": "Licencia $0 · el extremo sí cuesta", "text": "WireGuard corta por lo sano: pocas piezas, un solo camino moderno y mucho menos margen para equivocarte.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-60", "start": 510.744, "end": 518.987, "board": "b3", "node": "lic", "chip": "Licencia $0 · el extremo sí cuesta", "text": "Ahora pasemos a la parte que casi todos los videos se saltan: dinero, mantenimiento y límites reales.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-61", "start": 518.987, "end": 523.037, "board": "b3", "node": "lic", "chip": "Licencia $0 · el extremo sí cuesta", "text": "La licencia cuesta cero dólares. Punto para ellos.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-62", "start": 523.037, "end": 526.827, "board": "b3", "node": "mullvad", "chip": "Mullvad / comercial · €5/mes aprox.", "text": "Lo que sí cuesta es el extremo donde termina el túnel.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-63", "start": 526.827, "end": 538.815, "board": "b3", "node": "mullvad", "chip": "Mullvad / comercial · €5/mes aprox.", "text": "En VPS básicos, DigitalOcean arranca entre $4–$6 al mes. Hetzner Cloud va desde €5.49–€5.99 al mes, sin impuestos.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-64", "start": 538.815, "end": 546.194, "board": "b3", "node": "mullvad", "chip": "Mullvad / comercial · €5/mes aprox.", "text": "Frente a eso, una VPN comercial transparente como Mullvad cobra tarifa plana de €5 al mes.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-65", "start": 546.194, "end": 557.774, "board": "b3", "node": "vps", "chip": "VPS propio · ~$4/mes · control total", "text": "Por cierto, Mullvad tampoco usa tu correo ni tu nombre para crear cuenta: te da un número aleatorio. Es una referencia limpia cuando comparas costo contra esfuerzo.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-66", "start": 557.774, "end": 564.849, "board": "b3", "node": "vps", "chip": "VPS propio · ~$4/mes · control total", "text": "En dinero puro empatan. La diferencia es otra: la comercial te da salida en varios países y mantenimiento hecho.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-67", "start": 564.849, "end": 571.78, "board": "b3", "node": "vps", "chip": "VPS propio · ~$4/mes · control total", "text": "La tuya te da control total. Y si algo se rompe a medianoche, el soporte técnico eres tú.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-68", "start": 571.78, "end": 578.51, "board": "b3", "node": "home", "chip": "Casa / Raspberry Pi · luz + updates", "text": "La tercera ruta es montarlo en casa con una mini PC o una Raspberry Pi que ya tengas.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-69", "start": 578.51, "end": 584.344, "board": "b3", "node": "home", "chip": "Casa / Raspberry Pi · luz + updates", "text": "Te ahorras la cuota mensual, pero asumes equipo, electricidad y actualizaciones.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-70", "start": 584.344, "end": 589.34, "board": "b3", "node": "cgnat", "chip": "CGNAT: IP compartida bloquea puertos", "text": "Pero aquí es donde a muchos se les cae el plan en casa: el CGNAT.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-71", "start": 589.34, "end": 596.348, "board": "b3", "node": "cgnat", "chip": "CGNAT: IP compartida bloquea puertos", "text": "Tu proveedor te mete detrás de una IP compartida y, de repente, no puedes abrir un solo puerto.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-72", "start": 596.348, "end": 606.531, "board": "b3", "node": "cgnat", "chip": "CGNAT: IP compartida bloquea puertos", "text": "Aunque existe PersistentKeepalive para sostener el túnel tras NAT, muchas veces tu servidor gratis acaba necesitando igual un VPS de €5 al mes.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-73", "start": 606.531, "end": 610.776, "board": "b3", "node": "keys", "chip": "Sin GUI de fábrica · gestión en texto", "text": "Y el otro costo invisible es gestionar llaves y usuarios.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-74", "start": 610.776, "end": 619.894, "board": "b3", "node": "keys", "chip": "Sin GUI de fábrica · gestión en texto", "text": "WireGuard de fábrica es excelente, pero parece que se les cayó de la mesa el panel gráfico porque no trae ninguno.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-75", "start": 619.894, "end": 627.984, "board": "b3", "node": "keys", "chip": "Sin GUI de fábrica · gestión en texto", "text": "Todo vive en archivos de texto. Para crear o revocar dispositivos con un clic dependes de herramientas externas por encima.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-76", "start": 627.984, "end": 631.695, "board": "b3", "node": "fwdsec", "chip": "Forward secrecy + rotación de llave estática", "text": "En seguridad avanzada también conviene hablar claro.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-77", "start": 631.695, "end": 641.876, "board": "b3", "node": "fwdsec", "chip": "Forward secrecy + rotación de llave estática", "text": "Los datos sí tienen forward secrecy gracias a la rotación rápida de claves. Pero el saludo inicial cifra tu clave pública usando la estática del servidor.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-78", "start": 641.876, "end": 649.115, "board": "b3", "node": "fwdsec", "chip": "Forward secrecy + rotación de llave estática", "text": "Si alguien te roba una llave privada estática, toca rotarla y actualizar todos los equipos que confiaban en ella.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-79", "start": 650.615, "end": 660.647, "board": "b3", "node": "fwdsec", "chip": "PresharedKey opcional (capa extra)", "text": "Además, no es post-cuántico por defecto. Si quieres esa capa extra, añade una PresharedKey con wg genpsk por par de equipos.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-80", "start": 660.647, "end": 667.399, "board": "b4", "node": "genkey", "chip": "wg genkey | tee private | wg pubkey", "text": "Veamos cómo se arma un túnel real usando solo la documentación oficial de wg-quick. Sin atajos mágicos.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-81", "start": 667.399, "end": 672.628, "board": "b4", "node": "genkey", "chip": "wg genkey | tee private | wg pubkey", "text": "Primer paso: generas llaves con wg genkey conectado a wg pubkey.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-82", "start": 672.628, "end": 680.257, "board": "b4", "node": "genkey", "chip": "wg genkey | tee private | wg pubkey", "text": "La llave privada nunca sale de tu equipo. Ni por correo, ni por chat, ni para hacer una prueba rápida.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-83", "start": 680.257, "end": 684.309, "board": "b4", "node": "genkey", "chip": "wg genkey | tee private | wg pubkey", "text": "La pública es la única que compartes con el otro extremo.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-84", "start": 684.309, "end": 689.451, "board": "b4", "node": "iface", "chip": "wg0.conf · [Interface] · SaveConfig / PreUp", "text": "Segundo paso: creas wg0.conf. Solo tiene dos bloques.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-85", "start": 689.451, "end": 697.687, "board": "b4", "node": "iface", "chip": "wg0.conf · [Interface] · SaveConfig / PreUp", "text": "En Interface defines PrivateKey, Address, ListenPort y, si hace falta, DNS, MTU o comandos PostUp y PostDown.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-86", "start": 697.687, "end": 704.449, "board": "b4", "node": "iface", "chip": "wg0.conf · [Interface] · SaveConfig / PreUp", "text": "ListenPort incluso es opcional: si no lo escribes en un cliente, el sistema elige uno automático al azar.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-87", "start": 704.449, "end": 716.809, "board": "b4", "node": "iface", "chip": "wg0.conf · [Interface] · SaveConfig / PreUp", "text": "En el ejemplo oficial de la página manual, el cliente lleva una dirección 10.200.100.8/24 y apunta su DNS a 10.200.100.1.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-88", "start": 716.809, "end": 726.968, "board": "b4", "node": "iface", "chip": "wg0.conf · [Interface] · SaveConfig / PreUp", "text": "Y también existen PreUp y PreDown para correr comandos antes de levantar o bajar la interfaz, usando la variable %i para referirte al nombre del túnel.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-89", "start": 726.968, "end": 736.605, "board": "b4", "node": "iface", "chip": "wg0.conf · [Interface] · SaveConfig / PreUp", "text": "Si necesitas ajustes en caliente, SaveConfig igual a true guarda cambios al bajar la interfaz. Y FwMark o Table ayudan en rutas avanzadas.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-90", "start": 736.605, "end": 746.213, "board": "b4", "node": "peer", "chip": "[Peer] · AllowedIPs · PersistentKeepalive", "text": "En Peer pones la PublicKey del otro extremo, la PresharedKey opcional, AllowedIPs, Endpoint y PersistentKeepalive si estás tras NAT.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-91", "start": 746.213, "end": 754.668, "board": "b4", "node": "peer", "chip": "[Peer] · AllowedIPs · PersistentKeepalive", "text": "PersistentKeepalive acepta cualquier valor en segundos entre uno y 65535. En cero queda desactivado.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-92", "start": 754.668, "end": 765.846, "board": "b4", "node": "peer", "chip": "[Peer] · AllowedIPs · PersistentKeepalive", "text": "Y ojo al detalle: AllowedIPs hace doble trabajo. Sirve de filtro para lo que entra desde ese compañero y de tabla de rutas para lo que sale hacia él.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-93", "start": 765.846, "end": 776.312, "board": "b4", "node": "peer", "chip": "[Peer] · AllowedIPs · PersistentKeepalive", "text": "Si te equivocas ahí y pones dos veces la misma subred en dos compañeros distintos, solo uno recibe el tráfico. Así de literal es.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-94", "start": 776.312, "end": 785.098, "board": "b4", "node": "up", "chip": "wg-quick up wg0 / down / save / strip", "text": "Tercer paso: levantas el túnel con wg-quick up wg0 y lo apagas con wg-quick down wg0.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-95", "start": 785.098, "end": 798.592, "board": "b4", "node": "up", "chip": "wg-quick up wg0 / down / save / strip", "text": "La misma herramienta trae dos subcomandos muy útiles que casi nadie recuerda: save, para volcar el estado actual al archivo, y strip, para mostrar la configuración limpia lista para el comando wg base.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-96", "start": 798.592, "end": 804.966, "board": "b4", "node": "up", "chip": "wg-quick up wg0 / down / save / strip", "text": "Un comando crea la interfaz, asigna la IP, ajusta rutas y toca el DNS por ti.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-97", "start": 804.966, "end": 810.512, "board": "b4", "node": "audit", "chip": "chmod 600 · UDP 51820 · wg show", "text": "Antes de darlo por bueno, revisa tres detalles básicos en el servidor.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-98", "start": 810.512, "end": 818.174, "board": "b4", "node": "audit", "chip": "chmod 600 · UDP 51820 · wg show", "text": "Primero: permisos estrictos al archivo de configuración, porque ahí vive tu llave privada en texto plano.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-99", "start": 818.174, "end": 824.819, "board": "b4", "node": "audit", "chip": "chmod 600 · UDP 51820 · wg show", "text": "Segundo: abre únicamente el puerto UDP 51820 en tu firewall, no medio servidor.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-100", "start": 824.819, "end": 834.118, "board": "b4", "node": "audit", "chip": "chmod 600 · UDP 51820 · wg show", "text": "Tercero: ejecuta wg show. Si ves un latest handshake reciente y tráfico subiendo y bajando en transfer, el túnel está vivo.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-101", "start": 834.118, "end": 843.418, "board": "b4", "node": "audit", "chip": "chmod 600 · UDP 51820 · wg show", "text": "Si latest handshake nunca aparece, el fallo casi siempre está en una llave pegada mal, un puerto cerrado o el CGNAT de tu proveedor.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-102", "start": 843.418, "end": 849.63, "board": "b4", "node": "useyes", "chip": "Wi-Fi pública · remoto · roaming nativo", "text": "¿Cómo te afecta esto en tu día a día? Tres casos reales y uno que nadie te vende.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-103", "start": 849.63, "end": 859.184, "board": "b4", "node": "useyes", "chip": "Wi-Fi pública · remoto · roaming nativo", "text": "Uno: Wi-Fi públicas en cafeterías, hoteles o aeropuertos. Cifras la salida hasta tu servidor y nadie en esa red local ve tu tráfico en claro.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-104", "start": 859.184, "end": 869.124, "board": "b4", "node": "useyes", "chip": "Wi-Fi pública · remoto · roaming nativo", "text": "Dos: acceso remoto a tu casa u oficina. En vez de exponer escritorios remotos o paneles a todo internet, abres solo un puerto silencioso.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-105", "start": 869.124, "end": 880.45, "board": "b4", "node": "useyes", "chip": "Wi-Fi pública · remoto · roaming nativo", "text": "Además, WireGuard soporta movilidad nativa: si pasas del Wi-Fi de casa a datos móviles, actualiza el endpoint en silencio apenas llega el siguiente paquete autenticado.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-106", "start": 880.45, "end": 887.158, "board": "b4", "node": "useyes", "chip": "Wi-Fi pública · remoto · roaming nativo", "text": "No tienes que reconectar manualmente ni comerte una caída eterna cada vez que sales por la puerta.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-107", "start": 887.158, "end": 894.788, "board": "b4", "node": "useyes", "chip": "Wi-Fi pública · remoto · roaming nativo", "text": "Tres: teletrabajo y conexión entre servidores. Baja sobrecarga en kernel y direcciones privadas estables.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-108", "start": 894.788, "end": 909.255, "board": "b4", "node": "useno", "chip": "Solo streaming / geo-salto -> NO", "text": "Y cuatro: cuando NO necesitas una VPN propia. Si solo quieres cambiar de país para streaming o no deseas mantener un Linux actualizado, pagar una comercial simple o usar HTTPS normal es totalmente válido.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-109", "start": 909.255, "end": 912.472, "board": "b4", "node": "outro", "chip": "Veredicto sin humo · Cierre CRT", "text": "Hagamos el cierre con evidencia en la mesa.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-110", "start": 912.472, "end": 938.382, "board": "b4", "node": "outro", "chip": "Veredicto sin humo · Cierre CRT", "text": "WireGuard no te hace invisible ni reemplaza buenos hábitos. Pero con menos de 4,000 líneas en Linux, criptografía moderna y fija, silencio total frente a escaneos y defensa real contra denegación de servicio, pocas herramientas resuelven tanto con tan poco.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-111", "start": 938.382, "end": 948.706, "board": "b4", "node": "outro", "chip": "Veredicto sin humo · Cierre CRT", "text": "En el siguiente episodio desmontamos la pieza que arregla justo su parte más molesta: cómo armar una red en malla sin abrir puertos ni pelearte con CGNAT.", "is_intro_crt": false, "is_outro_crt": false}, {"id": "v3-112", "start": 948.706, "end": 961.6, "board": "b4", "node": "outro", "chip": "Veredicto sin humo · Cierre CRT", "text": "Si te sirvió ver la tecnología sin humo, suscríbete y nos vemos allí.", "is_intro_crt": false, "is_outro_crt": true}];
+
+const nodeEls = Array.from(document.querySelectorAll('.node'));
+const boardEls = Object.fromEntries(BOARD_ORDER.map(id => [id, document.getElementById('board-' + id)]));
+const camEls = Object.fromEntries(BOARD_ORDER.map(id => [id, document.getElementById('cam-' + id)]));
+const crumbEls = Object.fromEntries(BOARD_ORDER.map(id => [id, document.getElementById('crumb-' + id)]));
+const pbar = document.getElementById('pbar');
+const chipEl = document.getElementById('chip');
+const capEl = document.getElementById('caption');
+
+function findEventIndex(t) {
+  let lo = 0, hi = EVENTS.length - 1, ans = 0;
+  while (lo <= hi) {
+    const mid = (lo + hi) >> 1;
+    if (EVENTS[mid].start <= t) {
+      ans = mid;
+      lo = mid + 1;
+    } else {
+      hi = mid - 1;
+    }
+  }
+  return ans;
+}
+
+function applyTime(t) {
+  const ct = Math.min(TOTAL, Math.max(0, Number(t) || 0));
+  pbar.style.width = ((ct / TOTAL) * 100).toFixed(2) + '%';
+
+  const idx = findEventIndex(ct);
+  const ev = EVENTS[idx];
+  const boardIdx = BOARD_ORDER.indexOf(ev.board);
+
+  // Boards & top breadcrumb
+  BOARD_ORDER.forEach((bid, bi) => {
+    boardEls[bid].classList.toggle('active', bid === ev.board);
+    crumbEls[bid].classList.toggle('active', bi === boardIdx);
+    crumbEls[bid].classList.toggle('done', bi < boardIdx);
+  });
+
+  // Mark visited nodes in current board up to idx
+  const visited = new Set();
+  for (let j = 0; j < idx; j++) {
+    if (EVENTS[j].board === ev.board) visited.add(EVENTS[j].node);
+  }
+  visited.delete(ev.node);
+
+  const activeNodeId = 'node-' + ev.board + '-' + ev.node;
+  let activeNodeEl = null;
+  for (const el of nodeEls) {
+    if (el.dataset.board !== ev.board) continue;
+    const isAct = (el.id === activeNodeId);
+    const shortId = el.id.replace('node-' + ev.board + '-', '');
+    el.classList.toggle('active', isAct);
+    el.classList.toggle('visited', !isAct && visited.has(shortId));
+    if (isAct) activeNodeEl = el;
+  }
+
+  // Deterministic subtle camera focus on active node (no jarring jumps!)
+  if (activeNodeEl) {
+    const cx = Number(activeNodeEl.dataset.cx) || 960;
+    const cy = Number(activeNodeEl.dataset.cy) || 480;
+    const tx = Math.max(-130, Math.min(130, (960 - cx) * 0.16));
+    const ty = Math.max(-65, Math.min(65, (440 - cy) * 0.16));
+    const scale = ev.is_intro_crt ? 1.18 : 1.04;
+    camEls[ev.board].style.transform = `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${scale})`;
+  }
+
+  chipEl.textContent = ev.chip;
+  capEl.textContent = ev.is_intro_crt ? '' : ev.text;
+  capEl.style.display = ev.is_intro_crt ? 'none' : 'block';
+}
+
+window.__hfSetTime = applyTime;
+window.addEventListener('hf-seek', (e) => {
+  const bar = document.getElementById('preview-bar');
+  if (bar) bar.style.display = 'none';
+  applyTime((e.detail && e.detail.time) || 0);
+});
+
+// Interactive browser preview controls (auto-hidden when HyperFrames seeks)
+let playing = false;
+let raf = null;
+let cur = 0;
+let lastTs = 0;
+const btn = document.getElementById('play-btn');
+const scrub = document.getElementById('scrub');
+const lbl = document.getElementById('time-lbl');
+const audio = document.getElementById('master-audio');
+
+function syncUI() {
+  scrub.value = cur.toFixed(1);
+  lbl.textContent = cur.toFixed(1) + ' / ' + TOTAL.toFixed(1) + 's';
+}
+function tick(ts) {
+  if (!playing) return;
+  if (!lastTs) lastTs = ts;
+  cur = audio && !audio.paused ? audio.currentTime : Math.min(TOTAL, cur + (ts - lastTs) / 1000);
+  lastTs = ts;
+  applyTime(cur);
+  syncUI();
+  if (cur < TOTAL) raf = requestAnimationFrame(tick);
+}
+btn.addEventListener('click', () => {
+  playing = !playing;
+  btn.textContent = playing ? '⏸ Pause' : '▶ Play';
+  lastTs = 0;
+  if (playing) {
+    if (audio) { audio.currentTime = cur; audio.play().catch(() => {}); }
+    raf = requestAnimationFrame(tick);
+  } else {
+    if (audio) audio.pause();
+    if (raf) cancelAnimationFrame(raf);
+  }
+});
+scrub.addEventListener('input', () => {
+  cur = Number(scrub.value);
+  if (audio) audio.currentTime = cur;
+  applyTime(cur);
+  syncUI();
+});
+
+applyTime(0);
+syncUI();
+</script>
+</body>
+</html>

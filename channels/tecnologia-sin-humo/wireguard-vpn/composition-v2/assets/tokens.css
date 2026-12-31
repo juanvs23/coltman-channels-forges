@@ -1,0 +1,26 @@
+/* Tecnología Sin Humo — Design Tokens (source of truth: branding/brand.yaml) */
+:root {
+  --tsh-bg: #0D1114;
+  --tsh-bg-deep: #080B0D;
+  --tsh-surface: #141A1F;
+  --tsh-surface-alt: #1B2329;
+  --tsh-border: rgba(255, 255, 255, 0.10);
+  --tsh-border-strong: rgba(255, 255, 255, 0.20);
+  --tsh-ink: #F2F5F3;
+  --tsh-ink-soft: #9AA6A0;
+  --tsh-lime: #8BE02C;
+  --tsh-lime-soft: rgba(139, 224, 44, 0.14);
+  --tsh-amber: #F5B841;
+  --tsh-amber-soft: rgba(245, 184, 65, 0.14);
+  --tsh-red: #E85D4A;
+  --tsh-red-soft: rgba(232, 93, 74, 0.14);
+
+  --tsh-r-xs: 4px;
+  --tsh-r-sm: 6px;
+  --tsh-r-md: 10px;
+  --tsh-r-lg: 14px;
+
+  --tsh-font-display: 'Inter', 'Liberation Sans', system-ui, sans-serif;
+  --tsh-font-body: 'Inter', 'Liberation Sans', system-ui, sans-serif;
+  --tsh-font-mono: 'JetBrains Mono', 'IBM Plex Mono', 'Liberation Mono', ui-monospace, monospace;
+}

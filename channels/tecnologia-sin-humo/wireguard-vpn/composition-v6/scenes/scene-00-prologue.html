@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=1920,height=1080">
+<title>scene-00-prologue</title>
+<style>
+:root{--bg:#090D10;--surface:#10161B;--pass:#85E639;--tech:#5EEAD4;--warn:#F5A623;--fail:#F87171;--text:#F4F6F8;--muted:#8B98A5;--grid:#182128;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;}
+.scene{position:relative;width:1920px;height:1080px;background:radial-gradient(ellipse 900px 500px at 30% 40%, rgba(248,113,113,.10), transparent 70%), radial-gradient(ellipse 700px 500px at 75% 55%, rgba(245,166,35,.10), transparent 70%), var(--bg);overflow:hidden;}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px;opacity:.35;}
+.tag{font:700 16px/1 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);}
+.huge{font-weight:900;letter-spacing:-.03em;}
+</style>
+</head>
+<body>
+<div class="scene" id="scene">
+  <div class="grid-bg"></div>
+  <div style="position:absolute;top:60px;left:90px;" class="tag">MITO #1 · VPN</div>
+  <div style="position:absolute;top:54px;right:90px;font:700 18px ui-monospace,Menlo,monospace;color:#39424D;">00 / PROLOGUE</div>
+
+  <!-- Left: cloak / invisibility myth -->
+  <div id="mythBlock" style="position:absolute;left:120px;top:160px;width:720px;height:760px;">
+    <div style="position:absolute;left:0;top:0;font:800 44px/1.1 Inter,system-ui,sans-serif;color:#E8EDF2;">La promesa</div>
+    <div style="position:absolute;left:0;top:60px;font:500 22px/1.4 Inter,system-ui,sans-serif;color:var(--muted);">"Una VPN me vuelve invisible"</div>
+    <!-- Cloak icon -->
+    <svg id="cloak" viewBox="0 0 320 360" width="360" height="400" style="position:absolute;left:140px;top:150px;filter:drop-shadow(0 0 30px rgba(248,113,113,.25));">
+      <defs>
+        <linearGradient id="cloakG" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0%" stop-color="#3A4652"/>
+          <stop offset="100%" stop-color="#1C242C"/>
+        </linearGradient>
+      </defs>
+      <!-- hood -->
+      <path d="M160 40 C110 40 70 85 65 140 L55 280 C55 310 90 330 160 340 C230 330 265 310 265 280 L255 140 C250 85 210 40 160 40 Z" fill="url(#cloakG)" stroke="#5A6A7A" stroke-width="3"/>
+      <path d="M160 60 C125 60 95 95 92 140 L86 260 C100 275 130 285 160 290 C190 285 220 275 234 260 L228 140 C225 95 195 60 160 60 Z" fill="#0F151A" stroke="#3A4652" stroke-width="2"/>
+      <!-- eyes hollow -->
+      <ellipse cx="135" cy="150" rx="14" ry="8" fill="#090D10"/>
+      <ellipse cx="185" cy="150" rx="14" ry="8" fill="#090D10"/>
+      <ellipse cx="135" cy="150" rx="5" ry="3" fill="#F87171" opacity="0.9"/>
+      <ellipse cx="185" cy="150" rx="5" ry="3" fill="#F87171" opacity="0.9"/>
+      <!-- fold lines -->
+      <path d="M160 90 L160 300" stroke="#2A3440" stroke-width="2"/>
+      <path d="M120 200 L90 290" stroke="#2A3440" stroke-width="1.5"/>
+      <path d="M200 200 L230 290" stroke="#2A3440" stroke-width="1.5"/>
+    </svg>
+    <!-- Strike through -->
+    <svg id="strike" width="520" height="520" style="position:absolute;left:60px;top:120px;pointer-events:none;">
+      <line id="strikeLine" x1="40" y1="440" x2="480" y2="80" stroke="#F87171" stroke-width="14" stroke-linecap="round" opacity="0"/>
+      <line id="strikeLine2" x1="60" y1="460" x2="500" y2="100" stroke="#F87171" stroke-width="4" stroke-linecap="round" opacity="0"/>
+    </svg>
+    <!-- INVISIBLE stamp -->
+    <div id="stamp" style="position:absolute;left:60px;top:560px;transform:rotate(-12deg) scale(0.6);opacity:0;transform-origin:center center;">
+      <div style="border:8px solid #F87171;color:#F87171;font:900 86px/1 Inter,system-ui,sans-serif;padding:18px 36px;letter-spacing:.06em;display:inline-block;border-radius:8px;text-shadow:0 0 30px rgba(248,113,113,.4);box-shadow:0 0 0 4px rgba(248,113,113,.15) inset, 0 0 40px rgba(248,113,113,.2);">INVISIBLE</div>
+    </div>
+  </div>
+
+  <!-- Divider arrow -->
+  <div id="arrowMid" style="position:absolute;left:860px;top:480px;opacity:0;">
+    <svg width="160" height="120" viewBox="0 0 160 120">
+      <path d="M10 60 L120 60" stroke="#5EEAD4" stroke-width="5" stroke-linecap="round"/>
+      <path d="M100 35 L130 60 L100 85" fill="none" stroke="#5EEAD4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div style="font:700 16px ui-monospace,Menlo,monospace;color:var(--tech);margin-top:4px;text-align:center;letter-spacing:.1em;">REALIDAD</div>
+  </div>
+
+  <!-- Right: packet reroute reality -->
+  <div id="reality" style="position:absolute;right:100px;top:160px;width:760px;height:760px;opacity:0;">
+    <div style="position:absolute;left:0;top:0;font:800 44px/1.1 Inter,system-ui,sans-serif;color:#E8EDF2;">Lo que pasa de verdad</div>
+    <div style="position:absolute;left:0;top:60px;font:500 22px/1.4 Inter,system-ui,sans-serif;color:var(--muted);">El dueño de tus datos cambia</div>
+    <svg viewBox="0 0 760 560" width="760" height="560" style="position:absolute;left:0;top:130px;">
+      <defs>
+        <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F5A623"/></marker>
+        <marker id="ah2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5A6A7A"/></marker>
+        <filter id="glowAmber"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <!-- Nodes -->
+      <!-- You -->
+      <g transform="translate(70,250)">
+        <circle r="52" fill="#121A20" stroke="#5EEAD4" stroke-width="3"/>
+        <circle r="18" cy="-10" fill="none" stroke="#5EEAD4" stroke-width="2.5"/>
+        <path d="M-28 30 C-28 5 28 5 28 30" fill="none" stroke="#5EEAD4" stroke-width="2.5"/>
+        <text x="0" y="78" text-anchor="middle" fill="#F4F6F8" font-size="20" font-weight="700" font-family="Inter,system-ui,sans-serif">TÚ</text>
+      </g>
+      <!-- ISP -->
+      <g transform="translate(360,120)">
+        <rect x="-70" y="-45" width="140" height="90" rx="14" fill="#1A1214" stroke="#F87171" stroke-width="2.5"/>
+        <text x="0" y="-8" text-anchor="middle" fill="#F87171" font-size="18" font-weight="800" font-family="ui-monospace,Menlo,monospace">ISP</text>
+        <text x="0" y="18" text-anchor="middle" fill="#FCA5A5" font-size="14" font-family="Inter,system-ui,sans-serif">ve destino</text>
+        <text x="0" y="75" text-anchor="middle" fill="#8B98A5" font-size="14" font-family="Inter,system-ui,sans-serif">antes</text>
+        <!-- eyes -->
+        <circle cx="-25" cy="-28" r="4" fill="#F87171"/><circle cx="25" cy="-28" r="4" fill="#F87171"/>
+      </g>
+      <!-- VPN server -->
+      <g transform="translate(620,280)">
+        <rect x="-85" y="-60" width="170" height="120" rx="16" fill="#141C14" stroke="#F5A623" stroke-width="3"/>
+        <text x="0" y="-18" text-anchor="middle" fill="#F5A623" font-size="20" font-weight="800" font-family="ui-monospace,Menlo,monospace">VPN SERVER</text>
+        <text x="0" y="10" text-anchor="middle" fill="#FCD68A" font-size="14" font-family="Inter,system-ui,sans-serif">ve tu destino ahora</text>
+        <text x="0" y="36" text-anchor="middle" fill="#8B98A5" font-size="13" font-family="Inter,system-ui,sans-serif">(nuevo dueño)</text>
+        <text x="0" y="95" text-anchor="middle" fill="#8B98A5" font-size="14" font-family="Inter,system-ui,sans-serif">después</text>
+      </g>
+      <!-- Internet cloud -->
+      <g transform="translate(620,470)">
+        <ellipse rx="90" ry="45" fill="#121A20" stroke="#5A6A7A" stroke-width="2"/>
+        <text x="0" y="6" text-anchor="middle" fill="#8B98A5" font-size="18" font-weight="700" font-family="Inter,system-ui,sans-serif">INTERNET</text>
+      </g>
+
+      <!-- Old path (ISP sees) -->
+      <path id="oldPath" d="M122 230 C200 170 260 150 290 130" fill="none" stroke="#F87171" stroke-width="2.5" stroke-dasharray="8 8" opacity="0.5"/>
+      <text x="210" y="150" fill="#F87171" font-size="13" font-family="ui-monospace,Menlo,monospace" opacity="0.8">tráfico visible</text>
+
+      <!-- New path (tunnel to VPN) -->
+      <path id="newPath" d="M122 270 C260 320 420 320 535 290" fill="none" stroke="#F5A623" stroke-width="4" opacity="0.25"/>
+      <path id="newPathGlow" d="M122 270 C260 320 420 320 535 290" fill="none" stroke="#F5A623" stroke-width="10" opacity="0.08" filter="url(#glowAmber)"/>
+      <!-- tunnel label -->
+      <rect x="260" y="300" width="150" height="34" rx="17" fill="#1A160E" stroke="#F5A623" stroke-width="1.5"/>
+      <text x="335" y="322" text-anchor="middle" fill="#F5A623" font-size="13" font-weight="700" font-family="ui-monospace,Menlo,monospace">TÚNEL CIFRADO</text>
+
+      <!-- VPN to Internet -->
+      <path d="M620 340 L620 420" fill="none" stroke="#5A6A7A" stroke-width="2.5" stroke-dasharray="6 6" marker-end="url(#ah2)"/>
+
+      <!-- Animated packet -->
+      <g id="packet">
+        <rect x="-26" y="-16" width="52" height="32" rx="6" fill="#F5A623" stroke="#FFD38A" stroke-width="2"/>
+        <text x="0" y="5" text-anchor="middle" fill="#1A1200" font-size="11" font-weight="800" font-family="ui-monospace,Menlo,monospace">PKT</text>
+      </g>
+      <!-- owner label that moves -->
+      <g id="ownerTag" opacity="0">
+        <rect x="-58" y="-44" width="116" height="26" rx="13" fill="#1A160E" stroke="#F5A623" stroke-width="1.5"/>
+        <text id="ownerText" x="0" y="-27" text-anchor="middle" fill="#F5A623" font-size="11" font-weight="700" font-family="ui-monospace,Menlo,monospace">DUEÑO: VPN</text>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Bottom takeaway -->
+  <div id="takeaway" style="position:absolute;left:90px;bottom:70px;right:90px;display:flex;align-items:center;gap:24px;opacity:0;">
+    <div style="width:10px;height:64px;background:var(--warn);border-radius:5px;"></div>
+    <div style="font:700 34px/1.2 Inter,system-ui,sans-serif;color:#F4F6F8;">Una VPN no te hace invisible. <span style="color:var(--warn)">Cambia quién te observa.</span></div>
+  </div>
+</div>
+<script>
+const DURATION = 8;
+window.__SCENE_DURATION__ = DURATION;
+let t=0;
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function lerp(a,b,p){return a+(b-a)*p;}
+function easeOut(x){return 1-Math.pow(1-x,3);}
+function easeInOut(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;}
+function inv(a,b,v){return clamp((v-a)/(b-a||1),0,1);}
+
+function pointOnQuad(p0,p1,p2,tt){
+  const x=(1-tt)*(1-tt)*p0.x + 2*(1-tt)*tt*p1.x + tt*tt*p2.x;
+  const y=(1-tt)*(1-tt)*p0.y + 2*(1-tt)*tt*p1.y + tt*tt*p2.y;
+  return {x,y};
+}
+// Approximate the newPath cubic as segments for packet
+function pointOnCubic(p0,p1,p2,p3,tt){
+  const u=1-tt;
+  return {x:u*u*u*p0.x+3*u*u*tt*p1.x+3*u*tt*tt*p2.x+tt*tt*tt*p3.x,
+          y:u*u*u*p0.y+3*u*u*tt*p1.y+3*u*tt*tt*p2.y+tt*tt*tt*p3.y};
+}
+// path: M122 270 C260 320 420 320 535 290
+const P0={x:122,y:270}, P1={x:260,y:320}, P2={x:420,y:320}, P3={x:535,y:290};
+
+function render(time){
+  t = clamp(time,0,DURATION);
+  // Strike appears 0.3 -> 1.2
+  const sP = easeOut(inv(0.3,1.1,t));
+  const strikeLine=document.getElementById('strikeLine');
+  const strikeLine2=document.getElementById('strikeLine2');
+  const len = 560;
+  strikeLine.style.opacity = sP>0?1:0;
+  strikeLine2.style.opacity = sP>0?0.6:0;
+  strikeLine.setAttribute('stroke-dasharray', `${len}`);
+  strikeLine.setAttribute('stroke-dashoffset', `${len*(1-sP)}`);
+  strikeLine2.setAttribute('stroke-dasharray', `${len}`);
+  strikeLine2.setAttribute('stroke-dashoffset', `${len*(1-clamp(sP*1.1,0,1))}`);
+
+  // Stamp 1.0 -> 1.8
+  const stP = easeOut(inv(1.0,1.8,t));
+  const stamp = document.getElementById('stamp');
+  stamp.style.opacity = stP;
+  const sc = lerp(1.6,1.0,easeOut(inv(1.0,1.5,t)));
+  stamp.style.transform = `rotate(-12deg) scale(${sc})`;
+
+  // Arrow 2.0->2.6
+  const aP = easeOut(inv(2.0,2.6,t));
+  const arrow = document.getElementById('arrowMid');
+  arrow.style.opacity = aP;
+  arrow.style.transform = `translateX(${lerp(-30,0,aP)}px)`;
+
+  // Reality panel 2.2->3.0
+  const rP = easeOut(inv(2.2,3.0,t));
+  const reality = document.getElementById('reality');
+  reality.style.opacity = rP;
+  reality.style.transform = `translateY(${lerp(30,0,rP)}px)`;
+
+  // Packet moves along path 3.2->6.5 and loops gently
+  const travel = inv(3.2,6.5,t);
+  const tt = easeInOut(travel);
+  const pos = pointOnCubic(P0,P1,P2,P3,tt);
+  const pkt = document.getElementById('packet');
+  pkt.setAttribute('transform', `translate(${pos.x},${pos.y})`);
+  pkt.style.opacity = t>3.0 ? 1 : 0;
+
+  // owner tag follows packet
+  const owner = document.getElementById('ownerTag');
+  owner.setAttribute('transform', `translate(${pos.x},${pos.y})`);
+  owner.style.opacity = (t>3.4 && t<7.8) ? inv(3.4,3.8,t) : 0;
+  const ownerText = document.getElementById('ownerText');
+  if(tt < 0.45){ ownerText.textContent = 'DUEÑO: ISP'; ownerText.setAttribute('fill','#F87171'); owner.firstElementChild.setAttribute('stroke','#F87171'); }
+  else { ownerText.textContent = 'DUEÑO: VPN'; ownerText.setAttribute('fill','#F5A623'); owner.firstElementChild.setAttribute('stroke','#F5A623'); }
+
+  // glow on new path
+  document.getElementById('newPath').style.opacity = 0.25 + 0.55*inv(2.8,4.0,t);
+  document.getElementById('newPathGlow').style.opacity = 0.05 + 0.18*inv(2.8,4.0,t);
+
+  // takeaway 6.2->7.0
+  const tk = easeOut(inv(6.2,7.0,t));
+  const takeaway=document.getElementById('takeaway');
+  takeaway.style.opacity=tk;
+  takeaway.style.transform=`translateY(${lerp(20,0,tk)}px)`;
+}
+window.__hfSetTime = function(nt){ render(nt); };
+window.addEventListener('message',(e)=>{ if(e.data&&(e.data.type==='hf-seek'||e.data.type==='setTime')) window.__hfSetTime(e.data.t); });
+function getTFromUrl(){ try{const u=new URL(location.href); const v=parseFloat(u.searchParams.get('t')); if(!isNaN(v)) return v;}catch(e){} return 0; }
+window.__hfSetTime(getTFromUrl());
+</script>
+</body>
+</html>

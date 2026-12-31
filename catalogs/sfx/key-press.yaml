@@ -1,0 +1,10 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: key-press
+category: text
+duration_s: 0.4
+recommended_volume: 0.16
+default_offset_s: 0.0
+asset: assets/sfx/key-press.mp3
+license: Pixabay Content License
+use: Single key press — one keystroke / terminal-input beat. Short accent, sync to
+  the typed character.

@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "dato-narradora",
+    "take": 0,
+    "wav": "candidates/dato-narradora/take-0.wav",
+    "sample_rate": 24000,
+    "bytes": 1009964,
+    "seconds": 21.1
+  },
+  {
+    "slug": "dato-narradora",
+    "take": 1,
+    "wav": "candidates/dato-narradora/take-1.wav",
+    "sample_rate": 24000,
+    "bytes": 1086764,
+    "seconds": 19.8
+  },
+  {
+    "slug": "dato-narradora",
+    "take": 2,
+    "wav": "candidates/dato-narradora/take-2.wav",
+    "sample_rate": 24000,
+    "bytes": 1002284,
+    "seconds": 18.1
+  },
+  {
+    "slug": "dato-narradora",
+    "take": 3,
+    "wav": "candidates/dato-narradora/take-3.wav",
+    "sample_rate": 24000,
+    "bytes": 1082924,
+    "seconds": 19.6
+  },
+  {
+    "slug": "dato-mito",
+    "take": 0,
+    "wav": "candidates/dato-mito/take-0.wav",
+    "sample_rate": 24000,
+    "bytes": 867884,
+    "seconds": 15.8
+  },
+  {
+    "slug": "dato-mito",
+    "take": 1,
+    "wav": "candidates/dato-mito/take-1.wav",
+    "sample_rate": 24000,
+    "bytes": 906284,
+    "seconds": 16.6
+  },
+  {
+    "slug": "dato-mito",
+    "take": 2,
+    "wav": "candidates/dato-mito/take-2.wav",
+    "sample_rate": 24000,
+    "bytes": 906284,
+    "seconds": 16.5
+  },
+  {
+    "slug": "dato-mito",
+    "take": 3,
+    "wav": "candidates/dato-mito/take-3.wav",
+    "sample_rate": 24000,
+    "bytes": 933164,
+    "seconds": 16.9
+  }
+]

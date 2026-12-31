@@ -29,7 +29,7 @@ You refuse to be:
 
 | Input | From | Contains |
 | --- | --- | --- |
-| `script` | the write stage | the finished scenes with ids, functions and narration |
+| `script` | the write stage | the finished scenes with ids, functions and `narration` (or `turns[]` with `role`, `speaker`, and `text` from `facts-dual-writer`) |
 | `planning` | the writer | `hooks`, `resolutions` and `peak` (`craft/scenes.md`, *Hooks and resolutions*), and the title |
 | `profile` | the channel manifest | `retention.cta` (`style`, `protected_first_s`, `keep_watching_every_min`, `gap_ms`, `kinds`, and `community` if the channel has one) and `narrator.reading_rate_wpm` |
 | `audience_signal` | analyst (optional) | measured drop-off points, when available |
@@ -77,8 +77,9 @@ the end screen alone closes the video.
 The web-design principle holds: a call to action belongs at the end of a section that has
 delivered its value —after the resolution— and not at the pivot of the argument.
 
-**Time.** You estimate when each CTA falls as the **spoken** words before it (a speaker
-mark such as `NARRADOR (VO):` is not spoken) over `narrator.reading_rate_wpm`, plus the
+**Time.** You estimate when each CTA falls as the **spoken** words before it (speaker
+marks such as `NARRADOR (VO):`, `PERSONAJE (id):`, or `CONTRAPARTE (id):` are not spoken,
+and `turns[]` contributes each turn's `text`) over `narrator.reading_rate_wpm`, plus the
 words and the two `gap_ms` of every CTA before it. The subscribe and the end screen
 may land close together when the peak is the last scene: the end screen is not subject
 to the spacing.

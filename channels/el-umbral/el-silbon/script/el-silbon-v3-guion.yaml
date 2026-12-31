@@ -1,0 +1,2270 @@
+title: el-silbon-v3
+lines:
+- voice: guardian-del-umbral-v2
+  text: El llano no se defiende con cercas de hierro ni
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: con cerraduras caras.
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: En esa tierra plana, donde la noche cae de golpe y un grito no llega a la finca vecina,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: la gente obedece reglas más viejas que los pueblos.
+  pause_after_ms: 750
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: No las explican a los de afuera.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: No las escriben en ningún papel.
+  pause_after_ms: 650
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: Solo las cumplen en silencio, porque todos saben que hay algo caminando por los potreros cuando se apaga el último fogón.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Un mal con sombrero de paja y un saco pesado sobre el hombro,
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: que no pide permiso, no golpea la puerta y no busca a cualquiera.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Le dicen El Silbón.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: La gente de la sabana lleva casi dos siglos manteniendo ciertas costumbres
+  pause_after_ms: 500
+  emotion:
+    melancholic: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: para dejarlo pasar de largo.
+  pause_after_ms: 750
+  emotion:
+    melancholic: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: Hasta que llega alguien de la ciudad, con dinero en la cartera y prisa por vender,
+  pause_after_ms: 500
+  emotion:
+    melancholic: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: y decide que las costumbres de su padre no sirven para nada.
+  pause_after_ms: 850
+  emotion:
+    melancholic: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Esa noche de octubre, cuando Darío Salcedo cruzó el portón de la finca, no rompió una superstición.
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Rompió el trato.
+  pause_after_ms: 1200
+  emotion:
+    afraid: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Apaga lo que te distrae. Deja la puerta entreabierta. Hay historias que no vienen a asustarte… vienen a recordarte qué dejaste afuera.
+  pause_after_ms: 1000
+  emotion:
+    calm: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Estás cruzando… El Umbral.
+  pause_after_ms: 1200
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: La carretera de Guanarito a la finca era tierra roja, pozo tras pozo, sin una sola lámpara en doce kilómetros.
+  pause_after_ms: 650
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Darío manejaba con una mano en el volante y la otra buscando señal en el teléfono,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: porque quería confirmar la cita del comprador.
+  pause_after_ms: 650
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: El comprador le había ofrecido veintiocho mil dólares en efectivo, sin preguntas, siempre que la escritura estuviera limpia antes del lunes.
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Su padre, don Anselmo, había muerto un martes de septiembre, y Darío no había alcanzado a llegar al entierro.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Tampoco había ido al séptimo día.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: En el asiento del copiloto llevaba una carpeta plástica con los planos,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: una botella de ron añejo y el recibo del taxi que
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: perdió en Valencia.
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: Cuando la camioneta dobló por el portón de madera, las luces altas iluminaron el porche de barro y techo de palma.
+  pause_after_ms: 650
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Allí estaba Efraín, sentado en una banca baja,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: con un sombrero viejo en las rodillas y un perro negro echado
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: junto a sus alpargatas.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: El perro no ladró cuando se acercó el motor. Levantó la cabeza, miró los faros, y volvió a pegarla al piso de tierra.
+  pause_after_ms: 850
+  emotion:
+    melancholic: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: —Llegó tarde, ingeniero —dijo Efraín, sin levantarse.
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: —Había tráfico saliendo de Acarigua —contestó Darío, apagando el motor—. ¿El agua ya tiene luz?
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: —La planta prende a las siete. Pero el bombillo del porche déjelo así, directo de la batería.
+  pause_after_ms: 800
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: Darío bajó la maleta, miró la cerca de alambre que se perdía en la sabana plana,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: y soltó una bocanada de aire caliente.
+  pause_after_ms: 650
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: —¿No tienes ni un abanico en ese cuarto?
+  pause_after_ms: 850
+  emotion:
+    disgusted: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: —El cuarto de su papá tiene ventana al norte.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Entra fresco después de las nueve.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Entraron por el corredor angosto. Olor a madera vieja, a café frío en una olla de peltre, y a tabaco guardado en un cajón.
+  pause_after_ms: 750
+  emotion:
+    melancholic: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: Sobre la mesa larga de madera, alguien había dejado el plato de su padre,
+  pause_after_ms: 500
+  emotion:
+    sad: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: un vaso boca abajo y dos sobres sin abrir.
+  pause_after_ms: 850
+  emotion:
+    sad: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Darío dejó la carpeta plástica justo encima de los sobres, sin mirarlos.
+  pause_after_ms: 800
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: —Mañana a las ocho viene el topógrafo —dijo—. Recoges tus herramientas, me dejas la llave del galpón y te liquido la quincena.
+  pause_after_ms: 750
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: Efraín lo miró un segundo, con las manos cruzadas sobre el palo del machete.
+  pause_after_ms: 650
+  emotion:
+    sad: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: —Yo llevo diecinueve años aquí, Darío.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: —Y te agradezco, viejo, de verdad. Pero esto se vende. Yo no vivo en un potrero.
+  pause_after_ms: 750
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: Darío sacó una llave del bolsillo,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: fue hasta la cocina y se detuvo frente a la puerta que
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: daba al patio de atrás.
+  pause_after_ms: 650
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: Había una ristra de ocho ajíes rojos secos colgada del clavo superior, amarrada con un pedazo de cabuya deshilachada.
+  pause_after_ms: 750
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: —¿Esto qué es? —preguntó, jalándola con dos dedos.
+  pause_after_ms: 450
+  emotion:
+    surprised: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: —Ají chirel —dijo Efraín, desde la entrada—. No lo quite.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Darío soltó una risa corta, y con el filo de la llave cortó la cabuya. La ristra cayó en el suelo de ladrillo.
+  pause_after_ms: 900
+  emotion:
+    disgusted: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: —¿Por los murciélagos?
+  pause_after_ms: 450
+  emotion:
+    surprised: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: —No es por los murciélagos.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Darío abrió la botella de ron, sirvió dos dedos en el vaso de la mesa, y no le ofreció a Efraín.
+  pause_after_ms: 850
+  emotion:
+    disgusted: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: —Dime entonces por qué me dejas el bombillo prendido toda la noche, si la batería apenas aguanta.
+  pause_after_ms: 850
+  emotion:
+    angry: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Efraín se quedó en silencio un momento. Afuera, por la ventana, el cielo empezaba a perder el último borde naranja.
+  pause_after_ms: 900
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: Se quitó el sombrero despacio, como cuando iba a hablar con don Anselmo de un asunto serio.
+  pause_after_ms: 800
+  emotion:
+    sad: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: —Aquí en esta sabana, ingeniero, antes de que usted naciera, la gente no cerraba la puerta por miedo a los bandidos.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: —Ajá —dijo Darío, sacando un cigarrillo.
+  pause_after_ms: 850
+  emotion:
+    disgusted: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: —Había un muchacho en un hato de este lado —siguió Efraín, en voz baja, sin mover las manos—. Era hijo único. Su papá le dio todo, y el muchacho nunca tuvo freno.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: —Un malcriado —cortó Darío, encendiendo el cigarrillo.
+  pause_after_ms: 850
+  emotion:
+    disgusted: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: —Una tarde de octubre le pidió carne de venado. El viejo salió sin luz, volvió sin nada, y el hijo lo mató en el monte.
+  pause_after_ms: 1100
+  emotion:
+    sad: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: Darío dejó el humo quieto en el aire, un segundo nada más, y volvió a sonreír de lado.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: —¿Me vas a contar el cuento del saco?
+  pause_after_ms: 850
+  emotion:
+    disgusted: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: —No es cuento —dijo Efraín—.
+  pause_after_ms: 500
+  emotion:
+    angry: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: El abuelo le echó agua con ají en la espalda y le
+  pause_after_ms: 500
+  emotion:
+    angry: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: soltó un perro tureco detrás.
+  pause_after_ms: 850
+  emotion:
+    angry: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Desde entonces camina con los huesos del padre en un saco, por toda la llanura.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: —Y silba —remató Darío, burlón, alzando el vaso—. Sí, me lo sé. Si suena cerca está lejos, si suena lejos está detrás de ti.
+  pause_after_ms: 800
+  emotion:
+    disgusted: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Todo el país se lo sabe, Efraín.
+  pause_after_ms: 850
+  emotion:
+    disgusted: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: —No todo —dijo el viejo, mirándolo fijo a los ojos.
+  pause_after_ms: 900
+  emotion:
+    calm: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: —¿Qué parte me falta?
+  pause_after_ms: 450
+  emotion:
+    surprised: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: —A quiénes busca.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Darío se apoyó en la mesa, con una sonrisa ancha.
+  pause_after_ms: 850
+  emotion:
+    disgusted: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: —A los niños que no comen la sopa.
+  pause_after_ms: 850
+  emotion:
+    happy: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: —No —respondió Efraín—.
+  pause_after_ms: 500
+  emotion:
+    angry: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Al borracho que pega en su casa.
+  pause_after_ms: 500
+  emotion:
+    angry: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Al hombre que traiciona.
+  pause_after_ms: 900
+  emotion:
+    angry: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Y al hijo que le da la espalda a su padre.
+  pause_after_ms: 1200
+  emotion:
+    sad: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: La cocina se quedó quieta un segundo.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: Se escuchó el goteo lento de la llave del lavaplatos
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: sobre el latón.
+  pause_after_ms: 1000
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: Darío se bebió el trago entero de un golpe, dejó el vaso sobre la carpeta plástica, y soltó una carcajada seca.
+  pause_after_ms: 800
+  emotion:
+    angry: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: —Ah, ya entendí —dijo—. Me estás tirando una pedrada porque no vine al entierro.
+  pause_after_ms: 850
+  emotion:
+    angry: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: —Yo no le tiro nada, Darío.
+  pause_after_ms: 850
+  emotion:
+    sad: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: —Mira, Efraín —dijo, sacando un billete de veinte dólares de la cartera y dejándolo junto a los sobres—.
+  pause_after_ms: 850
+  emotion:
+    disgusted: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Si no te quieres ir el lunes, dímelo de frente. No me vengas con cuentos de espantos para asustarme la finca.
+  pause_after_ms: 900
+  emotion:
+    angry: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Efraín miró el billete, pero no lo tocó.
+  pause_after_ms: 800
+  emotion:
+    sad: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: —Esa casa la cuidaba su papá dejando esa luz puesta —dijo—.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Y ese ají no se corta antes de medianoche.
+  pause_after_ms: 900
+  emotion:
+    calm: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Si oye al perro callarse, métase adentro y no salga.
+  pause_after_ms: 1100
+  emotion:
+    afraid: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: —Mañana a las ocho —dijo Darío, caminando hacia el cuarto—. Deja la puerta de atrás tranquila.
+  pause_after_ms: 850
+  emotion:
+    disgusted: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: Efraín se puso el sombrero, llamó al perro negro con un chasquido corto de la lengua,
+  pause_after_ms: 500
+  emotion:
+    sad: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: y salió por el corredor hacia el rancho de los peones.
+  pause_after_ms: 850
+  emotion:
+    sad: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Antes de perderse en el pasto, se detuvo junto al horcón y miró una sola vez el bombillo amarillo del porche.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Darío lo vio desde la ventana, soltó otra risa por la nariz, salió al corredor y bajó la cuchilla de la luz.
+  pause_after_ms: 900
+  emotion:
+    disgusted: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: El patio quedó negro de golpe.
+  pause_after_ms: 1100
+  emotion:
+    afraid: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Solo quedaba un pedazo de luna pálida detrás de los moriches,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: y el sonido parejo de los grillos alrededor del tanque de agua.
+  pause_after_ms: 900
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Darío volvió a la mesa, recogió el billete de veinte dólares que el viejo había dejado,
+  pause_after_ms: 500
+  emotion:
+    disgusted: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: y se lo metió otra vez en la cartera.
+  pause_after_ms: 1000
+  emotion:
+    disgusted: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: A las nueve y cuarenta, el motor de la planta eléctrica del galpón tosió dos veces y se apagó.
+  pause_after_ms: 800
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Era el horario normal.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: Efraín la dejaba correr dos horas y media para llenar el tanque
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: y enfriar la nevera vieja.
+  pause_after_ms: 650
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: En la casa quedó solo la linterna recargable de Darío,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: apoyada boca arriba en la esquina de la mesa, pintando un círculo blanco en el techo de palma.
+  pause_after_ms: 800
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: Darío se sentó en la silla de su padre,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: abrió la botella de ron otra vez, y sacó los papeles de la carpeta.
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: La escritura estaba doblada por la mitad, manchada de café en la esquina inferior derecha.
+  pause_after_ms: 650
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Para revisar los linderos tenía que apartar los dos sobres que
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: estaban al lado.
+  pause_after_ms: 650
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Los tomó con dos dedos, pensando que eran recibos de la luz o cartas del banco,
+  pause_after_ms: 500
+  emotion:
+    sad: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: y vio su propio nombre escrito con la letra torcida
+  pause_after_ms: 500
+  emotion:
+    sad: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: de don Anselmo.
+  pause_after_ms: 850
+  emotion:
+    sad: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: La fecha del primer sello era de marzo, seis meses atrás.
+  pause_after_ms: 800
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Darío lo abrió con la llave de la camioneta.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Adentro no había ningún reclamo. Había un recibo viejo de una farmacia de Barinas y una hoja de cuaderno rayada, doblada en tres.
+  pause_after_ms: 850
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Darío, hijo. Si ves que no contesto es porque el médico me quitó el teléfono de la sala por la presión.
+  pause_after_ms: 800
+  emotion:
+    sad: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: Ven cuando puedas, aunque sea un domingo. Guardé el chinchorro tuyo en el cuarto del norte. —Papá.
+  pause_after_ms: 1100
+  emotion:
+    sad: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Darío dobló la hoja despacio, la volvió a meter en el sobre,
+  pause_after_ms: 500
+  emotion:
+    melancholic: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: y lo corrió hacia el borde de la mesa como si le
+  pause_after_ms: 500
+  emotion:
+    melancholic: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: estorbara para leer el plano.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Abrió el segundo sobre. Fecha de agosto.
+  pause_after_ms: 700
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Adentro había un boleto de autobús de Guanarito a Valencia, sin usar,
+  pause_after_ms: 500
+  emotion:
+    sad: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: con el nombre de Darío en la esquina, y un billete pequeño para el taxi.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: No había carta.
+  pause_after_ms: 1000
+  emotion:
+    sad: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Darío se sirvió otro trago de ron, más largo que el anterior, y miró su reloj de pulsera.
+  pause_after_ms: 850
+  emotion:
+    melancholic: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Diez y veinticinco.
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Le entró un calor incómodo en el cuello.
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: Se levantó, abrió el vidrio de la ventana de madera,
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: y miró hacia el rancho de los peones buscando la
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: luz de Efraín.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: Estaba apagada.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: —Viejo testarudo —murmuró Darío, hablando solo—. Ni siquiera prende una vela.
+  pause_after_ms: 850
+  emotion:
+    angry: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: A las diez y cuarenta, mientras trazaba una raya con bolígrafo sobre el plano del potrero sur,
+  pause_after_ms: 500
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: escuchó el clic de la cuchilla afuera en el porche.
+  pause_after_ms: 1000
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Levantó la vista.
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Por debajo de la rendija inferior de la puerta principal entró una
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: línea fina de luz amarilla.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Darío dejó el bolígrafo sobre el mapa, resopló, y salió al corredor con la linterna apagada en la mano.
+  pause_after_ms: 850
+  emotion:
+    angry: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: El bombillo del porche estaba encendido.
+  pause_after_ms: 900
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: —¿Qué haces despierto, Efraín? —gritó hacia el potrero oscuro.
+  pause_after_ms: 850
+  emotion:
+    angry: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Nadie contestó.
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Solo el viento moviendo una hoja suelta en el techo de
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: zinc del galpón.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Darío bajó la cuchilla de la luz otra vez. El mecanismo estaba duro, de plástico viejo, y tuvo que empujarlo hacia abajo hasta oír el golpe seco.
+  pause_after_ms: 850
+  emotion:
+    angry: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: No se cayó solo. Era imposible que hubiera subido solo.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Volvió a entrar, pasó el seguro de hierro de la puerta principal,
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: y comprobó que la ventana de la cocina tuviera su tranca puesta.
+  pause_after_ms: 700
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Se dijo que había sido un animal, o Efraín jugando a los fantasmas para cobrar una indemnización.
+  pause_after_ms: 750
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: A las once y diez,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: sacó una caja de madera de debajo del escritorio de su padre
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: para buscar el título original de las hectáreas.
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: El candado de la caja estaba abierto.
+  pause_after_ms: 850
+  emotion:
+    surprised: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Adentro había tres carpetas amarradas con pabilo, un rosario de semillas secas,
+  pause_after_ms: 500
+  emotion:
+    melancholic: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: un par de espejuelos sin patilla, y una foto pequeña en blanco y negro.
+  pause_after_ms: 800
+  emotion:
+    melancholic: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: En la foto, un muchacho flaco de unos doce años estaba sentado sobre el lomo de una mula,
+  pause_after_ms: 500
+  emotion:
+    sad: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: agarrado del sombrero de un hombre que le sostenía el estribo.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Darío dejó la foto boca abajo sobre la madera, sacó el título original,
+  pause_after_ms: 500
+  emotion:
+    melancholic: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: y se sirvió el último dedo de ron que quedaba
+  pause_after_ms: 500
+  emotion:
+    melancholic: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: en la botella.
+  pause_after_ms: 850
+  emotion:
+    melancholic: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Tenía la cabeza pesada. No de sueño, sino de una rabia sorda que no sabía contra quién apuntar.
+  pause_after_ms: 850
+  emotion:
+    angry: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Fue entonces, a las once y cuarenta y cinco, cuando notó que faltaba algo en el cuarto.
+  pause_after_ms: 900
+  emotion:
+    surprised: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Tardó unos segundos en darse cuenta de qué era.
+  pause_after_ms: 650
+  emotion:
+    afraid: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Los grillos.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: No había un solo grillo en la pared de atrás.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: Dejó de escribir. Pegó el oído al lado de la ventana de madera, hacia donde estaba el tanque de agua.
+  pause_after_ms: 700
+  emotion:
+    afraid: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Las ranas tampoco sonaban.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: En el llano, a esa hora, el silencio total no existe. Hasta en las noches frías se oye algún sapo en el caño o un zancudo contra la malla.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: El patio estaba mudo.
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: Como si alguien hubiera echado una manta gruesa encima de
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: la finca entera.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: Darío se levantó, agarró la linterna y caminó hasta la cocina para ver el patio por la rendija.
+  pause_after_ms: 700
+  emotion:
+    afraid: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: Cuando pasó frente a la puerta de atrás, sintió el olor.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: No era olor a ron ni a tabaco.
+  pause_after_ms: 500
+  emotion:
+    disgusted: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Era olor a barro podrido de estero y a trapo húmedo
+  pause_after_ms: 500
+  emotion:
+    disgusted: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: dejado al sol.
+  pause_after_ms: 900
+  emotion:
+    disgusted: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Miró hacia el suelo de ladrillo.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: La ristra de ajíes rojos que él había cortado horas antes seguía ahí, tirada junto al rodapié,
+  pause_after_ms: 850
+  emotion:
+    surprised: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: pero la cabuya estaba deshecha y los ajíes aplastados contra el piso.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Darío no recordó haberlos pisado.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: Justo entonces, detrás de la casa, del lado de la cerca del potrero, el perro negro soltó un solo gemido corto
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: —ni ladrido ni gruñido— y después se oyó el ruido de sus
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: uñas raspando la tierra al meterse debajo de la tabla del piso.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Y entonces llegó.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Un silbido.
+  pause_after_ms: 1100
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Alto. Claro. Largo.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Tan fuerte que parecía sonar justo al lado del tanque de agua, a diez metros del patio.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Do… re… mi… fa… sol…
+  pause_after_ms: 1400
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Darío soltó la respiración de golpe y hasta sintió una molestia ridícula
+  pause_after_ms: 500
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: por haberse asustado.
+  pause_after_ms: 850
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: —¡Efraín! —gritó, pegando la cara a la malla metálica de la ventana—. ¡Déjate de pendejadas, viejo!
+  pause_after_ms: 800
+  emotion:
+    angry: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: ¡Mañana no te pago ni un bolívar si sigues con ese juego!
+  pause_after_ms: 900
+  emotion:
+    angry: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: El silbido se cortó en seco.
+  pause_after_ms: 1000
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: No siguió. No bajó de tono. Simplemente dejó de estar.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: Darío apretó los dientes, agarró una llave inglesa pesada de la repisa,
+  pause_after_ms: 500
+  emotion:
+    angry: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: quitó la tranca de la puerta de atrás y salió al patio.
+  pause_after_ms: 850
+  emotion:
+    angry: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: La linterna abrió un cono blanco sobre la tierra húmeda, los bidones de plástico,
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: la soga de colgar ropa, y la cerca de alambre que daba al potrero abierto.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: No había nadie.
+  pause_after_ms: 900
+  emotion:
+    surprised: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Caminó hasta el tanque de agua.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Alumbró detrás.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Solo un sapo quieto en el borde del desagüe y
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: dos tablas caídas.
+  pause_after_ms: 800
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: —¡Efraín! —volvió a llamar, más bajo esta vez, caminando cinco pasos hacia la oscuridad del camino de tierra.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: El camino se abría recto entre dos filas de postes torcidos, vacío, hasta perderse en la niebla baja de la sabana.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: El rancho de los peones quedaba a la izquierda.
+  pause_after_ms: 500
+  emotion:
+    surprised: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Darío alumbró la puerta.
+  pause_after_ms: 500
+  emotion:
+    surprised: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Estaba cerrada con cadena por fuera.
+  pause_after_ms: 750
+  emotion:
+    surprised: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: No. No estaba cerrada. El candado colgaba abierto de la argolla, pero la tabla estaba emparejada.
+  pause_after_ms: 900
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Darío se dio media vuelta, regresó a paso rápido a la casa,
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: cerró la puerta de atrás, echó la tranca de hierro, y volvió a la sala.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Se sentó en la mesa respirando rápido.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: —Es un viejo loco —se dijo en voz alta—.
+  pause_after_ms: 500
+  emotion:
+    angry: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Me está haciendo perder el sueño.
+  pause_after_ms: 850
+  emotion:
+    angry: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Se pasó una mano por la frente, revisó que la escopeta vieja de don Anselmo siguiera en el rincón de la esquina,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: y se sirvió agua del filtro de barro porque el ron ya
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: se había acabado.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Miró su reloj.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: Doce y veinte.
+  pause_after_ms: 800
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Todo seguía en silencio afuera.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Entre las doce y veinte y la una menos cuarto
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: no pasó nada.
+  pause_after_ms: 900
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Esa parte fue peor.
+  pause_after_ms: 1100
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Darío guardó los papeles de venta dentro de la carpeta plástica. Recogió el boleto de autobús de agosto y lo dejó en un rincón de la mesa, separado de la basura.
+  pause_after_ms: 800
+  emotion:
+    melancholic: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Se puso a calcular en voz baja cuánto le quedaba libre después
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: de pagarle la quincena a Efraín y el flete de las vacas.
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: Estaba sumando el último número cuando volvió a sonar.
+  pause_after_ms: 900
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: El silbido.
+  pause_after_ms: 1100
+  emotion:
+    afraid: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: Pero esta vez no sonó junto al tanque.
+  pause_after_ms: 800
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Llegó muy bajito. Apagado. Como si alguien estuviera parado al final de la cerca, del otro lado del estero, a casi un kilómetro de la casa.
+  pause_after_ms: 1000
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Do… re… mi… fa…
+  pause_after_ms: 1300
+  emotion:
+    afraid: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: Darío dejó el bolígrafo sobre el papel, se recostó en la silla de madera, y soltó una risa floja de alivio.
+  pause_after_ms: 800
+  emotion:
+    happy: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: —Bueno —dijo—. Ya se aburrió y se fue por el caño.
+  pause_after_ms: 800
+  emotion:
+    happy: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: Cerró la carpeta, la metió en su maleta de lona junto a la puerta del cuarto,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: y se quitó la camisa para lavarse la cara.
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: guardian-del-umbral-v2
+  text: Nosotros escuchamos desde aquí cómo se confía.
+  pause_after_ms: 1000
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Cómo apaga la rabia y vuelve a hablar de la venta del lunes,
+  pause_after_ms: 500
+  emotion:
+    sad: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: convencido de que el viejo ya se alejó por el potrero.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Darío no recordó lo que Efraín le dijo en la cocina
+  pause_after_ms: 500
+  emotion:
+    melancholic: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: tres horas antes.
+  pause_after_ms: 800
+  emotion:
+    melancholic: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: O sí lo recordó, pero prefirió no creerlo.
+  pause_after_ms: 1000
+  emotion:
+    sad: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: A la una menos cinco, justo cuando iba a cerrar la puerta del cuarto de su padre,
+  pause_after_ms: 500
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: escuchó un ruido debajo de la mesa del comedor.
+  pause_after_ms: 900
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Pensó que era un ratón. Alumbró hacia abajo con la linterna.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Era el perro negro.
+  pause_after_ms: 900
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: No tenía la cadena puesta. Se había arrastrado hasta adentro por el hueco debajo de la puerta del lavadero,
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: y estaba metido contra la pared de barro, con la cola apretada entre las patas y la barriga pegada al piso.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: Darío se agachó un poco.
+  pause_after_ms: 500
+  emotion:
+    surprised: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: —¿Y tú cómo entraste aquí, Negro? —preguntó en voz baja—. Sal, pues. Sal para afuera.
+  pause_after_ms: 850
+  emotion:
+    surprised: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: El perro no se movió. No lo miró ni una sola vez.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: Tenía los ojos fijos en la madera del techo, justo encima de la puerta principal.
+  pause_after_ms: 1100
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: En ese mismo instante, arriba de las vigas del techo, una tabla vieja crujió bajo un peso que no era de gato.
+  pause_after_ms: 1100
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Y después vino el olor.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Fuerte. Espeso. Barro negro de estero, carne vieja y cabuya mojada entrando por la rendija de la ventana cerrada.
+  pause_after_ms: 1000
+  emotion:
+    disgusted: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: Darío se enderezó despacio.
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Apagó la voz.
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Ya no tenía ganas de bromear ni de nombrar a Efraín.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Se quedó parado en mitad de la sala, con la linterna apuntando al suelo,
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: oyendo cómo las tablas de afuera del porche recibían dos pisadas lentas.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: No eran pasos de botas.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Era el sonido blando de pies descalzos pisando el polvo del corredor.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Y pegado a cada paso, otro sonido.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Clac.
+  pause_after_ms: 700
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Un paso.
+  pause_after_ms: 600
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Clac.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Como palos secos chocando dentro de una bolsa gruesa.
+  pause_after_ms: 1100
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Darío retrocedió hasta el rincón, agarró la escopeta vieja de don Anselmo, y la sostuvo contra el pecho con las dos manos.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: —¿Quién anda ahí? —preguntó. Le salió la voz corta, seca.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Nadie respondió.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Los pasos se detuvieron exactamente frente a la puerta principal.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: La perilla de hierro no giró. El pasador no se movió.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Solo volvió a sonar el clic de la cuchilla afuera en la
+  pause_after_ms: 500
+  emotion:
+    surprised: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: pared del porche.
+  pause_after_ms: 1000
+  emotion:
+    surprised: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: Y la línea amarilla de luz volvió a entrar por debajo
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: de la puerta.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: A Darío le tembló un poco la mano derecha.
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Dejó de respirar fuerte para poder oír.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Afuera, a través de la rendija, vio una sombra delgada cortando la luz amarilla.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: No se parecía al ancho del cuerpo de Efraín.
+  pause_after_ms: 850
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Era demasiado angosta. Y el borde de la sombra subía más allá del dintel de la madera, hasta perderse en el alero de palma.
+  pause_after_ms: 1100
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Debajo de la mesa, el perro empezó a temblar tanto que sus uñas sonaban contra el cemento.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Darío caminó en silencio hasta la puerta. No sabía para qué.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: Quizás para convencerse de que era un hombre en zancos, o una rama caída,
+  pause_after_ms: 500
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: o cualquier explicación normal de las que sirven en la ciudad.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Apoyó la culata de la escopeta en la cadera,
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: quitó el seguro de hierro con la mano izquierda, y abrió la hoja de madera apenas un palmo.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: Apuntó la linterna al frente, a la altura de su propio pecho.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: El porche estaba vacío.
+  pause_after_ms: 1000
+  emotion:
+    surprised: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: No había nadie en la banca baja.
+  pause_after_ms: 500
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: No había nadie junto al horcón.
+  pause_after_ms: 500
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: El camino de tierra se perdía en la sabana vacía
+  pause_after_ms: 500
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: bajo la luna.
+  pause_after_ms: 900
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Darío bajó la linterna un segundo hacia el piso.
+  pause_after_ms: 700
+  emotion:
+    afraid: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: En el polvo seco del corredor, justo frente a su zapato, había dos huellas largas y estrechas de pies descalzos.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Y junto a ellas, una marca honda de algo pesado que acababan de arrastrar desde la cerca.
+  pause_after_ms: 1200
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Entonces Darío subió el rayo blanco de la linterna hasta los tirantes
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: del techo de palma.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Allí estaba.
+  pause_after_ms: 1400
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Doblado en dos contra la madera del alero, para poder caber debajo de la teja.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Un sombrero de paja deshilachado, echado sobre la frente. Un poncho oscuro hecho tiras.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Y encima del hombro flaco, hinchado y húmedo, el saco de lona amarrado con cabuya gruesa.
+  pause_after_ms: 900
+  emotion:
+    disgusted: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: De la boca abierta del saco asomaban dos extremos blancos, secos, manchados de tierra roja.
+  pause_after_ms: 1200
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Y la cara debajo del sombrero miraba hacia abajo. Hacia Darío.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Sin apuro. Como quien al fin encuentra la dirección que estaba buscando.
+  pause_after_ms: 1200
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Darío no gritó.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Tiró la puerta de golpe con todo el peso del hombro,
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: echó el pasador de hierro hacia adentro, y corrió hasta la mesa del comedor.
+  pause_after_ms: 700
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Buscó las llaves de la camioneta con las manos abiertas,
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: tirando al piso la carpeta plástica, los planos y el billete de la cartera.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Las llaves no estaban en la mesa.
+  pause_after_ms: 500
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Estaban en el bolsillo de atrás del pantalón.
+  pause_after_ms: 850
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Cuando las sintió con los dedos, el pasador de hierro de la puerta empezó a vibrar.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: No lo golpeaban. No intentaban tumbar las tablas.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Alguien afuera estaba pasando una sola uña larga por la junta de la madera, de arriba abajo, despacio.
+  pause_after_ms: 1100
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Riii… riii…
+  pause_after_ms: 1200
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: El perro salió disparado de debajo de la mesa y se metió dentro del cuarto del norte, arañando la pared del fondo.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Darío levantó la escopeta hacia la puerta. Apretó el gatillo una vez.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: No sonó nada.
+  pause_after_ms: 500
+  emotion:
+    surprised: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: Solo el golpe seco de la aguja contra la recámara vacía.
+  pause_after_ms: 1000
+  emotion:
+    surprised: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: La escopeta llevaba años sin cartuchos.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Darío soltó el arma sobre la mesa, agarró la linterna y retrocedió hacia la cocina,
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: buscando la puerta de atrás para llegar a la camioneta.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Pero cuando alumbró el marco de la puerta de la cocina, se frenó en seco.
+  pause_after_ms: 1000
+  emotion:
+    surprised: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: Del otro lado del vidrio pequeño, pegada al marco donde él había cortado la cabuya, estaba la otra mitad de la sombra.
+  pause_after_ms: 1100
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: El saco se había movido hacia atrás.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Y entonces llegó el silbido.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Ya no sonó en el estero. Ya no sonó junto al tanque.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Sonó tan fino, tan cerca del oído,
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: que el vidrio de la ventana vibró un segundo y dejó un
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: círculo pequeño de vaho en el centro.
+  pause_after_ms: 1200
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Do…
+  pause_after_ms: 1400
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: Darío dio un paso atrás.
+  pause_after_ms: 500
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: El talón le tropezó con el borde de la silla de madera.
+  pause_after_ms: 700
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Cayó sentado contra la pared del cuarto, mirando hacia la puerta de la cocina, con la linterna apuntando al suelo.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: En ese momento recordó el segundo sobre.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: El boleto de autobús de agosto.
+  pause_after_ms: 800
+  emotion:
+    sad: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: El recibo del taxi.
+  pause_after_ms: 700
+  emotion:
+    sad: 1.0
+    intensity: 0.5
+- voice: guardian-del-umbral-v2
+  text: Los seis años sin llamar un domingo.
+  pause_after_ms: 1100
+  emotion:
+    sad: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: —Papá… —alcanzó a murmurar, con la voz rota, sin saber ni a quién le hablaba.
+  pause_after_ms: 1200
+  emotion:
+    sad: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: La hoja de madera del lavadero se abrió un centímetro hacia adentro, con un ruido lento de bisagra seca.
+  pause_after_ms: 1000
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: No entró aire caliente de octubre.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.55
+- voice: guardian-del-umbral-v2
+  text: Entró el sonido de la cabuya aflojándose.
+  pause_after_ms: 1500
+  emotion:
+    afraid: 1.0
+    intensity: 0.6
+- voice: guardian-del-umbral-v2
+  text: A las seis y media de la mañana,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Efraín subió por el camino de tierra cargando un termo de café
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: caliente y el machete en la mano izquierda.
+  pause_after_ms: 800
+  emotion:
+    calm: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: El cielo de Guanarito estaba azul pálido, frío, con la neblina todavía baja encima de los moriches.
+  pause_after_ms: 800
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: Desde el portón de madera vio la camioneta de Darío estacionada frente al corral,
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: con las dos puertas cerradas y los faros apagados.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: El bombillo amarillo del porche seguía encendido.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Efraín se detuvo tres pasos antes del escalón.
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: No llamó a Darío.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Miró la tierra seca del corredor, donde había dos marcas profundas junto a la banca,
+  pause_after_ms: 500
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: y el perro negro salió caminando despacio desde el galpón, sin mover la cola.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: La puerta principal de la casa estaba entreabierta.
+  pause_after_ms: 800
+  emotion:
+    afraid: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Efraín entró sin apuro, dejó el termo sobre el borde de la mesa y miró alrededor.
+  pause_after_ms: 700
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: guardian-del-umbral-v2
+  text: No había sangre.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: No había vidrios rotos.
+  pause_after_ms: 500
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: No había sillas tiradas en la cocina.
+  pause_after_ms: 900
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: La escopeta vacía seguía acostada sobre el mantel plástico,
+  pause_after_ms: 500
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: junto al contrato de venta firmado en la primera página y sin
+  pause_after_ms: 500
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: firma en la segunda.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Los planos estaban regados en el suelo, todos secos menos uno.
+  pause_after_ms: 800
+  emotion:
+    melancholic: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: El boleto de autobús de agosto, con el nombre de Darío en la esquina,
+  pause_after_ms: 500
+  emotion:
+    sad: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: estaba pegado a la tabla húmeda del umbral, cubierto de barro rojo de estero.
+  pause_after_ms: 1100
+  emotion:
+    sad: 1.0
+    intensity: 0.45
+- voice: guardian-del-umbral-v2
+  text: Efraín se agachó, miró el boleto un segundo, y lo dejó exactamente donde estaba.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.4
+- voice: guardian-del-umbral-v2
+  text: Después salió al porche, recogió los restos de la ristra de ajíes chireles que habían quedado tirados junto a la cocina,
+  pause_after_ms: 800
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: guardian-del-umbral-v2
+  text: los volvió a atar con un pedazo nuevo de cabuya, y los colgó otra vez del clavo superior.
+  pause_after_ms: 900
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Antes de irse hacia el corral, apagó el bombillo amarillo del porche y cerró la puerta de la casa desde afuera.
+  pause_after_ms: 1100
+  emotion:
+    melancholic: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Porque en los llanos se sabe bien que el saco no se lleva a cualquiera. Solo busca al que pega en casa, al que traiciona y al hijo que se olvida de quién le dio la vida.
+  pause_after_ms: 1100
+  emotion:
+    calm: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Si alguna vez te toca dormir en un cuarto de afuera, fíjate en la ventana cuando se callen los grillos.
+  pause_after_ms: 900
+  emotion:
+    afraid: 1.0
+    intensity: 0.3
+- voice: guardian-del-umbral-v2
+  text: Y si el silbido suena lejos… no apagues la luz.
+  pause_after_ms: 1200
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: guardian-del-umbral-v2
+  text: Esta noche la puerta se cierra tras el silencio… y otras historias volverán a encontrarte aquí, en El Umbral.
+  pause_after_ms: 1400
+  emotion:
+    calm: 1.0
+    intensity: 0.3

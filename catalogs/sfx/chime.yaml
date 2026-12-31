@@ -1,0 +1,10 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: chime
+category: confirm
+duration_s: 2.5
+recommended_volume: 0.26
+default_offset_s: 0.0
+asset: assets/sfx/chime.mp3
+license: Pixabay Content License
+use: 'Soft melodic chime — gentle positive beat: success/confirmation or a lighthearted
+  transition. Sync to the visual moment.'

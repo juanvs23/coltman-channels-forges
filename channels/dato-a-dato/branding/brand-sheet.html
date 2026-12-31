@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dato vs Dato — Comparativa Oscuro vs Claro vs Híbrido</title>
+<style>
+  :root {
+    --board: #1F292D;
+    --stage: #11181B;
+    --dato: #00B7C1;
+    --mito: #FF681D;
+    --light: #F3F6F7;
+    --white: #FFFFFF;
+    --ink-light: #F2F6F7;
+    --ink-dark: #11181B;
+    --soft: #8AA0A8;
+    --soft-dark: #4A5B62;
+    --verified: #18A87A;
+    --nuance: #F5A623;
+    --border-dark: rgba(255,255,255,0.14);
+    --border-light: #D1DCE0;
+    --grid-dark: rgba(0, 183, 193, 0.065);
+    --grid-light: rgba(17, 24, 27, 0.055);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--stage);
+    color: var(--ink-light);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    padding: 28px 36px 72px;
+    line-height: 1.45;
+  }
+  .wrap { max-width: 1440px; margin: 0 auto; }
+  header {
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    padding-bottom: 20px; border-bottom: 1px solid var(--border-dark); margin-bottom: 26px; flex-wrap: wrap;
+  }
+  .brand-head { display: flex; align-items: center; gap: 18px; }
+  .avatar { width: 72px; height: 72px; border-radius: 50%; border: 2px solid var(--border-dark); }
+  .brand-word { font-family: "Space Grotesk", system-ui, sans-serif; font-size: 32px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
+  .brand-word .c-d { color: var(--dato); }
+  .brand-word .c-v { color: var(--soft); font-weight: 500; font-size: 20px; margin: 0 7px; }
+  .brand-word .c-m { color: var(--mito); }
+  .sub { color: var(--soft); font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12px; margin-top: 6px; }
+
+  /* Interactive Switcher */
+  .switcher { display: flex; gap: 8px; background: #0C1114; padding: 6px; border: 1px solid var(--border-dark); }
+  .sw-btn {
+    padding: 10px 16px; border: 1px solid transparent; background: transparent;
+    color: var(--soft); font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+  }
+  .sw-btn.active { background: var(--board); color: var(--ink-light); border-color: var(--dato); }
+
+  h2 {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--dato); margin: 30px 0 12px;
+  }
+
+  /* Summary pros/cons */
+  .compare-table {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 12px;
+  }
+  .ct-col { background: var(--board); border: 1px solid var(--border-dark); padding: 18px 20px; font-size: 13.5px; }
+  .ct-col.rec { border-color: var(--dato); }
+  .ct-col h3 { font-size: 15px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+  .badge { font-family: "IBM Plex Mono", monospace; font-size: 10px; padding: 3px 7px; border: 1px solid var(--dato); color: var(--dato); letter-spacing: 0.1em; }
+  .ct-col ul { margin-left: 16px; color: #C9D6DA; }
+  .ct-col li { margin: 5px 0; }
+  .pro { color: #5CD6AB; }
+  .con { color: #FF9C6B; }
+
+  /* Two-column side-by-side live demo */
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .col-label {
+    font-family: "IBM Plex Mono", monospace; font-size: 11px; letter-spacing: 0.16em;
+    text-transform: uppercase; padding: 8px 12px; margin-bottom: 8px;
+    border-left: 4px solid var(--dato); background: rgba(255,255,255,0.04);
+  }
+  .col-label.light-lbl { border-left-color: var(--mito); }
+
+  .stage-card {
+    position: relative; aspect-ratio: 16 / 9; overflow: hidden;
+    border: 1px solid var(--border-dark); padding: 24px 28px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    margin-bottom: 18px;
+  }
+  .mode-dark {
+    background: var(--board);
+    background-image: linear-gradient(var(--grid-dark) 1px, transparent 1px), linear-gradient(90deg, var(--grid-dark) 1px, transparent 1px);
+    background-size: 32px 32px;
+    color: var(--ink-light);
+  }
+  .mode-light {
+    background: var(--light);
+    background-image: linear-gradient(var(--grid-light) 1px, transparent 1px), linear-gradient(90deg, var(--grid-light) 1px, transparent 1px);
+    background-size: 32px 32px;
+    color: var(--ink-dark);
+    border-color: var(--border-light);
+  }
+  .mode-stage {
+    background: var(--stage);
+    background-image: linear-gradient(var(--grid-dark) 1px, transparent 1px), linear-gradient(90deg, var(--grid-dark) 1px, transparent 1px);
+    background-size: 32px 32px;
+    color: var(--ink-light);
+  }
+
+  .eyebrow { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; }
+  .big-title { font-family: "Space Grotesk", system-ui, sans-serif; font-size: 26px; font-weight: 700; line-height: 1.08; margin-top: 8px; }
+  .split-bar { display: flex; height: 5px; width: 120px; margin-top: 10px; }
+  .split-bar span:first-child { flex: 1; background: var(--dato); }
+  .split-bar span:last-child { flex: 1; background: var(--mito); }
+  .pill {
+    display: inline-block; padding: 4px 10px;
+    font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 10px;
+    font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+    border: 2px solid currentColor; white-space: nowrap;
+  }
+  .p-mito { color: var(--mito); }
+  .p-mito-light { color: #C24308; }
+  .p-dato { color: var(--dato); }
+  .p-dato-light { color: #007A82; }
+  .p-ver { color: var(--verified); }
+  .p-ver-light { color: #0F7A58; }
+  .p-nu { color: var(--nuance); }
+  .p-nu-light { color: #B36E00; }
+
+  .ab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .ab-opt { padding: 12px 14px; border: 1.5px solid var(--border-dark); background: rgba(255,255,255,0.03); font-size: 13px; line-height: 1.3; }
+  .mode-light .ab-opt { background: var(--white); border-color: var(--border-light); }
+  .ab-opt b { font-family: "IBM Plex Mono", monospace; display: block; margin-bottom: 3px; font-size: 11px; }
+  .foot-src { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: var(--soft); }
+  .mode-light .foot-src { color: var(--soft-dark); }
+
+  /* Full-width hybrid preview */
+  .hybrid-strip { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+  .hybrid-strip .stage-card { margin-bottom: 0; padding: 18px 20px; }
+  .hybrid-strip .big-title { font-size: 20px; }
+
+  /* Hidden states controlled by switcher */
+  body[data-view="dark"] .light-col { display: none; }
+  body[data-view="dark"] .grid-2 { grid-template-columns: 1fr; max-width: 920px; }
+  body[data-view="light"] .dark-col { display: none; }
+  body[data-view="light"] .grid-2 { grid-template-columns: 1fr; max-width: 920px; }
+  @media (max-width: 980px) {
+    .compare-table, .grid-2, .hybrid-strip { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body data-view="compare">
+<div class="wrap">
+  <header>
+    <div class="brand-head">
+      <img class="avatar" src="../assets/branding/logo-dd-transparent.png" alt="Logo DD Dato vs Dato" style="background:#222326;padding:6px;" />
+      <div>
+        <div class="brand-word"><span class="c-d" style="color:#03F7FD;">DATO</span><span class="c-v">vs</span><span class="c-m" style="color:#FD8B03;">DATO</span></div>
+        <div class="sub">COMPARATIVA VISUAL · Logo doble-D oficial (#03F7FD · #FD8B03 · #222326) · Oscuro vs Claro vs Híbrido</div>
+      </div>
+    </div>
+    <div class="switcher">
+      <button class="sw-btn active" onclick="setView('compare', this)">Lado a lado</button>
+      <button class="sw-btn" onclick="setView('dark', this)">Solo Oscuro</button>
+      <button class="sw-btn" onclick="setView('light', this)">Solo Claro</button>
+    </div>
+  </header>
+
+  <h2>01 · Diferencia práctica entre los 3 modos</h2>
+  <div class="compare-table">
+    <div class="ct-col">
+      <h3>Modo Oscuro <span style="color:var(--soft);font-size:12px;">#1F292D</span></h3>
+      <ul>
+        <li><span class="pro">+</span> Cohesión <b>100%</b> con tu avatar y banner nuevo.</li>
+        <li><span class="pro">+</span> Luce moderno, tecnológico y descansa la vista de noche.</li>
+        <li><span class="pro">+</span> Corte invisible hacia escenas 3D/Blender oscuras.</li>
+        <li><span class="con">−</span> Si el cyan/naranja no se dosifica, puede sentirse «canal tech».</li>
+      </ul>
+    </div>
+    <div class="ct-col">
+      <h3>Modo Claro <span style="color:var(--soft);font-size:12px;">#F3F6F7</span></h3>
+      <ul>
+        <li><span class="pro">+</span> Máxima legibilidad en móvil con sol / brillo bajo.</li>
+        <li><span class="pro">+</span> Sensación educativa/científica tipo libro o pizarra limpia (amena).</li>
+        <li><span class="pro">+</span> Destaca muchísimo en el feed lleno de miniaturas oscuras.</li>
+        <li><span class="con">−</span> Hay que oscurecer un poco el cyan (`#007A82`) para texto pequeño AA.</li>
+        <li><span class="con">−</span> Corte más marcado cuando entra un insert 3D oscuro.</li>
+      </ul>
+    </div>
+    <div class="ct-col rec">
+      <h3>Modo Híbrido <span class="badge">RECOMENDADO</span></h3>
+      <ul>
+        <li><span class="pro">+</span> <b>Claro</b> (`#F3F6F7`) para explicación, preguntas amenas y gráficos SVG (ritmo fresco y educativo).</li>
+        <li><span class="pro">+</span> <b>Oscuro</b> (`#11181B` / `#1F292D`) para <b>apertura/cierre + inserts Blender 3D</b> (conexión directa con avatar/banner).</li>
+        <li><span class="pro">+</span> Crea «cambio de ritmo visual» natural que sube la retención sin imágenes IA.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>02 · Comparativa lado a lado en escenas reales (Piloto #1 · Sismos)</h2>
+  <div class="grid-2">
+    <!-- DARK COLUMN -->
+    <div class="dark-col">
+      <div class="col-label">A · Modo Oscuro (#1F292D)</div>
+
+      <div class="stage-card mode-dark">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="eyebrow" style="color:var(--mito);">● MITO · Piloto #1 · Sismos</span>
+            <span class="pill p-nu">¿TÚ QUÉ CREES?</span>
+          </div>
+          <div class="big-title">«En un sismo, ponte junto a un mueble y busca el triángulo de la vida»</div>
+          <div class="split-bar"><span></span><span></span></div>
+        </div>
+        <div class="ab-grid">
+          <div class="ab-opt" style="border-color:rgba(255,104,29,0.55);"><b style="color:var(--mito);">OPCIÓN A</b>Junto a un sofá o cama si cae el techo.</div>
+          <div class="ab-opt" style="border-color:rgba(0,183,193,0.55);"><b style="color:var(--dato);">OPCIÓN B</b>Agacharse, cubrirse y sujetarse.</div>
+        </div>
+        <div class="foot-src">Escena 1 · Tarjeta de mito + pregunta interactiva</div>
+      </div>
+
+      <div class="stage-card mode-dark">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <div class="eyebrow" style="color:var(--dato);">PRUEBA 01 · FÍSICA SÍSMICA (SVG)</div>
+            <div style="font-size:19px;font-weight:700;margin-top:2px;">Ondas P vs Ondas S</div>
+          </div>
+          <span class="pill p-ver">VERIFICADO</span>
+        </div>
+        <svg viewBox="0 0 600 165" width="100%">
+          <line x1="20" y1="50" x2="580" y2="50" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+          <line x1="20" y1="120" x2="580" y2="120" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+          <text x="22" y="30" fill="#00B7C1" font-family="monospace" font-size="13">ONDA P · ~6 km/s (avisa primero)</text>
+          <path d="M22,50 Q40,38 58,50 T94,50 T130,50 T166,50 T202,50 T238,50 T274,50 T310,50 T346,50 T382,50 T418,50 T454,50 T490,50 T526,50 T562,50" fill="none" stroke="#00B7C1" stroke-width="3"/>
+          <text x="22" y="92" fill="#FF681D" font-family="monospace" font-size="13">ONDA S · ~3.5 km/s (sacudida lateral)</text>
+          <path d="M22,120 L160,120 Q180,86 200,120 T240,120 T280,120 T320,120 T360,120 T400,120 T440,120 T480,120 T520,120 T560,120" fill="none" stroke="#FF681D" stroke-width="3.5"/>
+          <line x1="160" y1="36" x2="160" y2="146" stroke="#F5A623" stroke-width="1.5" stroke-dasharray="5 5"/>
+          <text x="168" y="152" fill="#F5A623" font-family="monospace" font-size="11">ventana para cubrirse</text>
+        </svg>
+        <div class="foot-src">FUENTE: USGS / Cruz Roja</div>
+      </div>
+
+      <div class="stage-card mode-stage">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="eyebrow" style="color:var(--dato);">INSERT 3D · BLENDER</span>
+          <span class="pill p-mito">MITO DESMONTADO</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:18px;border:1px solid var(--border-dark);padding:16px;background:rgba(31,41,45,0.5);">
+          <svg viewBox="0 0 180 110" width="180" style="flex-shrink:0;">
+            <rect x="16" y="64" width="60" height="32" fill="#2A393F" stroke="#7C9097" stroke-width="1.5"/>
+            <line x1="10" y1="20" x2="155" y2="96" stroke="#FF681D" stroke-width="7" stroke-linecap="round"/>
+            <polygon points="76,64 130,96 76,96" fill="rgba(255,104,29,0.22)" stroke="#FF681D" stroke-dasharray="4 3"/>
+          </svg>
+          <div style="font-size:13px;color:#C9D6DA;">Las losas no siempre caen en diagonal y los muebles se vuelcan o deslizan durante la onda S.</div>
+        </div>
+        <div class="foot-src">Transición invisible desde tablero oscuro → 3D oscuro</div>
+      </div>
+    </div>
+
+    <!-- LIGHT COLUMN -->
+    <div class="light-col">
+      <div class="col-label light-lbl">B · Modo Claro (#F3F6F7)</div>
+
+      <div class="stage-card mode-light">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="eyebrow" style="color:#C24308;">● MITO · Piloto #1 · Sismos</span>
+            <span class="pill p-nu-light">¿TÚ QUÉ CREES?</span>
+          </div>
+          <div class="big-title">«En un sismo, ponte junto a un mueble y busca el triángulo de la vida»</div>
+          <div class="split-bar"><span></span><span></span></div>
+        </div>
+        <div class="ab-grid">
+          <div class="ab-opt" style="border-color:rgba(255,104,29,0.55);"><b style="color:#C24308;">OPCIÓN A</b>Junto a un sofá o cama si cae el techo.</div>
+          <div class="ab-opt" style="border-color:rgba(0,183,193,0.65);"><b style="color:#007A82;">OPCIÓN B</b>Agacharse, cubrirse y sujetarse.</div>
+        </div>
+        <div class="foot-src">Escena 1 · Tarjeta de mito + pregunta interactiva</div>
+      </div>
+
+      <div class="stage-card mode-light">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <div class="eyebrow" style="color:#007A82;">PRUEBA 01 · FÍSICA SÍSMICA (SVG)</div>
+            <div style="font-size:19px;font-weight:700;margin-top:2px;">Ondas P vs Ondas S</div>
+          </div>
+          <span class="pill p-ver-light">VERIFICADO</span>
+        </div>
+        <svg viewBox="0 0 600 165" width="100%">
+          <line x1="20" y1="50" x2="580" y2="50" stroke="rgba(17,24,27,0.12)" stroke-width="1"/>
+          <line x1="20" y1="120" x2="580" y2="120" stroke="rgba(17,24,27,0.12)" stroke-width="1"/>
+          <text x="22" y="30" fill="#007A82" font-family="monospace" font-size="13" font-weight="700">ONDA P · ~6 km/s (avisa primero)</text>
+          <path d="M22,50 Q40,38 58,50 T94,50 T130,50 T166,50 T202,50 T238,50 T274,50 T310,50 T346,50 T382,50 T418,50 T454,50 T490,50 T526,50 T562,50" fill="none" stroke="#00959E" stroke-width="3"/>
+          <text x="22" y="92" fill="#C24308" font-family="monospace" font-size="13" font-weight="700">ONDA S · ~3.5 km/s (sacudida lateral)</text>
+          <path d="M22,120 L160,120 Q180,86 200,120 T240,120 T280,120 T320,120 T360,120 T400,120 T440,120 T480,120 T520,120 T560,120" fill="none" stroke="#FF681D" stroke-width="3.5"/>
+          <line x1="160" y1="36" x2="160" y2="146" stroke="#B36E00" stroke-width="1.5" stroke-dasharray="5 5"/>
+          <text x="168" y="152" fill="#B36E00" font-family="monospace" font-size="11" font-weight="700">ventana para cubrirse</text>
+        </svg>
+        <div class="foot-src">FUENTE: USGS / Cruz Roja</div>
+      </div>
+
+      <div class="stage-card mode-light">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="eyebrow" style="color:#007A82;">DIAGRAMA TÉCNICO (CLARO)</span>
+          <span class="pill p-mito-light">MITO DESMONTADO</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:18px;border:1px solid var(--border-light);padding:16px;background:var(--white);">
+          <svg viewBox="0 0 180 110" width="180" style="flex-shrink:0;">
+            <rect x="16" y="64" width="60" height="32" fill="#DCE5E8" stroke="#52646B" stroke-width="1.5"/>
+            <line x1="10" y1="20" x2="155" y2="96" stroke="#FF681D" stroke-width="7" stroke-linecap="round"/>
+            <polygon points="76,64 130,96 76,96" fill="rgba(255,104,29,0.20)" stroke="#C24308" stroke-dasharray="4 3"/>
+          </svg>
+          <div style="font-size:13px;color:#2E3B40;">Las losas no siempre caen en diagonal y los muebles se vuelcan o deslizan durante la onda S.</div>
+        </div>
+        <div class="foot-src">Estilo libro/infografía moderna · Altísima legibilidad móvil</div>
+      </div>
+    </div>
+  </div>
+
+  <h2>03 · Así se vería el Modo Híbrido en secuencia (mi recomendación)</h2>
+  <div class="hybrid-strip">
+    <div class="stage-card mode-stage">
+      <div class="eyebrow" style="color:var(--mito);">00:00 · APERTURA (OSCURO)</div>
+      <div class="big-title">Mito inicial + marca del canal</div>
+      <div class="foot-src">Engancha visualmente con tu avatar y banner</div>
+    </div>
+    <div class="stage-card mode-light">
+      <div class="eyebrow" style="color:#007A82;">00:35 · EXPLICACIÓN Y SVG (CLARO)</div>
+      <div class="big-title">Pruebas, gráficos y ¿tú qué crees?</div>
+      <div class="foot-src">Aire fresco, ameno y ultra legible en móvil</div>
+    </div>
+    <div class="stage-card mode-stage">
+      <div class="eyebrow" style="color:var(--dato);">04:20 · DEMO BLENDER 3D (OSCURO)</div>
+      <div class="big-title">Prueba clave en 3D + sello</div>
+      <div class="foot-src">Contraste de ritmo justo antes del veredicto</div>
+    </div>
+  </div>
+</div>
+<script>
+  function setView(v, btn) {
+    document.body.setAttribute('data-view', v);
+    document.querySelectorAll('.sw-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+</script>
+</body>
+</html>

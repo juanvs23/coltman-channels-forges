@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>En Contexto — 4 Opciones de Símbolo V2 (Sin Letras · ES + EN)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #181a1f; color: #f1f3f5; font-family: 'Inter', sans-serif; padding: 28px 34px; }
+  .head { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid #303540; padding-bottom: 14px; margin-bottom: 22px; }
+  .head h1 { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 23px; letter-spacing: -0.02em; }
+  .head p { color: #9ca3af; font-size: 13px; margin-top: 4px; }
+  .badge { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; color: #4ade80; border: 1px solid rgba(74,222,128,0.4); background: rgba(74,222,128,0.1); padding: 6px 10px; border-radius: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .opt-card { background: #22262e; border: 1px solid #343a46; border-radius: 12px; padding: 18px 16px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .opt-card.pick { border: 2px solid #f2c94c; }
+  .opt-card img.big { width: 176px; height: 176px; border-radius: 50%; margin-bottom: 14px; box-shadow: 0 8px 24px rgba(0,0,0,0.35); }
+  .opt-title { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 15px; color: #fff; }
+  .opt-desc { font-size: 12px; color: #9ca3af; margin-top: 5px; min-height: 34px; line-height: 1.35; }
+  .sizes { display: flex; justify-content: center; align-items: flex-end; gap: 18px; width: 100%; margin: 14px 0; padding: 10px 0; border-top: 1px solid #303540; border-bottom: 1px solid #303540; }
+  .sizes div { display: flex; flex-direction: column; align-items: center; gap: 4px; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #9ca3af; }
+  .s48 { width: 48px; height: 48px; border-radius: 50%; }
+  .s32 { width: 32px; height: 32px; border-radius: 50%; }
+  .twins { width: 100%; display: flex; flex-direction: column; gap: 8px; }
+  .yt { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; text-align: left; }
+  .yt img { width: 38px; height: 38px; border-radius: 50%; flex-shrink: 0; }
+  .yt b { display: block; font-size: 12px; line-height: 1.15; }
+  .yt span { display: block; font-size: 10px; }
+  .yt.dark { background: #0f0f0f; color: #fff; border: 1px solid #2e323a; }
+  .yt.dark span { color: #9ca3af; }
+  .yt.light { background: #f9f9f9; color: #0f0f0f; }
+  .yt.light span { color: #606060; }
+  .note { margin-top: 18px; background: #1e222a; border-left: 3px solid #f2c94c; padding: 12px 14px; border-radius: 6px; font-size: 12px; color: #cbd5e1; }
+</style></head>
+<body>
+  <div class="head">
+    <div>
+      <h1>En Contexto — Opciones V2 sin letras (válidas para ES y futuro EN)</h1>
+      <p>Misma base aprobada: fondo claro con grilla + recuadro negro bordeado + indicador REC rojo arriba a la derecha.</p>
+    </div>
+    <div class="badge">0% IDIOMA · REUTILIZABLE FASE 3</div>
+  </div>
+  <div class="grid">
+        <div class="opt-card pick">
+          <img class="big" src="avatar-v2a-titular-800.png" alt="A · Titular + Marcador">
+          <div class="opt-title">A · Titular + Marcador ★</div>
+          <div class="opt-desc">El más editorial: la noticia con lo clave subrayado.</div>
+          <div class="sizes">
+            <div><img class="s48" src="avatar-v2a-titular-800.png"><span>48px</span></div>
+            <div><img class="s32" src="avatar-v2a-titular-800.png"><span>32px</span></div>
+          </div>
+          <div class="twins">
+            <div class="yt dark">
+              <img src="avatar-v2a-titular-800.png">
+              <div><b>En Contexto</b><span>ES · Noticias explicadas</span></div>
+            </div>
+            <div class="yt light">
+              <img src="avatar-v2a-titular-800.png">
+              <div><b>In Context</b><span>EN · News explained</span></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="opt-card">
+          <img class="big" src="avatar-v2b-nodos-800.png" alt="B · Conexión de Contexto">
+          <div class="opt-title">B · Conexión de Contexto</div>
+          <div class="opt-desc">3 piezas conectadas: causa → mecanismo → impacto.</div>
+          <div class="sizes">
+            <div><img class="s48" src="avatar-v2b-nodos-800.png"><span>48px</span></div>
+            <div><img class="s32" src="avatar-v2b-nodos-800.png"><span>32px</span></div>
+          </div>
+          <div class="twins">
+            <div class="yt dark">
+              <img src="avatar-v2b-nodos-800.png">
+              <div><b>En Contexto</b><span>ES · Noticias explicadas</span></div>
+            </div>
+            <div class="yt light">
+              <img src="avatar-v2b-nodos-800.png">
+              <div><b>In Context</b><span>EN · News explained</span></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="opt-card">
+          <img class="big" src="avatar-v2c-enfoque-800.png" alt="C · Lupa / Foco">
+          <div class="opt-title">C · Lupa / Foco</div>
+          <div class="opt-desc">Hacer zoom sobre cualquier hecho para explicarlo.</div>
+          <div class="sizes">
+            <div><img class="s48" src="avatar-v2c-enfoque-800.png"><span>48px</span></div>
+            <div><img class="s32" src="avatar-v2c-enfoque-800.png"><span>32px</span></div>
+          </div>
+          <div class="twins">
+            <div class="yt dark">
+              <img src="avatar-v2c-enfoque-800.png">
+              <div><b>En Contexto</b><span>ES · Noticias explicadas</span></div>
+            </div>
+            <div class="yt light">
+              <img src="avatar-v2c-enfoque-800.png">
+              <div><b>In Context</b><span>EN · News explained</span></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="opt-card">
+          <img class="big" src="avatar-v2d-barras-800.png" alt="D · Claves / Datos + Base">
+          <div class="opt-title">D · Claves / Datos + Base</div>
+          <div class="opt-desc">Resumen visual de hechos y efecto (muy moderno/Vox).</div>
+          <div class="sizes">
+            <div><img class="s48" src="avatar-v2d-barras-800.png"><span>48px</span></div>
+            <div><img class="s32" src="avatar-v2d-barras-800.png"><span>32px</span></div>
+          </div>
+          <div class="twins">
+            <div class="yt dark">
+              <img src="avatar-v2d-barras-800.png">
+              <div><b>En Contexto</b><span>ES · Noticias explicadas</span></div>
+            </div>
+            <div class="yt light">
+              <img src="avatar-v2d-barras-800.png">
+              <div><b>In Context</b><span>EN · News explained</span></div>
+            </div>
+          </div>
+        </div>
+        </div>
+  <div class="note">
+    <b>Nota de criterio:</b> <b>A (Titular + Marcador)</b> es la más directa para un canal de <i>noticias explicadas</i> (se lee en 0.3 s incluso a 32 px y combina perfecto con el barrido amarillo de los videos). <b>B (Conexión)</b> comunica muy bien «contexto + relación», y <b>C (Lupa)</b> es el clásico universal de análisis. El banner se actualizará al símbolo que elijas.
+  </div>
+</body></html>

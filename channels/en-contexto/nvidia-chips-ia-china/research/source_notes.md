@@ -1,0 +1,27 @@
+# Source Notes — Pilot #1: `nvidia-chips-ia-china` (verified 2026-12-26)
+
+Channel: `en-contexto` (`current-affairs`, Editorial mode, single male narrator `res-m-calida-125`).
+Anchor date: **2026-12-21 / 2026-12-23** (recent news event, published for Sunday slot).
+
+## Verified Facts & Live Locators
+
+| Claim ID | Fact (Spanish working summary — zero dramatisation) | Source / Locator |
+|---|---|---|
+| `C01` | The U.S. Congress passed **S. 6088, the Export Controls Modernization Act of 2026**: Senate by **unanimous consent** on **December 20, 2026**; House of Representatives by **331–0** on **December 21, 2026**. | Baker McKenzie (2026-12), `bakermckenzie.com` · Manufacturing Dive · StockTitan · Wikipedia |
+| `C02` | The omnibus package consolidates previously separate bills: *AI Overwatch Act*, *Remote Access Security Act (RASA)*, *MATCH Act*, *BLADE Act*, and *Chip Security Act*. | Legal500 · Manufacturing Dive · Kelley Drye |
+| `C03` | The law codifies a **"presumption of denial"** into federal statute (rather than executive orders alone) for exporting top-tier AI chips (such as Nvidia **Blackwell**-class) to China and countries of concern. High-performance chips like **H200** face strict case-by-case licensing reviews and **15-day congressional notification**. | TradingKey · LawCommentary · Kharon · XenoSpectrum |
+| `C04` | Under **Chip Security Act** provisions, covered exported data-center chip products must implement approved verification within **one year** (on-site audits, U.S.-controlled entity attestations, or ping-based location verification via trusted landmark servers). It explicitly blocks mandating intrusive hardware **kill switches** or geofencing. | Kelley Drye · TechTarget |
+| `C05` | The package addresses cloud/remote-access loopholes: remote computing access granted to entities from countries of concern requires a license when crossing aggregate thresholds (e.g., **12 million TPP** across a data center under the November 2026 BIS framework). | Baker McKenzie · ChipsAct.com |
+| `C06` | Enforcement powers of the Bureau of Industry and Security (**BIS**) expand significantly: civil penalties doubled and statute of limitations extended to **10 years**. *(Exact dollar cap omitted until primary statute text is checked.)* | Legal500 · Manufacturing Dive |
+| `C07` | President **Donald Trump** initially criticized the bill and threatened a veto over trade-war fears with China, but facing veto-proof unanimous/331–0 majorities, reversed course saying he **would not veto** and planned to sign it into law. | Seeking Alpha · Axios · Washington Sun · Gizmodo |
+| `C08` | **DOJ indictment / "hair dryer" tactic**: Third-party broker **Ting-Wei "Willy" Sun** pleaded guilty to conspiracy to violate U.S. export controls and cooperated with federal investigators. According to court documents, Sun and an associate used a **hair dryer** before a Commerce Department inspection to heat, peel, and swap serial-number stickers onto fake **"dummy servers"** inside staged warehouses (e.g., in Thailand) while real restricted Nvidia-powered servers were diverted to China. Sun also used aliases, falsely claiming to represent a law firm. | U.S. Department of Justice (`justice.gov`) · Business Insider · The Next Web · CNN |
+| `C09` | **Singapore & Megaspeed**: Singapore-based cloud firm **Megaspeed International** became one of Asia's largest buyers of advanced U.S. semiconductors and drew U.S. scrutiny as an alleged transshipment conduit toward China. Singapore's Minister of Home Affairs **K. Shanmugam** told CBS *60 Minutes* that Singapore would tighten laws and investigate; Singaporean authorities moved forward with criminal charges against Megaspeed for handling criminal proceeds. | CBS News *60 Minutes* (`cbsnews.com`) · CNN |
+| `C10` | **Senate Banking Committee hearing (December 3, 2026)**: Nvidia CEO **Jensen Huang** testified before lawmakers amid scrutiny over chip diversion and compliance. In financial disclosures leading into late 2026, Nvidia explicitly excluded high-end data-center compute revenue from China from its guidance. | Senate hearing coverage (Dec 2026) · TradingKey |
+| `C11` | **Market reaction**: After the unanimous congressional vote, Nvidia stock (**NVDA**) fell roughly **4.6%**, closing around **$134.93** on **December 22, 2026**. | HeyGotrade · TradingKey |
+| `C12` | **Global pushback**: China condemned the bill and threatened countermeasures/retaliation. European partners including the **EU and the Netherlands** pushed back against extraterritorial equipment restrictions (*MATCH Act*). | Corp-Intl · YouTube/news coverage |
+
+## Explicit Gaps (DO NOT invent or claim)
+- `G01`: Exact presidential signature date (as of 2026-12-26, verified statements say Trump announced he would sign rather than veto; do NOT claim he already signed unless confirmed on `congress.gov`).
+- `G02`: Exact new civil-penalty dollar maximum in S. 6088 text (search snippets differed; state "duplicó las sanciones civiles y amplió la prescripción a 10 años" without guessing a dollar figure).
+- `G03`: Exact current revenue share % of Nvidia tied indirectly to China via third-country cloud buyers (not disclosed in verified snippets; state clearly that official guidance excluded direct high-end China data-center revenue).
+- `G04`: Direct quotes from Jensen Huang or Trump (do NOT invent verbatim quotes; paraphrase documented positions strictly).

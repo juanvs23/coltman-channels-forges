@@ -1,0 +1,86 @@
+{
+  "title": "Dato vs Dato — duelo v2 (voces más gruesas, frases cortas)",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "dato-mito-v2",
+      "text": "Si tiembla fuerte, nunca te metas debajo de una mesa. Te va a aplastar el techo.",
+      "file": "line-0000.wav",
+      "duration_s": 6.319,
+      "pause_after_ms": 280,
+      "trimmed_ms": 786
+    },
+    {
+      "index": 1,
+      "voice": "dato-mito-v2",
+      "text": "Lo que te salva es tirarte al lado de un mueble grande, en el famoso triángulo de la vida.",
+      "file": "line-0001.wav",
+      "duration_s": 6.968,
+      "pause_after_ms": 420,
+      "trimmed_ms": 91
+    },
+    {
+      "index": 2,
+      "voice": "dato-narradora-v2",
+      "text": "Suena súper lógico… pero si hacemos la prueba con la física real de un sismo, esa regla se cae sola.",
+      "file": "line-0002.wav",
+      "duration_s": 7.583,
+      "pause_after_ms": 360,
+      "trimmed_ms": 1275
+    },
+    {
+      "index": 3,
+      "voice": "dato-mito-v2",
+      "text": "Espera. Si el techo cae plano sobre el escritorio, ¿no queda justo un hueco triangular al costado del sofá?",
+      "file": "line-0003.wav",
+      "duration_s": 7.297,
+      "pause_after_ms": 380,
+      "trimmed_ms": 1004
+    },
+    {
+      "index": 4,
+      "voice": "dato-narradora-v2",
+      "text": "Solo si el techo cae como una losa perfecta, y los sismos no funcionan así. Las ondas pe llegan primero a unos seis kilómetros por segundo.",
+      "file": "line-0004.wav",
+      "duration_s": 9.731,
+      "pause_after_ms": 300,
+      "trimmed_ms": 1008
+    },
+    {
+      "index": 5,
+      "voice": "dato-narradora-v2",
+      "text": "Segundos después golpean las ondas ese, moviendo todo de lado. En edificios modernos, la mayoría de las lesiones vienen de objetos que caen.",
+      "file": "line-0005.wav",
+      "duration_s": 9.73,
+      "pause_after_ms": 360,
+      "trimmed_ms": 1206
+    },
+    {
+      "index": 6,
+      "voice": "dato-mito-v2",
+      "text": "¿Y qué pasa en una casa vieja de adobe o sin refuerzo estructural?",
+      "file": "line-0006.wav",
+      "duration_s": 4.639,
+      "pause_after_ms": 350,
+      "trimmed_ms": 864
+    },
+    {
+      "index": 7,
+      "voice": "dato-narradora-v2",
+      "text": "Ahí está el matiz honesto. El riesgo de colapso sí es mucho mayor, y aun así los huecos siguen siendo impredecibles.",
+      "file": "line-0007.wav",
+      "duration_s": 7.737,
+      "pause_after_ms": 300,
+      "trimmed_ms": 530
+    },
+    {
+      "index": 8,
+      "voice": "dato-narradora-v2",
+      "text": "La recomendación oficial se mantiene: agacharte, cubrirte y sujetarte. Y la solución real antes del sismo es reforzar la estructura.",
+      "file": "line-0008.wav",
+      "duration_s": 8.971,
+      "pause_after_ms": 600,
+      "trimmed_ms": 688
+    }
+  ]
+}

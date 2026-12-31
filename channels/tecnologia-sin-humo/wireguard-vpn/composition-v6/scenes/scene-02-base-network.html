@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=1920,height=1080">
+<title>scene-02-base-network</title>
+<style>
+:root{--bg:#090D10;--surface:#10161B;--pass:#85E639;--tech:#5EEAD4;--warn:#F5A623;--fail:#F87171;--text:#F4F6F8;--muted:#8B98A5;--grid:#182128;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;}
+.scene{position:relative;width:1920px;height:1080px;background:var(--bg);overflow:hidden;}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px;opacity:.3;}
+.tag{font:700 15px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+.panel{background:rgba(16,22,27,.72);border:1px solid #22303A;border-radius:18px;backdrop-filter:blur(2px);}
+</style>
+</head>
+<body>
+<div class="scene">
+  <div class="grid-bg"></div>
+  <div style="position:absolute;top:48px;left:84px;display:flex;align-items:center;gap:18px;">
+    <div style="width:10px;height:40px;background:var(--tech);border-radius:4px;"></div>
+    <div>
+      <div class="tag">00 · BASE DE RED</div>
+      <div style="font:800 44px/1.1 Inter,system-ui,sans-serif;margin-top:6px;">IP · VPN · Firewall</div>
+    </div>
+  </div>
+  <div style="position:absolute;top:56px;right:84px;font:700 16px ui-monospace,Menlo,monospace;color:#39424D;">3 ESTADOS</div>
+
+  <!-- State 1: IP as postal address -->
+  <div id="s1" class="panel" style="position:absolute;left:84px;top:170px;width:520px;height:780px;padding:28px;">
+    <div class="tag" style="color:var(--tech);margin-bottom:10px;">ESTADO 1</div>
+    <div style="font:800 30px/1.2 Inter,system-ui,sans-serif;margin-bottom:8px;">Una IP es una dirección postal</div>
+    <div style="font:400 18px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin-bottom:24px;">Cada paquete lleva un destino.</div>
+    <svg viewBox="0 0 460 520" width="460" height="520" style="margin-top:10px;">
+      <!-- envelope/packet -->
+      <g id="packet1" transform="translate(80,120)">
+        <rect x="0" y="0" width="180" height="120" rx="10" fill="#121A20" stroke="#5EEAD4" stroke-width="2.5"/>
+        <path d="M0 10 L90 72 L180 10" fill="none" stroke="#5EEAD4" stroke-width="2"/>
+        <text x="90" y="102" text-anchor="middle" fill="#5EEAD4" font-size="13" font-weight="700" font-family="ui-monospace,Menlo,monospace">PAQUETE</text>
+      </g>
+      <!-- stamp / IP tag -->
+      <g id="iptag" transform="translate(270,80)">
+        <rect x="0" y="0" width="170" height="64" rx="8" fill="#0F1C1A" stroke="#5EEAD4" stroke-width="2"/>
+        <text x="12" y="24" fill="#8B98A5" font-size="11" font-family="ui-monospace,Menlo,monospace">DESTINO (IP)</text>
+        <text x="12" y="48" fill="#5EEAD4" font-size="20" font-weight="800" font-family="ui-monospace,Menlo,monospace">192.0.2.10</text>
+      </g>
+      <path d="M260 150 L280 130" stroke="#5EEAD4" stroke-width="2" stroke-dasharray="5 4"/>
+      <!-- route arrow down -->
+      <path id="route1" d="M170 250 L170 360" stroke="#5EEAD4" stroke-width="3" stroke-dasharray="8 8"/>
+      <polygon points="170,370 160,350 180,350" fill="#5EEAD4"/>
+      <!-- destination house/server -->
+      <g transform="translate(110,380)">
+        <rect x="0" y="30" width="120" height="80" rx="8" fill="#121A20" stroke="#8B98A5" stroke-width="2"/>
+        <path d="M-10 35 L60 -10 L130 35" fill="none" stroke="#8B98A5" stroke-width="2.5"/>
+        <text x="60" y="78" text-anchor="middle" fill="#F4F6F8" font-size="15" font-weight="700" font-family="Inter,system-ui,sans-serif">SERVIDOR</text>
+        <text x="60" y="130" text-anchor="middle" fill="#5EEAD4" font-size="14" font-family="ui-monospace,Menlo,monospace">192.0.2.10</text>
+      </g>
+      <!-- moving dot -->
+      <circle id="dot1" cx="170" cy="250" r="7" fill="#5EEAD4"/>
+    </svg>
+  </div>
+
+  <!-- State 2: Normal vs VPN -->
+  <div id="s2" class="panel" style="position:absolute;left:640px;top:170px;width:640px;height:780px;padding:28px;opacity:0.25;">
+    <div class="tag" style="color:var(--warn);margin-bottom:10px;">ESTADO 2</div>
+    <div style="font:800 30px/1.2 Inter,system-ui,sans-serif;margin-bottom:8px;">Normal vs VPN</div>
+    <div style="font:400 18px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin-bottom:16px;">Quién puede ver tu tráfico.</div>
+    <svg viewBox="0 0 580 560" width="580" height="560">
+      <!-- top lane: normal -->
+      <text x="20" y="30" fill="#F87171" font-size="16" font-weight="800" font-family="ui-monospace,Menlo,monospace">SIN VPN (EXPOSED)</text>
+      <g transform="translate(40,80)">
+        <circle r="34" cx="34" cy="34" fill="#121A20" stroke="#8B98A5" stroke-width="2"/>
+        <text x="34" y="40" text-anchor="middle" fill="#F4F6F8" font-size="16" font-weight="700" font-family="Inter,system-ui,sans-serif">TÚ</text>
+      </g>
+      <line x1="120" y1="114" x2="300" y2="114" stroke="#F87171" stroke-width="3" stroke-dasharray="10 6"/>
+      <g transform="translate(300,70)">
+        <rect width="120" height="88" rx="12" fill="#1A1214" stroke="#F87171" stroke-width="2.5"/>
+        <text x="60" y="38" text-anchor="middle" fill="#F87171" font-size="18" font-weight="800" font-family="ui-monospace,Menlo,monospace">ISP</text>
+        <text x="60" y="62" text-anchor="middle" fill="#FCA5A5" font-size="12" font-family="Inter,system-ui,sans-serif">ve a dónde vas</text>
+        <circle cx="30" cy="12" r="4" fill="#F87171"/><circle cx="90" cy="12" r="4" fill="#F87171"/>
+      </g>
+      <line x1="420" y1="114" x2="520" y2="114" stroke="#F87171" stroke-width="2" stroke-dasharray="6 6"/>
+      <g transform="translate(500,90)"><ellipse rx="46" ry="28" fill="#121A20" stroke="#5A6A7A" stroke-width="2"/><text x="0" y="5" text-anchor="middle" fill="#8B98A5" font-size="12" font-family="Inter,system-ui,sans-serif">WEB</text></g>
+      <!-- exposed packets -->
+      <g id="pktRed1"><rect x="-18" y="-10" width="36" height="20" rx="4" fill="#F87171"/><text x="0" y="4" text-anchor="middle" fill="#1A0000" font-size="9" font-weight="800" font-family="ui-monospace,Menlo,monospace">HTTP</text></g>
+
+      <!-- divider -->
+      <line x1="20" y1="240" x2="560" y2="240" stroke="#22303A" stroke-width="2" stroke-dasharray="6 6"/>
+      <text x="290" y="262" text-anchor="middle" fill="#39424D" font-size="13" font-family="ui-monospace,Menlo,monospace">MISMO USUARIO · DISTINTO DUEÑO DE DATOS</text>
+
+      <!-- bottom lane: VPN -->
+      <text x="20" y="310" fill="#85E639" font-size="16" font-weight="800" font-family="ui-monospace,Menlo,monospace">CON VPN (TÚNEL CIFRADO)</text>
+      <g transform="translate(40,360)">
+        <circle r="34" cx="34" cy="34" fill="#121A20" stroke="#8B98A5" stroke-width="2"/>
+        <text x="34" y="40" text-anchor="middle" fill="#F4F6F8" font-size="16" font-weight="700" font-family="Inter,system-ui,sans-serif">TÚ</text>
+      </g>
+      <!-- tunnel pipe -->
+      <rect x="120" y="372" width="260" height="44" rx="22" fill="#0F1A12" stroke="#85E639" stroke-width="2.5"/>
+      <text x="250" y="400" text-anchor="middle" fill="#85E639" font-size="13" font-weight="700" font-family="ui-monospace,Menlo,monospace">TÚNEL CIFRADO</text>
+      <!-- ISP outside sees only tunnel -->
+      <g transform="translate(200,440)">
+        <rect width="100" height="60" rx="10" fill="#161A18" stroke="#5A6A7A" stroke-width="1.5"/>
+        <text x="50" y="28" text-anchor="middle" fill="#8B98A5" font-size="13" font-weight="700" font-family="ui-monospace,Menlo,monospace">ISP</text>
+        <text x="50" y="46" text-anchor="middle" fill="#6B7A86" font-size="10" font-family="Inter,system-ui,sans-serif">solo ve "blob"</text>
+      </g>
+      <path d="M250 416 L250 440" stroke="#5A6A7A" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <!-- VPN server -->
+      <g transform="translate(400,350)">
+        <rect width="110" height="88" rx="12" fill="#121A12" stroke="#85E639" stroke-width="2.5"/>
+        <text x="55" y="38" text-anchor="middle" fill="#85E639" font-size="16" font-weight="800" font-family="ui-monospace,Menlo,monospace">VPN</text>
+        <text x="55" y="60" text-anchor="middle" fill="#C7F59A" font-size="11" font-family="Inter,system-ui,sans-serif">descifra y envía</text>
+      </g>
+      <line x1="510" y1="394" x2="545" y2="394" stroke="#8B98A5" stroke-width="2" stroke-dasharray="6 6"/>
+      <g transform="translate(545,370)"><ellipse rx="34" ry="24" fill="#121A20" stroke="#5A6A7A" stroke-width="2"/><text x="0" y="5" text-anchor="middle" fill="#8B98A5" font-size="11" font-family="Inter,system-ui,sans-serif">WEB</text></g>
+      <g id="pktGreen1"><rect x="-18" y="-10" width="36" height="20" rx="4" fill="#85E639"/><text x="0" y="4" text-anchor="middle" fill="#0A1A00" font-size="9" font-weight="800" font-family="ui-monospace,Menlo,monospace">🔒</text></g>
+    </svg>
+  </div>
+
+  <!-- State 3: Firewall gate -->
+  <div id="s3" class="panel" style="position:absolute;left:1316px;top:170px;width:520px;height:780px;padding:28px;opacity:0.25;">
+    <div class="tag" style="color:var(--pass);margin-bottom:10px;">ESTADO 3</div>
+    <div style="font:800 30px/1.2 Inter,system-ui,sans-serif;margin-bottom:8px;">Firewall: puerta de control</div>
+    <div style="font:400 18px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin-bottom:16px;">Deja pasar lo válido. Bloquea lo malo.</div>
+    <svg viewBox="0 0 460 560" width="460" height="560">
+      <!-- left side packets -->
+      <text x="40" y="40" fill="#8B98A5" font-size="14" font-family="ui-monospace,Menlo,monospace">ENTRADA</text>
+      <!-- good packet -->
+      <g id="goodPkt">
+        <rect x="30" y="90" width="110" height="44" rx="8" fill="#122015" stroke="#85E639" stroke-width="2"/>
+        <text x="85" y="118" text-anchor="middle" fill="#85E639" font-size="14" font-weight="700" font-family="ui-monospace,Menlo,monospace">VÁLIDO</text>
+      </g>
+      <!-- bad packet -->
+      <g id="badPkt">
+        <rect x="30" y="200" width="110" height="44" rx="8" fill="#1A1214" stroke="#F87171" stroke-width="2"/>
+        <text x="85" y="228" text-anchor="middle" fill="#F87171" font-size="14" font-weight="700" font-family="ui-monospace,Menlo,monospace">MALICIOSO</text>
+      </g>
+      <!-- firewall wall -->
+      <rect x="200" y="40" width="40" height="420" rx="6" fill="#1C252C" stroke="#F5A623" stroke-width="2.5"/>
+      <text x="220" y="265" text-anchor="middle" fill="#F5A623" font-size="16" font-weight="900" font-family="ui-monospace,Menlo,monospace" transform="rotate(-90 220 265)">FIREWALL</text>
+      <!-- gate window -->
+      <rect x="205" y="90" width="30" height="60" rx="4" fill="#0F1A12" stroke="#85E639" stroke-width="1.5"/>
+      <rect x="205" y="280" width="30" height="60" rx="4" fill="#1A1214" stroke="#F87171" stroke-width="1.5"/>
+      <line x1="220" y1="280" x2="220" y2="340" stroke="#F87171" stroke-width="3"/>
+      <line x1="208" y1="310" x2="232" y2="310" stroke="#F87171" stroke-width="3"/>
+
+      <!-- arrows -->
+      <path d="M140 112 L200 112" stroke="#85E639" stroke-width="2.5" marker-end="url(#ag)"/>
+      <path d="M140 222 L200 300" stroke="#F87171" stroke-width="2.5" stroke-dasharray="6 5"/>
+
+      <!-- accepted side -->
+      <text x="320" y="40" fill="#8B98A5" font-size="14" font-family="ui-monospace,Menlo,monospace">SISTEMA</text>
+      <g id="accepted" opacity="0.2">
+        <rect x="290" y="90" width="130" height="44" rx="8" fill="#122015" stroke="#85E639" stroke-width="2"/>
+        <text x="355" y="118" text-anchor="middle" fill="#85E639" font-size="14" font-weight="700" font-family="ui-monospace,Menlo,monospace">ACEPTADO ✓</text>
+      </g>
+      <!-- blocked -->
+      <g id="blocked" opacity="0.2">
+        <rect x="270" y="300" width="150" height="44" rx="8" fill="#1A1214" stroke="#F87171" stroke-width="2"/>
+        <text x="345" y="328" text-anchor="middle" fill="#F87171" font-size="14" font-weight="700" font-family="ui-monospace,Menlo,monospace">BLOQUEADO ✕</text>
+      </g>
+      <!-- shield icon -->
+      <g transform="translate(345,430)">
+        <path d="M0-40 L45-20 L45 15 C45 45 20 65 0 75 C-20 65 -45 45 -45 15 L-45 -20 Z" fill="#121A20" stroke="#5EEAD4" stroke-width="2.5"/>
+        <path d="M-12 5 L-2 18 L18 -10" fill="none" stroke="#5EEAD4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <defs><marker id="ag" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#85E639"/></marker></defs>
+    </svg>
+  </div>
+
+  <!-- progress bar -->
+  <div style="position:absolute;left:84px;bottom:44px;width:1752px;height:6px;background:#162028;border-radius:3px;">
+    <div id="prog" style="height:100%;width:0%;background:linear-gradient(90deg,var(--tech),var(--pass));border-radius:3px;"></div>
+  </div>
+</div>
+<script>
+const DURATION = 12;
+window.__SCENE_DURATION__ = DURATION;
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function lerp(a,b,p){return a+(b-a)*p;}
+function easeOut(x){return 1-Math.pow(1-x,3);}
+function inv(a,b,v){return clamp((v-a)/(b-a||1),0,1);}
+
+function render(t){
+  t=clamp(t,0,DURATION);
+  // highlight states by time
+  const a1 = 1;
+  const a2 = t>=3.5 ? 1 : 0.25;
+  const a3 = t>=7.5 ? 1 : 0.25;
+  document.getElementById('s1').style.opacity = a1;
+  document.getElementById('s2').style.opacity = lerp(0.25,1,easeOut(inv(3.5,4.5,t)));
+  document.getElementById('s3').style.opacity = lerp(0.25,1,easeOut(inv(7.5,8.5,t)));
+  // pulse active border
+  document.getElementById('s1').style.borderColor = (t<3.5)?'#2DD4BF':'#22303A';
+  document.getElementById('s2').style.borderColor = (t>=3.5&&t<7.5)?'#F5A623':'#22303A';
+  document.getElementById('s3').style.borderColor = (t>=7.5)?'#85E639':'#22303A';
+
+  // state 1 packet motion
+  const p1 = (t%3)/3;
+  const dot1=document.getElementById('dot1');
+  dot1.setAttribute('cy', 250 + p1*110);
+  dot1.setAttribute('opacity', t<4?1:0.3);
+
+  // state 2 packets
+  const p2 = ((t-3.5)%2.5)/2.5;
+  const red = document.getElementById('pktRed1');
+  red.setAttribute('transform', `translate(${120 + p2*380},114)`);
+  red.style.opacity = t>=3.5 ? 0.9 : 0.1;
+  const green = document.getElementById('pktGreen1');
+  green.setAttribute('transform', `translate(${120 + ((t-3.5)%2.2)/2.2*390},394)`);
+  green.style.opacity = t>=3.5 ? 0.9 : 0.1;
+
+  // state 3
+  const p3 = easeOut(inv(8.5,10.0,t));
+  document.getElementById('accepted').style.opacity = 0.2 + 0.8*p3;
+  const p3b = easeOut(inv(9.5,11.0,t));
+  document.getElementById('blocked').style.opacity = 0.2 + 0.8*p3b;
+  // move good/bad packets
+  const gX = lerp(0,160, easeOut(inv(8.0,9.5,t)));
+  document.getElementById('goodPkt').setAttribute('transform',`translate(${gX},0)`);
+  const bX = lerp(0,70, easeOut(inv(9.0,10.2,t)));
+  document.getElementById('badPkt').setAttribute('transform',`translate(${bX},0)`);
+  if(t>10.2){
+    const shake = Math.sin(t*40)*4*inv(10.2,10.6,t)*(1-inv(10.8,11.4,t));
+    document.getElementById('badPkt').setAttribute('transform',`translate(${bX+shake},0)`);
+  }
+
+  document.getElementById('prog').style.width = (t/DURATION*100)+'%';
+}
+window.__hfSetTime = function(nt){ render(nt); };
+window.addEventListener('message',(e)=>{ if(e.data&&(e.data.type==='hf-seek'||e.data.type==='setTime')) window.__hfSetTime(e.data.t); });
+function getTFromUrl(){ try{const u=new URL(location.href); const v=parseFloat(u.searchParams.get('t')); if(!isNaN(v)) return v;}catch(e){} return 0; }
+window.__hfSetTime(getTFromUrl());
+</script>
+</body>
+</html>

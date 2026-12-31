@@ -1,0 +1,71 @@
+{
+  "episode": "eeuu-ataca-cuba",
+  "channel": "en-contexto",
+  "date_utc": "2026-12-28",
+  "launch_gate": {
+    "topic_approved": true,
+    "publish_date": "2026-12-28",
+    "use_fablecut": true,
+    "fablecut_mode": "option_a_multitrack"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "text": "On December 28, 2026, U.S. F-35 stealth fighter jets under U.S. Southern Command (SOUTHCOM) conducted precision airstrikes on Havana Harbor (Casablanca shipyard / Regla), hitting four warehouse units.",
+      "sources": ["CBS News", "CNN", "Wikipedia (2026 US strike on Cuba)", "Daily Sabah", "Cubadebate"],
+      "status": "verified"
+    },
+    {
+      "id": "C02",
+      "text": "Reports indicate approximately 32 precision-guided standoff munitions were launched from outside Cuban airspace (~02:00 EST / ~03:10 local time).",
+      "sources": ["Wikipedia", "CBS News", "CiberCuba / Cubadebate"],
+      "status": "verified_with_time_variance"
+    },
+    {
+      "id": "C03",
+      "text": "The strike marks the most direct U.S. military action against Cuba since the 1961 Bay of Pigs invasion.",
+      "sources": ["Wikipedia", "WGCU/NPR", "CBS News"],
+      "status": "verified"
+    },
+    {
+      "id": "C04",
+      "text": "U.S. officials (President Donald Trump, Secretary of State Marco Rubio, Defense Secretary Pete Hegseth) said the strike destroyed a covert Cuban offensive drone and missile program and warned of a severer response if Havana retaliates, while saying no further immediate strikes are planned.",
+      "sources": ["CBS News", "CNN", "The Guardian", "KERA"],
+      "status": "verified_attributed_to_us"
+    },
+    {
+      "id": "C05",
+      "text": "Cuban President Miguel Díaz-Canel confirmed at least one injury and a limited extinguished fire, called the strike an 'unjustified' violation of international law, denied developing offensive weapons against the U.S., activated Defense Councils, appealed to the UN, and signaled intent to avoid escalation while retaining the right to self-defense.",
+      "sources": ["Cubadebate", "El País", "La Tercera", "CiberCuba", "CBS News"],
+      "status": "verified_attributed_to_cuba"
+    },
+    {
+      "id": "C06",
+      "text": "Several U.S. lawmakers criticized launching the strike without congressional authorization ahead of a newly elected Democratic-controlled Congress taking office.",
+      "sources": ["CBS News", "The Guardian", "FT"],
+      "status": "verified"
+    },
+    {
+      "id": "C07",
+      "text": "Russia, China, and Mexico condemned the use of force; European leaders urged restraint and diplomacy; parts of the Cuban exile community in Miami praised the strike.",
+      "sources": ["El País", "El Español", "The Hindu", "Lexis"],
+      "status": "verified"
+    },
+    {
+      "id": "C08",
+      "text": "Historical milestones: 1898 Spanish-American War / Treaty of Paris / Platt Amendment; 1959 Cuban Revolution; Jan 1961 diplomatic rupture & Apr 1961 Bay of Pigs; Feb 1962 comprehensive trade embargo & Oct 1962 Cuban Missile Crisis; Dec 2014 Obama-Raúl Castro thaw; 2026 fuel blockade after U.S. intervention in Venezuela cut oil shipments.",
+      "sources": ["PBS", "CFR", "FIU", "WEF", "AP News", "The Guardian"],
+      "status": "verified"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G01",
+      "description": "Independent public verification (satellite/intelligence evidence) confirming whether the targeted Casablanca warehouses held offensive drones or missiles is not publicly released as of 2026-12-28."
+    },
+    {
+      "id": "G02",
+      "description": "Exact operational launch time differs across reports (~02:00 EST in U.S. summaries vs ~03:10 local time in Cuban official statement)."
+    }
+  ]
+}

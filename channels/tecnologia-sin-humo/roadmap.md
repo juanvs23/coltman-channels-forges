@@ -8,7 +8,7 @@ Régimen: `technical-documentation`. Idioma: `es`. Un canal = un idioma (versió
 - **Promesa (repetible):** "Tomamos una herramienta o sistema y te mostramos cómo funciona por dentro y para qué te sirve de verdad. Sin FOMO, sin humo."
 - **Alcance:** tecnología en general (no solo IA): herramientas, lenguajes, protocolos, sistemas, dev-tools y software.
 - **Ángulo:** "cómo funciona por dentro" + "para qué te sirve en tu día a día" — reduciendo FOMO y humo.
-- **Formato fijo largo (1 episodio = 1 herramienta/lenguaje/sistema):** qué es → cómo funciona y para qué sirve → cuánto te cuesta implementarlo → cómo puedes utilizarlo y cómo te afecta.
+- **Formato fijo largo (1 episodio = 1 herramienta/lenguaje/sistema, `mínimo 15 min`):** qué es → cómo funciona y para qué sirve → cuánto te cuesta implementarlo → cómo puedes utilizarlo y cómo te afecta.
 - **Formato fijo Shorts (1:3, `85–88 s`, máx `90 s`):**
   - **Short 1:** qué es `<herramienta>`.
   - **Short 2:** cómo funciona `<herramienta>` (con referencia breve de qué es).
@@ -22,7 +22,12 @@ Régimen: `technical-documentation`. Idioma: `es`. Un canal = un idioma (versió
 
 ## Voz (fijada)
 
-- **Principal (masculina):** `tecnologia-sin-humo-narrador` — clara, directa, escéptico-sana/anti-humo, con gracia y sarcasmo leve (sin burlas). Cercana: tema denso, no sonar frío/distante. (Voz real pendiente de diseñar/registrar en voice-forge + slug.)
+- **Voz principal (masculina):** `tecnologia-sin-humo-narrador` — clara, directa, escéptico-sana/anti-humo, con gracia y sarcasmo leve (sin burlas). Cercana: tema denso, no sonar frío/distante.
+- **Reglas de narración y prosodia (fijadas 2026-12-27 tras auditoría de WireGuard v2):**
+  1. **Prólogo que vende + Intro del canal (OBLIGATORIO):** abrir en `0–8 s` con golpe/pregunta provocadora (*«¿Sabes qué es una VPN y que por mucho no te vuelve invisible? Y peor… WireGuard. Hoy te lo explicamos en…»*) → disparar el **intro oficial CRT (`logo bc4-8pads-breakout` + nombre `TECNOLOGÍA SIN HUMO` + SFX)** → recién ahí abrir **Bloque `00 · Base`** (si el tema requiere conceptos previos como IP, conexión normal vs VPN o firewall). **Prohibido** abrir con índice o saltarse el intro del canal.
+  2. **Aire real entre conceptos (+10% aprobado 2026-12-27):** líneas cortas (`12–25 palabras`); pausas de **`715–935 ms`** entre ideas densas, **`990–1,210 ms`** antes de un remate o sarcasmo, y **`1,980–2,420 ms`** en cada cambio de pilar (`01→02→03→04`).
+  3. **Rango emocional real (sin voz plana):** prohibido `>50%` de líneas en `calm ≤ 0.25` (WireGuard v2 tuvo `78%`, máx `0.30`). Usar contraste real (`0.40–0.60` en ironía, riesgo y hallazgos, aprobado al oído en `audio-v3-samples/muestras-v3-todas.wav`) respetando la rampa `max_step ≤ 0.25`.
+  4. **SFX en animaciones:** sincronizar `bounce`, `shake`, `whoosh`, `check`, tachaduras y escritura con `assets/sfx/` (`sfx-map.yaml`), subordinado a la voz.
 
 ## Bases (hechas)
 
@@ -49,10 +54,15 @@ Régimen: `technical-documentation`. Idioma: `es`. Un canal = un idioma (versió
 - [x] **Voz diseñada (oído operador, 2026-12-27):** **`Take 0`** aprobada (`metal_db -16.8 dB`, `2156 Hz`, `24.4 s`, `branding/audio/selected/`). `Take 4` en reserva casual. Pendiente: importar/registrar slug en `voice-forge` + `workers/voice-slugs.yaml`.
 - [x] **Identidad visual oficial v1 (`branding/brand.yaml`):** logo `bc4-8pads-breakout` (núcleo blanco `#F2F5F3` con borde negro `2.5px`, 8 pads lima gruesos, check breakout `#8BE02C`, sin anillo en estático), banner **Banco Técnico** `2560×1440` limpio (`safe area 1235×338` verificada), e **intro CRT** aceptados. **Cierre** = reverso por partes del intro (anillo se vacía → check sale → 8 patas se retraen → colapso CRT), sin tarjetas fijas de YouTube.
 - [x] **Kit visual animado (`templates/components/`):** aprobado (pilares, sellos, flujo SVG, timeline, donut %, trazo/tachadura, benchmarks, código/spec, matriz de costo, lower-third). Muestra Pro extra: `preview-infografias-pro.html` (stack por capas, mapa VRAM/RAM, secuencia, diff, comparativa, curva SVG).
-- **Política visual fijada:** **cero fotos de personas**; canal principalmente infográfico (HTML/CSS/SVG animado) + **logos oficiales de proyectos/productos** cuando se nombren (GitHub, Qwen, etc.).
+- **Política visual fijada:** **cero fotos de personas**; canal principalmente infográfico (HTML/CSS/SVG animado) + **logos oficiales de proyectos/productos** cuando se nombren (GitHub, Qwen, Linux, Android, Windows, Apple, WireGuard, etc.).
+- **Regla anti-láminas-perezosas (fijada 2026-12-27 tras QA de WireGuard v3):**
+  1. **Cero texto duplicado:** nunca repetir la frase hablada dentro de la tarjeta y en el subtítulo a la vez. El subtítulo lleva la narración; la pantalla lleva **solo diagrama + etiquetas cortas (`≤ 6` palabras por nodo)**.
+  2. **1 concepto = 1 diagrama visual real (SVG/HTML animado):** si se habla de VPN, dibujar el túnel cifrado + atacante/ISP; si se habla de firewall, dibujar paquetes bloqueados vs permitidos; si se habla de CGNAT, dibujar el muro de IP compartida; si se habla de precios, barras comparativas reales.
+  3. **Logos reales obligatorios:** cada herramienta, SO o proveedor nombrado (`Linux`, `Android`, `iOS`, `Windows`, `macOS`, `WireGuard`, `OpenVPN`, `Tor`, `Hetzner`, `DigitalOcean`, `Mullvad`, `Raspberry Pi`) aparece con su icono/logo vectorial reconocible.
+  4. **Cero tarjetas de párrafo:** prohibido convertir una diapositiva en texto de lectura.
 - [x] **Música aprobada (2026-12-27):** `tech-pulse-clean` (A, default, `114 BPM`, `LRA 3.1`) + `synth-dry-minimal` (B, `118 BPM`, `LRA 4.9`), nivel bajo fijo (`bed_db -6`, `music_gain_db -10.46`).
 - [x] **SFX mapeados (reutilización global, cero duplicados):** `channels/tecnologia-sin-humo/assets/sfx/sfx-map.yaml` apunta a `assets/sfx/` (Pixabay CC) alineado al intro/cierre CRT y a la gramática de infografías (`pop`, `chime`, `click`, `typing`, `key-press`, `whoosh-short`, `riser`, `error`, `impact-bass-1`).
-- [ ] **Piloto E2E (M1)**: 1 episodio (ej. “cómo funciona git por dentro” o “VPN: cómo funciona realmente”) corriendo cadena completa.
+- [x] **Piloto E2E (M1)**: **`WireGuard v6`** (`wireguard-vpn/`, `CQgigpOeAUc`, `48 MB` HEVC) y sus 3 Shorts aprobados, subidos y programados (`2026-12-29 19:00 -05:00`). Pendiente: limpieza `qa-v3/`/`qa-v4/` y archivo a Drive (y espejar IDs de Shorts en `publication.json` si se desea).
 - [ ] **Convención gemelo de idioma** (M5).
 
 ## Notas

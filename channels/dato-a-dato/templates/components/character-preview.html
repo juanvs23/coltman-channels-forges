@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Dato vs Dato — Estudio y Elenco Permanente v2</title>
+<link rel="stylesheet" href="./tokens.css"/>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: #0F1216;
+    color: var(--dd-ink);
+    font-family: var(--dd-font-body);
+    padding: 18px 18px 138px;
+  }
+  .hdr {
+    max-width: 1060px;
+    margin: 0 auto 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .hdr h1 { margin: 0; font-family: var(--dd-font-title); font-size: 20px; }
+  .hdr span { font-family: var(--dd-font-mono); font-size: 12px; color: var(--dd-ink-soft); }
+
+  .stage {
+    max-width: 1060px;
+    margin: 0 auto;
+    aspect-ratio: 16 / 9;
+    background: #14171B;
+    border: 1px solid var(--dd-border-strong);
+    border-radius: 14px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
+  }
+  .studio-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .vignette {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 45%, transparent 48%, rgba(8, 10, 14, 0.65) 100%);
+    pointer-events: none;
+  }
+  .cast {
+    position: absolute;
+    inset: 0 5% 15%;
+    display: grid;
+    grid-template-columns: 1fr 0.48fr 1fr;
+    align-items: end;
+    justify-items: center;
+    z-index: 3;
+  }
+  .char-slot {
+    width: 100%;
+    max-width: 315px;
+    aspect-ratio: 300 / 326;
+    position: relative;
+    filter: drop-shadow(0 16px 24px rgba(0,0,0,0.45));
+  }
+  .badge {
+    position: absolute;
+    top: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: var(--dd-font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding: 3px 11px;
+    border-radius: 999px;
+    background: rgba(16,19,24,0.9);
+    border: 1px solid var(--dd-border);
+  }
+  .badge.dato { color: var(--dd-dato); border-color: rgba(3,247,253,0.5); box-shadow: 0 0 14px rgba(3,247,253,0.18); }
+  .badge.mito { color: var(--dd-mito); border-color: rgba(253,139,3,0.5); box-shadow: 0 0 14px rgba(253,139,3,0.18); }
+
+  .mid-prop { align-self: end; margin-bottom: 18px; text-align: center; }
+  .vs-pill {
+    font-family: var(--dd-font-title);
+    font-weight: 900;
+    font-size: 26px;
+    letter-spacing: 0.08em;
+    color: var(--dd-ink);
+    background: linear-gradient(135deg, #2B241E, #16242A);
+    border: 2px solid var(--dd-border-strong);
+    border-radius: 999px;
+    padding: 5px 15px;
+    display: inline-block;
+    margin-bottom: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  }
+  .sofa { width: 146px; display: block; margin: 0 auto; filter: drop-shadow(0 8px 14px rgba(0,0,0,0.5)); }
+
+  /* Studio broadcast desk anchored along the bottom */
+  .desk {
+    position: absolute;
+    left: 0; right: 0; bottom: 0; height: 15.5%;
+    background: linear-gradient(to bottom, #262A31 0%, #171A1F 26%, #101216 100%);
+    border-top: 2px solid rgba(255,255,255,0.14);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.18);
+    z-index: 4;
+  }
+  .desk::before {
+    content: "";
+    position: absolute;
+    left: 0; width: 50%; top: -2px; height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(253,139,3,0.75), rgba(253,139,3,0.2));
+  }
+  .desk::after {
+    content: "";
+    position: absolute;
+    right: 0; width: 50%; top: -2px; height: 2px;
+    background: linear-gradient(90deg, rgba(3,247,253,0.2), rgba(3,247,253,0.75), transparent);
+  }
+
+  .caption-bar {
+    position: absolute;
+    left: 7%; right: 7%; bottom: 13px;
+    background: rgba(14,17,22,0.92);
+    border: 1px solid var(--dd-border-strong);
+    border-radius: 10px;
+    padding: 9px 15px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 15.5px;
+    z-index: 6;
+  }
+  .cap-tag {
+    font-family: var(--dd-font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    flex-shrink: 0;
+  }
+  .cap-tag.dato { background: rgba(3,247,253,0.16); color: var(--dd-dato); }
+  .cap-tag.mito { background: rgba(253,139,3,0.16); color: var(--dd-mito); }
+  .emo-chip {
+    margin-left: auto;
+    font-family: var(--dd-font-mono);
+    font-size: 11px;
+    color: var(--dd-ink-soft);
+    flex-shrink: 0;
+  }
+
+  .dock {
+    position: fixed;
+    left: 50%;
+    bottom: 14px;
+    transform: translateX(-50%);
+    width: min(1040px, calc(100vw - 24px));
+    background: rgba(18, 21, 26, 0.96);
+    border: 1px solid var(--dd-border-strong);
+    border-radius: 12px;
+    padding: 10px 14px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 12px 34px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    z-index: 99;
+  }
+  .dock-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .dock button, .dock select {
+    background: #2b3038;
+    color: var(--dd-ink);
+    border: 1px solid var(--dd-border);
+    border-radius: 7px;
+    padding: 5px 11px;
+    font-size: 12px;
+    cursor: pointer;
+    font-family: var(--dd-font-body);
+  }
+  .dock button.primary { background: var(--dd-dato); color: #0b0d10; border-color: var(--dd-dato); font-weight: 700; }
+  .dock input[type=range] { flex: 1; min-width: 140px; accent-color: var(--dd-dato); }
+  .mono { font-family: var(--dd-font-mono); font-size: 12px; color: var(--dd-dato); min-width: 68px; text-align: right; }
+  .lbl { font-size: 11px; color: var(--dd-ink-soft); }
+</style>
+</head>
+<body>
+  <div class="hdr">
+    <h1>Dato vs Dato — Estudio Split + Elenco Cel-Shaded v2</h1>
+    <span>MITO (chico, voz v3/take-4 en cola) vs DATO (chica, v3/take-5) · audio + lip-sync RMS</span>
+  </div>
+
+  <div class="stage">
+    <!-- Dual-lit editorial split studio SVG background -->
+    <svg class="studio-bg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="bgWarm" x1="0" y1="0" x2="1" y2="0.4">
+          <stop offset="0%" stop-color="#2E1D12"/>
+          <stop offset="100%" stop-color="#191614"/>
+        </linearGradient>
+        <linearGradient id="bgCool" x1="1" y1="0" x2="0" y2="0.4">
+          <stop offset="0%" stop-color="#0E252D"/>
+          <stop offset="100%" stop-color="#14191F"/>
+        </linearGradient>
+        <radialGradient id="spotMito" cx="22%" cy="18%" r="48%">
+          <stop offset="0%" stop-color="#FD8B03" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#FD8B03" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="spotDato" cx="78%" cy="18%" r="48%">
+          <stop offset="0%" stop-color="#03F7FD" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#03F7FD" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+
+      <!-- Wall split -->
+      <rect x="0" y="0" width="640" height="720" fill="url(#bgWarm)"/>
+      <rect x="640" y="0" width="640" height="720" fill="url(#bgCool)"/>
+      <line x1="640" y1="0" x2="640" y2="620" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+
+      <!-- Subtle acoustic wood slats (MITO side) -->
+      <g opacity="0.16" fill="#FD8B03">
+        <rect x="34" y="0" width="14" height="620"/><rect x="62" y="0" width="14" height="620"/>
+        <rect x="90" y="0" width="14" height="620"/><rect x="118" y="0" width="14" height="620"/>
+      </g>
+      <!-- Subtle blueprint grid (DATO side) -->
+      <g opacity="0.08" stroke="#03F7FD" stroke-width="1">
+        <line x1="640" y1="90" x2="1280" y2="90"/><line x1="640" y1="180" x2="1280" y2="180"/>
+        <line x1="640" y1="270" x2="1280" y2="270"/><line x1="640" y1="360" x2="1280" y2="360"/>
+        <line x1="760" y1="0" x2="760" y2="620"/><line x1="880" y1="0" x2="880" y2="620"/>
+        <line x1="1000" y1="0" x2="1000" y2="620"/><line x1="1120" y1="0" x2="1120" y2="620"/>
+      </g>
+
+      <!-- Warm hanging pendant lamp + shelf props (MITO side) -->
+      <line x1="255" y1="0" x2="255" y2="72" stroke="#100D0B" stroke-width="4"/>
+      <polygon points="222,102 288,102 272,72 238,72" fill="#2A201A" stroke="#0B0D10" stroke-width="4" stroke-linejoin="round"/>
+      <ellipse cx="255" cy="102" rx="33" ry="6" fill="#FFB95E" opacity="0.85"/>
+      <polygon points="224,104 286,104 420,580 90,580" fill="#FD8B03" opacity="0.05"/>
+
+      <!-- Shelf with books & plant (left background) -->
+      <rect x="440" y="210" width="150" height="12" rx="4" fill="#3B2920" stroke="#0B0D10" stroke-width="3.5"/>
+      <rect x="454" y="160" width="18" height="50" rx="2" fill="#8C4B24" stroke="#0B0D10" stroke-width="2.5"/>
+      <rect x="474" y="150" width="22" height="60" rx="2" fill="#465C63" stroke="#0B0D10" stroke-width="2.5"/>
+      <rect x="498" y="168" width="16" height="42" rx="2" fill="#B56E2A" stroke="#0B0D10" stroke-width="2.5"/>
+      <rect x="540" y="182" width="28" height="28" rx="5" fill="#5D4236" stroke="#0B0D10" stroke-width="2.5"/>
+      <path d="M554,182 Q540,160 546,144 Q556,162 554,182 Q568,158 576,148 Q566,166 554,182 Z" fill="#2B8A6E" stroke="#0B0D10" stroke-width="2.2"/>
+
+      <!-- Floating seismograph monitor (DATO side) -->
+      <g transform="translate(708,118)">
+        <rect x="0" y="0" width="212" height="122" rx="10" fill="#0F1B21" stroke="#03F7FD" stroke-width="3" opacity="0.9"/>
+        <rect x="10" y="10" width="192" height="102" rx="6" fill="#081014"/>
+        <line x1="16" y1="61" x2="196" y2="61" stroke="rgba(3,247,253,0.18)" stroke-width="1"/>
+        <path id="seismoWave" d="M16,61 L196,61" fill="none" stroke="#03F7FD" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="20" y="28" font-family="IBM Plex Mono, monospace" font-size="10" fill="#03F7FD" opacity="0.85">ONDA P / ONDA S</text>
+      </g>
+
+      <!-- Wall framed lab poster (right far background) -->
+      <g transform="translate(1078,136)">
+        <rect x="0" y="0" width="128" height="172" rx="6" fill="#132229" stroke="#2B4E5C" stroke-width="4"/>
+        <circle cx="64" cy="68" r="34" fill="none" stroke="#03F7FD" stroke-width="2.5" opacity="0.45"/>
+        <path d="M40,68 Q64,34 88,68 Q64,102 40,68 Z" fill="none" stroke="#03F7FD" stroke-width="2" opacity="0.3"/>
+        <rect x="24" y="124" width="80" height="8" rx="4" fill="#03F7FD" opacity="0.28"/>
+        <rect x="36" y="140" width="56" height="6" rx="3" fill="#9BB0B7" opacity="0.25"/>
+      </g>
+
+      <!-- Ambient spotlight glows -->
+      <rect x="0" y="0" width="1280" height="720" fill="url(#spotMito)"/>
+      <rect x="0" y="0" width="1280" height="720" fill="url(#spotDato)"/>
+
+      <!-- Subtle center DD brand watermark -->
+      <text x="640" y="340" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="900" font-size="210" fill="rgba(255,255,255,0.032)" letter-spacing="-8">DD</text>
+
+      <!-- Deterministic floating dust motes -->
+      <g id="motes" opacity="0.35"></g>
+    </svg>
+
+    <div class="vignette"></div>
+
+    <div class="cast">
+      <div class="char-slot"><span class="badge mito">MITO</span><div id="charMito"></div></div>
+      <div class="mid-prop">
+        <div class="vs-pill">VS</div>
+        <svg class="sofa" viewBox="0 0 146 86">
+          <rect x="16" y="16" width="114" height="40" rx="11" fill="#5A3E31" stroke="#0B0E12" stroke-width="5"/>
+          <path d="M22,20 H124 Q126,28 122,32 H24 Q20,28 22,20 Z" fill="#765342" opacity="0.65"/>
+          <rect x="6" y="36" width="20" height="36" rx="8" fill="#684738" stroke="#0B0E12" stroke-width="5"/>
+          <rect x="120" y="36" width="20" height="36" rx="8" fill="#684738" stroke="#0B0E12" stroke-width="5"/>
+          <rect x="22" y="44" width="102" height="26" rx="7" fill="#7B5645" stroke="#0B0E12" stroke-width="4.5"/>
+          <line x1="73" y1="45" x2="73" y2="69" stroke="#0B0E12" stroke-width="3.5" opacity="0.55"/>
+          <rect x="20" y="70" width="10" height="11" rx="2" fill="#231D1A" stroke="#0B0E12" stroke-width="2.5"/>
+          <rect x="116" y="70" width="10" height="11" rx="2" fill="#231D1A" stroke="#0B0E12" stroke-width="2.5"/>
+        </svg>
+      </div>
+      <div class="char-slot"><span class="badge dato">DATO</span><div id="charDato"></div></div>
+    </div>
+
+    <div class="desk"></div>
+    <div class="caption-bar">
+      <span id="capTag" class="cap-tag mito">MITO</span>
+      <span id="capText">Pulsa ▶ Play para escuchar las voces reales con lip-sync RMS.</span>
+      <span id="emoChip" class="emo-chip"></span>
+    </div>
+  </div>
+
+  <audio id="audio" preload="auto" src="./demo-dialogue.wav"></audio>
+
+  <div class="dock">
+    <div class="dock-row">
+      <button id="playBtn" class="primary">▶ Play</button>
+      <button id="muteBtn">🔊 Audio</button>
+      <input id="slider" type="range" min="0" max="25.7" step="0.033" value="0"/>
+      <span id="timeLbl" class="mono">0.00 s</span>
+    </div>
+    <div class="dock-row">
+      <span class="lbl">Emoción:</span>
+      <select id="emoSel">
+        <option value="auto">Auto (guion real)</option>
+        <option value="happy">happy</option>
+        <option value="surprised">surprised</option>
+        <option value="sad">sad</option>
+        <option value="afraid">afraid</option>
+        <option value="calm">calm</option>
+        <option value="neutral">neutral</option>
+      </select>
+      <span class="lbl">Gesto:</span>
+      <select id="gestSel">
+        <option value="auto">Auto</option>
+        <option value="idle">idle</option>
+        <option value="point">point</option>
+        <option value="shrug">shrug</option>
+        <option value="think">think</option>
+        <option value="cheer">cheer</option>
+      </select>
+      <span class="lbl">Habla:</span>
+      <select id="spkSel">
+        <option value="auto">Auto (audio real)</option>
+        <option value="dato">DATO</option>
+        <option value="mito">MITO</option>
+        <option value="none">Silencio</option>
+      </select>
+    </div>
+  </div>
+
+<script src="./character-rig.js"></script>
+<script>
+  const rigMito = window.DDCharacterRig.mount(document.getElementById("charMito"), { role: "mito", blinkSeed: 1.4 });
+  const rigDato = window.DDCharacterRig.mount(document.getElementById("charDato"), { role: "dato", blinkSeed: 0.0 });
+  const sofaEl = document.querySelector(".sofa");
+  const seismoEl = document.getElementById("seismoWave");
+  const motesEl = document.getElementById("motes");
+  const audio = document.getElementById("audio");
+  const playBtn = document.getElementById("playBtn");
+  const muteBtn = document.getElementById("muteBtn");
+  const slider = document.getElementById("slider");
+  const timeLbl = document.getElementById("timeLbl");
+  const emoSel = document.getElementById("emoSel");
+  const gestSel = document.getElementById("gestSel");
+  const spkSel = document.getElementById("spkSel");
+  const capTag = document.getElementById("capTag");
+  const capText = document.getElementById("capText");
+  const emoChip = document.getElementById("emoChip");
+
+  const MOTES = [
+    [160,180,2.5,0.7,"#FD8B03"], [340,260,2.0,1.9,"#FFB95E"], [490,340,1.8,3.1,"#FD8B03"],
+    [760,290,2.2,0.5,"#03F7FD"], [980,220,2.6,2.2,"#6CFBFF"], [1140,360,1.9,4.0,"#03F7FD"],
+  ];
+
+  let syncData = { fps: 30, duration_s: 25.7, beats: [], mouth: [] };
+  let rafId = null;
+
+  fetch("./demo-lipsync.json?t=" + Date.now())
+    .then(r => r.json())
+    .then(d => {
+      syncData = d;
+      slider.max = String(d.duration_s);
+      render(audio.currentTime || 0);
+    });
+
+  function renderBackground(t, shake) {
+    // Live deterministic seismograph wave trace
+    const pts = [];
+    for (let x = 16; x <= 196; x += 4) {
+      const u = (x - 16) / 180;
+      const amp = shake ? 28 : 9;
+      const y = 61 + Math.sin(u * 26 - t * (shake ? 16 : 6)) * amp * Math.sin(u * Math.PI);
+      pts.push(`${x},${y.toFixed(1)}`);
+    }
+    seismoEl.setAttribute("d", "M" + pts.join(" L"));
+
+    motesEl.innerHTML = MOTES.map(([bx, by, r, ph, col]) => {
+      const x = bx + Math.sin(t * 0.6 + ph) * 14;
+      const y = by + Math.cos(t * 0.5 + ph) * 10;
+      return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}" fill="${col}"/>`;
+    }).join("");
+  }
+
+  function render(t) {
+    const beats = syncData.beats || [];
+    const beat = beats.find(b => t >= b.t0 && t <= b.t1) || null;
+    const frameIdx = Math.min(Math.max(0, Math.floor(t * (syncData.fps || 30))), Math.max(0, (syncData.mouth || []).length - 1));
+    const realMouth = (syncData.mouth && syncData.mouth.length) ? syncData.mouth[frameIdx] : 0;
+
+    const emoOvr = emoSel.value;
+    const gestOvr = gestSel.value;
+    const spkOvr = spkSel.value;
+    const activeSpk = spkOvr === "auto" ? (beat ? beat.spk : "none") : spkOvr;
+
+    const mEmo = emoOvr === "auto" ? (beat ? (beat.spk === "mito" ? beat.emo : beat.otherEmo) : "calm") : emoOvr;
+    const dEmo = emoOvr === "auto" ? (beat ? (beat.spk === "dato" ? beat.emo : beat.otherEmo) : "happy") : emoOvr;
+    const mGest = gestOvr === "auto" ? (beat && beat.spk === "mito" ? beat.gest : "idle") : gestOvr;
+    const dGest = gestOvr === "auto" ? (beat && beat.spk === "dato" ? beat.gest : (beat && beat.otherEmo === "think" ? "think" : "idle")) : gestOvr;
+
+    const useRealMouth = (spkOvr === "auto");
+    const mMouth = activeSpk === "mito" ? (useRealMouth ? realMouth : window.DDCharacterRig.previewMouthAt(t, true)) : 0;
+    const dMouth = activeSpk === "dato" ? (useRealMouth ? realMouth : window.DDCharacterRig.previewMouthAt(t + 0.25, true)) : 0;
+
+    window.DDCharacterRig.setState(rigMito, { t, emotion: mEmo, speaking: activeSpk === "mito", mouth: mMouth, gesture: mGest });
+    window.DDCharacterRig.setState(rigDato, { t, emotion: dEmo, speaking: activeSpk === "dato", mouth: dMouth, gesture: dGest });
+
+    const shake = (t >= 3.85 && t < 7.42);
+    sofaEl.style.transform = `translateX(${(shake ? Math.sin(t * 22) * 10 : 0).toFixed(1)}px) rotate(${(shake ? Math.sin(t * 16) * 2.0 : 0).toFixed(2)}deg)`;
+    renderBackground(t, shake);
+
+    capTag.textContent = activeSpk === "none" ? "PAUSA" : activeSpk.toUpperCase();
+    capTag.className = "cap-tag " + (activeSpk === "dato" ? "dato" : "mito");
+    capText.textContent = emoOvr === "auto" ? (beat ? beat.text : "...") : `Vista manual → emoción: ${emoOvr} · gesto: ${gestOvr}`;
+    emoChip.textContent = beat ? `${beat.spk}:${beat.emo} · m=${realMouth}` : "";
+    timeLbl.textContent = `${t.toFixed(2)} s`;
+  }
+
+  function loop() {
+    const t = audio.currentTime || 0;
+    slider.value = t.toFixed(3);
+    render(t);
+    if (!audio.paused && !audio.ended) rafId = requestAnimationFrame(loop);
+    else { playBtn.textContent = "▶ Play"; rafId = null; }
+  }
+
+  playBtn.addEventListener("click", async () => {
+    if (audio.paused || audio.ended) {
+      if (audio.ended) audio.currentTime = 0;
+      await audio.play();
+      playBtn.textContent = "⏸ Pausa";
+      if (!rafId) rafId = requestAnimationFrame(loop);
+    } else { audio.pause(); playBtn.textContent = "▶ Play"; }
+  });
+  muteBtn.addEventListener("click", () => {
+    audio.muted = !audio.muted;
+    muteBtn.textContent = audio.muted ? "🔇 Mute" : "🔊 Audio";
+  });
+  slider.addEventListener("input", () => { const t = parseFloat(slider.value); audio.currentTime = t; render(t); });
+  audio.addEventListener("ended", () => { playBtn.textContent = "▶ Play"; });
+  [emoSel, gestSel, spkSel].forEach(el => el.addEventListener("change", () => render(audio.currentTime || 0)));
+  render(0);
+</script>
+</body>
+</html>

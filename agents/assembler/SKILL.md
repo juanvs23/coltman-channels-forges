@@ -72,8 +72,14 @@ Yours to decide:
   (2) narration —every line through the voice capability, fragments joined
   with the authored pauses, line spans measured from the fragments manifest;
   (3) music —per-scene cue groups mixed under the narration by
-  `tools/music_mix.py` (below); (4) composition —the composition document
-  (`workers/render.md`) with each scene's image timed to its lines' measured
+  `tools/music_mix.py` (below); (3b) optional SFX —timed effects from the
+  global catalog (`assets/sfx/`, `catalogs/sfx/`) mapped through the channel's
+  `sfx-map.yaml` and mixed onto the voice+music track via `tools/sfx_mix.py`
+  (preserving base duration, never altering authored silences);
+  (4) composition —the composition document
+  (`workers/render.md`) with each scene's still or optional 3D insert clip
+  (via the 3D capability documented in `workers/`, rendered inside the episode
+  folder) timed to its lines' measured
   spans plus authored pauses and the finished mix as its audio track,
   carrying the visual-overlay layers the scene intent declares (crossfades
   between stills, slow Ken Burns movement, the scene's HTML banner and top
@@ -163,7 +169,11 @@ The execution sequence is fixed:
    one cached cue per (type, channel) from the music capability, each group's
    cue mixed under that group's narration by `tools/music_mix.py` with the
    profile's declared ducking envelope passed through, and the mixes placed
-   in order. A refused cue or a refused mix is a named gap that ends the run,
+   in order. When the episode declares SFX cues (`sfx-map.yaml` + timed cues),
+   layer them on top with `tools/sfx_mix.py` (`assets/sfx/` global catalog,
+   base duration preserved). Optional 3D insert clips come from the 3D
+   capability in `workers/` and land inside the episode folder before step 5.
+   A refused cue or a refused mix is a named gap that ends the run,
    never a bed placed by hand.
 3. **Commit the audio artifact.** Write the stage, artifact kind, path and
    observed SHA-256 to `tools/store.py`, together with the capability call's

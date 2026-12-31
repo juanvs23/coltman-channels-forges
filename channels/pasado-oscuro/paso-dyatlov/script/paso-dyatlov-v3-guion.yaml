@@ -1,0 +1,1262 @@
+title: pasado-oscuro/paso-dyatlov-v3
+lines:
+- voice: narrador-qw-a
+  text: El veintiséis de febrero de mil novecientos cincuenta y nueve, un equipo de rescate subió a los montes Urales.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Allí hallaron una tienda de campaña semienterrada en la nieve.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: La lona seguía sujeta a sus estacas, pero estaba rajada desde adentro con cortes largos hechos con cuchillo.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.44
+- voice: narrador-qw-a
+  text: El viento golpeaba la tela suelta y se colaba por la abertura.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Adentro no había nadie.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Quien abrió esa pared ignoró la entrada principal.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Prefirió destrozar el único refugio, que tenían contra una noche de invierno polar.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Junto a la lona quedaron alineadas las botas de cuero, los abrigos pesados, la estufa, las raciones y el dinero del viaje.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Los esquís descansaban clavados bajo el suelo de tela.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Nueve personas habían dormido allí la noche del primero de febrero.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Todas salieron en la oscuridad, en calcetines o con un solo zapato, hacia el borde del bosque.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Ninguna volvió.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Piénsalo un instante.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: En una montaña abierta con temperaturas capaces de congelar el agua en minutos, dejar las botas atrás equivale a aceptar la muerte.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.44
+- voice: narrador-qw-a
+  text: Pero las huellas en la nieve confirmaron que la salida ocurrió en grupo, sin señales claras de pelea.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: ¿Qué clase de amenaza obliga a nueve montañistas entrenados a cortar su propia tienda, y huir descalzos hacia la tormenta?
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.44
+- voice: narrador-qw-a
+  text: Esa pregunta abrió un expediente penal en mil novecientos cincuenta y nueve.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Durante décadas dio lugar a decenas de teorías, rumores de Estado y archivos cerrados bajo llave.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Esta historia separa en orden cada pista del registro real, sin inventar testigos ni adornar la tragedia.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Primero miraremos a las personas que llegaron a esa ladera.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Después abriremos los hallazgos que aparecieron entre febrero y mayo de mil novecientos cincuenta y nueve.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Esto es Pasado Oscuro.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: narrador-qw-a
+  text: Desenterramos lo que el archivo cerró bajo la nieve…, y buscamos la verdad oculta.
+  pause_after_ms: 1450
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: narrador-qw-a
+  text: La ruta comenzó en enero de mil novecientos cincuenta y nueve, en la ciudad industrial de Sverdlovsk, en plena Unión Soviética.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Diez jóvenes vinculados al Instituto Politécnico de los Urales reunieron equipo pesado, para completar una travesía de esquí de categoría tres.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: En la clasificación soviética, ese nivel representaba la exigencia máxima.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Había que cruzar cientos de kilómetros de terreno remoto en pleno invierno, cargando todo lo necesario en la espalda.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Una expedición así exigía permisos oficiales, y un recorrido aprobado punto por punto.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Cada integrante debía demostrar experiencia previa en travesías invernales.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Cuando uno fallaba, el equipo entero frenaba para evaluarlo.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: A la cabeza iba Ígor Diátlov, de veintitrés años.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Estudiaba ingeniería, trazaba los mapas con meses de antelación y diseñaba sus propias estufas portátiles para acampar sobre la nieve.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Junto a él viajaban Zinaída Kolmogórova, Liudmila Dubínina, Aleksandr Kolevátov, Rustem Slobodín, Yuri Krivoníschenko, Yuri Doroshenko y Nikolái Thibeaux-Brignolles.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: También se sumó Semión Zolotariov, de treinta y siete años, un guía experimentado que acababa de unirse al equipo.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Los diarios del grupo revelan un ambiente cotidiano y cálido.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: narrador-qw-a
+  text: Escribían sobre las ampollas en los talones, la leña húmeda que costaba encender y las bromas alrededor del fuego.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: narrador-qw-a
+  text: Liudmila celebraba poder dejar atrás la rutina de la ciudad.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: narrador-qw-a
+  text: Zinaída describía la nieve brillante bajo el sol bajo de enero.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: En las fotografías reveladas semanas después aparecen riendo con mochilas enormes, compartiendo el pan y empujando juntos los trineos.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+- voice: narrador-qw-a
+  text: El viaje en tren los dejó en, los últimos pueblos madereros de la región.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Allí alquilaron un caballo y un trineo, para llevar el equipo más pesado hasta un asentamiento minero casi abandonado.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: En ese punto tomaron la decisión, que marcaría para siempre la memoria del único sobreviviente.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Yuri Yudin, el décimo integrante, arrastraba un dolor fuerte en la espalda y en una pierna.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: El veintiocho de enero de mil novecientos cincuenta y nueve entendió, que seguir en esa ruta de categoría tres podía poner en riesgo a todos.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Guardó sus cosas, abrazó a cada compañero y regresó por el mismo camino hacia la estación de tren.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: Nadie discutió la decisión.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: En el diario quedaron las últimas fotos de, aquel abrazo frente a los árboles cubiertos de escarcha.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: Nadie sospechaba que sería la última vez, que alguien con vida los vería juntos.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: Con nueve miembros en marcha, la expedición dejó el último rastro humano y remontó el valle hacia el norte.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: A partir de ese punto la ruta salía del refugio de los árboles, hacia terreno completamente abierto.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Para confirmar el regreso, habían acordado enviar un telegrama al club deportivo del instituto hacia el doce de febrero.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: El primero de febrero avanzaron con visibilidad cada vez peor.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Los diarios señalan que prepararon un depósito de víveres en el bosque, para aligerar las mochilas en la subida final.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Después comenzaron a trepar por la ladera este del Kholat Syakhl, nombre indígena que suele traducirse como montaña muerta.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Hacia la tarde, la tormenta empeoró y la vista se redujo a pocos metros.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.44
+- voice: narrador-qw-a
+  text: Tenían dos opciones.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Podían bajar de nuevo al bosque, protegerse del viento entre los cedros y perder el desnivel ganado durante horas.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: O podían cavar una plataforma en la pendiente nevada, levantar la tienda allí y ahorrarse repetir la subida al día siguiente.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Eligieron la ladera.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Las fotografías de sus cámaras muestran a los jóvenes inclinados contra la nieve, cavando el hueco para la lona.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Fue la última serie de imágenes que registraron.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Adentro, el espacio era estrecho y largo.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Para ganar sitio y secar la humedad del día, se quitaron las botas y las acomodaron contra las lonas laterales.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Dejaron la estufa desmontada junto a la entrada, comieron restos de carne y pan y anotaron la rutina de la jornada.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: El termómetro se desplomaba, hacia los cuarenta grados bajo cero en plena noche de febrero.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.44
+- voice: narrador-qw-a
+  text: Afuera, la nieve nueva se acumulaba sobre el corte vertical que habían excavado para nivelar el piso.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Adentro, nueve personas exhaustas se acomodaron hombro con hombro esperando el amanecer del día dos.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: En algún momento de aquella madrugada, algo rompió esa calma.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.44
+- voice: narrador-qw-a
+  text: Alguien sacó un cuchillo, y abrió cortes largos en la pared lateral desde el interior.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: En cuestión de segundos, los nueve salieron al hielo sin calzarse, sin abrigarse y sin mirar atrás.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: No dejaron una sola nota.
+  pause_after_ms: 1450
+  emotion:
+    calm: 1.0
+    intensity: 0.26
+- voice: narrador-qw-a
+  text: En Sverdlovsk nadie se alarmó durante los primeros días de retraso.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: En las rutas de invierno era habitual demorarse, cuando el clima cerraba un paso de montaña.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Recién el veinte de febrero, ocho días después de la fecha del telegrama,
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: las familias y el club exigieron una búsqueda oficial.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: El ejército soviético, la policía local y varios grupos de estudiantes voluntarios salieron hacia el norte en esquís y helicópteros.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Durante casi una semana sobrevolaron quebradas vacías, y siguieron viejas marcas de campamento ya cubiertas por la nieve.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: El hallazgo llegó el veintiséis de febrero.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Dos rescatistas encontraron la tienda en la ladera inclinada del Kholat Syakhl.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Estaba medio derrumbada, tapada por una capa dura de nieve compacta.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: En el centro sobresalía una linterna pequeña todavía apoyada sobre la tela.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Abrieron el corte esperando encontrar cuerpos congelados dentro de los sacos.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.44
+- voice: narrador-qw-a
+  text: El interior estaba vacío.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.46
+- voice: narrador-qw-a
+  text: Todo lo esencial seguía en su sitio.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Las botas alineadas, las chamarras dobladas, la comida, el alcohol medicinal, las cámaras y los diarios.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: También aparecieron los mapas de la ruta, y una suma intacta de dinero en efectivo.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Aquel inventario desconcertó a quienes conocían la montaña.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.46
+- voice: narrador-qw-a
+  text: Si hubieran huido por un incendio de la estufa, habrían salido por la puerta intentando rescatar las botas.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Y la estufa ni siquiera estaba encendida.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Si hubieran sufrido un ataque de bandidos o animales salvajes, habría habido sangre en la lona o marcas de forcejeo.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: El interior conservaba el orden de un campamento recién ocupado.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Al salir y examinar los cortes de la tela, la investigación detectó un detalle decisivo.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.46
+- voice: narrador-qw-a
+  text: Las rasgaduras principales iban de adentro hacia afuera.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.46
+- voice: narrador-qw-a
+  text: Primero alguien hizo varios tajos cortos, probablemente para asomarse o comprobar si la pared cedía.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.46
+- voice: narrador-qw-a
+  text: Después rasgó una abertura ancha, que permitía pasar un cuerpo entero en plena oscuridad.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Desde ese hueco partía una fila clara de pisadas, sobre la pendiente nevada.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.46
+- voice: narrador-qw-a
+  text: Unas huellas mostraban pies descalzos; otras llevaban calcetines gruesos o una sola bota de fieltro.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.46
+- voice: narrador-qw-a
+  text: El grupo bajó en línea casi recta hacia el límite del bosque, a un kilómetro y medio de la tienda.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Al menos en los primeros cientos de metros, las marcas iban juntas y paralelas, como si avanzaran en fila y sin dispersarse.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: El veintisiete de febrero los rescatistas siguieron ese rastro, hasta el pie de un enorme cedro siberiano.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Allí hicieron el primer hallazgo mortal.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.44
+- voice: narrador-qw-a
+  text: Bajo las ramas bajas descansaban los cuerpos de Yuri Krivoníschenko, y Yuri Doroshenko.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: Vestían únicamente ropa interior, y las manos y los pies mostraban quemaduras leves causadas por el frío extremo o las brasas.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: A su lado quedaban restos de una fogata pequeña apagada hacía semanas.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.26
+- voice: narrador-qw-a
+  text: Varias ramas del cedro estaban quebradas, hasta cuatro o cinco metros de altura.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Alguien había trepado en la oscuridad, quizá para vigilar la ladera o conseguir madera seca.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: El corte del tronco confirmaba que solo disponían de ramas finas, insuficientes para aguantar una ventisca.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.46
+- voice: narrador-qw-a
+  text: A poca distancia del cedro, subiendo en línea recta de vuelta hacia la tienda, aparecieron otros tres cuerpos.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: Primero hallaron a Ígor Diátlov, tumbado de espaldas con una mano agarrando una rama y la cabeza orientada cuesta arriba.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.26
+- voice: narrador-qw-a
+  text: Más adelante encontraron a Zinaída Kolmogórova, cubierta por una capa fina de nieve.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Y por último apareció Rustem Slobodín, en una postura similar, mirando hacia el campamento en la cresta.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: La posición de esos tres cadáveres, dibujó un mapa claro de la madrugada.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.44
+- voice: narrador-qw-a
+  text: El fuego junto al cedro no bastaba para sobrevivir.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Tres de los más fuertes intentaron regresar, a oscuras, por la ropa y las botas.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Ninguno alcanzó la mitad del camino.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: El frío los venció uno tras otro sobre la pendiente desnuda.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Las autopsias iniciales de estos cinco primeros cuerpos indicaron muerte por hipotermia.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.44
+- voice: narrador-qw-a
+  text: Slobodín presentaba una fisura pequeña en el cráneo, pero los médicos concluyeron que la causa principal seguía siendo la congelación.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: No aparecieron heridas de arma de fuego ni señales de ataque humano.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.26
+- voice: narrador-qw-a
+  text: Durante marzo y abril la nieve siguió cayendo, y sepultó cualquier rastro adicional.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: 'Faltaban cuatro personas: Liudmila Dubínina, Aleksandr Kolevátov, Nikolái Thibeaux-Brignolles y Semión Zolotariov.'
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Recién en mayo de mil novecientos cincuenta y nueve, con el deshielo de primavera, los buscadores descubrieron ramas de pino cortadas sobre la nieve.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Cavaron cuatro metros hacia abajo, dentro de un barranco estrecho atravesado por un arroyo oculto.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.44
+- voice: narrador-qw-a
+  text: Emplearon sondas largas de metal para tantear el terreno metro a metro.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: En el fondo habían improvisado un lecho verde de ramas, para aislarse del suelo helado.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Unos metros más allá, parcialmente sumergidos en el agua del deshielo, aparecieron los últimos cuatro cuerpos.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.44
+- voice: narrador-qw-a
+  text: Lo que registraron las autopsias convirtió el caso en un enigma mundial.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: Tres de las víctimas presentaban traumatismos internos gravísimos.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.26
+- voice: narrador-qw-a
+  text: Thibeaux-Brignolles mostraba una fractura severa en el cráneo.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: Dubínina y Zolotariov tenían múltiples costillas rotas en ambos lados del tórax.
+  pause_after_ms: 520
+  emotion:
+    sad: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: Un daño comparable al impacto de una presión aplastante.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: Pese a esas lesiones internas, la piel apenas mostraba cortes profundos ni hematomas típicos de una pelea.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.46
+- voice: narrador-qw-a
+  text: Además, permanecer meses bajo el agua corriente explicaba los daños en el rostro de Dubínina.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Años después, ese mismo detalle alimentaría las versiones más sensacionalistas.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: En dos prendas de vestir aisladas, el laboratorio detectó trazas ligeras de radiación beta.
+  pause_after_ms: 850
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: narrador-qw-a
+  text: Los cuatro habían tomado ropa de los compañeros fallecidos junto al cedro, para protegerse del frío.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: Las piezas aparecieron en el fondo del barranco, donde se libró la última hora de la tragedia.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: Con nueve cadáveres recuperados y ninguna huella de atacantes externos, la fiscalía soviética cerró el expediente el veintiocho de mayo de mil novecientos cincuenta y nueve.
+  pause_after_ms: 900
+  emotion:
+    sad: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: La resolución oficial atribuyó las muertes a una fuerza natural apremiante, que el grupo no logró superar.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.26
+- voice: narrador-qw-a
+  text: El archivo quedó restringido durante décadas.
+  pause_after_ms: 1450
+  emotion:
+    calm: 1.0
+    intensity: 0.22
+- voice: narrador-qw-a
+  text: Esa frase breve, una fuerza natural apremiante, encendió la imaginación de varias generaciones.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Cuando un gobierno sella un expediente en plena Guerra Fría, el vacío se llena rápido con sospechas.
+  pause_after_ms: 520
+  emotion:
+    disgusted: 1.0
+    intensity: 0.38
+- voice: narrador-qw-a
+  text: Más aún si deja sin explicar unas costillas rotas, sin marcas de golpe en la piel.
+  pause_after_ms: 850
+  emotion:
+    disgusted: 1.0
+    intensity: 0.38
+- voice: narrador-qw-a
+  text: A lo largo de sesenta años circularon decenas de hipótesis.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: 'El problema siempre fue el mismo: explicar la tienda cortada dejaba fuera los huesos rotos del barranco.'
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Explicar las lesiones internas dejaba fuera por qué nadie llevó las botas.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Explicar las prendas quemadas junto al cedro, dejaba fuera la ausencia de huellas extrañas.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Conviene revisar cada hipótesis frente a las actas reales.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: La primera sospecha apuntó hacia los cazadores locales mansi, que habitaban los valles cercanos.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: El nombre de la montaña sonaba amenazante.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Pero la investigación comprobó, que las únicas huellas en la nieve pertenecían a los excursionistas.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: El dinero seguía intacto, faltaban robos y no existía rastro alguno de conflicto con las comunidades locales.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: La segunda teoría señaló pruebas militares secretas, cohetes desviados o armas experimentales.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Testigos lejanos afirmaron haber visto luces en el cielo aquella temporada.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Y la radiación mínima, hallada en dos prendas, avivó aún más la sospecha.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Pero al contrastar esos relatos con la física aparecen grietas serias.
+  pause_after_ms: 850
+  emotion:
+    disgusted: 1.0
+    intensity: 0.38
+- voice: narrador-qw-a
+  text: Una explosión aérea, o una onda expansiva, habría dejado marcas de calor y restos metálicos.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: También habría causado daños simultáneos, tanto en la tienda como en los árboles cercanos.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Sobre la radiación, Krivoníschenko había trabajado en una instalación nuclear cerrada de la región.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Eso explicaba una contaminación mínima en prendas puntuales, sin probar ningún estallido sobre la ladera.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Otra hipótesis habló de infrasonidos creados por, vientos extremos golpeando la cúpula de la montaña.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Según esa idea, vibraciones de muy baja frecuencia podían inducir pánico repentino y desorientación aguda.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: Es una propuesta interesante en laboratorio.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Pero deja sin resolver las fracturas severas, tanto en el cráneo como en el tórax.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: También apareció la pista de la hipotermia extrema, para explicar la poca ropa de algunos cuerpos.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: La medicina forense conoce bien la desnudez paradójica.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: En una fase avanzada de congelación, los vasos sanguíneos fallan y el cerebro recibe una sensación falsa de calor intenso.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: En ese estado de confusión, las víctimas se quitan la ropa que les salva la vida.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Ese proceso ayuda a entender los cuerpos hallados junto al cedro, donde el frío llevaba horas actuando.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Pero no explica el primer minuto, cuando nueve personas sanas decidieron rajar su propia tienda.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: En dos mil diecinueve la Fiscalía General de Rusia reabrió la revisión, técnica del caso tras décadas de peticiones de las familias.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: La regla era estricta.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Solo se aceptarían hipótesis naturales compatibles con la ladera, el viento, la lona y las lesiones registradas.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: En julio de dos mil veinte los fiscales presentaron su conclusión oficial.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Atribuyeron la evacuación y las muertes a una avalancha de placa localizada, agravada por una ventisca cegadora y frío extremo.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Para muchos, la palabra avalancha sonó exagerada al principio.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: La pendiente del Kholat Syakhl parecía demasiado suave para un alud clásico.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Además, la tienda seguía en pie semanas después, sin haber sido arrastrada montaña abajo.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Meses más tarde, investigadores de ETH Zurich publicaron un estudio físico que respondió justo esa objeción.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Sus simulaciones mostraron tres factores combinados la noche del primero de febrero.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Primero, el grupo cortó la pendiente para levantar una plataforma plana, debilitando el soporte superior de la nieve.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Segundo, el viento siguió acumulando nieve nueva durante horas sobre el techo y el borde del corte.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Tercero, la pendiente bastaba para soltar de golpe un bloque compacto y duro sobre la tienda.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: El modelo demostró que una losa pequeña, de pocos metros de ancho, tenía masa suficiente.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Bastaba para golpear lateralmente a quienes dormían apoyados contra los esquís rígidos.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Ese impacto localizado podía fracturar costillas y cráneos con fuerza brutal.
+  pause_after_ms: 520
+  emotion:
+    afraid: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: Casi sin dejar marcas visibles en la piel, ni sepultar toda la ladera.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: En la oscuridad total, oyendo ceder el techo, temieron una segunda caída.
+  pause_after_ms: 520
+  emotion:
+    afraid: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: Cortaron la lona para escapar antes de quedar atrapados.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.48
+- voice: narrador-qw-a
+  text: Una vez afuera, la ventisca borró la tienda en pocos pasos.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Descalzos, heridos y cegados por el viento helado, bajaron buscando el refugio de los árboles.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: En las semanas siguientes, la nieve y el viento borraron la cicatriz del bloque.
+  pause_after_ms: 520
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Cuando llegaron los rescatistas el veintiséis de febrero, la pista principal había desaparecido.
+  pause_after_ms: 850
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: ¿Cierra esto absolutamente cada detalle?
+  pause_after_ms: 950
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: narrador-qw-a
+  text: Aporta la explicación física más coherente documentada hasta hoy, pero respeta el límite del registro.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Lo ocurrido segundo a segundo dentro de, aquella tienda murió con sus nueve ocupantes.
+  pause_after_ms: 1450
+  emotion:
+    calm: 1.0
+    intensity: 0.24
+- voice: narrador-qw-a
+  text: Yuri Yudin sobrevivió al invierno de mil novecientos cincuenta y nueve y vivió hasta dos mil trece.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: Aquel dolor en la pierna, el veintiocho de enero, le regaló más de medio siglo de vida.
+  pause_after_ms: 520
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: Pero nunca lo alejó del todo de los Urales.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: En sus últimos años siguió reuniéndose con las familias, y recordando a los nueve amigos que continuaron sin él hacia la cresta.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: En el paso que hoy lleva el nombre de Diátlov, se levanta un memorial de piedra.
+  pause_after_ms: 520
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: Allí descansan los rostros y los nombres juntos.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: Ígor, Zinaída, Liudmila, Aleksandr, Rustem, Yuri, Yuri, Nikolái y Semión.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: Nueve jóvenes que salieron en enero esperando volver con historias de nieve, y bromas de fogata.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: La fiscalía cerró el caso en dos mil veinte.
+  pause_after_ms: 520
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: Y la física explicó cómo una pequeña losa, en cuestión de minutos, desata una cadena mortal.
+  pause_after_ms: 900
+  emotion:
+    melancholic: 1.0
+    intensity: 0.45
+- voice: narrador-qw-a
+  text: Aun así, la lona sigue rasgada desde adentro.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.4
+- voice: narrador-qw-a
+  text: Y nadie quedó con vida, para contar qué ocurrió en el primer minuto.
+  pause_after_ms: 850
+  emotion:
+    afraid: 1.0
+    intensity: 0.4
+- voice: narrador-qw-a
+  text: Si quieres acompañarme al próximo expediente real, suscríbete a Pasado Oscuro.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: narrador-qw-a
+  text: La próxima historia también empieza con un detalle pequeño, que el archivo nunca pudo borrar.
+  pause_after_ms: 620
+  emotion:
+    calm: 1.0
+    intensity: 0.25

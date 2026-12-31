@@ -1,0 +1,1517 @@
+{
+  "title": "El Silbón — El Umbral (guion terror inmersivo v2, ~30 min)",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "guardian-del-umbral-v2",
+      "text": "¿Alguna vez caminaste de noche por un camino solo y sentiste cómo, de golpe, se callaron todos los grillos?",
+      "file": "line-0000.wav",
+      "duration_s": 6.296,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 1448
+    },
+    {
+      "index": 1,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No es el viento lo que te eriza la nuca. Es lo que se mete en ese silencio. Un silbido largo, fino, quebrado en la punta.",
+      "file": "line-0001.wav",
+      "duration_s": 8.052,
+      "pause_after_ms": 1030,
+      "trimmed_ms": 1411
+    },
+    {
+      "index": 2,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Si lo escuchas pegado al oído, tan fuerte que te vibra el pecho, todavía puedes rezar y seguir andando. Porque entonces anda lejos.",
+      "file": "line-0002.wav",
+      "duration_s": 9.207,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 1567
+    },
+    {
+      "index": 3,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El peligro empieza cuando apenas te llega. Cuando suena como un hilo débil del otro lado de la sabana.",
+      "file": "line-0003.wav",
+      "duration_s": 6.086,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 2018
+    },
+    {
+      "index": 4,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Porque en esa tierra, lo que suena lejos no está lejos. Está parado detrás de tu hombro.",
+      "file": "line-0004.wav",
+      "duration_s": 5.993,
+      "pause_after_ms": 1850,
+      "trimmed_ms": 1553
+    },
+    {
+      "index": 5,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Imagina una noche sin postes, sin motores, sin una sola pared que detenga el horizonte. Solo polvo, oscuridad y un saco lleno de huesos golpeando una espalda flaca.",
+      "file": "line-0005.wav",
+      "duration_s": 10.704,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1626
+    },
+    {
+      "index": 6,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Dicen que el miedo tiene muchas caras, pero en el llano antiguo tiene una sola voz. Y no te avisa para que corras.",
+      "file": "line-0006.wav",
+      "duration_s": 7.999,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1022
+    },
+    {
+      "index": 7,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Te avisa para que te detengas.",
+      "file": "line-0007.wav",
+      "duration_s": 1.9,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1687
+    },
+    {
+      "index": 8,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Esta noche dejamos atrás las luces de tu cuarto. Hay puertas que parecen iguales por fuera y guardan una sombra distinta por dentro.",
+      "file": "line-0008.wav",
+      "duration_s": 8.338,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1717
+    },
+    {
+      "index": 9,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Estás cruzando... El Umbral.",
+      "file": "line-0009.wav",
+      "duration_s": 2.125,
+      "pause_after_ms": 2800,
+      "trimmed_ms": 1103
+    },
+    {
+      "index": 10,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Apaga por un instante todo lo que brilla en tu habitación. Quédate solo con la idea de una casa de barro y palma perdida en mitad de la nada.",
+      "file": "line-0010.wav",
+      "duration_s": 8.463,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1951
+    },
+    {
+      "index": 11,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Afuera no hay carreteras ni faroles. Cuando el sol cae detrás de los moriches, la noche se traga el camino entero en menos de diez minutos.",
+      "file": "line-0011.wav",
+      "duration_s": 8.733,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 1530
+    },
+    {
+      "index": 12,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En una casa así, la única defensa contra la oscuridad era el fuego del fogón y una lámpara de querosene colgando de un horcón gastado.",
+      "file": "line-0012.wav",
+      "duration_s": 8.538,
+      "pause_after_ms": 1080,
+      "trimmed_ms": 1923
+    },
+    {
+      "index": 13,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y adentro vivía un hombre llamado Ramón. Trabajaba la sabana antes de que cantara el primer gallo y volvía cuando ya no se distinguía la cerca del monte.",
+      "file": "line-0013.wav",
+      "duration_s": 8.896,
+      "pause_after_ms": 1080,
+      "trimmed_ms": 2005
+    },
+    {
+      "index": 14,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tenía las manos agrietadas como tierra seca, la espalda vencida por el lazo y una paciencia que muchos confundían con debilidad.",
+      "file": "line-0014.wav",
+      "duration_s": 7.893,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 2208
+    },
+    {
+      "index": 15,
+      "voice": "guardian-del-umbral-v2",
+      "text": "A su lado estaba su mujer, que conocía cada crujido de la madera y sabía leer el humor de su hijo solo por la forma en que cerraba la puerta.",
+      "file": "line-0015.wav",
+      "duration_s": 8.456,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 1807
+    },
+    {
+      "index": 16,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Porque el hijo era la única sombra que no salía del patio. Jacinto.",
+      "file": "line-0016.wav",
+      "duration_s": 4.752,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1912
+    },
+    {
+      "index": 17,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Desde niño lo criaron sin decirle nunca que no. Si lloraba por la noche, le daban el último pan. Si rompía una tinaja, nadie levantaba la voz.",
+      "file": "line-0017.wav",
+      "duration_s": 10.256,
+      "pause_after_ms": 1030,
+      "trimmed_ms": 727
+    },
+    {
+      "index": 18,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En el llano viejo todos sabían que un árbol torcido desde tierno termina buscando el suelo. Pero en aquella casa nadie quiso mirar cómo crecía la rama.",
+      "file": "line-0018.wav",
+      "duration_s": 10.557,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1343
+    },
+    {
+      "index": 19,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Una semana antes de que todo se rompiera, un viejo peón de paso pidió agua en el corral. No quiso entrar al techo ni sentarse en la banca.",
+      "file": "line-0019.wav",
+      "duration_s": 8.612,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1651
+    },
+    {
+      "index": 20,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Mientras bebía del totumo, miró a Jacinto recostado del horcón con una sonrisa burlona. El viejo bajó la mano y el agua se derramó en el polvo.",
+      "file": "line-0020.wav",
+      "duration_s": 10.927,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 927
+    },
+    {
+      "index": 21,
+      "voice": "guardian-del-umbral-v2",
+      "text": "«Cuide al muchacho, don Ramón», le murmuró al oído cuando Jacinto se dio la vuelta. «A esa clase de hambre no se le da comida. Se le da freno.»",
+      "file": "line-0021.wav",
+      "duration_s": 8.848,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 1926
+    },
+    {
+      "index": 22,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Ramón solo asintió con tristeza. Nunca había sabido negarle nada al único hijo que le quedaba vivo.",
+      "file": "line-0022.wav",
+      "duration_s": 8.2,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 2063
+    },
+    {
+      "index": 23,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Dos noches después, sin fiebre ni mordida de culebra, amaneció muerta la mula mansa del corral. Tenía los ojos abiertos y las patas rígidas apuntando hacia el monte.",
+      "file": "line-0023.wav",
+      "duration_s": 11.792,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 944
+    },
+    {
+      "index": 24,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Nadie escuchó un ladrido esa madrugada. Ninguna cerca apareció rota. Solo un hilo fino de ceniza húmeda cruzando la puerta del patio.",
+      "file": "line-0024.wav",
+      "duration_s": 8.382,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 2078
+    },
+    {
+      "index": 25,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Jacinto pateó el polvo con desprecio y dijo que había sido un animal viejo. Pero esa tarde ya no se atrevió a salir solo después de las seis.",
+      "file": "line-0025.wav",
+      "duration_s": 9.136,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1557
+    },
+    {
+      "index": 26,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cuando Jacinto cumplió los años suficientes para cargar un cuchillo y sostener la mirada, el capricho ya no era de niño.",
+      "file": "line-0026.wav",
+      "duration_s": 7.56,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 1856
+    },
+    {
+      "index": 27,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Era soberbia pura. Una hambre que nunca se llenaba y un desprecio silencioso por el hombre que le daba techo.",
+      "file": "line-0027.wav",
+      "duration_s": 7.706,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1559
+    },
+    {
+      "index": 28,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Aquella tarde de octubre, el aire se quedó quieto desde las cuatro. Ni una hoja se movía en los almendrones. Era un calor pesado, como de tormenta retenida.",
+      "file": "line-0028.wav",
+      "duration_s": 10.91,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 909
+    },
+    {
+      "index": 29,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Los perros del corral no ladraban. Estaban echados bajo la mesa de madera, pegando la quijada a la tierra fría, mirando hacia el camino vacío.",
+      "file": "line-0029.wav",
+      "duration_s": 9.339,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1922
+    },
+    {
+      "index": 30,
+      "voice": "guardian-del-umbral-v2",
+      "text": "A la hora de la cena, Jacinto entró sin quitarse el sombrero y se dejó caer en la silla junto al fogón.",
+      "file": "line-0030.wav",
+      "duration_s": 6.834,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 2268
+    },
+    {
+      "index": 31,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La madre sirvió el plato de siempre: yuca tibia, caldo claro y un trozo pequeño de carne salada.",
+      "file": "line-0031.wav",
+      "duration_s": 6.716,
+      "pause_after_ms": 1030,
+      "trimmed_ms": 1667
+    },
+    {
+      "index": 32,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Jacinto miró el plato un segundo. Luego lo empujó tan fuerte que el caldo rodó por las tablas y cayó sobre el barro del suelo.",
+      "file": "line-0032.wav",
+      "duration_s": 8.799,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1824
+    },
+    {
+      "index": 33,
+      "voice": "guardian-del-umbral-v2",
+      "text": "«No quiero sobras», murmuró con los dientes apretados. «Hoy quiero asaduras de venado. Frescas. Del monte.»",
+      "file": "line-0033.wav",
+      "duration_s": 9.012,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1089
+    },
+    {
+      "index": 34,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La madre abrió la boca para pedirle calma, pero Ramón le puso una mano encima del brazo. Una mano pesada y cansada.",
+      "file": "line-0034.wav",
+      "duration_s": 8.796,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1502
+    },
+    {
+      "index": 35,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Ya no quedaba casi luz en el cielo. Cazar a esa hora era meterse en la boca de la noche sin ver ni los troncos caídos.",
+      "file": "line-0035.wav",
+      "duration_s": 9.226,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 991
+    },
+    {
+      "index": 36,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Aun así, Ramón tomó la escopeta vieja, revisó el morral, miró un instante la cara dura de su hijo y cruzó el umbral hacia el pastizal.",
+      "file": "line-0036.wav",
+      "duration_s": 9.408,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 1970
+    },
+    {
+      "index": 37,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Jacinto no esperó en la casa. Cuando la sombra de su padre se perdió en el camino de tierra, tomó el cuchillo de monte y caminó detrás de él.",
+      "file": "line-0037.wav",
+      "duration_s": 8.992,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1190
+    },
+    {
+      "index": 38,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Paso a paso. Sin hacer ruido entre la paja seca. Como alguien que ya lleva una decisión negra dando vueltas en la cabeza.",
+      "file": "line-0038.wav",
+      "duration_s": 8.196,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1823
+    },
+    {
+      "index": 39,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Allá atrás, en el porche del hato, la lámpara de querosene empezó a temblar sola aunque no soplaba ni un hilo de aire.",
+      "file": "line-0039.wav",
+      "duration_s": 7.174,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 2207
+    },
+    {
+      "index": 40,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La madre se quedó mirando el camino oscuro hasta que los ojos le ardieron. De vez en cuando se le escapaba el nombre de Ramón en voz baja.",
+      "file": "line-0040.wav",
+      "duration_s": 9.537,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1643
+    },
+    {
+      "index": 41,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Solo respondía el crujido remoto de una cerca y el golpe sordo de las ramas altas del monte.",
+      "file": "line-0041.wav",
+      "duration_s": 6.16,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 2385
+    },
+    {
+      "index": 42,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En el camino de cacería, la noche se hizo tan espesa que el hombre mayor apenas distinguía las huellas del ganado.",
+      "file": "line-0042.wav",
+      "duration_s": 6.935,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 2121
+    },
+    {
+      "index": 43,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Pasaron una hora. Dos. Ningún venado cruzó el claro. Solo un búho blanco pasó en silencio sobre sus cabezas y se perdió entre los árboles torcidos.",
+      "file": "line-0043.wav",
+      "duration_s": 10.499,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1239
+    },
+    {
+      "index": 44,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Ramón suspiró y se detuvo junto a un tronco retorcido para encender un fuego pequeño con ramas húmedas. No quería volver todavía con las manos vacías.",
+      "file": "line-0044.wav",
+      "duration_s": 9.807,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 2012
+    },
+    {
+      "index": 45,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No se dio cuenta de que, a diez pasos entre la maleza, había un par de ojos fijos en su nuca.",
+      "file": "line-0045.wav",
+      "duration_s": 5.401,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1936
+    },
+    {
+      "index": 46,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La leña chisporroteó. Una columna delgada de humo gris subió hacia las nubes oscuras.",
+      "file": "line-0046.wav",
+      "duration_s": 6.019,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 1481
+    },
+    {
+      "index": 47,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y fue entonces cuando se escuchó una rama quebrarse detrás de él.",
+      "file": "line-0047.wav",
+      "duration_s": 3.68,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 1951
+    },
+    {
+      "index": 48,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Ramón se volvió despacio, esperando encontrar a un perro perdido o a un peón vecino. Pero el rostro que alumbró el fogón era el de su propio hijo.",
+      "file": "line-0048.wav",
+      "duration_s": 9.841,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 1896
+    },
+    {
+      "index": 49,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Jacinto tenía la camisa empapada de sudor frío y los ojos brillantes de una fiebre que no venía del cansancio.",
+      "file": "line-0049.wav",
+      "duration_s": 6.618,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 2600
+    },
+    {
+      "index": 50,
+      "voice": "guardian-del-umbral-v2",
+      "text": "«¿Dónde está la presa?», preguntó en un susurro seco.",
+      "file": "line-0050.wav",
+      "duration_s": 3.347,
+      "pause_after_ms": 1600,
+      "trimmed_ms": 1924
+    },
+    {
+      "index": 51,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Ramón bajó los hombros. «Esta noche no salió nada, muchacho. Mañana volvemos con luz.»",
+      "file": "line-0051.wav",
+      "duration_s": 6.531,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 2246
+    },
+    {
+      "index": 52,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Por un segundo, el mundo entero pareció encogerse alrededor de las brasas.",
+      "file": "line-0052.wav",
+      "duration_s": 4.728,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1692
+    },
+    {
+      "index": 53,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Jacinto miró el tronco torcido. Miró las manos vacías del padre. Y algo por dentro se terminó de romper para siempre.",
+      "file": "line-0053.wav",
+      "duration_s": 8.492,
+      "pause_after_ms": 2400,
+      "trimmed_ms": 2003
+    },
+    {
+      "index": 54,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Lo que pasó bajo aquel árbol retorcido nadie lo vio con ojos vivos. Pero la sabana guarda las cosas que los hombres quieren olvidar.",
+      "file": "line-0054.wav",
+      "duration_s": 8.456,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1842
+    },
+    {
+      "index": 55,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Hubo un grito corto que no alcanzó a cruzar la primera cerca. Después, el ruido sordo de una fogata pisoteada con rabia.",
+      "file": "line-0055.wav",
+      "duration_s": 7.929,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 1974
+    },
+    {
+      "index": 56,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cuando el silencio volvió a caer sobre el monte, el viento arrastró humo helado hacia el oeste. Y el cielo se cerró sin dejar ver ni una estrella.",
+      "file": "line-0056.wav",
+      "duration_s": 8.51,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 2392
+    },
+    {
+      "index": 57,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Dos horas después, la puerta del hato se abrió despacio. Jacinto entró cargando un bulto envuelto en tela oscura.",
+      "file": "line-0057.wav",
+      "duration_s": 7.816,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 1518
+    },
+    {
+      "index": 58,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Lo dejó sobre la mesa de madera con un golpe húmedo. Ni una sola palabra. Solo tenía los dedos manchados y la mirada perdida en la llama de la vela.",
+      "file": "line-0058.wav",
+      "duration_s": 9.581,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1518
+    },
+    {
+      "index": 59,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La madre se acercó temblando. Pensó que el padre había logrado cazar a última hora y se había quedado afuera amarrando el caballo.",
+      "file": "line-0059.wav",
+      "duration_s": 8.415,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1569
+    },
+    {
+      "index": 60,
+      "voice": "guardian-del-umbral-v2",
+      "text": "«¿Y tu papá?», preguntó con la voz apagada. Jacinto no levantó la cara. «Se quedó atrás», contestó.",
+      "file": "line-0060.wav",
+      "duration_s": 7.217,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1166
+    },
+    {
+      "index": 61,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La olla hirvió en silencio. El olor llenó el cuarto de barro, pero no era el olor de siempre. Había algo espeso, amargo, que se pegaba en la garganta.",
+      "file": "line-0061.wav",
+      "duration_s": 9.866,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 1152
+    },
+    {
+      "index": 62,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Fue el abuelo —el viejo ciego que dormía en el rincón junto al fogón— el primero en entenderlo sin ver nada.",
+      "file": "line-0062.wav",
+      "duration_s": 7.421,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 2123
+    },
+    {
+      "index": 63,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Olfateó el aire. Sus dedos secos apretaron el borde de la banca. Y empezó a temblar como si el invierno entero hubiera entrado por la ventana.",
+      "file": "line-0063.wav",
+      "duration_s": 9.516,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1420
+    },
+    {
+      "index": 64,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cuando la madre buscó con la vista el pañuelo azul que Ramón llevaba siempre amarrado al cuello, lo encontró caído entre los leños del patio.",
+      "file": "line-0064.wav",
+      "duration_s": 9.272,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 2419
+    },
+    {
+      "index": 65,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No gritó. El dolor verdadero, cuando te arranca el suelo de golpe, no siempre sale en grito. A veces se queda clavado en el pecho como una espina helada.",
+      "file": "line-0065.wav",
+      "duration_s": 10.276,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 940
+    },
+    {
+      "index": 66,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Levantó los ojos hacia Jacinto. Y la cara de la mujer cambió de golpe, como si hubiera envejecido veinte años en una sola respiración.",
+      "file": "line-0066.wav",
+      "duration_s": 8.046,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 2287
+    },
+    {
+      "index": 67,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El abuelo se puso de pie apoyado en la pared. Mandó buscar las cuerdas del corral y los látigos de cuero.",
+      "file": "line-0067.wav",
+      "duration_s": 7.328,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1450
+    },
+    {
+      "index": 68,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Pero Jacinto no peleó. Ya no tenía rabia en los ojos. Solo una quietud rara, como si recién hubiera entendido el tamaño de lo que había roto.",
+      "file": "line-0068.wav",
+      "duration_s": 9.047,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1414
+    },
+    {
+      "index": 69,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Lo ataron al horcón frente a la casa. Le lavaron las heridas con agua helada y ají picante, para que el ardor no lo dejara dormir nunca más.",
+      "file": "line-0069.wav",
+      "duration_s": 9.314,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1541
+    },
+    {
+      "index": 70,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y antes de soltarlo hacia la sabana vacía, el viejo se acercó tanto a su oreja que Jacinto sintió su aliento frío.",
+      "file": "line-0070.wav",
+      "duration_s": 7.465,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 2113
+    },
+    {
+      "index": 71,
+      "voice": "guardian-del-umbral-v2",
+      "text": "«Escúchame bien. Vas a cargar en la espalda los huesos de tu padre por toda la eternidad.»",
+      "file": "line-0071.wav",
+      "duration_s": 6.278,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 2058
+    },
+    {
+      "index": 72,
+      "voice": "guardian-del-umbral-v2",
+      "text": "«No vas a encontrar casa que te reciba ni noche que te esconda. Y donde pares a descansar, que no se te olvide por qué caminas.»",
+      "file": "line-0072.wav",
+      "duration_s": 7.898,
+      "pause_after_ms": 1430,
+      "trimmed_ms": 2203
+    },
+    {
+      "index": 73,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Luego soltaron al perro negro del patio —el flaco, el que casi no ladraba nunca—. Un perro tureco de costillas marcadas y ojos amarillos.",
+      "file": "line-0073.wav",
+      "duration_s": 9.56,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1771
+    },
+    {
+      "index": 74,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El animal se lanzó tras él entre la neblina. Jacinto corrió hacia los esteros sin mirar atrás, con la espalda ardiendo y el saco golpeándole los hombros.",
+      "file": "line-0074.wav",
+      "duration_s": 9.588,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1395
+    },
+    {
+      "index": 75,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Primero perdió el sombrero y lo recogió hecho jirones. Después perdió el peso de la carne en las mejillas y los brazos.",
+      "file": "line-0075.wav",
+      "duration_s": 8.61,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1445
+    },
+    {
+      "index": 76,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Pasaron las semanas. Pasaron los meses. La gente de los hatos vecinos dejó de buscar un cuerpo en los caños.",
+      "file": "line-0076.wav",
+      "duration_s": 7.465,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 1196
+    },
+    {
+      "index": 77,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Pero en las noches de luna baja empezaron a encontrar huellas demasiado largas en el barro fresco. Pies descalzos que se hundían más de la cuenta.",
+      "file": "line-0077.wav",
+      "duration_s": 10.464,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1273
+    },
+    {
+      "index": 78,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y junto a las huellas, el ruido seco de algo duro rozando la tela húmeda de un saco.",
+      "file": "line-0078.wav",
+      "duration_s": 6.194,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1631
+    },
+    {
+      "index": 79,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Clac. Clac. Clac.",
+      "file": "line-0079.wav",
+      "duration_s": 2.379,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 964
+    },
+    {
+      "index": 80,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Como huesos contándose uno por uno en la oscuridad.",
+      "file": "line-0080.wav",
+      "duration_s": 4.12,
+      "pause_after_ms": 1600,
+      "trimmed_ms": 1906
+    },
+    {
+      "index": 81,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Hasta que una madrugada, junto a una cruz de piedra en lo alto de la loma, un peón juró que lo vio pasar sin tocar el pasto.",
+      "file": "line-0081.wav",
+      "duration_s": 6.946,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1959
+    },
+    {
+      "index": 82,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Demasiado alto para ser un hombre. Demasiado flaco para estar vivo.",
+      "file": "line-0082.wav",
+      "duration_s": 4.242,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1458
+    },
+    {
+      "index": 83,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y cuando aquel bulto pasó frente al claro de luna, abrió la boca y soltó un silbido que heló el agua del bebedero.",
+      "file": "line-0083.wav",
+      "duration_s": 7.282,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1856
+    },
+    {
+      "index": 84,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No era el silbido alegre de un llanero volviendo a casa. Era una nota larga que subía despacio, se quebraba arriba y caía hacia la nada.",
+      "file": "line-0084.wav",
+      "duration_s": 8.791,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1589
+    },
+    {
+      "index": 85,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El primer pueblo que lo escuchó fue una aldea pequeña a tres leguas del río. Una viuda que velaba el fuego escuchó el silbido justo cuando apagó la última brasa.",
+      "file": "line-0085.wav",
+      "duration_s": 10.46,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1441
+    },
+    {
+      "index": 86,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Pensó que era un borracho perdiendo la vereda y se acercó a la ventana de madera para pedirle que siguiera de largo.",
+      "file": "line-0086.wav",
+      "duration_s": 6.858,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 2163
+    },
+    {
+      "index": 87,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cuando abrió la rendija apenas dos dedos, el aire que entró olía a tierra removida y a trapo mojado.",
+      "file": "line-0087.wav",
+      "duration_s": 6.526,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 2495
+    },
+    {
+      "index": 88,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No había nadie a la altura de sus ojos. El patio estaba vacío bajo la luna. Solo el viento moviendo las hojas secas del almendrón.",
+      "file": "line-0088.wav",
+      "duration_s": 8.822,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1441
+    },
+    {
+      "index": 89,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Entonces levantó la mirada un poco más… hasta el borde del techo de palma. Y allí, agazapado sobre el horcón, un rostro sin color la miraba hacia abajo.",
+      "file": "line-0089.wav",
+      "duration_s": 9.886,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 1213
+    },
+    {
+      "index": 90,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tenía un saco enorme doblado sobre la espalda y una mano larga, huesuda, apoyada en la madera vieja sin hacer un solo ruido.",
+      "file": "line-0090.wav",
+      "duration_s": 8.06,
+      "pause_after_ms": 1380,
+      "trimmed_ms": 1994
+    },
+    {
+      "index": 91,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La mujer soltó la madera, cerró el postigo de golpe y rezó de rodillas hasta que el primer canto de los gallos partió la madrugada.",
+      "file": "line-0091.wav",
+      "duration_s": 8.672,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 1463
+    },
+    {
+      "index": 92,
+      "voice": "guardian-del-umbral-v2",
+      "text": "A la mañana siguiente, cuando los vecinos subieron a ver si había sido un sueño, el horcón tenía cinco arañazos profundos marcados en la palma seca.",
+      "file": "line-0092.wav",
+      "duration_s": 9.088,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 2046
+    },
+    {
+      "index": 93,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Fue esa misma tarde cuando en cada puerta del camino aparecieron ristras de ajíes rojos atadas con cabuya y un perro flaco amarrado junto al farol.",
+      "file": "line-0093.wav",
+      "duration_s": 9.086,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 2048
+    },
+    {
+      "index": 94,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Desde aquella noche, en toda la llanura que cruza el río y se abre hacia el otro lado, todos aprendieron una sola lección.",
+      "file": "line-0094.wav",
+      "duration_s": 7.76,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1981
+    },
+    {
+      "index": 95,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Nunca le hagas caso a la distancia del silbido. Él no viene a avisarte que se acerca. Viene a medir si todavía te queda aliento.",
+      "file": "line-0095.wav",
+      "duration_s": 7.957,
+      "pause_after_ms": 2400,
+      "trimmed_ms": 1586
+    },
+    {
+      "index": 96,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Casi un siglo después, cuando la historia ya solo se contaba en voz baja junto a los fogones, hubo un hombre que creyó que era un cuento para asustar niños.",
+      "file": "line-0096.wav",
+      "duration_s": 8.725,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1770
+    },
+    {
+      "index": 97,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Se llamaba Tomás. Arreaba ganado entre las dos orillas del Arauca y presumía de no haber corrido jamás delante de una sombra.",
+      "file": "line-0097.wav",
+      "duration_s": 8.383,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 1160
+    },
+    {
+      "index": 98,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Aquella madrugada de noviembre, la lluvia lo sorprendió antes de llegar al paso del río. El agua bajaba negra y lenta, cubierta por una niebla tan espesa que borraba la otra orilla.",
+      "file": "line-0098.wav",
+      "duration_s": 11.339,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1757
+    },
+    {
+      "index": 99,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En el embarcadero había una canoa vieja amarrada con un mecate podrido. Tomás dudó un instante. La noche olía a barro mojado y a humo frío, aunque no había casa en dos leguas.",
+      "file": "line-0099.wav",
+      "duration_s": 10.794,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1699
+    },
+    {
+      "index": 100,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Pero en el otro lado lo esperaba su mujer, sola en la casa de la loma con una vela encendida detrás de la ventana. Así que encendió el farol y cruzó.",
+      "file": "line-0100.wav",
+      "duration_s": 9.705,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1556
+    },
+    {
+      "index": 101,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Del otro lado se abría el estero inundado. Un espejo oscuro donde la luna menguante parecía flotar partida en dos entre los moriches.",
+      "file": "line-0101.wav",
+      "duration_s": 9.275,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1464
+    },
+    {
+      "index": 102,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No había viento. Ni una rana cantaba en el juncal. Hasta las chicharras, que no se callan ni bajo tormenta, estaban mudas.",
+      "file": "line-0102.wav",
+      "duration_s": 8.51,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1753
+    },
+    {
+      "index": 103,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tomás ajustó el sombrero y caminó con el farol pegado a la cintura. La luz ámbar apenas iluminaba tres pasos de fango.",
+      "file": "line-0103.wav",
+      "duration_s": 8.517,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 1584
+    },
+    {
+      "index": 104,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Fue entonces cuando lo escuchó por primera vez.",
+      "file": "line-0104.wav",
+      "duration_s": 2.577,
+      "pause_after_ms": 1600,
+      "trimmed_ms": 1846
+    },
+    {
+      "index": 105,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Un silbido clarito, pegado casi al agua. Sonaba tan alto y tan cerca que Tomás soltó un respiro de alivio y hasta dejó escapar una media sonrisa nerviosa.",
+      "file": "line-0105.wav",
+      "duration_s": 10.545,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1309
+    },
+    {
+      "index": 106,
+      "voice": "guardian-del-umbral-v2",
+      "text": "«Si es el que dicen los viejos», pensó, «entonces todavía anda lejos.»",
+      "file": "line-0106.wav",
+      "duration_s": 4.927,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1412
+    },
+    {
+      "index": 107,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Apretó el paso por la trocha estrecha de juncos. El agua le mojaba las botas. La llama del farol temblaba dentro del vidrio sucio.",
+      "file": "line-0107.wav",
+      "duration_s": 9.251,
+      "pause_after_ms": 1130,
+      "trimmed_ms": 1488
+    },
+    {
+      "index": 108,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Diez minutos después volvió a sonar. Pero esta vez fue distinto.",
+      "file": "line-0108.wav",
+      "duration_s": 4.5,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1491
+    },
+    {
+      "index": 109,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Ya no le sacudió el pecho. Llegó bajito. Muy lejos. Como si alguien estuviera silbando con los labios apretados al otro lado de la laguna.",
+      "file": "line-0109.wav",
+      "duration_s": 8.571,
+      "pause_after_ms": 1430,
+      "trimmed_ms": 1332
+    },
+    {
+      "index": 110,
+      "voice": "guardian-del-umbral-v2",
+      "text": "A Tomás se le heló el estómago. El sombrero le pesó de repente en la frente.",
+      "file": "line-0110.wav",
+      "duration_s": 4.538,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1685
+    },
+    {
+      "index": 111,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Recordó la voz de su abuelo en el porche, años atrás: «Cuando se escuche fino como un suspiro, no mires para atrás. No corras. Porque correr solo lo despierta.»",
+      "file": "line-0111.wav",
+      "duration_s": 10.948,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 1626
+    },
+    {
+      "index": 112,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tomás intentó obligar a sus piernas a seguir adelante, pero detrás de su propio chapoteo en el barro escuchó un segundo ruido.",
+      "file": "line-0112.wav",
+      "duration_s": 7.86,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 2044
+    },
+    {
+      "index": 113,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Un sonido rítmico. Seco. Que no pertenecía al agua ni a la madera.",
+      "file": "line-0113.wav",
+      "duration_s": 4.389,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1672
+    },
+    {
+      "index": 114,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Clac. Clac. Clac.",
+      "file": "line-0114.wav",
+      "duration_s": 2.18,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1013
+    },
+    {
+      "index": 115,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cuando Tomás se detenía, el ruido se detenía.",
+      "file": "line-0115.wav",
+      "duration_s": 3.14,
+      "pause_after_ms": 1600,
+      "trimmed_ms": 1608
+    },
+    {
+      "index": 116,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cuando daba un paso, el golpe seco de los huesos caía un instante después del suyo.",
+      "file": "line-0116.wav",
+      "duration_s": 5.732,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 1965
+    },
+    {
+      "index": 117,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Levantó apenas el farol sin girar el cuello. La luz cayó sobre la cerca de alambre a su izquierda y sobre los juncos altos a su derecha.",
+      "file": "line-0117.wav",
+      "duration_s": 8.64,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1379
+    },
+    {
+      "index": 118,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No había nada frente a él. Nada más que el camino embarrado subiendo hacia la capilla vieja del pueblo.",
+      "file": "line-0118.wav",
+      "duration_s": 6.621,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1715
+    },
+    {
+      "index": 119,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La capilla llevaba años cerrada por la humedad y el salitre. Una sola vela temblaba detrás del ventanal alto, como si alguien la dejara encendida cada noche por costumbre.",
+      "file": "line-0119.wav",
+      "duration_s": 10.153,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1666
+    },
+    {
+      "index": 120,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En la plaza vacía no se movía ni el polvo. Tomás pasó pegado a la pared de barro, mirando de reojo las tablas podridas de la entrada.",
+      "file": "line-0120.wav",
+      "duration_s": 8.688,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1853
+    },
+    {
+      "index": 121,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Allí fue donde el viejo sacristán había muerto tres inviernos antes. Decían que se negó a abrir la puerta cuando alguien pidió posada pasada la medianoche.",
+      "file": "line-0121.wav",
+      "duration_s": 9.64,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1692
+    },
+    {
+      "index": 122,
+      "voice": "guardian-del-umbral-v2",
+      "text": "A la mañana siguiente lo encontraron sentado en la última banca, con el rosario apretado hasta blanquear los dedos y las puertas del altar abiertas de par en par.",
+      "file": "line-0122.wav",
+      "duration_s": 9.164,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 1854
+    },
+    {
+      "index": 123,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Nadie pudo explicar cómo había cedido la tranca desde afuera sin astillar ni una sola tabla.",
+      "file": "line-0123.wav",
+      "duration_s": 5.521,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 2258
+    },
+    {
+      "index": 124,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tomás aceleró el paso al escuchar su propia respiración rebotando contra los muros de la plaza.",
+      "file": "line-0124.wav",
+      "duration_s": 5.574,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 2483
+    },
+    {
+      "index": 125,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Justo cuando dobló la esquina del callejón, la vela del ventanal de la capilla se apagó de golpe.",
+      "file": "line-0125.wav",
+      "duration_s": 5.178,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1648
+    },
+    {
+      "index": 126,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y en esa oscuridad nueva, algo demasiado largo se desprendió de la sombra de la cruz de piedra y empezó a seguirlo por el barro.",
+      "file": "line-0126.wav",
+      "duration_s": 7.74,
+      "pause_after_ms": 1380,
+      "trimmed_ms": 1397
+    },
+    {
+      "index": 127,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tomás no corrió todavía. Se obligó a contar sus propios pasos para no perder la cabeza: diez, veinte, treinta pasos hasta la cerca de su casa.",
+      "file": "line-0127.wav",
+      "duration_s": 10.316,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1062
+    },
+    {
+      "index": 128,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En el paso veintisiete, el frío le atravesó la ruana como si el invierno entero le hubiera respirado en la espalda.",
+      "file": "line-0128.wav",
+      "duration_s": 7.079,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 2104
+    },
+    {
+      "index": 129,
+      "voice": "guardian-del-umbral-v2",
+      "text": "No quiso mirar. Pero la sombra de su propio farol se estiró sobre el suelo mojado… y junto a ella, pegada al hombro, se estiró otra sombra el doble de alta.",
+      "file": "line-0129.wav",
+      "duration_s": 10.936,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1440
+    },
+    {
+      "index": 130,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Con un sombrero ancho y un bulto deforme colgándole de la espalda.",
+      "file": "line-0130.wav",
+      "duration_s": 4.231,
+      "pause_after_ms": 1430,
+      "trimmed_ms": 1876
+    },
+    {
+      "index": 131,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Pero al llegar a la esquina del poste torcido —el mismo donde los vecinos colgaban una ristra de ajíes rojos y una lámpara de guardia—, el aire se volvió hielo.",
+      "file": "line-0131.wav",
+      "duration_s": 10.82,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1510
+    },
+    {
+      "index": 132,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Entonces el silbido no vino del estero. Vino pegado a la copa de su sombrero.",
+      "file": "line-0132.wav",
+      "duration_s": 5.733,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 1686
+    },
+    {
+      "index": 133,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Finísimo. Helado. Igual que un hilo de metal rozándole la nuca.",
+      "file": "line-0133.wav",
+      "duration_s": 4.868,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 960
+    },
+    {
+      "index": 134,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tomás corrió sin pensar en el consejo de nadie. Saltó el corral, cruzó el patio oscuro y golpeó la puerta de su casa con los puños cerrados.",
+      "file": "line-0134.wav",
+      "duration_s": 9.097,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 1445
+    },
+    {
+      "index": 135,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Su mujer abrió de un tirón. Él entró sin aire, echó el pasador de hierro y apagó de un soplo la vela de la mesa.",
+      "file": "line-0135.wav",
+      "duration_s": 7.273,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 1307
+    },
+    {
+      "index": 136,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En el cuarto no se escuchaba más que el corazón de los dos latiendo contra el silencio de madera.",
+      "file": "line-0136.wav",
+      "duration_s": 5.798,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 2422
+    },
+    {
+      "index": 137,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Afuera, junto al poste de los ajíes, el perro negro de la casa se levantó con el pelo erizado y enseñó los colmillos hacia la oscuridad.",
+      "file": "line-0137.wav",
+      "duration_s": 8.674,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 904
+    },
+    {
+      "index": 138,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Por la rendija de la ventana entró un haz azul de luna. Y allí, cortando la luz de la capilla vacía, apareció la sombra.",
+      "file": "line-0138.wav",
+      "duration_s": 8.97,
+      "pause_after_ms": 1380,
+      "trimmed_ms": 1607
+    },
+    {
+      "index": 139,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tan alta que la copa del sombrero rozaba el alero del techo. Tan delgada que la luz parecía atravesarle el pecho.",
+      "file": "line-0139.wav",
+      "duration_s": 8.18,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 957
+    },
+    {
+      "index": 140,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Se quedó parada frente a la puerta trancada. Despacio, inclinó la cabeza y bajó el saco hacia el suelo de barro.",
+      "file": "line-0140.wav",
+      "duration_s": 6.892,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1885
+    },
+    {
+      "index": 141,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El perro gruñó una vez. Dos. Se lanzó hacia la cerca… y se frenó en seco, gimiendo como si hubiera visto una pared invisible.",
+      "file": "line-0141.wav",
+      "duration_s": 8.949,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 873
+    },
+    {
+      "index": 142,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tomás apretó los ojos esperando que la puerta cediera. Pasaron los minutos. Una hora entera que pareció no acabarse nunca.",
+      "file": "line-0142.wav",
+      "duration_s": 8.551,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1631
+    },
+    {
+      "index": 143,
+      "voice": "guardian-del-umbral-v2",
+      "text": "En medio de esa oscuridad, sin poder evitarlo, le volvió una noche que llevaba diez años enterrando debajo de la tierra.",
+      "file": "line-0143.wav",
+      "duration_s": 7.801,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1533
+    },
+    {
+      "index": 144,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La noche en que su propio padre, ya enfermo y con la tos rota, le pidió que lo llevara en el caballo al pueblo antes de la lluvia.",
+      "file": "line-0144.wav",
+      "duration_s": 8.6,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 2337
+    },
+    {
+      "index": 145,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y Tomás, joven y soberbio, le dijo que no tenía tiempo. Que se esperara al domingo. Que no iba a perder la fiesta del río por un viejo que siempre exageraba.",
+      "file": "line-0145.wav",
+      "duration_s": 11.7,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1872
+    },
+    {
+      "index": 146,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Al domingo siguiente ya no hubo caballo que ensillar ni camino que hacer. Solo cuatro tablas sin cepillar y un botón de nácar partido que el padre apretaba en el puño.",
+      "file": "line-0146.wav",
+      "duration_s": 11.481,
+      "pause_after_ms": 1480,
+      "trimmed_ms": 1777
+    },
+    {
+      "index": 147,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Tomás nunca le contó a su mujer por qué jamás volvía a pasar por la capilla de noche. Tampoco le contó por qué dejaba una silla vacía en la mesa cada noviembre.",
+      "file": "line-0147.wav",
+      "duration_s": 11.539,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 1755
+    },
+    {
+      "index": 148,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y ahora, al otro lado de la madera, el peso del saco volvió a rozar el pasador de hierro. Como alguien que no viene a pedir venganza… sino a contar los huesos.",
+      "file": "line-0148.wav",
+      "duration_s": 10.748,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 1106
+    },
+    {
+      "index": 149,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Uno. Dos. Tres. Cuatro.",
+      "file": "line-0149.wav",
+      "duration_s": 2.08,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1229
+    },
+    {
+      "index": 150,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La voz de su mujer se quebró en un murmullo: «¿Cuántos años llevas cargando eso, Tomás?». Él no pudo responder. Solo lloró sin hacer ruido.",
+      "file": "line-0150.wav",
+      "duration_s": 9.685,
+      "pause_after_ms": 1430,
+      "trimmed_ms": 1809
+    },
+    {
+      "index": 151,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Afuera solo se escuchó una vez el chasquido lento del saco volviendo a subir sobre el hombro.",
+      "file": "line-0151.wav",
+      "duration_s": 6.44,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 1106
+    },
+    {
+      "index": 152,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y luego, el sonido de dos pies descalzos alejándose despacio por la sabana vacía.",
+      "file": "line-0152.wav",
+      "duration_s": 5.86,
+      "pause_after_ms": 1430,
+      "trimmed_ms": 1280
+    },
+    {
+      "index": 153,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Cuando empezó a blanquear el cielo en el corredor abandonado, Tomás quitó el pasador con las manos temblorosas.",
+      "file": "line-0153.wav",
+      "duration_s": 6.586,
+      "pause_after_ms": 1550,
+      "trimmed_ms": 1994
+    },
+    {
+      "index": 154,
+      "voice": "guardian-del-umbral-v2",
+      "text": "La niebla se estaba abriendo sobre el llano. No había nadie en el camino. El poste con los ajíes seguía intacto.",
+      "file": "line-0154.wav",
+      "duration_s": 7.887,
+      "pause_after_ms": 1180,
+      "trimmed_ms": 1215
+    },
+    {
+      "index": 155,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Pero justo frente al umbral de su puerta, sobre la tabla húmeda, había una marca larga de polvo blanco.",
+      "file": "line-0155.wav",
+      "duration_s": 7.08,
+      "pause_after_ms": 1330,
+      "trimmed_ms": 1906
+    },
+    {
+      "index": 156,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y al agacharse, Tomás encontró un solo botón de nácar partido por la mitad… el mismo que su propio padre había perdido la noche en que discutieron sin volver a hablarse.",
+      "file": "line-0156.wav",
+      "duration_s": 10.325,
+      "pause_after_ms": 1800,
+      "trimmed_ms": 1134
+    },
+    {
+      "index": 157,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Comprendió entonces algo peor que haberlo visto.",
+      "file": "line-0157.wav",
+      "duration_s": 3.095,
+      "pause_after_ms": 1600,
+      "trimmed_ms": 2094
+    },
+    {
+      "index": 158,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El Silbón no había tocado su puerta por el camino del estero. Se había detenido allí porque reconoció lo que Tomás llevaba guardado en el pecho desde hacía diez años.",
+      "file": "line-0158.wav",
+      "duration_s": 10.902,
+      "pause_after_ms": 1480,
+      "trimmed_ms": 2229
+    },
+    {
+      "index": 159,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y desde aquella madrugada, cada vez que baja el sol en los llanos, Tomás deja la lámpara encendida… pero nunca cierra del todo el pasador.",
+      "file": "line-0159.wav",
+      "duration_s": 9.749,
+      "pause_after_ms": 2400,
+      "trimmed_ms": 1826
+    },
+    {
+      "index": 160,
+      "voice": "guardian-del-umbral-v2",
+      "text": "El amanecer termina llegando sobre cualquier sabana, por larga que haya sido la noche.",
+      "file": "line-0160.wav",
+      "duration_s": 4.913,
+      "pause_after_ms": 1280,
+      "trimmed_ms": 1914
+    },
+    {
+      "index": 161,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Porque El Silbón nunca ha salido a cazar inocentes. En los llanos se sabe bien a quién busca: al borracho que levanta la mano en su casa, al que traiciona sin mirar atrás, y sobre todo al hijo que le da la espalda a quien le dio la vida.",
+      "file": "line-0161.wav",
+      "duration_s": 14.409,
+      "pause_after_ms": 1500,
+      "trimmed_ms": 1044
+    },
+    {
+      "index": 162,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Y ahí está el verdadero horror de su condena: ninguno de los que hoy carga en su saco empezó siendo un monstruo. Empezaron siendo apenas un poco fríos, un poco egoístas… hasta que una noche descubrieron que no huían de Jacinto, sino de un espejo.",
+      "file": "line-0162.wav",
+      "duration_s": 24.14,
+      "pause_after_ms": 1850,
+      "trimmed_ms": 1993
+    },
+    {
+      "index": 163,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Puedes cerrar tus ventanas, apagar las luces y convencerte de que el llano queda demasiado lejos de tu casa.",
+      "file": "line-0163.wav",
+      "duration_s": 6.555,
+      "pause_after_ms": 1230,
+      "trimmed_ms": 1909
+    },
+    {
+      "index": 164,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Pero esta noche, cuando todo el ruido de tu calle se apague… presta atención al aire.",
+      "file": "line-0164.wav",
+      "duration_s": 5.748,
+      "pause_after_ms": 1750,
+      "trimmed_ms": 1636
+    },
+    {
+      "index": 165,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Si escuchas un silbido muy lejos… no corras.",
+      "file": "line-0165.wav",
+      "duration_s": 3.501,
+      "pause_after_ms": 1600,
+      "trimmed_ms": 1724
+    },
+    {
+      "index": 166,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Porque acabas de salir… de El Umbral.",
+      "file": "line-0166.wav",
+      "duration_s": 2.578,
+      "pause_after_ms": 1950,
+      "trimmed_ms": 731
+    },
+    {
+      "index": 167,
+      "voice": "guardian-del-umbral-v2",
+      "text": "Esta noche la puerta se cierra tras el silencio… y otras historias volverán a encontrarte aquí, en El Umbral.",
+      "file": "line-0167.wav",
+      "duration_s": 7.141,
+      "pause_after_ms": 2200,
+      "trimmed_ms": 2194
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>S04e — Comparación retórica — En Contexto</title>
+<style>
+  :root{
+    --ec-bg:#F4F5F2; --ec-bg-grid:rgba(20,25,31,0.06); --ec-surface:#FFFFFF; --ec-surface-alt:#E8ECEF;
+    --ec-ink:#14191F; --ec-ink-soft:#4A5563; --ec-blue:#1E5B84; --ec-blue-soft:#D6E7F2;
+    --ec-red:#D63B2F; --ec-red-bg:#FDEAE8; --ec-green:#167A5B; --ec-yellow:#F2C94C;
+    --crisis:#B91C1C; --crisis-bg:#FBEAEA;
+    --ec-font-display:'Montserrat','Liberation Sans','Arial Black',sans-serif;
+    --ec-font-body:'Inter','Liberation Sans','Arial',sans-serif;
+    --ec-font-mono:'JetBrains Mono','Liberation Mono','Courier New',monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:var(--ec-bg);font-family:var(--ec-font-body);color:var(--ec-ink)}
+  #stage{position:relative;width:1920px;height:1080px;overflow:hidden;background-color:var(--ec-bg);
+    background-image:linear-gradient(to right,var(--ec-bg-grid) 1.5px,transparent 1.5px),linear-gradient(to bottom,var(--ec-bg-grid) 1.5px,transparent 1.5px);
+    background-size:64px 64px;}
+  .edge-l{position:absolute;left:0;top:0;bottom:0;width:14px;background:var(--ec-blue);z-index:30}
+  .edge-r{position:absolute;right:0;top:0;bottom:0;width:14px;background:var(--crisis);z-index:30}
+  .progress-rail{position:absolute;top:0;left:14px;right:14px;height:7px;background:rgba(20,25,31,.1);z-index:35}
+  .progress-fill{height:100%;width:0%;background:var(--ec-yellow)}
+  .topbar{position:absolute;top:30px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center;z-index:20}
+  .brand{position:relative;display:inline-flex;align-items:center;gap:14px;background:var(--ec-ink);color:#fff;font-family:var(--ec-font-display);font-weight:900;font-size:24px;letter-spacing:.04em;padding:10px 22px 10px 12px;border-radius:14px;box-shadow:6px 6px 0 var(--ec-blue)}
+  .brand::after{content:"";position:absolute;top:-6px;right:-6px;width:15px;height:15px;border-radius:50%;background:var(--crisis);border:3px solid var(--ec-bg)}
+  .brand-mark{width:38px;height:38px}
+  .sec-pill{background:var(--ec-surface);color:var(--ec-ink);border:3px solid var(--ec-ink);border-radius:14px;box-shadow:5px 5px 0 var(--crisis);padding:10px 20px;font-family:var(--ec-font-mono);font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase}
+  .crisis-badge{display:inline-flex;align-items:center;gap:10px;margin-left:14px;background:var(--crisis);color:#fff;border:3px solid #7F1212;border-radius:10px;padding:8px 14px;font-family:var(--ec-font-mono);font-weight:900;font-size:16px;letter-spacing:.08em;box-shadow:4px 4px 0 rgba(20,25,31,.25)}
+  .crisis-badge .dot{width:10px;height:10px;border-radius:50%;background:#fff}
+
+  .headline-wrap{position:absolute;left:70px;top:112px;right:70px;z-index:10;display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--ec-font-mono);font-size:16px;font-weight:800;color:var(--crisis);text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+  .eyebrow i{width:14px;height:14px;border-radius:4px;background:var(--crisis);display:inline-block}
+  .h1{font-family:var(--ec-font-display);font-weight:900;font-size:46px;line-height:1.05;letter-spacing:-.025em;color:var(--ec-ink)}
+  .h1 .hl{background:linear-gradient(to bottom,transparent 12%,#F7D9D8 12%,#F7D9D8 92%,transparent 92%);padding:0 8px;border-radius:6px}
+  .dek{font-size:18px;color:var(--ec-ink-soft);max-width:620px;line-height:1.35;text-align:right}
+
+  .main{position:absolute;left:64px;right:64px;top:205px;bottom:175px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .col{background:var(--ec-surface);border:4px solid var(--ec-ink);border-radius:22px;display:flex;flex-direction:column;overflow:hidden;min-height:0}
+  .col.left{box-shadow:8px 8px 0 #6B7280}
+  .col.right{box-shadow:8px 8px 0 var(--crisis)}
+  .col-head{padding:18px 24px 14px;border-bottom:3px solid var(--ec-ink);display:flex;align-items:center;justify-content:space-between;gap:14px}
+  .col.left .col-head{background:linear-gradient(180deg,#F6F7F8 0%,#EEF1F4 100%)}
+  .col.right .col-head{background:linear-gradient(180deg,#FFF7F7 0%,#FBEFEF 100%)}
+  .who{display:flex;align-items:center;gap:14px}
+  .avatar{width:58px;height:58px;border-radius:16px;border:3px solid var(--ec-ink);display:flex;align-items:center;justify-content:center;font-family:var(--ec-font-display);font-weight:900;font-size:20px;box-shadow:3px 3px 0 rgba(20,25,31,.15)}
+  .avatar.m{background:#E5E7EB;color:#374151}
+  .avatar.d{background:var(--crisis-bg);color:var(--crisis)}
+  .name{font-family:var(--ec-font-display);font-weight:900;font-size:30px;line-height:1;letter-spacing:-.01em}
+  .role{font-family:var(--ec-font-mono);font-size:12px;font-weight:800;color:var(--ec-ink-soft);margin-top:5px;letter-spacing:.05em;text-transform:uppercase}
+  .status-pill{font-family:var(--ec-font-mono);font-size:12px;font-weight:900;padding:8px 12px;border-radius:8px;border:2px solid;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+  .status-pill.gray{background:#F3F4F6;color:#374151;border-color:#9CA3AF}
+  .status-pill.red{background:var(--crisis-bg);color:var(--crisis);border-color:#E8BABA}
+
+  .rows{padding:14px 20px 12px;display:flex;flex-direction:column;gap:8px;flex:1;min-height:0}
+  .row{display:grid;grid-template-columns:170px 1fr;gap:12px;align-items:stretch}
+  .row-label{background:var(--ec-surface-alt);border:2.5px solid #D3DADF;border-radius:12px;padding:12px 12px;display:flex;flex-direction:column;justify-content:center}
+  .row-label .rl{font-family:var(--ec-font-mono);font-size:12px;font-weight:900;color:var(--ec-ink);text-transform:uppercase;letter-spacing:.05em;line-height:1.35}
+  .row-label .rl-sub{font-size:11px;color:var(--ec-ink-soft);margin-top:4px;font-family:var(--ec-font-mono);font-weight:700}
+  .row-body{background:#fff;border:2.5px solid #D6DDE3;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;justify-content:center;min-height:0}
+  .row-body .mainline{font-family:var(--ec-font-display);font-size:21px;font-weight:800;line-height:1.2;color:var(--ec-ink)}
+  .row-body .mainline .q{color:var(--crisis)}
+  .row-body .detail{margin-top:5px;font-size:14px;line-height:1.35;color:var(--ec-ink-soft)}
+  .row-body .detail strong{color:var(--ec-ink)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .chip{font-family:var(--ec-font-mono);font-size:11px;font-weight:800;padding:5px 9px;border-radius:7px;border:2px solid;letter-spacing:.02em}
+  .chip.dark{background:#F3F4F6;color:#374151;border-color:#C9CED4}
+  .chip.red{background:var(--crisis-bg);color:#A61B1B;border-color:#EBBDBD}
+  .chip.blue{background:var(--ec-blue-soft);color:#1E5B84;border-color:#B7D3E4}
+  .chip.gold{background:#FFF8DB;color:#7A5A00;border-color:#E8D58A}
+
+  .split-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .mini-box{background:#fff;border:2.5px solid #D6DDE3;border-radius:12px;padding:12px 14px}
+  .mini-box .mb-label{font-family:var(--ec-font-mono);font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+  .mini-box .mb-label.pre{color:#B45309}
+  .mini-box .mb-label.post{color:var(--crisis)}
+  .mini-box .mainline{font-family:var(--ec-font-display);font-size:18px;font-weight:800;line-height:1.2;color:var(--ec-ink)}
+  .mini-box .detail{margin-top:5px;font-size:13px;line-height:1.35;color:var(--ec-ink-soft)}
+
+  /* bottom */
+  .bottom{position:absolute;left:64px;right:64px;bottom:20px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;z-index:20}
+  .source-ribbon{display:inline-flex;align-items:center;gap:12px;font-family:var(--ec-font-mono);font-size:15px;color:var(--ec-ink-soft);padding-bottom:8px}
+  .source-pill{background:var(--ec-blue);color:#fff;font-weight:800;padding:5px 12px;border-radius:8px;font-size:14px}
+  .csis-banner{max-width:1220px;background:#FFF8DB;border:3px solid #8A6A00;border-radius:14px;box-shadow:5px 5px 0 rgba(20,25,31,.12);padding:12px 18px;display:flex;gap:14px;align-items:flex-start}
+  .csis-tag{background:#8A6A00;color:#fff;font-family:var(--ec-font-mono);font-size:13px;font-weight:900;padding:6px 10px;border-radius:7px;letter-spacing:.04em;flex-shrink:0}
+  .csis-text{font-size:16px;line-height:1.35;color:#5C4700}
+  .csis-text strong{color:#3D2F00}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="edge-l"></div><div class="edge-r"></div>
+  <div class="progress-rail"><div class="progress-fill" id="pfill"></div></div>
+  <div class="topbar">
+    <div style="display:flex;align-items:center;gap:10px">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 460 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="26" y="26" width="408" height="408" rx="64" fill="#14191F"/>
+          <rect x="78" y="274" width="268" height="58" rx="14" fill="#F2C94C"/>
+          <circle cx="204" cy="212" r="96" fill="#14191F" stroke="#FFFFFF" stroke-width="30"/>
+          <circle cx="204" cy="212" r="32" fill="#F2C94C"/>
+          <line x1="274" y1="282" x2="342" y2="350" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+          <circle cx="386" cy="74" r="44" fill="#D63B2F" stroke="#F4F5F2" stroke-width="14"/>
+        </svg>
+        EN CONTEXTO
+      </div>
+      <div class="crisis-badge"><span class="dot" id="crisisDot"></span>CRISIS</div>
+    </div>
+    <div class="sec-pill">04e · RETÓRICA Y CÁLCULO</div>
+  </div>
+
+  <div class="headline-wrap">
+    <div>
+      <div class="eyebrow"><i></i>Comparación de posturas pre/post-ataque</div>
+      <div class="h1">Dos líderes, <span class="hl">dos cálculos distintos</span></div>
+    </div>
+    <div class="dek">La retórica previa no predijo la misma respuesta: el contexto institucional y militar pesa tanto como el discurso.</div>
+  </div>
+
+  <div class="main">
+    <!-- MADURO -->
+    <div class="col left" id="colL">
+      <div class="col-head">
+        <div class="who">
+          <div class="avatar m">NM</div>
+          <div>
+            <div class="name">Nicolás Maduro</div>
+            <div class="role">Venezuela · antes de la captura (pre-captura)</div>
+          </div>
+        </div>
+        <div class="status-pill gray">CAPTURADO 3 ENE 2026</div>
+      </div>
+      <div class="rows">
+        <div class="row" id="l1">
+          <div class="row-label"><div class="rl">Momento</div><div class="rl-sub">ventana crítica</div></div>
+          <div class="row-body">
+            <div class="mainline">Pre-captura (antes del 3 ene 2026)</div>
+            <div class="detail">Escalada de presión estadounidense sobre Caracas y despliegue de señales militares.</div>
+          </div>
+        </div>
+        <div class="row" id="l2">
+          <div class="row-label"><div class="rl">Retórica pública</div><div class="rl-sub">mensaje dominante</div></div>
+          <div class="row-body">
+            <div class="mainline"><span class="q">“Resistencia total”</span></div>
+            <div class="detail">Discurso de desafío máximo: movilización nacional y promesa de confrontación ante cualquier intervención.</div>
+            <div class="chips">
+              <span class="chip dark">resistencia total</span>
+              <span class="chip dark">soberanía / antiimperialismo</span>
+            </div>
+          </div>
+        </div>
+        <div class="row" id="l3">
+          <div class="row-label"><div class="rl">Postura operativa</div><div class="rl-sub">señal militar / civil</div></div>
+          <div class="row-body">
+            <div class="mainline">Milicias + extracción encubierta</div>
+            <div class="detail">Apuesta por <strong>milicias</strong> y aparato de lealtad; reportes de preparación para <strong>extracción encubierta</strong> / rutas de escape ante un escenario de captura.</div>
+            <div class="chips">
+              <span class="chip dark">milicias</span>
+              <span class="chip gold">extracción encubierta</span>
+            </div>
+          </div>
+        </div>
+        <div class="row" id="l4">
+          <div class="row-label"><div class="rl">Resultado</div><div class="rl-sub">lo que ocurrió</div></div>
+          <div class="row-body">
+            <div class="mainline">La retórica no evitó la captura</div>
+            <div class="detail">Operation Absolute Resolve lo capturó junto a Cilia Flores el <strong>3 ene 2026</strong>.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DIAZ-CANEL -->
+    <div class="col right" id="colR">
+      <div class="col-head">
+        <div class="who">
+          <div class="avatar d">DC</div>
+          <div>
+            <div class="name">Miguel Díaz-Canel</div>
+            <div class="role">Cuba · antes y después del ataque (pre/post-ataque)</div>
+          </div>
+        </div>
+        <div class="status-pill red">EN EL PODER · 28 DIC 2026</div>
+      </div>
+      <div class="rows">
+        <div class="row" id="r1">
+          <div class="row-label"><div class="rl">Momento</div><div class="rl-sub">dos fases</div></div>
+          <div class="row-body" style="padding:8px 10px">
+            <div class="split-row">
+              <div class="mini-box">
+                <div class="mb-label pre">PRE-ATAQUE</div>
+                <div class="mainline" style="font-size:17px">Disuasión verbal máxima</div>
+              </div>
+              <div class="mini-box">
+                <div class="mb-label post">POST-ATAQUE</div>
+                <div class="mainline" style="font-size:17px">Condena contenida</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row" id="r2">
+          <div class="row-label"><div class="rl">Retórica pública</div><div class="rl-sub">pre-ataque</div></div>
+          <div class="row-body">
+            <div class="mainline">“<span class="q">Infierno en la tierra</span>”, “<span class="q">Gaza silenciosa</span>”, “<span class="q">precio final</span>”</div>
+            <div class="detail">Lenguaje de resistencia extrema ante una posible intervención; desafío antiimperialista y llamado a movilización y defensa civil.</div>
+            <div class="chips">
+              <span class="chip red">desafío antiimperialista</span>
+              <span class="chip red">“infierno en la tierra”</span>
+              <span class="chip red">“Gaza silenciosa”</span>
+              <span class="chip red">“precio final”</span>
+            </div>
+          </div>
+        </div>
+        <div class="row" id="r3">
+          <div class="row-label"><div class="rl">Postura operativa</div><div class="rl-sub">post-ataque</div></div>
+          <div class="row-body">
+            <div class="mainline">Condena contenida + control de escalada</div>
+            <div class="detail">Denuncia “golpe limitado, totalmente injustificado”; activa <strong>Consejos de Defensa</strong> y apela a la ONU, pero evita dar pretextos para escalar (retiene legítima defensa).</div>
+            <div class="chips">
+              <span class="chip blue">condena contenida</span>
+              <span class="chip blue">Consejos de Defensa / ONU</span>
+              <span class="chip gold">evitar pretexto</span>
+            </div>
+          </div>
+        </div>
+        <div class="row" id="r4">
+          <div class="row-label"><div class="rl">Lectura</div><div class="rl-sub">señal estratégica</div></div>
+          <div class="row-body">
+            <div class="mainline">Disuasión retórica ≠ respuesta automática</div>
+            <div class="detail">El discurso duro de antes convivió con una respuesta calculada después del golpe limitado.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div class="source-ribbon"><span class="source-pill">FUENTE</span> Cubadebate · El País · Granma · CSIS · CNN</div>
+    <div class="csis-banner" id="csis">
+      <span class="csis-tag">CSIS · CAVEAT</span>
+      <div class="csis-text"><strong>no cuadros idénticos:</strong> PCC + GAESA más institucionalizados que el entorno personalista de Maduro. Comparar retórica ayuda, pero no sustituye el análisis de estructura de poder.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const DURATION = 12;
+  const pfill = document.getElementById('pfill');
+  const crisisDot = document.getElementById('crisisDot');
+  const colL = document.getElementById('colL');
+  const colR = document.getElementById('colR');
+  const csis = document.getElementById('csis');
+  const lIds=['l1','l2','l3','l4'];
+  const rIds=['r1','r2','r3','r4'];
+  function clamp01(v){return Math.max(0,Math.min(1,v));}
+  function easeOut(t){t=clamp01(t);return 1-Math.pow(1-t,3);}
+  function pop(el,t,start,dur,dy){dy=dy||16;const p=easeOut((t-start)/dur);el.style.opacity=p.toFixed(3);el.style.transform=`translateY(${((1-p)*dy).toFixed(1)}px)`;}
+  function render(t){
+    t=Math.max(0,Math.min(DURATION,Number(t)||0));
+    pfill.style.width=((t/DURATION)*100).toFixed(2)+'%';
+    crisisDot.style.opacity=(0.35+0.65*(0.5+0.5*Math.sin(t*4.5))).toFixed(3);
+    pop(colL,t,0.1,0.8,24);
+    pop(colR,t,0.3,0.8,24);
+    lIds.forEach((id,i)=>pop(document.getElementById(id),t,0.7+i*0.35,0.5,12));
+    rIds.forEach((id,i)=>pop(document.getElementById(id),t,1.1+i*0.35,0.5,12));
+    pop(csis,t,3.8,0.8,14);
+  }
+  window.__hfSetTime = render;
+  window.addEventListener('message',(e)=>{const d=e.data||{}; if(d.type==='hf-seek'||d.type==='seek'||typeof d.t==='number'){ if(typeof d.t==='number') render(d.t); }});
+  const t0=parseFloat(new URLSearchParams(location.search).get('t')); render(isNaN(t0)?0:t0);
+</script>
+</body>
+</html>

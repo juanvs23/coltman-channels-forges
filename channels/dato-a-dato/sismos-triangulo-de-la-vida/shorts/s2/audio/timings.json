@@ -1,0 +1,167 @@
+{
+  "title": "short-2-onda-p",
+  "count": 16,
+  "total_s": 82.429,
+  "items": [
+    {
+      "index": 0,
+      "file": "line-0000.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Un terremoto te avisa antes de llegar, pero casi nadie sabe por qué.",
+      "start_s": 0.0,
+      "end_s": 4.863,
+      "duration_s": 4.863,
+      "pause_after_ms": 340
+    },
+    {
+      "index": 1,
+      "file": "line-0001.wav",
+      "voice": "dato-mito-v3",
+      "text": "Espera, ¿no llega el temblor en un solo golpe?",
+      "start_s": 5.203,
+      "end_s": 8.717,
+      "duration_s": 3.514,
+      "pause_after_ms": 340
+    },
+    {
+      "index": 2,
+      "file": "line-0002.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "No. Libera dos familias de ondas dentro de la corteza terrestre.",
+      "start_s": 9.057,
+      "end_s": 13.765,
+      "duration_s": 4.707,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 3,
+      "file": "line-0003.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Primero corren las ondas P, de compresión, entre cinco y ocho kilómetros por segundo.",
+      "start_s": 14.065,
+      "end_s": 19.445,
+      "duration_s": 5.38,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 4,
+      "file": "line-0004.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Esas ondas P llegan primero, y suelen causar poco daño.",
+      "start_s": 19.745,
+      "end_s": 24.514,
+      "duration_s": 4.77,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 5,
+      "file": "line-0005.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Detrás viajan las ondas S, más lentas, entre tres y cinco kilómetros por segundo.",
+      "start_s": 24.814,
+      "end_s": 30.639,
+      "duration_s": 5.824,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 6,
+      "file": "line-0006.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Y esas ondas S sacuden el suelo de lado a lado, y rompen estructuras.",
+      "start_s": 30.939,
+      "end_s": 35.944,
+      "duration_s": 5.005,
+      "pause_after_ms": 340
+    },
+    {
+      "index": 7,
+      "file": "line-0007.wav",
+      "voice": "dato-mito-v3",
+      "text": "Entonces, hay una pequeña ventana entre el primer aviso y la sacudida.",
+      "start_s": 36.284,
+      "end_s": 41.132,
+      "duration_s": 4.848,
+      "pause_after_ms": 340
+    },
+    {
+      "index": 8,
+      "file": "line-0008.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Exactamente. Sistemas como ShakeAlert, en California, detectan la onda P apenas nace.",
+      "start_s": 41.472,
+      "end_s": 47.737,
+      "duration_s": 6.265,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 9,
+      "file": "line-0009.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Envían una alerta electrónica casi a la velocidad de la luz.",
+      "start_s": 48.037,
+      "end_s": 52.159,
+      "duration_s": 4.122,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 10,
+      "file": "line-0010.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Así ganan segundos, o decenas de segundos, antes de que llegue la sacudida fuerte.",
+      "start_s": 52.459,
+      "end_s": 57.643,
+      "duration_s": 5.184,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 11,
+      "file": "line-0011.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Allí está el detalle: si ya empezó a temblar, no corras por las escaleras.",
+      "start_s": 57.943,
+      "end_s": 62.735,
+      "duration_s": 4.792,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 12,
+      "file": "line-0012.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Mientras la roca frena la onda S, el aviso ya llegó a tu teléfono.",
+      "start_s": 63.035,
+      "end_s": 67.369,
+      "duration_s": 4.335,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 13,
+      "file": "line-0013.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Por eso, solo sigue tu plan local si tienes decenas de segundos de aviso oficial.",
+      "start_s": 67.669,
+      "end_s": 73.333,
+      "duration_s": 5.663,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 14,
+      "file": "line-0014.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Una vez que el suelo se mueve, agáchate, cúbrete y sujétate.",
+      "start_s": 73.633,
+      "end_s": 77.654,
+      "duration_s": 4.021,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 15,
+      "file": "line-0015.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En el canal tienes más ciencia clara y datos verificados.",
+      "start_s": 77.954,
+      "end_s": 81.229,
+      "duration_s": 3.275,
+      "pause_after_ms": 1200
+    }
+  ]
+}

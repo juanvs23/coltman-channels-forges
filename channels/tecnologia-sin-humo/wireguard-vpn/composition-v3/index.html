@@ -1,0 +1,1602 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>WireGuard v3 — Tecnología Sin Humo</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1920px; height: 1080px; overflow: hidden;
+    background: #090D10; color: #F4F6F8;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+  .bg-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(133,230,57,0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(133,230,57,0.045) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+  .pbar-wrap { position: absolute; top: 0; left: 0; width: 1920px; height: 6px; background: #141A1F; z-index: 30; }
+  .pbar { height: 100%; width: 0%; background: linear-gradient(90deg, #85E639, #5EEAD4, #F5A623); }
+  .scene {
+    position: absolute; inset: 0; padding: 54px 86px 56px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .topbar { display: flex; justify-content: space-between; align-items: center; }
+  .badge {
+    font-family: "JetBrains Mono", monospace; font-size: 22px; font-weight: 700;
+    letter-spacing: 0.08em; border: 2px solid; border-radius: 8px; padding: 8px 18px;
+    background: rgba(14,19,24,0.88);
+  }
+  .src-pill {
+    font-family: "JetBrains Mono", monospace; font-size: 18px; color: #9BA6B2;
+    border: 1px solid #2A343E; border-radius: 999px; padding: 8px 18px;
+    background: rgba(14,19,24,0.88);
+  }
+  .stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 24px 0; }
+  .hook-row { display: flex; align-items: center; gap: 48px; }
+  .kicker { font-family: "JetBrains Mono", monospace; font-size: 20px; color: #85E639; letter-spacing: 0.08em; margin-bottom: 10px; }
+  .h1 { font-size: 68px; font-weight: 900; letter-spacing: -0.02em; }
+  .strike-wrap { margin-top: 16px; }
+  .strike { font-size: 32px; color: #9BA6B2; text-decoration: line-through; text-decoration-color: #F87171; text-decoration-thickness: 4px; }
+  .outro-box { text-align: center; display: flex; flex-direction: column; align-items: center; }
+  .card {
+    width: 100%; max-width: 1460px; background: #10161B;
+    border: 2.5px solid #85E639; border-radius: 22px; padding: 54px 62px;
+    box-shadow: 0 26px 80px rgba(0,0,0,0.45);
+  }
+  .card-tag {
+    display: inline-block; font-family: "JetBrains Mono", monospace; font-size: 17px;
+    font-weight: 800; letter-spacing: 0.1em; border: 1.5px solid; border-radius: 6px;
+    padding: 5px 14px; margin-bottom: 22px;
+  }
+  .card-title { font-size: 46px; font-weight: 800; line-height: 1.18; margin-bottom: 22px; color: #F4F6F8; }
+  .card-body { font-size: 28px; color: #B8C2CC; line-height: 1.45; }
+  .caption-box {
+    align-self: center; max-width: 1460px;
+    background: rgba(9,13,16,0.92); border: 1.5px solid #25303A; border-radius: 14px;
+    padding: 16px 32px; font-size: 25px; font-weight: 600; text-align: center;
+  }
+
+  /* Deterministic seek-friendly animation classes */
+  @keyframes kf-bounce {
+    0% { opacity: 0; transform: translateY(28px) scale(0.95); }
+    60% { opacity: 1; transform: translateY(-8px) scale(1.02); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @keyframes kf-shake {
+    0% { opacity: 0; transform: translateX(0); }
+    20% { opacity: 1; transform: translateX(-10px); }
+    40% { transform: translateX(9px); }
+    60% { transform: translateX(-6px); }
+    80% { transform: translateX(4px); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes kf-slide {
+    0% { opacity: 0; transform: translateY(18px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes kf-type {
+    0% { opacity: 0; clip-path: inset(0 100% 0 0); }
+    100% { opacity: 1; clip-path: inset(0 0 0 0); }
+  }
+  .anim-bounce { animation: kf-bounce 0.48s cubic-bezier(0.22,1,0.36,1) both; }
+  .anim-shake { animation: kf-shake 0.44s ease-out both; }
+  .anim-slide { animation: kf-slide 0.36s ease-out both; }
+  .anim-type { animation: kf-type 0.52s steps(24,end) both; }
+</style>
+</head>
+<body>
+<div data-hf-root data-composition-id="wireguard-v3" data-width="1920" data-height="1080" data-fps="30" data-duration="902.37">
+  <div class="bg-grid"></div>
+  <div class="pbar-wrap"><div class="pbar" id="pbar"></div></div>
+  <audio id="master-audio" src="assets/episode-master-v3.wav" data-start="0" data-duration="902.37"></audio>
+  
+  <section class="scene" id="sc-0" data-start="0.70" data-duration="5.55">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="hook-row anim-bounce">
+          <div class="logo-big"><svg viewBox="0 0 280 280" width="110" height="110" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+          <div>
+            <div class="kicker">// EPISODIO 01 · TECNOLOGÍA SIN HUMO</div>
+            <h1 class="h1">WIREGUARD: <span style="color:#85E639">VPN PROPIA</span></h1>
+            <div class="strike-wrap anim-shake"><span class="strike">«Capa de invisibilidad mágica»</span></div>
+          </div>
+        </div></div>
+    <div class="caption-box">Una VPN no te vuelve invisible. Solo le cambia el dueño a tus datos.</div>
+  </section>
+  <section class="scene" id="sc-1" data-start="6.25" data-duration="8.57">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">DATO CLAVE</div>
+          <div class="card-title">Y aun así, medio internet paga suscripciones mensuales por…</div>
+          <div class="card-body">Y aun así, medio internet paga suscripciones mensuales por algo que Linux ya trae gratis dentro del kernel.</div>
+        </div></div>
+    <div class="caption-box">Y aun así, medio internet paga suscripciones mensuales por algo que Linux ya trae gratis dentro del kernel.</div>
+  </section>
+  <section class="scene" id="sc-2" data-start="14.82" data-duration="5.93">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Se llama WireGuard. Veamos qué hace de verdad, sin…</div>
+          <div class="card-body">Se llama WireGuard. Veamos qué hace de verdad, sin marketing.</div>
+        </div></div>
+    <div class="caption-box">Se llama WireGuard. Veamos qué hace de verdad, sin marketing.</div>
+  </section>
+  <section class="scene" id="sc-3" data-start="20.75" data-duration="4.28">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Empecemos por la definición seca, sin adjetivos inflados.</div>
+          <div class="card-body">Empecemos por la definición seca, sin adjetivos inflados.</div>
+        </div></div>
+    <div class="caption-box">Empecemos por la definición seca, sin adjetivos inflados.</div>
+  </section>
+  <section class="scene" id="sc-4" data-start="25.04" data-duration="6.49">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">WireGuard es un protocolo y túnel VPN de capa…</div>
+          <div class="card-body">WireGuard es un protocolo y túnel VPN de capa tres diseñado para ser simple, rápido y moderno.</div>
+        </div></div>
+    <div class="caption-box">WireGuard es un protocolo y túnel VPN de capa tres diseñado para ser simple, rápido y moderno.</div>
+  </section>
+  <section class="scene" id="sc-5" data-start="31.52" data-duration="10.71">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">Vive integrado en el núcleo oficial de Linux desde…</div>
+          <div class="card-body">Vive integrado en el núcleo oficial de Linux desde la versión 5.6, lanzada el 29 mar 2020, bajo licencia GPLv2.</div>
+        </div></div>
+    <div class="caption-box">Vive integrado en el núcleo oficial de Linux desde la versión 5.6, lanzada el 29 mar 2020, bajo licencia GPLv2.</div>
+  </section>
+  <section class="scene" id="sc-6" data-start="42.23" data-duration="3.95">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">DATO CLAVE</div>
+          <div class="card-title">¿Qué significa que viva dentro del kernel?</div>
+          <div class="card-body">¿Qué significa que viva dentro del kernel?</div>
+        </div></div>
+    <div class="caption-box">¿Qué significa que viva dentro del kernel?</div>
+  </section>
+  <section class="scene" id="sc-7" data-start="46.19" data-duration="7.43">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">Que no tiene que estar saltando paquetes todo el…</div>
+          <div class="card-body">Que no tiene que estar saltando paquetes todo el tiempo entre el espacio de usuario y el núcleo como hacen los túneles clásicos.</div>
+        </div></div>
+    <div class="caption-box">Que no tiene que estar saltando paquetes todo el tiempo entre el espacio de usuario y el núcleo como hacen los túneles clásicos.</div>
+  </section>
+  <section class="scene" id="sc-8" data-start="53.62" data-duration="7.52">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Además tienes clientes oficiales para Windows, macOS, Android, iOS…</div>
+          <div class="card-body">Además tienes clientes oficiales para Windows, macOS, Android, iOS y las distribuciones de Linux más usadas.</div>
+        </div></div>
+    <div class="caption-box">Además tienes clientes oficiales para Windows, macOS, Android, iOS y las distribuciones de Linux más usadas.</div>
+  </section>
+  <section class="scene" id="sc-9" data-start="61.14" data-duration="4.48">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">DATO CLAVE</div>
+          <div class="card-title">Aquí aparece el número que hizo ruido en toda…</div>
+          <div class="card-body">Aquí aparece el número que hizo ruido en toda la industria.</div>
+        </div></div>
+    <div class="caption-box">Aquí aparece el número que hizo ruido en toda la industria.</div>
+  </section>
+  <section class="scene" id="sc-10" data-start="65.62" data-duration="9.71">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">DATO CLAVE</div>
+          <div class="card-title">Según su artículo técnico publicado en NDSS 2017, su…</div>
+          <div class="card-body">Según su artículo técnico publicado en NDSS 2017, su código entero para Linux cabe en menos de 4,000 líneas.</div>
+        </div></div>
+    <div class="caption-box">Según su artículo técnico publicado en NDSS 2017, su código entero para Linux cabe en menos de 4,000 líneas.</div>
+  </section>
+  <section class="scene" id="sc-11" data-start="75.33" data-duration="6.12">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Para ponerlo en perspectiva: OpenVPN e IPsec son catedrales…</div>
+          <div class="card-body">Para ponerlo en perspectiva: OpenVPN e IPsec son catedrales de código heredado.</div>
+        </div></div>
+    <div class="caption-box">Para ponerlo en perspectiva: OpenVPN e IPsec son catedrales de código heredado.</div>
+  </section>
+  <section class="scene" id="sc-12" data-start="81.45" data-duration="6.24">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">Si un fallo tonto se esconde ahí, buena suerte…</div>
+          <div class="card-body">Si un fallo tonto se esconde ahí, buena suerte encontrándolo antes que el atacante.</div>
+        </div></div>
+    <div class="caption-box">Si un fallo tonto se esconde ahí, buena suerte encontrándolo antes que el atacante.</div>
+  </section>
+  <section class="scene" id="sc-13" data-start="87.69" data-duration="10.37">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">Menos líneas no significa menos seguridad. Significa menos escondites…</div>
+          <div class="card-body">Menos líneas no significa menos seguridad. Significa menos escondites para los errores y una auditoría externa mucho más rápida.</div>
+        </div></div>
+    <div class="caption-box">Menos líneas no significa menos seguridad. Significa menos escondites para los errores y una auditoría externa mucho más rápida.</div>
+  </section>
+  <section class="scene" id="sc-14" data-start="98.06" data-duration="4.76">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">Ahora bien, antes de enamorarte del protocolo, corta el…</div>
+          <div class="card-body">Ahora bien, antes de enamorarte del protocolo, corta el humo.</div>
+        </div></div>
+    <div class="caption-box">Ahora bien, antes de enamorarte del protocolo, corta el humo.</div>
+  </section>
+  <section class="scene" id="sc-15" data-start="102.82" data-duration="6.26">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">WireGuard es un túnel cifrado de red. No es…</div>
+          <div class="card-body">WireGuard es un túnel cifrado de red. No es una herramienta de anonimato ni reemplaza a Tor.</div>
+        </div></div>
+    <div class="caption-box">WireGuard es un túnel cifrado de red. No es una herramienta de anonimato ni reemplaza a Tor.</div>
+  </section>
+  <section class="scene" id="sc-16" data-start="109.08" data-duration="8.95">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Tor enruta tu tráfico por varios saltos independientes. WireGuard…</div>
+          <div class="card-body">Tor enruta tu tráfico por varios saltos independientes. WireGuard solo une dos puntos o una malla de equipos con un túnel cifrado.</div>
+        </div></div>
+    <div class="caption-box">Tor enruta tu tráfico por varios saltos independientes. WireGuard solo une dos puntos o una malla de equipos con un túnel cifrado.</div>
+  </section>
+  <section class="scene" id="sc-17" data-start="118.03" data-duration="5.48">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Cambia quién ve tu dirección IP y protege el…</div>
+          <div class="card-body">Cambia quién ve tu dirección IP y protege el camino entre tu dispositivo y el servidor.</div>
+        </div></div>
+    <div class="caption-box">Cambia quién ve tu dirección IP y protege el camino entre tu dispositivo y el servidor.</div>
+  </section>
+  <section class="scene" id="sc-18" data-start="123.51" data-duration="11.66">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">01 · QUÉ ES</div>
+      <div class="src-pill">wireguard.com · Linux 5.6 (2020-03-29)</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">Pero no borra cookies, no frena el rastreo del…</div>
+          <div class="card-body">Pero no borra cookies, no frena el rastreo del navegador, no te protege del phishing y no esconde quién eres si entras con tu cuenta personal.</div>
+        </div></div>
+    <div class="caption-box">Pero no borra cookies, no frena el rastreo del navegador, no te protege del phishing y no esconde quién eres si entras con tu cuenta personal.</div>
+  </section>
+  <section class="scene" id="sc-19" data-start="136.67" data-duration="5.33">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">DATO CLAVE</div>
+          <div class="card-title">Vamos al motor. Todo el tráfico de WireGuard viaja…</div>
+          <div class="card-body">Vamos al motor. Todo el tráfico de WireGuard viaja sobre UDP.</div>
+        </div></div>
+    <div class="caption-box">Vamos al motor. Todo el tráfico de WireGuard viaja sobre UDP.</div>
+  </section>
+  <section class="scene" id="sc-20" data-start="142.00" data-duration="5.71">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">La página de limitaciones conocidas lo dice sin rodeos:…</div>
+          <div class="card-body">La página de limitaciones conocidas lo dice sin rodeos: no soporta túnel sobre TCP.</div>
+        </div></div>
+    <div class="caption-box">La página de limitaciones conocidas lo dice sin rodeos: no soporta túnel sobre TCP.</div>
+  </section>
+  <section class="scene" id="sc-21" data-start="147.71" data-duration="7.67">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">Meter TCP dentro de TCP degrada el rendimiento y…</div>
+          <div class="card-body">Meter TCP dentro de TCP degrada el rendimiento y dispara retransmisiones cuando se pierden paquetes.</div>
+        </div></div>
+    <div class="caption-box">Meter TCP dentro de TCP degrada el rendimiento y dispara retransmisiones cuando se pierden paquetes.</div>
+  </section>
+  <section class="scene" id="sc-22" data-start="155.38" data-duration="8.10">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">ALERTA</div>
+          <div class="card-title">El costo práctico es simple: si estás en una…</div>
+          <div class="card-body">El costo práctico es simple: si estás en una red que bloquea UDP por completo, WireGuard por sí solo no pasa.</div>
+        </div></div>
+    <div class="caption-box">El costo práctico es simple: si estás en una red que bloquea UDP por completo, WireGuard por sí solo no pasa.</div>
+  </section>
+  <section class="scene" id="sc-23" data-start="163.48" data-duration="7.15">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">Tendrías que envolverlo en una herramienta externa de ofuscación,…</div>
+          <div class="card-body">Tendrías que envolverlo en una herramienta externa de ofuscación, añadiendo justo la complejidad que querías evitar.</div>
+        </div></div>
+    <div class="caption-box">Tendrías que envolverlo en una herramienta externa de ofuscación, añadiendo justo la complejidad que querías evitar.</div>
+  </section>
+  <section class="scene" id="sc-24" data-start="170.63" data-duration="7.80">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">VERIFICADO</div>
+          <div class="card-title">A diferencia de protocolos antiguos llenos de menús para…</div>
+          <div class="card-body">A diferencia de protocolos antiguos llenos de menús para elegir cifrados, WireGuard fija una sola suite moderna.</div>
+        </div></div>
+    <div class="caption-box">A diferencia de protocolos antiguos llenos de menús para elegir cifrados, WireGuard fija una sola suite moderna.</div>
+  </section>
+  <section class="scene" id="sc-25" data-start="178.44" data-duration="6.43">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">VERIFICADO</div>
+          <div class="card-title">Sin negociación de algoritmos obsoletos. Sin puertas traseras por…</div>
+          <div class="card-body">Sin negociación de algoritmos obsoletos. Sin puertas traseras por mala configuración.</div>
+        </div></div>
+    <div class="caption-box">Sin negociación de algoritmos obsoletos. Sin puertas traseras por mala configuración.</div>
+  </section>
+  <section class="scene" id="sc-26" data-start="184.86" data-duration="12.18">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">La receta exacta es Noise_IKpsk2: Curve25519 para llaves, ChaCha20…</div>
+          <div class="card-body">La receta exacta es Noise_IKpsk2: Curve25519 para llaves, ChaCha20 con Poly1305 según el RFC 7539.</div>
+        </div></div>
+    <div class="caption-box">La receta exacta es Noise_IKpsk2: Curve25519 para llaves, ChaCha20 con Poly1305 según el RFC 7539.</div>
+  </section>
+  <section class="scene" id="sc-27" data-start="197.04" data-duration="7.37">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">Además usa BLAKE2s para hash, SipHash-2-4 en tablas internas…</div>
+          <div class="card-body">Además usa BLAKE2s para hash, SipHash-2-4 en tablas internas y HKDF para derivar claves.</div>
+        </div></div>
+    <div class="caption-box">Además usa BLAKE2s para hash, SipHash-2-4 en tablas internas y HKDF para derivar claves.</div>
+  </section>
+  <section class="scene" id="sc-28" data-start="204.41" data-duration="6.57">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">DATO CLAVE</div>
+          <div class="card-title">Ahora viene una parte que casi nadie explica fuera…</div>
+          <div class="card-body">Ahora viene una parte que casi nadie explica fuera de la documentación: los temporizadores.</div>
+        </div></div>
+    <div class="caption-box">Ahora viene una parte que casi nadie explica fuera de la documentación: los temporizadores.</div>
+  </section>
+  <section class="scene" id="sc-29" data-start="210.99" data-duration="3.90">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">WireGuard no mantiene una sesión eterna con la misma…</div>
+          <div class="card-body">WireGuard no mantiene una sesión eterna con la misma llave.</div>
+        </div></div>
+    <div class="caption-box">WireGuard no mantiene una sesión eterna con la misma llave.</div>
+  </section>
+  <section class="scene" id="sc-30" data-start="214.88" data-duration="6.65">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">Según la tabla oficial del paper, cada 120 s…</div>
+          <div class="card-body">Según la tabla oficial del paper, cada 120 s dispara un nuevo saludo para rotar claves.</div>
+        </div></div>
+    <div class="caption-box">Según la tabla oficial del paper, cada 120 s dispara un nuevo saludo para rotar claves.</div>
+  </section>
+  <section class="scene" id="sc-31" data-start="221.53" data-duration="10.48">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">Y si es el iniciador original y recibe un…</div>
+          <div class="card-body">Y si es el iniciador original y recibe un paquete cuando la clave ya tiene 105 s —es decir, ciento veinte menos quince—, también pide renovación.</div>
+        </div></div>
+    <div class="caption-box">Y si es el iniciador original y recibe un paquete cuando la clave ya tiene 105 s —es decir, ciento veinte menos quince—, también pide renovación.</div>
+  </section>
+  <section class="scene" id="sc-32" data-start="232.01" data-duration="9.75">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">DATO CLAVE</div>
+          <div class="card-title">También existe límite por volumen: tras 2⁶⁰ mensajes con…</div>
+          <div class="card-body">También existe límite por volumen: tras 2⁶⁰ mensajes con la misma clave, fuerza rotación antes de seguir.</div>
+        </div></div>
+    <div class="caption-box">También existe límite por volumen: tras 2⁶⁰ mensajes con la misma clave, fuerza rotación antes de seguir.</div>
+  </section>
+  <section class="scene" id="sc-33" data-start="241.76" data-duration="6.64">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">ALERTA</div>
+          <div class="card-title">Y si una llave alcanza 180 s sin renovarse,…</div>
+          <div class="card-body">Y si una llave alcanza 180 s sin renovarse, los paquetes se descartan sin piedad.</div>
+        </div></div>
+    <div class="caption-box">Y si una llave alcanza 180 s sin renovarse, los paquetes se descartan sin piedad.</div>
+  </section>
+  <section class="scene" id="sc-34" data-start="248.40" data-duration="10.97">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">El contador de mensajes también tiene techo duro: 2⁶⁰…</div>
+          <div class="card-body">El contador de mensajes también tiene techo duro: 2⁶⁰ y cuatro menos ocho mil ciento noventa y tres. Llegado ahí, no pasa ni un paquete más.</div>
+        </div></div>
+    <div class="caption-box">El contador de mensajes también tiene techo duro: 2⁶⁰ y cuatro menos ocho mil ciento noventa y tres. Llegado ahí, no pasa ni un paquete más.</div>
+  </section>
+  <section class="scene" id="sc-35" data-start="259.37" data-duration="9.71">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">Si el saludo falla, reintenta cada 5 s con…</div>
+          <div class="card-body">Si el saludo falla, reintenta cada 5 s con un desfase aleatorio de hasta 333 ms, y a los 90 s se rinde.</div>
+        </div></div>
+    <div class="caption-box">Si el saludo falla, reintenta cada 5 s con un desfase aleatorio de hasta 333 ms, y a los 90 s se rinde.</div>
+  </section>
+  <section class="scene" id="sc-36" data-start="269.08" data-duration="7.62">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">VERIFICADO</div>
+          <div class="card-title">No bombardea la red en bucle como otros clientes…</div>
+          <div class="card-body">No bombardea la red en bucle como otros clientes mal hechos: aplica límite estricto de un saludo cada 5 s.</div>
+        </div></div>
+    <div class="caption-box">No bombardea la red en bucle como otros clientes mal hechos: aplica límite estricto de un saludo cada 5 s.</div>
+  </section>
+  <section class="scene" id="sc-37" data-start="276.70" data-duration="6.80">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">VERIFICADO</div>
+          <div class="card-title">Y tras 9 min sin llaves nuevas, borra de…</div>
+          <div class="card-body">Y tras 9 min sin llaves nuevas, borra de memoria las claves efímeras y de sesión.</div>
+        </div></div>
+    <div class="caption-box">Y tras 9 min sin llaves nuevas, borra de memoria las claves efímeras y de sesión.</div>
+  </section>
+  <section class="scene" id="sc-38" data-start="283.50" data-duration="7.11">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">Si mandas datos y nadie contesta durante 10 s…</div>
+          <div class="card-body">Si mandas datos y nadie contesta durante 10 s más el tiempo de reintento, inicia un saludo nuevo.</div>
+        </div></div>
+    <div class="caption-box">Si mandas datos y nadie contesta durante 10 s más el tiempo de reintento, inicia un saludo nuevo.</div>
+  </section>
+  <section class="scene" id="sc-39" data-start="290.61" data-duration="7.55">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">DATO CLAVE</div>
+          <div class="card-title">Y aquí viene mi parte favorita: cómo se defiende…</div>
+          <div class="card-body">Y aquí viene mi parte favorita: cómo se defiende de escaneos y ataques de denegación de servicio.</div>
+        </div></div>
+    <div class="caption-box">Y aquí viene mi parte favorita: cómo se defiende de escaneos y ataques de denegación de servicio.</div>
+  </section>
+  <section class="scene" id="sc-40" data-start="298.16" data-duration="3.29">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">VERIFICADO</div>
+          <div class="card-title">WireGuard es silencioso por defecto.</div>
+          <div class="card-body">WireGuard es silencioso por defecto.</div>
+        </div></div>
+    <div class="caption-box">WireGuard es silencioso por defecto.</div>
+  </section>
+  <section class="scene" id="sc-41" data-start="301.45" data-duration="11.44">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">VERIFICADO</div>
+          <div class="card-title">Si no traes la llave correcta, ni te contesta.…</div>
+          <div class="card-body">Si no traes la llave correcta, ni te contesta. No reserva memoria, no abre estado y no delata que está escuchando. Como un portero que ni abre la mirilla.</div>
+        </div></div>
+    <div class="caption-box">Si no traes la llave correcta, ni te contesta. No reserva memoria, no abre estado y no delata que está escuchando. Como un portero que ni abre la mirilla.</div>
+  </section>
+  <section class="scene" id="sc-42" data-start="312.89" data-duration="4.58">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">Cada mensaje lleva un código de autenticación mac1.</div>
+          <div class="card-body">Cada mensaje lleva un código de autenticación mac1.</div>
+        </div></div>
+    <div class="caption-box">Cada mensaje lleva un código de autenticación mac1.</div>
+  </section>
+  <section class="scene" id="sc-43" data-start="317.47" data-duration="9.11">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">Cuando el servidor entra bajo carga, exige también mac2…</div>
+          <div class="card-body">Cuando el servidor entra bajo carga, exige también mac2 con una cookie atada a tu IP, calculada con un secreto que cambia cada 2 min.</div>
+        </div></div>
+    <div class="caption-box">Cuando el servidor entra bajo carga, exige también mac2 con una cookie atada a tu IP, calculada con un secreto que cambia cada 2 min.</div>
+  </section>
+  <section class="scene" id="sc-44" data-start="326.58" data-duration="6.32">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">VERIFICADO</div>
+          <div class="card-title">Así las operaciones matemáticas caras solo se gastan en…</div>
+          <div class="card-body">Así las operaciones matemáticas caras solo se gastan en quien ya demostró tener esa dirección.</div>
+        </div></div>
+    <div class="caption-box">Así las operaciones matemáticas caras solo se gastan en quien ya demostró tener esa dirección.</div>
+  </section>
+  <section class="scene" id="sc-45" data-start="332.90" data-duration="11.70">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">Y contra ataques de repetición, el primer saludo lleva…</div>
+          <div class="card-body">Y contra ataques de repetición, el primer saludo lleva una marca de tiempo TAI64N. Si mandas un saludo viejo, va directo a la basura.</div>
+        </div></div>
+    <div class="caption-box">Y contra ataques de repetición, el primer saludo lleva una marca de tiempo TAI64N. Si mandas un saludo viejo, va directo a la basura.</div>
+  </section>
+  <section class="scene" id="sc-46" data-start="344.60" data-duration="5.09">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">VERIFICADO</div>
+          <div class="card-title">La pieza conceptual más limpia es el enrutamiento por…</div>
+          <div class="card-body">La pieza conceptual más limpia es el enrutamiento por clave criptográfica.</div>
+        </div></div>
+    <div class="caption-box">La pieza conceptual más limpia es el enrutamiento por clave criptográfica.</div>
+  </section>
+  <section class="scene" id="sc-47" data-start="349.69" data-duration="7.91">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">VERIFICADO</div>
+          <div class="card-title">Cada clave pública se asocia directamente a las IP…</div>
+          <div class="card-body">Cada clave pública se asocia directamente a las IP permitidas de ese compañero. Nada de listas eternas de reglas cruzadas.</div>
+        </div></div>
+    <div class="caption-box">Cada clave pública se asocia directamente a las IP permitidas de ese compañero. Nada de listas eternas de reglas cruzadas.</div>
+  </section>
+  <section class="scene" id="sc-48" data-start="357.60" data-duration="9.14">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">En AllowedIPs decides si haces túnel dividido: por ejemplo,…</div>
+          <div class="card-body">En AllowedIPs decides si haces túnel dividido: por ejemplo, solo 10.0.0.0/24 entra al túnel.</div>
+        </div></div>
+    <div class="caption-box">En AllowedIPs decides si haces túnel dividido: por ejemplo, solo 10.0.0.0/24 entra al túnel.</div>
+  </section>
+  <section class="scene" id="sc-49" data-start="366.74" data-duration="11.14">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">O túnel completo: 0.0.0.0/0 y ::/0 para mandar todo…</div>
+          <div class="card-body">O túnel completo: 0.0.0.0/0 y ::/0 para mandar todo tu tráfico de salida por la VPN.</div>
+        </div></div>
+    <div class="caption-box">O túnel completo: 0.0.0.0/0 y ::/0 para mandar todo tu tráfico de salida por la VPN.</div>
+  </section>
+  <section class="scene" id="sc-50" data-start="377.88" data-duration="4.24">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">ALERTA</div>
+          <div class="card-title">Pero cuidado con dos trampas clásicas de la vida…</div>
+          <div class="card-body">Pero cuidado con dos trampas clásicas de la vida real.</div>
+        </div></div>
+    <div class="caption-box">Pero cuidado con dos trampas clásicas de la vida real.</div>
+  </section>
+  <section class="scene" id="sc-51" data-start="382.12" data-duration="10.82">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">ALERTA</div>
+          <div class="card-title">Primera: las fugas DNS. Si usas túnel dividido o…</div>
+          <div class="card-body">Primera: las fugas DNS. Si usas túnel dividido o olvidas apuntar el DNS al resolver interno, tus consultas siguen saliendo por tu proveedor de siempre.</div>
+        </div></div>
+    <div class="caption-box">Primera: las fugas DNS. Si usas túnel dividido o olvidas apuntar el DNS al resolver interno, tus consultas siguen saliendo por tu proveedor de siempre.</div>
+  </section>
+  <section class="scene" id="sc-52" data-start="392.94" data-duration="8.01">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">Segunda: el MTU. Cuando una página se queda colgada…</div>
+          <div class="card-body">Segunda: el MTU. Cuando una página se queda colgada sin explicación, casi siempre es sobrecarga de paquetes.</div>
+        </div></div>
+    <div class="caption-box">Segunda: el MTU. Cuando una página se queda colgada sin explicación, casi siempre es sobrecarga de paquetes.</div>
+  </section>
+  <section class="scene" id="sc-53" data-start="400.96" data-duration="6.90">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">WireGuard suma 32 B propios entre cabecera y etiqueta,…</div>
+          <div class="card-body">WireGuard suma 32 B propios entre cabecera y etiqueta, más relleno hasta múltiplo de 16.</div>
+        </div></div>
+    <div class="caption-box">WireGuard suma 32 B propios entre cabecera y etiqueta, más relleno hasta múltiplo de 16.</div>
+  </section>
+  <section class="scene" id="sc-54" data-start="407.86" data-duration="10.23">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">DATO CLAVE</div>
+          <div class="card-title">Súmale 8 B de UDP y 20 B (IPv4):…</div>
+          <div class="card-body">Súmale 8 B de UDP y 20 B (IPv4): son 60 B extra. Sobre IPv6 sube a 80 B.</div>
+        </div></div>
+    <div class="caption-box">Súmale 8 B de UDP y 20 B (IPv4): son 60 B extra. Sobre IPv6 sube a 80 B.</div>
+  </section>
+  <section class="scene" id="sc-55" data-start="418.09" data-duration="6.27">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">Por eso la utilidad wg-quick intenta calcular automáticamente el…</div>
+          <div class="card-body">Por eso la utilidad wg-quick intenta calcular automáticamente el MTU correcto.</div>
+        </div></div>
+    <div class="caption-box">Por eso la utilidad wg-quick intenta calcular automáticamente el MTU correcto.</div>
+  </section>
+  <section class="scene" id="sc-56" data-start="424.36" data-duration="3.89">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">DATO CLAVE</div>
+          <div class="card-title">Compáralo en frío con sus dos rivales históricos.</div>
+          <div class="card-body">Compáralo en frío con sus dos rivales históricos.</div>
+        </div></div>
+    <div class="caption-box">Compáralo en frío con sus dos rivales históricos.</div>
+  </section>
+  <section class="scene" id="sc-57" data-start="428.25" data-duration="6.92">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">IPsec arrastra décadas de capas separadas, políticas complejas y…</div>
+          <div class="card-body">IPsec arrastra décadas de capas separadas, políticas complejas y negociación de parámetros.</div>
+        </div></div>
+    <div class="caption-box">IPsec arrastra décadas de capas separadas, políticas complejas y negociación de parámetros.</div>
+  </section>
+  <section class="scene" id="sc-58" data-start="435.16" data-duration="6.23">
+    <div class="topbar">
+      <div class="badge" style="border-color:#5EEAD4;color:#5EEAD4">02 · CÓMO FUNCIONA</div>
+      <div class="src-pill">wireguard.com/protocol · NDSS 2017</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#5EEAD4">
+          <div class="card-tag" style="color:#5EEAD4;border-color:#5EEAD4">EN DETALLE</div>
+          <div class="card-title">OpenVPN vive en espacio de usuario y carga con…</div>
+          <div class="card-body">OpenVPN vive en espacio de usuario y carga con toda la maquinaria de TLS y certificados.</div>
+        </div></div>
+    <div class="caption-box">OpenVPN vive en espacio de usuario y carga con toda la maquinaria de TLS y certificados.</div>
+  </section>
+  <section class="scene" id="sc-59" data-start="442.89" data-duration="8.55">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">VERIFICADO</div>
+          <div class="card-title">WireGuard corta por lo sano: pocas piezas, un solo…</div>
+          <div class="card-body">WireGuard corta por lo sano: pocas piezas, un solo camino moderno y mucho menos margen para equivocarte.</div>
+        </div></div>
+    <div class="caption-box">WireGuard corta por lo sano: pocas piezas, un solo camino moderno y mucho menos margen para equivocarte.</div>
+  </section>
+  <section class="scene" id="sc-60" data-start="451.44" data-duration="8.24">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">DATO CLAVE</div>
+          <div class="card-title">Ahora pasemos a la parte que casi todos los…</div>
+          <div class="card-body">Ahora pasemos a la parte que casi todos los videos se saltan: dinero, mantenimiento y límites reales.</div>
+        </div></div>
+    <div class="caption-box">Ahora pasemos a la parte que casi todos los videos se saltan: dinero, mantenimiento y límites reales.</div>
+  </section>
+  <section class="scene" id="sc-61" data-start="459.68" data-duration="4.05">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">EN DETALLE</div>
+          <div class="card-title">La licencia cuesta cero dólares. Punto para ellos.</div>
+          <div class="card-body">La licencia cuesta cero dólares. Punto para ellos.</div>
+        </div></div>
+    <div class="caption-box">La licencia cuesta cero dólares. Punto para ellos.</div>
+  </section>
+  <section class="scene" id="sc-62" data-start="463.73" data-duration="3.79">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">EN DETALLE</div>
+          <div class="card-title">Lo que sí cuesta es el extremo donde termina…</div>
+          <div class="card-body">Lo que sí cuesta es el extremo donde termina el túnel.</div>
+        </div></div>
+    <div class="caption-box">Lo que sí cuesta es el extremo donde termina el túnel.</div>
+  </section>
+  <section class="scene" id="sc-63" data-start="467.52" data-duration="11.99">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">EN DETALLE</div>
+          <div class="card-title">En VPS básicos, DigitalOcean arranca entre $4–$6 al mes.…</div>
+          <div class="card-body">En VPS básicos, DigitalOcean arranca entre $4–$6 al mes. Hetzner Cloud va desde €5.49–€5.99 al mes, sin impuestos.</div>
+        </div></div>
+    <div class="caption-box">En VPS básicos, DigitalOcean arranca entre $4–$6 al mes. Hetzner Cloud va desde €5.49–€5.99 al mes, sin impuestos.</div>
+  </section>
+  <section class="scene" id="sc-64" data-start="479.51" data-duration="7.38">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">DATO CLAVE</div>
+          <div class="card-title">Frente a eso, una VPN comercial transparente como Mullvad…</div>
+          <div class="card-body">Frente a eso, una VPN comercial transparente como Mullvad cobra tarifa plana de €5 al mes.</div>
+        </div></div>
+    <div class="caption-box">Frente a eso, una VPN comercial transparente como Mullvad cobra tarifa plana de €5 al mes.</div>
+  </section>
+  <section class="scene" id="sc-65" data-start="486.89" data-duration="11.58">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">VERIFICADO</div>
+          <div class="card-title">Por cierto, Mullvad tampoco usa tu correo ni tu…</div>
+          <div class="card-body">Por cierto, Mullvad tampoco usa tu correo ni tu nombre para crear cuenta: te da un número aleatorio. Es una referencia limpia cuando comparas costo contra esfuerzo.</div>
+        </div></div>
+    <div class="caption-box">Por cierto, Mullvad tampoco usa tu correo ni tu nombre para crear cuenta: te da un número aleatorio. Es una referencia limpia cuando comparas costo contra esfuerzo.</div>
+  </section>
+  <section class="scene" id="sc-66" data-start="498.47" data-duration="7.08">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">EN DETALLE</div>
+          <div class="card-title">En dinero puro empatan. La diferencia es otra: la…</div>
+          <div class="card-body">En dinero puro empatan. La diferencia es otra: la comercial te da salida en varios países y mantenimiento hecho.</div>
+        </div></div>
+    <div class="caption-box">En dinero puro empatan. La diferencia es otra: la comercial te da salida en varios países y mantenimiento hecho.</div>
+  </section>
+  <section class="scene" id="sc-67" data-start="505.54" data-duration="6.93">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">La tuya te da control total. Y si algo…</div>
+          <div class="card-body">La tuya te da control total. Y si algo se rompe a medianoche, el soporte técnico eres tú.</div>
+        </div></div>
+    <div class="caption-box">La tuya te da control total. Y si algo se rompe a medianoche, el soporte técnico eres tú.</div>
+  </section>
+  <section class="scene" id="sc-68" data-start="512.47" data-duration="6.73">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">EN DETALLE</div>
+          <div class="card-title">La tercera ruta es montarlo en casa con una…</div>
+          <div class="card-body">La tercera ruta es montarlo en casa con una mini PC o una Raspberry Pi que ya tengas.</div>
+        </div></div>
+    <div class="caption-box">La tercera ruta es montarlo en casa con una mini PC o una Raspberry Pi que ya tengas.</div>
+  </section>
+  <section class="scene" id="sc-69" data-start="519.20" data-duration="5.83">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">EN DETALLE</div>
+          <div class="card-title">Te ahorras la cuota mensual, pero asumes equipo, electricidad…</div>
+          <div class="card-body">Te ahorras la cuota mensual, pero asumes equipo, electricidad y actualizaciones.</div>
+        </div></div>
+    <div class="caption-box">Te ahorras la cuota mensual, pero asumes equipo, electricidad y actualizaciones.</div>
+  </section>
+  <section class="scene" id="sc-70" data-start="525.04" data-duration="5.00">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">ALERTA</div>
+          <div class="card-title">Pero aquí es donde a muchos se les cae…</div>
+          <div class="card-body">Pero aquí es donde a muchos se les cae el plan en casa: el CGNAT.</div>
+        </div></div>
+    <div class="caption-box">Pero aquí es donde a muchos se les cae el plan en casa: el CGNAT.</div>
+  </section>
+  <section class="scene" id="sc-71" data-start="530.03" data-duration="7.01">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">Tu proveedor te mete detrás de una IP compartida…</div>
+          <div class="card-body">Tu proveedor te mete detrás de una IP compartida y, de repente, no puedes abrir un solo puerto.</div>
+        </div></div>
+    <div class="caption-box">Tu proveedor te mete detrás de una IP compartida y, de repente, no puedes abrir un solo puerto.</div>
+  </section>
+  <section class="scene" id="sc-72" data-start="537.04" data-duration="10.18">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">EN DETALLE</div>
+          <div class="card-title">Aunque existe PersistentKeepalive para sostener el túnel tras NAT,…</div>
+          <div class="card-body">Aunque existe PersistentKeepalive para sostener el túnel tras NAT, muchas veces tu servidor gratis acaba necesitando igual un VPS de €5 al mes.</div>
+        </div></div>
+    <div class="caption-box">Aunque existe PersistentKeepalive para sostener el túnel tras NAT, muchas veces tu servidor gratis acaba necesitando igual un VPS de €5 al mes.</div>
+  </section>
+  <section class="scene" id="sc-73" data-start="547.23" data-duration="4.25">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">EN DETALLE</div>
+          <div class="card-title">Y el otro costo invisible es gestionar llaves y…</div>
+          <div class="card-body">Y el otro costo invisible es gestionar llaves y usuarios.</div>
+        </div></div>
+    <div class="caption-box">Y el otro costo invisible es gestionar llaves y usuarios.</div>
+  </section>
+  <section class="scene" id="sc-74" data-start="551.47" data-duration="9.12">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">WireGuard de fábrica es excelente, pero parece que se…</div>
+          <div class="card-body">WireGuard de fábrica es excelente, pero parece que se les cayó de la mesa el panel gráfico porque no trae ninguno.</div>
+        </div></div>
+    <div class="caption-box">WireGuard de fábrica es excelente, pero parece que se les cayó de la mesa el panel gráfico porque no trae ninguno.</div>
+  </section>
+  <section class="scene" id="sc-75" data-start="560.59" data-duration="8.09">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">EN DETALLE</div>
+          <div class="card-title">Todo vive en archivos de texto. Para crear o…</div>
+          <div class="card-body">Todo vive en archivos de texto. Para crear o revocar dispositivos con un clic dependes de herramientas externas por encima.</div>
+        </div></div>
+    <div class="caption-box">Todo vive en archivos de texto. Para crear o revocar dispositivos con un clic dependes de herramientas externas por encima.</div>
+  </section>
+  <section class="scene" id="sc-76" data-start="568.68" data-duration="3.71">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">EN DETALLE</div>
+          <div class="card-title">En seguridad avanzada también conviene hablar claro.</div>
+          <div class="card-body">En seguridad avanzada también conviene hablar claro.</div>
+        </div></div>
+    <div class="caption-box">En seguridad avanzada también conviene hablar claro.</div>
+  </section>
+  <section class="scene" id="sc-77" data-start="572.39" data-duration="10.18">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">ALERTA</div>
+          <div class="card-title">Los datos sí tienen forward secrecy gracias a la…</div>
+          <div class="card-body">Los datos sí tienen forward secrecy gracias a la rotación rápida de claves. Pero el saludo inicial cifra tu clave pública usando la estática del servidor.</div>
+        </div></div>
+    <div class="caption-box">Los datos sí tienen forward secrecy gracias a la rotación rápida de claves. Pero el saludo inicial cifra tu clave pública usando la estática del servidor.</div>
+  </section>
+  <section class="scene" id="sc-78" data-start="582.57" data-duration="7.24">
+    <div class="topbar">
+      <div class="badge" style="border-color:#F5A623;color:#F5A623">03 · COSTO REAL</div>
+      <div class="src-pill">Hetzner / DO / Mullvad · 2026-12-27</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">ALERTA</div>
+          <div class="card-title">Si alguien te roba una llave privada estática, toca…</div>
+          <div class="card-body">Si alguien te roba una llave privada estática, toca rotarla y actualizar todos los equipos que confiaban en ella.</div>
+        </div></div>
+    <div class="caption-box">Si alguien te roba una llave privada estática, toca rotarla y actualizar todos los equipos que confiaban en ella.</div>
+  </section>
+  <section class="scene" id="sc-79" data-start="591.31" data-duration="10.03">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">Además, no es post-cuántico por defecto. Si quieres esa…</div>
+          <div class="card-body">Además, no es post-cuántico por defecto. Si quieres esa capa extra, añade una PresharedKey con wg genpsk por par de equipos.</div>
+        </div></div>
+    <div class="caption-box">Además, no es post-cuántico por defecto. Si quieres esa capa extra, añade una PresharedKey con wg genpsk por par de equipos.</div>
+  </section>
+  <section class="scene" id="sc-80" data-start="601.34" data-duration="6.75">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Veamos cómo se arma un túnel real usando solo…</div>
+          <div class="card-body">Veamos cómo se arma un túnel real usando solo la documentación oficial de wg-quick. Sin atajos mágicos.</div>
+        </div></div>
+    <div class="caption-box">Veamos cómo se arma un túnel real usando solo la documentación oficial de wg-quick. Sin atajos mágicos.</div>
+  </section>
+  <section class="scene" id="sc-81" data-start="608.09" data-duration="5.23">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-type" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Primer paso: generas llaves con wg genkey conectado a…</div>
+          <div class="card-body">Primer paso: generas llaves con wg genkey conectado a wg pubkey.</div>
+        </div></div>
+    <div class="caption-box">Primer paso: generas llaves con wg genkey conectado a wg pubkey.</div>
+  </section>
+  <section class="scene" id="sc-82" data-start="613.32" data-duration="7.63">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">ALERTA</div>
+          <div class="card-title">La llave privada nunca sale de tu equipo. Ni…</div>
+          <div class="card-body">La llave privada nunca sale de tu equipo. Ni por correo, ni por chat, ni para hacer una prueba rápida.</div>
+        </div></div>
+    <div class="caption-box">La llave privada nunca sale de tu equipo. Ni por correo, ni por chat, ni para hacer una prueba rápida.</div>
+  </section>
+  <section class="scene" id="sc-83" data-start="620.95" data-duration="4.05">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">La pública es la única que compartes con el…</div>
+          <div class="card-body">La pública es la única que compartes con el otro extremo.</div>
+        </div></div>
+    <div class="caption-box">La pública es la única que compartes con el otro extremo.</div>
+  </section>
+  <section class="scene" id="sc-84" data-start="625.00" data-duration="5.14">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-type" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">Segundo paso: creas wg0.conf. Solo tiene dos bloques.</div>
+          <div class="card-body">Segundo paso: creas wg0.conf. Solo tiene dos bloques.</div>
+        </div></div>
+    <div class="caption-box">Segundo paso: creas wg0.conf. Solo tiene dos bloques.</div>
+  </section>
+  <section class="scene" id="sc-85" data-start="630.14" data-duration="8.24">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">En Interface defines PrivateKey, Address, ListenPort y, si hace…</div>
+          <div class="card-body">En Interface defines PrivateKey, Address, ListenPort y, si hace falta, DNS, MTU o comandos PostUp y PostDown.</div>
+        </div></div>
+    <div class="caption-box">En Interface defines PrivateKey, Address, ListenPort y, si hace falta, DNS, MTU o comandos PostUp y PostDown.</div>
+  </section>
+  <section class="scene" id="sc-86" data-start="638.38" data-duration="6.76">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">ListenPort incluso es opcional: si no lo escribes en…</div>
+          <div class="card-body">ListenPort incluso es opcional: si no lo escribes en un cliente, el sistema elige uno automático al azar.</div>
+        </div></div>
+    <div class="caption-box">ListenPort incluso es opcional: si no lo escribes en un cliente, el sistema elige uno automático al azar.</div>
+  </section>
+  <section class="scene" id="sc-87" data-start="645.14" data-duration="12.36">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">En el ejemplo oficial de la página manual, el…</div>
+          <div class="card-body">En el ejemplo oficial de la página manual, el cliente lleva una dirección 10.200.100.8/24 y apunta su DNS a 10.200.100.1.</div>
+        </div></div>
+    <div class="caption-box">En el ejemplo oficial de la página manual, el cliente lleva una dirección 10.200.100.8/24 y apunta su DNS a 10.200.100.1.</div>
+  </section>
+  <section class="scene" id="sc-88" data-start="657.50" data-duration="10.16">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Y también existen PreUp y PreDown para correr comandos…</div>
+          <div class="card-body">Y también existen PreUp y PreDown para correr comandos antes de levantar o bajar la interfaz, usando la variable %i para referirte al nombre del túnel.</div>
+        </div></div>
+    <div class="caption-box">Y también existen PreUp y PreDown para correr comandos antes de levantar o bajar la interfaz, usando la variable %i para referirte al nombre del túnel.</div>
+  </section>
+  <section class="scene" id="sc-89" data-start="667.66" data-duration="9.64">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Si necesitas ajustes en caliente, SaveConfig igual a true…</div>
+          <div class="card-body">Si necesitas ajustes en caliente, SaveConfig igual a true guarda cambios al bajar la interfaz. Y FwMark o Table ayudan en rutas avanzadas.</div>
+        </div></div>
+    <div class="caption-box">Si necesitas ajustes en caliente, SaveConfig igual a true guarda cambios al bajar la interfaz. Y FwMark o Table ayudan en rutas avanzadas.</div>
+  </section>
+  <section class="scene" id="sc-90" data-start="677.30" data-duration="9.61">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">En Peer pones la PublicKey del otro extremo, la…</div>
+          <div class="card-body">En Peer pones la PublicKey del otro extremo, la PresharedKey opcional, AllowedIPs, Endpoint y PersistentKeepalive si estás tras NAT.</div>
+        </div></div>
+    <div class="caption-box">En Peer pones la PublicKey del otro extremo, la PresharedKey opcional, AllowedIPs, Endpoint y PersistentKeepalive si estás tras NAT.</div>
+  </section>
+  <section class="scene" id="sc-91" data-start="686.91" data-duration="8.46">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">PersistentKeepalive acepta cualquier valor en segundos entre uno y…</div>
+          <div class="card-body">PersistentKeepalive acepta cualquier valor en segundos entre uno y 65535. En cero queda desactivado.</div>
+        </div></div>
+    <div class="caption-box">PersistentKeepalive acepta cualquier valor en segundos entre uno y 65535. En cero queda desactivado.</div>
+  </section>
+  <section class="scene" id="sc-92" data-start="695.36" data-duration="11.18">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">DATO CLAVE</div>
+          <div class="card-title">Y ojo al detalle: AllowedIPs hace doble trabajo. Sirve…</div>
+          <div class="card-body">Y ojo al detalle: AllowedIPs hace doble trabajo. Sirve de filtro para lo que entra desde ese compañero y de tabla de rutas para lo que sale hacia él.</div>
+        </div></div>
+    <div class="caption-box">Y ojo al detalle: AllowedIPs hace doble trabajo. Sirve de filtro para lo que entra desde ese compañero y de tabla de rutas para lo que sale hacia él.</div>
+  </section>
+  <section class="scene" id="sc-93" data-start="706.54" data-duration="10.47">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">Si te equivocas ahí y pones dos veces la…</div>
+          <div class="card-body">Si te equivocas ahí y pones dos veces la misma subred en dos compañeros distintos, solo uno recibe el tráfico. Así de literal es.</div>
+        </div></div>
+    <div class="caption-box">Si te equivocas ahí y pones dos veces la misma subred en dos compañeros distintos, solo uno recibe el tráfico. Así de literal es.</div>
+  </section>
+  <section class="scene" id="sc-94" data-start="717.01" data-duration="8.79">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-type" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">Tercer paso: levantas el túnel con wg-quick up wg0…</div>
+          <div class="card-body">Tercer paso: levantas el túnel con wg-quick up wg0 y lo apagas con wg-quick down wg0.</div>
+        </div></div>
+    <div class="caption-box">Tercer paso: levantas el túnel con wg-quick up wg0 y lo apagas con wg-quick down wg0.</div>
+  </section>
+  <section class="scene" id="sc-95" data-start="725.79" data-duration="13.49">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">La misma herramienta trae dos subcomandos muy útiles que…</div>
+          <div class="card-body">La misma herramienta trae dos subcomandos muy útiles que casi nadie recuerda: save, para volcar el estado actual al archivo, y strip, para mostrar la configuración limpia lista para el comando wg base.</div>
+        </div></div>
+    <div class="caption-box">La misma herramienta trae dos subcomandos muy útiles que casi nadie recuerda: save, para volcar el estado actual al archivo, y strip, para mostrar la configuración limpia lista para el comando wg base.</div>
+  </section>
+  <section class="scene" id="sc-96" data-start="739.29" data-duration="6.37">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">Un comando crea la interfaz, asigna la IP, ajusta…</div>
+          <div class="card-body">Un comando crea la interfaz, asigna la IP, ajusta rutas y toca el DNS por ti.</div>
+        </div></div>
+    <div class="caption-box">Un comando crea la interfaz, asigna la IP, ajusta rutas y toca el DNS por ti.</div>
+  </section>
+  <section class="scene" id="sc-97" data-start="745.66" data-duration="5.55">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">DATO CLAVE</div>
+          <div class="card-title">Antes de darlo por bueno, revisa tres detalles básicos…</div>
+          <div class="card-body">Antes de darlo por bueno, revisa tres detalles básicos en el servidor.</div>
+        </div></div>
+    <div class="caption-box">Antes de darlo por bueno, revisa tres detalles básicos en el servidor.</div>
+  </section>
+  <section class="scene" id="sc-98" data-start="751.21" data-duration="7.66">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F5A623">
+          <div class="card-tag" style="color:#F5A623;border-color:#F5A623">ALERTA</div>
+          <div class="card-title">Primero: permisos estrictos al archivo de configuración, porque ahí…</div>
+          <div class="card-body">Primero: permisos estrictos al archivo de configuración, porque ahí vive tu llave privada en texto plano.</div>
+        </div></div>
+    <div class="caption-box">Primero: permisos estrictos al archivo de configuración, porque ahí vive tu llave privada en texto plano.</div>
+  </section>
+  <section class="scene" id="sc-99" data-start="758.87" data-duration="6.64">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Segundo: abre únicamente el puerto UDP 51820 en tu…</div>
+          <div class="card-body">Segundo: abre únicamente el puerto UDP 51820 en tu firewall, no medio servidor.</div>
+        </div></div>
+    <div class="caption-box">Segundo: abre únicamente el puerto UDP 51820 en tu firewall, no medio servidor.</div>
+  </section>
+  <section class="scene" id="sc-100" data-start="765.51" data-duration="9.30">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-type" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">Tercero: ejecuta wg show. Si ves un latest handshake…</div>
+          <div class="card-body">Tercero: ejecuta wg show. Si ves un latest handshake reciente y tráfico subiendo y bajando en transfer, el túnel está vivo.</div>
+        </div></div>
+    <div class="caption-box">Tercero: ejecuta wg show. Si ves un latest handshake reciente y tráfico subiendo y bajando en transfer, el túnel está vivo.</div>
+  </section>
+  <section class="scene" id="sc-101" data-start="774.81" data-duration="9.30">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">Si latest handshake nunca aparece, el fallo casi siempre…</div>
+          <div class="card-body">Si latest handshake nunca aparece, el fallo casi siempre está en una llave pegada mal, un puerto cerrado o el CGNAT de tu proveedor.</div>
+        </div></div>
+    <div class="caption-box">Si latest handshake nunca aparece, el fallo casi siempre está en una llave pegada mal, un puerto cerrado o el CGNAT de tu proveedor.</div>
+  </section>
+  <section class="scene" id="sc-102" data-start="784.11" data-duration="6.21">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">DATO CLAVE</div>
+          <div class="card-title">¿Cómo te afecta esto en tu día a día?…</div>
+          <div class="card-body">¿Cómo te afecta esto en tu día a día? Tres casos reales y uno que nadie te vende.</div>
+        </div></div>
+    <div class="caption-box">¿Cómo te afecta esto en tu día a día? Tres casos reales y uno que nadie te vende.</div>
+  </section>
+  <section class="scene" id="sc-103" data-start="790.32" data-duration="9.55">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Uno: Wi-Fi públicas en cafeterías, hoteles o aeropuertos. Cifras…</div>
+          <div class="card-body">Uno: Wi-Fi públicas en cafeterías, hoteles o aeropuertos. Cifras la salida hasta tu servidor y nadie en esa red local ve tu tráfico en claro.</div>
+        </div></div>
+    <div class="caption-box">Uno: Wi-Fi públicas en cafeterías, hoteles o aeropuertos. Cifras la salida hasta tu servidor y nadie en esa red local ve tu tráfico en claro.</div>
+  </section>
+  <section class="scene" id="sc-104" data-start="799.88" data-duration="9.94">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">Dos: acceso remoto a tu casa u oficina. En…</div>
+          <div class="card-body">Dos: acceso remoto a tu casa u oficina. En vez de exponer escritorios remotos o paneles a todo internet, abres solo un puerto silencioso.</div>
+        </div></div>
+    <div class="caption-box">Dos: acceso remoto a tu casa u oficina. En vez de exponer escritorios remotos o paneles a todo internet, abres solo un puerto silencioso.</div>
+  </section>
+  <section class="scene" id="sc-105" data-start="809.82" data-duration="11.33">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">Además, WireGuard soporta movilidad nativa: si pasas del Wi-Fi…</div>
+          <div class="card-body">Además, WireGuard soporta movilidad nativa: si pasas del Wi-Fi de casa a datos móviles, actualiza el endpoint en silencio apenas llega el siguiente paquete autenticado.</div>
+        </div></div>
+    <div class="caption-box">Además, WireGuard soporta movilidad nativa: si pasas del Wi-Fi de casa a datos móviles, actualiza el endpoint en silencio apenas llega el siguiente paquete autenticado.</div>
+  </section>
+  <section class="scene" id="sc-106" data-start="821.14" data-duration="6.71">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">No tienes que reconectar manualmente ni comerte una caída…</div>
+          <div class="card-body">No tienes que reconectar manualmente ni comerte una caída eterna cada vez que sales por la puerta.</div>
+        </div></div>
+    <div class="caption-box">No tienes que reconectar manualmente ni comerte una caída eterna cada vez que sales por la puerta.</div>
+  </section>
+  <section class="scene" id="sc-107" data-start="827.85" data-duration="7.63">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Tres: teletrabajo y conexión entre servidores. Baja sobrecarga en…</div>
+          <div class="card-body">Tres: teletrabajo y conexión entre servidores. Baja sobrecarga en kernel y direcciones privadas estables.</div>
+        </div></div>
+    <div class="caption-box">Tres: teletrabajo y conexión entre servidores. Baja sobrecarga en kernel y direcciones privadas estables.</div>
+  </section>
+  <section class="scene" id="sc-108" data-start="835.48" data-duration="14.47">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-shake" style="border-color:#F87171">
+          <div class="card-tag" style="color:#F87171;border-color:#F87171">SIN HUMO</div>
+          <div class="card-title">Y cuatro: cuando NO necesitas una VPN propia. Si…</div>
+          <div class="card-body">Y cuatro: cuando NO necesitas una VPN propia. Si solo quieres cambiar de país para streaming o no deseas mantener un Linux actualizado, pagar una comercial simple o usar HTTPS normal es totalmente válido.</div>
+        </div></div>
+    <div class="caption-box">Y cuatro: cuando NO necesitas una VPN propia. Si solo quieres cambiar de país para streaming o no deseas mantener un Linux actualizado, pagar una comercial simple o usar HTTPS normal es totalmente válido.</div>
+  </section>
+  <section class="scene" id="sc-109" data-start="849.95" data-duration="3.22">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-slide" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">EN DETALLE</div>
+          <div class="card-title">Hagamos el cierre con evidencia en la mesa.</div>
+          <div class="card-body">Hagamos el cierre con evidencia en la mesa.</div>
+        </div></div>
+    <div class="caption-box">Hagamos el cierre con evidencia en la mesa.</div>
+  </section>
+  <section class="scene" id="sc-110" data-start="853.17" data-duration="25.91">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">VERIFICADO</div>
+          <div class="card-title">WireGuard no te hace invisible ni reemplaza buenos hábitos.…</div>
+          <div class="card-body">WireGuard no te hace invisible ni reemplaza buenos hábitos. Pero con menos de 4,000 líneas en Linux, criptografía moderna y fija, silencio total frente a escaneos y defensa real contra denegación de servicio, pocas herramientas resuelven tanto con tan poco.</div>
+        </div></div>
+    <div class="caption-box">WireGuard no te hace invisible ni reemplaza buenos hábitos. Pero con menos de 4,000 líneas en Linux, criptografía moderna y fija, silencio total frente a escaneos y defensa real contra denegación de servicio, pocas herramientas resuelven tanto con tan poco.</div>
+  </section>
+  <section class="scene" id="sc-111" data-start="879.08" data-duration="10.32">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="card anim-bounce" style="border-color:#85E639">
+          <div class="card-tag" style="color:#85E639;border-color:#85E639">DATO CLAVE</div>
+          <div class="card-title">En el siguiente episodio desmontamos la pieza que arregla…</div>
+          <div class="card-body">En el siguiente episodio desmontamos la pieza que arregla justo su parte más molesta: cómo armar una red en malla sin abrir puertos ni pelearte con CGNAT.</div>
+        </div></div>
+    <div class="caption-box">En el siguiente episodio desmontamos la pieza que arregla justo su parte más molesta: cómo armar una red en malla sin abrir puertos ni pelearte con CGNAT.</div>
+  </section>
+  <section class="scene" id="sc-112" data-start="889.40" data-duration="12.97">
+    <div class="topbar">
+      <div class="badge" style="border-color:#85E639;color:#85E639">04 · USO E IMPACTO</div>
+      <div class="src-pill">man wg-quick(8) · wireguard.com/quickstart</div>
+    </div>
+    <div class="stage">
+        <div class="outro-box anim-bounce">
+          <svg viewBox="0 0 280 280" width="110" height="110" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="140" r="128" fill="none" stroke="#85E639" stroke-width="10"/>
+  <rect x="64" y="64" width="152" height="152" rx="28" fill="#F4F6F8" stroke="#090D10" stroke-width="10"/>
+  <g fill="#85E639">
+    <rect x="92" y="34" width="18" height="26" rx="5"/><rect x="131" y="34" width="18" height="26" rx="5"/><rect x="170" y="34" width="18" height="26" rx="5"/>
+    <rect x="92" y="220" width="18" height="26" rx="5"/><rect x="131" y="220" width="18" height="26" rx="5"/><rect x="170" y="220" width="18" height="26" rx="5"/>
+    <rect x="34" y="92" width="26" height="18" rx="5"/><rect x="34" y="131" width="26" height="18" rx="5"/><rect x="34" y="170" width="26" height="18" rx="5"/>
+    <rect x="220" y="92" width="26" height="18" rx="5"/><rect x="220" y="131" width="26" height="18" rx="5"/><rect x="220" y="170" width="26" height="18" rx="5"/>
+  </g>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#090D10" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 144 L126 180 L206 96" fill="none" stroke="#85E639" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+          <div class="kicker" style="margin-top:24px">// PRÓXIMO EPISODIO: TAILSCALE (SIN ABRIR PUERTOS)</div>
+          <h1 class="h1" style="margin-top:10px">TECNOLOGÍA <span style="color:#85E639">SIN HUMO</span></h1>
+        </div></div>
+    <div class="caption-box">Si te sirvió ver la tecnología sin humo, suscríbete y nos vemos allí.</div>
+  </section>
+</div>
+<script>
+const TOTAL = 902.37;
+function applyTime(t) {
+  const bar = document.getElementById('pbar');
+  if (bar) bar.style.width = Math.min(100, Math.max(0, (t / TOTAL) * 100)).toFixed(2) + '%';
+}
+window.__hfSetTime = applyTime;
+window.addEventListener('hf-seek', (e) => applyTime((e.detail && e.detail.time) || 0));
+applyTime(0);
+</script>
+</body>
+</html>

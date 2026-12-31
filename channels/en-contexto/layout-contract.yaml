@@ -1,0 +1,44 @@
+# Deterministic Visual Layout Contract — En Contexto
+# Enforced by: python3 tools/layout_lint.py en-contexto <episode_dir>
+channel: en-contexto
+brand_version: "v1 (pizarra-editorial)"
+visual_register: channels/en-contexto/visual-register.md
+templates_dir: channels/en-contexto/templates/components
+default_style: hard-shadows
+host_traits: null
+
+palette:
+  bg: "#F4F5F2"
+  surface: "#FFFFFF"
+  ink: "#14191F"
+  ink_soft: "#4A5563"
+  atlas_blue: "#1E5B84"
+  signal_red: "#D63B2F"
+  good_green: "#167A5B"
+  marker_yellow: "#F2C94C"
+
+rules:
+  forbid_ass_marquees: true
+  forbid_top_right_bug: true
+  require_brand_v3_overlays: false
+  require_thumbnail_1280x720: true
+  thumbnail_max_mb: 2.0
+  min_duration_min: 9.0
+  require_host_in_episode: false
+  require_faction: false
+  short_max_duration_s: 90.0
+  shorts_expected: 3
+
+canvas_rules:
+  min_beats_long: 12
+  min_animations_per_minute: 3.0
+  max_seconds_per_beat: 45.0
+  max_narration_overlap: 0.55
+  sfx_sync_tolerance_s: 0.25
+
+short_endcard:
+  bg: "#FFFFFF"
+  fg: "#14191F"
+  accent: "#1E5B84"
+  sub: "#4A5563"
+  headline: "ANÁLISIS COMPLETO EN YOUTUBE"

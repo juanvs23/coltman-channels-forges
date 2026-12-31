@@ -1,0 +1,119 @@
+# =============================================================================
+# channels/en-contexto/branding/brand.yaml — v1 (official, operator-approved 2026-12-26)
+# Visual identity: "Pizarra Editorial" (universal news-explainer, ES + future EN twin)
+# =============================================================================
+
+version: 1
+status: approved
+approved_at: "2026-12-26"
+channel_id: en-contexto
+style: pizarra-editorial
+
+# Concept lock (never geopolitics-only)
+scope: >-
+  Universal news-explainer covering ANY relevant news topic (economy, tech/AI,
+  politics, society, science, world) through one repeatable lens:
+  se toma (news anchor) -> se explica (context + mechanism) -> a quien afecta y como.
+
+# Logo / Avatar — Model C (Magnifying Lens / Focus), 0% text (reusable on EN twin)
+logo:
+  variant: "v2c-enfoque"
+  svg: "logos/logo-mark.svg"
+  avatar_800: "logos/avatar-800.png"
+  language_agnostic: true
+  signature_elements:
+    - "Light editorial grid background (#F4F5F2)"
+    - "Outer atlas blue ring (#1E5B84)"
+    - "Rounded dark ink square (#14191F) with hard offset shadow (#1E5B84)"
+    - "Yellow highlighter accent (#F2C94C) inside lens + base bar"
+    - "Red REC/live indicator dot (#D63B2F) with light rim top-right"
+
+# Banner (official generated output — live YouTube upload remains manual/explicit)
+banner:
+  file: "logos/banner-2560x1440.png"
+  safe_guide: "logos/banner-2560x1440-safe.png"
+  dimensions: [2560, 1440]
+  mobile_safe: [1235, 338]
+
+# Palette (zero collision across network)
+palette:
+  bg: "#F4F5F2"              # cool newsprint white (vs pasado-oscuro warm sepia #F0E6D2)
+  bg_grid: "rgba(20, 25, 31, 0.06)"
+  surface: "#FFFFFF"
+  surface_alt: "#E8ECEF"
+  ink: "#14191F"             # primary dark ink / logo square fill
+  ink_soft: "#4A5563"
+  atlas_blue: "#1E5B84"      # brand ring / logo offset shadow / data primary
+  atlas_blue_soft: "#D6E7F2"
+  signal_red: "#D63B2F"      # logo REC dot / warnings / "quien pierde"
+  signal_red_bg: "#FDEAE8"
+  good_green: "#167A5B"      # "quien gana" (AA-safe on white/tint)
+  good_green_bg: "#E3F4EE"
+  marker_yellow: "#F2C94C"   # highlighter sweep / key takeaway (ink #14191F on top = ~11:1)
+  caption_bg: "#14191F"
+  caption_ink: "#FFFFFF"
+
+  # Automatic grave/crisis shift (emotion_context: sad / calm on victims or loss)
+  crisis:
+    bg: "#14191F"
+    surface: "#1E252D"
+    ink: "#ECEEF0"
+    muted: "#98A3AE"
+    accent: "#C7493E"        # muted red; marker_yellow and humor stay OFF
+
+# Geometry — mirrors the rounded square of the logo (rounded, NEVER sharp 0px or full pills)
+geometry:
+  radius_xs: "6px"           # tiny source badges, micro-labels
+  radius_sm: "10px"          # pills, tags, small buttons, caption bar
+  radius_md: "14px"          # cards, flow nodes, impact tiles, map stamps
+  radius_lg: "18px"          # hero clipping cards, chart containers, banner frames
+  border_width: "2.5px"
+  shadow_ink: "4px 4px 0 #14191F"
+  shadow_atlas: "5px 5px 0 #1E5B84"   # directly echoes logo square shadow
+  rec_dot_position: "top-right"       # visual echo of logo REC dot on key cards/headers
+
+# Typography (system-installed clean geometric sans + mono; no serif overlap with pasado-oscuro)
+typography:
+  display: "'Montserrat', 'Inter Display', 'Liberation Sans', sans-serif"
+  body: "'Inter', 'Liberation Sans', sans-serif"
+  mono: "'JetBrains Mono', 'JetBrainsMono Nerd Font', 'Liberation Mono', monospace"
+
+# Motion & tone rules
+motion:
+  easing: "cubic-bezier(0.22, 1, 0.36, 1)"
+  highlighter_sweep_ms: 420
+  card_pop_ms: 260
+  crisis_crossfade_ms: 2500
+  deterministic_progress: true   # every component accepts progress 0..1 for hf-seek
+  sarcasm_guard: "Drop marker_yellow, comic cues and fast zooms on victims, deaths or grave loss."
+
+# Visual module policy (universal — pick module by story, NOT fixed to maps)
+modules:
+  - "clipping-highlighter (news anchor)"
+  - "flow-diagram (how it works: cause -> mechanism -> effect)"
+  - "impact-cards (who wins / who loses / everyday impact)"
+  - "bar-chart (economy, inflation, tech benchmarks, stats)"
+  - "timeline (chronology / backstory)"
+  - "network-nodes (actors, incentives, funding, regulation)"
+  - "route-map (ONLY when the news item has a geographic angle)"
+
+# Real editorial media policy (operator rule, 2026-12-26)
+real_media_policy:
+  rule: >-
+    Keep external photos minimal and purposeful. NEVER draw real public figures
+    (e.g. Trump, Marco Rubio, CEOs) or iconic archival events (e.g. WWII) as HTML/SVG
+    cartoons — that destroys editorial credibility. Use verified real photos via
+    `tools/editorial_media.py` (Wikimedia Commons + Openverse, keyless, commercial-safe
+    PD/CC0/CC BY/CC BY-SA only, mandatory `CREDITS.md` with author + URL + license).
+    Reserve HTML/SVG strictly for headlines, charts, flows, timelines, nodes, and maps.
+  disallowed_licenses: ["NC", "ND", "fair use unreviewed", "unknown"]
+  credits_file: "<episode>/media/CREDITS.md"
+  third_party_clip_credit:
+    required: true
+    format: "Cortesía: <Medio/Fuente> · <fecha>"   # e.g. "Cortesía: CNN · 23 dic 2026"
+    placement: "Visible on-screen inside rounded .ec-credit-tag badge during entire third-party video/audio excerpt"
+    transformation_rule: >-
+      Attribution alone is journalistic transparency, NOT a standalone legal shield.
+      Use only minimal excerpts strictly needed for analysis/commentary, framed with
+      En Contexto visual overlays, pauses, and original voiceover — never raw unedited segments.
+    audio_excerpt_rule: "Log exact source URL, broadcast date, and start/end timestamps in <episode>/media/CREDITS.md."

@@ -1,0 +1,10 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: whoosh-cinematic
+category: transition
+duration_s: 5.54
+recommended_volume: 0.2
+default_offset_s: -2.5
+asset: assets/sfx/whoosh-cinematic.mp3
+license: Pixabay Content License
+use: Cinematic whoosh build (~5.5s) — sweeping scene transition. Align so the swell
+  peaks on the cut.

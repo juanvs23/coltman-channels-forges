@@ -5,30 +5,38 @@
 # structure is untouched, no Python changed, and the channel exists because
 # this file does (contract 1, L1).
 #
-# WHAT THIS CHANNEL IS: historical dissemination built on historical drama and
-# dramatization. It recounts what the record says, but it tells it the way a
-# story is told — declared pressure, scenes that carry the moment, a voice that
-# commits to it. It is NOT an academic history channel: it never lectures, never
-# enumerates dates for their own sake, and never mistakes sobriety for rigor.
-# Rigor is a discipline (every claim travels with its locator, contract 11),
-# not a register.
+# WHAT THIS CHANNEL IS: historical dissemination built on drama and
+# dramatization — timeless by design. It tells any story drawn from the human
+# record (a legend, a myth, an unsolved crime, a serial killer, a war; from
+# antiquity to the present) the way a story is told, never the way a textbook
+# lectures. It recounts what the record says, with declared pressure, scenes
+# that carry the moment, and a voice that commits to it. It is NOT an academic
+# history channel: it never lectures, never enumerates dates for their own
+# sake, and never mistakes sobriety for rigor. Rigor is a discipline (every
+# claim travels with its locator, contract 11), not a register. The era changes
+# from story to story; the format and the voice never do.
 #
-# SOUL (operator, 2026-12-15): open strong, no apologies — sell the legend
-# (the monster, the vampiresa) straight and vividly first; never hedge it
-# line by line with "es un cuento", that kills the tension. Hold the monster
-# framing while the documents emerge fragment by fragment; pay off at the
-# end (palatine, conspiracy, false data) and leave the last question open
-# for the viewer to decide. What the record settles is stated firmly; only
-# the genuinely unresolved stays open. Provocation invites, never mocks.
-# Plain platform language: common words, short spoken sentences, hooks and
-# open loops paid by the story, references a viewer recognizes, rare words
-# replaced or glossed in-line («badajo» is the canonical bad example).
-# Emotion ramped, never stepped (max_step in emotion_policy below). Music:
-# terror-grade medieval intensity from the first second, per scene moment —
-# never a soft calming bed under a terror story. Images: intense and
-# era-faithful, at the edge of platform policy without crossing it (after-
-# math and atmosphere, never the act, no gore). HTML layers are transient:
-# shown, read, gone — nothing textual dwells a whole scene.
+# SOUL (operator, 2026-12-15; timeless revision 2026-12-24): one story per
+# chapter, always the same shape — prologue, three acts, epilogue. Open strong,
+# no apologies: the prologue sells the legend (the myth, the monster, the
+# headline) straight and vividly and hooks the listener with what is already
+# known; never hedge it line by line with "es un cuento", that kills the
+# tension. The three acts resolve the myth — documents and evidence emerge
+# fragment by fragment — and the epilogue pays off with the consequences: what
+# happened after (was the culprit caught, was the hiding place found, what
+# became of the protagonist), leaving open only what the record truly leaves
+# open, for the viewer to decide. Seek the light inside the subject: the dark
+# is the hook, the meaning is the payoff. What the record settles is stated
+# firmly. Provocation invites, never mocks. Plain platform language: common
+# words, short spoken sentences, hooks and open loops paid by the story,
+# references a viewer recognizes, rare words replaced or glossed in-line
+# («badajo» is the canonical bad example). Emotion ramped, never stepped
+# (max_step in emotion_policy below). Music: terror-grade intensity from the
+# first second, per scene moment, tuned to each story's own era — never a soft
+# calming bed under a tense story. Images: intense and era-faithful to each
+# story's own time, at the edge of platform policy without crossing it
+# (aftermath and atmosphere, never the act, no gore). HTML layers are
+# transient: shown, read, gone — nothing textual dwells a whole scene.
 #
 # Every prose value is written in the channel's declared language, `es`, in
 # neutral professional Spanish: the values are the channel's taste, never the
@@ -44,6 +52,14 @@ id: pasado-oscuro                    # [wired]  equals the directory name
 name: "Pasado Oscuro"                 # [wired]  language: channel
 domain: history                       # [planned]
 focus: dramatization                  # [planned]
+
+# -----------------------------------------------------------------------------
+# BRANDING — identidad visual del canal (colores/fuente/marquesinas)
+# -----------------------------------------------------------------------------
+branding:
+  path: branding/brand.yaml
+  palette: branding/brand.yaml#palette
+  marquesinas: branding/brand.yaml#marquesinas
 
 # -----------------------------------------------------------------------------
 # LANGUAGE — one channel speaks one language: this one speaks Spanish.
@@ -72,6 +88,30 @@ structure:
     cut_from: "the long-form episode's measured chapters"
 
 # -----------------------------------------------------------------------------
+# FORMATO FIJO (regla de canal, operador 2026-12-24)
+# Why:        the channel's identity is the FORMAT, not the era. The early
+#             medieval-leaning framing came from the first videos chosen
+#             (Bathory, peste-negra); the channel is timeless and every chapter
+#             follows the one flow proven on the Bathory episode.
+# Philosophy: one story per chapter, always the same shape: prologue (what is
+#             known + the myth + the hook) -> three acts (resolve the myth) ->
+#             epilogue (the consequences). The era adapts; the shape never does.
+# -----------------------------------------------------------------------------
+format:
+  duration_target_min: 30              # [wired] objetivo fijo por capítulo
+  duration_range_min: [28, 32]         # [wired] rango aceptado
+  one_story_per_chapter: true          # [wired] una historia por capítulo, siempre
+  arc: "leyenda → resolver el mito → consecuencias"   # [wired] el arco fijo del canal
+  structure:                           # [wired] el formato fijo, en orden
+    - prologo        # lo que se sabe + el mito + el hook que captura al oyente
+    - acto_1         # resolver el mito, 1a vuelta: planta el mundo y sube la presión
+    - acto_2         # resolver el mito, 2a vuelta: emergen documentos y pruebas
+    - acto_3         # resolver el mito, 3a vuelta: paga la promesa
+    - epilogo        # qué pasó después: desenlace y consecuencias (¿capturaron al
+                     # culpable?, ¿descubrieron dónde estaba?, ¿qué fue del
+                     # protagonista?); abierto solo lo que el registro no resuelve
+
+# -----------------------------------------------------------------------------
 # CONTRACT 11 — RESEARCH
 # Why:        dramatizing the past raises the cost of getting it wrong.
 # Philosophy: claims travel with their locator. Verification is a discipline,
@@ -95,11 +135,11 @@ narrative:
   register: dramatic                  # [wired]  a slug, never prose
   tone: "Cálido, contenido, con peso. La historia se cuenta, no se enumera."   # [planned] language: channel
   arc:                                # [wired]  language: channel — per-act mandate
-    prologue: "Abre en la escena, no en la fecha: el oyente entra cuando algo ya está ocurriendo."
+    prologue: "Abre en la escena, no en la fecha, y vende directo la leyenda: el oyente entra por lo que se sabe y por el mito, enganchado antes de que expliques nada."
     act1: "Planta el mundo y la grieta que lo va a romper; el tiempo avanza."
     act2: "Sube la presión sin repetir el acto 1: cada escena cuesta más que la anterior."
     act3: "Paga la promesa; nunca reanalices el acto anterior."
-    epilogue: "Cierra, y deja la invitación para la siguiente historia."
+    epilogue: "Cierra marcando qué pasó después —el desenlace y las consecuencias: ¿capturaron al culpable?, ¿descubrieron dónde estaba?, ¿qué fue del protagonista?— y deja abierto solo lo que el registro no resuelve."
   hooks_min: 3                        # [planned] the channel's floor of strong hooks
   moods: [tense, somber]              # [wired]  first mood seeds the bed (catalog: P1)
 
@@ -208,6 +248,7 @@ retention:
 # -----------------------------------------------------------------------------
 image:
   direction: dramatic                 # [wired]  read into the manifest; catalog P1
+  visual_model: persistent-scene      # [wired]  dramatic-stage staging (cast/locations/props/on_stage)
   default_style: dark-fantasy-animated  # [wired]  read into the manifest; operator 2026-12-15: adopt the Inmaterium's former default style (renders to date used gothic-ink-wash)
   styles_available: [gothic-ink-wash, dark-fantasy-animated, noir-photo]
                                       # [planned] roster the visual pass may draw from
@@ -319,6 +360,7 @@ publication:
     timezone: "America/Bogota"        # IANA zone
     review_buffer_hours: 24           # never schedule before now + buffer
     days: [fri, sun]
+    min_gap_days: 7
 
 # -----------------------------------------------------------------------------
 # CONTRACT 9 — ANALYTICS FEEDBACK

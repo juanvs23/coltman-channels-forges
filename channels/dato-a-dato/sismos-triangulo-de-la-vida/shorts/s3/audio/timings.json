@@ -1,0 +1,157 @@
+{
+  "title": "short-3-marco-puerta",
+  "count": 15,
+  "total_s": 77.686,
+  "items": [
+    {
+      "index": 0,
+      "file": "line-0000.wav",
+      "voice": "dato-mito-v3",
+      "text": "Cuando tiembla, párate bajo el marco de la puerta. Siempre fue lo más fuerte.",
+      "start_s": 0.0,
+      "end_s": 5.026,
+      "duration_s": 5.026,
+      "pause_after_ms": 340
+    },
+    {
+      "index": 1,
+      "file": "line-0001.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "A mucha gente le enseñaron esto de niño, y tiene una razón histórica.",
+      "start_s": 5.366,
+      "end_s": 9.369,
+      "duration_s": 4.003,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 2,
+      "file": "line-0002.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En casas antiguas de adobe o ladrillo sin refuerzo, el marco solía quedar de pie.",
+      "start_s": 9.669,
+      "end_s": 14.429,
+      "duration_s": 4.76,
+      "pause_after_ms": 340
+    },
+    {
+      "index": 3,
+      "file": "line-0003.wav",
+      "voice": "dato-mito-v3",
+      "text": "Entonces, ¿por qué ahora dicen que no sirve?",
+      "start_s": 14.769,
+      "end_s": 18.405,
+      "duration_s": 3.636,
+      "pause_after_ms": 340
+    },
+    {
+      "index": 4,
+      "file": "line-0004.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Porque en edificios modernos de madera, acero u hormigón, el marco no es más fuerte.",
+      "start_s": 18.745,
+      "end_s": 23.551,
+      "duration_s": 4.806,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 5,
+      "file": "line-0005.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Tiene la misma resistencia que el resto de la habitación.",
+      "start_s": 23.851,
+      "end_s": 26.742,
+      "duration_s": 2.891,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 6,
+      "file": "line-0006.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Además, no te protege de objetos que caen de costado durante la sacudida.",
+      "start_s": 27.042,
+      "end_s": 32.082,
+      "duration_s": 5.04,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 7,
+      "file": "line-0007.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Además, te deja frente a una puerta que golpea fuerte al batir.",
+      "start_s": 32.382,
+      "end_s": 36.982,
+      "duration_s": 4.6,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 8,
+      "file": "line-0008.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Por eso, el Servicio Geológico de Estados Unidos y Earthquake Country Alliance lo desaconsejan.",
+      "start_s": 37.282,
+      "end_s": 43.651,
+      "duration_s": 6.369,
+      "pause_after_ms": 340
+    },
+    {
+      "index": 9,
+      "file": "line-0009.wav",
+      "voice": "dato-mito-v3",
+      "text": "Vale, en una casa moderna queda claro. ¿Y si vivo en adobe?",
+      "start_s": 43.991,
+      "end_s": 49.312,
+      "duration_s": 5.322,
+      "pause_after_ms": 460
+    },
+    {
+      "index": 10,
+      "file": "line-0010.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Allí el riesgo real es el colapso total, que exige refuerzo antes del sismo.",
+      "start_s": 49.772,
+      "end_s": 55.876,
+      "duration_s": 6.103,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 11,
+      "file": "line-0011.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Cuando ya tiembla, ni el marco ni correr afuera te protegen mejor.",
+      "start_s": 56.176,
+      "end_s": 60.164,
+      "duration_s": 3.989,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 12,
+      "file": "line-0012.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Si estás cerca de una mesa firme, ese escudo superior frena lo que cae dentro.",
+      "start_s": 60.464,
+      "end_s": 65.564,
+      "duration_s": 5.1,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 13,
+      "file": "line-0013.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La opción más sólida sigue siendo agacharte, cubrirte bajo una mesa firme y sujetarte.",
+      "start_s": 65.864,
+      "end_s": 70.796,
+      "duration_s": 4.931,
+      "pause_after_ms": 300
+    },
+    {
+      "index": 14,
+      "file": "line-0014.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Si te gustan los mitos desmontados con evidencia real, pásate por el canal.",
+      "start_s": 71.096,
+      "end_s": 76.486,
+      "duration_s": 5.39,
+      "pause_after_ms": 1200
+    }
+  ]
+}

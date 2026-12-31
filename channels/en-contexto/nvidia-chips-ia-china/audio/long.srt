@@ -1,0 +1,275 @@
+1
+00:00:00,000 --> 00:00:06,054
+Para burlar controles millonarios sobre chips de inteligencia artificial, alguien usó un secador de pelo.
+
+2
+00:00:06,573 --> 00:00:12,610
+No es un chiste, está en documentos judiciales del Departamento de Justicia de Estados Unidos.
+
+3
+00:00:13,109 --> 00:00:19,523
+Y el veintiuno de diciembre de dos mil veintiséis, el Congreso estadounidense respondió a lo grande.
+
+4
+00:00:20,003 --> 00:00:25,438
+Aprobó la ley de modernización de controles de exportación, con votación unánime en el Senado.
+
+5
+00:00:25,917 --> 00:00:31,988
+Y trescientos treinta y uno a cero en la Cámara de Representantes, algo rarísimo en Washington.
+
+6
+00:00:32,568 --> 00:00:38,204
+Hoy ponemos esto en contexto: qué pasó, cómo funciona la nueva ley y a quién le afecta.
+
+7
+00:00:39,023 --> 00:00:44,293
+Primero lo que casi nunca cabe en el titular: por qué esta pelea explotó en diciembre.
+
+8
+00:00:44,773 --> 00:00:50,624
+El tres de diciembre, el director ejecutivo de Nvidia, Jensen Huang, compareció ante el Senado.
+
+9
+00:00:51,104 --> 00:00:57,473
+La pregunta de fondo era incómoda: cómo terminan en China chips avanzados que estaban restringidos.
+
+10
+00:00:57,993 --> 00:01:04,096
+Ahí entró un intermediario llamado Ting-Wei Sun, conocido como Willy Sun, que cooperó con fiscales.
+
+11
+00:01:04,576 --> 00:01:11,162
+Según los documentos judiciales, él y un socio calentaron etiquetas de número de serie con un secador.
+
+12
+00:01:11,661 --> 00:01:17,838
+Las despegaron de servidores reales y las pegaron en cajas falsas llenas de equipo sin funcionar.
+
+13
+00:01:18,358 --> 00:01:24,737
+Todo eso para pasar la inspección de Comercio en almacenes en países terceros, como Tailandia.
+
+14
+00:01:25,217 --> 00:01:31,386
+Mientras tanto, los servidores verdaderos con chips de Nvidia seguían camino hacia compradores en China.
+
+15
+00:01:31,906 --> 00:01:37,803
+Sun incluso usó alias y fingió representar al bufete de abogados de la propia empresa.
+
+16
+00:01:38,362 --> 00:01:44,357
+Sí, alta tecnología de punta, asegurada con una visita teatral y aire caliente de baño.
+
+17
+00:01:45,037 --> 00:01:49,872
+Y no era un solo almacén aislado: en Singapur también saltó el caso de Megaspeed.
+
+18
+00:01:50,352 --> 00:01:58,477
+Megaspeed se volvió uno de los mayores compradores asiáticos de semiconductores estadounidenses de última generación.
+
+19
+00:01:58,956 --> 00:02:05,777
+Estados Unidos puso presión fuerte sobre Singapur por el posible desvío hacia territorio chino.
+
+20
+00:02:06,256 --> 00:02:13,326
+El ministro del Interior singapurense, Shanmugam, salió en televisión a prometer investigaciones y leyes más duras.
+
+21
+00:02:13,805 --> 00:02:20,457
+Y las autoridades de ese país presentaron cargos penales contra Megaspeed por manejar fondos ilícitos.
+
+22
+00:02:21,016 --> 00:02:27,372
+Quédate con esto, porque ahora viene lo importante: qué cambia cuando el Congreso escribe el candado.
+
+23
+00:02:28,191 --> 00:02:34,964
+Antes, muchas restricciones dependían de órdenes ejecutivas, que un presidente podía ajustar cuando quisiera.
+
+24
+00:02:35,444 --> 00:02:41,148
+La ley de dos mil veintiséis junta cinco iniciativas previas en un solo candado federal.
+
+25
+00:02:41,667 --> 00:02:48,672
+Primera pieza: los chips tope, como la línea Blackwell de Nvidia, quedan bajo presunción de denegación.
+
+26
+00:02:49,151 --> 00:02:54,486
+Traducido al idioma de la calle: si pides venderlos a China, la respuesta base es no.
+
+27
+00:02:55,005 --> 00:03:00,680
+Para modelos como el H doscientos, hay revisión caso por caso y aviso previo al Congreso.
+
+28
+00:03:01,160 --> 00:03:06,773
+Quince días de margen para que los legisladores vean exactamente qué permiso se quiere aprobar.
+
+29
+00:03:07,313 --> 00:03:12,452
+Segunda pieza, y aquí viene el detalle técnico: la sección de seguridad de chips.
+
+30
+00:03:12,931 --> 00:03:19,515
+Los chips de centro de datos exportados tendrán un año para aplicar verificación aprobada de ubicación.
+
+31
+00:03:19,995 --> 00:03:27,328
+Vale una auditoría presencial, certificación de una entidad controlada por Estados Unidos, o señales de ubicación.
+
+32
+00:03:27,828 --> 00:03:33,413
+Pero ojo con el mito: la ley prohíbe exigir botones de apagado remoto dentro del hardware.
+
+33
+00:03:33,952 --> 00:03:39,079
+Es decir, quieren saber dónde está el chip, no freírlo a distancia si se mueve.
+
+34
+00:03:39,659 --> 00:03:45,777
+Tercera pieza: cerrar el truco más obvio, alquilar los chips por internet desde otro país.
+
+35
+00:03:46,256 --> 00:03:51,928
+Si un centro de datos ofrece acceso remoto a entidades restringidas, entra una regla clara.
+
+36
+00:03:52,408 --> 00:03:58,892
+Cuando la capacidad agregada cruza doce millones de unidades de rendimiento total, hace falta licencia.
+
+37
+00:03:59,392 --> 00:04:04,309
+Ya no basta con estacionar los servidores en el extranjero y vender tiempo de cómputo.
+
+38
+00:04:04,849 --> 00:04:11,490
+Cuarta pieza: músculo para castigar, duplicando sanciones civiles y subiendo la prescripción a diez años.
+
+39
+00:04:11,990 --> 00:04:17,562
+El tope exacto en dólares no lo repetimos aquí hasta revisar el texto final promulgado.
+
+40
+00:04:18,081 --> 00:04:23,231
+Y falta el giro político: Donald Trump criticó la ley y amagó con vetarla.
+
+41
+00:04:23,711 --> 00:04:28,906
+Su argumento era el temor a una guerra comercial más dura y golpes al mercado.
+
+42
+00:04:29,385 --> 00:04:35,459
+Pero cuando ambos partidos votan juntos trescientos treinta y uno a cero, las matemáticas mandan.
+
+43
+00:04:35,959 --> 00:04:39,995
+Al final reculó y anunció que no la vetaría y que planea firmarla.
+
+44
+00:04:40,495 --> 00:04:46,076
+Ojo con el dato exacto: al cierre de esta edición, la fecha final de firma seguía pendiente.
+
+45
+00:04:46,896 --> 00:04:51,941
+Ahora la pregunta que de verdad importa: ¿quién gana, quién pierde y cómo te toca?
+
+46
+00:04:52,440 --> 00:04:58,628
+Empecemos por Nvidia: tras el voto unánime, la acción cayó cerca de cuatro coma seis por ciento.
+
+47
+00:04:59,107 --> 00:05:04,582
+Cerró alrededor de ciento treinta y cuatro coma noventa y tres dólares el veintidós de diciembre.
+
+48
+00:05:05,082 --> 00:05:11,376
+Lo curioso es que Nvidia ya excluía de sus previsiones los ingresos directos de gama alta desde China.
+
+49
+00:05:11,855 --> 00:05:17,490
+Pero el mercado odia los candados permanentes: una ley del Congreso no se borra de un plumazo.
+
+50
+00:05:18,009 --> 00:05:25,042
+Cuánto pesa exactamente el flujo indirecto vía terceros países no aparece en las cifras públicas verificadas.
+
+51
+00:05:25,561 --> 00:05:31,236
+Segundo grupo golpeado: los centros de datos y proveedores de nube fuera de Estados Unidos.
+
+52
+00:05:31,716 --> 00:05:38,110
+Ahora cargan con auditorías, verificaciones en un año y controles sobre quién alquila sus servidores.
+
+53
+00:05:38,609 --> 00:05:43,672
+Tercer frente: aliados cercanos, como la Unión Europea y los Países Bajos.
+
+54
+00:05:44,152 --> 00:05:51,403
+No les hace ninguna gracia que Washington imponga reglas extraterritoriales sobre equipos para fabricar chips.
+
+55
+00:05:51,922 --> 00:05:56,834
+Cuarto actor: China condenó la ley y advirtió posibles represalias comerciales.
+
+56
+00:05:57,334 --> 00:06:03,388
+Además, cuando cierras la puerta de importación, empujas el incentivo hacia fabricar hardware propio.
+
+57
+00:06:03,928 --> 00:06:08,799
+Y quinto: tú, aunque no compres un servidor de inteligencia artificial para tu sala.
+
+58
+00:06:09,279 --> 00:06:15,329
+Más trabas y auditorías encarecen el cómputo en la nube, y esa factura termina bajando por la cadena.
+
+59
+00:06:15,829 --> 00:06:21,998
+También redefine quién controla la infraestructura que mueve las aplicaciones de trabajo que ya usas hoy.
+
+60
+00:06:22,517 --> 00:06:28,525
+En resumen: los que ganan son los auditores, los rivales fuera de la sanción y la burocracia.
+
+61
+00:06:29,105 --> 00:06:34,667
+Y los que pagan la fiesta son la cadena global, el acceso abierto barato y el margen de error.
+
+62
+00:06:35,486 --> 00:06:39,630
+Qué vigilar en dos mil veintisiete, en tres puntos concretos.
+
+63
+00:06:40,110 --> 00:06:45,657
+Uno: la firma definitiva de la ley y la reglamentación exacta de las nuevas sanciones.
+
+64
+00:06:46,116 --> 00:06:51,648
+Dos: cómo responden China y los aliados europeos frente a las reglas sobre equipos.
+
+65
+00:06:52,108 --> 00:06:57,869
+Y tres: si el rastreo de ubicación funciona de verdad cuando arranque el plazo de un año.
+
+66
+00:06:58,409 --> 00:07:04,095
+Porque si la última barrera cayó con un secador de pelo, el listón quedó bastante bajo.
+
+67
+00:07:04,715 --> 00:07:10,756
+¿Crees que este candado frena el desvío o solo encarece el truco? Déjalo abajo en los comentarios.
+
+68
+00:07:11,315 --> 00:07:18,772
+Suscríbete a En Contexto: cada domingo tomamos una noticia, explicamos el mecanismo y mostramos a quién afecta.
+
+69
+00:07:19,292 --> 00:07:25,092
+La próxima semana te cuento otra noticia que todos comentan y casi nadie explica completa.

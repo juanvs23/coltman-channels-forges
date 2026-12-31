@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Muestras Narrativas v3 — Tecnología Sin Humo</title>
+<style>
+  :root {
+    --bg: #090D10;
+    --panel: #10161B;
+    --border: #232E38;
+    --text: #F4F6F8;
+    --muted: #9BA6B2;
+    --green: #85E639;
+    --cyan: #5EEAD4;
+    --amber: #F5A623;
+    --red: #F87171;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    line-height: 1.5; padding: 40px 28px 80px;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+  header {
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 32px;
+  }
+  .brand { font-size: 20px; font-weight: 800; letter-spacing: 0.04em; }
+  .brand span { color: var(--green); }
+  .tag {
+    font-family: "JetBrains Mono", monospace; font-size: 12px;
+    border: 1px solid var(--green); color: var(--green);
+    padding: 6px 12px; border-radius: 999px;
+  }
+  h1 { font-size: 32px; font-weight: 900; margin-bottom: 8px; }
+  .lead { color: var(--muted); margin-bottom: 30px; font-size: 15px; }
+  .stats {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 36px;
+  }
+  .stat {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 14px; padding: 18px 20px;
+  }
+  .stat .k { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+  .stat .v { font-size: 26px; font-weight: 900; margin-top: 6px; }
+  .stat .v.bad { color: var(--red); }
+  .stat .v.good { color: var(--green); }
+  .sample {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 16px; padding: 26px; margin-bottom: 26px;
+  }
+  .sample h2 { font-size: 20px; font-weight: 800; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; }
+  .sample h2 span { font-size: 12px; font-family: "JetBrains Mono", monospace; color: var(--cyan); }
+  .before {
+    background: rgba(248,113,113,0.08); border-left: 3px solid var(--red);
+    padding: 14px 16px; border-radius: 8px; margin-bottom: 18px;
+    font-size: 14px; color: #D7DEE6;
+  }
+  .before b { color: var(--red); font-size: 12px; letter-spacing: 0.05em; display: block; margin-bottom: 4px; }
+  .line {
+    display: grid; grid-template-columns: 165px 1fr 110px; gap: 16px;
+    align-items: center; padding: 14px 16px;
+    background: #0B1015; border: 1px solid #1C2630; border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  .emo-pill {
+    font-family: "JetBrains Mono", monospace; font-size: 12px; font-weight: 700;
+    padding: 4px 10px; border-radius: 6px; display: inline-block; margin-bottom: 6px;
+  }
+  .emo-disgusted { background: rgba(248,113,113,0.18); color: var(--red); }
+  .emo-surprised { background: rgba(94,234,212,0.18); color: var(--cyan); }
+  .emo-calm { background: rgba(155,166,178,0.18); color: #CBD5E1; }
+  .emo-afraid { background: rgba(245,166,35,0.18); color: var(--amber); }
+  .emo-happy { background: rgba(133,230,57,0.18); color: var(--green); }
+  .bar-bg { width: 100%; height: 6px; background: #1D2730; border-radius: 99px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 99px; }
+  .txt { font-size: 16px; font-weight: 500; }
+  .pause {
+    text-align: right; font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--amber);
+  }
+  .pause small { display: block; color: var(--muted); font-size: 10px; margin-top: 2px; }
+  .note {
+    margin-top: 28px; padding: 16px 20px; border-radius: 12px;
+    background: rgba(133,230,57,0.07); border: 1px solid rgba(133,230,57,0.3);
+    font-size: 14px; color: #D7DEE6;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">TECNOLOGÍA <span>SIN HUMO</span></div>
+    <div class="tag">MUESTRAS v3 · TEXTO + PROSODIA (SIN AUDIO AÚN)</div>
+  </header>
+
+  <h1>Comparativa de ritmo, gancho y emoción</h1>
+  <p class="lead">Diagnóstico de WireGuard v2 frente a las 3 reglas nuevas fijadas en <code>profile.yaml</code> y <code>roadmap.md</code>.</p>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="k">Líneas en calm ≤ 0.25</div>
+      <div class="v bad">v2: 78% → <span style="color:var(--green)">v3: ≤50%</span></div>
+    </div>
+    <div class="stat">
+      <div class="k">Pausa media entre ideas</div>
+      <div class="v bad">v2: 513 ms → <span style="color:var(--green)">v3: 750–1800 ms</span></div>
+    </div>
+    <div class="stat">
+      <div class="k">Intensidad pico emocional</div>
+      <div class="v good">v2: 0.30 → v3: 0.45–0.55</div>
+    </div>
+  </div>
+
+  <section class="sample">
+    <h2>Muestra 1 · Gancho (0–12 s) <span>sin índice de contenidos</span></h2>
+    <div class="before">
+      <b>ANTES (v2 · calm 0.20 · pausa 520 ms)</b>
+      «Te venden una VPN como si fuera una capa de invisibilidad mágica. No lo es. Hoy abrimos WireGuard, con la documentación oficial encima, para revisar qué es de verdad, cómo funciona por dentro hasta el nivel de paquetes y temporizadores, cuánto te cuesta montarlo en dinero y mantenimiento, y si realmente te sirve.»
+    </div>
+    <div class="line">
+      <div>
+        <span class="emo-pill emo-disgusted">disgusted · 0.45</span>
+        <div class="bar-bg"><div class="bar-fill" style="width:75%;background:var(--red)"></div></div>
+      </div>
+      <div class="txt">«Una VPN no te vuelve invisible. Solo le cambia el dueño a tus datos.»</div>
+      <div class="pause">850 ms<small>aire de golpe</small></div>
+    </div>
+    <div class="line">
+      <div>
+        <span class="emo-pill emo-surprised">surprised · 0.40</span>
+        <div class="bar-bg"><div class="bar-fill" style="width:67%;background:var(--cyan)"></div></div>
+      </div>
+      <div class="txt">«Y aun así, medio internet paga suscripciones mensuales por algo que Linux ya trae gratis dentro del kernel.»</div>
+      <div class="pause">750 ms<small>contraste</small></div>
+    </div>
+    <div class="line">
+      <div>
+        <span class="emo-pill emo-calm">calm · 0.25</span>
+        <div class="bar-bg"><div class="bar-fill" style="width:42%;background:#CBD5E1"></div></div>
+      </div>
+      <div class="txt">«Se llama WireGuard. Veamos qué hace de verdad — sin marketing.»</div>
+      <div class="pause">1,800 ms<small>cambio de pilar</small></div>
+    </div>
+  </section>
+
+  <section class="sample">
+    <h2>Muestra 2 · Técnica con sarcasmo seco <span>&lt;4,000 LOC + silencio UDP</span></h2>
+    <div class="line">
+      <div>
+        <span class="emo-pill emo-surprised">surprised · 0.50</span>
+        <div class="bar-bg"><div class="bar-fill" style="width:83%;background:var(--cyan)"></div></div>
+      </div>
+      <div class="txt">«Su código entero para Linux cabe en menos de cuatro mil líneas.»</div>
+      <div class="pause">700 ms<small>dato gancho</small></div>
+    </div>
+    <div class="line">
+      <div>
+        <span class="emo-pill emo-calm">calm · 0.30</span>
+        <div class="bar-bg"><div class="bar-fill" style="width:50%;background:#CBD5E1"></div></div>
+      </div>
+      <div class="txt">«Para ponerlo en perspectiva: OpenVPN e IPsec son catedrales de código heredado.»</div>
+      <div class="pause">650 ms<small>comparativa</small></div>
+    </div>
+    <div class="line">
+      <div>
+        <span class="emo-pill emo-disgusted">disgusted · 0.45</span>
+        <div class="bar-bg"><div class="bar-fill" style="width:75%;background:var(--red)"></div></div>
+      </div>
+      <div class="txt">«Si un fallo tonto se esconde ahí, buena suerte encontrándolo antes que el atacante.»</div>
+      <div class="pause">1,000 ms<small>antes de remate</small></div>
+    </div>
+    <div class="line">
+      <div>
+        <span class="emo-pill emo-happy">happy · 0.45</span>
+        <div class="bar-bg"><div class="bar-fill" style="width:75%;background:var(--green)"></div></div>
+      </div>
+      <div class="txt">«WireGuard hace lo contrario: si no traes la llave correcta, ni te contesta. Como un portero que ni abre la mirilla.»</div>
+      <div class="pause">1,800 ms<small>cierre de bloque</small></div>
+    </div>
+  </section>
+
+  <section class="sample">
+    <h2>Muestra 3 · Trampa real (CGNAT + costo) <span>alerta con peso</span></h2>
+    <div class="line">
+      <div>
+        <span class="emo-pill emo-calm">calm · 0.25</span>
+        <div class="bar-bg"><div class="bar-fill" style="width:42%;background:#CBD5E1"></div></div>
+      </div>
+      <div class="txt">«La licencia cuesta cero dólares. Punto para ellos.»</div>
+      <div class="pause">650 ms<small>base neutral</small></div>
+    </div>
+    <div class="line">
+      <div>
+        <span class="emo-pill emo-afraid">afraid · 0.45</span>
+        <div class="bar-bg"><div class="bar-fill" style="width:75%;background:var(--amber)"></div></div>
+      </div>
+      <div class="txt">«Pero aquí es donde a muchos se les cae el plan en casa: el CGNAT.»</div>
+      <div class="pause">950 ms<small>tensión</small></div>
+    </div>
+    <div class="line">
+      <div>
+        <span class="emo-pill emo-disgusted">disgusted · 0.50</span>
+        <div class="bar-bg"><div class="bar-fill" style="width:83%;background:var(--red)"></div></div>
+      </div>
+      <div class="txt">«Tu proveedor te mete detrás de una IP compartida y, de repente, no puedes abrir un solo puerto.»</div>
+      <div class="pause">750 ms<small>explicación</small></div>
+    </div>
+    <div class="line">
+      <div>
+        <span class="emo-pill emo-calm">calm · 0.25</span>
+        <div class="bar-bg"><div class="bar-fill" style="width:42%;background:#CBD5E1"></div></div>
+      </div>
+      <div class="txt">«Y tu servidor gratis acaba necesitando un VPS de cinco euros al mes.»</div>
+      <div class="pause">1,200 ms<small>remate seco</small></div>
+    </div>
+  </section>
+
+  <div class="note">
+    <b>Nota:</b> esta vista es de texto + mapa de emoción/pausas antes de gastar GPU en síntesis de voz. Cuando apruebes el tono, pasamos a re-generar el guion y audio de <b>WireGuard v3</b> (o probarlo directo en audio con las 3 muestras).
+  </div>
+</div>
+</body>
+</html>

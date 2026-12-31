@@ -12,6 +12,7 @@ Kinds (closed — a kind outside this map is refused, not searched):
     direction   catalogs/directions/<name>.yaml how the shot is built
     structure   catalogs/structures/<name>.yaml the shape of the script
     music       catalogs/music/<name>.yaml      a bed, as rules
+    sfx         catalogs/sfx/<name>.yaml        a reusable sound effect, as rules
     transition  catalogs/transitions/<name>.yaml
     media       catalogs/media/<name>.yaml
     channel     channels/<name>/profile.yaml    the channel itself
@@ -48,6 +49,7 @@ KINDS: dict[str, tuple[str, str]] = {
     "direction": ("catalogs/directions", "{name}.yaml"),
     "structure": ("catalogs/structures", "{name}.yaml"),
     "music": ("catalogs/music", "{name}.yaml"),
+    "sfx": ("catalogs/sfx", "{name}.yaml"),
     "transition": ("catalogs/transitions", "{name}.yaml"),
     "media": ("catalogs/media", "{name}.yaml"),
     "channel": ("channels", "{name}/profile.yaml"),

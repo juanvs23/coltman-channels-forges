@@ -1,0 +1,1077 @@
+{
+  "title": "sismos-triangulo-de-la-vida",
+  "count": 107,
+  "total_s": 511.255,
+  "items": [
+    {
+      "index": 0,
+      "file": "line-0000.wav",
+      "voice": "dato-mito-v3",
+      "text": "Si tiembla fuerte, nunca te metas bajo una mesa.",
+      "start_s": 0.0,
+      "end_s": 3.492,
+      "duration_s": 3.492,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 1,
+      "file": "line-0001.wav",
+      "voice": "dato-mito-v3",
+      "text": "Acuéstate al lado del sofá, porque ahí queda un hueco.",
+      "start_s": 4.092,
+      "end_s": 7.294,
+      "duration_s": 3.202,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 2,
+      "file": "line-0002.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Esa frase dio la vuelta al mundo por correo y redes.",
+      "start_s": 7.894,
+      "end_s": 10.852,
+      "duration_s": 2.958,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 3,
+      "file": "line-0003.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Es el famoso triángulo de la vida.",
+      "start_s": 11.452,
+      "end_s": 13.965,
+      "duration_s": 2.513,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 4,
+      "file": "line-0004.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "A primera vista suena lógico.",
+      "start_s": 14.565,
+      "end_s": 16.66,
+      "duration_s": 2.095,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 5,
+      "file": "line-0005.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Si el techo cae plano, una mesa podría aplastarse.",
+      "start_s": 17.26,
+      "end_s": 20.84,
+      "duration_s": 3.58,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 6,
+      "file": "line-0006.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Pero el Servicio Geológico de Estados Unidos, FEMA y la Cruz Roja lo descartan por completo.",
+      "start_s": 21.44,
+      "end_s": 27.789,
+      "duration_s": 6.349,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 7,
+      "file": "line-0007.wav",
+      "voice": "dato-mito-v3",
+      "text": "Un momento.",
+      "start_s": 28.389,
+      "end_s": 31.041,
+      "duration_s": 2.652,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 8,
+      "file": "line-0008.wav",
+      "voice": "dato-mito-v3",
+      "text": "¿Por qué tanta gente lo sigue compartiendo para salvar vidas?",
+      "start_s": 31.641,
+      "end_s": 37.214,
+      "duration_s": 5.573,
+      "pause_after_ms": 750
+    },
+    {
+      "index": 9,
+      "file": "line-0009.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Piénsalo un segundo.",
+      "start_s": 37.964,
+      "end_s": 39.216,
+      "duration_s": 1.252,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 10,
+      "file": "line-0010.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Si empieza un sismo ahora mismo, ¿qué eliges tú?",
+      "start_s": 39.816,
+      "end_s": 44.198,
+      "duration_s": 4.382,
+      "pause_after_ms": 750
+    },
+    {
+      "index": 11,
+      "file": "line-0011.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Opción A, bajo una mesa firme.",
+      "start_s": 44.948,
+      "end_s": 47.305,
+      "duration_s": 2.357,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 12,
+      "file": "line-0012.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Opción B, en el suelo junto al sofá.",
+      "start_s": 47.905,
+      "end_s": 50.485,
+      "duration_s": 2.58,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 13,
+      "file": "line-0013.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Quédate con tu respuesta, porque vamos a probarlo paso a paso.",
+      "start_s": 51.085,
+      "end_s": 54.602,
+      "duration_s": 3.517,
+      "pause_after_ms": 800
+    },
+    {
+      "index": 14,
+      "file": "line-0014.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "¿De dónde salió la idea?",
+      "start_s": 55.402,
+      "end_s": 58.821,
+      "duration_s": 3.419,
+      "pause_after_ms": 750
+    },
+    {
+      "index": 15,
+      "file": "line-0015.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La popularizó Doug Copp, de un equipo llamado American Rescue Team International.",
+      "start_s": 59.571,
+      "end_s": 64.1,
+      "duration_s": 4.529,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 16,
+      "file": "line-0016.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Desde finales de los años noventa y principios de los dos mil, el mensaje circuló en cadenas de correo.",
+      "start_s": 64.7,
+      "end_s": 71.02,
+      "duration_s": 6.32,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 17,
+      "file": "line-0017.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Su argumento era simple.",
+      "start_s": 71.62,
+      "end_s": 73.296,
+      "duration_s": 1.676,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 18,
+      "file": "line-0018.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En un derrumbe plano, piso sobre piso, los techos caen sobre los muebles.",
+      "start_s": 73.896,
+      "end_s": 78.839,
+      "duration_s": 4.943,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 19,
+      "file": "line-0019.wav",
+      "voice": "dato-mito-v3",
+      "text": "Y justo al costado de un sofá o un archivador pesado, la losa formaría un triángulo vacío donde caber.",
+      "start_s": 79.439,
+      "end_s": 85.77,
+      "duration_s": 6.331,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 20,
+      "file": "line-0020.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Esa es la intuición.",
+      "start_s": 86.37,
+      "end_s": 87.93,
+      "duration_s": 1.56,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 21,
+      "file": "line-0021.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "El problema empieza cuando comparamos ese dibujo mental con un sismo real.",
+      "start_s": 88.53,
+      "end_s": 92.191,
+      "duration_s": 3.661,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 22,
+      "file": "line-0022.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Para entenderlo bien, sigamos el orden físico del temblor.",
+      "start_s": 92.791,
+      "end_s": 95.972,
+      "duration_s": 3.181,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 23,
+      "file": "line-0023.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Primero llega la onda, después el movimiento.",
+      "start_s": 96.572,
+      "end_s": 100.247,
+      "duration_s": 3.675,
+      "pause_after_ms": 800
+    },
+    {
+      "index": 24,
+      "file": "line-0024.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Un terremoto no llega en un solo golpe.",
+      "start_s": 101.047,
+      "end_s": 103.227,
+      "duration_s": 2.18,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 25,
+      "file": "line-0025.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Libera dos familias principales de ondas sísmicas dentro de la corteza.",
+      "start_s": 103.827,
+      "end_s": 108.462,
+      "duration_s": 4.635,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 26,
+      "file": "line-0026.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Las primeras son las ondas P, de compresión.",
+      "start_s": 109.062,
+      "end_s": 112.877,
+      "duration_s": 3.815,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 27,
+      "file": "line-0027.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Viajan rápido, entre cinco y ocho kilómetros por segundo.",
+      "start_s": 113.477,
+      "end_s": 118.823,
+      "duration_s": 5.346,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 28,
+      "file": "line-0028.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Esas ondas P se sienten primero, pero normalmente causan poco daño.",
+      "start_s": 119.423,
+      "end_s": 123.583,
+      "duration_s": 4.16,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 29,
+      "file": "line-0029.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Detrás vienen las ondas S, de corte.",
+      "start_s": 124.183,
+      "end_s": 126.588,
+      "duration_s": 2.405,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 30,
+      "file": "line-0030.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Son más lentas, entre tres y cinco kilómetros por segundo.",
+      "start_s": 127.188,
+      "end_s": 131.496,
+      "duration_s": 4.308,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 31,
+      "file": "line-0031.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Esas ondas S sacuden el suelo de lado a lado, y provocan casi todo el daño estructural.",
+      "start_s": 132.096,
+      "end_s": 138.196,
+      "duration_s": 6.1,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 32,
+      "file": "line-0032.wav",
+      "voice": "dato-mito-v3",
+      "text": "O sea, hay una pequeña ventana entre el primer aviso y la sacudida.",
+      "start_s": 138.796,
+      "end_s": 143.446,
+      "duration_s": 4.65,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 33,
+      "file": "line-0033.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Así es.",
+      "start_s": 144.046,
+      "end_s": 144.848,
+      "duration_s": 0.802,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 34,
+      "file": "line-0034.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Sistemas de alerta temprana como ShakeAlert, en California, detectan la onda P apenas nace.",
+      "start_s": 145.448,
+      "end_s": 151.208,
+      "duration_s": 5.76,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 35,
+      "file": "line-0035.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Envían una señal electrónica casi a la velocidad de la luz.",
+      "start_s": 151.808,
+      "end_s": 155.326,
+      "duration_s": 3.518,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 36,
+      "file": "line-0036.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Así ganan segundos, o decenas de segundos, de aviso.",
+      "start_s": 155.926,
+      "end_s": 160.825,
+      "duration_s": 4.899,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 37,
+      "file": "line-0037.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Pero ojo con este detalle.",
+      "start_s": 161.425,
+      "end_s": 162.985,
+      "duration_s": 1.56,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 38,
+      "file": "line-0038.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La recomendación oficial aplica cuando ya empezó el temblor, y solo alcanzas a dar unos pasos.",
+      "start_s": 163.585,
+      "end_s": 169.093,
+      "duration_s": 5.508,
+      "pause_after_ms": 800
+    },
+    {
+      "index": 39,
+      "file": "line-0039.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Aquí conviene separar dos cosas.",
+      "start_s": 169.893,
+      "end_s": 173.153,
+      "duration_s": 3.26,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 40,
+      "file": "line-0040.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "¿Qué lastima más y qué mata más?",
+      "start_s": 173.753,
+      "end_s": 176.613,
+      "duration_s": 2.86,
+      "pause_after_ms": 750
+    },
+    {
+      "index": 41,
+      "file": "line-0041.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "No son lo mismo.",
+      "start_s": 177.363,
+      "end_s": 178.449,
+      "duration_s": 1.086,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 42,
+      "file": "line-0042.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Distinguir esas dos cifras aclara por qué existe tanta confusión.",
+      "start_s": 179.049,
+      "end_s": 182.55,
+      "duration_s": 3.501,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 43,
+      "file": "line-0043.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En Nueva Zelanda, un estudio oficial y la sociedad de ingeniería sísmica midieron lesiones en edificios comerciales.",
+      "start_s": 183.15,
+      "end_s": 189.593,
+      "duration_s": 6.443,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 44,
+      "file": "line-0044.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Allí, el sesenta y uno por ciento de las lesiones ligadas al edificio vino de daño no estructural.",
+      "start_s": 190.193,
+      "end_s": 196.539,
+      "duration_s": 6.346,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 45,
+      "file": "line-0045.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Y el cuarenta y dos por ciento del total provino de objetos interiores, como muebles, lámparas y cosas sueltas.",
+      "start_s": 197.139,
+      "end_s": 204.883,
+      "duration_s": 7.744,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 46,
+      "file": "line-0046.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Pero ojo con lo que mide ese estudio.",
+      "start_s": 205.483,
+      "end_s": 207.47,
+      "duration_s": 1.987,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 47,
+      "file": "line-0047.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Habla de edificios comerciales en Nueva Zelanda, no de todas las casas del mundo.",
+      "start_s": 208.07,
+      "end_s": 212.904,
+      "duration_s": 4.834,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 48,
+      "file": "line-0048.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Además, cerca del noventa por ciento de esas lesiones no estructurales fueron leves.",
+      "start_s": 213.504,
+      "end_s": 218.914,
+      "duration_s": 5.41,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 49,
+      "file": "line-0049.wav",
+      "voice": "dato-mito-v3",
+      "text": "Entonces, cuando la gente muere en un gran terremoto, ¿qué causa esa diferencia tan brutal?",
+      "start_s": 219.514,
+      "end_s": 225.548,
+      "duration_s": 6.034,
+      "pause_after_ms": 750
+    },
+    {
+      "index": 50,
+      "file": "line-0050.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "El colapso del edificio.",
+      "start_s": 226.298,
+      "end_s": 227.976,
+      "duration_s": 1.678,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 51,
+      "file": "line-0051.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Un informe del Servicio Geológico de Estados Unidos, citando a Coburn y Spence, lo deja claro.",
+      "start_s": 228.576,
+      "end_s": 234.756,
+      "duration_s": 6.18,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 52,
+      "file": "line-0052.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "A escala global, más del setenta y cinco por ciento de las muertes sísmicas ocurre por derrumbes de estructuras.",
+      "start_s": 235.356,
+      "end_s": 242.436,
+      "duration_s": 7.08,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 53,
+      "file": "line-0053.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En terremotos con mucho adobe sin refuerzo, como Bam en Irán en dos mil tres, superó el noventa por ciento.",
+      "start_s": 243.036,
+      "end_s": 250.804,
+      "duration_s": 7.768,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 54,
+      "file": "line-0054.wav",
+      "voice": "dato-mito-v3",
+      "text": "Espera, si me meto bajo la mesa, ¿no quedo en peligro si cae todo?",
+      "start_s": 251.404,
+      "end_s": 256.702,
+      "duration_s": 5.298,
+      "pause_after_ms": 750
+    },
+    {
+      "index": 55,
+      "file": "line-0055.wav",
+      "voice": "dato-mito-v3",
+      "text": "¿Y el marco de la puerta?",
+      "start_s": 257.452,
+      "end_s": 258.942,
+      "duration_s": 1.49,
+      "pause_after_ms": 750
+    },
+    {
+      "index": 56,
+      "file": "line-0056.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Vamos primero con la mesa y el sofá, en nuestro cuarto en corte.",
+      "start_s": 259.692,
+      "end_s": 263.547,
+      "duration_s": 3.855,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 57,
+      "file": "line-0057.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "El triángulo de la vida imagina un techo que cae recto hacia abajo, sin moverse de lado.",
+      "start_s": 264.147,
+      "end_s": 268.958,
+      "duration_s": 4.811,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 58,
+      "file": "line-0058.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En un sismo real, el suelo se sacude de costado.",
+      "start_s": 269.558,
+      "end_s": 272.838,
+      "duration_s": 3.28,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 59,
+      "file": "line-0059.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La lámpara se balancea y los libros salen volando.",
+      "start_s": 273.438,
+      "end_s": 276.798,
+      "duration_s": 3.36,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 60,
+      "file": "line-0060.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Un mueble pesado, como ese sofá, también se desliza.",
+      "start_s": 277.398,
+      "end_s": 281.197,
+      "duration_s": 3.799,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 61,
+      "file": "line-0061.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Puede aplastar justo a quien se acostó a su lado.",
+      "start_s": 281.797,
+      "end_s": 284.696,
+      "duration_s": 2.899,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 62,
+      "file": "line-0062.wav",
+      "voice": "dato-mito-v3",
+      "text": "Claro, entonces el supuesto hueco ni siquiera está quieto mientras tiembla.",
+      "start_s": 285.296,
+      "end_s": 291.195,
+      "duration_s": 5.899,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 63,
+      "file": "line-0063.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Justo por eso.",
+      "start_s": 291.795,
+      "end_s": 292.855,
+      "duration_s": 1.06,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 64,
+      "file": "line-0064.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Nadie puede predecir qué lado quedará libre, ni si el techo caerá inclinado.",
+      "start_s": 293.455,
+      "end_s": 299.156,
+      "duration_s": 5.701,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 65,
+      "file": "line-0065.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Además, cruzar la habitación buscando el sofá correcto te expone a vidrios, estanterías y caídas durante la sacudida.",
+      "start_s": 299.756,
+      "end_s": 307.258,
+      "duration_s": 7.502,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 66,
+      "file": "line-0066.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Por eso, el Servicio Geológico de Estados Unidos lo llama una idea equivocada.",
+      "start_s": 307.858,
+      "end_s": 312.897,
+      "duration_s": 5.039,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 67,
+      "file": "line-0067.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La prueba bajo la mesa cierra nuestra primera pregunta.",
+      "start_s": 313.497,
+      "end_s": 317.982,
+      "duration_s": 4.485,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 68,
+      "file": "line-0068.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Agacharse y cubrirse te protege de lo que más golpea adentro.",
+      "start_s": 318.582,
+      "end_s": 323.682,
+      "duration_s": 5.1,
+      "pause_after_ms": 800
+    },
+    {
+      "index": 69,
+      "file": "line-0069.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Ahora vamos con la duda clásica del colegio.",
+      "start_s": 324.482,
+      "end_s": 328.145,
+      "duration_s": 3.663,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 70,
+      "file": "line-0070.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "¿Sirve pararse bajo el marco de la puerta?",
+      "start_s": 328.745,
+      "end_s": 332.192,
+      "duration_s": 3.447,
+      "pause_after_ms": 750
+    },
+    {
+      "index": 71,
+      "file": "line-0071.wav",
+      "voice": "dato-mito-v3",
+      "text": "A muchos nos enseñaron eso.",
+      "start_s": 332.942,
+      "end_s": 335.017,
+      "duration_s": 2.075,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 72,
+      "file": "line-0072.wav",
+      "voice": "dato-mito-v3",
+      "text": "Hasta en fotos viejas se ven marcos de puerta en pie.",
+      "start_s": 335.617,
+      "end_s": 339.287,
+      "duration_s": 3.67,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 73,
+      "file": "line-0073.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Y tiene un origen real.",
+      "start_s": 339.887,
+      "end_s": 341.289,
+      "duration_s": 1.402,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 74,
+      "file": "line-0074.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En casas antiguas de adobe o ladrillo sin refuerzo, el marco solía ser la única pieza firme.",
+      "start_s": 341.889,
+      "end_s": 347.449,
+      "duration_s": 5.56,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 75,
+      "file": "line-0075.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Pero en construcciones modernas de madera, acero u hormigón armado, el marco no es más fuerte que el resto.",
+      "start_s": 348.049,
+      "end_s": 354.369,
+      "duration_s": 6.32,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 76,
+      "file": "line-0076.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "No frena objetos que caen de costado.",
+      "start_s": 354.969,
+      "end_s": 357.2,
+      "duration_s": 2.231,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 77,
+      "file": "line-0077.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Además, te deja frente a una puerta que golpea al batir.",
+      "start_s": 357.8,
+      "end_s": 361.96,
+      "duration_s": 4.16,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 78,
+      "file": "line-0078.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "El Servicio Geológico de Estados Unidos lo desaconseja, igual que Earthquake Country Alliance.",
+      "start_s": 362.56,
+      "end_s": 368.205,
+      "duration_s": 5.645,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 79,
+      "file": "line-0079.wav",
+      "voice": "dato-mito-v3",
+      "text": "Vale, en un edificio moderno queda claro.",
+      "start_s": 368.805,
+      "end_s": 371.584,
+      "duration_s": 2.779,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 80,
+      "file": "line-0080.wav",
+      "voice": "dato-mito-v3",
+      "text": "Pero ojo con esto.",
+      "start_s": 372.184,
+      "end_s": 374.654,
+      "duration_s": 2.47,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 81,
+      "file": "line-0081.wav",
+      "voice": "dato-mito-v3",
+      "text": "¿Qué pasa en una casa de adobe o ladrillo sin refuerzo?",
+      "start_s": 375.254,
+      "end_s": 380.808,
+      "duration_s": 5.554,
+      "pause_after_ms": 750
+    },
+    {
+      "index": 82,
+      "file": "line-0082.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Allí está el detalle.",
+      "start_s": 381.558,
+      "end_s": 382.948,
+      "duration_s": 1.39,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 83,
+      "file": "line-0083.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En viviendas de adobe, piedra o mampostería sin refuerzo, el riesgo de derrumbe total sí es mucho más alto.",
+      "start_s": 383.548,
+      "end_s": 390.965,
+      "duration_s": 7.417,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 84,
+      "file": "line-0084.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Tampoco hay estudios controlados en personas para comparar ambos métodos.",
+      "start_s": 391.565,
+      "end_s": 395.661,
+      "duration_s": 4.096,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 85,
+      "file": "line-0085.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Hacer esa prueba sería imposible por ética.",
+      "start_s": 396.261,
+      "end_s": 398.741,
+      "duration_s": 2.48,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 86,
+      "file": "line-0086.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Un estudio rural en Irán, citado en la revisión sobre el tema, concluyó algo duro.",
+      "start_s": 399.341,
+      "end_s": 405.031,
+      "duration_s": 5.69,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 87,
+      "file": "line-0087.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En casas de ladrillo de barro, ninguna de las dos posturas fue realmente útil para la mayoría de la gente.",
+      "start_s": 405.631,
+      "end_s": 414.511,
+      "duration_s": 8.88,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 88,
+      "file": "line-0088.wav",
+      "voice": "dato-mito-v3",
+      "text": "Entonces, si el muro es frágil, ¿de qué sirve agacharse y cubrirse?",
+      "start_s": 415.111,
+      "end_s": 419.656,
+      "duration_s": 4.545,
+      "pause_after_ms": 750
+    },
+    {
+      "index": 89,
+      "file": "line-0089.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Aun así, cuando ya tiembla, las agencias mantienen la misma guía.",
+      "start_s": 420.406,
+      "end_s": 424.869,
+      "duration_s": 4.463,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 90,
+      "file": "line-0090.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Correr hacia afuera durante el sismo suele causar más lesiones por tejas, ladrillos y fachadas que caen.",
+      "start_s": 425.469,
+      "end_s": 432.729,
+      "duration_s": 7.26,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 91,
+      "file": "line-0091.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Y el hueco junto a un mueble sigue siendo una apuesta ciega.",
+      "start_s": 433.329,
+      "end_s": 436.351,
+      "duration_s": 3.022,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 92,
+      "file": "line-0092.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Nadie puede calcularlo en medio del ruido.",
+      "start_s": 436.951,
+      "end_s": 439.172,
+      "duration_s": 2.221,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 93,
+      "file": "line-0093.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Para el adobe y la mampostería vieja, la solución no ocurre durante el temblor.",
+      "start_s": 439.772,
+      "end_s": 444.451,
+      "duration_s": 4.679,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 94,
+      "file": "line-0094.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Ocurre antes, reforzando la estructura.",
+      "start_s": 445.051,
+      "end_s": 447.887,
+      "duration_s": 2.836,
+      "pause_after_ms": 1200
+    },
+    {
+      "index": 95,
+      "file": "line-0095.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Si te ayudó ver dónde cambia la respuesta en casas de adobe, suscríbete para probar el próximo mito.",
+      "start_s": 449.087,
+      "end_s": 454.411,
+      "duration_s": 5.324,
+      "pause_after_ms": 1200
+    },
+    {
+      "index": 96,
+      "file": "line-0096.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "En concreto, cuando empieza a temblar, tres pasos simples salvan tiempo y reducen golpes.",
+      "start_s": 455.611,
+      "end_s": 460.611,
+      "duration_s": 5.0,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 97,
+      "file": "line-0097.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Primero, agacharte para no perder el equilibrio.",
+      "start_s": 461.211,
+      "end_s": 464.931,
+      "duration_s": 3.72,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 98,
+      "file": "line-0098.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Segundo, cubrirte cabeza y cuello bajo una mesa firme o junto a un muro interior.",
+      "start_s": 465.531,
+      "end_s": 471.065,
+      "duration_s": 5.534,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 99,
+      "file": "line-0099.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Tercero, sujetarte hasta que pare la sacudida.",
+      "start_s": 471.665,
+      "end_s": 474.536,
+      "duration_s": 2.871,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 100,
+      "file": "line-0100.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Si recibes una alerta oficial con decenas de segundos, sigue tu plan local.",
+      "start_s": 475.136,
+      "end_s": 480.107,
+      "duration_s": 4.971,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 101,
+      "file": "line-0101.wav",
+      "voice": "dato-mito-v3",
+      "text": "Al final el mito sonaba ingenioso, pero no aguantó el movimiento real de la habitación.",
+      "start_s": 480.707,
+      "end_s": 486.227,
+      "duration_s": 5.52,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 102,
+      "file": "line-0102.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "La intuición abre buenas preguntas.",
+      "start_s": 486.827,
+      "end_s": 489.927,
+      "duration_s": 3.1,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 103,
+      "file": "line-0103.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Los datos y la física te dicen qué funciona.",
+      "start_s": 490.527,
+      "end_s": 493.327,
+      "duration_s": 2.8,
+      "pause_after_ms": 600
+    },
+    {
+      "index": 104,
+      "file": "line-0104.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Y a ti, ¿qué consejo te enseñaron de niño para los sismos?",
+      "start_s": 493.927,
+      "end_s": 499.973,
+      "duration_s": 6.046,
+      "pause_after_ms": 750
+    },
+    {
+      "index": 105,
+      "file": "line-0105.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Déjalo abajo en los comentarios.",
+      "start_s": 500.723,
+      "end_s": 502.533,
+      "duration_s": 1.81,
+      "pause_after_ms": 1200
+    },
+    {
+      "index": 106,
+      "file": "line-0106.wav",
+      "voice": "res-f-joven-gruesa-152",
+      "text": "Y si quieres seguir desmontando creencias con física y fuentes verificables, aquí tienes el siguiente episodio.",
+      "start_s": 503.733,
+      "end_s": 510.055,
+      "duration_s": 6.322,
+      "pause_after_ms": 1200
+    }
+  ]
+}

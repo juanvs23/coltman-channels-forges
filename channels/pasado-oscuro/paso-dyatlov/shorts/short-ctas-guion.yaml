@@ -1,0 +1,14 @@
+title: pasado-oscuro/paso-dyatlov-short-ctas
+lines:
+- voice: narrador-qw-a
+  text: La historia completa está en el video relacionado. Suscríbete a Pasado Oscuro.
+  pause_after_ms: 250
+  emotion: {calm: 1.0, intensity: 0.28}
+- voice: narrador-qw-a
+  text: Descubre qué hallaron bajo la nieve en el video relacionado. Suscríbete a Pasado Oscuro.
+  pause_after_ms: 250
+  emotion: {calm: 1.0, intensity: 0.28}
+- voice: narrador-qw-a
+  text: Abre el expediente completo en el video relacionado. Suscríbete a Pasado Oscuro.
+  pause_after_ms: 250
+  emotion: {calm: 1.0, intensity: 0.28}

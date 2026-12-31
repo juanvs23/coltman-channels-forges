@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "music",
+    "name": "tsh-tech-pulse-a-60s",
+    "path": "channels/tecnologia-sin-humo/branding/audio/music/tsh-tech-pulse-a-60s.wav",
+    "sha256": "c4f3703537e1c089a63bd0b78f8ce9df1127d28bb58392feb83b6d68247ec1ec",
+    "size_bytes": 11520078,
+    "tags": [
+      "114bpm",
+      "approved",
+      "minor",
+      "pulse",
+      "tech"
+    ],
+    "source": "local",
+    "license": "project-owned",
+    "used_in": [
+      "tecnologia-sin-humo"
+    ]
+  },
+  {
+    "kind": "music",
+    "name": "tsh-synth-dry-b-60s",
+    "path": "channels/tecnologia-sin-humo/branding/audio/music/tsh-synth-dry-b-60s.wav",
+    "sha256": "9cc8a4b30367dac23e19d863048821070159eecaaf35b14d6940d585353364bb",
+    "size_bytes": 11520078,
+    "tags": [
+      "118bpm",
+      "approved",
+      "minor",
+      "synth",
+      "tech"
+    ],
+    "source": "local",
+    "license": "project-owned",
+    "used_in": [
+      "tecnologia-sin-humo"
+    ]
+  }
+]

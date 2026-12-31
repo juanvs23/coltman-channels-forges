@@ -130,6 +130,9 @@ delivered outside the planning block and the scenes.
 (`{emotion: <closed-eight axis>, intensity: 0..1}`), `music` (`{type:
 <cue-type>, mood: <short phrase>}`) and `visual` (`{shot: <one line>}`),
 authored within the channel profile's `narrator.emotion_policy` bounds.
+Author `emotion` per line from **event + perspective/context**
+(`emotion_context` when perspective inverts the expected tone — never a flat
+scene/channel rule, never naive keyword matching).
 Intent only —no music or image generation prompts, no dB/BPM/sample
 numbers. An omitted field is neutral/absent; nothing downstream invents it.
 

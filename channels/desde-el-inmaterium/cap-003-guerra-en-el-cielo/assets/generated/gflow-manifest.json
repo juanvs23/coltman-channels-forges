@@ -1,0 +1,170 @@
+{
+  "p02_archive_codex_stars": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p02_archive_codex_stars.jpg",
+    "kb": 264,
+    "render_s": 74.5
+  },
+  "p04_sorekh_scribe_tombs": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p04_sorekh_scribe_tombs.jpg",
+    "kb": 219,
+    "render_s": 71.4
+  },
+  "p05_dying_star_sky": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p05_dying_star_sky.jpg",
+    "kb": 242,
+    "render_s": 79.7
+  },
+  "p06_triarch_court_hall": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p06_triarch_court_hall.jpg",
+    "kb": 232,
+    "render_s": 71.5
+  },
+  "p07_envoy_vessel_departure": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p07_envoy_vessel_departure.jpg",
+    "kb": 223,
+    "render_s": 71.3
+  },
+  "p08_herald_plaza_proclamation": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p08_herald_plaza_proclamation.jpg",
+    "kb": 261,
+    "render_s": 70.6
+  },
+  "p09_sorekh_new_tablet": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p09_sorekh_new_tablet.jpg",
+    "kb": 222,
+    "render_s": 69.0
+  },
+  "p10_host_intervencion_1": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p10_host_intervencion_1.jpg",
+    "kb": 270,
+    "render_s": 70.3
+  },
+  "p11_forge_city_ash": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p11_forge_city_ash.jpg",
+    "kb": 247,
+    "render_s": 73.1
+  },
+  "p12_menkhur_hammer_bench": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p12_menkhur_hammer_bench.jpg",
+    "kb": 218,
+    "render_s": 69.9
+  },
+  "p13_star_god_emissary": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p13_star_god_emissary.jpg",
+    "kb": 228,
+    "render_s": 72.4
+  },
+  "p14_furnace_march_queue": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p14_furnace_march_queue.jpg",
+    "kb": 244,
+    "render_s": 75.0
+  },
+  "p15_young_brother_amulet": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p15_young_brother_amulet.jpg",
+    "kb": 196,
+    "render_s": 76.1
+  },
+  "p16_living_metal_exit": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p16_living_metal_exit.jpg",
+    "kb": 248,
+    "render_s": 70.8
+  },
+  "p17_wooden_amulet_floor": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p17_wooden_amulet_floor.jpg",
+    "kb": 178,
+    "render_s": 76.2
+  },
+  "p18_immortal_legions_plain": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p18_immortal_legions_plain.jpg",
+    "kb": 225,
+    "render_s": 68.7
+  },
+  "p19_host_intervencion_2": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p19_host_intervencion_2.jpg",
+    "kb": 271,
+    "render_s": 69.6
+  },
+  "p20_webway_gates": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p20_webway_gates.jpg",
+    "kb": 244,
+    "render_s": 71.6
+  },
+  "p21_ilyrae_sentinel": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p21_ilyrae_sentinel.jpg",
+    "kb": 209,
+    "render_s": 68.0
+  },
+  "p22_immaterium_breach": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p22_immaterium_breach.jpg",
+    "kb": 278,
+    "render_s": 77.3
+  },
+  "p23_broken_altar_ruins": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p23_broken_altar_ruins.jpg",
+    "kb": 251,
+    "render_s": 76.1
+  },
+  "p24_shattered_star_prison": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p24_shattered_star_prison.jpg",
+    "kb": 210,
+    "render_s": 79.1
+  },
+  "p25_host_intervencion_3": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p25_host_intervencion_3.jpg",
+    "kb": 234,
+    "render_s": 66.2
+  },
+  "p26_host_epilogo_archive": {
+    "model": "nano21",
+    "status": "ok",
+    "file": "p26_host_epilogo_archive.jpg",
+    "kb": 240,
+    "render_s": 71.2
+  }
+}

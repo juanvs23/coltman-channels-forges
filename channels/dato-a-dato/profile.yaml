@@ -23,28 +23,35 @@ structure:
     shorts_are: "the funnel for the long-form channel"
     cut_from: "the long-form episode's measured blocks"
 
+format:
+  duration_target_min: 11              # benchmarked vs CuriosaMente/Los Ecomonos (8-12 min) + AGENTS.md §9 mid-roll floor
+  duration_range_min: [9, 13]          # >= 9 min clears 8:00 mid-roll; avoids filler beyond 13 min
+
 research:
   profile: curious-facts
 
 narrative:
   register: documentary
-  tone: "Curioso y claro, como quien te cuenta algo que de verdad no sabías y te explica por qué es así. Nunca grita, nunca infla."
+  tone: "Educativo, curioso y con interacción amena: parte de un mito que la gente repite, invita a pensarlo juntos y lo desmonta con datos científicos claros y cercanos. Nunca grita, nunca sermonea, nunca infla."
   arc:
-    prologue: "Abre con la pregunta o el dato que rompe la intuición; promete la explicación."
-    act1: "Desarrolla el primer bloque: dato + por qué (mecanismo/causa)."
-    act2: "Suma bloques que suben en sorpresa, cada uno cerrado y verificable."
-    act3: "Remata con el dato más fuerte y lo conecta con lo anterior."
-    epilogue: "Cierra con la idea que se queda; invita al siguiente dato, sin exigir."
+    prologue: "Plantea el mito tal como circula y abre la pregunta amena: ¿y si lo comprobamos con datos?"
+    act1: "Presenta el argumento principal del mito con respeto y separa la duda real del ruido."
+    act2: "Muestra las pruebas científicas y el mecanismo real (comparativas, física, escala y fuentes verificables)."
+    act3: "Responde la objeción más fuerte que suele quedar en el aire y cierra el puente lógico."
+    epilogue: "Resume lo que sí ocurrió y qué se aprende del método; invita a dejar el próximo mito en comentarios."
   hooks_min: 3
   moods: [curious, calm]
 
 narrator:
-  voice: dato-narrador
+  voice: dato-narradora
   delivery: documentary
   instruct: >-
-    Hablas como una narradora curiosa y sobria: clara, ritmo ágil. Cuentas el dato
-    y explicas por qué es así. Nunca sensacionalista, nunca gritas, nunca rellenas.
-    Si un dato es dudoso, lo marcas; no lo vendes como seguro.
+    Hablas como una divulgadora curiosa, cercana y con interacción amena: clara,
+    ágil y rigurosa. Arrancas desde el mito, haces pensar al oyente y muestras los
+    datos científicos que explican lo real. Nunca sensacionalista, nunca gritas,
+    nunca te burlas de quien creía el mito. Si un punto tiene matiz o límite de
+    evidencia, lo marcas con honestidad. (Voz secundaria MITO masculina:
+    `dato-mito` vía `--cast MITO=dato-mito`.)
   reading_rate_wpm: 155
   pace_band:                          # [wired] global WPM guardrail + per-scene exaggerated-speed ceiling
     slow: [62, 126]
@@ -62,8 +69,9 @@ retention:
 
 image:
   direction: observational
-  default_style: sepia-recorded
-  styles_available: [sepia-recorded, noir-photo, charcoal]
+  visual_model: persistent-canvas
+  default_style: 2d
+  styles_available: [2d, cartoon, color-recorded]
   style_palette: default
   representation:
     scope: image
@@ -79,16 +87,17 @@ audio:
     attack: 15
     release: 600
   music:
-    default_style: epica-estridente
-    styles_available: [epica-estridente]
-    bed_db: -4
-    status: proposed
+    default_style: electronica-downtempo
+    styles_available: [electronica-downtempo, electronica-suave-4x4]
+    bed_db: -6
+    music_gain_db: -10.46
+    status: approved
 
 seo:
   intents: [educational]
-  keyword_lexicon: ["datos curiosos", "cosas que no sabias", "curiosidades del mundo", "datos interesantes", "sabias que"]
-  description_contrast: "No es una lista de datos inflados: cada dato viene con su por qué."
-  hashtags: ["#datoscuriosos", "#curiosidades"]
+  keyword_lexicon: ["mitos desmontados con ciencia", "mito vs realidad", "datos cientificos", "ciencia explicada facil", "por que es verdad", "curiosidades cientificas"]
+  description_contrast: "Empezamos por un mito popular y terminamos explicando lo real con datos científicos y fuentes."
+  hashtags: ["#ciencia", "#mitovsrealidad"]
   max_hashtags: 2
   representation:
     scope: narration
@@ -116,6 +125,7 @@ publication:
     timezone: "America/Bogota"
     review_buffer_hours: 24
     days: [tue, thu]
+    min_gap_days: 2
 
 analytics:
   targets:

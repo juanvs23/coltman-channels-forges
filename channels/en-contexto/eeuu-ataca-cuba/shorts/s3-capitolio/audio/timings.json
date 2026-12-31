@@ -1,0 +1,107 @@
+{
+  "source_manifest": "channels/en-contexto/eeuu-ataca-cuba/shorts/s3-capitolio/audio/fragments/manifest.json",
+  "narration_wav": "channels/en-contexto/eeuu-ataca-cuba/shorts/s3-capitolio/audio/narration.wav",
+  "line_count": 8,
+  "total_speech_s": 67.409,
+  "total_pause_applied_s": 3.4,
+  "total_timeline_s": 70.809,
+  "pause_policy": "pause_after_ms respected once per line; last line trailing pause not appended (matches join output)",
+  "lines": [
+    {
+      "index": 0,
+      "file": "line-0000.wav",
+      "voice": "res-m-calida-125",
+      "text": "Estados Unidos bombardeó La Habana sin autorización del Congreso — y esta vez la crítica llegó de los dos partidos.",
+      "start_s": 0.0,
+      "end_s": 9.62,
+      "duration_s": 9.62,
+      "pause_after_ms": 480,
+      "pause_applied_after_ms": 480,
+      "pause_applied_after_s": 0.48
+    },
+    {
+      "index": 1,
+      "file": "line-0001.wav",
+      "voice": "res-m-calida-125",
+      "text": "El ataque del veintiocho de diciembre se ejecutó sin declaración de guerra y sin votación previa del Legislativo.",
+      "start_s": 10.1,
+      "end_s": 17.287,
+      "duration_s": 7.187,
+      "pause_after_ms": 460,
+      "pause_applied_after_ms": 460,
+      "pause_applied_after_s": 0.46
+    },
+    {
+      "index": 2,
+      "file": "line-0002.wav",
+      "voice": "res-m-calida-125",
+      "text": "Entre los demócratas, Tim Kaine, Ruben Gallego, Pramila Jayapal y Maxine Dexter calificaron la operación como ilegal y peligrosa.",
+      "start_s": 17.747,
+      "end_s": 27.375,
+      "duration_s": 9.628,
+      "pause_after_ms": 480,
+      "pause_applied_after_ms": 480,
+      "pause_applied_after_s": 0.48
+    },
+    {
+      "index": 3,
+      "file": "line-0003.wav",
+      "voice": "res-m-calida-125",
+      "text": "Pero en el lado republicano también saltaron alarmas: Mike Lee exigió saber por qué no se pidió autorización, mientras Rand Paul y Jerry Moran cuestionaron la urgencia real del ataque.",
+      "start_s": 27.855,
+      "end_s": 41.006,
+      "duration_s": 13.151,
+      "pause_after_ms": 500,
+      "pause_applied_after_ms": 500,
+      "pause_applied_after_s": 0.5
+    },
+    {
+      "index": 4,
+      "file": "line-0004.wav",
+      "voice": "res-m-calida-125",
+      "text": "La ley clave aquí es la Resolución de Poderes de Guerra de mil novecientos setenta y tres.",
+      "start_s": 41.506,
+      "end_s": 48.111,
+      "duration_s": 6.605,
+      "pause_after_ms": 460,
+      "pause_applied_after_ms": 460,
+      "pause_applied_after_s": 0.46
+    },
+    {
+      "index": 5,
+      "file": "line-0005.wav",
+      "voice": "res-m-calida-125",
+      "text": "Obliga a notificar al Congreso en cuarenta y ocho horas y activa un reloj de sesenta a noventa días: o se autoriza la fuerza, o hay que retirarse.",
+      "start_s": 48.571,
+      "end_s": 57.735,
+      "duration_s": 9.164,
+      "pause_after_ms": 500,
+      "pause_applied_after_ms": 500,
+      "pause_applied_after_s": 0.5
+    },
+    {
+      "index": 6,
+      "file": "line-0006.wav",
+      "voice": "res-m-calida-125",
+      "text": "Con la nueva mayoría demócrata por asumir, ya se preparan audiencias para interrogar a Pete Hegseth.",
+      "start_s": 58.235,
+      "end_s": 64.828,
+      "duration_s": 6.593,
+      "pause_after_ms": 520,
+      "pause_applied_after_ms": 520,
+      "pause_applied_after_s": 0.52
+    },
+    {
+      "index": 7,
+      "file": "line-0007.wav",
+      "voice": "res-m-calida-125",
+      "text": "Mira el informe especial completo en el enlace de aquí abajo, en En Contexto.",
+      "start_s": 65.348,
+      "end_s": 70.809,
+      "duration_s": 5.461,
+      "pause_after_ms": 700,
+      "pause_applied_after_ms": 0,
+      "pause_applied_after_s": 0.0
+    }
+  ]
+}

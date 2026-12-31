@@ -1,0 +1,64 @@
+# 3 Self-contained Shorts (target 72-86 s, >60 s TikTok, <=90 s FB Reels) for Pilot #1
+# Derived strictly from verified claims C01-C12 and declared gaps G01-G03.
+channel: en-contexto
+episode: nvidia-chips-ia-china
+target_duration_s: [70, 88]
+max_duration_s: 90
+
+shorts:
+  - id: short-1
+    slug: secador-de-pelo-chips-ia
+    title: "Un secador de pelo burló los controles de chips de IA"
+    lines:
+      - {id: S1_01, voice: narration, text: "Alguien usó un secador de pelo para colar chips de inteligencia artificial hacia China.", emotion: {emotion: surprised, intensity: 0.42}, emotion_context: "Hook C08.", pause_after_ms: 380}
+      - {id: S1_02, voice: narration, text: "No es un meme ni una teoría: sale de documentos del Departamento de Justicia de Estados Unidos.", emotion: {emotion: happy, intensity: 0.38}, emotion_context: "Dry confirmation C08.", pause_after_ms: 380}
+      - {id: S1_03, voice: narration, text: "En el centro de la trama estaba un intermediario llamado Ting-Wei Sun, conocido como Willy Sun.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Factual C08.", pause_after_ms: 360}
+      - {id: S1_04, voice: narration, text: "Se declaró culpable de conspiración para violar controles de exportación y cooperó con los fiscales.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Factual C08.", pause_after_ms: 380}
+      - {id: S1_05, voice: narration, text: "Según el expediente, antes de una inspección de Comercio, calentaron etiquetas de serie con un secador.", emotion: {emotion: calm, intensity: 0.36}, emotion_context: "Factual C08.", pause_after_ms: 360}
+      - {id: S1_06, voice: narration, text: "Las despegaron con cuidado de servidores reales y las pegaron en cajas falsas sin funcionar.", emotion: {emotion: surprised, intensity: 0.40}, emotion_context: "Reveal C08.", pause_after_ms: 380}
+      - {id: S1_07, voice: narration, text: "Esos almacenes de utilería se montaron en países terceros, como Tailandia, para engañar al inspector.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Factual C08.", pause_after_ms: 380}
+      - {id: S1_08, voice: narration, text: "Mientras tanto, los servidores verdaderos con chips de Nvidia seguían camino hacia compradores chinos.", emotion: {emotion: calm, intensity: 0.36}, emotion_context: "Factual C08.", pause_after_ms: 380}
+      - {id: S1_09, voice: narration, text: "Sun hasta usó alias y fingió representar al bufete de abogados de la propia empresa.", emotion: {emotion: happy, intensity: 0.40}, emotion_context: "Dry irony C08.", pause_after_ms: 400}
+      - {id: S1_10, voice: narration, text: "Y no fue un caso aislado: en Singapur saltó la firma de nube Megaspeed.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Factual C09.", pause_after_ms: 360}
+      - {id: S1_11, voice: narration, text: "Allí presentaron cargos penales por manejar fondos ilícitos bajo fuerte presión de Washington.", emotion: {emotion: calm, intensity: 0.36}, emotion_context: "Factual C09.", pause_after_ms: 380}
+      - {id: S1_12, voice: narration, text: "Por eso el Congreso aprobó el veintiuno de diciembre una ley nueva para endurecer el rastreo.", emotion: {emotion: calm, intensity: 0.36}, emotion_context: "Bridge C01/C04.", pause_after_ms: 400}
+      - {id: S1_13, voice: narration, text: "Alta tecnología de miles de millones, burlando controles con aire caliente de baño.", emotion: {emotion: happy, intensity: 0.44}, emotion_context: "Punchline C08.", pause_after_ms: 420}
+      - {id: S1_14, voice: narration, text: "El contexto completo de la ley y a quién afecta está en el video del canal.", emotion: {emotion: happy, intensity: 0.40}, emotion_context: "Short CTA.", pause_after_ms: 300}
+
+  - id: short-2
+    slug: ley-chips-ia-sin-kill-switch
+    title: "La nueva ley de chips IA NO trae botón de apagado"
+    lines:
+      - {id: S2_01, voice: narration, text: "La nueva ley de chips de inteligencia artificial prohíbe exigir un botón de apagado remoto.", emotion: {emotion: surprised, intensity: 0.42}, emotion_context: "Hook C04.", pause_after_ms: 380}
+      - {id: S2_02, voice: narration, text: "Mucho se habló de microchips que se apagan solos, pero el texto legal va en otra dirección.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Nuance C04.", pause_after_ms: 360}
+      - {id: S2_03, voice: narration, text: "El veintiuno de diciembre de dos mil veintiséis, la Cámara la aprobó trescientos treinta y uno a cero.", emotion: {emotion: calm, intensity: 0.36}, emotion_context: "Factual C01.", pause_after_ms: 380}
+      - {id: S2_04, voice: narration, text: "Antes eran órdenes ejecutivas; ahora cinco normas quedan soldadas en una sola ley federal.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Factual C02/C03.", pause_after_ms: 360}
+      - {id: S2_05, voice: narration, text: "Primero: para chips tope como Blackwell hacia China, rige la presunción de denegación.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Factual C03.", pause_after_ms: 360}
+      - {id: S2_06, voice: narration, text: "En español simple: si pides venderlos allá, la respuesta base es no.", emotion: {emotion: happy, intensity: 0.40}, emotion_context: "Witty translation C03.", pause_after_ms: 380}
+      - {id: S2_07, voice: narration, text: "Los H doscientos pasan a revisión caso por caso con aviso de quince días al Congreso.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Factual C03.", pause_after_ms: 360}
+      - {id: S2_08, voice: narration, text: "Segundo: los chips exportados tendrán un año para aplicar verificación aprobada de ubicación.", emotion: {emotion: calm, intensity: 0.36}, emotion_context: "Factual C04.", pause_after_ms: 360}
+      - {id: S2_09, voice: narration, text: "Sirven auditorías presenciales, certificaciones controladas por Estados Unidos, o señales hacia servidores de referencia.", emotion: {emotion: calm, intensity: 0.32}, emotion_context: "Factual C04.", pause_after_ms: 380}
+      - {id: S2_10, voice: narration, text: "Pero nada de freír el chip a distancia si alguien lo cambia de bodega.", emotion: {emotion: happy, intensity: 0.42}, emotion_context: "Dry irony C04.", pause_after_ms: 380}
+      - {id: S2_11, voice: narration, text: "Tercero: cierra la nube si cruzas doce millones de rendimiento total para clientes restringidos.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Factual C05.", pause_after_ms: 380}
+      - {id: S2_12, voice: narration, text: "Y duplica sanciones civiles con diez años de prescripción para investigar desvíos.", emotion: {emotion: calm, intensity: 0.36}, emotion_context: "Factual C06.", pause_after_ms: 380}
+      - {id: S2_13, voice: narration, text: "Quieren saber dónde duerme cada servidor, aunque el truco ya esté en la nube.", emotion: {emotion: happy, intensity: 0.40}, emotion_context: "Closing punchline.", pause_after_ms: 400}
+      - {id: S2_14, voice: narration, text: "Quién gana y quién pierde con esta ley lo tienes completo en el canal.", emotion: {emotion: happy, intensity: 0.40}, emotion_context: "Short CTA.", pause_after_ms: 300}
+
+  - id: short-3
+    slug: trump-veto-331-a-0-nvidia
+    title: "Trump amagó con vetar… y votaron 331 a 0"
+    lines:
+      - {id: S3_01, voice: narration, text: "Donald Trump amagó con vetar la ley de chips, y el Congreso votó trescientos treinta y uno a cero.", emotion: {emotion: surprised, intensity: 0.42}, emotion_context: "Hook C01/C07.", pause_after_ms: 380}
+      - {id: S3_02, voice: narration, text: "En Washington ya casi no se ponen de acuerdo ni en el clima, menos en comercio.", emotion: {emotion: happy, intensity: 0.40}, emotion_context: "Dry irony C01.", pause_after_ms: 380}
+      - {id: S3_03, voice: narration, text: "Primero hubo consenso unánime en el Senado y después aplanadora total en la Cámara.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Factual C01.", pause_after_ms: 360}
+      - {id: S3_04, voice: narration, text: "Cuando ambos partidos cierran filas así, las matemáticas mandan y el veto pierde fuerza.", emotion: {emotion: happy, intensity: 0.40}, emotion_context: "Dry irony C07.", pause_after_ms: 380}
+      - {id: S3_05, voice: narration, text: "Así que reculó y anunció que no la vetaría y que planea firmarla pese al temor comercial.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Accurate C07/G01.", pause_after_ms: 380}
+      - {id: S3_06, voice: narration, text: "El golpe inmediato se sintió en bolsa: Nvidia cayó cerca de cuatro coma seis por ciento.", emotion: {emotion: calm, intensity: 0.36}, emotion_context: "Market reaction C11.", pause_after_ms: 360}
+      - {id: S3_07, voice: narration, text: "Cerró alrededor de ciento treinta y cuatro coma noventa y tres dólares el veintidós de diciembre.", emotion: {emotion: calm, intensity: 0.32}, emotion_context: "Exact figure C11.", pause_after_ms: 380}
+      - {id: S3_08, voice: narration, text: "Aunque la empresa ya excluía ingresos directos de gama alta en China de su guía oficial.", emotion: {emotion: calm, intensity: 0.32}, emotion_context: "Nuance C10.", pause_after_ms: 360}
+      - {id: S3_09, voice: narration, text: "China condenó la ley y advirtió represalias comerciales si entran estas restricciones.", emotion: {emotion: calm, intensity: 0.38}, emotion_context: "Factual C12.", pause_after_ms: 360}
+      - {id: S3_10, voice: narration, text: "Y Europa y Países Bajos también se molestaron por reglas extraterritoriales sobre equipos.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Factual C12.", pause_after_ms: 380}
+      - {id: S3_11, voice: narration, text: "Para centros de datos globales, esto significa más auditorías, más papeles y más costo.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Impact C04/C05.", pause_after_ms: 380}
+      - {id: S3_12, voice: narration, text: "Y esa factura siempre baja hasta los servicios de inteligencia artificial que pagas cada mes.", emotion: {emotion: calm, intensity: 0.34}, emotion_context: "Everyday impact.", pause_after_ms: 380}
+      - {id: S3_13, voice: narration, text: "La pelea de titanes suena lejana, hasta que te llega en la suscripción de la nube.", emotion: {emotion: happy, intensity: 0.42}, emotion_context: "Punchline.", pause_after_ms: 400}
+      - {id: S3_14, voice: narration, text: "El análisis completo con fuentes está publicado en el video largo del canal.", emotion: {emotion: happy, intensity: 0.40}, emotion_context: "Short CTA.", pause_after_ms: 300}

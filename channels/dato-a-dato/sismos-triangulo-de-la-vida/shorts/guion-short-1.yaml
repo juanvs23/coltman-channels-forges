@@ -1,0 +1,92 @@
+title: short-1-triangulo-vida
+lines:
+- voice: dato-mito-v3
+  text: Si tiembla fuerte, nunca te metas bajo una mesa. Acuéstate junto al sofá.
+  pause_after_ms: 550
+  emotion:
+    surprised: 1.0
+    intensity: 0.36
+- voice: res-f-joven-gruesa-152
+  text: Ese consejo se llama triángulo de la vida, y suena lógico a primera vista.
+  pause_after_ms: 550
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+- voice: res-f-joven-gruesa-152
+  text: Pero el Servicio Geológico de Estados Unidos, FEMA y la Cruz Roja lo descartan.
+  pause_after_ms: 600
+  emotion:
+    surprised: 1.0
+    intensity: 0.42
+- voice: dato-mito-v3
+  text: ¿Por qué? Si el techo cae plano, ¿no queda un hueco al costado del sofá?
+  pause_after_ms: 600
+  emotion:
+    surprised: 1.0
+    intensity: 0.42
+- voice: res-f-joven-gruesa-152
+  text: 'El problema es real: un sismo no deja caer el techo recto.'
+  pause_after_ms: 550
+  emotion:
+    surprised: 1.0
+    intensity: 0.38
+- voice: res-f-joven-gruesa-152
+  text: Las ondas S sacuden el suelo de costado con fuerza.
+  pause_after_ms: 550
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: res-f-joven-gruesa-152
+  text: Un sofá pesado se desliza, y puede aplastar a quien se acostó a su lado.
+  pause_after_ms: 600
+  emotion:
+    afraid: 1.0
+    intensity: 0.38
+- voice: res-f-joven-gruesa-152
+  text: Además, cruzar la habitación te expone a vidrios, lámparas y estanterías.
+  pause_after_ms: 550
+  emotion:
+    afraid: 1.0
+    intensity: 0.38
+- voice: res-f-joven-gruesa-152
+  text: En edificios comerciales estudiados en Nueva Zelanda, sesenta y uno por ciento de lesiones vino de daño no estructural.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: res-f-joven-gruesa-152
+  text: Cerca del noventa por ciento fueron leves, pero agacharte y cubrirte te protege primero de eso.
+  pause_after_ms: 550
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: dato-mito-v3
+  text: Claro, el supuesto hueco ni siquiera se queda quieto.
+  pause_after_ms: 550
+  emotion:
+    surprised: 1.0
+    intensity: 0.42
+- voice: res-f-joven-gruesa-152
+  text: 'Ojo con este detalle: en casas de adobe sin refuerzo, el riesgo de colapso sí es mayor.'
+  pause_after_ms: 600
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+- voice: res-f-joven-gruesa-152
+  text: Aun así, correr afuera suele empeorar las lesiones por fachadas que caen.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: res-f-joven-gruesa-152
+  text: 'Cuando empiece a temblar, quédate con tres pasos: agáchate, cúbrete y sujétate.'
+  pause_after_ms: 700
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+- voice: res-f-joven-gruesa-152
+  text: Si quieres más mitos puestos a prueba con datos reales, entra al canal.
+  pause_after_ms: 900
+  emotion:
+    happy: 1.0
+    intensity: 0.5

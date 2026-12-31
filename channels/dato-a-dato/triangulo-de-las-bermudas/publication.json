@@ -1,0 +1,85 @@
+{
+  "channel": "dato-a-dato",
+  "channel_alias": "dato-a-dato",
+  "status": "scheduled",
+  "uses_ai": true,
+  "category_id": "27",
+  "language": "es",
+  "privacy": "private",
+  "made_for_kids": false,
+  "long": {
+    "file": "renders/ep2-delivery.mp4",
+    "thumbnail": "thumbnail/thumb-1280x720.png",
+    "title": "¿El Triángulo de las Bermudas realmente traga más barcos? Lo que dicen los datos",
+    "description": "¡Hola! Somos Mito y Dato. Ponemos a prueba el mito del Triángulo de las Bermudas con registros oficiales de NOAA, la Guardia Costera y la Armada de EE. UU., el estudio global WWF 2013, el Vuelo 19 (1945), el USS Cyclops (1918), olas vagabundas (Draupner 1995 y demo de Southampton 2018) y la línea agónica.\n\nFuentes consultadas:\n- NOAA National Ocean Service — What is the Bermuda Triangle?\n- U.S. Navy NHHC — Flight 19 & USS Cyclops (AC-4)\n- NOAA NCEI — Historical Magnetic Declination Viewer\n- WWF (2013) — 15-year shipping accident study\n- Draupner wave (Jan 1, 1995) & University of Southampton (2018 TV demo)\n\n#ciencia #mitovsrealidad",
+    "publish_at": "2027-01-02T22:00:00Z",
+    "tags": [
+      "triangulo de las bermudas",
+      "misterios",
+      "ciencia",
+      "mitos",
+      "olas vagabundas",
+      "dato vs dato"
+    ],
+    "uses_ai": true,
+    "video_id": "vknMX7FyWn0",
+    "url": "https://youtu.be/vknMX7FyWn0"
+  },
+  "shorts": [
+    {
+      "id": "ep2-short-1",
+      "file": "shorts/s1/renders/short-1-delivery.mp4",
+      "title": "¿Traga más barcos el Triángulo de las Bermudas? #Shorts",
+      "description": "Spoiler: ni siquiera existe en un mapa oficial, y en el estudio WWF 2013 queda fuera del Top 10 de mares peligrosos. #ciencia #mitovsrealidad\n\nVideo completo: https://youtu.be/vknMX7FyWn0",
+      "tags": [
+        "triangulo de las bermudas",
+        "ciencia",
+        "mito",
+        "dato vs dato",
+        "shorts"
+      ],
+      "publish_at": "2027-01-03T22:00:00Z",
+      "linked_long": true,
+      "uses_ai": true,
+      "video_id": "lXa6KPk2tUs",
+      "url": "https://youtu.be/lXa6KPk2tUs"
+    },
+    {
+      "id": "ep2-short-2",
+      "file": "shorts/s2/renders/short-2-delivery.mp4",
+      "title": "¿Las brújulas se vuelven locas en las Bermudas? #Shorts",
+      "description": "Ninguna brújula gira como ventilador: la clave está en la línea agónica (declinación 0°). #ciencia #mitovsrealidad\n\nVideo completo: https://youtu.be/vknMX7FyWn0",
+      "tags": [
+        "brujula",
+        "triangulo de las bermudas",
+        "linea agonica",
+        "dato vs dato",
+        "shorts"
+      ],
+      "publish_at": "2027-01-04T22:00:00Z",
+      "linked_long": true,
+      "uses_ai": true,
+      "video_id": "3h6P-4x6yL4",
+      "url": "https://youtu.be/3h6P-4x6yL4"
+    },
+    {
+      "id": "ep2-short-3",
+      "file": "shorts/s3/renders/short-3-delivery.mp4",
+      "title": "¿Pueden olas de 30 metros partir un barco? #Shorts",
+      "description": "La plataforma Draupner registró una ola real de 25.6 m en 1995. En 2018 probaron una maqueta del Cyclops en tanque. #ciencia #mitovsrealidad\n\nVideo completo: https://youtu.be/vknMX7FyWn0",
+      "tags": [
+        "olas vagabundas",
+        "triangulo de las bermudas",
+        "uss cyclops",
+        "dato vs dato",
+        "shorts"
+      ],
+      "publish_at": "2027-01-06T22:00:00Z",
+      "linked_long": true,
+      "uses_ai": true,
+      "video_id": "-a93q3JsoR0",
+      "url": "https://youtu.be/-a93q3JsoR0"
+    }
+  ],
+  "channel_id": "UCEkX9kpk9QY8WRvDxEmUwqw"
+}

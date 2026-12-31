@@ -1,0 +1,1094 @@
+title: sismos-triangulo-de-la-vida
+lines:
+- voice: dato-mito-v3
+  text: Si tiembla fuerte, nunca te metas bajo una mesa.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: dato-mito-v3
+  text: Acuéstate al lado del sofá, porque ahí queda un hueco.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-f-joven-gruesa-152
+  text: Esa frase dio la vuelta al mundo por correo y redes.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Split opening card: orange myth statement on left vs cyan question on right, DD logo flash 0.8s, interactive A/B pause'
+- voice: res-f-joven-gruesa-152
+  text: Es el famoso triángulo de la vida.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Split opening card: orange myth statement on left vs cyan question on right, DD logo flash 0.8s, interactive A/B pause'
+- voice: res-f-joven-gruesa-152
+  text: A primera vista suena lógico.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Split opening card: orange myth statement on left vs cyan question on right, DD logo flash 0.8s, interactive A/B pause'
+- voice: res-f-joven-gruesa-152
+  text: Si el techo cae plano, una mesa podría aplastarse.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Split opening card: orange myth statement on left vs cyan question on right, DD logo flash 0.8s, interactive A/B pause'
+- voice: res-f-joven-gruesa-152
+  text: Pero el Servicio Geológico de Estados Unidos, FEMA y la Cruz Roja lo descartan por completo.
+  pause_after_ms: 600
+  emotion:
+    surprised: 1.0
+    intensity: 0.38
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Split opening card: orange myth statement on left vs cyan question on right, DD logo flash 0.8s, interactive A/B pause'
+- voice: dato-mito-v3
+  text: Un momento.
+  pause_after_ms: 600
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: dato-mito-v3
+  text: ¿Por qué tanta gente lo sigue compartiendo para salvar vidas?
+  pause_after_ms: 750
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: res-f-joven-gruesa-152
+  text: Piénsalo un segundo.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Split opening card: orange myth statement on left vs cyan question on right, DD logo flash 0.8s, interactive A/B pause'
+- voice: res-f-joven-gruesa-152
+  text: Si empieza un sismo ahora mismo, ¿qué eliges tú?
+  pause_after_ms: 750
+  emotion:
+    surprised: 1.0
+    intensity: 0.38
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Split opening card: orange myth statement on left vs cyan question on right, DD logo flash 0.8s, interactive A/B pause'
+- voice: res-f-joven-gruesa-152
+  text: Opción A, bajo una mesa firme.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Split opening card: orange myth statement on left vs cyan question on right, DD logo flash 0.8s, interactive A/B pause'
+- voice: res-f-joven-gruesa-152
+  text: Opción B, en el suelo junto al sofá.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Split opening card: orange myth statement on left vs cyan question on right, DD logo flash 0.8s, interactive A/B pause'
+- voice: res-f-joven-gruesa-152
+  text: Quédate con tu respuesta, porque vamos a probarlo paso a paso.
+  pause_after_ms: 800
+  emotion:
+    happy: 1.0
+    intensity: 0.45
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Split opening card: orange myth statement on left vs cyan question on right, DD logo flash 0.8s, interactive A/B pause'
+- voice: res-f-joven-gruesa-152
+  text: ¿De dónde salió la idea?
+  pause_after_ms: 750
+  emotion:
+    surprised: 1.0
+    intensity: 0.36
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG timeline: viral email chain late 90s/2000s -> official rejection -> social media; IBM Plex Mono labels'
+- voice: res-f-joven-gruesa-152
+  text: La popularizó Doug Copp, de un equipo llamado American Rescue Team International.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG timeline: viral email chain late 90s/2000s -> official rejection -> social media; IBM Plex Mono labels'
+- voice: res-f-joven-gruesa-152
+  text: Desde finales de los años noventa y principios de los dos mil, el mensaje circuló en cadenas de correo.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG timeline: viral email chain late 90s/2000s -> official rejection -> social media; IBM Plex Mono labels'
+- voice: res-f-joven-gruesa-152
+  text: Su argumento era simple.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG timeline: viral email chain late 90s/2000s -> official rejection -> social media; IBM Plex Mono labels'
+- voice: res-f-joven-gruesa-152
+  text: En un derrumbe plano, piso sobre piso, los techos caen sobre los muebles.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG timeline: viral email chain late 90s/2000s -> official rejection -> social media; IBM Plex Mono labels'
+- voice: dato-mito-v3
+  text: Y justo al costado de un sofá o un archivador pesado, la losa formaría un triángulo vacío donde caber.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+- voice: res-f-joven-gruesa-152
+  text: Esa es la intuición.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG timeline: viral email chain late 90s/2000s -> official rejection -> social media; IBM Plex Mono labels'
+- voice: res-f-joven-gruesa-152
+  text: El problema empieza cuando comparamos ese dibujo mental con un sismo real.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG timeline: viral email chain late 90s/2000s -> official rejection -> social media; IBM Plex Mono labels'
+- voice: res-f-joven-gruesa-152
+  text: Para entenderlo bien, sigamos el orden físico del temblor.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG timeline: viral email chain late 90s/2000s -> official rejection -> social media; IBM Plex Mono labels'
+- voice: res-f-joven-gruesa-152
+  text: Primero llega la onda, después el movimiento.
+  pause_after_ms: 800
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG timeline: viral email chain late 90s/2000s -> official rejection -> social media; IBM Plex Mono labels'
+- voice: res-f-joven-gruesa-152
+  text: Un terremoto no llega en un solo golpe.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: Libera dos familias principales de ondas sísmicas dentro de la corteza.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: Las primeras son las ondas P, de compresión.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.42
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: Viajan rápido, entre cinco y ocho kilómetros por segundo.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: Esas ondas P se sienten primero, pero normalmente causan poco daño.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: Detrás vienen las ondas S, de corte.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: Son más lentas, entre tres y cinco kilómetros por segundo.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: Esas ondas S sacuden el suelo de lado a lado, y provocan casi todo el daño estructural.
+  pause_after_ms: 600
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: dato-mito-v3
+  text: O sea, hay una pequeña ventana entre el primer aviso y la sacudida.
+  pause_after_ms: 600
+  emotion:
+    surprised: 1.0
+    intensity: 0.38
+- voice: res-f-joven-gruesa-152
+  text: Así es.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: Sistemas de alerta temprana como ShakeAlert, en California, detectan la onda P apenas nace.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: Envían una señal electrónica casi a la velocidad de la luz.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.45
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: Así ganan segundos, o decenas de segundos, de aviso.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.42
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: Pero ojo con este detalle.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: La recomendación oficial aplica cuando ya empezó el temblor, y solo alcanzas a dar unos pasos.
+  pause_after_ms: 800
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Animated SVG seismic diagram: cyan P-wave (5-8 km/s) outrunning orange S-wave (3-5 km/s) with early warning bar'
+- voice: res-f-joven-gruesa-152
+  text: Aquí conviene separar dos cosas.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: res-f-joven-gruesa-152
+  text: ¿Qué lastima más y qué mata más?
+  pause_after_ms: 750
+  emotion:
+    surprised: 1.0
+    intensity: 0.36
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: res-f-joven-gruesa-152
+  text: No son lo mismo.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: res-f-joven-gruesa-152
+  text: Distinguir esas dos cifras aclara por qué existe tanta confusión.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: res-f-joven-gruesa-152
+  text: En Nueva Zelanda, un estudio oficial y la sociedad de ingeniería sísmica midieron lesiones en edificios comerciales.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: res-f-joven-gruesa-152
+  text: Allí, el sesenta y uno por ciento de las lesiones ligadas al edificio vino de daño no estructural.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: res-f-joven-gruesa-152
+  text: Y el cuarenta y dos por ciento del total provino de objetos interiores, como muebles, lámparas y cosas sueltas.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: res-f-joven-gruesa-152
+  text: Pero ojo con lo que mide ese estudio.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: res-f-joven-gruesa-152
+  text: Habla de edificios comerciales en Nueva Zelanda, no de todas las casas del mundo.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: res-f-joven-gruesa-152
+  text: Además, cerca del noventa por ciento de esas lesiones no estructurales fueron leves.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: dato-mito-v3
+  text: Entonces, cuando la gente muere en un gran terremoto, ¿qué causa esa diferencia tan brutal?
+  pause_after_ms: 750
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: res-f-joven-gruesa-152
+  text: El colapso del edificio.
+  pause_after_ms: 600
+  emotion:
+    sad: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: res-f-joven-gruesa-152
+  text: Un informe del Servicio Geológico de Estados Unidos, citando a Coburn y Spence, lo deja claro.
+  pause_after_ms: 600
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: res-f-joven-gruesa-152
+  text: A escala global, más del setenta y cinco por ciento de las muertes sísmicas ocurre por derrumbes de estructuras.
+  pause_after_ms: 600
+  emotion:
+    sad: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: res-f-joven-gruesa-152
+  text: En terremotos con mucho adobe sin refuerzo, como Bam en Irán en dos mil tres, superó el noventa por ciento.
+  pause_after_ms: 600
+  emotion:
+    sad: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG animated bar chart: NZ commercial injuries (61% / 42%, ~90% minor) vs global collapse deaths (>75% USGS OFR 2008-1160, Bam 2003 >90%)'
+- voice: dato-mito-v3
+  text: Espera, si me meto bajo la mesa, ¿no quedo en peligro si cae todo?
+  pause_after_ms: 750
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+- voice: dato-mito-v3
+  text: ¿Y el marco de la puerta?
+  pause_after_ms: 750
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: res-f-joven-gruesa-152
+  text: Vamos primero con la mesa y el sofá, en nuestro cuarto en corte.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: El triángulo de la vida imagina un techo que cae recto hacia abajo, sin moverse de lado.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: En un sismo real, el suelo se sacude de costado.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: La lámpara se balancea y los libros salen volando.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: Un mueble pesado, como ese sofá, también se desliza.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: Puede aplastar justo a quien se acostó a su lado.
+  pause_after_ms: 600
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp'
+- voice: dato-mito-v3
+  text: Claro, entonces el supuesto hueco ni siquiera está quieto mientras tiembla.
+  pause_after_ms: 600
+  emotion:
+    surprised: 1.0
+    intensity: 0.38
+- voice: res-f-joven-gruesa-152
+  text: Justo por eso.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: Nadie puede predecir qué lado quedará libre, ni si el techo caerá inclinado.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: Además, cruzar la habitación buscando el sofá correcto te expone a vidrios, estanterías y caídas durante la sacudida.
+  pause_after_ms: 600
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: Por eso, el Servicio Geológico de Estados Unidos lo llama una idea equivocada.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: La prueba bajo la mesa cierra nuestra primera pregunta.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: Agacharse y cubrirse te protege de lo que más golpea adentro.
+  pause_after_ms: 800
+  emotion:
+    happy: 1.0
+    intensity: 0.45
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'Three.js + Box3 cutaway room diorama (#15171A): lateral S-wave shake, swinging lamp, books ejecting, sofa sliding across orange myth wedge, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: Ahora vamos con la duda clásica del colegio.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG architectural cross-section: modern reinforced frame doorway swinging vs solid desk cover, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: ¿Sirve pararse bajo el marco de la puerta?
+  pause_after_ms: 750
+  emotion:
+    surprised: 1.0
+    intensity: 0.38
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG architectural cross-section: modern reinforced frame doorway swinging vs solid desk cover, MITO DESMONTADO stamp'
+- voice: dato-mito-v3
+  text: A muchos nos enseñaron eso.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: dato-mito-v3
+  text: Hasta en fotos viejas se ven marcos de puerta en pie.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.35
+- voice: res-f-joven-gruesa-152
+  text: Y tiene un origen real.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG architectural cross-section: modern reinforced frame doorway swinging vs solid desk cover, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: En casas antiguas de adobe o ladrillo sin refuerzo, el marco solía ser la única pieza firme.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG architectural cross-section: modern reinforced frame doorway swinging vs solid desk cover, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: Pero en construcciones modernas de madera, acero u hormigón armado, el marco no es más fuerte que el resto.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG architectural cross-section: modern reinforced frame doorway swinging vs solid desk cover, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: No frena objetos que caen de costado.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG architectural cross-section: modern reinforced frame doorway swinging vs solid desk cover, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: Además, te deja frente a una puerta que golpea al batir.
+  pause_after_ms: 600
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG architectural cross-section: modern reinforced frame doorway swinging vs solid desk cover, MITO DESMONTADO stamp'
+- voice: res-f-joven-gruesa-152
+  text: El Servicio Geológico de Estados Unidos lo desaconseja, igual que Earthquake Country Alliance.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: curious
+  visual:
+    shot: 'SVG architectural cross-section: modern reinforced frame doorway swinging vs solid desk cover, MITO DESMONTADO stamp'
+- voice: dato-mito-v3
+  text: Vale, en un edificio moderno queda claro.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+- voice: dato-mito-v3
+  text: Pero ojo con esto.
+  pause_after_ms: 600
+  emotion:
+    surprised: 1.0
+    intensity: 0.35
+- voice: dato-mito-v3
+  text: ¿Qué pasa en una casa de adobe o ladrillo sin refuerzo?
+  pause_after_ms: 750
+  emotion:
+    surprised: 1.0
+    intensity: 0.4
+- voice: res-f-joven-gruesa-152
+  text: Allí está el detalle.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame
+- voice: res-f-joven-gruesa-152
+  text: En viviendas de adobe, piedra o mampostería sin refuerzo, el riesgo de derrumbe total sí es mucho más alto.
+  pause_after_ms: 600
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame
+- voice: res-f-joven-gruesa-152
+  text: Tampoco hay estudios controlados en personas para comparar ambos métodos.
+  pause_after_ms: 600
+  emotion:
+    sad: 1.0
+    intensity: 0.35
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame
+- voice: res-f-joven-gruesa-152
+  text: Hacer esa prueba sería imposible por ética.
+  pause_after_ms: 600
+  emotion:
+    sad: 1.0
+    intensity: 0.38
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame
+- voice: res-f-joven-gruesa-152
+  text: Un estudio rural en Irán, citado en la revisión sobre el tema, concluyó algo duro.
+  pause_after_ms: 600
+  emotion:
+    sad: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame
+- voice: res-f-joven-gruesa-152
+  text: En casas de ladrillo de barro, ninguna de las dos posturas fue realmente útil para la mayoría de la gente.
+  pause_after_ms: 600
+  emotion:
+    sad: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame
+- voice: dato-mito-v3
+  text: Entonces, si el muro es frágil, ¿de qué sirve agacharse y cubrirse?
+  pause_after_ms: 750
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+- voice: res-f-joven-gruesa-152
+  text: Aun así, cuando ya tiembla, las agencias mantienen la misma guía.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame
+- voice: res-f-joven-gruesa-152
+  text: Correr hacia afuera durante el sismo suele causar más lesiones por tejas, ladrillos y fachadas que caen.
+  pause_after_ms: 600
+  emotion:
+    afraid: 1.0
+    intensity: 0.35
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame
+- voice: res-f-joven-gruesa-152
+  text: Y el hueco junto a un mueble sigue siendo una apuesta ciega.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.15
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame
+- voice: res-f-joven-gruesa-152
+  text: Nadie puede calcularlo en medio del ruido.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.2
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame
+- voice: res-f-joven-gruesa-152
+  text: Para el adobe y la mampostería vieja, la solución no ocurre durante el temblor.
+  pause_after_ms: 600
+  emotion:
+    calm: 1.0
+    intensity: 0.25
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame
+- voice: res-f-joven-gruesa-152
+  text: Ocurre antes, reforzando la estructura.
+  pause_after_ms: 1200
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Amber CON MATIZ card (#F5A623) + Three.js cutaway toggling unreinforced wall vs retrofitted frame
+- voice: res-f-joven-gruesa-152
+  text: Si te ayudó ver dónde cambia la respuesta en casas de adobe, suscríbete para probar el próximo mito.
+  pause_after_ms: 1200
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: CTA card (Dato vs Dato dark_always) — subscribe invitation
+- voice: res-f-joven-gruesa-152
+  text: En concreto, cuando empieza a temblar, tres pasos simples salvan tiempo y reducen golpes.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.42
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Three sequential step cards (Agacharse, Cubrirse, Sujetarse) + green VERIFICADO stamp (#18A87A) + DD logo
+- voice: res-f-joven-gruesa-152
+  text: Primero, agacharte para no perder el equilibrio.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Three sequential step cards (Agacharse, Cubrirse, Sujetarse) + green VERIFICADO stamp (#18A87A) + DD logo
+- voice: res-f-joven-gruesa-152
+  text: Segundo, cubrirte cabeza y cuello bajo una mesa firme o junto a un muro interior.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Three sequential step cards (Agacharse, Cubrirse, Sujetarse) + green VERIFICADO stamp (#18A87A) + DD logo
+- voice: res-f-joven-gruesa-152
+  text: Tercero, sujetarte hasta que pare la sacudida.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Three sequential step cards (Agacharse, Cubrirse, Sujetarse) + green VERIFICADO stamp (#18A87A) + DD logo
+- voice: res-f-joven-gruesa-152
+  text: Si recibes una alerta oficial con decenas de segundos, sigue tu plan local.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Three sequential step cards (Agacharse, Cubrirse, Sujetarse) + green VERIFICADO stamp (#18A87A) + DD logo
+- voice: dato-mito-v3
+  text: Al final el mito sonaba ingenioso, pero no aguantó el movimiento real de la habitación.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.4
+- voice: res-f-joven-gruesa-152
+  text: La intuición abre buenas preguntas.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.45
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Three sequential step cards (Agacharse, Cubrirse, Sujetarse) + green VERIFICADO stamp (#18A87A) + DD logo
+- voice: res-f-joven-gruesa-152
+  text: Los datos y la física te dicen qué funciona.
+  pause_after_ms: 600
+  emotion:
+    happy: 1.0
+    intensity: 0.48
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Three sequential step cards (Agacharse, Cubrirse, Sujetarse) + green VERIFICADO stamp (#18A87A) + DD logo
+- voice: res-f-joven-gruesa-152
+  text: Y a ti, ¿qué consejo te enseñaron de niño para los sismos?
+  pause_after_ms: 750
+  emotion:
+    surprised: 1.0
+    intensity: 0.38
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Three sequential step cards (Agacharse, Cubrirse, Sujetarse) + green VERIFICADO stamp (#18A87A) + DD logo
+- voice: res-f-joven-gruesa-152
+  text: Déjalo abajo en los comentarios.
+  pause_after_ms: 1200
+  emotion:
+    happy: 1.0
+    intensity: 0.42
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: Three sequential step cards (Agacharse, Cubrirse, Sujetarse) + green VERIFICADO stamp (#18A87A) + DD logo
+- voice: res-f-joven-gruesa-152
+  text: Y si quieres seguir desmontando creencias con física y fuentes verificables, aquí tienes el siguiente episodio.
+  pause_after_ms: 1200
+  emotion:
+    happy: 1.0
+    intensity: 0.45
+  music:
+    type: bed
+    mood: calm
+  visual:
+    shot: End screen card (next episode) + DD logo

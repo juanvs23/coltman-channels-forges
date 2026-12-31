@@ -1,0 +1,174 @@
+title: pasado-oscuro/paso-dyatlov-v3-act4
+lines:
+- voice: narrador-qw-a
+  text: Pero existe una segunda historia detrás de la montaña.
+  pause_after_ms: 650
+  emotion: {calm: 1.0, intensity: 0.25}
+- voice: narrador-qw-a
+  text: Una que no ocurrió en la nieve, sino en las oficinas grises de Sverdlovsk, cuando las actas ya estaban escritas.
+  pause_after_ms: 750
+  emotion: {melancholic: 1.0, intensity: 0.36}
+- voice: narrador-qw-a
+  text: En mayo de mil novecientos cincuenta y nueve, apenas dos semanas después de recuperar los últimos cuerpos en el barranco, el investigador Lev Ivanov firmó el cierre del caso.
+  pause_after_ms: 700
+  emotion: {calm: 1.0, intensity: 0.25}
+- voice: narrador-qw-a
+  text: La orden no buscaba responder todas las preguntas.
+  pause_after_ms: 550
+  emotion: {calm: 1.0, intensity: 0.28}
+- voice: narrador-qw-a
+  text: Buscaba archivar un expediente incómodo, antes de que creciera en la prensa.
+  pause_after_ms: 950
+  emotion: {disgusted: 1.0, intensity: 0.38}
+- voice: narrador-qw-a
+  text: Para entender ese apuro conviene mirar la época.
+  pause_after_ms: 550
+  emotion: {calm: 1.0, intensity: 0.22}
+- voice: narrador-qw-a
+  text: En la Unión Soviética de finales de los cincuenta, la muerte de nueve universitarios del Politécnico era una mancha política difícil de digerir.
+  pause_after_ms: 680
+  emotion: {calm: 1.0, intensity: 0.26}
+- voice: narrador-qw-a
+  text: Los diarios locales apenas publicaron notas breves.
+  pause_after_ms: 550
+  emotion: {calm: 1.0, intensity: 0.24}
+- voice: narrador-qw-a
+  text: Las familias recibieron pocas respuestas directas.
+  pause_after_ms: 600
+  emotion: {sad: 1.0, intensity: 0.38}
+- voice: narrador-qw-a
+  text: Y la zona del paso quedó restringida, para otros excursionistas, durante años.
+  pause_after_ms: 950
+  emotion: {calm: 1.0, intensity: 0.26}
+- voice: narrador-qw-a
+  text: Cuando el Estado guarda las actas en un estante cerrado, ocurre algo previsible.
+  pause_after_ms: 650
+  emotion: {calm: 1.0, intensity: 0.25}
+- voice: narrador-qw-a
+  text: Los rumores dejan de competir con los hechos.
+  pause_after_ms: 550
+  emotion: {calm: 1.0, intensity: 0.28}
+- voice: narrador-qw-a
+  text: Empiezan a reemplazarlos.
+  pause_after_ms: 1000
+  emotion: {afraid: 1.0, intensity: 0.40}
+- voice: narrador-qw-a
+  text: Las fotografías de la búsqueda pasaron de mano en mano, en copias borrosas.
+  pause_after_ms: 620
+  emotion: {calm: 1.0, intensity: 0.24}
+- voice: narrador-qw-a
+  text: Cada copia perdía contraste, fecha y contexto.
+  pause_after_ms: 620
+  emotion: {melancholic: 1.0, intensity: 0.36}
+- voice: narrador-qw-a
+  text: Los testimonios de los rescatistas se mezclaron con relatos de segunda o tercera boca.
+  pause_after_ms: 650
+  emotion: {calm: 1.0, intensity: 0.24}
+- voice: narrador-qw-a
+  text: Y lo que empezó siendo un vacío documental, terminó pareciendo un encubrimiento perfecto.
+  pause_after_ms: 950
+  emotion: {surprised: 1.0, intensity: 0.40}
+- voice: narrador-qw-a
+  text: El mismo patrón afectó a los hallazgos médicos del arroyo.
+  pause_after_ms: 620
+  emotion: {calm: 1.0, intensity: 0.24}
+- voice: narrador-qw-a
+  text: En los años noventa y dos mil, decenas de libros destacaron la falta de tejidos blandos en algunos cuerpos hallados en mayo.
+  pause_after_ms: 650
+  emotion: {calm: 1.0, intensity: 0.24}
+- voice: narrador-qw-a
+  text: Presentados fuera de contexto, esos detalles sonaban a mutilación imposible.
+  pause_after_ms: 750
+  emotion: {afraid: 1.0, intensity: 0.42}
+- voice: narrador-qw-a
+  text: Sin embargo, el propio expediente recordaba un dato elemental, que casi nunca aparecía en los titulares.
+  pause_after_ms: 650
+  emotion: {calm: 1.0, intensity: 0.26}
+- voice: narrador-qw-a
+  text: Los cuatro últimos jóvenes pasaron tres meses sumergidos en agua corriente, bajo cuatro metros de nieve en pleno deshielo.
+  pause_after_ms: 750
+  emotion: {sad: 1.0, intensity: 0.40}
+- voice: narrador-qw-a
+  text: En esas condiciones, la descomposición natural ataca primero las zonas más blandas y expuestas.
+  pause_after_ms: 650
+  emotion: {calm: 1.0, intensity: 0.24}
+- voice: narrador-qw-a
+  text: Cuando el dato se lee junto a la fecha real del hallazgo, el horror no desaparece.
+  pause_after_ms: 650
+  emotion: {melancholic: 1.0, intensity: 0.36}
+- voice: narrador-qw-a
+  text: Pero deja de necesitar monstruos o armas secretas.
+  pause_after_ms: 950
+  emotion: {calm: 1.0, intensity: 0.28}
+- voice: narrador-qw-a
+  text: Algo parecido ocurrió con el diario del grupo, y las últimas imágenes reveladas de sus cámaras.
+  pause_after_ms: 650
+  emotion: {calm: 1.0, intensity: 0.24}
+- voice: narrador-qw-a
+  text: Durante décadas se buscó en cada línea una advertencia oculta, o el presentimiento del final.
+  pause_after_ms: 650
+  emotion: {melancholic: 1.0, intensity: 0.34}
+- voice: narrador-qw-a
+  text: Lo que aparece en esas páginas es mucho más sencillo y, quizá por eso, más duro de leer.
+  pause_after_ms: 800
+  emotion: {sad: 1.0, intensity: 0.42}
+- voice: narrador-qw-a
+  text: Jóvenes cansados por el viento.
+  pause_after_ms: 520
+  emotion: {melancholic: 1.0, intensity: 0.36}
+- voice: narrador-qw-a
+  text: Bromas internas sobre la comida fría y el peso de las mochilas.
+  pause_after_ms: 600
+  emotion: {melancholic: 1.0, intensity: 0.34}
+- voice: narrador-qw-a
+  text: Un apunte cotidiano sobre la temperatura bajando al anochecer.
+  pause_after_ms: 700
+  emotion: {melancholic: 1.0, intensity: 0.36}
+- voice: narrador-qw-a
+  text: Ninguno escribió la palabra peligro, como si esperara la muerte.
+  pause_after_ms: 650
+  emotion: {sad: 1.0, intensity: 0.40}
+- voice: narrador-qw-a
+  text: Actuaron hasta el último momento como amigos convencidos de que, al día siguiente, seguirían subiendo hacia Otorten.
+  pause_after_ms: 950
+  emotion: {sad: 1.0, intensity: 0.44}
+- voice: narrador-qw-a
+  text: Y ahí reside la verdadera razón por la que este caso sigue abierto en la memoria.
+  pause_after_ms: 680
+  emotion: {calm: 1.0, intensity: 0.28}
+- voice: narrador-qw-a
+  text: No es solo porque la ciencia tardara sesenta años en modelar una losa pequeña de nieve.
+  pause_after_ms: 650
+  emotion: {calm: 1.0, intensity: 0.25}
+- voice: narrador-qw-a
+  text: Es porque la cadena humana de aquella noche no dejó un solo testigo vivo, para ordenar las piezas en el reloj.
+  pause_after_ms: 950
+  emotion: {melancholic: 1.0, intensity: 0.40}
+- voice: narrador-qw-a
+  text: Sabemos cómo terminó la historia en el fondo del barranco.
+  pause_after_ms: 620
+  emotion: {calm: 1.0, intensity: 0.25}
+- voice: narrador-qw-a
+  text: Sabemos por qué la tienda quedó rajada desde adentro.
+  pause_after_ms: 620
+  emotion: {calm: 1.0, intensity: 0.26}
+- voice: narrador-qw-a
+  text: Sabemos que el cierre precipitado de mil novecientos cincuenta y nueve alimentó seis décadas de sospechas.
+  pause_after_ms: 850
+  emotion: {calm: 1.0, intensity: 0.28}
+- voice: narrador-qw-a
+  text: Lo que nunca entró en ningún sello oficial fue el momento exacto en que la calma del campamento se rompió para siempre.
+  pause_after_ms: 800
+  emotion: {afraid: 1.0, intensity: 0.42}
+- voice: narrador-qw-a
+  text: La decisión de salir sin botas.
+  pause_after_ms: 650
+  emotion: {afraid: 1.0, intensity: 0.44}
+- voice: narrador-qw-a
+  text: El instante en que el viento cerró la visibilidad detrás de sus espaldas.
+  pause_after_ms: 700
+  emotion: {afraid: 1.0, intensity: 0.44}
+- voice: narrador-qw-a
+  text: El silencio de nueve compañeros, intentando no perderse unos a otros, en una noche de cuarenta grados bajo cero.
+  pause_after_ms: 1400
+  emotion: {sad: 1.0, intensity: 0.48}

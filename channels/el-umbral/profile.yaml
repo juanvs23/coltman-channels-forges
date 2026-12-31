@@ -48,6 +48,9 @@ structure:
     ratio: { long: 1, short: 3 }      # per long-form episode
     shorts_are: "the funnel for the long-form channel"
     cut_from: "the long-form episode's measured chapters"
+  branding_hooks:                     # operator rule (2026-12-28): intro hook/bumper right after prologue, before act1
+    greeting: true
+    outro: true
 
 # -----------------------------------------------------------------------------
 # CONTRACT 11 — RESEARCH
@@ -69,12 +72,17 @@ research:
 narrative:
   register: dramatic                  # [wired]  a slug, never prose
   tone: "Enigmático y cercano, como quien abre una puerta y te invita a pasar sabiendo lo que hay del otro lado."  # [planned] language: channel
-  arc:                                # [wired] language: channel — per-act mandate
-    prologue: "Abre el umbral: presenta la regla del mundo y la grieta que la rompe."
-    act1: "Planta lo cotidiano; algo pequeño ya no encaja."
-    act2: "Sube la tensión; la elección o el misterio cuesta más."
-    act3: "Entrega el giro; la consecuencia cae sobre el personaje."
-    epilogue: "Cierra con moraleja o eco; el Guardián devuelve al oyente al umbral."
+  arc:                                # [wired] language: channel — per-act mandate (editorial v2, 2026-12-28)
+    # Benchmark (tests/e2e/el-umbral-editorial-benchmark/README.md):
+    #   - Target long-form duration: 30-35 min (competitor mean 35.1 min: 31.9 / 35.3 / 38.0).
+    #   - Intro hook / brand bumper goes RIGHT AFTER prologue, before act1.
+    #   - Zero spoken citations/academic claims (sources live in sources/ & description ONLY).
+    #   - Terror music only: low-drone-tension, dark-ambient, whistle-drone & tense silence (no melodic folk beds).
+    prologue: "Gancho directo y ágil (100% diegético, sin citas ni academia): abre la regla de terror y la grieta antes del bumper de marca (el bumper entra justo al cierre del prólogo, estilo Nuestro Insólito Universo / Rod Serling)."
+    act1: "Planta lo cotidiano con personajes vivos y atmósfera densa; solo después del gancho se permiten pausas lentas y silencios pesados. Algo pequeño deja de encajar."
+    act2: "Sube la presión y la condena en escena (cero meta-comentarios ni 'en esta variante')."
+    act3: "Entrega el encuentro y el giro usando teatro de sombras (capas RGBA) y silencios."
+    epilogue: "Rota según la historia entre 3 cierres (nunca fórmula fija): sentencia/ironía cruel, final abierto/eco, o cierre noble/melancólico."
   hooks_min: 3                        # [planned] the channel's floor of strong hooks
   moods: [somber, tense]              # [wired]  first mood seeds the bed (catalog: P1)
 
@@ -94,7 +102,7 @@ narrator:
     y devuelve al oyente al final. Enigmático y cercano, grave, con calma tensa.
     Plantea la regla, deja sentir la grieta y entrega el giro con peso. Nunca
     informes como un boletín, nunca apures una tragedia.
-  reading_rate_wpm: 150               # [planned] the GLOBAL pace of the finished piece, silences included
+  reading_rate_wpm: 129               # [wired] operator ear calibration (2026-12-29, El Silbon v3 0.77x); default 129 WPM except climax/agitated beats
                                       # articulation_wpm: not declared; this channel's voice has not been measured
   pace_band:                          # [wired] global WPM guardrail + per-scene exaggerated-speed ceiling
     slow: [62, 126]
@@ -125,6 +133,7 @@ retention:
 # -----------------------------------------------------------------------------
 image:
   direction: dramatic                 # [wired]  read into the manifest; catalog P1
+  visual_model: persistent-scene      # [wired]  shadow-theater / silhouette cutouts: 1 RGBA layer per character over painted background; restrained motion only (translate, slow scale/grow, fade-in/out)
   default_style: dark-fantasy-animated  # [wired]  read into the manifest
   styles_available: [dark-fantasy-animated, gothic-ink-wash, hard-shadows]
                                       # [planned] roster the visual pass may draw from
@@ -201,6 +210,7 @@ publication:
     timezone: "America/Bogota"        # IANA zone
     review_buffer_hours: 24           # never schedule before now + buffer
     days: [fri, sun]
+    min_gap_days: 7
 
 # -----------------------------------------------------------------------------
 # CONTRACT 9 — ANALYTICS FEEDBACK

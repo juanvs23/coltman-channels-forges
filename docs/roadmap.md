@@ -5,6 +5,27 @@ marker names the shortcut; the resolution is a step here, not a wish.
 
 ## Now
 
+- [x] **Factory hardening closed (`2026-12-31`, `ALL 9/9 FACTORY GATES GREEN`).**
+  Existing channels and episodes served as proving grounds to seal the reusable
+  production line: declarative `workers/platforms.yaml` registry driving
+  `export_social_bundle.py` and `dispatch_episode.py`; staging anti-leak,
+  `host_traits`, `require_faction`, `require_all_hosts`, and
+  `fidelity`/`era_context` in `compile_visual_prompts.py` + `gflow_cast_sheets.py`
+  (`nano3` → `nano21`); `canvas_lint.py` + `assets/sfx/animation-map.yaml` wired
+  into `layout_lint.py` (Gate #9; Gate #6 restricted to `persistent-scene`) and
+  `new_episode.py`; pre-render `emotion_lint.py` / `narration_lint.py` wired
+  into `layout_lint.py` (Gate #10); and zero channel IDs left hardcoded in
+  `publish_episode.py` (`disclosure_suffix`) or `build_short_endcard.py`
+  (`short_endcard`). Full record in `docs/changelog.md` (`2026-12-31`).
+- [ ] **First clean end-to-end production run on the sealed factory.** Run one
+  brand-new `persistent-canvas` episode and one `persistent-scene` episode
+  through `new_episode.py → layout_lint --stage pre-render → dispatch_episode.py`
+  before adding any further linters or abstractions (YAGNI).
+- [ ] **Legacy episode debt (optional, operator-prioritized):**
+  - `tecnologia-sin-humo/wireguard-vpn`: generate `1280×720` thumbnail + upload 3 Shorts (`s1/s2/s3`).
+  - `desde-el-inmaterium/cap-003-guerra-en-el-cielo`: decide whether to regenerate `p04`, `p12`, `p21` before `2027-01-09`.
+  - `tecnologia-sin-humo/profile.yaml`: review `min_gap_days: 4 → 2`.
+  - Meta Business Suite remains manual for Facebook Reels until App `channel_studio` leaves Development Mode.
 - [x] **The sockets law (§4) has a guard and a probe.** `AGENTS.md` §4 — no
   catalog, craft or channel may name a tool — was a comment with no
   enforcement; nothing refused a tool name below the boundary. Landed
@@ -370,6 +391,12 @@ provided** by voice-forge's fragments manifest, not yet read by a montage tool. 
 contracts in `workers/*.md` say what it must answer. The profile still has no
 key that chooses an adapter (`adapters:`); that is the swap point for paid tools.
 
+### [DEBT] VOICE-FORGE-METALLIC — mitigated 2026-12-26 (Q greedy + 25 ms fade-out + artifact detector)
+
+**What was found & fixed:** Forensic A/B (`tests/e2e/voice-forge-metallic/`) ruled out EQ, `soxr` resampling, and `bf16` vocoder precision (`s2mel` and `BigVGAN` already run in FP32; full FP32 OOMs on 8 GB RTX 4060). Two real defects caused operator-heard artifacts: (1) stochastic GPT sampling (`temp=0.8, top_p=0.8, top_k=30`) on Spanish sibilants/consonants like *"castigar"*, and (2) trailing EOS bursts (`peak 0.005–0.138` after dead silence) escaping `_EOS_SILENCE_DB = -48.0` / `_EOS_MIN_PEAK = 0.02`. **Implemented in `/mnt/1TB/IA/voice-forge` (`51/51` unit tests green):** env-configurable greedy decoding (`VF_INDEXTTS_TEMPERATURE=0.1`, `TOP_P=0.2`, `TOP_K=1`, operator ear winner `Q`), mandatory `25 ms` cosine tail fade-out on both `index_tts_host.py` and `ffmpeg_trimmer.py` (`_EOS_SILENCE_DB = -65.0`, `_EOS_MIN_PEAK = 0.003`), and automatic artifact flags in `prosody_check.py` (`TAIL_BURST`, `CLIPPING`, `HF_HARSHNESS`). **Replacement engine tested & rejected:** `VoxCPM2` (Apache-2.0, `48 kHz`, `6.7 GiB`, `RTF ~0.80`) was rejected by ear (hoarse, unstable/inverted emotions) and deleted.
+**Remaining watch item:** Monitor ear quality of `Q (greedy)` across upcoming episodes; revisit replacement engines only if `22 kHz` `IndexTTS-2.5` regresses or a better Apache-2.0 `≤ 8 GB` Spanish emotional model lands.
+- **2026-12-28 note (non-blocking):** operator heard subtle intermittent "small/bad speaker" coloration in `WireGuard v6` (`tecnologia-sin-humo-narrador`, MP3 proxy review in FableCut). Non-blocking for current release; check raw `narration-v6.wav` vs `IndexTTS-2.5` `22 kHz` band limiting during next voice-forge maintenance pass.
+
 ### [DEBT] CONTRACT-GUARDS — `docs/contracts.md` names guards that are not here
 
 **What was shortcut:** the registry was copied from the origin project with its
@@ -410,5 +437,16 @@ Objetivo: pasar de "pipeline probado en 1 caso" a "sistema repetible por régime
 - [ ] **M4 — Calidad/medida.** Criterios de aceptación por etapa + checks automatizados (guion/claims/pacing/brand_limits) + bucle de evaluación de agentes de escritura (probar/cambiar si no convence) con métricas.
 - [ ] **M5 — Operación publicable.** Canal YouTube real+alias por canal activo, convención de gemelo de idioma (reuso manual de assets agnósticos), checklist publicación/AI-disclosure/shorts/cards, flujo de correcciones (`current-affairs`).
 - [ ] **M6 — Gobierno de datos.** Catálogos completos (moods/estilos música/visual, voces de reparto), trazabilidad de decisiones, tests de validación para nuevos catálogos.
+- [ ] **M7 — Distribución multiplataforma (Shorts `85–88 s`, `≤ 90 s`, transversal).** Estándar universal único (`9:16`, `1080×1920`, autoconclusivo, cierre apuntando al canal) compatible con **Facebook Reels API (`≤ 90 s`)**, **TikTok Creator Rewards (`> 60 s`)**, **YouTube Shorts / Instagram Reels (`≤ 180 s` discovery)**, **Threads (`≤ 300 s`)** y **X**. Ver investigaciones verificadas en [`docs/research-multiplatform-2026-12-25.md`](research-multiplatform-2026-12-25.md) y [`docs/research-short-form-apis-2026-12-28.md`](research-short-form-apis-2026-12-28.md).
+  - **Próxima fase de tools (prioridad tras cerrar `El Silbón`):**
+    1. **M7.1 — Bundle exportable `H.264` MP4** (`9:16`, `1080×1920`, `30 fps`, `aac 48 kHz`, `85–88 s`) + campos de funnel por plataforma en `publication.json` (FB enlace en 1er comentario, IG link en bio, TikTok botón YT + búsqueda).
+    2. **M7.2 — `tools/publish_meta.py` + `workers/meta.md`:** Facebook Reels (`POST /{page_id}/video_reels`, `rupload`, `SCHEDULED`, `is_ai_generated=true`) e Instagram Reels (`media` → poll → `media_publish`, `upload_type=resumable` con `Authorization: OAuth <TOKEN>`, `is_ai_generated=true`) usando *System User Token* en `config/tokens/` (gitignored).
+    3. **M7.3 — `tools/publish_tiktok.py` + `workers/tiktok.md`:** arranque inmediato con `video.upload` (bandeja/borrador sin esperar auditoría); Direct Post (`video.publish`, `is_aigc: true`) solo tras pasar auditoría UX (evita el bloqueo `SELF_ONLY`).
 
-Orden: M1 (Dato vs Dato) → M1 (En Contexto) → M2/M3 en paralelo → M4 → M5.
+Orden: M1 (Dato vs Dato) → M1 (En Contexto) → M2/M3 en paralelo → M4 → M5 → M7.
+
+### Next Phases (operator order, 2026-12-26)
+1. **Remaining channels:** `tecnologia-sin-humo` → **`el-umbral` LAST** (operator rule `2026-12-25`; `la-historia-rara` and `mente-en-corto` remain paused).
+2. **Multi-platform social marketing system (`M7`):** exportable `85–88 s` (`≤ 90 s`) bundle and distribution adapters across YouTube Shorts, Instagram Reels, Facebook Reels, TikTok, Threads, and X.
+3. **Optional `FableCut` human-edit layer (MIT, `ronak-create/FableCut`, socket under `workers/`):** co-editing handoff — agent assembles `<episode>/fablecut/project.json` referencing `master.mp4` (never recompressed H.265 `delivery.mp4`) plus separated stems (narration WAV, music WAV, optional third-party clips/markers); operator edits visually in the browser UI; agent exports the master via FFmpeg/FableCut and finishes with `tools/recode_h265_nvenc.sh` (`cq 23`).
+4. **M8 — Sibling channels & dual-language pipeline (`extends:`, deferred until first EN sibling, 2026-12-30):** future English sibling channels (e.g. `from-the-immaterium`) inherit from a base Spanish channel via `extends: <parent_id>` in `profile.yaml` (~25-line deep-merge loader), overriding only `id`, `name`, `language`, `voice-register.md`, `narrator.voice`, `seo`, `publication.json`, and OAuth. Language-free visual assets (`assets/generated/` plates with zero baked text, 2.5D/parallax layers, particles, music stems, SFX timings) are produced **once** and reused across both languages; only script, `narration.wav`, PNG text overlays (`mq_*`, `loc_*`, `chr_*`, intro/outro), and thumbnail text are localized per language. Keep both invariants intact today (no baked text in AI plates; text overlays separate from base plates).

@@ -1,0 +1,57 @@
+{
+  "agent": "upload",
+  "stage": "publish",
+  "channel": "en-contexto",
+  "channel_alias": "en-contexto",
+  "channel_id": "UCzvF7EI0u0_qZHATSyBtq9g",
+  "language": "es",
+  "category_id": "25",
+  "privacy": "public",
+  "made_for_kids": false,
+  "uses_ai": true,
+  "long": {
+    "file": "renders/cuba-delivery.mp4",
+    "title": "EE. UU. Ataca Cuba: Qué Ocurrió, Ambos Lados, el Vínculo Venezuela y 128 Años de Historia",
+    "description": "En la madrugada del 28 de diciembre de 2026, Estados Unidos ejecutó ataques de precisión con cazas F-35 contra instalaciones militares en la bahía de La Habana: la acción militar directa más grave desde Bahía de Cochinos en 1961.\n\nEn este informe especial de En Contexto analizamos con fuentes públicas:\n- Qué ocurrió exactamente (4 almacenes en Casablanca/Regla, ~32 municiones guiadas, 1 herido reportado y lo que aún no está verificado de forma independiente).\n- La postura de Washington (Trump, Rubio, Hegseth) y la crítica bipartidista en el Congreso (War Powers Resolution de 1973, reloj de 60 a 90 días).\n- La postura de La Habana (Díaz-Canel, Consejos de Defensa, apelación a la ONU) y la reacción internacional (Rusia, China, México, Europa y exilio en Miami).\n- 128 años de relación EE. UU.-Cuba (1898 a 2026), la crisis energética tras el corte de petróleo venezolano (más del 60%, apagones de 12 a 22 h/día).\n- El eslabón Venezuela (3 de enero de 2026, Operation Absolute Resolve) y el reporte de Axios sobre inteligencia recabada tras la captura de Maduro.\n- Paralelos retóricos Maduro vs Díaz-Canel (con sus diferencias institucionales según CSIS).\n- Señales OSINT de mediados y fines de diciembre: por qué la ausencia de buques anfibios y tropas masivas apunta a fuerza mínima quirúrgica y no invasión.\n\nDeclaración de uso de IA: la locución y parte del apoyo de producción visual/guion utilizan herramientas de inteligencia artificial, verificadas y editadas por el equipo del canal.\n\n#EnContexto #Cuba #EstadosUnidos #Geopolitica #Noticias",
+    "tags": [
+      "estados unidos ataca cuba",
+      "eeuu ataca cuba",
+      "ataque a la habana",
+      "cuba 2026",
+      "diaz canel",
+      "trump cuba",
+      "venezuela cuba",
+      "war powers resolution",
+      "en contexto",
+      "geopolitica"
+    ],
+    "video_id": "3lAui5nlRmc",
+    "url": "https://youtu.be/3lAui5nlRmc"
+  },
+  "shorts": [
+    {
+      "id": "s1-osint",
+      "file": "shorts/s1-osint/renders/s1-osint-delivery.mp4",
+      "title": "Por qué faltaban buques anfibios frente a Cuba (NO era invasión) #Shorts",
+      "publish_at": "2026-12-28T19:00:00-05:00",
+      "video_id": "wzilFG5Mrbk",
+      "url": "https://youtu.be/wzilFG5Mrbk"
+    },
+    {
+      "id": "s2-venezuela",
+      "file": "shorts/s2-venezuela/renders/s2-venezuela-delivery.mp4",
+      "title": "La pista de los drones en Cuba empezó el 3 de enero en Caracas #Shorts",
+      "publish_at": "2026-12-29T19:00:00-05:00",
+      "video_id": "DtggoZBCs7k",
+      "url": "https://youtu.be/DtggoZBCs7k"
+    },
+    {
+      "id": "s3-capitolio",
+      "file": "shorts/s3-capitolio/renders/s3-capitolio-delivery.mp4",
+      "title": "Demócratas Y republicanos objetan el ataque a Cuba sin Congreso #Shorts",
+      "publish_at": "2026-12-30T19:00:00-05:00",
+      "video_id": "-RCY0Hfv4Fg",
+      "url": "https://youtu.be/-RCY0Hfv4Fg"
+    }
+  ]
+}

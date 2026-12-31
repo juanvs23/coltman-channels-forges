@@ -1,0 +1,22 @@
+title: emo_ab_050
+lines:
+- voice: res-f-joven-gruesa-152
+  text: "La intuición abre buenas preguntas. Los datos y la física te dicen qué funciona."
+  emotion: {happy: 1.0, intensity: 0.50}
+  pause_after_ms: 400
+- voice: res-f-joven-gruesa-152
+  text: "Piénsalo un segundo. Si empieza un sismo ahora mismo, ¿qué eliges tú? Opción A, bajo una mesa firme."
+  emotion: {surprised: 1.0, intensity: 0.50}
+  pause_after_ms: 400
+- voice: res-f-joven-gruesa-152
+  text: "En terremotos con mucho adobe sin refuerzo, como Bam en Irán en dos mil tres, superó el noventa por ciento."
+  emotion: {sad: 1.0, intensity: 0.50}
+  pause_after_ms: 400
+- voice: res-m-protagonista-98
+  text: "Un momento. ¿Por qué tanta gente lo sigue compartiendo para salvar vidas?"
+  emotion: {surprised: 1.0, intensity: 0.50}
+  pause_after_ms: 400
+- voice: res-m-protagonista-98
+  text: "Espera, si me meto bajo la mesa, ¿no quedo en peligro si cae todo?"
+  emotion: {afraid: 1.0, intensity: 0.50}
+  pause_after_ms: 400

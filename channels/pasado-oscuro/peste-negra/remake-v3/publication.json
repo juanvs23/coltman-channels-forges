@@ -1,0 +1,19 @@
+{
+  "agent": "upload",
+  "stage": "publish-remake-v3",
+  "run": "pasado-oscuro/peste-negra/remake-v3",
+  "channel_alias": "pasado-oscuro",
+  "channel_id": "UC5XoxEZfIXD2g43AUcztMYw",
+  "replaced_old_id": "Z6Dpqg66VuU",
+  "uses_ai": true,
+  "label": "long",
+  "old_id": "Z6Dpqg66VuU",
+  "video_id": "yslbQ5fuGyk",
+  "url": "https://www.youtube.com/watch?v=yslbQ5fuGyk",
+  "studio_url": "https://studio.youtube.com/video/yslbQ5fuGyk/edit",
+  "title": "La Peste Negra (1347-1353): el barco que trajo la muerte | Documental",
+  "privacy": "private",
+  "publish_at": "2026-12-28T00:00:00Z",
+  "contains_synthetic_media_response": true,
+  "render": "channels/pasado-oscuro/peste-negra/remake-v3/renders/delivery/peste-negra-v3.mp4"
+}

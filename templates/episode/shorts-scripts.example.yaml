@@ -1,0 +1,53 @@
+# Master Template — Derived Short Scripts (3 self-contained micro-arcs per long episode)
+# Copy into: <channel>/<episode>/script/shorts-scripts.yaml
+# Validate:  python3 tools/shorts_script_lint.py <shorts-scripts.yaml> [--platforms facebook_reels,tiktok,youtube]
+#
+# Rules (AGENTS.md §8):
+#   - Every long episode ships with 3 Shorts derived from specific acts of the long script.
+#   - NEVER cut raw contextless chunks: each Short is a complete 85-88s micro-arc.
+#   - Structure: hook (0-2s) -> single act/point (2-80s) -> mini-payoff (80-84s) -> pointer (84-88s).
+
+channel: example-channel
+episode: example-episode
+source_long_script: script/long-script.md
+target_platforms: [youtube, facebook_reels, instagram_reels, tiktok, threads, x]
+
+shorts:
+  - id: s1
+    source_act: act1
+    title: "El detalle que nadie quiso firmar en el expediente"
+    duration_target_s: 86
+    hook_0_2s: "En el archivo oficial falta una sola página: la que nombra al culpable."
+    body_2_80s: "Resumen dramático o explicativo de UN solo punto/acto del episodio largo, autocontenido para quien nunca vio el video principal."
+    payoff_80_84s: "Y cuando volvieron a abrir la carpeta diez años después, el sello estaba intacto."
+    pointer_84_88s: "El expediente completo te espera en el canal principal."
+    visual_profile:
+      aspect: "9:16"
+      endcard_last_s: 5.5
+      endcard_text: "VIDEO COMPLETO EN YOUTUBE"
+
+  - id: s2
+    source_act: act2
+    title: "La prueba material que contradice la versión oficial"
+    duration_target_s: 87
+    hook_0_2s: "Dos testigos describieron el mismo objeto... pero ninguno explicó por qué seguía allí."
+    body_2_80s: "Desarrollo autocontenido del segundo punto fuerte del acto 2, sin referencias a 'como vimos antes'."
+    payoff_80_84s: "Esa contradicción bastó para cerrar el caso sin sentencia."
+    pointer_84_88s: "Mira la investigación completa en el canal principal."
+    visual_profile:
+      aspect: "9:16"
+      endcard_last_s: 5.5
+      endcard_text: "VIDEO COMPLETO EN YOUTUBE"
+
+  - id: s3
+    source_act: act3
+    title: "Lo que pasó después de que se apagaron las luces"
+    duration_target_s: 86
+    hook_0_2s: "Nadie preguntó qué ocurrió con el único hombre que sobrevivió al cierre."
+    body_2_80s: "Micro-arco completo del tercer giro o consecuencia del acto 3, con ritmo vivo y cierre claro."
+    payoff_80_84s: "Su nombre desapareció del registro, pero no de los informes posteriores."
+    pointer_84_88s: "Encuentra la historia entera en el canal principal."
+    visual_profile:
+      aspect: "9:16"
+      endcard_last_s: 5.5
+      endcard_text: "VIDEO COMPLETO EN YOUTUBE"

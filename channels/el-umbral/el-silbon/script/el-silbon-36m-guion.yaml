@@ -1,0 +1,1358 @@
+title: El Silbón — El Umbral (guion 36m normalizado <=225 chars)
+lines:
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Si alguna vez caminas solo por una llanura abierta de noche y escuchas un
+    silbido pegado al oído, respira despacio. No corras. Si suena cerca, todavía tienes
+    tiempo.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1100
+  music_context: dark-ambient-llano
+  sfx_cue: whoosh-short
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: El problema no es el silbido que te sacude el pecho. El problema empieza cuando
+    apenas te llega, como un hilo roto que se pierde del otro lado de la sabana.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 1000
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Porque en esa tierra, lo que suena lejos no está lejos. Está parado detrás
+    de tu hombro.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1500
+  music_context: whistle-drone-bed
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Hay leyendas que nacen dentro de un castillo de piedra, bajo el peso de una
+    corona o frente a un mar de niebla. Esta no. Esta leyenda no tiene dioses griegos
+    ni héroes de bronce.
+  emotion: &id001
+    calm: 0.2
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Tiene polvo seco, un cielo demasiado grande para mirar sin marearse, y el
+    chasquido de algo que nadie quiere contar en voz alta.
+  emotion: *id001
+  pause_after_ms: 1050
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Hoy cruzamos una puerta hacia los llanos que unen Venezuela y Colombia. Un
+    territorio donde una copla vieja todavía guarda la discusión sobre dónde empezó
+    todo.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 950
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Dicen que El Silbón nació en El Vijao, y otros que en Guanarito se ha criao.
+  emotion:
+    melancholic: 0.3
+  pause_after_ms: 1300
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: 'Escucha bien esa frase. No la inventamos nosotros: la recogió la tradición
+    de Portuguesa y la guardó la biblioteca de la Fundación Empresas Polar.'
+  emotion: &id002
+    calm: 0.2
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Una misma sombra, dos pueblos reclamando la cuna, y un camino largo que cruza
+    Barinas, Cojedes y termina entrando por Arauca, Casanare, Meta y Vichada.
+  emotion: *id002
+  pause_after_ms: 1000
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Durante casi dos siglos, la historia se ha contado alrededor de un fogón,
+    en un porche con la lámpara baja, o cuando un peón vuelve tarde por el camino
+    de herradura. Cada pueblo le cambió un detalle.
+  emotion: &id003
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Algunos le cambiaron hasta el nombre. Pero el miedo que deja no cambia.
+  emotion: *id003
+  pause_after_ms: 1100
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: En esta media hora vamos a entrar con calma. Primero vamos a entender por
+    qué la sabana fabrica fantasmas con el oído. Luego entraremos en la casa donde,
+    según la versión más extendida, se rompió una familia entera.
+  emotion: &id004
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Después cruzaremos la frontera hacia Colombia, donde el espectro camina con
+    otro nombre y otro motivo. Y al final veremos cómo sobrevivió al salto del fogón
+    al vinilo.
+  emotion: *id004
+  pause_after_ms: 1200
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: prologue
+  text: Pasa despacio. Cierra el pestillo. Y si esta noche escuchas algo que sube
+    y baja despacio por las notas de una canción, no te asomes a la ventana.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 2100
+  music_context: whistle-drone-bed
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Para entender a El Silbón hay que hacer un ejercicio que casi nadie hace cuando
+    lee una leyenda desde una ciudad iluminada. Apaga todo. Quita el ruido de los
+    motores.
+  emotion: &id005
+    calm: 0.2
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Quita los postes de luz que dividen la calle cada treinta metros. Ahora párate
+    en medio de una llanura plana que se abre hacia los cuatro lados sin una sola
+    pared.
+  emotion: *id005
+  pause_after_ms: 1000
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: De día, el horizonte te engaña porque parece que puedes verlo todo. Ves el
+    polvo que levanta un caballo a kilómetros. Ves los samanes y los morichales dibujados
+    como manchas verdes sobre el pasto.
+  emotion: &id006
+    calm: 0.2
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Ves llegar la lluvia antes de olerla.
+  emotion: *id006
+  pause_after_ms: 950
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Pero en cuanto cae la tarde y se apaga el último reflejo del sol, el ojo deja
+    de mandar. La vista se encoge al tamaño de una lámpara de querosén o al círculo
+    corto de la fogata.
+  emotion: &id007
+    calm: 0.3
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Y en ese momento, el sentido que manda en el llano pasa a ser el oído.
+  emotion: *id007
+  pause_after_ms: 1100
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: 'Investigadores venezolanos del folclore como Rafael Olivares Figueroa y Juan
+    Liscano, recogidos en análisis como el de Pacarina del Sur, señalaron precisamente
+    eso: que la leyenda de El Silbón no es un capricho literario,'
+  emotion: &id008
+    calm: 0.2
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: sino un producto directo de esa geografía.
+  emotion: *id008
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Grandes planicies abiertas, hatos ganaderos aislados unos de otros y una noche
+    donde cualquier sonido viaja más lejos que cualquier mirada.
+  emotion: *id008
+  pause_after_ms: 1100
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: En una casa aislada, lo único que separa a una familia del monte es una puerta
+    de madera vieja y una cerca de alambre o palos. Si un perro ladra lejos, nadie
+    pregunta si es un zorro o un viajero. Todo el mundo escucha.
+  emotion: &id009
+    melancholic: 0.25
+  pause_after_ms: 460
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Y si alguien viene por el camino sin hablar ni cantar, el silencio pesa el
+    doble.
+  emotion: *id009
+  pause_after_ms: 1050
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: En el llano uno no camina mudo después de las seis. Uno silba bajito, o tararea
+    un verso, o le habla al caballo.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 900
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: ¿Sabes por qué? Porque el silencio entero engaña. De noche, una hoja seca
+    suena como una bota, y una bota suena como un fantasma.
+  emotion:
+    surprised: 0.35
+  pause_after_ms: 1050
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Esa costumbre no era superstición barata. Era sentido común afilado por décadas
+    de aislamiento.
+  emotion: &id010
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Quien caminaba por las sabanas abiertas sabía que la vista servía para el
+    día, cuando el sol blanqueaba los esteros y mostraba cada huella en el barro.
+    De noche, la vista se rendía. Todo quedaba en manos del oído.
+  emotion: *id010
+  pause_after_ms: 1000
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: 'Y había otra regla que pesaba igual que el calor: la palabra del mayor. En
+    un hato donde no existían oficinas ni jueces cercanos, la familia era el primer
+    y el último tribunal. El padre sostenía el techo.'
+  emotion: &id011
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: La madre sostenía la mesa. El abuelo sostenía la memoria.
+  emotion: *id011
+  pause_after_ms: 950
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Si esa cadena se rompía, no se rompía un papel. Se rompía la casa entera.
+  emotion:
+    sad: 0.3
+  pause_after_ms: 1200
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Ahora ubica el reloj en la segunda mitad del siglo diecinueve.
+  emotion: &id012
+    calm: 0.2
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Según la tradición oral que recogen las fuentes secundarias —sin que tengamos
+    hoy un expediente judicial ni una fecha grabada en piedra—, allí, en la zona de
+    lo que entonces era la antigua provincia de Zamora,
+  emotion: *id012
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: entre Portuguesa, Barinas y Cojedes, empezó a correr la historia de un muchacho.
+  emotion: *id012
+  pause_after_ms: 1000
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Era un hijo consentido. De esos que crecen sin escuchar una negativa seria,
+    porque la casa entera se acostumbra a taparle los caprichos antes de que aprenda
+    a aguantar una frustración.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 900
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: En esa tarde de verano, el calor se había quedado pegado al techo de palma.
+    El padre regresaba de revisar una cerca rota con la camisa mojada de sudor y las
+    manos llenas de tierra.
+  emotion: &id013
+    calm: 0.2
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: La madre avivaba la brasa para calentar lo que había. Y el muchacho, sentado
+    en el banco del corredor, decidió que no le gustaba la cena.
+  emotion: *id013
+  pause_after_ms: 1000
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Eso no me lo voy a comer. Hoy quiero asaduras de venado.
+  emotion:
+    disgusted: 0.4
+  pause_after_ms: 850
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Baja la voz, muchacho. Tu padre apenas acaba de llegar del potrero. Come lo
+    que hay en la olla y no empieces.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 850
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: No quiero frijoles ni arepa seca. Dije que quiero carne fresca de monte. Que
+    vaya y me la traiga.
+  emotion:
+    angry: 0.45
+  pause_after_ms: 900
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: El padre no gritó. En el llano de antes había hombres a los que el cansancio
+    les había enseñado a tragar saliva antes de pelear frente a la mesa.
+  emotion: &id014
+    melancholic: 0.3
+  pause_after_ms: 460
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Miró al hijo un segundo largo, como midiendo en qué momento se le había torcido
+    el carácter entre las manos.
+  emotion: *id014
+  pause_after_ms: 950
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: El sol ya se está escondiendo. A esta hora el monte no regala nada. Si no
+    te alcanza con lo que tu madre puso en el fuego, mañana salgo temprano.
+  emotion:
+    melancholic: 0.35
+  pause_after_ms: 950
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Si fuera otro hombre, ya habría agarrado el machete. Pero usted solo pone
+    excusas.
+  emotion:
+    angry: 0.5
+  pause_after_ms: 1100
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Esa línea, dicha delante de una mesa de madera en medio de la nada, fue la
+    primera piedra que rodó cuesta abajo. El padre se levantó despacio, tomó lo justo
+    para el monte y caminó hacia la entrada del sendero.
+  emotion: &id015
+    sad: 0.3
+  pause_after_ms: 460
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: No porque tuviera miedo del hijo, sino por esa terca costumbre de intentar
+    cumplir hasta cuando no toca.
+  emotion: *id015
+  pause_after_ms: 1050
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: No te vayas solo tan tarde. La sabana está cambiando de cara.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 900
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Vuelvo antes de que se enfríe la cena.
+  emotion:
+    melancholic: 0.3
+  pause_after_ms: 1200
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Cayeron las horas. La tarde se deshizo en un naranja sucio que luego se volvió
+    azul oscuro y después negro cerrado. No hubo rastro de venado. No hubo ni siquiera
+    ruido de paso en la hojarasca.
+  emotion: &id016
+    melancholic: 0.35
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: El padre volvió tarde, con la respiración corta y las manos vacías.
+  emotion: *id016
+  pause_after_ms: 1050
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: En la mesa quedaban apenas dos brasas y una botella empezada de aguardiente
+    que el muchacho se había servido esperando. Cualquier otro hijo habría agradecido
+    que el padre volviera entero de la noche.
+  emotion: &id017
+    sad: 0.35
+  pause_after_ms: 460
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act1
+  text: Él levantó la cara y no dijo bienvenido.
+  emotion: *id017
+  pause_after_ms: 2100
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: 'La tradición oral de Venezuela conserva al menos dos maneras de contar lo
+    que estalló en ese momento. No hace falta elegir una y esconder la otra: las dos
+    apuntan al mismo pecado que el llano antiguo consideraba imperdonable.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 950
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: En la primera variante —la del tronco torcido—, la discusión ocurre en pleno
+    camino de cacería.
+  emotion: &id018
+    calm: 0.3
+  pause_after_ms: 460
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: El muchacho exige que el padre enderece con sus propias manos un palo viejo
+    y doblado en medio del sendero, una orden imposible que sirve solo para humillarlo.
+  emotion: *id018
+  pause_after_ms: 460
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Cuando el padre le recuerda sus límites, la violencia se desata sin freno.
+  emotion: *id018
+  pause_after_ms: 1050
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: ¿No ve ese palo atraviesao en el paso? Enderécelo ahorita mismo.
+  emotion:
+    angry: 0.45
+  pause_after_ms: 850
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Hijo, ese árbol nació torcido y así va a morir. Ni usted ni yo tenemos mano
+    para cambiar lo que ya creció duro.
+  emotion:
+    melancholic: 0.35
+  pause_after_ms: 1000
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Fíjate en la metáfora escondida en esa variante. Un palo torcido. Un muchacho
+    torcido.
+  emotion: &id019
+    melancholic: 0.35
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: 'Lo que el padre le estaba diciendo, sin saberlo, era su propia sentencia:
+    cuando algo crece chueco demasiado tiempo sin que nadie lo corrija, ya no se endereza
+    pidiendo favores.'
+  emotion: *id019
+  pause_after_ms: 1200
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Pero cuando la gente de Guanarito y de los llanos cercanos se sienta a contarla
+    completa, casi siempre vuelve a la cena. A la mesa vacía. A la terquedad que no
+    perdona.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 950
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: En la segunda variante —la más extendida en todo el llano—, el detonante son
+    las asaduras prometidas que no llegaron. El muchacho, envenenado por la ira y
+    el trago, se le fue encima al hombre que lo había traído al mundo.
+  emotion:
+    angry: 0.4
+  pause_after_ms: 1100
+  music_context: low-drone-tension
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: No vamos a describir el golpe ni el cuchillo. En esta casa el horror no necesita
+    mostrarte la herida abierta para helarte la espalda.
+  emotion: &id020
+    sad: 0.4
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: 'Basta con imaginar lo que se queda en la habitación un segundo después: el
+    ruido seco de una silla caída, el silencio repentino del patio y un muchacho que
+    acaba de cruzar una línea de la que no se regresa.'
+  emotion: *id020
+  pause_after_ms: 1200
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Cuenta la leyenda que, en su delirio, regresó a la cocina y dejó sobre la
+    tabla lo que había exigido para la cena. La madre tardó apenas un instante en
+    notar que el padre no entraba detrás de él.
+  emotion:
+    melancholic: 0.35
+  pause_after_ms: 950
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: ¿Dónde está tu padre?
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 900
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Se quedó atrás. Ya tiene la comida que prometió. No pregunte tanto.
+  emotion:
+    disgusted: 0.4
+  pause_after_ms: 950
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: La madre miró la mesa. Miró el silencio espeso en la cara del hijo. Y miró
+    el saco de tela que todavía goteaba junto a la puerta. No hizo falta que nadie
+    confesara nada en voz alta.
+  emotion: &id021
+    sad: 0.45
+  pause_after_ms: 460
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: En un hogar pequeño, la ausencia de un paso conocido habla más fuerte que
+    cualquier palabra.
+  emotion: *id021
+  pause_after_ms: 1250
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Maldito seas. Lo que acabas de hacer no te lo va a perdonar ni el tiempo ni
+    la tierra.
+  emotion:
+    sad: 0.5
+  pause_after_ms: 1100
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: En otras versiones de la leyenda, quien dicta la sentencia no es solo la madre,
+    sino el abuelo. El viejo del campo, el hombre al que todavía todos en el hato
+    se quitaban el sombrero al saludar.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 950
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Cuando el abuelo llegó al patio y supo la verdad, no lloró ni gritó. Se quitó
+    el sombrero despacio, dio dos órdenes secas a los peones y miró a su nieto como
+    se mira a una rama podrida antes de arrancarla del árbol.
+  emotion:
+    calm: 0.35
+  pause_after_ms: 1000
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Átenlo al poste del patio. Que aprenda lo que pesa levantarle la mano a la
+    sangre que le dio nombre.
+  emotion:
+    angry: 0.45
+  pause_after_ms: 1000
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: El castigo que recuerda la tradición es brutal y simbólico a la vez. Primero
+    los latigazos con el mandador hasta doblarle la soberbia.
+  emotion: &id022
+    sad: 0.35
+  pause_after_ms: 460
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Después, agua ardiente y sábila —y en algunas versiones ají picante— sobre
+    la espalda abierta para que el ardor no se le borre de la memoria.
+  emotion: *id022
+  pause_after_ms: 1100
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Pero el dolor de la carne pasa. Lo que no pasa nunca es una sentencia dicha
+    con peso.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 1050
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Escúchame bien. Vas a cargar en la espalda los huesos de tu padre por toda
+    la eternidad. No vas a encontrar casa que te reciba ni noche que te esconda. Y
+    donde pares a descansar, que no se te olvide por qué caminas.
+  emotion:
+    angry: 0.5
+  pause_after_ms: 1300
+  music_context: whistle-drone-bed
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Antes de cortar las cuerdas, el abuelo soltó detrás de él a los perros turecos
+    —los que el relato popular llama los perros del diablo—,
+  emotion: &id023
+    afraid: 0.4
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: animales hambrientos y rabiosos que lo empujaron fuera del hato hacia la oscuridad
+    de la sabana.
+  emotion: *id023
+  pause_after_ms: 1100
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: Dicen que esa misma noche dejó de ser un muchacho. Se fue alargando como una
+    sombra que no cabe en el marco de una puerta. La ropa se le volvió harapos.
+  emotion: &id024
+    melancholic: 0.35
+  pause_after_ms: 460
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act2
+  text: El sombrero de cogollo se le quedó hundido sobre una cara que nadie lograba
+    recordar con claridad. Y sobre el hombro le quedó colgado el saco que nunca deja
+    de sonar.
+  emotion: *id024
+  pause_after_ms: 2100
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Ahora cruza el río y entra en los Llanos Orientales de Colombia. Arauca. Casanare.
+    Meta. Vichada. El paisaje se parece tanto que parece la misma hoja doblada en
+    dos, pero las voces de la gente cambian ligeramente el cuento.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1000
+  music_context: folklore-night-minimal
+  sfx_cue: whoosh-short
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Allí, muchos abuelos y sabaneros no le dicen El Silbón. Le dicen El Silbador.
+    Y no siempre hablan de un hijo parricida.
+  emotion:
+    surprised: 0.35
+  pause_after_ms: 950
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: En esa variante colombiana, registrada tanto en la tradición oral campesina
+    como en recopilaciones de folclore regional,
+  emotion: &id025
+    melancholic: 0.4
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: fue un hombre mujeriego y parrandero que vivió de cantina en cantina hasta
+    que un día murió completamente solo en medio de la sabana.
+  emotion: *id025
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: 'Nadie lo veló. Nadie rezó junto a su cama. Por eso camina de noche silbando:
+    no siempre para cobrar una deuda de sangre, sino buscando desesperadamente a alguien
+    que le haga compañía.'
+  emotion: *id025
+  pause_after_ms: 1150
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: En ciertas veredas del Meta y del Casanare, el silbido ni siquiera es solo
+    un susto. Es un aviso de muerte. Los mayores decían que si el sonido llegaba fino
+    y agudo, anunciaba que una mujer del pueblo estaba por irse.
+  emotion: &id026
+    afraid: 0.4
+  pause_after_ms: 460
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Si sonaba grueso y ronco, venía por un hombre o un amigo cercano.
+  emotion: *id026
+  pause_after_ms: 1100
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Dos raíces distintas. Dos pecados distintos —la soberbia cruel del hijo en
+    Venezuela, la soledad vacía del parrandero en Colombia—.
+  emotion: &id027
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Pero cuando cae la medianoche, las dos leyendas comparten la misma regla sonora
+    y la misma figura imposible.
+  emotion: *id027
+  pause_after_ms: 1050
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Quienes juran haberlo visto hablan de una silueta exageradamente alta y flaca
+    —de tres hasta seis metros según quién la cuente—, capaz de moverse en silencio
+    por encima de la copa de los árboles.
+  emotion: &id028
+    surprised: 0.4
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Un hombre gastado, con sombrero de cogollo, que no necesita correr para alcanzarte.
+  emotion: *id028
+  pause_after_ms: 1050
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: 'Y antes de verlo, llega la música. Su silbido sube y baja despacio por toda
+    la escala: do, re, mi, fa, sol, la, si. Limpio. Frío. Sin el temblor de una garganta
+    humana.'
+  emotion:
+    calm: 0.3
+  pause_after_ms: 1300
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Imagina que eres tú el que vuelve a casa una noche sin luna. Un viajero que
+    se entretuvo más de la cuenta en el pueblo y decidió cortar camino por el potrero
+    porque ya conocía la trocha de memoria.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1000
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: A esta hora no hay nadie en el camino. Un cuarto de hora más y llego al corral.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1100
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Entonces el viento se corta. Y justo al lado de su oreja, como si alguien
+    hubiera soplado a un metro de distancia, cae el primer silbido largo. El caballo
+    levanta las orejas, pero el viajero se obliga a reír por lo bajo.
+  emotion:
+    afraid: 0.35
+  pause_after_ms: 950
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Tranquilo, muchacho. Suena aquí mismito. Eso quiere decir que anda bien lejos.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 1000
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Sigue caminando. Un minuto. Dos. El sudor frío se le empieza a secar en la
+    nuca. Y entonces escucha el segundo silbido. Pero esta vez ya no viene pegado
+    al oído.
+  emotion: &id029
+    afraid: 0.45
+  pause_after_ms: 460
+  music_context: low-drone-tension
+  sfx_cue: impact-bass-1
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Llega chiquito, apagado, como si alguien lo estuviera cantando al fondo del
+    estero, a una legua de distancia.
+  emotion: *id029
+  pause_after_ms: 1200
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: El corazón le da un golpe seco contra las costillas. Porque ahí se acaba la
+    risa. Si se escucha lejos, está encima. No te atrevas a mirar arriba hacia las
+    copas de los árboles.
+  emotion:
+    afraid: 0.5
+  pause_after_ms: 1150
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Si alguna vez te agarra cerca de una casa, escucha bien la puerta. No se mete
+    siempre. A veces se sienta afuera en la tierra y empieza a vaciar el saco.
+  emotion:
+    melancholic: 0.35
+  pause_after_ms: 1000
+  music_context: dark-ambient-llano
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Uno. Dos. Tres. El ruido seco de los huesos chocando entre sí en medio de
+    la madrugada. Cuenta uno por uno, despacio, sin apuro.
+  emotion: &id030
+    afraid: 0.4
+  pause_after_ms: 460
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: 'En muchas casas del llano se repetía la misma superstición: si alguien adentro
+    escuchaba el conteo y no se dejaba vencer por el sueño, la sombra terminaba recogiendo
+    su saco y seguía de largo.'
+  emotion: *id030
+  pause_after_ms: 460
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Si la casa dormía en silencio y nadie lo oía, la madrugada traía una mala
+    noticia.
+  emotion: *id030
+  pause_after_ms: 1200
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: ¿Oyes eso en el corredor? No prendas la lámpara. Quédate quieto y deja que
+    termine de contar.
+  emotion:
+    afraid: 0.45
+  pause_after_ms: 1100
+  music_context: low-drone-tension
+  sfx_cue: wood-creak
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Nadie sabe cuántos huesos son exactamente. Unos dicen que siempre se equivoca
+    en el mismo número. Otros dicen que cuando acaba, se queda mirando hacia la rendija
+    de la puerta esperando que alguien diga amén.
+  emotion:
+    melancholic: 0.35
+  pause_after_ms: 1150
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Piensa en el truco psicológico que esconde esa escena. No te pide que salgas
+    a pelear con un gigante de seis metros.
+  emotion: &id031
+    calm: 0.3
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: 'Te pide algo mucho más difícil: quedarte despierto en plena oscuridad, escuchando,
+    conteniendo la respiración hasta que el miedo se canse y pase de largo.'
+  emotion: *id031
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: En un mundo donde no puedes controlar el peligro, por lo menos te queda la
+    vigilia.
+  emotion: *id031
+  pause_after_ms: 1200
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Y fíjate cómo en los Llanos Orientales de Colombia la misma noche cambia de
+    aviso. En ciertas veredas del Meta y el Casanare, los viejos no esperaban el golpe
+    del saco en la puerta para saber si había tragedia cerca.
+  emotion: &id032
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Escuchaban la altura de la nota.
+  emotion: *id032
+  pause_after_ms: 950
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Si el silbido baja finito, como una aguja, aliste luto por una mujer. Si viene
+    grueso y hondo, pregúntese qué hombre anda tarde en el camino.
+  emotion:
+    sad: 0.4
+  pause_after_ms: 1250
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: Y sin embargo, la misma tradición que inventó el miedo dejó también la forma
+    de defenderse. Ningún mito rural deja a la gente completamente desarmada; siempre
+    hay algo que devuelve el golpe.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 950
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: 'En los relatos más repetidos, solo tres cosas hacen retroceder a El Silbón.
+    Primera: el chasquido de un látigo o mandador. Segunda: el ají picante. Tercera:
+    el ladrido de un perro doméstico. Nada de balas de plata.'
+  emotion: &id033
+    calm: 0.3
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: 'Nada de armas modernas. Solo las tres piezas que lo devuelven a la noche
+    de su castigo: el látigo en la espalda, el ardor en la herida y los dientes de
+    los perros turecos.'
+  emotion: *id033
+  pause_after_ms: 1200
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: ¡Aquí, perro! ¡Cház, cház! ¡Atrás!
+  emotion:
+    angry: 0.45
+  pause_after_ms: 1000
+  music_context: low-drone-tension
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: El ladrido revienta la oscuridad. El mandador golpea el aire seco. Y cuando
+    el viajero abre la puerta de la casa y se apoya sin aliento contra la madera,
+    la sabana vuelve a quedarse quieta.
+  emotion: &id034
+    calm: 0.3
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act3
+  text: El silbido se aleja despacio, subiendo de volumen otra vez. Y por primera
+    vez en toda la noche, que suene fuerte es una buena noticia.
+  emotion: *id034
+  pause_after_ms: 2100
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Aquí suele terminarse casi cualquier video corto de leyendas. Te cuentan el
+    susto, te ponen música fuerte y se van.
+  emotion: &id035
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Nosotros nos vamos a quedar un poco más, porque la segunda vida de El Silbón
+    es casi tan interesante como la primera.
+  emotion: *id035
+  pause_after_ms: 1000
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Muchas historias del siglo diecinueve se murieron cuando llegaron la radio,
+    las carreteras y los pueblos iluminados. El Silbón no.
+  emotion: &id036
+    surprised: 0.35
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: En lugar de apagarse con la llegada de la electricidad, dio el salto del fogón
+    al estudio de grabación.
+  emotion: *id036
+  pause_after_ms: 950
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: En mil novecientos setenta y seis, el cantautor y poeta nacido en Guanarito,
+    Dámaso Delgado, llevó la leyenda al vinilo bajo el sello Velvet y Producciones
+    Sono América.
+  emotion: &id037
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: 'El disco llevaba simplemente el nombre de El Silbón —y décadas después, en
+    mil novecientos noventa y siete, volvió a editarse en disco compacto como El Silbón:
+    Leyenda Llanera—.'
+  emotion: *id037
+  pause_after_ms: 1050
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: No era una canción suelta metida de relleno en un álbum cualquiera. Era un
+    disco construido alrededor del territorio completo. En la cara A abría El Silbón,
+    interpretado en la voz de José Herrera.
+  emotion: &id038
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: En la cara B llegaba el Corrido del Silbón, escrito por Dámaso Delgado junto
+    a las voces de Norma Suárez y José Herrera, seguido de temas como Guanarito, Portugueseño,
+    La Vacada y Homenaje a Portuguesa.
+  emotion: *id038
+  pause_after_ms: 1100
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Cuando una leyenda rural entra en un disco de acetato y suena en todas las
+    radios del país, deja de pertenecer solo a los viejos de una finca. Se fija una
+    versión. Se repite una copla.
+  emotion: &id039
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Y los pueblos que no tenían luz en mil ochocientos empiezan a reconocer el
+    mismo silbido desde una ciudad con semáforos.
+  emotion: *id039
+  pause_after_ms: 1050
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Eso tiene un lado bueno y un costo silencioso.
+  emotion: &id040
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: 'El lado bueno es obvio: sin ese salto al vinilo en mil novecientos setenta
+    y seis, probablemente decenas de variantes locales se habrían evaporado cuando
+    los abuelos dejaron de sentarse en el patio al caer el sol.'
+  emotion: *id040
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: El corrido y el joropo funcionaron como una cápsula del tiempo barata y poderosa.
+  emotion: *id040
+  pause_after_ms: 1000
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: ¿Y cuál fue el costo? Que una versión grabada aplasta un poco a las demás.
+    Cuando alguien escucha el mismo coro cien veces en la radio, termina creyendo
+    que solo existió una historia oficial.
+  emotion: &id041
+    surprised: 0.35
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Pero el folclore vivo no funciona así. Nunca tuvo un dueño único. Fue siempre
+    una conversación entre vecinos que no se ponían del todo de acuerdo.
+  emotion: *id041
+  pause_after_ms: 1100
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Por eso todavía hoy existe gente en Venezuela que asegura que el padre murió
+    por un tronco torcido y gente que jura que murió por las asaduras de venado.
+  emotion: &id042
+    melancholic: 0.3
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Gente que afirma que la maldición salió de la boca del abuelo y gente que
+    dice que salió de la madre. Gente que cruza a Colombia y solo recuerda a un hombre
+    parrandero que murió demasiado solo.
+  emotion: *id042
+  pause_after_ms: 1150
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Ninguna de esas personas está equivocada. Cada una conserva un pedazo distinto
+    del mismo espejo roto.
+  emotion:
+    melancholic: 0.35
+  pause_after_ms: 1200
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Además, El Silbón no caminaba solo en la imaginación del llano. Compartía
+    el mapa con otros arquetipos enormes de la literatura y la música de la sabana.
+  emotion:
+    calm: 0.25
+  pause_after_ms: 900
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Allí está Florentino, el coplero del poema de Alberto Arvelo Torrealba que
+    se atreve a enfrentarse al mismo Diablo en un contrapunteo cantado en plena noche.
+  emotion: &id043
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Allí está Doña Bárbara, la novela que Rómulo Gallegos publicó en mil novecientos
+    veintinueve, donde el llano aparece como un territorio en tensión constante entre
+    la ley y la barbarie, representado por Santos Luzardo.
+  emotion: *id043
+  pause_after_ms: 1050
+  music_context: folklore-night-minimal
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Mira la diferencia entre esas tres figuras. Florentino enfrenta al mal con
+    ingenio y verso. Doña Bárbara enfrenta la ley con poder y superstición.
+  emotion: &id044
+    melancholic: 0.35
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: 'El Silbón es otra cosa: es la consecuencia que camina sin descanso cuando
+    una familia se rompe desde adentro.'
+  emotion: *id044
+  pause_after_ms: 1100
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Y ahí es donde entendemos para qué servía de verdad la leyenda. No era un
+    cuento para entretener niños antes de dormir.
+  emotion: &id045
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: En comunidades rurales aisladas, donde la policía estaba a horas de distancia
+    y la noche no perdonaba errores, el miedo funcionaba como una cerca invisible.
+  emotion: *id045
+  pause_after_ms: 1000
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: 'Servía para marcar tres límites muy claros. Primero: el respeto al padre
+    y a la madre, porque romper el lazo familiar en una tierra dura condenaba a toda
+    la casa.'
+  emotion: &id046
+    calm: 0.25
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: 'Segundo: el control sobre el alcohol y la vagancia nocturna, por eso sus
+    víctimas preferidas eran los borrachos y los mujeriegos que volvían solos a deshoras.'
+  emotion: *id046
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: 'Tercero: la prudencia elemental de no caminar a ciegas por un terreno que
+    de noche se come el ruido y borra los caminos.'
+  emotion: *id046
+  pause_after_ms: 1150
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: act4
+  text: Hoy las cosas han cambiado. En muchos pueblos del llano ya hay carretera asfaltada,
+    poste de luz y teléfono en el bolsillo. Pero la leyenda sigue viva por una razón
+    más simple que el miedo a los muertos.
+  emotion:
+    melancholic: 0.3
+  pause_after_ms: 1000
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: Porque todos conocemos, en algún rincón de la vida real, a alguien que vive
+    cargando un saco invisible con errores que nunca quiso arreglar a tiempo.
+  emotion: &id047
+    melancholic: 0.4
+  pause_after_ms: 460
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: Alguien que da vueltas en círculos sobre lo mismo, buscando compañía en la
+    oscuridad, mientras asusta a cualquiera que se le acerque.
+  emotion: *id047
+  pause_after_ms: 1200
+  music_context: dark-ambient-llano
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: Antes de cerrar esta puerta, quédate con la única lección que de verdad importa
+    cuando caes al llano de noche.
+  emotion:
+    calm: 0.3
+  pause_after_ms: 1050
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: No le temas al ruido que viene fuerte y de frente. Ese lo ves venir. Lo que
+    de verdad deberías escuchar con cuidado es el sonido chiquito, apagado, casi inofensivo,
+    que parece estar muy lejos.
+  emotion:
+    afraid: 0.4
+  pause_after_ms: 1250
+  music_context: whistle-drone-bed
+  sfx_cue: null
+- voice: guardian-del-umbral-v2
+  scene: epilogue
+  text: 'Si quieres cruzar otro umbral la próxima semana, quédate cerca. La siguiente
+    puerta no lleva al llano: lleva al momento exacto en que el planeta entero dejara
+    de girar.'
+  emotion:
+    calm: 0.25
+  pause_after_ms: 1600
+  music_context: dark-ambient-llano
+  sfx_cue: wood-creak

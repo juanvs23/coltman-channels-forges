@@ -1,0 +1,10 @@
+# Global reusable SFX rule card (no tool names; provenance in PROVENANCE.md).
+name: impact-bass-1
+category: impact
+duration_s: 2.12
+recommended_volume: 0.22
+default_offset_s: 0.0
+asset: assets/sfx/impact-bass-1.mp3
+license: Pixabay Content License
+use: Bass impact hit — logo/hero snap, headline slam. Trigger on the visual landing;
+  decay carries into the next shot (J-cut).

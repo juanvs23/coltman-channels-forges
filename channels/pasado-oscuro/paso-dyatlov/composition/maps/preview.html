@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Paso Dyatlov — Láminas Forenses (brand.yaml v3 · crónica de expediente)</title>
+<style>
+  @font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('../../../branding/fonts/cormorantgaramond-normal-latin.woff2') format('woff2');
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: block;
+  }
+  @font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('../../../branding/fonts/cormorantgaramond-italic-latin.woff2') format('woff2');
+    font-weight: 400 700;
+    font-style: italic;
+    font-display: block;
+  }
+  @font-face {
+    font-family: 'Special Elite';
+    src: url('../../../branding/fonts/specialelite-400-normal-latin.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+  }
+  :root {
+    --paper: #F0E6D2;
+    --paper-shade: #DED0B3;
+    --paper-cool: #E2E5DF;
+    --paper-cool-shade: #CAD2CF;
+    --ink: #14110C;
+    --ink-soft: #4A3D2F;
+    --ember: #B87843;
+    --ember-ink: #8E5226;
+    --slate: #45646D;
+    --night: #142F41;
+    --blood: #7A332C;
+    --tape: #D9C69A;
+    --void: #0B0A09;
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-mono: 'Special Elite', 'Courier New', monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #1a1713;
+    color: var(--paper);
+    font-family: var(--font-serif);
+    padding: 24px 24px 110px;
+    min-height: 100vh;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    max-width: 1280px;
+    margin: 0 auto 18px;
+    border-bottom: 1px solid rgba(240, 230, 210, 0.22);
+    padding-bottom: 10px;
+  }
+  header h1 {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+  header span {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: #e8cb88;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .tabs {
+    max-width: 1280px;
+    margin: 0 auto 16px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .tab {
+    background: #24201a;
+    color: #c8bfa9;
+    border: 1px solid rgba(240, 230, 210, 0.22);
+    padding: 8px 14px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .tab.active, .tab:hover {
+    color: var(--ink);
+    background: var(--paper);
+    border-color: var(--paper);
+  }
+  /* Paper dossier plate stage (registro / cool archival paper) */
+  .stage-wrap {
+    max-width: 1280px;
+    margin: 0 auto;
+    aspect-ratio: 16 / 9;
+    background:
+      radial-gradient(ellipse at 50% 45%, rgba(255,255,255,0.42), transparent 72%),
+      radial-gradient(ellipse at 12% 8%, rgba(69,100,109,0.14), transparent 55%),
+      radial-gradient(ellipse at 90% 92%, rgba(20,17,12,0.16), transparent 60%),
+      linear-gradient(160deg, var(--paper-cool) 0%, var(--paper-cool-shade) 100%);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
+    border: 1px solid rgba(20, 17, 12, 0.28);
+  }
+  /* Subtle archival ruled grid + paper grain overlay */
+  .stage-wrap::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(69, 100, 109, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(69, 100, 109, 0.08) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+  }
+  .grain-overlay {
+    position: absolute;
+    inset: 0;
+    opacity: 0.22;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+    z-index: 4;
+  }
+  /* Decorative archival tape corners */
+  .tape {
+    position: absolute;
+    width: 92px;
+    height: 22px;
+    background: rgba(217, 198, 154, 0.68);
+    border: 1px solid rgba(20, 17, 12, 0.14);
+    z-index: 5;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.12);
+  }
+  .tape.tl { top: 14px; left: 24px; transform: rotate(-6deg); }
+  .tape.tr { top: 16px; right: 24px; transform: rotate(5deg); }
+  .scene {
+    position: absolute;
+    inset: 0;
+    display: none;
+    z-index: 2;
+  }
+  .scene.active { display: block; }
+  svg.plate { width: 100%; height: 100%; display: block; }
+
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 14px;
+    fill: var(--slate);
+    letter-spacing: 0.16em;
+  }
+  .title {
+    font-family: var(--font-serif);
+    font-size: 46px;
+    fill: var(--ink);
+    font-weight: 700;
+  }
+  .sub {
+    font-family: var(--font-mono);
+    font-size: 14px;
+    fill: var(--ink-soft);
+  }
+  .label {
+    font-family: var(--font-serif);
+    font-size: 24px;
+    fill: var(--ink);
+    font-weight: 700;
+  }
+  .note {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    fill: var(--ink-soft);
+  }
+  .metric {
+    font-family: var(--font-mono);
+    font-size: 17px;
+    fill: var(--night);
+    font-weight: 700;
+  }
+  .verdict {
+    font-family: var(--font-mono);
+    font-size: 15px;
+    fill: var(--blood);
+    letter-spacing: 0.14em;
+    font-weight: 700;
+  }
+  .dossier-footer {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    fill: var(--slate);
+    letter-spacing: 0.12em;
+    opacity: 0.85;
+  }
+  /* Floating playback dock */
+  .dock {
+    position: fixed;
+    left: 50%;
+    bottom: 20px;
+    transform: translateX(-50%);
+    background: rgba(20, 17, 12, 0.92);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(240, 230, 210, 0.25);
+    border-radius: 999px;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    z-index: 100;
+    box-shadow: 0 10px 32px rgba(0,0,0,0.65);
+  }
+  .dock button {
+    background: var(--paper);
+    color: var(--ink);
+    border: none;
+    border-radius: 999px;
+    padding: 7px 16px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    cursor: pointer;
+    min-width: 92px;
+  }
+  .dock input[type=range] {
+    width: 300px;
+    accent-color: var(--ember);
+    cursor: pointer;
+  }
+  .dock .pct {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--paper);
+    min-width: 44px;
+    text-align: right;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Paso Dyatlov — Láminas Forenses</h1>
+    <span>PASADO OSCURO · CRÓNICA DE EXPEDIENTE (v3)</span>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" data-scene="0">1 · Ruta URSS → Urales</button>
+    <button class="tab" data-scene="1">2 · Corte de la Ladera</button>
+    <button class="tab" data-scene="2">3 · Plano Forense (1.5 km)</button>
+    <button class="tab" data-scene="3">4 · Onda vs. Losa</button>
+  </div>
+
+  <div class="stage-wrap">
+    <div class="tape tl"></div>
+    <div class="tape tr"></div>
+
+    <!-- Subtle SVG paper grain -->
+    <svg class="grain-overlay" viewBox="0 0 1280 720" preserveAspectRatio="none">
+      <filter id="paperGrain">
+        <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <rect width="1280" height="720" filter="url(#paperGrain)" opacity="0.55"/>
+    </svg>
+
+    <!-- SCENE 1: Regional Map -->
+    <div class="scene active" id="scene-0">
+      <svg class="plate" viewBox="0 0 1280 720">
+        <!-- Frame rule -->
+        <rect x="34" y="34" width="1212" height="652" fill="none" stroke="#45646D" stroke-width="1.2" opacity="0.55"/>
+        <line x1="64" y1="168" x2="1216" y2="168" stroke="#14110C" stroke-width="1.5" opacity="0.28"/>
+
+        <!-- Header -->
+        <text x="64" y="80" class="eyebrow">REGISTRO · EXPEDIENTE 1959 · LÁMINA 01</text>
+        <text x="64" y="128" class="title">De Sverdlovsk al norte de los Urales</text>
+        <text x="64" y="156" class="sub">Unión Soviética · Invierno de 1959 · Travesía de esquí categoría III</text>
+
+        <!-- Ural ridge contour lines -->
+        <g stroke="#45646D" fill="none" stroke-width="1.3" opacity="0.32">
+          <path d="M510,190 C548,270 500,350 538,440 C570,515 516,580 552,650"/>
+          <path d="M580,186 C618,268 568,348 608,438 C642,515 588,582 622,652"/>
+          <path d="M645,192 C682,275 632,355 670,445 C704,520 650,586 686,652"/>
+          <ellipse cx="608" cy="256" rx="112" ry="50" stroke-dasharray="5 5"/>
+          <ellipse cx="608" cy="256" rx="188" ry="82" stroke-dasharray="3 7"/>
+        </g>
+
+        <!-- Route line (drawn in ember_ink / ink) -->
+        <path id="s0-route" d="M635,606 C608,538 654,480 610,414 C576,362 626,312 608,256"
+              fill="none" stroke="#8E5226" stroke-width="4" stroke-linecap="round"
+              stroke-dasharray="460" stroke-dashoffset="460"/>
+
+        <!-- Sverdlovsk -->
+        <g id="s0-p1">
+          <circle cx="635" cy="606" r="7" fill="#14110C"/>
+          <circle cx="635" cy="606" r="14" fill="none" stroke="#8E5226" stroke-width="1.6"/>
+          <text x="662" y="604" class="label">Sverdlovsk</text>
+          <text x="662" y="624" class="note">Inicio · enero 1959 (10 jóvenes)</text>
+        </g>
+
+        <!-- Last human trail -->
+        <g id="s0-p2" opacity="0">
+          <circle cx="610" cy="414" r="6" fill="#45646D"/>
+          <text x="636" y="410" class="label">Último rastro humano</text>
+          <text x="636" y="430" class="note">9 excursionistas en marcha hacia el norte</text>
+        </g>
+
+        <!-- Kholat Syakhl -->
+        <g id="s0-p3" opacity="0">
+          <circle cx="608" cy="256" r="8" fill="#7A332C"/>
+          <circle id="s0-pulse" cx="608" cy="256" r="20" fill="none" stroke="#7A332C" stroke-width="2" opacity="0.85"/>
+          <text x="642" y="252" class="label">Kholat Syakhl</text>
+          <text x="642" y="274" class="verdict">«MONTAÑA MUERTA» · LADERA ESTE</text>
+        </g>
+
+        <!-- Compass rose -->
+        <g transform="translate(1152, 260)" stroke="#14110C" stroke-width="1.4" opacity="0.72">
+          <circle cx="0" cy="0" r="28" fill="none"/>
+          <path d="M0,-22 L6,4 L0,0 L-6,4 Z" fill="#8E5226" stroke="none"/>
+          <text x="-5" y="-36" class="note" fill="#14110C">N</text>
+        </g>
+
+        <!-- Archival dossier stamp -->
+        <g transform="translate(80, 560) rotate(-3)">
+          <rect x="0" y="0" width="236" height="46" fill="none" stroke="#7A332C" stroke-width="2.2"/>
+          <text x="16" y="29" class="verdict">CASO SELLADO · 1959</text>
+        </g>
+
+        <text x="64" y="666" class="dossier-footer">PASADO OSCURO · FUENTE: ACTAS DE BÚSQUEDA (1959) · TEMP. APROX. -40 °C</text>
+      </svg>
+    </div>
+
+    <!-- SCENE 2: Slope Cross-section -->
+    <div class="scene" id="scene-1">
+      <svg class="plate" viewBox="0 0 1280 720">
+        <rect x="34" y="34" width="1212" height="652" fill="none" stroke="#45646D" stroke-width="1.2" opacity="0.55"/>
+        <line x1="64" y1="168" x2="1216" y2="168" stroke="#14110C" stroke-width="1.5" opacity="0.28"/>
+
+        <text x="64" y="80" class="eyebrow">PERFIL TOPOGRÁFICO · ACTO I / II · LÁMINA 02</text>
+        <text x="64" y="128" class="title">Por qué cavaron en la ladera abierta</text>
+        <text x="64" y="156" class="sub">1 de febrero de 1959: conservar desnivel frente a la tormenta</text>
+
+        <!-- Mountain slope fill -->
+        <path d="M96,265 Q410,335 690,458 Q930,564 1184,600 L1184,638 L96,638 Z"
+              fill="#CAD2CF" stroke="#14110C" stroke-width="2"/>
+        <!-- Snow surface ink hatch -->
+        <path d="M96,253 Q410,323 690,446 Q930,552 1184,588"
+              fill="none" stroke="#45646D" stroke-width="2.5" stroke-dasharray="10 5"/>
+
+        <!-- Cut platform & Tent -->
+        <g id="s1-tent" opacity="0">
+          <line x1="406" y1="332" x2="496" y2="374" stroke="#14110C" stroke-width="4"/>
+          <polygon points="434,364 460,310 486,364" fill="#8E5226" stroke="#14110C" stroke-width="1.5"/>
+          <text x="380" y="274" class="label">Tienda (plataforma cavada)</text>
+          <text x="380" y="294" class="note">Pendiente expuesta · sin abrigo</text>
+        </g>
+
+        <!-- Cedar forest -->
+        <g id="s1-forest" opacity="0">
+          <polygon points="955,560 976,490 997,560" fill="#45646D" stroke="#14110C" stroke-width="1.2"/>
+          <polygon points="1006,570 1034,478 1062,570" fill="#45646D" stroke="#14110C" stroke-width="1.2"/>
+          <polygon points="1072,580 1094,512 1116,580" fill="#45646D" stroke="#14110C" stroke-width="1.2"/>
+          <text x="900" y="446" class="label">Bosque de cedros</text>
+          <text x="900" y="466" class="note">Refugio real · pérdida de altura</text>
+        </g>
+
+        <!-- Slab slide -->
+        <g id="s1-slab" opacity="0">
+          <path d="M272,286 Q348,308 424,338 L418,354 Q342,324 266,302 Z" fill="#7A332C" opacity="0.88"/>
+          <path d="M300,276 L410,322" stroke="#7A332C" stroke-width="3" marker-end="url(#arrow-blood)"/>
+          <text x="122" y="246" class="verdict">LOSA DE NIEVE LOCAL</text>
+        </g>
+
+        <!-- Distance arrow -->
+        <g id="s1-dist" opacity="0">
+          <line x1="504" y1="398" x2="942" y2="562" stroke="#8E5226" stroke-width="2.2" stroke-dasharray="8 6"/>
+          <text x="665" y="512" class="metric">~1.5 km descenso</text>
+        </g>
+
+        <text x="64" y="666" class="dossier-footer">PASADO OSCURO · CORTE ESQUEMÁTICO DE LA LADERA ESTE (NO A ESCALA)</text>
+        <defs>
+          <marker id="arrow-blood" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M0,0 L10,5 L0,10 Z" fill="#7A332C"/>
+          </marker>
+        </defs>
+      </svg>
+    </div>
+
+    <!-- SCENE 3: Forensic 4-Point Site Map -->
+    <div class="scene" id="scene-2">
+      <svg class="plate" viewBox="0 0 1280 720">
+        <rect x="34" y="34" width="1212" height="652" fill="none" stroke="#45646D" stroke-width="1.2" opacity="0.55"/>
+        <line x1="64" y1="168" x2="1216" y2="168" stroke="#14110C" stroke-width="1.5" opacity="0.28"/>
+
+        <text x="64" y="80" class="eyebrow">PLANO FORENSE · ACTO III · LÁMINA 03</text>
+        <text x="64" y="128" class="title">Cuatro puntos en una sola noche</text>
+        <text x="64" y="156" class="sub">Distribución documentada por los equipos de rescate (febrero–mayo de 1959)</text>
+
+        <!-- Contour ink backdrop -->
+        <g stroke="#45646D" fill="none" stroke-width="1.2" opacity="0.26">
+          <path d="M88,266 Q450,210 1180,340"/>
+          <path d="M88,376 Q500,320 1180,470"/>
+          <path d="M88,496 Q540,445 1180,600"/>
+        </g>
+
+        <!-- Paths -->
+        <path id="s2-path1" d="M235,280 L820,455" stroke="#8E5226" stroke-width="3.5" stroke-dasharray="620" stroke-dashoffset="620"/>
+        <path id="s2-path2" d="M820,455 L520,365" stroke="#7A332C" stroke-width="3" stroke-dasharray="320" stroke-dashoffset="320"/>
+        <path id="s2-path3" d="M820,455 L1005,540" stroke="#142F41" stroke-width="3" stroke-dasharray="220" stroke-dashoffset="220"/>
+
+        <!-- 1. Tent -->
+        <g id="s2-n1" opacity="0">
+          <polygon points="210,295 235,248 260,295" fill="#8E5226" stroke="#14110C" stroke-width="1.5"/>
+          <text x="115" y="330" class="label">1 · Tienda</text>
+          <text x="115" y="350" class="note">Rajada desde adentro · 26 feb</text>
+        </g>
+
+        <!-- Distance label -->
+        <g id="s2-d1" opacity="0">
+          <text x="430" y="316" class="metric">~1.5 km · huellas paralelas</text>
+        </g>
+
+        <!-- 3. Return bodies -->
+        <g id="s2-n3" opacity="0">
+          <circle cx="520" cy="365" r="8" fill="#7A332C"/>
+          <circle cx="578" cy="382" r="7" fill="#7A332C"/>
+          <circle cx="645" cy="402" r="7" fill="#7A332C"/>
+          <text x="360" y="446" class="label">3 · Regreso (3 cuerpos)</text>
+          <text x="360" y="466" class="note">Dýatlov, Kolmogórova, Slobodín</text>
+        </g>
+
+        <!-- 2. Cedar (label raised cleanly above line!) -->
+        <g id="s2-n2" opacity="0">
+          <circle cx="820" cy="455" r="14" fill="#45646D" stroke="#14110C" stroke-width="2"/>
+          <text x="770" y="378" class="label">2 · Cedro siberiano</text>
+          <text x="770" y="398" class="note">Ramas rotas 4–5 m · 2 cuerpos · 27 feb</text>
+        </g>
+
+        <!-- 4. Ravine -->
+        <g id="s2-n4" opacity="0">
+          <rect x="985" y="520" width="40" height="40" rx="4" fill="none" stroke="#142F41" stroke-width="2.5"/>
+          <circle cx="1005" cy="540" r="8" fill="#142F41"/>
+          <text x="820" y="602" class="label">4 · Barranco y arroyo</text>
+          <text x="820" y="624" class="verdict">4 M BAJO LA NIEVE · 4 CUERPOS · MAYO</text>
+        </g>
+
+        <text x="64" y="666" class="dossier-footer">PASADO OSCURO · REGISTRO ESPACIAL DEL HALLAZGO (FEB–MAY 1959)</text>
+      </svg>
+    </div>
+
+    <!-- SCENE 4: Hypothesis comparison -->
+    <div class="scene" id="scene-3">
+      <svg class="plate" viewBox="0 0 1280 720">
+        <rect x="34" y="34" width="1212" height="652" fill="none" stroke="#45646D" stroke-width="1.2" opacity="0.55"/>
+        <line x1="64" y1="168" x2="1216" y2="168" stroke="#14110C" stroke-width="1.5" opacity="0.28"/>
+
+        <text x="64" y="80" class="eyebrow">ANÁLISIS DE HIPÓTESIS · ACTO III / IV · LÁMINA 04</text>
+        <text x="64" y="128" class="title">Por qué una onda expansiva no encaja</text>
+        <text x="64" y="156" class="sub">Contraste de daños documentados frente a la teoría de explosión aérea</text>
+
+        <!-- Left card: Blast -->
+        <g id="s3-left" opacity="0">
+          <rect x="64" y="206" width="548" height="420" fill="rgba(240,230,210,0.68)" stroke="#7A332C" stroke-width="2"/>
+          <text x="96" y="256" class="verdict">HIPÓTESIS: ONDA EXPANSIVA</text>
+          <circle cx="338" cy="410" r="108" fill="rgba(122,51,44,0.08)" stroke="#7A332C" stroke-dasharray="6 5" stroke-width="1.8"/>
+          <circle cx="338" cy="410" r="58" fill="rgba(122,51,44,0.14)" stroke="#7A332C" stroke-width="2"/>
+          <text x="278" y="416" class="label">Daño masivo</text>
+          <text x="96" y="566" class="note">✗ Exige restos metálicos y quemaduras</text>
+          <text x="96" y="592" class="note">✗ Habría dañado tienda y árboles a la vez</text>
+          <g transform="translate(415, 224) rotate(7)">
+            <rect x="0" y="0" width="166" height="34" fill="none" stroke="#7A332C" stroke-width="2"/>
+            <text x="16" y="22" class="verdict">DESCARTADA</text>
+          </g>
+        </g>
+
+        <!-- Right card: Slab -->
+        <g id="s3-right" opacity="0">
+          <rect x="668" y="206" width="548" height="420" fill="rgba(240,230,210,0.68)" stroke="#142F41" stroke-width="2"/>
+          <text x="700" y="256" class="metric">HIPÓTESIS: LOSA DE NIEVE LOCAL</text>
+          <path d="M770,340 Q920,395 1090,462" stroke="#14110C" stroke-width="3" fill="none"/>
+          <rect x="858" y="362" width="94" height="32" transform="rotate(22 858 362)" fill="#8E5226" opacity="0.9"/>
+          <text x="700" y="508" class="label">Impacto puntual en la plataforma</text>
+          <text x="700" y="566" class="note">✓ Explica el corte y la huida inmediata</text>
+          <text x="700" y="592" class="note">✓ Deja intacto el bosque a 1.5 km</text>
+          <g transform="translate(1004, 224) rotate(-4)">
+            <rect x="0" y="0" width="184" height="34" fill="none" stroke="#142F41" stroke-width="2"/>
+            <text x="14" y="22" class="metric">MÁS COHERENTE</text>
+          </g>
+        </g>
+
+        <text x="64" y="666" class="dossier-footer">PASADO OSCURO · REVISIÓN TÉCNICA 2019–2021 (FISCALÍA / ETH ZURICH)</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="dock">
+    <button id="playBtn">▶ PLAY</button>
+    <input id="slider" type="range" min="0" max="1000" value="0" />
+    <span class="pct" id="pct">0%</span>
+  </div>
+
+<script>
+  let activeIdx = 0;
+  let progress = 0;
+  let playing = false;
+  let lastT = null;
+  const DURATION_MS = 6500;
+
+  const tabs = [...document.querySelectorAll('.tab')];
+  const scenes = [...document.querySelectorAll('.scene')];
+  const playBtn = document.getElementById('playBtn');
+  const slider = document.getElementById('slider');
+  const pct = document.getElementById('pct');
+
+  const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+  const seg = (p, a, b) => clamp((p - a) / (b - a));
+
+  function render(p) {
+    document.getElementById('s0-route').style.strokeDashoffset = 460 * (1 - seg(p, 0.05, 0.72));
+    document.getElementById('s0-p2').style.opacity = seg(p, 0.35, 0.50);
+    document.getElementById('s0-p3').style.opacity = seg(p, 0.65, 0.82);
+    document.getElementById('s0-pulse').setAttribute('r', 16 + 12 * Math.sin(p * Math.PI * 6) ** 2);
+
+    document.getElementById('s1-tent').style.opacity = seg(p, 0.08, 0.25);
+    document.getElementById('s1-forest').style.opacity = seg(p, 0.25, 0.45);
+    document.getElementById('s1-dist').style.opacity = seg(p, 0.45, 0.65);
+    document.getElementById('s1-slab').style.opacity = seg(p, 0.68, 0.88);
+
+    document.getElementById('s2-n1').style.opacity = seg(p, 0.05, 0.18);
+    document.getElementById('s2-path1').style.strokeDashoffset = 620 * (1 - seg(p, 0.14, 0.40));
+    document.getElementById('s2-d1').style.opacity = seg(p, 0.28, 0.42);
+    document.getElementById('s2-n2').style.opacity = seg(p, 0.38, 0.52);
+    document.getElementById('s2-path2').style.strokeDashoffset = 320 * (1 - seg(p, 0.52, 0.68));
+    document.getElementById('s2-n3').style.opacity = seg(p, 0.62, 0.76);
+    document.getElementById('s2-path3').style.strokeDashoffset = 220 * (1 - seg(p, 0.74, 0.88));
+    document.getElementById('s2-n4').style.opacity = seg(p, 0.82, 0.96);
+
+    document.getElementById('s3-left').style.opacity = seg(p, 0.08, 0.38);
+    document.getElementById('s3-right').style.opacity = seg(p, 0.45, 0.78);
+  }
+
+  function setProgress(p) {
+    progress = clamp(p);
+    slider.value = Math.round(progress * 1000);
+    pct.textContent = Math.round(progress * 100) + '%';
+    render(progress);
+  }
+
+  function tick(ts) {
+    if (!playing) return;
+    if (lastT === null) lastT = ts;
+    const dt = ts - lastT;
+    lastT = ts;
+    const next = progress + dt / DURATION_MS;
+    if (next >= 1) {
+      setProgress(1);
+      playing = false;
+      playBtn.textContent = '▶ PLAY';
+      lastT = null;
+      return;
+    }
+    setProgress(next);
+    requestAnimationFrame(tick);
+  }
+
+  tabs.forEach(btn => {
+    btn.addEventListener('click', () => {
+      activeIdx = Number(btn.dataset.scene);
+      tabs.forEach(t => t.classList.toggle('active', t === btn));
+      scenes.forEach((s, i) => s.classList.toggle('active', i === activeIdx));
+      setProgress(1);
+      playing = false;
+      playBtn.textContent = '▶ PLAY';
+      lastT = null;
+    });
+  });
+
+  playBtn.addEventListener('click', () => {
+    if (progress >= 1) setProgress(0);
+    playing = !playing;
+    playBtn.textContent = playing ? '⏸ PAUSA' : '▶ PLAY';
+    lastT = null;
+    if (playing) requestAnimationFrame(tick);
+  });
+
+  slider.addEventListener('input', () => {
+    playing = false;
+    playBtn.textContent = '▶ PLAY';
+    lastT = null;
+    setProgress(Number(slider.value) / 1000);
+  });
+
+  window.setMapProgress = setProgress;
+  setProgress(1);
+</script>
+</body>
+</html>

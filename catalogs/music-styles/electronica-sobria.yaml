@@ -1,0 +1,23 @@
+# electronica-sobria — Minimal sober D-minor electronic underscore (2026-12-26).
+# Used for sober/nuanced editorial blocks in en-contexto (approved 2026-12-26)
+# and previously rendered for dato-a-dato sober crossfades (2026-12-25).
+# RULES only: model prompts and exact captions live outside `catalogs/`.
+status: approved
+character: sober minimal dark ambient electronic underscore with gentle warm pads
+anchor: quiet reflective weight for nuanced analysis without losing electronic cohesion
+instrumentation:
+  - slow gentle warm analog synthesizer pads
+  - subtle soft muted low pulse
+  - sparse reflective harmonic space
+bpm_band: [68, 78]
+sample_bpm: 72
+key_suggestion: D minor
+tension_curve: even, quiet, sparse, respectful floor under spoken narration
+forbidden:
+  - vocals
+  - lyrics
+  - upbeat groove
+  - sparkling bells
+  - bright arpeggios
+  - harsh treble
+  - horror screeching

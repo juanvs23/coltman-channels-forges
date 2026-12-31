@@ -1,0 +1,131 @@
+{
+  "title": "untitled",
+  "fragments": [
+    {
+      "index": 0,
+      "voice": "res-m-calida-125",
+      "text": "Donald Trump amagó con vetar la ley de chips, y el Congreso votó trescientos treinta y uno a cero.",
+      "file": "line-0000.wav",
+      "duration_s": 5.8,
+      "pause_after_ms": 380,
+      "trimmed_ms": 748
+    },
+    {
+      "index": 1,
+      "voice": "res-m-calida-125",
+      "text": "En Washington ya casi no se ponen de acuerdo ni en el clima, menos en comercio.",
+      "file": "line-0001.wav",
+      "duration_s": 5.863,
+      "pause_after_ms": 380,
+      "trimmed_ms": 0
+    },
+    {
+      "index": 2,
+      "voice": "res-m-calida-125",
+      "text": "Primero hubo consenso unánime en el Senado y después aplanadora total en la Cámara.",
+      "file": "line-0002.wav",
+      "duration_s": 5.408,
+      "pause_after_ms": 360,
+      "trimmed_ms": 733
+    },
+    {
+      "index": 3,
+      "voice": "res-m-calida-125",
+      "text": "Cuando ambos partidos cierran filas así, las matemáticas mandan y el veto pierde fuerza.",
+      "file": "line-0003.wav",
+      "duration_s": 5.581,
+      "pause_after_ms": 380,
+      "trimmed_ms": 886
+    },
+    {
+      "index": 4,
+      "voice": "res-m-calida-125",
+      "text": "Así que reculó y anunció que no la vetaría y que planea firmarla pese al temor comercial.",
+      "file": "line-0004.wav",
+      "duration_s": 5.541,
+      "pause_after_ms": 380,
+      "trimmed_ms": 369
+    },
+    {
+      "index": 5,
+      "voice": "res-m-calida-125",
+      "text": "El golpe inmediato se sintió en bolsa: Nvidia cayó cerca de cuatro coma seis por ciento.",
+      "file": "line-0005.wav",
+      "duration_s": 5.731,
+      "pause_after_ms": 360,
+      "trimmed_ms": 376
+    },
+    {
+      "index": 6,
+      "voice": "res-m-calida-125",
+      "text": "Cerró alrededor de ciento treinta y cuatro coma noventa y tres dólares el veintidós de diciembre.",
+      "file": "line-0006.wav",
+      "duration_s": 5.48,
+      "pause_after_ms": 380,
+      "trimmed_ms": 662
+    },
+    {
+      "index": 7,
+      "voice": "res-m-calida-125",
+      "text": "Aunque la empresa ya excluía ingresos directos de gama alta en China de su guía oficial.",
+      "file": "line-0007.wav",
+      "duration_s": 5.343,
+      "pause_after_ms": 360,
+      "trimmed_ms": 520
+    },
+    {
+      "index": 8,
+      "voice": "res-m-calida-125",
+      "text": "China condenó la ley y advirtió represalias comerciales si entran estas restricciones.",
+      "file": "line-0008.wav",
+      "duration_s": 5.559,
+      "pause_after_ms": 360,
+      "trimmed_ms": 304
+    },
+    {
+      "index": 9,
+      "voice": "res-m-calida-125",
+      "text": "Y Europa y Países Bajos también se molestaron por reglas extraterritoriales sobre equipos.",
+      "file": "line-0009.wav",
+      "duration_s": 5.756,
+      "pause_after_ms": 380,
+      "trimmed_ms": 235
+    },
+    {
+      "index": 10,
+      "voice": "res-m-calida-125",
+      "text": "Para centros de datos globales, esto significa más auditorías, más papeles y más costo.",
+      "file": "line-0010.wav",
+      "duration_s": 5.977,
+      "pause_after_ms": 380,
+      "trimmed_ms": 246
+    },
+    {
+      "index": 11,
+      "voice": "res-m-calida-125",
+      "text": "Y esa factura siempre baja hasta los servicios de inteligencia artificial que pagas cada mes.",
+      "file": "line-0011.wav",
+      "duration_s": 5.564,
+      "pause_after_ms": 380,
+      "trimmed_ms": 380
+    },
+    {
+      "index": 12,
+      "voice": "res-m-calida-125",
+      "text": "La pelea de titanes suena lejana, hasta que te llega en la suscripción de la nube.",
+      "file": "line-0012.wav",
+      "duration_s": 4.839,
+      "pause_after_ms": 400,
+      "trimmed_ms": 664
+    },
+    {
+      "index": 13,
+      "voice": "res-m-calida-125",
+      "text": "El análisis completo con fuentes está publicado en el video largo del canal.",
+      "file": "line-0013.wav",
+      "duration_s": 5.003,
+      "pause_after_ms": 300,
+      "trimmed_ms": 743
+    }
+  ]
+}

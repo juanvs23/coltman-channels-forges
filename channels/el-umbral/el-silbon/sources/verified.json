@@ -1,0 +1,114 @@
+{
+  "agent": "verifier",
+  "stage": "verify",
+  "regime": "fiction-original",
+  "episode": "el-silbon",
+  "channel": "el-umbral",
+  "verified_at": "2026-12-27",
+  "verdict": "pass_with_gaps",
+  "claims": [
+    {
+      "id": "origin-geography",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "https://es.wikipedia.org/wiki/El_Silb%C3%B3n (rev. 176280312, 2026-11-13) + BiblioFEP (Fundación Empresas Polar)",
+      "verified_quote": "Dicen que El Silbón nació en El Vijao, y otros que en Guanarito se ha criao",
+      "note": "Exact geographical tension between Guanarito and El Vijao (Portuguesa, Barinas, Cojedes) confirmed by BiblioFEP."
+    },
+    {
+      "id": "origin-period",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "paraphrase_only",
+      "figures_check": "exact",
+      "verified_locator": "https://es.wikipedia.org/wiki/El_Silb%C3%B3n; https://www.pacarinadelsur.com/el-silbon-el-hijo-parricida/",
+      "verified_quote": "segunda mitad / mediados del siglo XIX",
+      "note": "Secondary consensus only. Frame as 'según la tradición oral que se recoge desde mediados del siglo diecinueve'."
+    },
+    {
+      "id": "damaso-delgado-1976",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "Discogs — Dámaso Delgado, El Silbón (1976, Velvet / Producciones Sono América, S.A.; CD reissue 1997)",
+      "verified_quote": "A1: El Silbón (Voice – José Herrera); B1: Corrido Del Silbón (Dámaso Delgado, Norma Suárez, José Herrera); B3: Guanarito; B4: Portugueseño; B5: La Vacada; B6: Homenaje A Portuguesa",
+      "note": "Verified exact release year (1976), label, format, reissue (1997), and full tracklist credits."
+    },
+    {
+      "id": "folklorists-savanna-acoustics",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "paraphrase_only",
+      "figures_check": "n_a",
+      "verified_locator": "https://www.pacarinadelsur.com/el-silbon-el-hijo-parricida/",
+      "verified_quote": "Rafael Olivares Figueroa y Juan Liscano (citados por Pacarina del Sur): topografía de la sabana y peso del sentido auditivo.",
+      "note": "Paraphrase only — do not use quotation marks around Olivares Figueroa or Liscano until primary book text is opened."
+    },
+    {
+      "id": "venezuela-variants",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "paraphrase_only",
+      "figures_check": "exact",
+      "verified_locator": "https://es.wikipedia.org/wiki/El_Silb%C3%B3n; https://www.pacarinadelsur.com/el-silbon-el-hijo-parricida/",
+      "verified_quote": "Variante parricidio por asaduras + castigo (poste, latigazos, aguardiente/sábila, Perros Tureco); variante del tronco torcido.",
+      "note": "Adapt violent details to channel policy (aftermath-not-act, no gore)."
+    },
+    {
+      "id": "colombia-variant",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "https://es.wikipedia.org/wiki/El_Silb%C3%B3n; https://www.todacolombia.com/folclor-colombia/mitos-y-leyendas/silbon.html",
+      "verified_quote": "En Colombia, sobre los llanos orientales del país, se dice que el Silbón, también conocido el Silbador, fue un hombre mujeriego y parrandero que murió en soledad.",
+      "note": "Regional variants in Arauca, Casanare, Meta, Vichada include whistle pitch omen (agudo = mujer, grueso = hombre)."
+    },
+    {
+      "id": "whistle-rules-and-defenses",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "https://es.wikipedia.org/wiki/El_Silb%C3%B3n",
+      "verified_quote": "La mejor forma de evitarlo es llevando un látigo, un ají picante o llevando un perro doméstico...",
+      "note": "Scale do-re-mi-fa-sol-la-si; inversion rule (cerca=lejos / lejos=cerca); 3–6 m tall. 'Fuego/chaparro' excluded (unconfirmed)."
+    },
+    {
+      "id": "simon-diaz-1972-and-guanare-march23",
+      "status": "unverified",
+      "locator_check": "specific_live",
+      "quote_check": "paraphrase_only",
+      "figures_check": "mismatch",
+      "verified_locator": "https://www.pacarinadelsur.com/el-silbon-el-hijo-parricida/",
+      "verified_quote": "",
+      "note": "Mentioned in search summary of Pacarina del Sur; keep as optional/hedged or omit exact date/title until primary discography/local decree is confirmed."
+    }
+  ],
+  "fixes": [
+    {
+      "claim_id": "damaso-delgado-1976",
+      "field": "verified_quote",
+      "before": "Álbum El Silbón: Leyenda Llanera (1976) sin listado de pistas/intérpretes",
+      "after": "LP original Velvet / Producciones Sono América (1976), reedición CD 1997; pistas A1 El Silbón (voz José Herrera), B1 Corrido Del Silbón (Dámaso Delgado, Norma Suárez, José Herrera), B3 Guanarito, B4 Portugueseño, B5 La Vacada, B6 Homenaje A Portuguesa",
+      "reason": "Added exact tracklist and credits verified from Discogs."
+    },
+    {
+      "claim_id": "origin-geography",
+      "field": "verified_quote",
+      "before": "Solo extracto de Wikipedia ES",
+      "after": "Copla tradicional 'Dicen que El Silbón nació en El Vijao, y otros que en Guanarito se ha criao' (BiblioFEP, Fundación Empresas Polar)",
+      "reason": "Anchored Guanarito vs El Vijao tension to Fundación Empresas Polar."
+    }
+  ],
+  "gaps_added": [
+    "Simón Díaz (1972) and Guanare March 23 commemoration downgraded to unverified until primary confirmation.",
+    "Olivares Figueroa and Juan Liscano attributed as ideas/paraphrase only (no invented direct quotes).",
+    "Exclude 'fuego/chaparro' defense (unconfirmed in captured sources).",
+    "Exclude dead Correo del Orinoco URL (404)."
+  ],
+  "blocking_defects": []
+}

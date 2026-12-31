@@ -1,0 +1,74 @@
+[
+  {
+    "id": "line-001",
+    "line": 1,
+    "category": "puerto",
+    "seed": 7101,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. Setting: 14th-century Mediterranean, Messina harbor, Sicily, October 1347, strict period accuracy, late-medieval wooden hulls, lateen sails, stone quay walls, rough wool tunics, zero anachronisms. Scene: Three weathered Genoese wooden galleys drifting slowly into the silent stone harbor at cold gray dawn, oars trailing slack in dark water, pale morning mist clinging to the masts, two tiny figures in wool cloaks watching silently from the distant pier, a faint warm lantern glowing near the harbor archway. Composition: 16:9 widescreen, main galley centered in the middle vertical third safe for vertical cropping, quiet dark water along the lower foreground and soft misty stone wall on the left side leaving calm breathing room. no text, no lettering, no numbers, no captions, no watermark, no logo, no border, no map, no chart, no diagram, no collage, no modern objects, no photorealistic 3D, no deformed hands, no beak plague mask."
+  },
+  {
+    "id": "line-010",
+    "category": "multitud",
+    "line": 10,
+    "seed": 7110,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. Setting: 14th-century Italy, fortified medieval town gate, 1348, rough stone arch, timber portcullis, wool and linen peasant garments, worn leather shoes, zero anachronisms. Scene: A small anxious crowd of medieval families carrying tied cloth bundles and wooden carts passing outward through a heavy stone city gate onto a muddy dirt road at cold dawn, mothers pulling cloaks tight around children, guards in plain steel helmets and gambesons standing aside in shadow, soft pale sky behind them. Composition: 16:9 widescreen, core family silhouette framed in the central vertical third safe for vertical cropping, quiet muddy road across the bottom edge and shadowed stone masonry along the left third. no text, no lettering, no numbers, no captions, no watermark, no logo, no border, no map, no chart, no diagram, no collage, no modern objects, no photorealistic 3D, no deformed hands, no beak plague mask."
+  },
+  {
+    "id": "line-165",
+    "category": "interior",
+    "line": 165,
+    "seed": 7265,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. Setting: 14th-century Western Europe, humble medieval stone-and-timber house interior, 1348, limewashed walls, rough oak beams, straw mattress, clay jugs, wool blankets, open stone hearth, zero anachronisms. Scene: Inside a dimly lit shuttered chamber, two feverish family members resting beneath heavy gray wool blankets on a low wooden bed while a seated woman in a linen coif watches over them with a damp cloth, low dying embers casting a subtle muted amber glow against cold slate shadows leaking from a shuttered window crack. Composition: 16:9 widescreen, central bed and caretaker positioned in the middle vertical third safe for vertical cropping, quiet shadowed stone floor across the bottom and calm dark timber wall on the left side. no text, no lettering, no numbers, no captions, no watermark, no logo, no border, no map, no chart, no diagram, no collage, no modern objects, no photorealistic 3D, no deformed hands, no beak plague mask."
+  },
+  {
+    "id": "line-140",
+    "category": "cortejo",
+    "line": 140,
+    "seed": 7240,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. Setting: 14th-century Rhineland, medieval German walled town street, 1349, half-timbered houses, cobblestone lane, plain unbleached white wool penitent tunics, simple wooden crosses, tar-dipped wooden torches, zero anachronisms. Scene: A solemn procession of medieval flagellant penitents walking barefoot in two quiet lines along a damp twilight street toward a stone archway, heads bowed beneath plain hoods, muted flickering orange torchlight reflecting off wet stones and dark timber eaves against a deep slate-gray sky. Composition: 16:9 widescreen, procession centered along the middle vertical third safe for vertical cropping, calm wet cobblestones at the bottom foreground and dark quiet wall shadow along the left edge. no text, no lettering, no numbers, no captions, no watermark, no logo, no border, no map, no chart, no diagram, no collage, no modern objects, no photorealistic 3D, no deformed hands, no beak plague mask."
+  },
+  {
+    "id": "line-060",
+    "category": "close-up",
+    "line": 60,
+    "seed": 7160,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. Setting: 14th-century Sicily, medieval monastic writing room, late 1347, dark oak desk, beeswax tallow candle in iron holder, clay inkpot, goose-feather quill, blank rough calfskin vellum parchment, dark wool scholar robe, zero anachronisms. Scene: Close-up three-quarter portrait of a somber middle-aged Italian chronicler paused in quiet dread, one hand lightly resting near a quill and blank parchment edge, furrowed brow and tired eyes catching soft warm candlelight against deep charcoal-slate shadows of a stone arch behind him. Composition: 16:9 widescreen, chronicler face and shoulders framed in the central vertical third safe for vertical cropping, calm shadowed table edge across the bottom and empty dark stone background on the left side. no text, no lettering, no numbers, no captions, no watermark, no logo, no border, no map, no chart, no diagram, no collage, no modern objects, no photorealistic 3D, no deformed hands, no beak plague mask, no legible writing on parchment."
+  },
+  {
+    "id": "line-158",
+    "category": "macro-cientifica",
+    "line": 158,
+    "seed": 7258,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still, illustrated natural-history plate aesthetic rendered in ink wash. Setting: 14th-century merchant ship cargo hold, 1347, dark weathered oak ribs, coarse hemp grain sacks, hemp rope coils, straw litter, zero anachronisms. Scene: Intimate close-up of a sleek dark medieval black rat with a long scaly tail and sharp whiskers climbing quietly across stitched burlap grain sacks, a faint slit of cold gray daylight piercing the timber planks above and highlighting dust motes in the gloomy hold. Composition: 16:9 widescreen, the black rat positioned crisply in the central vertical third safe for vertical cropping, calm dark timber planking along the lower frame and quiet shadowed grain sacks on the left side. no text, no lettering, no numbers, no captions, no watermark, no logo, no border, no map, no chart, no diagram, no collage, no modern objects, no photorealistic 3D, no deformed limbs."
+  },
+  {
+    "id": "line-126",
+    "category": "barco",
+    "line": 126,
+    "seed": 7226,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. Setting: 14th-century English Channel, summer 1348, single medieval clinker-built wooden merchant cog with single square billowing linen sail, heavy rigging, stern castle, rough choppy gray sea, zero anachronisms. Scene: A lone wooden medieval merchant ship tilting slightly as it pushes through cold white-capped slate waves beneath a vast brooding overcast sky, pale distant chalk cliffs barely visible on the horizon, seagulls wheeling softly through coastal mist. Composition: 16:9 widescreen, the ship hull and sail framed solidly in the central vertical third safe for vertical cropping, wide calm dark sea trough across the lower edge and open misty sky on the left third. no text, no lettering, no numbers, no captions, no watermark, no logo, no border, no map, no chart, no diagram, no collage, no modern objects, no photorealistic 3D, no flags with letters."
+  },
+  {
+    "id": "line-029",
+    "category": "ciudad",
+    "line": 29,
+    "seed": 7129,
+    "model": "nano2-lite",
+    "aspect": "16:9",
+    "prompt": "dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. Setting: 14th-century Crimea, Genoese stone fortress port of Caffa on the cliffs above the Black Sea, 1346, rough limestone curtain walls, square battlements, terracotta-tiled medieval warehouses, wooden jetties, small lateen boats, dry steppe hills behind, zero anachronisms. Scene: Wide establishing view of the fortified coastal citadel rising along rugged gray cliffs at somber dusk, dark Black Sea lapping quietly below, a handful of tiny warm hearth lights twinkling inside the shadowed watchtowers as thick low clouds gather across the steppe horizon. Composition: 16:9 widescreen, main citadel tower and cliffside wall positioned in the central vertical third safe for vertical cropping, calm dark sea across the bottom edge and quiet overcast sky on the left side. no text, no lettering, no numbers, no captions, no watermark, no logo, no border, no map, no chart, no diagram, no collage, no modern objects, no photorealistic 3D, no cannons."
+  }
+]

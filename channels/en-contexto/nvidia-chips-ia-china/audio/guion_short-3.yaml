@@ -1,0 +1,86 @@
+title: ''
+lines:
+- voice: res-m-calida-125
+  text: Donald Trump amagó con vetar la ley de chips, y el Congreso votó trescientos treinta y uno a cero.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.28
+- voice: res-m-calida-125
+  text: En Washington ya casi no se ponen de acuerdo ni en el clima, menos en comercio.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Primero hubo consenso unánime en el Senado y después aplanadora total en la Cámara.
+  pause_after_ms: 360
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: Cuando ambos partidos cierran filas así, las matemáticas mandan y el veto pierde fuerza.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.3
+- voice: res-m-calida-125
+  text: Así que reculó y anunció que no la vetaría y que planea firmarla pese al temor comercial.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: 'El golpe inmediato se sintió en bolsa: Nvidia cayó cerca de cuatro coma seis por ciento.'
+  pause_after_ms: 360
+  emotion:
+    calm: 1.0
+    intensity: 0.36
+- voice: res-m-calida-125
+  text: Cerró alrededor de ciento treinta y cuatro coma noventa y tres dólares el veintidós de diciembre.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: Aunque la empresa ya excluía ingresos directos de gama alta en China de su guía oficial.
+  pause_after_ms: 360
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: China condenó la ley y advirtió represalias comerciales si entran estas restricciones.
+  pause_after_ms: 360
+  emotion:
+    calm: 1.0
+    intensity: 0.36
+- voice: res-m-calida-125
+  text: Y Europa y Países Bajos también se molestaron por reglas extraterritoriales sobre equipos.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: Para centros de datos globales, esto significa más auditorías, más papeles y más costo.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: Y esa factura siempre baja hasta los servicios de inteligencia artificial que pagas cada mes.
+  pause_after_ms: 380
+  emotion:
+    calm: 1.0
+    intensity: 0.34
+- voice: res-m-calida-125
+  text: La pelea de titanes suena lejana, hasta que te llega en la suscripción de la nube.
+  pause_after_ms: 400
+  emotion:
+    calm: 1.0
+    intensity: 0.32
+- voice: res-m-calida-125
+  text: El análisis completo con fuentes está publicado en el video largo del canal.
+  pause_after_ms: 300
+  emotion:
+    calm: 1.0
+    intensity: 0.3

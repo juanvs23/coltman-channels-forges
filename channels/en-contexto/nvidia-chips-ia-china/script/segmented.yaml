@@ -1,0 +1,774 @@
+channel: en-contexto
+episode: nvidia-chips-ia-china
+mode: editorial
+anchor_date: '2026-12-21'
+claims_ref: research/source_notes.md
+verifier_ref: research/verifier-report.json
+lines:
+- id: L001
+  scene: s1_hook
+  voice: narration
+  text: Para burlar controles millonarios sobre chips de inteligencia artificial, alguien usó un secador de pelo.
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: Hook opening on verified absurd DOJ hair-dryer detail (C08).
+  pause_after_ms: 520
+  claims:
+  - C08
+  music:
+    type: neutral-bed
+    mood: electronica-downtempo
+- id: L002
+  scene: s1_hook
+  voice: narration
+  text: No es un chiste, está en documentos judiciales del Departamento de Justicia de Estados Unidos.
+  emotion:
+    emotion: calm
+    intensity: 0.26
+  emotion_context: Dry ironic confirmation of real court filing (C08).
+  pause_after_ms: 500
+  claims:
+  - C08
+- id: L003
+  scene: s1_hook
+  voice: narration
+  text: Y el veintiuno de diciembre de dos mil veintiséis, el Congreso estadounidense respondió a lo grande.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Pivot to Dec 21, 2026 congressional anchor (C01).
+  pause_after_ms: 480
+  claims:
+  - C01
+- id: L004
+  scene: s1_hook
+  voice: narration
+  text: Aprobó la ley de modernización de controles de exportación, con votación unánime en el Senado.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Clear factual delivery of Senate unanimous consent (C01).
+  pause_after_ms: 480
+  claims:
+  - C01
+- id: L005
+  scene: s1_hook
+  voice: narration
+  text: Y trescientos treinta y uno a cero en la Cámara de Representantes, algo rarísimo en Washington.
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: Light dry sarcasm about rare bipartisan 331-0 unity (C01).
+  pause_after_ms: 580
+  claims:
+  - C01
+- id: L006
+  scene: s1_hook
+  voice: narration
+  text: 'Hoy ponemos esto en contexto: qué pasó, cómo funciona la nueva ley y a quién le afecta.'
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Channel promise framing Editorial explainer.
+  pause_after_ms: 820
+  claims: []
+- id: L007
+  scene: s2_contexto
+  voice: narration
+  text: 'Primero lo que casi nunca cabe en el titular: por qué esta pelea explotó en diciembre.'
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Clean transition into backstory timeline.
+  pause_after_ms: 480
+  claims: []
+- id: L008
+  scene: s2_contexto
+  voice: narration
+  text: El tres de diciembre, el director ejecutivo de Nvidia, Jensen Huang, compareció ante el Senado.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Factual anchor on Dec 3, 2026 Senate Banking hearing (C10).
+  pause_after_ms: 480
+  claims:
+  - C10
+- id: L009
+  scene: s2_contexto
+  voice: narration
+  text: 'La pregunta de fondo era incómoda: cómo terminan en China chips avanzados que estaban restringidos.'
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Open investigative question framing diversion scandal (C08, C09).
+  pause_after_ms: 520
+  claims:
+  - C08
+  - C09
+- id: L010
+  scene: s2_contexto
+  voice: narration
+  text: Ahí entró un intermediario llamado Ting-Wei Sun, conocido como Willy Sun, que cooperó con fiscales.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Factual presentation of DOJ plea/cooperation (C08).
+  pause_after_ms: 480
+  claims:
+  - C08
+- id: L011
+  scene: s2_contexto
+  voice: narration
+  text: Según los documentos judiciales, él y un socio calentaron etiquetas de número de serie con un secador.
+  emotion:
+    emotion: calm
+    intensity: 0.26
+  emotion_context: Dry irony contrasting billion-dollar tech with household tool (C08).
+  pause_after_ms: 500
+  claims:
+  - C08
+- id: L012
+  scene: s2_contexto
+  voice: narration
+  text: Las despegaron de servidores reales y las pegaron en cajas falsas llenas de equipo sin funcionar.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Reveal of staged dummy servers scheme (C08).
+  pause_after_ms: 520
+  claims:
+  - C08
+- id: L013
+  scene: s2_contexto
+  voice: narration
+  text: Todo eso para pasar la inspección de Comercio en almacenes en países terceros, como Tailandia.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Factual explanation of inspection evasion route (C08).
+  pause_after_ms: 480
+  claims:
+  - C08
+- id: L014
+  scene: s2_contexto
+  voice: narration
+  text: Mientras tanto, los servidores verdaderos con chips de Nvidia seguían camino hacia compradores en China.
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Grounded statement of alleged smuggling outcome (C08).
+  pause_after_ms: 520
+  claims:
+  - C08
+- id: L015
+  scene: s2_contexto
+  voice: narration
+  text: Sun incluso usó alias y fingió representar al bufete de abogados de la propia empresa.
+  emotion:
+    emotion: calm
+    intensity: 0.26
+  emotion_context: Dry wit on absurd real-life detail from court filings (C08).
+  pause_after_ms: 560
+  claims:
+  - C08
+- id: L016
+  scene: s2_contexto
+  voice: narration
+  text: Sí, alta tecnología de punta, asegurada con una visita teatral y aire caliente de baño.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Sarcastic punchline grounded strictly in DOJ filing (C08).
+  pause_after_ms: 680
+  claims:
+  - C08
+- id: L017
+  scene: s2_contexto
+  voice: narration
+  text: 'Y no era un solo almacén aislado: en Singapur también saltó el caso de Megaspeed.'
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Shift to Singapore Megaspeed pillar (C09).
+  pause_after_ms: 480
+  claims:
+  - C09
+- id: L018
+  scene: s2_contexto
+  voice: narration
+  text: Megaspeed se volvió uno de los mayores compradores asiáticos de semiconductores estadounidenses de última generación.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Measured description of firm scale (C09).
+  pause_after_ms: 480
+  claims:
+  - C09
+- id: L019
+  scene: s2_contexto
+  voice: narration
+  text: Estados Unidos puso presión fuerte sobre Singapur por el posible desvío hacia territorio chino.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Factual diplomatic context (C09).
+  pause_after_ms: 480
+  claims:
+  - C09
+- id: L020
+  scene: s2_contexto
+  voice: narration
+  text: El ministro del Interior singapurense, Shanmugam, salió en televisión a prometer investigaciones y leyes más duras.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: CBS 60 Minutes statement summary without invented quotes (C09).
+  pause_after_ms: 480
+  claims:
+  - C09
+- id: L021
+  scene: s2_contexto
+  voice: narration
+  text: Y las autoridades de ese país presentaron cargos penales contra Megaspeed por manejar fondos ilícitos.
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Sober factual note on criminal charges (C09).
+  pause_after_ms: 560
+  claims:
+  - C09
+- id: L022
+  scene: s2_contexto
+  voice: narration
+  text: 'Quédate con esto, porque ahora viene lo importante: qué cambia cuando el Congreso escribe el candado.'
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: Keep-watching bridge CTA into mechanism block.
+  pause_after_ms: 820
+  claims: []
+- id: L023
+  scene: s3_mecanismo
+  voice: narration
+  text: Antes, muchas restricciones dependían de órdenes ejecutivas, que un presidente podía ajustar cuando quisiera.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Explaining statutory shift clearly (C03).
+  pause_after_ms: 480
+  claims:
+  - C03
+  music:
+    type: neutral-bed
+    mood: electronica-suave-4x4
+- id: L024
+  scene: s3_mecanismo
+  voice: narration
+  text: La ley de dos mil veintiséis junta cinco iniciativas previas en un solo candado federal.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Omnibus consolidation of 5 bills (C02).
+  pause_after_ms: 520
+  claims:
+  - C02
+- id: L025
+  scene: s3_mecanismo
+  voice: narration
+  text: 'Primera pieza: los chips tope, como la línea Blackwell de Nvidia, quedan bajo presunción de denegación.'
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Core restriction rule on Blackwell (C03).
+  pause_after_ms: 480
+  claims:
+  - C03
+- id: L026
+  scene: s3_mecanismo
+  voice: narration
+  text: 'Traducido al idioma de la calle: si pides venderlos a China, la respuesta base es no.'
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: Plain-language witty translation of presumption of denial (C03).
+  pause_after_ms: 520
+  claims:
+  - C03
+- id: L027
+  scene: s3_mecanismo
+  voice: narration
+  text: Para modelos como el H doscientos, hay revisión caso por caso y aviso previo al Congreso.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Factual H200 licensing nuance and 15-day notice (C03).
+  pause_after_ms: 480
+  claims:
+  - C03
+- id: L028
+  scene: s3_mecanismo
+  voice: narration
+  text: Quince días de margen para que los legisladores vean exactamente qué permiso se quiere aprobar.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Clear detail of 15-day congressional notification (C03).
+  pause_after_ms: 540
+  claims:
+  - C03
+- id: L029
+  scene: s3_mecanismo
+  voice: narration
+  text: 'Segunda pieza, y aquí viene el detalle técnico: la sección de seguridad de chips.'
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Signposting Chip Security Act (C04).
+  pause_after_ms: 480
+  claims:
+  - C04
+- id: L030
+  scene: s3_mecanismo
+  voice: narration
+  text: Los chips de centro de datos exportados tendrán un año para aplicar verificación aprobada de ubicación.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: One-year verification mandate (C04).
+  pause_after_ms: 480
+  claims:
+  - C04
+- id: L031
+  scene: s3_mecanismo
+  voice: narration
+  text: Vale una auditoría presencial, certificación de una entidad controlada por Estados Unidos, o señales de ubicación.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Three permitted compliance options (C04).
+  pause_after_ms: 500
+  claims:
+  - C04
+- id: L032
+  scene: s3_mecanismo
+  voice: narration
+  text: 'Pero ojo con el mito: la ley prohíbe exigir botones de apagado remoto dentro del hardware.'
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Clarifying no mandatory kill switch or geofencing (C04).
+  pause_after_ms: 540
+  claims:
+  - C04
+- id: L033
+  scene: s3_mecanismo
+  voice: narration
+  text: Es decir, quieren saber dónde está el chip, no freírlo a distancia si se mueve.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Dry witty clarification grounded in statutory limit (C04).
+  pause_after_ms: 580
+  claims:
+  - C04
+- id: L034
+  scene: s3_mecanismo
+  voice: narration
+  text: 'Tercera pieza: cerrar el truco más obvio, alquilar los chips por internet desde otro país.'
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Transition to remote-access/cloud loophole (C05).
+  pause_after_ms: 480
+  claims:
+  - C05
+- id: L035
+  scene: s3_mecanismo
+  voice: narration
+  text: Si un centro de datos ofrece acceso remoto a entidades restringidas, entra una regla clara.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Explaining cloud licensing rule (C05).
+  pause_after_ms: 480
+  claims:
+  - C05
+- id: L036
+  scene: s3_mecanismo
+  voice: narration
+  text: Cuando la capacidad agregada cruza doce millones de unidades de rendimiento total, hace falta licencia.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Exact 12M TPP threshold (C05).
+  pause_after_ms: 500
+  claims:
+  - C05
+- id: L037
+  scene: s3_mecanismo
+  voice: narration
+  text: Ya no basta con estacionar los servidores en el extranjero y vender tiempo de cómputo.
+  emotion:
+    emotion: calm
+    intensity: 0.26
+  emotion_context: Crisp sarcastic summary of closing the loophole (C05).
+  pause_after_ms: 540
+  claims:
+  - C05
+- id: L038
+  scene: s3_mecanismo
+  voice: narration
+  text: 'Cuarta pieza: músculo para castigar, duplicando sanciones civiles y subiendo la prescripción a diez años.'
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: BIS enforcement powers; exact dollar cap omitted per G02 (C06).
+  pause_after_ms: 500
+  claims:
+  - C06
+- id: L039
+  scene: s3_mecanismo
+  voice: narration
+  text: El tope exacto en dólares no lo repetimos aquí hasta revisar el texto final promulgado.
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: Transparent gap declaration for G02.
+  pause_after_ms: 520
+  claims: []
+- id: L040
+  scene: s3_mecanismo
+  voice: narration
+  text: 'Y falta el giro político: Donald Trump criticó la ley y amagó con vetarla.'
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Political twist on initial veto threat (C07).
+  pause_after_ms: 480
+  claims:
+  - C07
+- id: L041
+  scene: s3_mecanismo
+  voice: narration
+  text: Su argumento era el temor a una guerra comercial más dura y golpes al mercado.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Neutral summary of reported reservation (C07).
+  pause_after_ms: 480
+  claims:
+  - C07
+- id: L042
+  scene: s3_mecanismo
+  voice: narration
+  text: Pero cuando ambos partidos votan juntos trescientos treinta y uno a cero, las matemáticas mandan.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Sharp dry irony on veto-proof congressional math (C01, C07).
+  pause_after_ms: 500
+  claims:
+  - C01
+  - C07
+- id: L043
+  scene: s3_mecanismo
+  voice: narration
+  text: Al final reculó y anunció que no la vetaría y que planea firmarla.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Accurate status per G01 — no invented signature date (C07).
+  pause_after_ms: 500
+  claims:
+  - C07
+- id: L044
+  scene: s3_mecanismo
+  voice: narration
+  text: 'Ojo con el dato exacto: al cierre de esta edición, la fecha final de firma seguía pendiente.'
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: Explicit gap disclosure G01.
+  pause_after_ms: 820
+  claims: []
+- id: L045
+  scene: s4_impacto
+  voice: narration
+  text: 'Ahora la pregunta que de verdad importa: ¿quién gana, quién pierde y cómo te toca?'
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Core En Contexto impact framing.
+  pause_after_ms: 500
+  claims: []
+  music:
+    type: calm-resolve
+    mood: electronica-sobria
+- id: L046
+  scene: s4_impacto
+  voice: narration
+  text: 'Empecemos por Nvidia: tras el voto unánime, la acción cayó cerca de cuatro coma seis por ciento.'
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Sober market reaction report, Dec 22 2026 (C11).
+  pause_after_ms: 480
+  claims:
+  - C11
+- id: L047
+  scene: s4_impacto
+  voice: narration
+  text: Cerró alrededor de ciento treinta y cuatro coma noventa y tres dólares el veintidós de diciembre.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Exact reported closing figure (C11).
+  pause_after_ms: 500
+  claims:
+  - C11
+- id: L048
+  scene: s4_impacto
+  voice: narration
+  text: Lo curioso es que Nvidia ya excluía de sus previsiones los ingresos directos de gama alta desde China.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Key nuance explaining guidance already priced direct decoupling (C10).
+  pause_after_ms: 480
+  claims:
+  - C10
+- id: L049
+  scene: s4_impacto
+  voice: narration
+  text: 'Pero el mercado odia los candados permanentes: una ley del Congreso no se borra de un plumazo.'
+  emotion:
+    emotion: calm
+    intensity: 0.26
+  emotion_context: Dry market logic explanation (C03, C11).
+  pause_after_ms: 520
+  claims:
+  - C03
+  - C11
+- id: L050
+  scene: s4_impacto
+  voice: narration
+  text: Cuánto pesa exactamente el flujo indirecto vía terceros países no aparece en las cifras públicas verificadas.
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: Honest gap disclosure G03.
+  pause_after_ms: 520
+  claims: []
+- id: L051
+  scene: s4_impacto
+  voice: narration
+  text: 'Segundo grupo golpeado: los centros de datos y proveedores de nube fuera de Estados Unidos.'
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Impact on global cloud/data centers (C04, C05).
+  pause_after_ms: 480
+  claims:
+  - C04
+  - C05
+- id: L052
+  scene: s4_impacto
+  voice: narration
+  text: Ahora cargan con auditorías, verificaciones en un año y controles sobre quién alquila sus servidores.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Concrete compliance burden (C04, C05).
+  pause_after_ms: 500
+  claims:
+  - C04
+  - C05
+- id: L053
+  scene: s4_impacto
+  voice: narration
+  text: 'Tercer frente: aliados cercanos, como la Unión Europea y los Países Bajos.'
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Allied friction overview (C12).
+  pause_after_ms: 480
+  claims:
+  - C12
+- id: L054
+  scene: s4_impacto
+  voice: narration
+  text: No les hace ninguna gracia que Washington imponga reglas extraterritoriales sobre equipos para fabricar chips.
+  emotion:
+    emotion: calm
+    intensity: 0.26
+  emotion_context: Light dry tone on diplomatic irritation (C12).
+  pause_after_ms: 520
+  claims:
+  - C12
+- id: L055
+  scene: s4_impacto
+  voice: narration
+  text: 'Cuarto actor: China condenó la ley y advirtió posibles represalias comerciales.'
+  emotion:
+    emotion: calm
+    intensity: 0.36
+  emotion_context: Measured note on Beijing reaction (C12).
+  pause_after_ms: 500
+  claims:
+  - C12
+- id: L056
+  scene: s4_impacto
+  voice: narration
+  text: Además, cuando cierras la puerta de importación, empujas el incentivo hacia fabricar hardware propio.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Balanced incentive analysis grounded in logic.
+  pause_after_ms: 540
+  claims:
+  - C12
+- id: L057
+  scene: s4_impacto
+  voice: narration
+  text: 'Y quinto: tú, aunque no compres un servidor de inteligencia artificial para tu sala.'
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Direct viewer tie-in with light humor.
+  pause_after_ms: 480
+  claims: []
+- id: L058
+  scene: s4_impacto
+  voice: narration
+  text: Más trabas y auditorías encarecen el cómputo en la nube, y esa factura termina bajando por la cadena.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Plain everyday cost-chain consequence.
+  pause_after_ms: 500
+  claims:
+  - C04
+  - C05
+- id: L059
+  scene: s4_impacto
+  voice: narration
+  text: También redefine quién controla la infraestructura que mueve las aplicaciones de trabajo que ya usas hoy.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Everyday impact on AI tools/work apps.
+  pause_after_ms: 520
+  claims:
+  - C03
+  - C05
+- id: L060
+  scene: s4_impacto
+  voice: narration
+  text: 'En resumen: los que ganan son los auditores, los rivales fuera de la sanción y la burocracia.'
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Dry sarcastic synthesis of winners.
+  pause_after_ms: 580
+  claims:
+  - C04
+  - C06
+- id: L061
+  scene: s4_impacto
+  voice: narration
+  text: Y los que pagan la fiesta son la cadena global, el acceso abierto barato y el margen de error.
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Balanced counterpoint summary.
+  pause_after_ms: 820
+  claims: []
+- id: L062
+  scene: s5_cierre
+  voice: narration
+  text: Qué vigilar en dos mil veintisiete, en tres puntos concretos.
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: Clear structured watch-list opening.
+  pause_after_ms: 480
+  claims: []
+  music:
+    type: neutral-bed
+    mood: electronica-downtempo
+- id: L063
+  scene: s5_cierre
+  voice: narration
+  text: 'Uno: la firma definitiva de la ley y la reglamentación exacta de las nuevas sanciones.'
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Watch item 1 aligned with G01/G02.
+  pause_after_ms: 460
+  claims:
+  - C06
+  - C07
+- id: L064
+  scene: s5_cierre
+  voice: narration
+  text: 'Dos: cómo responden China y los aliados europeos frente a las reglas sobre equipos.'
+  emotion:
+    emotion: calm
+    intensity: 0.34
+  emotion_context: Watch item 2 (C12).
+  pause_after_ms: 460
+  claims:
+  - C12
+- id: L065
+  scene: s5_cierre
+  voice: narration
+  text: 'Y tres: si el rastreo de ubicación funciona de verdad cuando arranque el plazo de un año.'
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Watch item 3 (C04).
+  pause_after_ms: 540
+  claims:
+  - C04
+- id: L066
+  scene: s5_cierre
+  voice: narration
+  text: Porque si la última barrera cayó con un secador de pelo, el listón quedó bastante bajo.
+  emotion:
+    emotion: calm
+    intensity: 0.32
+  emotion_context: Closing callback punchline tied to verified DOJ fact (C08).
+  pause_after_ms: 620
+  claims:
+  - C08
+- id: L067
+  scene: s5_cierre
+  voice: narration
+  text: ¿Crees que este candado frena el desvío o solo encarece el truco? Déjalo abajo en los comentarios.
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: Open question + comment CTA.
+  pause_after_ms: 560
+  claims: []
+- id: L068
+  scene: s5_cierre
+  voice: narration
+  text: 'Suscríbete a En Contexto: cada domingo tomamos una noticia, explicamos el mecanismo y mostramos a quién afecta.'
+  emotion:
+    emotion: calm
+    intensity: 0.3
+  emotion_context: End subscribe CTA stating Sunday schedule.
+  pause_after_ms: 520
+  claims: []
+- id: L069
+  scene: s5_cierre
+  voice: narration
+  text: La próxima semana te cuento otra noticia que todos comentan y casi nadie explica completa.
+  emotion:
+    emotion: calm
+    intensity: 0.28
+  emotion_context: End-screen tease for next Sunday video.
+  pause_after_ms: 420
+  claims: []

@@ -1,0 +1,130 @@
+{
+  "agent": "verifier",
+  "stage": "verify",
+  "regime": "curious-facts",
+  "episode": "triangulo-de-las-bermudas",
+  "verdict": "pass_with_gaps",
+  "claims": [
+    {
+      "id": "c-no-oficial-noaa",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "paraphrase_only",
+      "figures_check": "exact",
+      "verified_locator": "https://oceanservice.noaa.gov/ (NOAA National Ocean Service — What is the Bermuda Triangle?)",
+      "note": "U.S. Board of Geographic Names does not recognize the Bermuda Triangle as an official geographic name and maintains no official file/maps. Region loosely bounded by Miami, Bermuda, and Puerto Rico."
+    },
+    {
+      "id": "c-uscg-causas-fisicas",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "https://www.history.navy.mil/ (U.S. Navy NHHC citing U.S. Coast Guard)",
+      "verified_quote": "nothing discovered that would indicate that casualties were the result of anything other than physical causes.",
+      "note": "USCG does not recognize the Bermuda Triangle as a geographic area of specific hazard to ships or planes."
+    },
+    {
+      "id": "c-origen-mito",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "paraphrase_only",
+      "figures_check": "exact",
+      "verified_locator": "https://en.wikipedia.org/wiki/Bermuda_Triangle",
+      "note": "Vincent Gaddis coined 'The Deadly Bermuda Triangle' in Argosy magazine (Feb 1964). Charles Berlitz popularized supernatural theories in his 1974 bestseller. Librarian Larry Kusche published The Bermuda Triangle Mystery—Solved (1975), checking contemporary logs, coast guard files, and weather reports."
+    },
+    {
+      "id": "c-wwf-2013-no-top10",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "paraphrase_only",
+      "figures_check": "exact",
+      "verified_locator": "https://en.wikipedia.org/wiki/Bermuda_Triangle (citing WWF 2013 15-year shipping accident study via Maritime Executive / Sail-World)",
+      "note": "WWF 2013 study did NOT place the Bermuda Triangle in the top 10 most dangerous waters for shipping. Top hotspots included South China Sea & East Indies, Eastern Mediterranean & Black Sea, and North Sea & British Isles (>120,000 annual ship movements)."
+    },
+    {
+      "id": "c-flight-19",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "paraphrase_only",
+      "figures_check": "exact",
+      "verified_locator": "https://www.history.navy.mil/ (NHHC Flight 19) & Wikipedia Flight 19",
+      "note": "Dec 5, 1945: 5 U.S. Navy TBM Avenger torpedo bombers (14 men, led by Lt. Charles C. Taylor) departed NAS Fort Lauderdale on Navigation Problem No. 1. Disoriented after compass issues, mistakenly believed over Florida Keys. A PBM Mariner rescue flying boat (13 men) also vanished (likely in-flight explosion). Total 27 lives lost."
+    },
+    {
+      "id": "c-uss-cyclops",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "paraphrase_only",
+      "figures_check": "exact",
+      "verified_locator": "https://www.history.navy.mil/ (NHHC USS Cyclops AC-4)",
+      "note": "March 1918: USS Cyclops (AC-4), ~550 ft Navy collier carrying manganese ore from Bahia, Brazil via Barbados to Baltimore, vanished with 306 souls (official NHHC count; some press reports cite 309). No SOS, no wreckage. Single largest non-combat loss of life in U.S. Navy history."
+    },
+    {
+      "id": "c-factores-ambientales",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "paraphrase_only",
+      "figures_check": "exact",
+      "verified_locator": "https://oceanservice.noaa.gov/ (NOAA National Ocean Service)",
+      "note": "Real physical factors: Atlantic tropical storms & hurricanes, powerful Gulf Stream current causing rapid weather/sea changes, shallow Caribbean reefs/islands, and heavy commercial/recreational traffic volume."
+    },
+    {
+      "id": "c-linea-agonica",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "paraphrase_only",
+      "figures_check": "exact",
+      "verified_locator": "https://www.ncei.noaa.gov/maps/historical-declination/ & https://www.ncei.noaa.gov/products/geomagnetic-data",
+      "note": "Agonic line = 0 deg magnetic declination where magnetic north aligns with true north. Historically passed near/through the western Atlantic and drifts westward over time (geomagnetic secular variation). Confusing compass adjustment creates navigation drift, NOT compass spinning."
+    },
+    {
+      "id": "c-olas-vagabundas",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "paraphrase_only",
+      "figures_check": "exact",
+      "verified_locator": "https://en.wikipedia.org/wiki/Draupner_wave & University of Southampton / Dr. Simon Boxall 2018 (Live Science)",
+      "note": "Jan 1, 1995: Draupner platform in North Sea laser-recorded a 25.6 m (84 ft) rogue wave — first hard instrument proof rogue waves are real. 2018 Southampton tank demo (The Bermuda Triangle Enigma) modeled converging storms creating up to ~30 m waves capable of snapping a flat-bottomed USS Cyclops model; clearly frame as documentary engineering demo, NOT proof of what sank Cyclops."
+    },
+    {
+      "id": "c-hidratos-metano",
+      "status": "unverified",
+      "locator_check": "generic_homepage",
+      "quote_check": "missing",
+      "figures_check": "n_a",
+      "note": "Hypothesized underwater methane hydrate eruptions can reduce water density in lab/theory, but NOAA/literature notes this is rare and NOT a proven driver of frequent disappearances. Mention strictly as unconfirmed/unlikely hypothesis."
+    },
+    {
+      "id": "c-lloyds-primas",
+      "status": "unverified",
+      "locator_check": "missing",
+      "quote_check": "missing",
+      "figures_check": "n_a",
+      "note": "Secondary summaries consistently state Lloyd's of London does not charge higher premiums for the Bermuda Triangle, but no direct primary Lloyd's press-release URL was fetched in this pass. Do NOT present as verbatim Lloyd's quote; attribute cautiously as reported by maritime summaries or omit."
+    }
+  ],
+  "fixes": [
+    {
+      "claim_id": "c-uss-cyclops",
+      "field": "text",
+      "before": "309 aboard (media summary)",
+      "after": "306 souls (official U.S. Navy NHHC figure; press often cites 309)",
+      "reason": "Aligned exact count to primary naval record (NHHC)"
+    },
+    {
+      "claim_id": "c-olas-vagabundas",
+      "field": "note",
+      "before": "2018 study proved Cyclops sank by rogue wave",
+      "after": "2018 Southampton/Channel 5 wave-tank demo showed converging ~30 m waves could snap a flat-bottomed model; real cause of Cyclops remains unknown",
+      "reason": "Enforced honest evidence ceiling (demo != historical proof)"
+    }
+  ],
+  "gaps_added": [
+    "Direct primary Lloyd's of London URL not retrieved — keep cautious or exclude from core claims.",
+    "Exact cause and wreck location of USS Cyclops (March 1918) remain unknown.",
+    "Exact NOAA NCEI numeric declination angles for Bermuda (1945 vs 2025) not queried from interactive calculator yet — describe agonic-line drift qualitatively without inventing degrees."
+  ],
+  "research_requests": [],
+  "blocking_defects": []
+}

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview — EE. UU. ataca Cuba | En Contexto</title>
+<style>
+  :root{
+    --bg:#121417; --panel:#1C2128; --panel2:#232A33; --ink:#F2F4F6; --muted:#A7B2BE;
+    --yellow:#F2C94C; --blue:#4F8FB7; --red:#D95B52; --border:#39424D;
+    --mono:'JetBrains Mono','Liberation Mono','Courier New',monospace;
+    --sans:'Inter','Liberation Sans',Arial,sans-serif;
+    --display:'Montserrat','Liberation Sans','Arial Black',sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);padding:20px 20px 120px}
+  .header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:14px;flex-wrap:wrap}
+  .header h1{font-family:var(--display);font-size:26px;font-weight:900;letter-spacing:-.02em}
+  .header p{color:var(--muted);font-size:13px;margin-top:4px}
+  .meta{font-family:var(--mono);font-size:12px;color:var(--yellow);border:1px solid rgba(242,201,76,.35);background:rgba(242,201,76,.08);padding:6px 10px;border-radius:8px}
+  .layout{display:grid;grid-template-columns:280px 1fr;gap:16px;align-items:start}
+  .scene-list{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:10px;position:sticky;top:12px}
+  .scene-list h2{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;padding:8px 8px 10px}
+  .scene-btn{width:100%;text-align:left;background:transparent;color:var(--ink);border:1px solid transparent;border-radius:10px;padding:10px 10px;cursor:pointer;display:flex;gap:10px;align-items:flex-start}
+  .scene-btn:hover{background:var(--panel2)}
+  .scene-btn.active{background:#2A3440;border-color:var(--blue);box-shadow:inset 0 0 0 1px rgba(79,143,183,.3)}
+  .scene-btn .n{font-family:var(--mono);font-size:11px;color:var(--yellow);min-width:28px;padding-top:2px}
+  .scene-btn .t{font-size:13px;font-weight:700;line-height:1.25}
+  .scene-btn .s{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.3}
+  .viewer{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:12px}
+  .viewer-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+  .viewer-top .name{font-family:var(--display);font-size:16px;font-weight:800}
+  .viewer-top .path{font-family:var(--mono);font-size:11px;color:var(--muted)}
+  .stage-wrap{position:relative;width:100%;aspect-ratio:16/9;background:#0A0C0F;border-radius:8px;overflow:hidden;border:1px solid #2F3741}
+  .stage-wrap iframe{width:1920px;height:1080px;border:0;transform-origin:top left;position:absolute;top:0;left:0;background:#F4F5F2}
+  .help{margin-top:10px;font-size:12px;color:var(--muted);line-height:1.5}
+  .help code{font-family:var(--mono);color:#D7DEE6}
+
+  /* floating control bar */
+  .dock{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;background:rgba(20,23,28,.96);backdrop-filter:blur(10px);border:1px solid #3A404A;border-radius:14px;padding:10px 14px;box-shadow:0 12px 30px rgba(0,0,0,.45);z-index:100;max-width:calc(100vw - 24px);flex-wrap:wrap}
+  .dock button{background:#2B303A;color:#fff;border:1px solid #444B57;padding:8px 12px;border-radius:10px;font-family:var(--mono);font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap}
+  .dock button:hover{background:#363D49}
+  .dock button.primary{background:var(--yellow);color:#14191F;border-color:var(--yellow)}
+  .dock .sep{width:1px;height:28px;background:#444B57;margin:0 2px}
+  .dock input[type=range]{width:320px;max-width:32vw;accent-color:var(--yellow)}
+  .dock .readout{font-family:var(--mono);font-size:12px;color:var(--muted);min-width:110px}
+  .dock .scene-readout{font-family:var(--mono);font-size:12px;color:#D7DEE6;min-width:120px}
+  @media (max-width: 1100px){ .layout{grid-template-columns:1fr} .scene-list{position:static} .dock input[type=range]{width:180px} }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <h1>En Contexto — EE. UU. ataca Cuba (28 dic 2026)</h1>
+      <p>Preview de 13 escenas HTML (1920×1080) · control por <code>__hfSetTime(t)</code> + <code>postMessage({type:'hf-seek',t})</code></p>
+    </div>
+    <div class="meta">13 ESCENAS · DETERMINISTAS · EDITORIAL BRIGHT</div>
+  </div>
+
+  <div class="layout">
+    <div class="scene-list" id="sceneList">
+      <h2>Escenas</h2>
+    </div>
+    <div class="viewer">
+      <div class="viewer-top">
+        <div class="name" id="sceneName">—</div>
+        <div class="path" id="scenePath">—</div>
+      </div>
+      <div class="stage-wrap" id="stageWrap">
+        <iframe id="frame" src="about:blank" loading="eager" title="Scene preview"></iframe>
+      </div>
+      <div class="help">
+        Controles: <code>Prev/Next</code> cambia escena, <code>Play/Pause</code> anima el tiempo, el slider hace scrub.
+        También acepta <code>?t=</code> dentro de cada escena. Atajo: <code>Space</code> play/pausa, <code>←/→</code> ±0.5s, <code>Shift+←/→</code> escena.
+      </div>
+    </div>
+  </div>
+
+  <div class="dock">
+    <button id="btnPrev" title="Escena anterior (Shift+←)">◀ Prev</button>
+    <button id="btnNext" title="Escena siguiente (Shift+→)">Next ▶</button>
+    <div class="sep"></div>
+    <button id="btnPlay" class="primary" title="Play/Pause (Space)">▶ Play</button>
+    <button id="btnRestart" title="Volver a 0">↺</button>
+    <div class="sep"></div>
+    <input id="slider" type="range" min="0" max="12" step="0.01" value="0">
+    <span class="readout" id="readout">t = 0.00s / 12.0s</span>
+    <div class="sep"></div>
+    <span class="scene-readout" id="sceneReadout">Escena 1 / 13</span>
+  </div>
+
+<script>
+  const SCENES = [
+    { id:'s01_hook',          name:'S01 — Hook / Ancla-noticia',     file:'scenes/s01_hook.html',          dur:12, desc:"Cover + '65 años' / 'desde 1961' + mapa bahía de La Habana" },
+    { id:'s02_what_happened', name:'S02 — Qué ocurrió',              file:'scenes/s02_what_happened.html', dur:12, desc:"Esquemático Casablanca/Regla · 32 / 4 / 1 herido · G01 G02" },
+    { id:'s03_us_view',       name:'S03 — Visión EE. UU.',           file:'scenes/s03_us_view.html',       dur:12, desc:"Washington: Trump/Rubio/Hegseth + crítica Congreso" },
+    { id:'s03_cuba_view',     name:'S03 — Visión La Habana',         file:'scenes/s03_cuba_view.html',     dur:12, desc:"Díaz-Canel · negación · ONU · Consejos · legítima defensa" },
+    { id:'s03_world',         name:'S03 — Reacción mundial',         file:'scenes/s03_world.html',         dur:12, desc:"Tablero 3 vías: condena / contención / celebración Miami" },
+    { id:'s03b_war_powers',   name:'S03b — Choque en el Capitolio',  file:'scenes/s03b_war_powers.html',   dur:12, desc:"Demócratas vs republicanos + War Powers 1973 (60–90 días) + audiencias Hegseth" },
+    { id:'s04_history',       name:'S04 — Reseña histórica',         file:'scenes/s04_history.html',       dur:14, desc:"Timeline 1898→2026 (Venezuela/petróleo → 28 dic)" },
+    { id:'s04b_energy_crisis',name:'S04b — Crisis energética',       file:'scenes/s04b_energy_crisis.html',dur:14, desc:"Corte >60% petróleo VE → bloqueo de facto → apagón 10M / 12–22 h/día → cadena + solar China" },
+    { id:'s04c_asymmetry',    name:'S04c — Cálculo de asimetría',    file:'scenes/s04c_asymmetry.html',    dur:12, desc:"F-35 standoff vs margen de respuesta estrecho + medidor de riesgo" },
+    { id:'s04d_venezuela_link',name:'S04d — Eslabón Venezuela',      file:'scenes/s04d_venezuela_link.html', dur:12, desc:"3 ene 2026 Absolute Resolve (Delta/160th, Maduro+Cilia, ~80 muertos) → Axios intel → 28 dic La Habana + G01" },
+    { id:'s04e_rhetoric_compare',name:'S04e — Retórica comparada',   file:'scenes/s04e_rhetoric_compare.html',dur:12, desc:"Maduro pre-captura vs Díaz-Canel pre/post-ataque + caveat CSIS (PCC/GAESA)" },
+    { id:'s04f_osint_buildup', name:'S04f — Buildup OSINT',          file:'scenes/s04f_osint_buildup.html', dur:12, desc:"KC-135/KC-46, FAA special-ops, USS Hershel 'Woody' Williams vs NO CSG/anfibios + sello quirúrgico" },
+    { id:'s05_outlook',       name:'S05 — Qué vigilar (cierre)',     file:'scenes/s05_outlook.html',       dur:12, desc:"3 tarjetas de cierre + suscripción" }
+  ];
+
+  let idx = 0;
+  let t = 0;
+  let playing = false;
+  let raf = null;
+  let lastTs = 0;
+
+  const frame = document.getElementById('frame');
+  const slider = document.getElementById('slider');
+  const readout = document.getElementById('readout');
+  const sceneReadout = document.getElementById('sceneReadout');
+  const sceneName = document.getElementById('sceneName');
+  const scenePath = document.getElementById('scenePath');
+  const btnPlay = document.getElementById('btnPlay');
+  const btnPrev = document.getElementById('btnPrev');
+  const btnNext = document.getElementById('btnNext');
+  const btnRestart = document.getElementById('btnRestart');
+  const sceneList = document.getElementById('sceneList');
+  const stageWrap = document.getElementById('stageWrap');
+
+  function buildList(){
+    SCENES.forEach((s, i) => {
+      const b = document.createElement('button');
+      b.className = 'scene-btn' + (i===idx ? ' active' : '');
+      b.dataset.index = i;
+      b.innerHTML = `<span class="n">${String(i+1).padStart(2,'0')}</span><div><div class="t">${s.name}</div><div class="s">${s.desc}</div></div>`;
+      b.addEventListener('click', ()=>{ goToScene(i); });
+      sceneList.appendChild(b);
+    });
+  }
+
+  function refreshList(){
+    [...sceneList.querySelectorAll('.scene-btn')].forEach((b, i) => {
+      b.classList.toggle('active', i===idx);
+    });
+  }
+
+  function resizeFrame(){
+    const w = stageWrap.clientWidth;
+    const scale = w / 1920;
+    frame.style.transform = `scale(${scale})`;
+    stageWrap.style.height = (1080 * scale) + 'px';
+  }
+  window.addEventListener('resize', resizeFrame);
+
+  function current(){ return SCENES[idx]; }
+
+  function loadScene(newIdx, keepTime=false){
+    idx = Math.max(0, Math.min(SCENES.length-1, newIdx));
+    const s = current();
+    if (!keepTime) t = 0;
+    t = Math.max(0, Math.min(s.dur, t));
+    slider.max = String(s.dur);
+    slider.value = String(t);
+    frame.src = s.file + '?t=' + t.toFixed(3);
+    sceneName.textContent = s.name;
+    scenePath.textContent = s.file;
+    sceneReadout.textContent = `Escena ${idx+1} / ${SCENES.length}`;
+    refreshList();
+    updateReadout();
+  }
+
+  function goToScene(newIdx){ pause(); loadScene(newIdx, false); }
+
+  function sendTime(){
+    const s = current();
+    // postMessage (preferred)
+    try { frame.contentWindow.postMessage({ type:'hf-seek', t, duration:s.dur }, '*'); } catch(e){}
+    // direct fallback
+    try { if (frame.contentWindow && typeof frame.contentWindow.__hfSetTime === 'function') frame.contentWindow.__hfSetTime(t); } catch(e){}
+  }
+
+  function updateReadout(){
+    const s = current();
+    readout.textContent = `t = ${t.toFixed(2)}s / ${s.dur.toFixed(1)}s`;
+    slider.value = String(t);
+  }
+
+  function setTime(newT){
+    const s = current();
+    t = Math.max(0, Math.min(s.dur, newT));
+    updateReadout();
+    sendTime();
+  }
+
+  function play(){
+    if (playing) return;
+    playing = true;
+    btnPlay.textContent = '⏸ Pause';
+    btnPlay.classList.add('primary');
+    lastTs = 0;
+    raf = requestAnimationFrame(tick);
+  }
+  function pause(){
+    playing = false;
+    btnPlay.textContent = '▶ Play';
+    if (raf) cancelAnimationFrame(raf);
+    raf = null;
+  }
+  function togglePlay(){ playing ? pause() : play(); }
+
+  function tick(ts){
+    if (!playing) return;
+    if (!lastTs) lastTs = ts;
+    const dt = (ts - lastTs) / 1000;
+    lastTs = ts;
+    const s = current();
+    let next = t + dt;
+    if (next >= s.dur){
+      next = s.dur;
+      setTime(next);
+      pause();
+      return;
+    }
+    setTime(next);
+    raf = requestAnimationFrame(tick);
+  }
+
+  btnPlay.addEventListener('click', togglePlay);
+  btnPrev.addEventListener('click', ()=>{ pause(); goToScene(idx-1); });
+  btnNext.addEventListener('click', ()=>{ pause(); goToScene(idx+1); });
+  btnRestart.addEventListener('click', ()=>{ setTime(0); });
+  slider.addEventListener('input', ()=>{ setTime(parseFloat(slider.value)); });
+
+  // When iframe loads, re-send time (for initial ?t and also after src change)
+  frame.addEventListener('load', ()=>{ resizeFrame(); sendTime(); });
+
+  window.addEventListener('keydown', (e)=>{
+    if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+    if (e.code === 'Space'){ e.preventDefault(); togglePlay(); }
+    else if (e.key === 'ArrowRight' && e.shiftKey){ e.preventDefault(); pause(); goToScene(idx+1); }
+    else if (e.key === 'ArrowLeft' && e.shiftKey){ e.preventDefault(); pause(); goToScene(idx-1); }
+    else if (e.key === 'ArrowRight'){ e.preventDefault(); setTime(t + 0.5); }
+    else if (e.key === 'ArrowLeft'){ e.preventDefault(); setTime(t - 0.5); }
+    else if (e.key === 'Home'){ e.preventDefault(); setTime(0); }
+    else if (e.key === 'End'){ e.preventDefault(); setTime(current().dur); }
+  });
+
+  buildList();
+  loadScene(0);
+  resizeFrame();
+</script>
+</body>
+</html>

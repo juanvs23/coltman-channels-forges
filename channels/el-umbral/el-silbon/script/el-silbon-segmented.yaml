@@ -1,0 +1,234 @@
+channel: el-umbral
+episode: el-silbon
+language: es
+category: mitos
+lines:
+  # ── PRÓLOGO · ABRIR EL UMBRAL ──────────────────────────────────────────────
+  - scene: prologue
+    voice: narration
+    speaker: GUARDIAN
+    text: "Si alguna vez caminas solo por una llanura abierta de noche y escuchas un silbido pegado al oído, respira. Si suena cerca, todavía tienes tiempo."
+    emotion: {emotion: calm, intensity: 0.25}
+    emotion_context: "El Guardián abre el umbral con calma tensa e introduce la regla que protege al viajero."
+    music_context: dark-ambient-llano
+    pause_after_ms: 900
+
+  - scene: prologue
+    voice: narration
+    speaker: GUARDIAN
+    text: "El problema empieza cuando el silbido apenas te llega, como si viniera desde el otro lado de la sabana. Porque entonces no está lejos. Está encima de ti."
+    emotion: {emotion: afraid, intensity: 0.15}
+    emotion_context: "Se invierte la percepción de seguridad: el peligro real es el sonido lejano."
+    music_context: dark-ambient-llano
+    pause_after_ms: 1100
+
+  - scene: prologue
+    voice: narration
+    speaker: GUARDIAN
+    text: "Hoy abrimos la puerta hacia una de las leyendas más antiguas del llano entre Venezuela y Colombia. No tiene castillos, ni coronas, ni dioses griegos. Tiene polvo, silencio, un saco de huesos y una nota que sube y baja en la oscuridad."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Presentación serena del episodio y su geografía real en los llanos colombo-venezolanos."
+    music_context: dark-ambient-llano
+    pause_after_ms: 900
+
+  - scene: prologue
+    voice: narration
+    speaker: GUARDIAN
+    text: "Pasa. Pero deja el orgullo en la entrada."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Invitación íntima del Guardián a cruzar el umbral antes del primer acto."
+    music_context: dark-ambient-llano
+    pause_after_ms: 1200
+
+  # ── ACTO 1 · LO COTIDIANO Y LA GRIETA ──────────────────────────────────────
+  - scene: act1
+    voice: narration
+    speaker: GUARDIAN
+    text: "En el estado Portuguesa, cerca de Guanarito, el llano no termina nunca. De día el calor aplana el camino y el horizonte se confunde con la nada. De noche, el mundo se encoge al tamaño de una lámpara."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Ambientación cotidiana del paisaje real de Guanarito, Portuguesa."
+    music_context: folklore-night-minimal
+    pause_after_ms: 750
+
+  - scene: act1
+    voice: narration
+    speaker: GUARDIAN
+    text: "Según la tradición oral que se recoge desde mediados del siglo diecinueve, allí vivió un muchacho al que nunca le dijeron que no. Era caprichoso, terco y estaba acostumbrado a que la casa entera girara alrededor de su plato."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Descripción sobria del origen tradicional del personaje, señalando que es tradición oral recogida."
+    music_context: folklore-night-minimal
+    pause_after_ms: 750
+
+  - scene: act1
+    voice: narration
+    speaker: GUARDIAN
+    text: "Una tarde pidió cenar asaduras de venado. No era hambre. Era un antojo de esos que no admiten espera."
+    emotion: {emotion: disgusted, intensity: 0.15}
+    emotion_context: "Se subraya la mezquindad del capricho desde la mirada moral de la leyenda."
+    music_context: folklore-night-minimal
+    pause_after_ms: 700
+
+  - scene: act1
+    voice: narration
+    speaker: GUARDIAN
+    text: "Su padre tomó el camino al monte y salió a cazar. Pasaron las horas. La tarde se cayó entera y el hombre regresó con las manos vacías, cansado, sin haber encontrado rastro de presa."
+    emotion: {emotion: melancholic, intensity: 0.15}
+    emotion_context: "Tono contenido para el regreso agotado del padre tras horas de búsqueda inútil."
+    music_context: folklore-night-minimal
+    pause_after_ms: 850
+
+  - scene: act1
+    voice: narration
+    speaker: GUARDIAN
+    text: "Cualquier otro hijo habría agradecido que volviera entero. Él no."
+    emotion: {emotion: sad, intensity: 0.15}
+    emotion_context: "Quiebre emocional seco que anticipa la grieta irreparable."
+    music_context: low-drone-tension
+    pause_after_ms: 950
+
+  # ── ACTO 2 · LA TENSIÓN Y LA MALDICIÓN ─────────────────────────────────────
+  - scene: act2
+    voice: narration
+    speaker: GUARDIAN
+    text: "La versión más extendida en Venezuela cuenta que, cegado por la ira y la bebida, el muchacho se le fue encima a su propio padre. No escuchó razones. No pensó en la sangre."
+    emotion: {emotion: angry, intensity: 0.15}
+    emotion_context: "Contención grave al narrar el estallido de violencia sin caer en el morbo."
+    music_context: low-drone-tension
+    pause_after_ms: 850
+
+  - scene: act2
+    voice: narration
+    speaker: GUARDIAN
+    text: "Cuando regresó a la casa no tuvo que confesar nada. La madre miró el silencio que traía en la cara, miró el saco, y supo que algo se había roto para siempre."
+    emotion: {emotion: sad, intensity: 0.15}
+    emotion_context: "El peso cae en la sospecha silenciosa de la madre, siguiendo la regla de consecuencia sin gore."
+    music_context: low-drone-tension
+    pause_after_ms: 900
+
+  - scene: act2
+    voice: narration
+    speaker: GUARDIAN
+    text: "El abuelo no lloró. Ordenó atar al muchacho a un poste en medio del campo. Allí le cayó el castigo que nadie olvida en el llano: latigazos en la espalda hasta doblarle el orgullo, y luego agua ardiente y sábila sobre las heridas abiertas."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Voz dura y medida ante la severidad del castigo impuesto por el abuelo."
+    music_context: low-drone-tension
+    pause_after_ms: 950
+
+  - scene: act2
+    voice: narration
+    speaker: GUARDIAN
+    text: "Pero los golpes pasan. Lo que no pasa es una sentencia."
+    emotion: {emotion: calm, intensity: 0.25}
+    emotion_context: "Pausa dramática que abre paso a la maldición eterna."
+    music_context: dark-ambient-llano
+    pause_after_ms: 1000
+
+  - scene: act2
+    voice: narration
+    speaker: GUARDIAN
+    text: "Antes de soltarlo, el abuelo lo condenó a vagar sin descanso cargando los huesos de su padre. Y detrás de sus talones soltó a los perros turecos, los llamados perros del diablo, para que nunca pudiera quedarse quieto."
+    emotion: {emotion: afraid, intensity: 0.15}
+    emotion_context: "Se instala el terror de la persecución perpetua en la sabana."
+    music_context: dark-ambient-llano
+    pause_after_ms: 950
+
+  - scene: act2
+    voice: narration
+    speaker: GUARDIAN
+    text: "Cuando cruzas la frontera hacia los Llanos Orientales de Colombia, la historia cambia de traje. Allí también lo llaman el Silbador. En esa variante no fue un hijo cruel: fue un hombre mujeriego y parrandero que murió completamente solo, y desde entonces silba en la noche buscando a alguien que le haga compañía."
+    emotion: {emotion: melancholic, intensity: 0.15}
+    emotion_context: "Contraste con la variante colombiana, marcada por la soledad más que por la rabia."
+    music_context: folklore-night-minimal
+    pause_after_ms: 900
+
+  - scene: act2
+    voice: narration
+    speaker: GUARDIAN
+    text: "Dos versiones distintas. La misma pena andando por el mismo llano."
+    emotion: {emotion: melancholic, intensity: 0.20}
+    emotion_context: "Cierre reflexivo del acto antes de revelar cómo se comporta la presencia."
+    music_context: folklore-night-minimal
+    pause_after_ms: 1050
+
+  # ── ACTO 3 · EL GIRO Y LAS REGLAS ──────────────────────────────────────────
+  - scene: act3
+    voice: narration
+    speaker: GUARDIAN
+    text: "Quienes aseguran haberlo visto describen a un hombre flaco y desmedido, de hasta seis metros de altura, que se desliza entre los árboles con ropa gastada y un sombrero de cogollo."
+    emotion: {emotion: surprised, intensity: 0.15}
+    emotion_context: "Asombro contenido ante la escala antinatural de la aparición."
+    music_context: dark-ambient-llano
+    pause_after_ms: 850
+
+  - scene: act3
+    voice: narration
+    speaker: GUARDIAN
+    text: "Antes de verlo, lo escuchas. Su silbido sube y baja despacio por toda la escala: do, re, mi, fa, sol, la, si. Limpio. Frío. Como si el viento hubiera aprendido a tener voz."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Descripción precisa de la firma sonora tradicional sin artificios."
+    music_context: whistle-drone-bed
+    pause_after_ms: 1100
+
+  - scene: act3
+    voice: narration
+    speaker: GUARDIAN
+    text: "Y ahí está la trampa. Si suena al lado tuyo, sigue caminando sin correr: está lejos. Pero si lo escuchas apenas, como un hilo roto perdido al fondo de la noche, guarda silencio y reza. Porque significa que ya llegó."
+    emotion: {emotion: afraid, intensity: 0.15}
+    emotion_context: "Entrega del giro auditivo con máxima tensión contenida."
+    music_context: whistle-drone-bed
+    pause_after_ms: 1150
+
+  - scene: act3
+    voice: narration
+    speaker: GUARDIAN
+    text: "A veces no busca caminos. Se acerca a una casa y se sienta frente a la puerta para contar los huesos de su saco, uno por uno, sin prisa. Quienes escuchan ese chasquido en la oscuridad entienden que la noche acaba de volverse larga."
+    emotion: {emotion: afraid, intensity: 0.25}
+    emotion_context: "Imagen inquietante del conteo frente a la puerta doméstica."
+    music_context: low-drone-tension
+    pause_after_ms: 1000
+
+  - scene: act3
+    voice: narration
+    speaker: GUARDIAN
+    text: "La tradición dice que solo tres cosas lo hacen retroceder: el chasquido de un látigo, un ají picante o el ladrido de un perro doméstico. Nada de armas modernas. Nada de bravatas. Solo lo que recuerda el castigo, el ardor y la persecución."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Regla defensiva tradicional conectada directamente con su propia maldición."
+    music_context: dark-ambient-llano
+    pause_after_ms: 950
+
+  # ── EPÍLOGO · ECO Y MORALEJA ───────────────────────────────────────────────
+  - scene: epilogue
+    voice: narration
+    speaker: GUARDIAN
+    text: "Durante generaciones, esta historia sirvió para algo muy simple: mantener la puerta cerrada cuando no toca salir. Advertir a los borrachos, a los mujeriegos y a cualquiera que piense que puede andar solo de noche sin pagar peaje."
+    emotion: {emotion: calm, intensity: 0.20}
+    emotion_context: "Lectura cultural sobria sobre la función moral y social del relato rural."
+    music_context: folklore-night-minimal
+    pause_after_ms: 900
+
+  - scene: epilogue
+    voice: narration
+    speaker: GUARDIAN
+    text: "Porque en el fondo, El Silbón no es solo un muerto buscando venganza. Es la consecuencia de una deuda que nadie quiso cobrar a tiempo, caminando en círculos bajo las estrellas."
+    emotion: {emotion: melancholic, intensity: 0.15}
+    emotion_context: "Cierre reflexivo que eleva la leyenda más allá del susto fácil."
+    music_context: dark-ambient-llano
+    pause_after_ms: 1000
+
+  - scene: epilogue
+    voice: narration
+    speaker: GUARDIAN
+    text: "Antes de cerrar la puerta, quédate con esto: en el llano, el ruido más fuerte casi nunca es el peligro. El peligro es lo que apenas se oye."
+    emotion: {emotion: calm, intensity: 0.25}
+    emotion_context: "Eco final del Guardián que devuelve al oyente al umbral."
+    music_context: dark-ambient-llano
+    pause_after_ms: 1100
+
+  - scene: epilogue
+    voice: narration
+    speaker: GUARDIAN
+    text: "Si quieres cruzar otro umbral esta semana, quédate cerca. La próxima puerta no lleva al llano."
+    emotion: {emotion: calm, intensity: 0.15}
+    emotion_context: "Invitación sutil de cierre alineada al estilo de retención del canal."
+    music_context: dark-ambient-llano
+    pause_after_ms: 1200

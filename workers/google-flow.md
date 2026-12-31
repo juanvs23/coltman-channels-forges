@@ -30,6 +30,9 @@ replaceable socket — catalogs never name the tool.
 **Shared pool:** nano2.1 + nano2-lite = **400/day combined** (not 400 each). nano3 = **150/day** separate.
 
 Routing (goal: MOSS = 0): `nano2-lite` (bulk) → `nano2.1` → `nano3` (hero/retry) → MOSS only on exhaustion/failure. Log model per image in manifest. 1 image/scene; no regen unless defect.
+- **Layered 2.5D transparency rule (measured 2026-12-28 on `El Silbón` test Short):**
+  - `nano2` (`NARWHAL` / Nano Banana 2.1): returns flat **`JPEG RGB`** (`768×1376`, solid white background even when asked for alpha) — **no native transparency**. Use for **backgrounds and full scenes** (`400/day` shared pool).
+  - `nano3` (`BELUGA_THINKING_MED` / Nano Banana 3): returns true **native `PNG RGBA`** (`1530×2720`, `66–70%` transparent alpha pixels verified) when prompted explicitly with **`pure transparent alpha background, NO scenery, NO ground, NO fog, NO checkerboard pattern`**. Do **not** ask for chroma green (`#00FF00`) — a chroma-green prompt returned a flat `.jpg`. Use `nano3` for **characters, props and 2.5D foreground layers** (`150/day` pool), composed over `nano2` backgrounds with parallax/mist/lighting in HyperFrames/HTML.
 - **Branding de canal (avatar/banner/portada):** usar **nano3** (alta calidad) cuando haya cuota; no usar lite para estos assets.
 - **Thumbnails (siempre):** pedirlos siempre a **nano3** (Nano Banana 3). Nunca usar nano2-lite/nano2.1 para thumbnails; son pieza de CTR y deben salir en máxima calidad. Regla transversal a todos los canales.
 

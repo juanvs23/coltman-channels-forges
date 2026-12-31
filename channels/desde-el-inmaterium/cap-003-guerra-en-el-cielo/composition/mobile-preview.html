@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Preview Móvil — Marquesina de Personaje · Desde el Inmaterium</title>
+<style>
+  @font-face { font-family: 'Cinzel'; src: url('../../branding/fonts/cinzel-700-normal-latin.woff2') format('woff2'); font-weight: 700; font-display: block; }
+  @font-face { font-family: 'Cinzel'; src: url('../../branding/fonts/cinzel-900-normal-latin.woff2') format('woff2'); font-weight: 900; font-display: block; }
+  @font-face { font-family: 'IM Fell English'; src: url('../../branding/fonts/imfellenglish-400-italic-latin.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: block; }
+  :root {
+    --void:#0A0A0A; --iron:#1E1B18; --bone:#F2E8D5; --parchment:#E6D8B5;
+    --gold:#D4AF37; --wax:#7A1F1C; --verdigris:#5D7F73; --steel:#B8B2A8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0c0b09; color: var(--bone); font-family: 'Cinzel', Georgia, serif; padding: 24px 28px 60px; }
+  header { max-width: 1180px; margin: 0 auto 18px; border-bottom: 1px solid rgba(212,175,55,0.28); padding-bottom: 12px; display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+  header h1 { font-size: 22px; letter-spacing: 0.08em; color: var(--bone); }
+  header span { font-size: 11px; letter-spacing: 0.2em; color: var(--gold); text-transform: uppercase; }
+  .tabs { max-width: 1180px; margin: 0 auto 22px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .tab { background: var(--iron); color: var(--steel); border: 1px solid rgba(212,175,55,0.3); padding: 9px 16px; font-family: 'Cinzel', Georgia, serif; font-size: 12px; letter-spacing: 0.1em; cursor: pointer; }
+  .tab.active, .tab:hover { background: var(--gold); color: var(--void); border-color: var(--gold); font-weight: 700; }
+  .grid { max-width: 1180px; margin: 0 auto; display: flex; gap: 36px; flex-wrap: wrap; align-items: flex-start; }
+  .col-label { font-size: 11px; letter-spacing: 0.18em; color: var(--gold); text-transform: uppercase; margin-bottom: 10px; }
+  .hint { font-family: Arial, sans-serif; font-size: 12px; color: var(--steel); margin-top: 10px; max-width: 390px; line-height: 1.45; }
+
+  /* Phone frame: realistic 390px wide mobile screen */
+  .phone {
+    width: 390px; background: #161412; border: 10px solid #2a2520; border-radius: 32px;
+    padding: 12px 10px 18px; box-shadow: 0 24px 60px rgba(0,0,0,0.85);
+  }
+  .notch { width: 110px; height: 14px; background: #0a0a0a; border-radius: 99px; margin: 0 auto 10px; }
+  .screen-169 {
+    width: 100%; aspect-ratio: 16 / 9; position: relative; overflow: hidden;
+    background: radial-gradient(circle at 65% 38%, rgba(212,175,55,0.16), transparent 55%),
+                linear-gradient(155deg, #221d18 0%, #0b0a09 100%);
+    border: 1px solid rgba(212,175,55,0.28);
+  }
+  .screen-169 img.ov { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; z-index: 3; }
+  .yt-meta { padding: 12px 6px 4px; font-family: Arial, sans-serif; }
+  .yt-meta .t { font-size: 14px; font-weight: 700; color: #f2f2f2; line-height: 1.3; }
+  .yt-meta .s { font-size: 11px; color: #aaa; margin-top: 4px; }
+  .fake-bar { height: 3px; background: rgba(255,255,255,0.2); position: absolute; left: 0; right: 0; bottom: 0; z-index: 4; }
+  .fake-bar i { display: block; width: 32%; height: 100%; background: #ff0000; }
+
+  /* 9:16 Short phone screen */
+  .screen-916 {
+    width: 100%; aspect-ratio: 9 / 16; position: relative; overflow: hidden;
+    background: radial-gradient(circle at 50% 34%, rgba(212,175,55,0.18), transparent 56%),
+                linear-gradient(160deg, #231c17 0%, #090807 100%);
+    border: 1px solid rgba(212,175,55,0.28);
+  }
+  .safe { position: absolute; inset: 8% 14% 20% 5%; border: 1px dashed rgba(212,175,55,0.34); pointer-events: none; z-index: 5; }
+  .ui-top { position: absolute; top: 10px; left: 12px; right: 12px; display: flex; justify-content: space-between; font: 700 10px Arial, sans-serif; color: rgba(255,255,255,0.75); z-index: 6; }
+  .ui-right { position: absolute; right: 8px; bottom: 110px; display: flex; flex-direction: column; gap: 14px; align-items: center; font: 9px Arial, sans-serif; color: rgba(255,255,255,0.82); z-index: 6; }
+  .ui-right .dot { width: 28px; height: 28px; border-radius: 50%; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.25); }
+  .ui-bottom { position: absolute; left: 12px; right: 56px; bottom: 18px; font-family: Arial, sans-serif; color: #fff; z-index: 6; }
+  .ui-bottom .ch { font-size: 11px; font-weight: 700; display: flex; align-items: center; gap: 6px; }
+  .ui-bottom .pill { background: #fff; color: #000; font-size: 9px; font-weight: 700; padding: 3px 8px; border-radius: 99px; }
+  .ui-bottom .desc { font-size: 11px; color: #ddd; margin-top: 5px; line-height: 1.25; }
+
+  /* Scaled mobile Short character card inside safe area */
+  .short-char {
+    position: absolute; left: 6%; right: 16%; bottom: 23%; z-index: 4;
+    display: flex; align-items: center; gap: 10px;
+    background: linear-gradient(90deg, rgba(20,18,16,0.96), rgba(30,27,24,0.86));
+    border-left: 4px solid var(--gold);
+    border-top: 1px solid rgba(212,175,55,0.42);
+    border-bottom: 1px solid rgba(212,175,55,0.42);
+    padding: 10px 12px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.8);
+  }
+  .short-char img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1.5px solid var(--gold); flex: 0 0 46px; }
+  .short-char .r { font-family: 'Cinzel', Georgia, serif; font-size: 8px; letter-spacing: 0.16em; color: var(--gold); text-transform: uppercase; }
+  .short-char .n { font-family: 'Cinzel', Georgia, serif; font-size: 20px; font-weight: 900; color: var(--bone); line-height: 1.05; }
+  .short-char .e { font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-size: 12px; color: var(--parchment); line-height: 1.2; margin-top: 2px; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Preview Móvil · Marquesina de Personaje</h1>
+    <span>Desde el Inmaterium · brand.yaml v1 · 390px viewport real</span>
+  </header>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div class="grid">
+    <div>
+      <div class="col-label">Largo 16:9 visto en móvil (390 px)</div>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen-169">
+          <img class="ov" id="ovImg" src="brand-v3-overlays/chr_01_sorekh.png" alt="Marquesina personaje" />
+          <div class="fake-bar"><i></i></div>
+        </div>
+        <div class="yt-meta">
+          <div class="t">La Guerra en el Cielo: cuando vendieron su alma para vivir</div>
+          <div class="s">Desde el Inmaterium · 27:16</div>
+        </div>
+      </div>
+      <p class="hint">La misma lámina PNG de 1920×1080 escalada a ancho real de teléfono. Fíjate en la legibilidad del nombre en <strong>Cinzel 900</strong> y el rol en oro.</p>
+    </div>
+
+    <div>
+      <div class="col-label">Short 9:16 con UI de YouTube (zona segura)</div>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen-916">
+          <div class="safe"></div>
+          <div class="ui-top"><span>Shorts</span><span>🔍 &nbsp; ⋮</span></div>
+          <div class="ui-right">
+            <div><div class="dot"></div></div>
+            <div><div class="dot"></div></div>
+            <div><div class="dot"></div></div>
+          </div>
+          <div class="short-char" id="shortCard">
+            <img id="sEmb" src="../../branding/logos/emblema-archivo-v1.jpg" alt="emblema" />
+            <div>
+              <div class="r" id="sRole"></div>
+              <div class="n" id="sName"></div>
+              <div class="e" id="sEp"></div>
+            </div>
+          </div>
+          <div class="ui-bottom">
+            <div class="ch">@DesdeElInmaterium <span class="pill">Suscribirse</span></div>
+            <div class="desc" id="sDesc"></div>
+          </div>
+        </div>
+      </div>
+      <p class="hint">Rectángulo punteado = área segura (libre de barra inferior, botones derechos y cabecera). Nada se solapa con la UI nativa de Shorts/Reels/TikTok.</p>
+    </div>
+  </div>
+
+<script>
+const DATA = [
+  { id: 'sorekh', label: 'Sorekh', png: 'brand-v3-overlays/chr_01_sorekh.png', emb: '../../branding/logos/emblema-archivo-v1.jpg',
+    role: 'Relato I · Necrontyr', name: 'SOREKH', ep: 'Escriba de los sepulcros bajos', accent: '#D4AF37',
+    desc: 'Cuando una corte inventa un enemigo en el cielo… #Warhammer40k' },
+  { id: 'menkhur', label: 'Menkhur', png: 'brand-v3-overlays/chr_02_menkhur.png', emb: '../../branding/logos/emblema-mechanicus-generado-v1.jpg',
+    role: 'Relato II · Forja', name: 'MENKHUR', ep: 'Testigo de la biotransferencia', accent: '#5D7F73',
+    desc: 'El precio real de los hornos de necrodermis… #Warhammer40k' },
+  { id: 'ilyrae', label: 'Ilyrae', png: 'brand-v3-overlays/chr_03_ilyrae.png', emb: '../../branding/logos/emblema-imperio-generado-v1.jpg',
+    role: 'Relato III · Aeldari', name: 'ILYRAE', ep: 'Guerrera del borde occidental', accent: '#D4AF37',
+    desc: 'El vencedor heredó ruinas envenenadas… #Warhammer40k' },
+  { id: 'biblio', label: 'El Bibliotecario', png: 'brand-v3-overlays/chr_04_bibliotecario.png', emb: '../../branding/logos/sello-lacre-v2.jpg',
+    role: 'Narrador del archivo', name: 'EL BIBLIOTECARIO', ep: 'Custodio fuera del tiempo lineal', accent: '#7A1F1C',
+    desc: 'Tres espejos de una guerra que rompió el cielo… #DesdeElInmaterium' },
+];
+const tabs = document.getElementById('tabs');
+function select(d) {
+  document.getElementById('ovImg').src = d.png;
+  document.getElementById('sEmb').src = d.emb;
+  document.getElementById('sRole').textContent = d.role;
+  document.getElementById('sName').textContent = d.name;
+  document.getElementById('sEp').textContent = d.ep;
+  document.getElementById('sDesc').textContent = d.desc;
+  document.getElementById('shortCard').style.borderLeftColor = d.accent;
+  [...tabs.children].forEach(b => b.classList.toggle('active', b.dataset.id === d.id));
+}
+DATA.forEach((d, i) => {
+  const b = document.createElement('button');
+  b.className = 'tab' + (i === 0 ? ' active' : '');
+  b.dataset.id = d.id;
+  b.textContent = d.label;
+  b.onclick = () => select(d);
+  tabs.appendChild(b);
+});
+select(DATA[0]);
+</script>
+</body>
+</html>
