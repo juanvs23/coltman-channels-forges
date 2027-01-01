@@ -1,0 +1,85 @@
+{
+  "agent": "upload",
+  "stage": "publish",
+  "channel": "en-contexto",
+  "channel_alias": "en-contexto",
+  "language": "es",
+  "category_id": "25",
+  "privacy": "private",
+  "uses_ai": true,
+  "long": {
+    "file": "renders/fed-tasas-trump-delivery.mp4",
+    "thumbnail": "thumbnail/thumb-1280x720.png",
+    "publish_at": "2027-01-01T00:00:00Z",
+    "title": "La Fed Desafía a Trump: Tasas Arriba, Causa Penal a Powell y el Giro de Kevin Warsh (Dic 2026)",
+    "description": "Ayer, 30 de diciembre de 2026, la Reserva Federal publicó las actas de su última reunión confirmando que casi todos sus miembros ven más subidas de tasas en 2027. Pero la historia completa empezó en enero con citaciones penales contra Jerome Powell, un Senado frenado, la llegada de Kevin Warsh (elegido por Trump) y una votación unánime de 12–0 para volver a subir la tasa.\n\nCapítulos:\n00:00 Actas de ayer (30 dic 2026) y el giro de Warsh\n00:48 Qué es la tasa de interés, dinero barato vs tasas altas\n03:30 La investigación penal contra Jerome Powell (ene–abr 2026)\n04:57 El bloqueo del Senado y la llegada de Kevin Warsh\n05:51 Votación 12–0, reacción de Trump y actas de diciembre\n07:06 Consecuencias 2027: deuda de más de $1 billón, aranceles, KPMG y LatAm\n09:02 Cierre y pregunta abierta\n\nFuentes principales: Federal Reserve (FOMC Statement 9 dic 2026, FOMC Minutes 30 dic 2026, SEP), Richmond Fed CFO Survey, reportes de prensa (PBS, The Guardian, CBS News, Newsweek, Courthouse News, KPMG/Diane Swonk).\n\n#EnContexto #ReservaFederal #Economia",
+    "tags": [
+      "reserva federal",
+      "tasas de interes",
+      "donald trump",
+      "kevin warsh",
+      "jerome powell",
+      "inflacion",
+      "economia",
+      "estados unidos",
+      "en contexto"
+    ],
+    "video_id": "uRdL6Uc5c_Y",
+    "url": "https://youtu.be/uRdL6Uc5c_Y",
+    "thumbnail_status": "uploaded"
+  },
+  "shorts": [
+    {
+      "id": "s1",
+      "file": "shorts/s1/fed-tasas-s1-delivery.mp4",
+      "linked_long": true,
+      "publish_at": "2027-01-03T00:00:00Z",
+      "title": "Cuando la fiscalía investigó penalmente al jefe de la Fed #shorts #economia",
+      "description": "En enero de 2026 la fiscalía envió citaciones de gran jurado contra la Fed. En marzo el juez anuló el caso y en abril se cerró sin cargos.\n\nVideo completo: https://youtu.be/uRdL6Uc5c_Y",
+      "tags": [
+        "ReservaFederal",
+        "JeromePowell",
+        "Trump",
+        "EnContexto",
+        "shorts"
+      ],
+      "video_id": "_GM9nCubE_U",
+      "url": "https://youtu.be/_GM9nCubE_U"
+    },
+    {
+      "id": "s2",
+      "file": "shorts/s2/fed-tasas-s2-delivery.mp4",
+      "linked_long": true,
+      "publish_at": "2027-01-05T00:00:00Z",
+      "title": "Trump puso a su propio elegido en la Fed… y le subió las tasas #shorts #economia",
+      "description": "Kevin Warsh reemplazó a Powell tras el bloqueo en el Senado. En diciembre votó 12–0 para volver a subir la tasa.\n\nVideo completo: https://youtu.be/uRdL6Uc5c_Y",
+      "tags": [
+        "KevinWarsh",
+        "ReservaFederal",
+        "Trump",
+        "EnContexto",
+        "shorts"
+      ],
+      "video_id": "s78j1A4CdcA",
+      "url": "https://youtu.be/s78j1A4CdcA"
+    },
+    {
+      "id": "s3",
+      "file": "shorts/s3/fed-tasas-s3-delivery.mp4",
+      "linked_long": true,
+      "publish_at": "2027-01-07T00:00:00Z",
+      "title": "Por qué Trump quiere tasas bajas y la Fed no cede #shorts #economia",
+      "description": "Tasas bajas mucho tiempo alimentan inflación; tasas altas encarecen hipotecas y más de un billón de dólares en intereses federales.\n\nVideo completo: https://youtu.be/uRdL6Uc5c_Y",
+      "tags": [
+        "TasasDeInteres",
+        "Inflacion",
+        "Deuda",
+        "EnContexto",
+        "shorts"
+      ],
+      "video_id": "zbJfqgOooR4",
+      "url": "https://youtu.be/zbJfqgOooR4"
+    }
+  ],
+  "channel_id": "UCzvF7EI0u0_qZHATSyBtq9g"
+}

@@ -1,0 +1,323 @@
+duration_s: 577.41
+beats:
+- id: b01
+  board: headline_board
+  line_id: L001
+  at_s: 0.0
+  on_screen_text: FOMC · Actas 30 DIC 2026 · federalreserve.gov
+  animations:
+  - motion: spawn
+    at_s: 0.4
+  - motion: highlight
+    at_s: 8.0
+- id: b02
+  board: headline_board
+  line_id: L005
+  at_s: 25.42
+  on_screen_text: 'Kevin Warsh · Chair · Nominado: Ene 2026'
+  animations:
+  - motion: slide
+    at_s: 25.62
+  - motion: verify
+    at_s: 33.42
+- id: b03
+  board: intro_board
+  line_id: L007
+  at_s: 40.08
+  on_screen_text: EN CONTEXTO · 31 DIC 2026
+  animations:
+  - motion: board_transition
+    at_s: 40.08
+- id: b04
+  board: rate_mechanics
+  line_id: L010
+  at_s: 58.45
+  on_screen_text: 'Fed Funds: 4.00%–4.25% · IORB: 4.15% · Meta: 2.0%'
+  animations:
+  - motion: spawn
+    at_s: 58.85
+  - motion: slide
+    at_s: 66.45
+- id: b05
+  board: brake_gas_diagram
+  line_id: L014
+  at_s: 83.37
+  on_screen_text: Tasa ↓ Crédito/PIB · Tasa ↑ Enfría IPC
+  animations:
+  - motion: board_transition
+    at_s: 83.37
+  - motion: bounce
+    at_s: 91.37
+- id: b06
+  board: fiscal_debt_board
+  line_id: L019
+  at_s: 115.33
+  on_screen_text: 'FY2026 · Intereses netos EE.UU.: > $1.0T'
+  animations:
+  - motion: reveal
+    at_s: 115.83
+  - motion: highlight
+    at_s: 123.33
+- id: b07
+  board: tradeoff_matrix
+  line_id: L023
+  at_s: 143.96
+  on_screen_text: 'Columna A · Dinero barato largo: IPC · Burbujas · Deuda'
+  animations:
+  - motion: board_transition
+    at_s: 143.96
+  - motion: spawn
+    at_s: 151.96
+- id: b08
+  board: tradeoff_matrix
+  line_id: L027
+  at_s: 172.78
+  on_screen_text: 'Columna B · Tasas altas largas: Hipotecas · Recesión · USD↑'
+  animations:
+  - motion: slide
+    at_s: 173.08
+  - motion: shake
+    at_s: 180.78
+- id: b08b
+  board: tradeoff_matrix
+  line_id: L030
+  at_s: 201.18
+  on_screen_text: 'Balanza FOMC · IPC ↑ vs Crédito ↓'
+  animations:
+  - motion: highlight
+    at_s: 201.58
+- id: b09
+  board: timeline_2026
+  line_id: L033
+  at_s: 224.62
+  on_screen_text: ENE 2026 · Citaciones DOJ (Jeanine Pirro) → Sede Fed
+  animations:
+  - motion: board_transition
+    at_s: 224.62
+  - motion: strike
+    at_s: 232.62
+- id: b10
+  board: timeline_2026
+  line_id: L038
+  at_s: 263.46
+  on_screen_text: 'MAR 2026 · Juez James Boasberg: "zero evidence"'
+  animations:
+  - motion: reveal
+    at_s: 263.96
+  - motion: verify
+    at_s: 271.46
+- id: b11
+  board: timeline_2026
+  line_id: L040
+  at_s: 279.94
+  on_screen_text: 24 ABR 2026 · Caso DOJ cerrado · 0 cargos · IG interno
+  animations:
+  - motion: badge_in
+    at_s: 280.34
+  - motion: check
+    at_s: 287.94
+- id: b12
+  board: senate_board
+  line_id: L046
+  at_s: 324.9
+  on_screen_text: Sen. Thom Tillis (R) · Bloqueo confirmación → 15 MAY 2026
+  animations:
+  - motion: board_transition
+    at_s: 324.9
+  - motion: shake
+    at_s: 332.9
+- id: b13
+  board: vote_scoreboard
+  line_id: L051
+  at_s: 364.0
+  on_screen_text: 'SEP +25 bps · 8–9 DIC: 12–0 · 4.00%–4.25%'
+  animations:
+  - motion: reveal
+    at_s: 364.4
+  - motion: badge_in
+    at_s: 372.0
+- id: b14
+  board: macro_drivers
+  line_id: L054
+  at_s: 387.0
+  on_screen_text: 'PIB: 2.9% (2026) / 2.5% (2027) · IA CapEx · IPC ~3.8%*'
+  animations:
+  - motion: board_transition
+    at_s: 387.0
+  - motion: type
+    at_s: 395.0
+- id: b15
+  board: clash_quote
+  line_id: L056
+  at_s: 401.21
+  on_screen_text: Truth Social · "biggest and most dangerous enemy" · Dot Plot 4.6%
+  animations:
+  - motion: error_state
+    at_s: 401.71
+  - motion: climax_build
+    at_s: 409.21
+- id: b15b
+  board: fiscal_debt_board
+  line_id: L060
+  at_s: 434.17
+  on_screen_text: Agenda 2027 · Deuda Tesoro vs Tasas altas
+  animations:
+  - motion: slide
+    at_s: 434.47
+- id: b16
+  board: cfo_survey_board
+  line_id: L064
+  at_s: 464.23
+  on_screen_text: 'Richmond Fed CFO Survey · Reembolsos aranceles: 75% caja/deuda'
+  animations:
+  - motion: board_transition
+    at_s: 464.23
+  - motion: verify
+    at_s: 472.23
+- id: b17
+  board: impact_grid
+  line_id: L068
+  at_s: 497.71
+  on_screen_text: 2027 · Tesoro · Hipotecas · USD fuerte (LatAm)
+  animations:
+  - motion: slide
+    at_s: 497.91
+  - motion: spawn
+    at_s: 505.71
+- id: b17b
+  board: specialist_board
+  line_id: L069a
+  at_s: 515.47
+  on_screen_text: 'Diane Swonk (KPMG): "hawks now own the debate" · 50 bps evaluados
+    · FOMC: 26–27 ENE 2027'
+  animations:
+  - motion: reveal
+    at_s: 515.87
+- id: b17c
+  board: closing_board
+  line_id: L071
+  at_s: 547.32
+  on_screen_text: 'Resumen 2026: Citaciones → Senado → Warsh → 12–0'
+  animations:
+  - motion: badge_in
+    at_s: 547.72
+- id: b18
+  board: closing_board
+  line_id: L074
+  at_s: 570.73
+  on_screen_text: 'PRÓXIMO: Domingo 3 ENE · Especial Semanal'
+  animations:
+  - motion: board_transition
+    at_s: 570.73
+  - motion: check
+    at_s: 576.91
+sfx_cues:
+- name: pop
+  at_s: 0.4
+  volume: 0.22
+- name: whoosh-short
+  at_s: 25.62
+  volume: 0.18
+- name: chime
+  at_s: 33.42
+  volume: 0.18
+- name: whoosh
+  at_s: 40.08
+  volume: 0.2
+- name: pop
+  at_s: 58.85
+  volume: 0.2
+- name: whoosh-short
+  at_s: 66.45
+  volume: 0.16
+- name: whoosh
+  at_s: 83.37
+  volume: 0.2
+- name: pop
+  at_s: 91.37
+  volume: 0.2
+- name: impact-bass-1
+  at_s: 115.83
+  volume: 0.2
+- name: whoosh
+  at_s: 143.96
+  volume: 0.2
+- name: pop
+  at_s: 151.96
+  volume: 0.18
+- name: whoosh-short
+  at_s: 173.08
+  volume: 0.18
+- name: error
+  at_s: 180.78
+  volume: 0.18
+- name: whoosh
+  at_s: 224.62
+  volume: 0.2
+- name: glitch-1
+  at_s: 232.62
+  volume: 0.16
+- name: impact-bass-1
+  at_s: 263.96
+  volume: 0.18
+- name: chime
+  at_s: 271.46
+  volume: 0.18
+- name: notification
+  at_s: 280.34
+  volume: 0.18
+- name: chime
+  at_s: 287.94
+  volume: 0.18
+- name: whoosh
+  at_s: 324.9
+  volume: 0.2
+- name: error
+  at_s: 332.9
+  volume: 0.16
+- name: impact-bass-1
+  at_s: 364.4
+  volume: 0.2
+- name: notification
+  at_s: 372.0
+  volume: 0.18
+- name: whoosh
+  at_s: 387.0
+  volume: 0.2
+- name: typing
+  at_s: 395.0
+  volume: 0.16
+- name: error
+  at_s: 401.71
+  volume: 0.18
+- name: riser
+  at_s: 409.21
+  volume: 0.16
+  offset_s: -10.03
+- name: whoosh-short
+  at_s: 434.47
+  volume: 0.18
+- name: whoosh
+  at_s: 464.23
+  volume: 0.2
+- name: chime
+  at_s: 472.23
+  volume: 0.18
+- name: whoosh-short
+  at_s: 497.91
+  volume: 0.18
+- name: pop
+  at_s: 505.71
+  volume: 0.18
+- name: impact-bass-1
+  at_s: 515.87
+  volume: 0.18
+- name: notification
+  at_s: 547.72
+  volume: 0.18
+- name: whoosh
+  at_s: 570.73
+  volume: 0.2
+- name: chime
+  at_s: 576.91
+  volume: 0.18

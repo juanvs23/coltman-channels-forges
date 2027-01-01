@@ -1,0 +1,90 @@
+{
+  "agent": "verifier",
+  "stage": "verify",
+  "regime": "current-affairs",
+  "verdict": "pass_with_gaps",
+  "claims": [
+    {
+      "id": "c1",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "federalreserve.gov (FOMC Statement, 2026-12-09)",
+      "verified_quote": "Economic activity is expanding at a strong pace. ... Inflation remains elevated.",
+      "note": "12-0 unanimous +25 bps hike to 4.00%-4.25%; IORB 4.15% effective Dec 10, 2026."
+    },
+    {
+      "id": "c2",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "federalreserve.gov (FOMC Minutes, released 2026-12-30)",
+      "verified_quote": "With regard to the outlook for monetary policy beyond the current meeting, almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks.",
+      "note": "Second hike of 2026 after September; SEP GDP 2.9% (2026) / 2.5% (2027), dot-plot median 4.6%."
+    },
+    {
+      "id": "c3",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "courthousenews.com / pbs.org / theguardian.com (DOJ probe of Jerome Powell, Jan-Apr 2026)",
+      "verified_quote": "essentially zero evidence ... harass and pressure",
+      "note": "Subpoenas issued Jan 2026 by D.C. U.S. Attorney Jeanine Pirro; quashed Mar 2026 by Judge James Boasberg; dropped Apr 24, 2026; AG Todd Blanche confirmed no reopening."
+    },
+    {
+      "id": "c4",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "n_a",
+      "figures_check": "exact",
+      "verified_locator": "pbs.org / aei.org / theguardian.com (Kevin Warsh nomination & Sen. Thom Tillis hold)",
+      "verified_quote": "",
+      "note": "Powell Chair term ended May 15, 2026; Trump nominated Kevin Warsh in Jan 2026; Tillis held confirmation until DOJ probe closed."
+    },
+    {
+      "id": "c5",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "verbatim_match",
+      "figures_check": "exact",
+      "verified_locator": "cbsnews.com / newsweek.com / fool.com (Trump Dec 2026 reactions)",
+      "verified_quote": "doing everything possible to kill the potentially Greatest Economy in the History of America",
+      "note": "Also labeled Fed 'biggest and most dangerous enemy' and criticized Warsh/board as 'political' (assertion separated from record)."
+    },
+    {
+      "id": "c6",
+      "status": "verified",
+      "locator_check": "specific_live",
+      "quote_check": "n_a",
+      "figures_check": "exact",
+      "verified_locator": "fortune.com / ceoeconomy.com / cointribune.com (FY2026 net interest & Richmond Fed CFO Survey)",
+      "verified_quote": "",
+      "note": "FY2026 net federal interest >$1T; ~75% of tariff refunds directed to cash/debt paydowns instead of price cuts."
+    },
+    {
+      "id": "c7",
+      "status": "unverified",
+      "locator_check": "missing",
+      "quote_check": "n_a",
+      "figures_check": "n_a",
+      "verified_locator": "",
+      "verified_quote": "",
+      "note": "Secondary coverage cites inflation near 3.7%-3.8%; narration must keep it attributed ('cerca de') without claiming a specific BLS release month."
+    }
+  ],
+  "fixes": [],
+  "gaps_added": [
+    "Keep inflation figure framed as approximate (~3.7%-3.8% per press coverage) until primary BLS/BEA table is attached.",
+    "Do not quote exact Truth Social post timestamps or specific LatAm FX rates."
+  ],
+  "research_requests": [
+    {
+      "claim_id": "c7",
+      "missing": "Primary BLS/BEA CPI or PCE release URL for exact December 2026 inflation reading."
+    }
+  ],
+  "blocking_defects": []
+}

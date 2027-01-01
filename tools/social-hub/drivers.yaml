@@ -1,0 +1,68 @@
+# Declarative browser drivers for tools/social-hub/ (ZERO Developer App / ZERO Graph API).
+# Adding a new destination = 1 entry in workers/platforms.yaml + 1 block here.
+
+drivers:
+  facebook_reels:
+    label: "Facebook Reels (Meta Business Suite)"
+    login_url: "https://business.facebook.com"
+    composer_url: "https://business.facebook.com/latest/reels_composer"
+    page_param: "asset_id"
+    open_composer_text: ["^(crear reel|create reel)$", "(crear reel|create reel)"]
+    upload_button_text: ["^(agregar video|añadir video|add video|subir video)$", "(agregar video|añadir video|add video)"]
+    next_button_text: ["^(siguiente|next)$"]
+    schedule_option_text: ["^(programar|schedule)$", "(programar|schedule)"]
+    confirm_schedule_text: ["^(programar|schedule|publicar|share)$"]
+    caption_key: "caption"
+    followup_key: "first_comment"
+    followup_label: "FIRST COMMENT"
+    caption_selectors:
+      - "div[role='textbox'][aria-label*='descri' i]"
+      - "div[role='textbox'][aria-label*='caption' i]"
+      - "div[role='textbox'][contenteditable='true']"
+    auth_block_tokens: ["login", "checkpoint", "two_step"]
+    notes: "Review AI label toggle & schedule date in browser before clicking Publish/Schedule."
+
+  tiktok:
+    label: "TikTok Studio"
+    login_url: "https://www.tiktok.com/login"
+    composer_url: "https://www.tiktok.com/tiktokstudio/upload"
+    page_param: null
+    open_composer_text: []
+    caption_key: "title"
+    followup_key: null
+    followup_label: null
+    caption_selectors:
+      - "div[contenteditable='true'][role='combobox']"
+      - "div[contenteditable='true'][data-text]"
+      - "div[contenteditable='true']"
+    auth_block_tokens: ["login", "verify", "captcha"]
+    notes: "Enable 'AI-generated content' toggle in TikTok Studio before clicking Post/Schedule."
+
+  # Expandable blueprints (activate by adding auth_setup session & uncommenting selectors):
+  # instagram_reels:
+  #   label: "Instagram Reels (Web / Business Suite)"
+  #   login_url: "https://www.instagram.com/accounts/login/"
+  #   composer_url: "https://www.instagram.com/"
+  #   caption_key: "caption"
+  #   followup_key: null
+  #   caption_selectors: ["div[role='textbox'][aria-label*='caption' i]"]
+  #   auth_block_tokens: ["login", "challenge"]
+  #
+  # threads:
+  #   label: "Threads Web"
+  #   login_url: "https://www.threads.net/login"
+  #   composer_url: "https://www.threads.net/"
+  #   caption_key: "text"
+  #   followup_key: null
+  #   caption_selectors: ["div[role='textbox'][contenteditable='true']"]
+  #   auth_block_tokens: ["login"]
+  #
+  # x:
+  #   label: "X (Twitter) Web"
+  #   login_url: "https://x.com/i/flow/login"
+  #   composer_url: "https://x.com/compose/post"
+  #   caption_key: "post_text"
+  #   followup_key: "reply_text"
+  #   followup_label: "REPLY (paste URL here, NOT main post)"
+  #   caption_selectors: ["div[data-testid='tweetTextarea_0']"]
+  #   auth_block_tokens: ["login", "challenge"]

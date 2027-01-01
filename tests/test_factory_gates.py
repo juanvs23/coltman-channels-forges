@@ -150,7 +150,7 @@ def main() -> int:
         bad_pub.parent.mkdir(parents=True)
         bad_pub.write_text(json.dumps({
             "channel": "tecnologia-sin-humo",
-            "long": {"file": "a.mp4", "title": "T", "description": "D"},
+            "long": {"file": "a.mp4", "title": "T", "description": "deuda > $1T"},
             "shorts": [],
         }), encoding="utf-8")
         rp = _run([
@@ -161,7 +161,8 @@ def main() -> int:
             "python3", "tools/publish_episode.py", str(bad_pub),
         ])
         assert rp.returncode != 0 and "shorts count 0 < required 3" in rp.stdout, rp.stdout + rp.stderr
-    print("PASS [5/9] publish_episode manifest_integrity (refuses lone-long)")
+        assert "forbidden '<' or '>'" in rp.stdout, rp.stdout + rp.stderr
+    print("PASS [5/9] publish_episode manifest_integrity (refuses lone-long + '<'/'>')")
 
     # 6. new_episode scaffold smoke test + generated shorts-scripts passes lint
     with tempfile.TemporaryDirectory() as td:

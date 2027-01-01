@@ -44,6 +44,15 @@ STOPWORDS = {
     "have", "has", "not", "but", "you", "your", "our", "their", "into", "over",
 }
 
+# Internal production/scheduling labels that must NEVER appear on viewer-facing canvas text.
+FORBIDDEN_INTERNAL_LABELS = re.compile(
+    r"\b("
+    r"evergreen|pizarra\s+editorial|registro\s+verificado|placeholder|"
+    r"tbd|todo|draft|borrador|piloto|pilot|slot"
+    r")\b",
+    re.IGNORECASE,
+)
+
 
 def _load_yaml(p: Path) -> dict:
     return yaml.safe_load(p.read_text(encoding="utf-8")) or {}
@@ -168,8 +177,17 @@ def lint_canvas(
             elif not narr_text:
                 narr_text = seg_lines[str(line_id)]
 
-        # Anti-calco: screen text must not parrot narration
+        # Anti-slop: block internal production/scheduling labels on viewer-facing text
         screen_text = str(beat.get("on_screen_text") or "").strip()
+        if screen_text:
+            m_internal = FORBIDDEN_INTERNAL_LABELS.search(screen_text)
+            if m_internal:
+                violations.append(
+                    f"beat '{bid}': on_screen_text leaks internal label '{m_internal.group(0)}' "
+                    f"(viewer-facing canvas text must be editorial copy, never production metadata)"
+                )
+
+        # Anti-calco: screen text must not parrot narration
         if screen_text and narr_text:
             s_toks = _tokenize(screen_text)
             n_toks = _tokenize(narr_text)

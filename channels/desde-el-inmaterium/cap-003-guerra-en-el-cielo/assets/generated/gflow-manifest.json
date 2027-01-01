@@ -7,11 +7,12 @@
     "render_s": 74.5
   },
   "p04_sorekh_scribe_tombs": {
+    "mode": "t2i",
     "model": "nano21",
     "status": "ok",
     "file": "p04_sorekh_scribe_tombs.jpg",
-    "kb": 219,
-    "render_s": 71.4
+    "kb": 164,
+    "render_s": 54.5
   },
   "p05_dying_star_sky": {
     "model": "nano21",
@@ -63,11 +64,12 @@
     "render_s": 73.1
   },
   "p12_menkhur_hammer_bench": {
+    "mode": "t2i",
     "model": "nano21",
     "status": "ok",
     "file": "p12_menkhur_hammer_bench.jpg",
-    "kb": 218,
-    "render_s": 69.9
+    "kb": 170,
+    "render_s": 46.8
   },
   "p13_star_god_emissary": {
     "model": "nano21",
@@ -126,11 +128,12 @@
     "render_s": 71.6
   },
   "p21_ilyrae_sentinel": {
+    "mode": "t2i",
     "model": "nano21",
     "status": "ok",
     "file": "p21_ilyrae_sentinel.jpg",
-    "kb": 209,
-    "render_s": 68.0
+    "kb": 200,
+    "render_s": 46.5
   },
   "p22_immaterium_breach": {
     "model": "nano21",

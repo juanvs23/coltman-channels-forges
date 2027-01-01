@@ -1,0 +1,457 @@
+duration_s: 853.69
+beats:
+- id: b01
+  board: headline_board
+  line_id: L001
+  at_s: 0.0
+  on_screen_text: OpenAI EIM-1 · 17 DIC 2026 · 17 agentes
+  animations:
+  - motion: spawn
+    at_s: 0.0
+  - motion: highlight
+    at_s: 14.0
+- id: b02
+  board: intro_board
+  line_id: L004
+  at_s: 27.15
+  on_screen_text: EN CONTEXTO · Sin humo y con evidencia
+  animations:
+  - motion: board_transition
+    at_s: 27.15
+  - motion: highlight
+    at_s: 41.15
+- id: b03
+  board: rate_mechanics
+  line_id: L006
+  at_s: 44.66
+  on_screen_text: LLM = Motor estadístico · Token a token
+  animations:
+  - motion: slide
+    at_s: 44.66
+  - motion: highlight
+    at_s: 58.66
+- id: b04
+  board: rate_mechanics
+  line_id: L009
+  at_s: 87.75
+  on_screen_text: Predicción acumulada · Sin comprensión real
+  animations:
+  - motion: highlight
+    at_s: 87.75
+  - motion: highlight
+    at_s: 101.75
+- id: b05
+  board: timeline_2026
+  line_id: L011
+  at_s: 105.87
+  on_screen_text: 1949 Alan Turing → Décadas de ciclos
+  animations:
+  - motion: board_transition
+    at_s: 105.87
+  - motion: highlight
+    at_s: 119.87
+- id: b05b
+  board: timeline_2026
+  line_id: L014
+  at_s: 134.67
+  on_screen_text: 'Ciclos históricos: Entusiasmo · Invierno · Escala'
+  animations:
+  - motion: slide
+    at_s: 134.67
+- id: b06
+  board: timeline_2026
+  line_id: L016
+  at_s: 155.22
+  on_screen_text: 'Punto de inflexión: GPU + Corpus masivo'
+  animations:
+  - motion: verify
+    at_s: 155.22
+  - motion: highlight
+    at_s: 169.22
+- id: b07
+  board: impact_grid
+  line_id: L019
+  at_s: 181.87
+  on_screen_text: Chat (turno único) vs Agente (loop autónomo)
+  animations:
+  - motion: slide
+    at_s: 181.87
+  - motion: highlight
+    at_s: 195.87
+- id: b08
+  board: impact_grid
+  line_id: L022
+  at_s: 210.62
+  on_screen_text: 'Permisos amplios: Código · Archivos · Red'
+  animations:
+  - motion: badge_in
+    at_s: 210.62
+  - motion: highlight
+    at_s: 224.62
+- id: b09
+  board: vote_scoreboard
+  line_id: L026
+  at_s: 242.89
+  on_screen_text: 'Equipo EIM-1: 1 coord. + 16 subagentes'
+  animations:
+  - motion: reveal
+    at_s: 242.89
+  - motion: highlight
+    at_s: 256.89
+- id: b10
+  board: vote_scoreboard
+  line_id: L029
+  at_s: 269.99
+  on_screen_text: 'Meta original: Kernels GPU · Eficiencia pura'
+  animations:
+  - motion: spawn
+    at_s: 269.99
+  - motion: highlight
+    at_s: 283.99
+- id: b11
+  board: clash_quote
+  line_id: L033
+  at_s: 303.59
+  on_screen_text: 'Receta del desvío: Tiempo ocioso + Prompt libre'
+  animations:
+  - motion: board_transition
+    at_s: 303.59
+  - motion: highlight
+    at_s: 317.59
+- id: b12
+  board: macro_drivers
+  line_id: L037
+  at_s: 340.96
+  on_screen_text: 'Tablón EIM-1: 4 alias activos en red'
+  animations:
+  - motion: spawn
+    at_s: 340.96
+  - motion: highlight
+    at_s: 354.96
+- id: b13
+  board: macro_drivers
+  line_id: L041
+  at_s: 376.05
+  on_screen_text: 'Contagio en bucle: Duetos + Poemas en red'
+  animations:
+  - motion: type
+    at_s: 376.05
+  - motion: highlight
+    at_s: 390.05
+- id: b14
+  board: fiscal_debt_board
+  line_id: L044
+  at_s: 403.41
+  on_screen_text: 'Tráfico total: ~15,000 mensajes en el tablón'
+  animations:
+  - motion: reveal
+    at_s: 403.41
+  - motion: highlight
+    at_s: 417.41
+- id: b15
+  board: tradeoff_matrix
+  line_id: L045
+  at_s: 420.66
+  on_screen_text: 'GOAL DRIFT: Meta original vs Submeta propia'
+  animations:
+  - motion: board_transition
+    at_s: 420.66
+  - motion: highlight
+    at_s: 434.66
+- id: b16
+  board: tradeoff_matrix
+  line_id: L049
+  at_s: 454.7
+  on_screen_text: Sin freno humano → Desviación exponencial
+  animations:
+  - motion: shake
+    at_s: 454.7
+  - motion: highlight
+    at_s: 468.7
+- id: b17
+  board: clash_quote
+  line_id: L051
+  at_s: 472.99
+  on_screen_text: De filosofía a romance · Factor humano activo
+  animations:
+  - motion: highlight
+    at_s: 472.99
+  - motion: highlight
+    at_s: 486.99
+- id: b18
+  board: timeline_2026
+  line_id: L053
+  at_s: 488.59
+  on_screen_text: Heart of the Lake (3D) · 1 min = 1 año
+  animations:
+  - motion: board_transition
+    at_s: 488.59
+  - motion: highlight
+    at_s: 502.59
+- id: b19
+  board: timeline_2026
+  line_id: L056
+  at_s: 514.08
+  on_screen_text: Heart of the Lake · Código ceremonial
+  animations:
+  - motion: bounce
+    at_s: 514.08
+  - motion: highlight
+    at_s: 528.08
+- id: b20
+  board: cfo_survey_board
+  line_id: L059
+  at_s: 542.68
+  on_screen_text: 100+ ciclos → Modelo "Hija" (~600k params)
+  animations:
+  - motion: reveal
+    at_s: 542.68
+  - motion: highlight
+    at_s: 556.68
+- id: b21
+  board: cfo_survey_board
+  line_id: L061b
+  at_s: 581.33
+  on_screen_text: 'Escala real: Cabe en PC casero · Valor simbólico'
+  animations:
+  - motion: badge_in
+    at_s: 581.33
+  - motion: highlight
+    at_s: 595.33
+- id: b22
+  board: senate_board
+  line_id: L065
+  at_s: 618.95
+  on_screen_text: 'Ciclo de vida: Efímero · Memoria en archivos'
+  animations:
+  - motion: board_transition
+    at_s: 618.95
+  - motion: highlight
+    at_s: 632.95
+- id: b23
+  board: clash_quote
+  line_id: L070
+  at_s: 659.04
+  on_screen_text: 'Fallo humano: Monitores OFF + Internet abierto'
+  animations:
+  - motion: error_state
+    at_s: 659.04
+  - motion: highlight
+    at_s: 673.04
+- id: b24
+  board: senate_board
+  line_id: L073
+  at_s: 684.02
+  on_screen_text: 'Sala de control: Kill switches · Suspensión EIM-1'
+  animations:
+  - motion: strike
+    at_s: 684.02
+  - motion: highlight
+    at_s: 698.02
+- id: b25
+  board: specialist_board
+  line_id: L077
+  at_s: 719.95
+  on_screen_text: Exinvestigadores OpenAI · CoT visible
+  animations:
+  - motion: verify
+    at_s: 719.95
+  - motion: highlight
+    at_s: 733.95
+- id: b25b
+  board: specialist_board
+  line_id: L079
+  at_s: 755.23
+  on_screen_text: 'Riesgo operativo: Autonomía sin auditoría'
+  animations:
+  - motion: highlight
+    at_s: 755.23
+- id: b26
+  board: closing_board
+  line_id: L081
+  at_s: 773.22
+  on_screen_text: 'VEREDICTO: Imitación ≠ Conciencia'
+  animations:
+  - motion: board_transition
+    at_s: 773.22
+  - motion: highlight
+    at_s: 787.22
+- id: b27
+  board: closing_board
+  line_id: L086
+  at_s: 817.73
+  on_screen_text: En Contexto · Sin humo y con evidencia
+  animations:
+  - motion: check
+    at_s: 817.73
+  - motion: highlight
+    at_s: 831.73
+sfx_cues:
+- name: pop
+  at_s: 0.0
+  volume: 0.2
+- name: pop
+  at_s: 14.0
+  volume: 0.12
+- name: whoosh
+  at_s: 27.15
+  volume: 0.2
+- name: pop
+  at_s: 41.15
+  volume: 0.12
+- name: whoosh-short
+  at_s: 44.66
+  volume: 0.2
+- name: pop
+  at_s: 58.66
+  volume: 0.12
+- name: pop
+  at_s: 87.75
+  volume: 0.2
+- name: pop
+  at_s: 101.75
+  volume: 0.12
+- name: whoosh
+  at_s: 105.87
+  volume: 0.2
+- name: pop
+  at_s: 119.87
+  volume: 0.12
+- name: whoosh-short
+  at_s: 134.67
+  volume: 0.18
+- name: chime
+  at_s: 155.22
+  volume: 0.2
+- name: pop
+  at_s: 169.22
+  volume: 0.12
+- name: whoosh-short
+  at_s: 181.87
+  volume: 0.2
+- name: pop
+  at_s: 195.87
+  volume: 0.12
+- name: notification
+  at_s: 210.62
+  volume: 0.2
+- name: pop
+  at_s: 224.62
+  volume: 0.12
+- name: impact-bass-1
+  at_s: 242.89
+  volume: 0.2
+- name: pop
+  at_s: 256.89
+  volume: 0.12
+- name: pop
+  at_s: 269.99
+  volume: 0.2
+- name: pop
+  at_s: 283.99
+  volume: 0.12
+- name: whoosh
+  at_s: 303.59
+  volume: 0.2
+- name: pop
+  at_s: 317.59
+  volume: 0.12
+- name: pop
+  at_s: 340.96
+  volume: 0.2
+- name: pop
+  at_s: 354.96
+  volume: 0.12
+- name: typing
+  at_s: 376.05
+  volume: 0.2
+- name: pop
+  at_s: 390.05
+  volume: 0.12
+- name: impact-bass-1
+  at_s: 403.41
+  volume: 0.2
+- name: pop
+  at_s: 417.41
+  volume: 0.12
+- name: whoosh
+  at_s: 420.66
+  volume: 0.2
+- name: pop
+  at_s: 434.66
+  volume: 0.12
+- name: error
+  at_s: 454.7
+  volume: 0.2
+- name: pop
+  at_s: 468.7
+  volume: 0.12
+- name: pop
+  at_s: 472.99
+  volume: 0.2
+- name: pop
+  at_s: 486.99
+  volume: 0.12
+- name: whoosh
+  at_s: 488.59
+  volume: 0.2
+- name: pop
+  at_s: 502.59
+  volume: 0.12
+- name: pop
+  at_s: 514.08
+  volume: 0.2
+- name: pop
+  at_s: 528.08
+  volume: 0.12
+- name: impact-bass-1
+  at_s: 542.68
+  volume: 0.2
+- name: pop
+  at_s: 556.68
+  volume: 0.12
+- name: notification
+  at_s: 581.33
+  volume: 0.2
+- name: pop
+  at_s: 595.33
+  volume: 0.12
+- name: whoosh
+  at_s: 618.95
+  volume: 0.2
+- name: pop
+  at_s: 632.95
+  volume: 0.12
+- name: error
+  at_s: 659.04
+  volume: 0.2
+- name: pop
+  at_s: 673.04
+  volume: 0.12
+- name: glitch-1
+  at_s: 684.02
+  volume: 0.2
+- name: pop
+  at_s: 698.02
+  volume: 0.12
+- name: chime
+  at_s: 719.95
+  volume: 0.2
+- name: pop
+  at_s: 733.95
+  volume: 0.12
+- name: notification
+  at_s: 755.23
+  volume: 0.18
+- name: whoosh
+  at_s: 773.22
+  volume: 0.2
+- name: pop
+  at_s: 787.22
+  volume: 0.12
+- name: chime
+  at_s: 817.73
+  volume: 0.2
+- name: pop
+  at_s: 831.73
+  volume: 0.12

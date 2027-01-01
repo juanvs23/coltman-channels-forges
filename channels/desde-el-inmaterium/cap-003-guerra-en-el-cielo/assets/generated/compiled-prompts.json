@@ -10,296 +10,56 @@
     "channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg",
     "channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v2.jpg"
   ],
-  "plate_count": 26,
-  "host_shot_count": 5,
-  "effective_min_plates": 26,
-  "experiment": null,
-  "violations_overridden": [],
+  "plate_count": 3,
+  "host_shot_count": 0,
+  "effective_min_plates": 25,
+  "experiment": {
+    "overridden_layer": "contract_gate",
+    "reason": "regen 3 leaked non-host plates p04/p12/p21",
+    "date": "2026-12-31"
+  },
+  "violations_overridden": [
+    "plate count 3 < required minimum 25 (min_plates_long=25, duration_gate=0)",
+    "require_host_in_episode=true, but zero shots/beats put the host on screen (set host: true, presenter_on_screen: true/<id>, or include host ID in on_stage)"
+  ],
   "prompts": [
-    {
-      "id": "p01_host_prologo",
-      "scene": "prologo",
-      "host": true,
-      "on_stage": [],
-      "voice_mode": "on_camera",
-      "reference_image": "channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg",
-      "generation_mode": "i2i",
-      "prompt": "Medium shot of an aged weathered inquisitor-chronicler wearing a crimson hooded robe with gold filigree trim, brass ocular monocle on a chain, skull-and-iron pendant and red wax purity seals on parchment ribbons, seated beside flickering tallow candles in a towering gothic stone archive filled with chained leather tomes, looking gravely toward the viewer. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. recurring host reference: channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p02_archive_codex_stars",
-      "scene": "prologo",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Overhead close-up of a massive brass-bound ancient parchment codex open on a carved obsidian lectern illuminated by warm tallow candlelight, geometric celestial diagrams drawn in gold ink and faded crimson wax seals, floating candle embers in deep shadows. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p03_necrontyr_necropolis",
-      "scene": "relato-1",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Wide establishing shot of colossal ancient obsidian pyramidal necropolis spires rising above black mineral ash dunes under a huge pale dying sun, silhouettes of gaunt robed scribes crossing a stone causeway in the foreground, austere gothic monumentality. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
     {
       "id": "p04_sorekh_scribe_tombs",
       "scene": "relato-1",
       "host": false,
-      "on_stage": [],
+      "on_stage": [
+        "sorekh"
+      ],
       "voice_mode": "vo",
       "reference_image": null,
       "generation_mode": "t2i",
-      "prompt": "Medium shot of a gaunt pale ancient scribe in weathered bronze-trimmed dark linen robes carving tally lines into a heavy obsidian grave stele inside a shadowed necropolis courtyard, harsh diagonal sunlight from a dying pale star, somber quiet mood. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p05_dying_star_sky",
-      "scene": "relato-1",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Dramatic upward wide shot of a bloated sickly pale-amber dying star looming over jagged dark basalt monoliths and cracked stone balconies, ash drifting across the oppressive sky, ominous mythic scale. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p06_triarch_court_hall",
-      "scene": "relato-1",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Wide interior shot of a monumental brutalist stone throne hall flanked by towering ribbed obsidian pillars, three distant shadowed aristocratic silhouettes seated on high stepped daises above silent ranks of gaunt courtiers, warm brazier embers against cold slate. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p07_envoy_vessel_departure",
-      "scene": "relato-1",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Wide low-angle shot of an angular crescent-shaped dark bronze ancient starship rising slowly from a stone launch terrace above a dust-choked necropolis, small hooded figures watching from the parapet. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p08_herald_plaza_proclamation",
-      "scene": "relato-1",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Dramatic wide shot of a vast brutalist stone plaza packed with thousands of gaunt hooded figures raising bronze spears beneath a high stone balcony lit by blazing iron braziers, swirling dusk ash and tense unified anger. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p09_sorekh_new_tablet",
-      "scene": "relato-1",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Close-up atmospheric shot of weathered hands holding a bronze chisel over a fresh dark stone tablet beside a flickering oil lamp at night, deep incised geometric grooves, solemn shadowed background of stacked ancestral steles. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p10_host_intervencion_1",
-      "scene": "relato-1-intervencion",
-      "host": true,
-      "on_stage": [],
-      "voice_mode": "on_camera",
-      "reference_image": "channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg",
-      "generation_mode": "i2i",
-      "prompt": "Medium-close portrait of the aged inquisitor-chronicler in crimson hooded robe with gold filigree trim, brass monocle on a chain and red wax purity seals, standing beside a tall wooden lectern holding a rolled parchment scroll inside the vaulted gothic stone archive, leaning slightly forward with a sober judging expression lit by warm candlelight. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. recurring host reference: channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p11_forge_city_ash",
-      "scene": "relato-2",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Wide shot of a colossal subterranean industrial forge-city cut into dark basalt cliffs, smokestacks belching heavy amber ash haze, iron catwalks suspended over glowing molten troughs, austere gothic industrial architecture. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
+      "prompt": "Medium shot of a gaunt pale ancient mortal scribe carving tally lines into a heavy obsidian grave stele inside a shadowed necropolis courtyard, harsh diagonal sunlight from a dying pale star, somber quiet grimdark sci-fi monumentality, distinctly NOT an inquisitor. characters: sorekh: visual fidelity: era_social, faction: Necrontyr, era/social context: ancient pre-biotransference Necrontyr tomb scribe under a dying pale star; gaunt ash-pale mortal humanoid, dark linen and weathered obsidian-bronze robes, no robotic metal, no inquisitor robe or monocle, thin weary scholar with shaved head, dark mineral-ash kohl under exhausted eyes, stained fingers holding a bronze chisel. setting: shadowed Necrontyr obsidian pyramidal necropolis courtyard under harsh diagonal sunlight from a bloated dying pale star, drifting black ash. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
       "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
     },
     {
       "id": "p12_menkhur_hammer_bench",
       "scene": "relato-2",
       "host": false,
-      "on_stage": [],
+      "on_stage": [
+        "menkhur"
+      ],
       "voice_mode": "vo",
       "reference_image": null,
       "generation_mode": "t2i",
-      "prompt": "Medium shot of a tired older craftsman in scorched dark leather apron standing over an iron anvil inside a dim forge chamber, embers drifting through cold shafts of air, heavy hanging chains and tarnished tools. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p13_star_god_emissary",
-      "scene": "relato-2",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Eerie low-angle wide shot of a tall faceless silhouette wreathed in pale shimmering sickly gold-green starlight standing before kneeling ancient nobles on a vast obsidian dais, oppressive chiaroscuro shadows, cosmic unease. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p14_furnace_march_queue",
-      "scene": "relato-2",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Monumental wide shot of long silent lines of gaunt robed civilians walking down a dark stone ramp toward the towering arched mouth of a roaring subterranean biotransfer furnace spilling pale emerald-gold glare into swirling ash smoke. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p15_young_brother_amulet",
-      "scene": "relato-2",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Emotional medium-close shot of a small hand-carved wooden amulet clutched tightly inside dusty weathered fingers above the edge of a dark stone gallery overlooking glowing furnace flames far below, poignant warm-cold contrast. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p16_living_metal_exit",
-      "scene": "relato-2",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Dramatic wide shot of tall silent antique-iron skeletal automaton figures stepping out of billowing green-gold furnace smoke onto cold dark stone grates, faint cold emerald eye glints, rigid motionless symmetry. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p17_wooden_amulet_floor",
-      "scene": "relato-2",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Intimate cinematic close-up of a single small weathered carved wooden amulet resting alone on a dark scratched obsidian metal floor beside faint ash dust, single soft shaft of pale gold light across cold iron, stark melancholic stillness. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p18_immortal_legions_plain",
-      "scene": "relato-2",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Sweeping wide shot of endless geometric ranks of dark-iron skeletal warrior legions standing motionless across a barren basalt plain beneath a dark bruised starless sky, cold silver-gold rim lighting. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p19_host_intervencion_2",
-      "scene": "relato-2-intervencion",
-      "host": true,
-      "on_stage": [],
-      "voice_mode": "on_camera",
-      "reference_image": "channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg",
-      "generation_mode": "i2i",
-      "prompt": "Side-angle medium shot of the aged inquisitor-chronicler in crimson hooded robe with gold filigree and brass monocle resting one gloved hand on a heavy chained leather tome at a carved gothic desk, looking down thoughtfully in flickering candle shadow, quiet mournful tone. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. recurring host reference: channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p20_webway_gates",
-      "scene": "relato-3",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Grand wide shot of towering graceful ivory bone-white alien archways suspended inside a shimmering translucent dimensional tunnel of muted verdigris, emerald and pale gold mist, immense ancient gothic-alien scale. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
+      "prompt": "Medium shot of a tired older mortal forge craftsman in a scorched dark leather apron standing over a scarred iron anvil inside a dim subterranean basalt forge chamber, embers drifting through cold shafts of air, heavy hanging chains and tarnished tools, distinctly NOT an inquisitor. characters: menkhur: visual fidelity: era_social, faction: Necrontyr, era/social context: ancient pre-biotransference Necrontyr subterranean industrial forge craftsman; gaunt soot-covered mortal humanoid in scorched leather apron and bronze tool belt, no robotic metal, no inquisitor robe or monocle, broad-shouldered tired older mortal smith with soot on brow, gaunt cheeks, ash-dust hair tied back. setting: dim subterranean basalt industrial forge chamber with iron anvil, hanging chains, glowing molten amber troughs, heavy ash haze. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
       "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
     },
     {
       "id": "p21_ilyrae_sentinel",
       "scene": "relato-3",
       "host": false,
-      "on_stage": [],
+      "on_stage": [
+        "ilyrae"
+      ],
       "voice_mode": "vo",
       "reference_image": null,
       "generation_mode": "t2i",
-      "prompt": "Medium-wide shot of a tall slender ancient alien warrior in sleek weathered ivory and muted gold armor holding a long graceful spear on a shattered cliff parapet overlooking a burning distant nebula, stoic exhausted posture. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p22_immaterium_breach",
-      "scene": "relato-3",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Vast epic cosmic shot of a colossal jagged dimensional rift tearing open deep black space, boiling violet crimson and dark gold psychic storm clouds engulfing tiny crescent warships near the breach, cosmic horror grandeur. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p23_broken_altar_ruins",
-      "scene": "relato-3",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Atmospheric wide shot of a shattered graceful ivory and tarnished-gold alien citadel abandoned in dead silence atop a jagged dark cliff, a broken stone altar in the foreground covered in drifting pale dust, overcast starlight. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p24_shattered_star_prison",
-      "scene": "relato-3",
-      "host": false,
-      "on_stage": [],
-      "voice_mode": "vo",
-      "reference_image": null,
-      "generation_mode": "t2i",
-      "prompt": "Dramatic wide shot of a colossal dark iron geometric prison vault floating in void space, cracked black pillars holding a flickering caged shard of pale emerald-gold lightning, stark gothic sci-fi silhouettes. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p25_host_intervencion_3",
-      "scene": "relato-3-intervencion",
-      "host": true,
-      "on_stage": [],
-      "voice_mode": "on_camera",
-      "reference_image": "channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg",
-      "generation_mode": "i2i",
-      "prompt": "Close-medium portrait of the aged inquisitor-chronicler in crimson hooded robe with gold filigree, brass monocle catching a warm candle reflection, three tall dark tallow candles burning softly in the foreground inside the vaulted stone archive, intense solemn gaze. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. recurring host reference: channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
-      "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
-    },
-    {
-      "id": "p26_host_epilogo_archive",
-      "scene": "epilogo",
-      "host": true,
-      "on_stage": [],
-      "voice_mode": "on_camera",
-      "reference_image": "channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg",
-      "generation_mode": "i2i",
-      "prompt": "Pull-back wide atmospheric shot of the aged inquisitor-chronicler in crimson hooded robe seated small at his carved oak desk beneath colossal soaring vaulted gothic stone arches and endless shelves of chained tomes receding into obsidian darkness, warm candles glowing like distant stars, timeless closing frame. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. recurring host reference: channels/desde-el-inmaterium/branding/inquisidor-biblioteca-v1.jpg. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
+      "prompt": "Medium-wide shot of a tall slender ancient alien warrior with long pointed ears wearing sleek weathered ivory and muted gold armor, holding a long graceful spear on a shattered cliff parapet overlooking a burning distant nebula, stoic exhausted posture, distinctly NOT an inquisitor. characters: ilyrae: visual fidelity: era_social, faction: Aeldari (Ancient), era/social context: ancient Aeldari War in Heaven sentinel warrior; tall slender angular alien humanoid, long pointed ears, sleek weathered ivory-bone wraithbone-style armor with muted antique gold trim, long graceful spear, no human inquisitor features, stoic exhausted alien sentinel with sharp luminous eyes, windswept pale hair, battered ceremonial spear. setting: shattered graceful ivory and tarnished-gold ancient alien cliff parapet overlooking a distant burning psychic nebula in deep void. dramatic 2D animated series illustration, clean crisp ink outlines with elegant painterly cel-shading, clear smooth human skin tones and expressive natural faces, desaturated cold color palette, muted slate grays, faded earth tones and somber charcoal washes, overcast diffused ambient lighting with subtle warm accents, restrained color saturation, dynamic action composition with clear focal subjects, deep atmospheric shadows, cinematic hand-painted animation still. brand palette: void #0A0A0A, obsidian #141210, iron #1E1B18, bone #F2E8D5, parchment #E6D8B5, auric_gold #D4AF37, brass #8A6A2F, wax_seal #7A1F1C, verdigris #5D7F73. every garment, tunic, coif, building, ship, tool and interior belongs strictly to the era and place the scene declares — never a fixed century; period-accurate materials and objects for that time (the channel is timeless and the era rotates per story), zero anachronistic elements, strict historical fidelity to the declared setting. no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome",
       "negative_prompt": "no text, no captions, no letters, no watermark, no corner signatures, no logos, no UI chrome"
     }
   ]

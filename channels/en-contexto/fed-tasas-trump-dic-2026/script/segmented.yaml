@@ -1,0 +1,614 @@
+channel: en-contexto
+episode: fed-tasas-trump-dic-2026
+mode: editorial
+anchor_date: '2026-12-31'
+claims_ref: sources/source-notes.md
+verifier_ref: sources/verified-brief.json
+lines:
+  # --- S1: PRÓLOGO + GANCHO (ACTAS DE AYER, 30 DIC 2026) + INTRO DINÁMICO ---
+  - id: L001
+    scene: s1_prologo
+    voice: narration
+    text: "Ayer, treinta de diciembre de dos mil veintiséis, la Reserva Federal publicó las actas de su última reunión."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Dated news anchor opening on Dec 30 FOMC minutes release (c2).
+    pause_after_ms: 480
+    claims: [c2]
+    music: {type: neutral-bed, mood: electronica-downtempo}
+  - id: L002
+    scene: s1_prologo
+    voice: narration
+    text: "Y el mensaje, en buen español, fue un balde de agua fría para la Casa Blanca."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Dry editorial framing of verified hawkish minutes (c2, c5).
+    pause_after_ms: 450
+    claims: [c2, c5]
+  - id: L003
+    scene: s1_prologo
+    voice: narration
+    text: "Casi todos los miembros del comité coincidieron en algo claro: probablemente harán falta más subidas de tasas en dos mil veintisiete."
+    emotion: {emotion: calm, intensity: 0.30}
+    emotion_context: Core verified statement from FOMC minutes (c2).
+    pause_after_ms: 520
+    claims: [c2]
+  - id: L004
+    scene: s1_prologo
+    voice: narration
+    text: "Lo curioso no es solo el choque con Donald Trump."
+    emotion: {emotion: surprised, intensity: 0.24}
+    emotion_context: Measured intrigue introducing the Warsh irony (c4, c5).
+    pause_after_ms: 380
+    claims: [c4, c5]
+  - id: L005
+    scene: s1_prologo
+    voice: narration
+    text: "Lo curioso es que el presidente actual de la Fed, Kevin Warsh, fue elegido por el propio Trump."
+    emotion: {emotion: surprised, intensity: 0.28}
+    emotion_context: Documented irony of Trump's own appointee voting to hike (c4, c5).
+    pause_after_ms: 540
+    claims: [c4, c5]
+  - id: L006
+    scene: s1_prologo
+    voice: narration
+    text: "Y para llegar hasta esa silla, el gobierno primero intentó investigar penalmente a su antecesor."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Sober transition into the DOJ probe backstory (c3).
+    pause_after_ms: 600
+    claims: [c3]
+  - id: L007
+    scene: s1_prologo
+    voice: narration
+    text: "Esto es En Contexto. Hoy bajamos a tierra una pelea que decide tu crédito, el dólar y la deuda de Estados Unidos."
+    emotion: {emotion: calm, intensity: 0.24}
+    emotion_context: Post-prologue tailored channel intro anchor (voice-register).
+    pause_after_ms: 650
+
+  # --- S2: LAS BASES SIN HUMO (4 PREGUNTAS + LA CUERDA FLOJA) ---
+  - id: L008
+    scene: s2_bases
+    voice: narration
+    text: "Antes de entrar en tribunales y gritos en redes, paremos un segundo en lo básico."
+    emotion: {emotion: calm, intensity: 0.22}
+    emotion_context: Clear educational pivot into plain-language mechanics.
+    pause_after_ms: 420
+  - id: L009
+    scene: s2_bases
+    voice: narration
+    text: "¿Qué es exactamente la tasa de interés de la Reserva Federal?"
+    emotion: {emotion: calm, intensity: 0.22}
+    emotion_context: Direct framing question for viewer comprehension.
+    pause_after_ms: 400
+  - id: L010
+    scene: s2_bases
+    voice: narration
+    text: "Piénsala como el precio base del dinero en Estados Unidos."
+    emotion: {emotion: calm, intensity: 0.24}
+    emotion_context: Accessible analogy for federal funds rate.
+    pause_after_ms: 420
+  - id: L011
+    scene: s2_bases
+    voice: narration
+    text: "Es la tasa que se cobran los bancos entre sí, cuando se prestan dinero de un día para otro."
+    emotion: {emotion: calm, intensity: 0.24}
+    emotion_context: Plain definition of overnight interbank rate (c1).
+    pause_after_ms: 460
+    claims: [c1]
+  - id: L012
+    scene: s2_bases
+    voice: narration
+    text: "Y aunque suena técnico, cuando la Fed la mueve hacia arriba o hacia abajo, el golpe cae en cascada."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Explaining monetary transmission mechanism.
+    pause_after_ms: 420
+  - id: L013
+    scene: s2_bases
+    voice: narration
+    text: "Se encarecen o abaratan hipotecas, tarjetas de crédito y préstamos de negocios. Hasta los bonos que compra el mundo."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Concrete everyday impact of rate moves.
+    pause_after_ms: 520
+  - id: L014
+    scene: s2_bases
+    voice: narration
+    text: "Imagínala también como el freno y el acelerador de la economía."
+    emotion: {emotion: calm, intensity: 0.24}
+    emotion_context: Core brake/accelerator metaphor requested by operator.
+    pause_after_ms: 450
+  - id: L015
+    scene: s2_bases
+    voice: narration
+    text: "Cuando la Fed baja la tasa, presta más barato y suelta el freno para que la gente y las empresas gasten."
+    emotion: {emotion: calm, intensity: 0.24}
+    emotion_context: Mechanics of rate cuts.
+    pause_after_ms: 420
+  - id: L016
+    scene: s2_bases
+    voice: narration
+    text: "Cuando la sube, pisa el freno para enfriar una economía que está corriendo demasiado rápido."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Mechanics of rate hikes.
+    pause_after_ms: 520
+  - id: L017
+    scene: s2_bases
+    voice: narration
+    text: "Con eso claro, se entiende por qué Trump las quiere lo más bajas posible."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Neutral framing of White House incentives (c5).
+    pause_after_ms: 420
+    claims: [c5]
+  - id: L018
+    scene: s2_bases
+    voice: narration
+    text: "El dinero barato da crédito fácil y empuja las bolsas arriba. Y sobre todo, alivia los intereses de la deuda pública."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Explaining verified fiscal motive behind lower-rate demand (c5, c6).
+    pause_after_ms: 480
+    claims: [c5, c6]
+  - id: L019
+    scene: s2_bases
+    voice: narration
+    text: "En el año fiscal dos mil veintiséis, solo los intereses netos de la deuda federal superaron el billón de dólares."
+    emotion: {emotion: calm, intensity: 0.30}
+    emotion_context: Verified FY2026 net federal interest figure (c6).
+    pause_after_ms: 500
+    claims: [c6]
+  - id: L020
+    scene: s2_bases
+    voice: narration
+    text: "Si esa cifra no te parece enorme, piensa esto: es plata que no construye un puente ni una escuela. Solo paga el préstamo anterior."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Humanizing the scale of federal interest expense (c6).
+    pause_after_ms: 520
+    claims: [c6]
+  - id: L021
+    scene: s2_bases
+    voice: narration
+    text: "Ahora bien, ¿por qué la Fed no le da el gusto y mantiene el pie en el freno?"
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Balanced transition to the Fed's side of the trade-off (c1).
+    pause_after_ms: 420
+    claims: [c1]
+  - id: L022
+    scene: s2_bases
+    voice: narration
+    text: "Porque cuando hay dinero barato y rápido durante demasiado tiempo, la factura llega siempre."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Explaining risks of prolonged easy money.
+    pause_after_ms: 440
+  - id: L023
+    scene: s2_bases
+    voice: narration
+    text: "Primero aparece la inflación persistente: todo el mundo gasta más rápido de lo que la economía produce y el sueldo rinde menos."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: First consequence of prolonged cheap money.
+    pause_after_ms: 440
+  - id: L024
+    scene: s2_bases
+    voice: narration
+    text: "Después nacen burbujas en la bolsa, en la vivienda o en cualquier sector de moda donde prestar sale casi gratis."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Second consequence of prolonged cheap money.
+    pause_after_ms: 440
+  - id: L025
+    scene: s2_bases
+    voice: narration
+    text: "Y cuando los precios obligan a frenar de golpe, el golpe duele. Quienes se endeudaron fácil despiertan con una resaca carísima."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Third consequence of easy money debt hangover.
+    pause_after_ms: 500
+  - id: L026
+    scene: s2_bases
+    voice: narration
+    text: "Pero cuidado, el otro extremo tampoco es gratis."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Symmetric balance introducing high-rates risks.
+    pause_after_ms: 420
+  - id: L027
+    scene: s2_bases
+    voice: narration
+    text: "Si las tasas se quedan altas por demasiado tiempo, las hipotecas se vuelven inalcanzables y las pequeñas empresas frenan contratación e inversión."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: First risk of prolonged tight policy.
+    pause_after_ms: 460
+  - id: L028
+    scene: s2_bases
+    voice: narration
+    text: "Si el banco central se pasa de freno, enfría tanto el consumo que empuja a la economía hacia una recesión."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Second risk of over-tightening.
+    pause_after_ms: 460
+  - id: L029
+    scene: s2_bases
+    voice: narration
+    text: "Además, refinanciar la deuda del gobierno sale mucho más caro. Y el dólar fuerte presiona a países con deudas o importaciones en dólares."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Fiscal and international spillover of high rates (c6).
+    pause_after_ms: 540
+    claims: [c6]
+  - id: L030
+    scene: s2_bases
+    voice: narration
+    text: "En una frase: tasas bajas demasiado tiempo te queman con inflación. Tasas altas demasiado tiempo te congelan el crédito y la deuda."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Crisp synthesis of the dual monetary dilemma.
+    pause_after_ms: 600
+
+  # --- S3: ACTO I — LA GUERRA PENAL CONTRA JEROME POWELL (ENE-ABR 2026) ---
+  - id: L031
+    scene: s3_acto1_powell
+    voice: narration
+    text: "Aquí es donde la economía dejó de ser discusión técnica, y se volvió choque institucional abierto."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Transition to the Jan-Apr 2026 DOJ conflict (c3).
+    pause_after_ms: 480
+    claims: [c3]
+  - id: L032
+    scene: s3_acto1_powell
+    voice: narration
+    text: "En enero de dos mil veintiséis, el entonces presidente de la Fed, Jerome Powell, reveló algo inédito."
+    emotion: {emotion: calm, intensity: 0.30}
+    emotion_context: Dated opening of Powell DOJ probe (c3).
+    pause_after_ms: 440
+    claims: [c3]
+  - id: L033
+    scene: s3_acto1_powell
+    voice: narration
+    text: "La fiscalía federal en Washington, encabezada por Jeanine Pirro, actuó rápido. Envió citaciones de gran jurado contra la Reserva Federal."
+    emotion: {emotion: calm, intensity: 0.30}
+    emotion_context: Verified factual record of grand jury subpoenas (c3).
+    pause_after_ms: 500
+    claims: [c3]
+  - id: L034
+    scene: s3_acto1_powell
+    voice: narration
+    text: "El motivo oficial no eran las tasas. Eran los sobrecostos en la renovación de la sede, y si Powell había mentido ante el Congreso."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Separating official probe pretext from underlying feud (c3).
+    pause_after_ms: 520
+    claims: [c3]
+  - id: L035
+    scene: s3_acto1_powell
+    voice: narration
+    text: "Powell no se guardó nada. Grabó un mensaje en video, algo poco habitual en un banquero central."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Describing Powell's Jan 2026 public video pushback (c3).
+    pause_after_ms: 440
+    claims: [c3]
+  - id: L036
+    scene: s3_acto1_powell
+    voice: narration
+    text: "Dijo que la amenaza penal era un pretexto político. Que buscaba intimidar a la Fed para bajar tasas por presión, no por datos."
+    emotion: {emotion: calm, intensity: 0.30}
+    emotion_context: Attributed claim by Jerome Powell on probe motive (c3).
+    pause_after_ms: 520
+    claims: [c3]
+  - id: L037
+    scene: s3_acto1_powell
+    voice: narration
+    text: "Y cuando el expediente llegó a un juez federal, la historia dio un vuelco seco."
+    emotion: {emotion: surprised, intensity: 0.26}
+    emotion_context: Turn into March 2026 court ruling (c3).
+    pause_after_ms: 460
+    claims: [c3]
+  - id: L038
+    scene: s3_acto1_powell
+    voice: narration
+    text: "En marzo de dos mil veintiséis, el juez federal jefe James Boasberg anuló las citaciones del gobierno."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Verified judicial ruling quashing subpoenas (c3).
+    pause_after_ms: 480
+    claims: [c3]
+  - id: L039
+    scene: s3_acto1_powell
+    voice: narration
+    text: "En su fallo fue contundente: no había casi evidencia de delito. En cambio, sobraban señales de intento de hostigar y presionar a Powell."
+    emotion: {emotion: calm, intensity: 0.30}
+    emotion_context: Verbatim-aligned summary of Boasberg's finding (c3).
+    pause_after_ms: 560
+    claims: [c3]
+  - id: L040
+    scene: s3_acto1_powell
+    voice: narration
+    text: "El veinticuatro de abril, la fiscalía cerró la causa sin un solo cargo. Y remitió el asunto al inspector interno de la Fed."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Verified April 24 DOJ closure (c3).
+    pause_after_ms: 520
+    claims: [c3]
+  - id: L041
+    scene: s3_acto1_powell
+    voice: narration
+    text: "El fiscal general, Todd Blanche, confirmó después que hubo mala gestión administrativa en las obras, pero ninguna conducta criminal."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Verified AG Todd Blanche statement closing criminal angle (c3).
+    pause_after_ms: 580
+    claims: [c3]
+
+  # --- S4: ACTO II — EL BLOQUEO DEL SENADO Y LA ENTRADA DE KEVIN WARSH ---
+  - id: L042
+    scene: s4_acto2_warsh
+    voice: narration
+    text: "Mientras todo eso explotaba en tribunales, el reloj institucional seguía corriendo."
+    emotion: {emotion: calm, intensity: 0.24}
+    emotion_context: Transition to leadership handover (c4).
+    pause_after_ms: 420
+    claims: [c4]
+  - id: L043
+    scene: s4_acto2_warsh
+    voice: narration
+    text: "El mandato de Powell como presidente de la Fed vencía pronto: el quince de mayo de dos mil veintiséis."
+    emotion: {emotion: calm, intensity: 0.24}
+    emotion_context: Verified end date of Powell's Chair term (c4).
+    pause_after_ms: 420
+    claims: [c4]
+  - id: L044
+    scene: s4_acto2_warsh
+    voice: narration
+    text: "En enero, Trump ya había nominado a su reemplazo: el exgobernador de la Fed, Kevin Warsh."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Verified Warsh nomination timeline (c4).
+    pause_after_ms: 460
+    claims: [c4]
+  - id: L045
+    scene: s4_acto2_warsh
+    voice: narration
+    text: "Pero ahí apareció un freno inesperado dentro del propio partido del presidente."
+    emotion: {emotion: surprised, intensity: 0.24}
+    emotion_context: Introducing Sen. Thom Tillis hold (c4).
+    pause_after_ms: 440
+    claims: [c4]
+  - id: L046
+    scene: s4_acto2_warsh
+    voice: narration
+    text: "El senador republicano Thom Tillis fue tajante: bloquearía cualquier nominado, hasta que terminara la investigación penal contra Powell."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Verified Senate Banking Committee hold (c4).
+    pause_after_ms: 520
+    claims: [c4]
+  - id: L047
+    scene: s4_acto2_warsh
+    voice: narration
+    text: "Es decir, la ofensiva legal contra el jefe saliente terminó congelando el nombramiento del jefe entrante durante meses."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Dry observation on documented institutional contradiction (c3, c4).
+    pause_after_ms: 500
+    claims: [c3, c4]
+  - id: L048
+    scene: s4_acto2_warsh
+    voice: narration
+    text: "Solo cuando la fiscalía cerró el caso en abril, se destrabó el Senado. Así llegó Kevin Warsh a la presidencia de la Fed."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Causal resolution of confirmation stalemate (c3, c4).
+    pause_after_ms: 580
+    claims: [c3, c4]
+
+  # --- S5: ACTO III — EL GIRO IRÓNICO (SEP-DIC 2026 Y LAS ACTAS DE AYER) ---
+  - id: L049
+    scene: s5_acto3_giro
+    voice: narration
+    text: "Y aquí viene el giro que nadie en la Casa Blanca esperaba."
+    emotion: {emotion: surprised, intensity: 0.26}
+    emotion_context: Lead-in to the documented policy reversal under Warsh (c1, c4, c5).
+    pause_after_ms: 460
+    claims: [c1, c4, c5]
+  - id: L050
+    scene: s5_acto3_giro
+    voice: narration
+    text: "La Fed encabezada por Kevin Warsh no bajó las tasas. Al contrario, las subió dos veces en dos mil veintiséis."
+    emotion: {emotion: calm, intensity: 0.30}
+    emotion_context: Verified September and December 2026 hikes (c1, c2).
+    pause_after_ms: 500
+    claims: [c1, c2]
+  - id: L051
+    scene: s5_acto3_giro
+    voice: narration
+    text: "Primero dio un paso en septiembre. Luego, entre el ocho y nueve de diciembre, votaron doce a cero por otro cuarto de punto."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Verified unanimous 12-0 vote (c1).
+    pause_after_ms: 480
+    claims: [c1]
+  - id: L052
+    scene: s5_acto3_giro
+    voice: narration
+    text: "Ningún disidente. Unanimidad total, dejando la tasa entre el cuatro y el cuatro punto veinticinco por ciento."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Highlighting unanimity despite White House pressure (c1).
+    pause_after_ms: 480
+    claims: [c1]
+  - id: L053
+    scene: s5_acto3_giro
+    voice: narration
+    text: "¿Por qué? Porque los datos en la mesa apuntaban al lado contrario, de lo que pedía la presidencia."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Evidence-first explanation of committee consensus (c1, c2).
+    pause_after_ms: 440
+    claims: [c1, c2]
+  - id: L054
+    scene: s5_acto3_giro
+    voice: narration
+    text: "La economía seguía fuerte y el gasto en inteligencia artificial empujaba la demanda. Según prensa, la inflación rondaba el tres punto ocho por ciento."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Keeping ~3.8% attributed to press coverage per verifier gap c7 (c2, c7).
+    pause_after_ms: 540
+    claims: [c2, c7]
+  - id: L055
+    scene: s5_acto3_giro
+    voice: narration
+    text: "La reacción de Trump fue inmediata y durísima."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Neutral framing of Dec 2026 presidential statements (c5).
+    pause_after_ms: 420
+    claims: [c5]
+  - id: L056
+    scene: s5_acto3_giro
+    voice: narration
+    text: "En Truth Social acusó a la Fed de matar la mayor economía. Después, la llamó el mayor enemigo del país."
+    emotion: {emotion: calm, intensity: 0.30}
+    emotion_context: Attributed quotes from Trump's public posts (c5).
+    pause_after_ms: 520
+    claims: [c5]
+  - id: L057
+    scene: s5_acto3_giro
+    voice: narration
+    text: "Pero lo más llamativo fue el dardo contra el jefe que él mismo eligió. Se quejó de que Warsh no frenaba al comité, al que llamó político."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Verifiably documented irony on Warsh criticism (c5).
+    pause_after_ms: 540
+    claims: [c5]
+  - id: L058
+    scene: s5_acto3_giro
+    voice: narration
+    text: "Y ayer, treinta de diciembre, llegaron las actas cerrando la puerta a un recorte rápido. Casi todos ven más subidas en dos mil veintisiete."
+    emotion: {emotion: calm, intensity: 0.30}
+    emotion_context: Tying back to the Dec 30 minutes hook (c2).
+    pause_after_ms: 600
+    claims: [c2]
+
+  # --- S6: CONSECUENCIAS Y QUÉ SIGNIFICA PARA LOS PLANES DE TRUMP ---
+  - id: L059
+    scene: s6_consecuencias
+    voice: narration
+    text: "Ahora viene la pregunta que de verdad importa: ¿qué rompe esto en los planes de Trump para dos mil veintisiete?"
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Operator-requested payoff block on Trump agenda consequences.
+    pause_after_ms: 480
+    claims: [c5, c6]
+  - id: L060
+    scene: s6_consecuencias
+    voice: narration
+    text: "Primero, la deuda federal. Toda su agenda fiscal apuesta por crecer rápido con dinero barato para que el déficit duela menos."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Explaining fiscal friction with higher-for-longer rates (c6).
+    pause_after_ms: 480
+    claims: [c6]
+  - id: L061
+    scene: s6_consecuencias
+    voice: narration
+    text: "Con la Fed subiendo tasas, refinanciar deuda del Tesoro saldrá más caro. Y ya se cruzó el billón de dólares en intereses."
+    emotion: {emotion: calm, intensity: 0.30}
+    emotion_context: Verified FY2026 net interest compounding risk (c2, c6).
+    pause_after_ms: 520
+    claims: [c2, c6]
+  - id: L062
+    scene: s6_consecuencias
+    voice: narration
+    text: "Segundo, el bache inesperado de los aranceles."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Introducing verified tariff refund survey finding (c6).
+    pause_after_ms: 420
+    claims: [c6]
+  - id: L063
+    scene: s6_consecuencias
+    voice: narration
+    text: "Los tribunales tumbaron aranceles de emergencia, y el gobierno devolvió miles de millones. Muchos esperaban alivio en los precios."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Neutral context of tariff refunds (c6).
+    pause_after_ms: 460
+    claims: [c6]
+  - id: L064
+    scene: s6_consecuencias
+    voice: narration
+    text: "Pero una encuesta de la Fed de Richmond mostró adónde fue ese dinero. Tres cuartas partes fueron a caja o deuda, no a bajar precios."
+    emotion: {emotion: calm, intensity: 0.30}
+    emotion_context: Verified Richmond Fed CFO Survey data point (c6).
+    pause_after_ms: 540
+    claims: [c6]
+  - id: L065
+    scene: s6_consecuencias
+    voice: narration
+    text: "En otras palabras, los reembolsos arreglaron balances de empresas, pero la inflación en el supermercado siguió viva."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Dry plain-language takeaway of verified CFO survey (c6).
+    pause_after_ms: 520
+    claims: [c6]
+  - id: L066
+    scene: s6_consecuencias
+    voice: narration
+    text: "Tercero, el choque político interno. Quedó claro que nombrar al presidente de la Fed no da control remoto sobre las tasas."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Institutional lesson from Warsh's unanimous hike vote (c1, c4).
+    pause_after_ms: 500
+    claims: [c1, c4]
+  - id: L067
+    scene: s6_consecuencias
+    voice: narration
+    text: "Warsh preside el comité, pero decide un cuerpo colegiado con mandato propio. La presión pública no movió un solo voto."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Explaining FOMC institutional structure vs executive wishes (c1, c4).
+    pause_after_ms: 500
+    claims: [c1, c4]
+  - id: L068
+    scene: s6_consecuencias
+    voice: narration
+    text: "Y cuarto, el efecto afuera: tasas altas mantienen fuerte el dólar. Eso encarece el crédito en dólares para América Latina."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Established monetary transmission effect for ES audience.
+    pause_after_ms: 540
+  - id: L069
+    scene: s6_consecuencias
+    voice: narration
+    text: "Si tienes hipoteca nueva, tarjeta variable o proyecto en dólares, toma nota. Dos mil veintisiete arranca con dinero más caro."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Direct practical takeaway for viewer's wallet.
+    pause_after_ms: 520
+  - id: L069a
+    scene: s6_consecuencias
+    voice: narration
+    text: "Y el diagnóstico de los especialistas es igual de seco. Diane Swonk, economista jefe de KPMG, resumió que los halcones dominan hoy el debate."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Verified specialist quote from KPMG chief economist Diane Swonk.
+    pause_after_ms: 480
+    claims: [c2]
+  - id: L069b
+    scene: s6_consecuencias
+    voice: narration
+    text: "Las actas revelaron además que un par de miembros consideraron subir medio punto, el doble, antes de pactar el cuarto de punto."
+    emotion: {emotion: surprised, intensity: 0.24}
+    emotion_context: Verified Dec 30 minutes detail on 50 bps discussion.
+    pause_after_ms: 500
+    claims: [c2]
+  - id: L069c
+    scene: s6_consecuencias
+    voice: narration
+    text: "La próxima fecha clave ya está marcada en el calendario: veintiséis y veintisiete de enero de dos mil veintisiete."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Actionable upcoming FOMC meeting date to watch.
+    pause_after_ms: 580
+    claims: [c2]
+
+  # --- S7: CIERRE ÁGIL + CTA ---
+  - id: L070
+    scene: s7_cierre
+    voice: narration
+    text: "Si lo miras con distancia, el resumen del año es casi irónico."
+    emotion: {emotion: calm, intensity: 0.24}
+    emotion_context: Closing agile synthesis with light dry irony.
+    pause_after_ms: 420
+  - id: L071
+    scene: s7_cierre
+    voice: narration
+    text: "Empezó con citaciones y un Senado frenado. Terminó con su propio elegido, subiendo tasas por unanimidad."
+    emotion: {emotion: calm, intensity: 0.28}
+    emotion_context: Full-circle payoff summarizing verified 2026 arc (c1, c3, c4, c5).
+    pause_after_ms: 560
+    claims: [c1, c3, c4, c5]
+  - id: L072
+    scene: s7_cierre
+    voice: narration
+    text: "Porque cuando la economía sigue caliente y la inflación no cede, la aritmética pesa más que cualquier tuit."
+    emotion: {emotion: calm, intensity: 0.26}
+    emotion_context: Crisp closing line consistent with channel voice.
+    pause_after_ms: 500
+  - id: L073
+    scene: s7_cierre
+    voice: narration
+    text: "Cuéntame en los comentarios: ¿quién tiene más razón aquí? ¿La Casa Blanca pidiendo alivio, o la Fed frenando antes de que suban los precios?"
+    emotion: {emotion: calm, intensity: 0.24}
+    emotion_context: Balanced open question CTA inviting audience debate.
+    pause_after_ms: 460
+  - id: L074
+    scene: s7_cierre
+    voice: narration
+    text: "Suscríbete a En Contexto. Este domingo, conectamos los tres grandes giros que arrancan dos mil veintisiete."
+    emotion: {emotion: calm, intensity: 0.24}
+    emotion_context: Natural channel CTA teasing Sunday's special episode.
+    pause_after_ms: 700

@@ -1,0 +1,60 @@
+# Targeted regeneration breakdown for cap-003 leaked non-host plates (p04, p12, p21)
+# Uses new Staging Layer contract: require_faction=true, fidelity + era_context, zero host refs.
+
+cast:
+  sorekh:
+    kind: character
+    faction: "Necrontyr"
+    fidelity: era_social
+    era_context: "ancient pre-biotransference Necrontyr tomb scribe under a dying pale star; gaunt ash-pale mortal humanoid, dark linen and weathered obsidian-bronze robes, no robotic metal, no inquisitor robe or monocle"
+    traits: "thin weary scholar with shaved head, dark mineral-ash kohl under exhausted eyes, stained fingers holding a bronze chisel"
+  menkhur:
+    kind: character
+    faction: "Necrontyr"
+    fidelity: era_social
+    era_context: "ancient pre-biotransference Necrontyr subterranean industrial forge craftsman; gaunt soot-covered mortal humanoid in scorched leather apron and bronze tool belt, no robotic metal, no inquisitor robe or monocle"
+    traits: "broad-shouldered tired older mortal smith with soot on brow, gaunt cheeks, ash-dust hair tied back"
+  ilyrae:
+    kind: character
+    faction: "Aeldari (Ancient)"
+    fidelity: era_social
+    era_context: "ancient Aeldari War in Heaven sentinel warrior; tall slender angular alien humanoid, long pointed ears, sleek weathered ivory-bone wraithbone-style armor with muted antique gold trim, long graceful spear, no human inquisitor features"
+    traits: "stoic exhausted alien sentinel with sharp luminous eyes, windswept pale hair, battered ceremonial spear"
+
+locations:
+  tomb_courtyard: "shadowed Necrontyr obsidian pyramidal necropolis courtyard under harsh diagonal sunlight from a bloated dying pale star, drifting black ash"
+  forge_chamber: "dim subterranean basalt industrial forge chamber with iron anvil, hanging chains, glowing molten amber troughs, heavy ash haze"
+  cliff_parapet: "shattered graceful ivory and tarnished-gold ancient alien cliff parapet overlooking a distant burning psychic nebula in deep void"
+
+shots:
+  - id: p04_sorekh_scribe_tombs
+    scene: relato-1
+    on_stage: [sorekh]
+    location: tomb_courtyard
+    voice_mode: vo
+    shot: >-
+      Medium shot of a gaunt pale ancient mortal scribe carving tally lines into a heavy obsidian
+      grave stele inside a shadowed necropolis courtyard, harsh diagonal sunlight from a dying
+      pale star, somber quiet grimdark sci-fi monumentality, distinctly NOT an inquisitor
+
+  - id: p12_menkhur_hammer_bench
+    scene: relato-2
+    on_stage: [menkhur]
+    location: forge_chamber
+    voice_mode: vo
+    shot: >-
+      Medium shot of a tired older mortal forge craftsman in a scorched dark leather apron
+      standing over a scarred iron anvil inside a dim subterranean basalt forge chamber,
+      embers drifting through cold shafts of air, heavy hanging chains and tarnished tools,
+      distinctly NOT an inquisitor
+
+  - id: p21_ilyrae_sentinel
+    scene: relato-3
+    on_stage: [ilyrae]
+    location: cliff_parapet
+    voice_mode: vo
+    shot: >-
+      Medium-wide shot of a tall slender ancient alien warrior with long pointed ears wearing
+      sleek weathered ivory and muted gold armor, holding a long graceful spear on a shattered
+      cliff parapet overlooking a burning distant nebula, stoic exhausted posture,
+      distinctly NOT an inquisitor

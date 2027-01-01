@@ -1,0 +1,86 @@
+channel: en-contexto
+episode: fed-tasas-trump-dic-2026
+source_long: script/segmented.yaml
+target_platforms:
+  - youtube
+  - facebook_reels
+  - instagram_reels
+  - tiktok
+  - threads
+  - x
+
+shorts:
+  - id: s1
+    source_act: acto-1-powell
+    title: "Cuando el gobierno investigó penalmente al presidente de la Fed"
+    duration_target_s: 86
+    hook_0_2s: "En enero de 2026, la fiscalía abrió una causa penal contra el jefe de la Reserva Federal."
+    body_2_80s: >-
+      El pretexto fue el sobrecosto en la renovación de la sede en Washington y un supuesto
+      falso testimonio ante el Congreso. Jerome Powell salió en video y dijo sin rodeos que
+      era presión política para forzar recortes de tasas. En marzo, un juez federal anuló
+      las citaciones: señaló que no había casi ninguna evidencia de delito y sí sobradas
+      señales de hostigamiento. El 24 de abril el Departamento de Justicia cerró el caso sin
+      cargos y lo dejó en manos del inspector interno. El resultado político fue el opuesto:
+      el escándalo frenó el relevo en el Senado durante meses y blindó la pelea por la
+      independencia monetaria.
+    payoff_80_84s: "La fiscalía perdió en tribunales antes de poder sentar a nadie en el banquillo."
+    pointer_84_88s: "La historia completa y cómo terminó la jugada está en En Contexto."
+    visual_profile:
+      aspect: "9:16"
+      resolution: "1080x1920"
+      safe_zone_bottom_px: 420
+      safe_zone_right_px: 170
+      caption_style: bold-kinetic
+      endcard_last_s: 5.5
+      motion_pace: fast
+
+  - id: s2
+    source_act: acto-2-warsh
+    title: "Trump puso a su propio elegido en la Fed… y le subió las tasas"
+    duration_target_s: 87
+    hook_0_2s: "Trump logró nombrar al jefe de la Fed que quería, y aun así las tasas subieron."
+    body_2_80s: >-
+      Con el mandato de Powell venciendo en mayo, la Casa Blanca apostó por Kevin Warsh en
+      enero. El Senado mantuvo el nombramiento congelado hasta que se cerrara la causa penal
+      contra Powell. Una vez despejado el camino, Warsh asumió esperando menos fricción.
+      Pero los datos no obedecen al presidente: el crecimiento siguió caliente, el gasto en
+      centros de datos e inteligencia artificial empujó la demanda y la inflación no bajó al
+      objetivo. En diciembre, la Fed de Warsh votó doce a cero para volver a subir la tasa.
+      Y ayer, treinta de diciembre, las actas confirmaron que casi todos prevén más subidas
+      en 2027.
+    payoff_80_84s: "Cambiar la silla no cambia la aritmética cuando los precios siguen arriba."
+    pointer_84_88s: "Explicación completa con las cifras en En Contexto."
+    visual_profile:
+      aspect: "9:16"
+      resolution: "1080x1920"
+      safe_zone_bottom_px: 420
+      safe_zone_right_px: 170
+      caption_style: bold-kinetic
+      endcard_last_s: 5.5
+      motion_pace: fast
+
+  - id: s3
+    source_act: bases-y-consecuencias
+    title: "Por qué Trump quiere tasas bajas y la Fed no cede: en 85 segundos"
+    duration_target_s: 86
+    hook_0_2s: "La tasa de interés es el freno del dinero, y hoy nadie se pone de acuerdo en pisarlo."
+    body_2_80s: >-
+      Cuando el dinero está barato por mucho tiempo, la gente y las empresas gastan más de
+      lo que la economía produce: aparecen burbujas y sube el costo de vida. Pero si la tasa
+      se queda alta demasiado tiempo, se encarecen las hipotecas, se frena el crédito y la
+      deuda del gobierno pesa muchísimo más. En 2026 solo los intereses de la deuda federal
+      superaron el billón de dólares. Trump necesita crédito barato para acelerar crecimiento
+      y aliviar ese presupuesto. La Fed ve una economía caliente y precios pegados, y por eso
+      vuelve a pisar el freno. Y las empresas que recibieron reembolsos de aranceles guardaron
+      la mayor parte en caja en vez de bajar precios.
+    payoff_80_84s: "Tasas bajas queman con inflación; tasas altas congelan la deuda y el crédito."
+    pointer_84_88s: "El análisis completo de qué pasa en 2027 está en En Contexto."
+    visual_profile:
+      aspect: "9:16"
+      resolution: "1080x1920"
+      safe_zone_bottom_px: 420
+      safe_zone_right_px: 170
+      caption_style: bold-kinetic
+      endcard_last_s: 5.5
+      motion_pace: fast

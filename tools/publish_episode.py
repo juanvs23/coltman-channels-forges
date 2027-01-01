@@ -246,8 +246,11 @@ def main():
     long_chk = m.get("long")
     if long_chk:
         for req_k in ("file", "title", "description"):
-            if not str(long_chk.get(req_k) or "").strip():
+            val = str(long_chk.get(req_k) or "")
+            if not val.strip():
                 integrity_errors.append(f"long missing '{req_k}'")
+            elif req_k in ("title", "description") and ("<" in val or ">" in val):
+                integrity_errors.append(f"long '{req_k}' contains forbidden '<' or '>' (YouTube rejects with invalidDescription/invalidTitle)")
         lf = long_chk.get("file")
         if lf and not (base / lf).exists():
             integrity_errors.append(f"long file missing: {base / lf}")
@@ -256,8 +259,11 @@ def main():
         integrity_errors.append(f"shorts count {len(shorts_chk)} < required {shorts_expected}")
     for i, s_chk in enumerate(shorts_chk, 1):
         for req_k in ("file", "title", "description"):
-            if not str(s_chk.get(req_k) or "").strip():
+            val = str(s_chk.get(req_k) or "")
+            if not val.strip():
                 integrity_errors.append(f"short[{i}] missing '{req_k}'")
+            elif req_k in ("title", "description") and ("<" in val or ">" in val):
+                integrity_errors.append(f"short[{i}] '{req_k}' contains forbidden '<' or '>' (YouTube rejects with invalidDescription/invalidTitle)")
         sf = s_chk.get("file")
         if sf and not (base / sf).exists():
             integrity_errors.append(f"short[{i}] file missing: {base / sf}")

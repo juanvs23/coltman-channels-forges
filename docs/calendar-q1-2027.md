@@ -2,48 +2,36 @@
 
 - **Ventana:** `2027-01-01` → `2027-03-31`
 - **Fuente:** `tools/schedule_status.py` + `channels/*/profile.yaml` (`publication.schedule`)
-- **Total red activa:** **`112` videos largos** (**`336` Shorts** `85–88 s`, `≤ 90 s`, escalonados cada `1–2` días tras cada largo).
+- **Total red activa:** **`100` videos largos** (**`300` Shorts** `85–88 s`, `≤ 90 s`, escalonados cada `1–2` días tras cada largo).
 - **Excluidos (inactivos):** `la-historia-rara`, `mente-en-corto`.
 
 ## Resumen por canal
 
 | Canal | Días | Hora | Gap mín. | Largos Q1 | Shorts Q1 |
 |---|---|---|---:|---:|---:|
-| **`dato-a-dato`** | `tue/thu` | `19:00` (`America/Bogota`) | `2 d` | **25** | **75** |
+| **`dato-a-dato`** | `tue/thu` | `19:00` (`America/Bogota`) | `7 d` | **13** | **39** |
 | **`desde-el-inmaterium`** | `fri/sun` | `19:00` (`America/Bogota`) | `7 d` | **12** | **36** |
 | **`el-umbral`** | `fri/sun` | `19:00` (`America/Bogota`) | `7 d` | **12** | **36** |
 | **`en-contexto`** | `tue/thu/sun` | `19:00` (`America/Panama`) | `2 d` | **38** | **114** |
 | **`pasado-oscuro`** | `fri/sun` | `19:00` (`America/Bogota`) | `7 d` | **12** | **36** |
-| **`tecnologia-sin-humo`** | `tue/thu` | `19:00` (`America/Bogota`) | `4 d` | **13** | **39** |
+| **`tecnologia-sin-humo`** | `tue/thu` | `19:00` (`America/Bogota`) | `7 d` | **13** | **39** |
 
 ---
 
-## `dato-a-dato` — 25 largos (75 Shorts)
+## `dato-a-dato` — 13 largos (39 Shorts)
 
 - `2027-01-05 19:00` (Mar)
-- `2027-01-07 19:00` (Jue)
 - `2027-01-12 19:00` (Mar)
-- `2027-01-14 19:00` (Jue)
 - `2027-01-19 19:00` (Mar)
-- `2027-01-21 19:00` (Jue)
 - `2027-01-26 19:00` (Mar)
-- `2027-01-28 19:00` (Jue)
 - `2027-02-02 19:00` (Mar)
-- `2027-02-04 19:00` (Jue)
 - `2027-02-09 19:00` (Mar)
-- `2027-02-11 19:00` (Jue)
 - `2027-02-16 19:00` (Mar)
-- `2027-02-18 19:00` (Jue)
 - `2027-02-23 19:00` (Mar)
-- `2027-02-25 19:00` (Jue)
 - `2027-03-02 19:00` (Mar)
-- `2027-03-04 19:00` (Jue)
 - `2027-03-09 19:00` (Mar)
-- `2027-03-11 19:00` (Jue)
 - `2027-03-16 19:00` (Mar)
-- `2027-03-18 19:00` (Jue)
 - `2027-03-23 19:00` (Mar)
-- `2027-03-25 19:00` (Jue)
 - `2027-03-30 19:00` (Mar)
 
 ## `desde-el-inmaterium` — 12 largos (36 Shorts)

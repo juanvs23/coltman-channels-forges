@@ -1,0 +1,5 @@
+.auth/
+queue.json
+logs/
+*.png
+__pycache__/

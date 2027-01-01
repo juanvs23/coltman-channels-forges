@@ -25,32 +25,60 @@
     ],
     "publish_at": "2026-12-29T19:00:00-05:00",
     "video_id": "CQgigpOeAUc",
-    "url": "https://youtu.be/CQgigpOeAUc"
+    "url": "https://youtu.be/CQgigpOeAUc",
+    "thumbnail_status": "uploaded"
   },
   "shorts": [
     {
       "id": "s1",
       "file": "shorts/s1/wireguard-s1-que-es-delivery.mp4",
       "linked_long": true,
+      "publish_at": "2027-01-02T22:00:00Z",
       "title": "WireGuard no es magia: es un túnel dentro del kernel #shorts #wireguard",
       "description": "Menos de 4,000 líneas dentro del kernel de Linux 5.6: qué es WireGuard de verdad y qué no hace (no te vuelve invisible como Tor).\n\nVideo completo: https://youtu.be/CQgigpOeAUc",
-      "tags": ["WireGuard", "VPN", "Linux", "TecnologiaSinHumo", "shorts"]
+      "tags": [
+        "WireGuard",
+        "VPN",
+        "Linux",
+        "TecnologiaSinHumo",
+        "shorts"
+      ],
+      "video_id": "h3oAtfcuNWg",
+      "url": "https://youtu.be/h3oAtfcuNWg"
     },
     {
       "id": "s2",
       "file": "shorts/s2/wireguard-s2-como-funciona-delivery.mp4",
       "linked_long": true,
+      "publish_at": "2027-01-04T22:00:00Z",
       "title": "WireGuard por dentro: UDP, criptografía fija y silencio #shorts #wireguard",
       "description": "Por qué WireGuard responde en silencio ante escaneos, usa UDP con criptografía fija moderna y protege contra DoS sin complicarte.\n\nVideo completo: https://youtu.be/CQgigpOeAUc",
-      "tags": ["WireGuard", "redes", "ciberseguridad", "TecnologiaSinHumo", "shorts"]
+      "tags": [
+        "WireGuard",
+        "redes",
+        "ciberseguridad",
+        "TecnologiaSinHumo",
+        "shorts"
+      ],
+      "video_id": "-3Tmo74oP94",
+      "url": "https://youtu.be/-3Tmo74oP94"
     },
     {
       "id": "s3",
       "file": "shorts/s3/wireguard-s3-costo-y-uso-delivery.mp4",
       "linked_long": true,
+      "publish_at": "2027-01-06T22:00:00Z",
       "title": "¿Cuánto cuesta WireGuard? $0 de licencia, pero sí el extremo #shorts #wireguard",
       "description": "WireGuard es software libre ($0), pero necesitas un extremo: comparativa real entre VPS propio, Mullvad y casa con CGNAT.\n\nVideo completo: https://youtu.be/CQgigpOeAUc",
-      "tags": ["WireGuard", "VPS", "selfhosted", "TecnologiaSinHumo", "shorts"]
+      "tags": [
+        "WireGuard",
+        "VPS",
+        "selfhosted",
+        "TecnologiaSinHumo",
+        "shorts"
+      ],
+      "video_id": "RKNWbqZWDPI",
+      "url": "https://youtu.be/RKNWbqZWDPI"
     }
   ]
 }
