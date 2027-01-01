@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" href="data:," />
+  <title>channel-studio · Stage Mother Engine Preview</title>
+</head>
+<body>
+  <div id="theme-switcher" style="position:fixed;top:14px;right:14px;z-index:9999;display:flex;gap:8px;font-family:system-ui,sans-serif;">
+    <button data-theme="light">Editorial Light</button>
+    <button data-theme="dark">Technical Dark</button>
+    <button data-theme="archive">Archive Sepia</button>
+    <button id="toggle-aspect">16:9 / 9:16</button>
+  </div>
+  <script type="module">
+    import { ExplainerStage } from "./stage.js";
+    import { renderBeat } from "./registry.js";
+    import { drawCutTransition } from "./cinema.js";
+
+    const THEMES = {
+      light: {
+        name: "CHANNEL ALPHA",
+        palette: { bg: "#F4F5F2", surface: "#FFFFFF", surface_alt: "#E7EAE4", ink: "#14191F", ink_soft: "#4A5563", accent: "#1E5B84", accent2: "#F2C94C", danger: "#D63B2F", good: "#167A5B", isLight: true },
+      },
+      dark: {
+        name: "CHANNEL BETA",
+        palette: { bg: "#0D1114", surface: "#141A1F", surface_alt: "#1B2329", ink: "#F2F5F3", ink_soft: "#9AA6A0", accent: "#8BE02C", accent2: "#F5B841", danger: "#E85D4A", good: "#22C55E", isLight: false },
+      },
+      archive: {
+        name: "CHANNEL GAMMA",
+        palette: { bg: "#171310", surface: "#221C17", surface_alt: "#2D251F", ink: "#EFE6D5", ink_soft: "#A89984", accent: "#C89B54", accent2: "#E0B973", danger: "#B8473B", good: "#6A8E7F", isLight: false },
+      },
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    let activeThemeKey = params.get("theme") || "light";
+    const injectedTheme = window.__CHANNEL_THEME__ || null;
+    const switcher = document.getElementById("theme-switcher");
+    if (params.get("capture") === "1") switcher.style.display = "none";
+
+    const BEATS = [
+      { id: "b1", kind: "intro_bumper", start: 0, end: 3.5, eyebrow: "INFORME ESPECIAL", hook: "Cómo escalar animaciones deterministas sin perder identidad" },
+      { id: "b2", kind: "headline", start: 3.5, end: 7.0, eyebrow: "CONCEPTO", title: "Una base madre para todos los canales", subtitle: "Cero colores fijos. Cero plantillas desechables." },
+      { id: "b3", kind: "bar_chart", start: 7.0, end: 11.0, eyebrow: "COMPARATIVA", title: "Velocidad por estrategia de render", unit: "x", data: [
+        { label: "Estático", value: 1, color: "soft" },
+        { label: "Canvas 2D", value: 4.5, color: "accent" },
+        { label: "H.265 NVENC", value: 6.2, color: "accent2" },
+      ]},
+      { id: "b4", kind: "flow_graph", start: 11.0, end: 15.0, eyebrow: "ARQUITECTURA", title: "Flujo determinista de producción", nodes: [
+        { label: "Timeline YAML", color: "accent" },
+        { label: "Stage Engine", color: "accent2" },
+        { label: "Readcheck QA", color: "good" },
+        { label: "NVENC MP4", color: "danger" },
+      ]},
+      { id: "b5", kind: "split_compare", start: 15.0, end: 19.0, eyebrow: "DISEÑO", title: "Antes vs Después",
+        left: { label: "Antes", headline: "Tarjetas estáticas", note: "Código ad-hoc por episodio", color: "danger" },
+        right: { label: "Ahora", headline: "Motor madre reusable", note: "Resortes físicos + QA 16:9/9:16", color: "good" },
+      },
+      { id: "b6", kind: "dossier_stamp", start: 19.0, end: 22.5, eyebrow: "VALIDACIÓN", title: "Apto para producción en los seis canales", stamp: "VERIFICADO", stamp_color: "good" },
+      { id: "b7", kind: "outro_bumper", start: 22.5, end: 26.0, headline: "Siguiente capítulo en producción", next_label: "Próximo análisis", cta: "SUSCRÍBETE AL CANAL" },
+    ];
+
+    const stage = new ExplainerStage({
+      id: "stage-mother-preview",
+      title: "Mother Stage Preview",
+      duration: 26.0,
+      fps: 30,
+      chapters: BEATS.map((b) => ({ t: b.start, label: b.kind })),
+    });
+
+    const cutTimes = BEATS.slice(1).map((b) => b.start);
+
+    stage.start((t) => {
+      const theme = injectedTheme || THEMES[activeThemeKey] || THEMES.light;
+      let active = BEATS[BEATS.length - 1];
+      for (const b of BEATS) {
+        if (t >= b.start && t < b.end) { active = b; break; }
+      }
+      renderBeat(stage, active, t - active.start, active.end - active.start, theme);
+      drawCutTransition(stage, t, cutTimes, "wipe", { color: theme.palette.accent, duration: 0.28 });
+    });
+
+    for (const btn of switcher.querySelectorAll("button[data-theme]")) {
+      btn.style.cssText = "padding:6px 10px;border-radius:8px;border:1px solid #444;background:#111;color:#fff;cursor:pointer;font-size:12px;";
+      btn.addEventListener("click", () => {
+        activeThemeKey = btn.dataset.theme;
+        stage.seekTo(stage.currentTime);
+      });
+    }
+    const aspectBtn = document.getElementById("toggle-aspect");
+    aspectBtn.style.cssText = "padding:6px 10px;border-radius:8px;border:1px solid #8BE02C;background:#1B2329;color:#8BE02C;cursor:pointer;font-size:12px;font-weight:700;";
+    aspectBtn.addEventListener("click", () => {
+      const next = stage.aspect === "16:9" ? "9:16" : "16:9";
+      const u = new URL(window.location.href);
+      u.searchParams.set("aspect", next);
+      u.searchParams.set("theme", activeThemeKey);
+      window.location.href = u.toString();
+    });
+  </script>
+</body>
+</html>

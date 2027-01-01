@@ -224,6 +224,14 @@ def build(segmented: dict, profile: dict, cast: dict[str, str], slugs: dict, tem
     lines = segmented.get("lines")
     if not isinstance(lines, list) or not lines:
         raise Refused("the segmented file has no `lines`")
+    file_cast = segmented.get("cast") or {}
+    if not isinstance(file_cast, dict) or not all(
+        isinstance(k, str) and k.strip() and isinstance(v, str) and v.strip()
+        for k, v in file_cast.items()
+    ):
+        raise Refused("`cast` must be a mapping of non-empty <speaker>: <catalog-voice-name>")
+    # Episode-persisted `cast:` provides defaults; CLI `--cast` overrides per run
+    effective_cast = {**file_cast, **cast}
     narrator = (profile.get("narrator") or {}).get("voice")
     out = []
     for number, line in enumerate(lines, 1):
@@ -244,9 +252,9 @@ def build(segmented: dict, profile: dict, cast: dict[str, str], slugs: dict, tem
             speaker = line.get("speaker")
             if not speaker:
                 raise Refused(f"line {number}: a dialogue line names no speaker")
-            if speaker not in cast:
-                raise Refused(f"line {number}: speaker {speaker!r} is not cast; pass --cast {speaker}=<voice>")
-            voice = _slug(cast[speaker], slugs)
+            if speaker not in effective_cast:
+                raise Refused(f"line {number}: speaker {speaker!r} is not cast; declare it in `cast:` or pass --cast {speaker}=<voice>")
+            voice = _slug(effective_cast[speaker], slugs)
         try:
             said = spoken(text)
         except Unresolved as error:
