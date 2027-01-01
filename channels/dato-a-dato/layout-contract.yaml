@@ -2,6 +2,11 @@
 # Enforced by: python3 tools/layout_lint.py dato-a-dato <episode_dir>
 channel: dato-a-dato
 brand_version: "v3 (tablero-laboratorio)"
+bumper_preset: editorial
+logo: channels/dato-a-dato/branding/banner-src/assets/logo-dd-transparent.png
+fonts:
+  - channels/dato-a-dato/branding/fonts/Montserrat.woff2
+  - channels/dato-a-dato/branding/fonts/Inter.woff2
 visual_register: channels/dato-a-dato/visual-register.md
 templates_dir: channels/dato-a-dato/templates/components
 

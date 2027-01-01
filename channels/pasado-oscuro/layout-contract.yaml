@@ -2,6 +2,7 @@
 # Enforced by: python3 tools/layout_lint.py pasado-oscuro <episode_dir>
 channel: pasado-oscuro
 brand_version: "v3 (crónica de expediente)"
+bumper_preset: dossier
 templates_dir: channels/pasado-oscuro/templates/components
 host_traits: null
 

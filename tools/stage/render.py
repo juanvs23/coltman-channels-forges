@@ -49,8 +49,15 @@ def _wcag_contrast(fg_hex: str, bg_hex: str) -> float:
     return (hi + 0.05) / (lo + 0.05)
 
 
-def load_channel_theme(channel_id: str) -> dict:
-    """Resolve a channel's pure visual theme payload from its YAML contracts."""
+VALID_BUMPER_PRESETS = {"dossier", "editorial", "terminal", "atmospheric"}
+
+
+def load_channel_theme(channel_id: str, strict: bool = True) -> dict:
+    """Resolve a channel's pure visual theme payload from its YAML contracts.
+
+    When strict=True (default), refuses silent palette/font/logo fallbacks so a new
+    channel can never render with another channel's colors or missing branding.
+    """
     ch_dir = ROOT / "channels" / channel_id
     lc_path = ch_dir / "layout-contract.yaml"
     prof_path = ch_dir / "profile.yaml"
@@ -58,41 +65,132 @@ def load_channel_theme(channel_id: str) -> dict:
         raise SystemExit(f"missing layout-contract.yaml for channel '{channel_id}'")
     lc = yaml.safe_load(lc_path.read_text(encoding="utf-8")) or {}
     prof = yaml.safe_load(prof_path.read_text(encoding="utf-8")) or {} if prof_path.exists() else {}
+    preset = str(lc.get("bumper_preset") or "").strip().lower()
+    if strict and preset not in VALID_BUMPER_PRESETS:
+        raise SystemExit(
+            f"REFUSED ({channel_id}): invalid or missing bumper_preset={preset!r} "
+            f"(expected one of {sorted(VALID_BUMPER_PRESETS)})"
+        )
+    if not preset:
+        preset = "editorial"
     raw_pal = lc.get("palette") or {}
-    bg = raw_pal.get("bg", "#0D1114")
-    # Normalize channel-specific token aliases into the neutral stage theme contract
+    bg = raw_pal.get("bg") or raw_pal.get("paper_warm") or raw_pal.get("stage_dark") or raw_pal.get("void")
+    surface = raw_pal.get("surface") or raw_pal.get("paper_cool") or raw_pal.get("board") or raw_pal.get("obsidian")
+    ink = raw_pal.get("ink") or raw_pal.get("ink_light") or raw_pal.get("bone")
     accent = (
         raw_pal.get("accent")
         or raw_pal.get("atlas_blue")
         or raw_pal.get("lime")
+        or raw_pal.get("dato")
+        or raw_pal.get("slate")
+        or raw_pal.get("auric_gold")
+        or raw_pal.get("amber")
         or raw_pal.get("brass")
         or raw_pal.get("gold")
-        or "#8BE02C"
     )
+    if strict:
+        missing = [k for k, v in (("bg", bg), ("surface", surface), ("ink", ink), ("accent", accent)) if not v]
+        if missing:
+            raise SystemExit(
+                f"REFUSED ({channel_id}): palette missing resolvable key(s) {missing} in layout-contract.yaml"
+            )
+    bg = bg or "#0D1114"
+    surface = surface or "#141A1F"
+    ink = ink or "#F2F5F3"
+    accent = accent or "#8BE02C"
+    surface_alt = raw_pal.get("surface_alt") or raw_pal.get("iron") or surface
     accent2 = (
         raw_pal.get("accent2")
         or raw_pal.get("marker_yellow")
         or raw_pal.get("amber")
+        or raw_pal.get("mito")
+        or raw_pal.get("ember_ink")
+        or raw_pal.get("parchment")
         or raw_pal.get("ochre")
-        or "#F5B841"
+        or accent
     )
-    danger = raw_pal.get("danger") or raw_pal.get("signal_red") or raw_pal.get("red_hype") or "#E85D4A"
-    good = raw_pal.get("good") or raw_pal.get("good_green") or "#167A5B"
-    ink = raw_pal.get("ink", "#F2F5F3")
-    surface = raw_pal.get("surface", "#141A1F")
+    danger = (
+        raw_pal.get("danger")
+        or raw_pal.get("signal_red")
+        or raw_pal.get("red_hype")
+        or raw_pal.get("wax_seal")
+        or raw_pal.get("cat_terror")
+        or raw_pal.get("verdict_stamp_only")
+        or "#E85D4A"
+    )
+    good = raw_pal.get("good") or raw_pal.get("good_green") or raw_pal.get("verified") or raw_pal.get("verdigris") or "#167A5B"
     cr_bg = _wcag_contrast(ink, bg)
     cr_sf = _wcag_contrast(ink, surface)
     if cr_bg < 4.5 or cr_sf < 4.5:
         print(f"WARN contrast ({channel_id}): ink/bg={cr_bg:.2f}, ink/surface={cr_sf:.2f} (WCAG AA recommends >= 4.5)")
+    # Auto-resolve local channel logo & font files (zero channel hardcoding)
+    has_explicit_logo = "logo" in lc
+    logo_val = lc.get("logo")
+    logo_rel = ""
+    if has_explicit_logo and logo_val is None:
+        logo_rel = ""  # explicitly opted out
+    elif logo_val:
+        lp = ROOT / str(logo_val).lstrip("/")
+        if strict and not lp.exists():
+            raise SystemExit(f"REFUSED ({channel_id}): logo file not found: {lp}")
+        if lp.exists():
+            logo_rel = "/" + str(lp.relative_to(ROOT)).replace("\\", "/")
+    else:
+        for pat in (
+            "branding/v3-youtube/avatar*.png",
+            "branding/avatar*.png",
+            "branding/logo*.svg",
+            "branding/logo*.png",
+            "branding/avatar*.jpg",
+        ):
+            hits = sorted(ch_dir.glob(pat))
+            if hits:
+                logo_rel = "/" + str(hits[0].relative_to(ROOT)).replace("\\", "/")
+                break
+        if strict and not logo_rel:
+            raise SystemExit(
+                f"REFUSED ({channel_id}): missing logo in layout-contract.yaml (and none found under branding/)"
+            )
+
+    fonts_list = []
+    display_family = ""
+    mono_family = ""
+    raw_fonts = lc.get("fonts") or []
+    if strict and not raw_fonts:
+        raise SystemExit(f"REFUSED ({channel_id}): missing `fonts:` list in layout-contract.yaml")
+    for f_entry in raw_fonts:
+        f_path = ROOT / str(f_entry)
+        if strict and not f_path.exists():
+            raise SystemExit(f"REFUSED ({channel_id}): font file not found: {f_path}")
+        if not f_path.exists():
+            continue
+        stem = f_path.stem.lower().replace(" ", "_")
+        fam = f"ch_font_{stem.split('-')[0]}"
+        if not display_family:
+            display_family = fam
+        elif not mono_family and fam != display_family:
+            mono_family = fam
+        fonts_list.append({
+            "family": fam,
+            "url": "/" + str(f_path.relative_to(ROOT)).replace("\\", "/"),
+        })
+
     return {
         "channel": channel_id,
         "name": str(prof.get("name") or channel_id).upper(),
+        "bumper_preset": str(lc.get("bumper_preset") or "editorial"),
+        "logo": logo_rel,
+        "fonts": {
+            "display": display_family,
+            "mono": mono_family or display_family,
+            "files": fonts_list,
+        },
         "palette": {
             "bg": bg,
-            "surface": raw_pal.get("surface", "#141A1F"),
-            "surface_alt": raw_pal.get("surface_alt", "#1B2329"),
-            "ink": raw_pal.get("ink", "#F2F5F3"),
-            "ink_soft": raw_pal.get("ink_soft", "#9AA6A0"),
+            "surface": surface,
+            "surface_alt": surface_alt,
+            "ink": ink,
+            "ink_soft": raw_pal.get("ink_soft") or raw_pal.get("slate") or raw_pal.get("parchment") or "#9AA6A0",
             "accent": accent,
             "accent2": accent2,
             "danger": danger,
@@ -166,6 +264,27 @@ def main() -> int:
 
             url = f"http://127.0.0.1:{port}/{args.html.lstrip('/')}?aspect={args.aspect}&capture=1"
             page.goto(url, wait_until="networkidle", timeout=25000)
+            # Load channel @font-face files + optional logo before READY / first frame
+            page.evaluate("""async () => {
+                const th = window.__CHANNEL_THEME__;
+                if (th?.fonts?.files?.length) {
+                    const rules = th.fonts.files.map(f =>
+                        `@font-face { font-family: '${f.family}'; src: url('${f.url}'); font-display: block; }`
+                    ).join('\\n');
+                    const st = document.createElement('style');
+                    st.textContent = rules;
+                    document.head.appendChild(st);
+                    await document.fonts.ready;
+                }
+                if (th?.logo) {
+                    await new Promise((res) => {
+                        const im = new Image();
+                        im.onload = () => { window.__CHANNEL_LOGO_IMG__ = im; res(); };
+                        im.onerror = () => res();
+                        im.src = th.logo;
+                    });
+                }
+            }""")
             page.wait_for_function("() => window.READY === true && typeof window.__EXPLAINER_READCHECK__ === 'function'", timeout=12000)
 
             dur = float(args.duration or page.evaluate("() => window.DUR || 10"))
@@ -191,7 +310,7 @@ def main() -> int:
             total_frames = int(round(dur * args.fps))
             cmd = [
                 "ffmpeg", "-y", "-loglevel", "error",
-                "-f", "image2pipe", "-vcodec", "png", "-r", str(args.fps), "-i", "-",
+                "-f", "image2pipe", "-vcodec", "mjpeg", "-r", str(args.fps), "-i", "-",
             ]
             if args.audio:
                 cmd += ["-i", str(Path(args.audio).resolve())]
@@ -208,7 +327,7 @@ def main() -> int:
             for fi in range(total_frames):
                 t = fi / args.fps
                 page.evaluate("(sec) => window.__EXPLAINER_READCHECK__(sec)", t)
-                proc.stdin.write(page.screenshot(type="png"))
+                proc.stdin.write(page.screenshot(type="jpeg", quality=92))
             proc.stdin.close()
             rc = proc.wait()
             browser.close()

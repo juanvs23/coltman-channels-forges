@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" href="data:," />
+  <title>channel-studio · Pasado Oscuro Hybrid Narrative Demo</title>
+</head>
+<body>
+  <script type="module">
+    import { ExplainerStage } from "./stage.js";
+    import { renderBeat } from "./registry.js";
+    import { drawCutTransition, drawCinemaAtmosphere } from "./cinema.js";
+
+    const theme = window.__CHANNEL_THEME__ || {
+      name: "PASADO OSCURO",
+      palette: { bg: "#F0E6D2", surface: "#E2E5DF", ink: "#14110C", ink_soft: "#45646D", accent: "#45646D", accent2: "#8E5226", danger: "#7A332C", isLight: true },
+      fonts: { display: "", mono: "", files: [] },
+    };
+
+    const BEATS = [
+      {
+        id: "b1", kind: "intro_bumper", start: 0.0, end: 4.0,
+        eyebrow: "EXPEDIENTE · 1959",
+        hook: "Nueve cuerpos en la nieve. Ninguna huella de un atacante.",
+      },
+      {
+        id: "b2", kind: "scene_plate", start: 4.0, end: 8.5,
+        src: "/channels/pasado-oscuro/paso-dyatlov/assets/generated/g04_tent_night_slashed.jpg",
+        eyebrow: "NOCHE DEL 1 FEB 1959",
+        title: "La tienda rasgada desde adentro",
+        caption: "El campamento apareció intacto bajo la nieve, pero cortado desde el interior.",
+        zoom_from: 1.03, zoom_to: 1.13, pan_x: -0.4,
+      },
+      {
+        id: "b3", kind: "world_map", start: 8.5, end: 12.5,
+        eyebrow: "RUTA AL NORTE",
+        title: "De Moscú a los Urales",
+        pins: [
+          { lon: 37.6, lat: 55.7, label: "Moscú", color: "accent" },
+          { lon: 60.6, lat: 56.8, label: "Sverdlovsk", color: "accent2" },
+          { lon: 59.4, lat: 61.7, label: "Paso Diátlov", color: "danger" },
+        ],
+      },
+      {
+        id: "b4", kind: "scene_plate", start: 12.5, end: 17.0,
+        src: "/channels/pasado-oscuro/paso-dyatlov/assets/generated/g05_barefoot_footprints.jpg",
+        eyebrow: "HALLAZGO FORENSE",
+        title: "Huellas hacia el bosque sin abrigo",
+        caption: "Nueve rastros descendían juntos por la ladera a menos treinta grados.",
+        zoom_from: 1.10, zoom_to: 1.02, pan_x: 0.5,
+      },
+      {
+        id: "b5", kind: "scene_plate", start: 17.0, end: 21.0,
+        src: "/channels/pasado-oscuro/paso-dyatlov/assets/archival/dyatlov-tent-found-1959.jpg",
+        eyebrow: "ARCHIVO ORIGINAL · 1959",
+        title: "Fotografía del hallazgo",
+        caption: "Rescatistas localizan la lona hundida el 26 de febrero de 1959.",
+        stamp: "DESCLASIFICADO",
+        zoom_from: 1.02, zoom_to: 1.11, pan_y: -0.4,
+      },
+      {
+        id: "b6", kind: "scene_plate", start: 21.0, end: 24.5,
+        src: "/channels/pasado-oscuro/paso-dyatlov/assets/generated/g08_secret_dossier_desk.jpg",
+        eyebrow: "ACTA FINAL · MAYO 1959",
+        title: "Una fuerza elemental irresistible",
+        caption: "El expediente se cerró sin culpables y permaneció archivado durante décadas.",
+        zoom_from: 1.04, zoom_to: 1.12, pan_x: 0.25,
+      },
+      {
+        id: "b7", kind: "outro_bumper", start: 24.5, end: 28.0,
+        headline: "El expediente completo te espera en el archivo",
+        next_label: "Siguiente caso sin resolver",
+        cta: "SUSCRÍBETE AL ARCHIVO",
+      },
+    ];
+
+    // Preload all real scene plates BEFORE signaling READY
+    window.__PLATE_CACHE__ = {};
+    const plateUrls = [...new Set(BEATS.filter((b) => b.src).map((b) => b.src))];
+    await Promise.all(plateUrls.map((url) => new Promise((res) => {
+      const im = new Image();
+      im.onload = () => { window.__PLATE_CACHE__[url] = im; res(); };
+      im.onerror = () => res();
+      im.src = url;
+    })));
+
+    const stage = new ExplainerStage({
+      id: "pasado-oscuro-hibrido",
+      title: "Pasado Oscuro · Híbrido Real",
+      duration: 28.0,
+      fps: 30,
+      chapters: BEATS.map((b) => ({ t: b.start, label: b.eyebrow })),
+    });
+
+    const cutTimes = BEATS.slice(1).map((b) => b.start);
+
+    stage.start((t) => {
+      let active = BEATS[BEATS.length - 1];
+      for (const b of BEATS) {
+        if (t >= b.start && t < b.end) { active = b; break; }
+      }
+      renderBeat(stage, active, t - active.start, active.end - active.start, theme);
+      drawCinemaAtmosphere(stage, t, { grain: 0.04, vignette: 0.24 });
+      drawCutTransition(stage, t, cutTimes, "wipe", { color: theme.palette.danger, duration: 0.28 });
+    });
+  </script>
+</body>
+</html>

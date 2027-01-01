@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" href="data:," />
+  <title>channel-studio · Pasado Oscuro Stage Showcase</title>
+</head>
+<body>
+  <script type="module">
+    import { ExplainerStage } from "./stage.js";
+    import { renderBeat } from "./registry.js";
+    import { drawCutTransition, drawCinemaAtmosphere } from "./cinema.js";
+
+    const theme = window.__CHANNEL_THEME__ || {
+      name: "PASADO OSCURO",
+      palette: {
+        bg: "#F0E6D2",
+        surface: "#E2E5DF",
+        surface_alt: "#D6CEC0",
+        ink: "#14110C",
+        ink_soft: "#45646D",
+        accent: "#45646D",
+        accent2: "#8E5226",
+        danger: "#7A332C",
+        good: "#45646D",
+        isLight: true,
+      },
+    };
+
+    const BEATS = [
+      {
+        id: "b1", kind: "intro_bumper", start: 0.0, end: 4.0,
+        eyebrow: "EXPEDIENTE · 1959",
+        hook: "Nueve cuerpos en la nieve. Ninguna huella de un atacante.",
+      },
+      {
+        id: "b2", kind: "world_map", start: 4.0, end: 8.5,
+        eyebrow: "RUTA AL NORTE",
+        title: "Los Urales · 1959",
+        pins: [
+          { lon: 37.6, lat: 55.7, label: "Moscú", color: "accent" },
+          { lon: 60.6, lat: 56.8, label: "Sverdlovsk", color: "accent2" },
+          { lon: 59.4, lat: 61.7, label: "Paso Diátlov", color: "danger" },
+        ],
+      },
+      {
+        id: "b3", kind: "timeline", start: 8.5, end: 13.0,
+        eyebrow: "CRONOLOGÍA",
+        title: "Diecisiete días hasta el silencio",
+        events: [
+          { date: "23 ENE", label: "Salida de tren", color: "accent" },
+          { date: "27 ENE", label: "Inicio del ascenso", color: "accent2" },
+          { date: "01 FEB", label: "Tienda rasgada", color: "danger" },
+          { date: "26 FEB", label: "Primer hallazgo", color: "danger" },
+        ],
+      },
+      {
+        id: "b4", kind: "split_compare", start: 13.0, end: 17.5,
+        eyebrow: "HIPÓTESIS",
+        title: "Expediente oficial vs escena",
+        left: { label: "Cierre 1959", headline: "Fuerza elemental", note: "Causa indeterminada en el acta", color: "accent" },
+        right: { label: "Evidencia", headline: "Salida descalzos", note: "Corte realizado desde el interior", color: "danger" },
+      },
+      {
+        id: "b5", kind: "heatmap", start: 17.5, end: 21.5,
+        eyebrow: "ANÁLISIS DE ZONA",
+        title: "Anomalías registradas por sector",
+        rows: [
+          { label: "Tienda", cells: [92, 74, 48, 86] },
+          { label: "Ladera", cells: [42, 65, 88, 54] },
+          { label: "Cedro",  cells: [78, 95, 62, 40] },
+          { label: "Barranco", cells: [85, 90, 96, 72] },
+        ],
+      },
+      {
+        id: "b6", kind: "dossier_stamp", start: 21.5, end: 25.0,
+        eyebrow: "ESTADO DEL ARCHIVO",
+        title: "Investigación reabierta seis décadas después",
+        stamp: "SIN RESOLVER",
+        stamp_color: "danger",
+      },
+      {
+        id: "b7", kind: "quote_highlight", start: 25.0, end: 28.5,
+        eyebrow: "ACTA ORIGINAL",
+        quote: "La causa de la muerte fue una fuerza elemental irresistible.",
+        source: "Fiscalía regional · mayo de 1959",
+      },
+      {
+        id: "b8", kind: "outro_bumper", start: 28.5, end: 32.0,
+        headline: "El expediente completo aguarda en el archivo",
+        next_label: "Siguiente caso desclasificado",
+        cta: "SUSCRÍBETE AL ARCHIVO",
+      },
+    ];
+
+    const stage = new ExplainerStage({
+      id: "pasado-oscuro-showcase",
+      title: "Pasado Oscuro · Showcase",
+      duration: 32.0,
+      fps: 30,
+      chapters: BEATS.map((b) => ({ t: b.start, label: b.eyebrow })),
+    });
+
+    const cutTimes = BEATS.slice(1).map((b) => b.start);
+
+    stage.start((t) => {
+      let active = BEATS[BEATS.length - 1];
+      for (const b of BEATS) {
+        if (t >= b.start && t < b.end) { active = b; break; }
+      }
+      renderBeat(stage, active, t - active.start, active.end - active.start, theme);
+      drawCinemaAtmosphere(stage, t, { grain: 0.035, vignette: 0.22 });
+      drawCutTransition(stage, t, cutTimes, "wipe", { color: theme.palette.danger, duration: 0.28 });
+    });
+  </script>
+</body>
+</html>

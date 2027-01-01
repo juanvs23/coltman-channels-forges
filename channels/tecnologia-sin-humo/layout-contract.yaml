@@ -2,6 +2,10 @@
 # Enforced by: python3 tools/layout_lint.py tecnologia-sin-humo <episode_dir>
 channel: tecnologia-sin-humo
 brand_version: "v1 (banco-tecnico)"
+bumper_preset: terminal
+logo: channels/tecnologia-sin-humo/branding/logos/avatar-800.png
+fonts:
+  - channels/tecnologia-sin-humo/branding/fonts/Inter.woff2
 visual_register: channels/tecnologia-sin-humo/visual-register.md
 templates_dir: channels/tecnologia-sin-humo/templates/components
 default_style: charcoal

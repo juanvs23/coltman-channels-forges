@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" href="data:," />
+  <title>channel-studio · Episode Stage</title>
+</head>
+<body>
+  <script type="module">
+    import { ExplainerStage } from "./stage.js";
+    import { renderBeat } from "./registry.js";
+    import { drawCutTransition, drawStyledCaptions } from "./cinema.js";
+
+    const data = window.__EPISODE_DATA__ || {
+      theme: window.__CHANNEL_THEME__ || { name: "CHANNEL", palette: {} },
+      duration_s: 12,
+      beats: [
+        { id: "b1", kind: "intro_bumper", start: 0, end: 4, brand: "CHANNEL", eyebrow: "PREVIEW", hook: "Esperando datos de episodio" },
+        { id: "b2", kind: "headline", start: 4, end: 8, eyebrow: "ESTADO", title: "Pasa --episode <dir> a render.py" },
+        { id: "b3", kind: "outro_bumper", start: 8, end: 12, brand: "CHANNEL", headline: "Listo para producción", cta: "SUSCRÍBETE" },
+      ],
+      captions: [],
+    };
+
+    const theme = data.theme || window.__CHANNEL_THEME__ || { name: "CHANNEL", palette: {} };
+    const beats = data.beats || [];
+    const captions = (data.captions || []).map((c) => ({
+      start: Number(c.start_s ?? c.start ?? 0),
+      end: Number(c.end_s ?? c.end ?? 0),
+      text: String(c.text || ""),
+    }));
+    const dur = Number(data.duration_s || (beats.length ? beats[beats.length - 1].end : 12));
+    const cutTimes = beats.slice(1).map((b) => Number(b.start));
+
+    const stage = new ExplainerStage({
+      id: data.episode || "episode-stage",
+      title: data.title || theme.name || "Episode",
+      duration: dur,
+      fps: Number(data.fps || 30),
+      chapters: beats.map((b) => ({ t: Number(b.start), label: String(b.eyebrow || b.kind) })),
+    });
+
+    stage.start((t) => {
+      let active = beats[beats.length - 1];
+      for (const b of beats) {
+        if (t >= b.start && t < b.end) { active = b; break; }
+      }
+      if (active) {
+        renderBeat(stage, active, t - active.start, Math.max(0.1, active.end - active.start), theme);
+      }
+      drawCutTransition(stage, t, cutTimes, "wipe", { color: theme.palette?.accent || "#1E5B84", duration: 0.25 });
+      if (captions.length) {
+        const preset = theme.palette?.isLight ? "editorial_dark" : "cinema_yellow";
+        drawStyledCaptions(stage, t, captions, preset, { maxWidthRatio: 0.84 });
+      }
+    });
+  </script>
+</body>
+</html>

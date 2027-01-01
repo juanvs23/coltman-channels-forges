@@ -2,6 +2,8 @@
 # Enforced by: python3 tools/layout_lint.py desde-el-inmaterium <episode_dir>
 channel: desde-el-inmaterium
 brand_version: "v1 (grimdark-archivo-imperial)"
+bumper_preset: atmospheric
+logo: channels/desde-el-inmaterium/branding/logos/avatar-youtube.jpg
 default_style: dark-fantasy-animated
 visual_register: channels/desde-el-inmaterium/visual-register.md
 templates_dir: channels/desde-el-inmaterium/templates/components

@@ -2,6 +2,11 @@
 # Enforced by: python3 tools/layout_lint.py en-contexto <episode_dir>
 channel: en-contexto
 brand_version: "v1 (pizarra-editorial)"
+bumper_preset: editorial
+logo: channels/en-contexto/branding/logos/avatar-800.png
+fonts:
+  - channels/en-contexto/branding/fonts/Montserrat.woff2
+  - channels/en-contexto/branding/fonts/Inter.woff2
 visual_register: channels/en-contexto/visual-register.md
 templates_dir: channels/en-contexto/templates/components
 default_style: hard-shadows

@@ -41,14 +41,54 @@ function _pal(theme = {}) {
   };
 }
 
-function _drawBackdrop(stage, localT, pal) {
+function _drawBackdrop(stage, localT, pal, theme = {}) {
   const { ctx, W, H, isPortrait } = stage;
+  const preset = String(theme?.bumper_preset || "editorial").toLowerCase();
   ctx.fillStyle = pal.bg;
   ctx.fillRect(0, 0, W, H);
+  if (preset === "dossier") {
+    // Vintage ruled notebook / expediente paper (ZERO tech grid)
+    const grad = ctx.createLinearGradient(0, 0, W, H);
+    grad.addColorStop(0, pal.bg);
+    grad.addColorStop(1, pal.surface_alt || "#DED0B3");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, W, H);
+    // Horizontal ruled ledger lines
+    ctx.save();
+    ctx.strokeStyle = withAlpha(pal.ink, 0.085);
+    ctx.lineWidth = 1;
+    const step = isPortrait ? 46 : 44;
+    ctx.beginPath();
+    for (let y = 78; y < H - 48; y += step) {
+      ctx.moveTo(42, y);
+      ctx.lineTo(W - 42, y);
+    }
+    ctx.stroke();
+    // Vertical notebook margin line (ember_ink)
+    ctx.strokeStyle = withAlpha(pal.accent2, 0.32);
+    ctx.lineWidth = 1.6;
+    ctx.beginPath();
+    ctx.moveTo(isPortrait ? 86 : 124, 34);
+    ctx.lineTo(isPortrait ? 86 : 124, H - 34);
+    ctx.stroke();
+    // Thin archival .po-frame border
+    ctx.strokeStyle = withAlpha(pal.accent, 0.52);
+    ctx.lineWidth = 1.5;
+    ctx.strokeRect(34, 34, W - 68, H - 68);
+    ctx.restore();
+    drawVignette(ctx, W, H, 0.28, "#14110C");
+    return;
+  }
+  if (preset === "atmospheric") {
+    // Deep moody vignette — ZERO tech grid
+    drawRadialGlow(ctx, W * 0.5, H * 0.45, Math.min(W, H) * 0.65, pal.accent, 0.18);
+    drawVignette(ctx, W, H, 0.52, "#000000");
+    return;
+  }
   drawTechGrid(ctx, W, H, {
     spacing: isPortrait ? 56 : 64,
-    minor: withAlpha(pal.ink, pal.isLight ? 0.05 : 0.04),
-    major: withAlpha(pal.ink, pal.isLight ? 0.09 : 0.08),
+    minor: withAlpha(preset === "terminal" ? pal.accent : pal.ink, pal.isLight ? 0.045 : 0.045),
+    major: withAlpha(preset === "terminal" ? pal.accent : pal.ink, pal.isLight ? 0.08 : 0.09),
     majorEvery: 4,
     offsetX: localT * 10,
     offsetY: localT * 5,
@@ -124,7 +164,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, { eyebrow: beat.eyebrow }, localT, pal);
       const box = _contentBox(stage, topY);
       const enter = spring(localT, { stiffness: 190, damping: 20, mass: 1 });
@@ -178,7 +218,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       const enter = spring(localT, { stiffness: 180, damping: 20, mass: 1 });
@@ -206,7 +246,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       drawCard(ctx, box.x, box.y, box.w, box.h, {
@@ -229,7 +269,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       drawCard(ctx, box.x, box.y, box.w, box.h, {
@@ -276,7 +316,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       const gap = 28;
@@ -338,7 +378,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       const nodes = beat.nodes || [];
@@ -388,7 +428,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       const layers = beat.layers || [];
@@ -419,7 +459,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       drawWorldMap(ctx, box, {
@@ -448,7 +488,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, { eyebrow: beat.eyebrow }, localT, pal);
       const box = _contentBox(stage, topY);
       const enter = spring(localT, { stiffness: 175, damping: 20, mass: 1 });
@@ -494,7 +534,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       const events = beat.events || [];
@@ -554,7 +594,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, { eyebrow: beat.eyebrow }, localT, pal);
       const box = _contentBox(stage, topY);
       drawCard(ctx, box.x, box.y, box.w, box.h, {
@@ -582,7 +622,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       const cx = box.x + box.w / 2;
@@ -615,7 +655,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       const gap = 18;
@@ -645,7 +685,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       const p = Easing.easeOutQuart(clamp(localT / 1.1));
@@ -676,7 +716,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, { eyebrow: beat.eyebrow }, localT, pal);
       const box = _contentBox(stage, topY);
       const p = Easing.easeOutExpo(clamp(localT / 1.15));
@@ -695,7 +735,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       const steps = beat.steps || [];
@@ -727,7 +767,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       const p = Easing.easeOutCubic(clamp(localT / 0.95));
@@ -766,7 +806,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       const rows = beat.rows || [];
@@ -797,7 +837,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       const steps = beat.steps || [];
@@ -831,7 +871,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, beat, localT, pal);
       const box = _contentBox(stage, topY);
       drawCard(ctx, box.x, box.y, box.w, box.h, { fill: "#0F141A", stroke: withAlpha(pal.accent, 0.6), strokeWidth: 3, radius: 16 });
@@ -865,7 +905,7 @@ export const TEMPLATE_REGISTRY = {
     render(stage, beat, localT, _dur, theme) {
       const { ctx, isPortrait } = stage;
       const pal = _pal(theme);
-      _drawBackdrop(stage, localT, pal);
+      _drawBackdrop(stage, localT, pal, theme);
       const topY = _drawHeader(stage, { eyebrow: beat.eyebrow }, localT, pal);
       const box = _contentBox(stage, topY);
       const p = spring(localT, { stiffness: 170, damping: 19, mass: 1 });
@@ -896,6 +936,160 @@ export const TEMPLATE_REGISTRY = {
         maxWidth: r * 1.5,
         alpha: Easing.easeOutCubic(clamp((localT - 0.2) / 0.4)),
       });
+    },
+  },
+  scene_plate: {
+    required: ["src"],
+    description: "Hybrid narrative plate (illustrated/archival image) with smooth Ken Burns 2.5D pan-zoom, scrim, optional stamp & lower third",
+    render(stage, beat, localT, dur, theme) {
+      const { ctx, W, H, safe, isPortrait } = stage;
+      const pal = _pal(theme);
+      const displayFont = theme?.fonts?.display ? `"${theme.fonts.display}", Georgia, serif` : undefined;
+      const monoFont = theme?.fonts?.mono ? `"${theme.fonts.mono}", monospace` : undefined;
+      const p = clamp(localT / Math.max(0.1, dur));
+      const img = (typeof window !== "undefined" && window.__PLATE_CACHE__) ? window.__PLATE_CACHE__[beat.src] : null;
+
+      ctx.fillStyle = "#0B0A08";
+      ctx.fillRect(0, 0, W, H);
+
+      if (img && img.naturalWidth > 0) {
+        // Aspect-cover with smooth deterministic Ken Burns zoom & pan
+        const zoomStart = Number(beat.zoom_from ?? 1.04);
+        const zoomEnd = Number(beat.zoom_to ?? 1.14);
+        const scaleBase = Math.max(W / img.naturalWidth, H / img.naturalHeight);
+        const zoom = zoomStart + (zoomEnd - zoomStart) * Easing.easeInOutCubic(p);
+        const dw = img.naturalWidth * scaleBase * zoom;
+        const dh = img.naturalHeight * scaleBase * zoom;
+        const panX = Number(beat.pan_x ?? 0) * (p - 0.5) * 60;
+        const panY = Number(beat.pan_y ?? 0) * (p - 0.5) * 32;
+        ctx.save();
+        ctx.drawImage(img, (W - dw) / 2 + panX, (H - dh) / 2 + panY, dw, dh);
+        ctx.restore();
+      }
+
+      // Soft bottom editorial scrim so channel-font text stays ultra-legible
+      const grad = ctx.createLinearGradient(0, H * 0.45, 0, H);
+      grad.addColorStop(0, "rgba(12, 10, 8, 0.0)");
+      grad.addColorStop(1, "rgba(12, 10, 8, 0.82)");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, H * 0.45, W, H * 0.55);
+
+      const enter = Easing.easeOutCubic(clamp(localT / 0.5));
+      // Subtle top-left corner watermark logo if available
+      const logoImg = typeof window !== "undefined" ? window.__CHANNEL_LOGO_IMG__ : null;
+      if (logoImg && logoImg.naturalWidth > 0) {
+        ctx.save();
+        ctx.globalAlpha = 0.82;
+        ctx.beginPath();
+        ctx.arc(safe.x + 28, safe.y + 28, 28, 0, Math.PI * 2);
+        ctx.clip();
+        ctx.drawImage(logoImg, safe.x, safe.y, 56, 56);
+        ctx.restore();
+      }
+
+      // Original archival .po-marquee strip for dossier preset (paper + ember left rule + slate eyebrow + serif title)
+      if (String(theme?.bumper_preset || "").toLowerCase() === "dossier" && (beat.eyebrow || beat.title)) {
+        const mx = safe.x;
+        const my = H - safe.y - (isPortrait ? 255 : 196);
+        const mw = Math.min(isPortrait ? W - safe.x * 2 : W * 0.56, 980);
+        const mh = isPortrait ? 196 : 158;
+        ctx.save();
+        ctx.globalAlpha = enter;
+        ctx.fillStyle = "rgba(240, 230, 210, 0.91)";
+        ctx.fillRect(mx, my, mw, mh);
+        // Subtle tape strip on top-left corner of marquee
+        ctx.save();
+        ctx.translate(mx + 44, my - 2);
+        ctx.rotate(-0.08);
+        ctx.fillStyle = "rgba(217, 198, 154, 0.78)";
+        ctx.fillRect(-38, -10, 76, 20);
+        ctx.restore();
+        // Left ember_ink accent rule & thin bottom ink rule
+        ctx.fillStyle = pal.accent2;
+        ctx.fillRect(mx, my, 5, mh);
+        ctx.fillStyle = "rgba(20, 17, 12, 0.25)";
+        ctx.fillRect(mx, my + mh - 2, mw, 2);
+        ctx.restore();
+        if (beat.eyebrow) {
+          stage.drawText(String(beat.eyebrow).toUpperCase(), mx + 28, my + 32, {
+            size: 18,
+            weight: 400,
+            family: monoFont,
+            letterSpacing: 2.2,
+            color: pal.accent,
+            align: "left",
+            baseline: "middle",
+            alpha: enter,
+          });
+        }
+        if (beat.title) {
+          stage.drawText(String(beat.title), mx + 28, my + 78, {
+            size: isPortrait ? 40 : 48,
+            weight: 700,
+            family: displayFont,
+            color: pal.ink,
+            align: "left",
+            baseline: "middle",
+            maxWidth: mw - 56,
+            alpha: enter,
+          });
+        }
+        if (beat.caption) {
+          stage.drawText(String(beat.caption), mx + 28, my + 126, {
+            size: isPortrait ? 20 : 21,
+            weight: 400,
+            family: monoFont,
+            color: "rgba(20, 17, 12, 0.78)",
+            align: "left",
+            baseline: "middle",
+            maxWidth: mw - 56,
+            alpha: enter,
+          });
+        }
+      } else {
+        if (beat.eyebrow) {
+          stage.drawChip(String(beat.eyebrow).toUpperCase(), safe.x, H - safe.y - (isPortrait ? 240 : 178), {
+            bg: pal.danger,
+            color: "#F5F0E6",
+            size: 20,
+            family: monoFont,
+            padX: 16,
+            padY: 8,
+            radius: 6,
+            align: "left",
+            alpha: enter,
+          });
+        }
+        if (beat.title) {
+          stage.drawText(String(beat.title), safe.x, H - safe.y - (isPortrait ? 158 : 112), {
+            size: isPortrait ? 48 : 58,
+            weight: 700,
+            family: displayFont,
+            color: "#F5F0E6",
+            align: "left",
+            baseline: "middle",
+            maxWidth: isPortrait ? W - safe.x * 2 : W * 0.68,
+            alpha: enter,
+          });
+        }
+        if (beat.caption) {
+          stage.drawText(String(beat.caption), safe.x, H - safe.y - (isPortrait ? 90 : 48), {
+            size: isPortrait ? 26 : 26,
+            weight: 400,
+            family: monoFont,
+            color: "rgba(240, 230, 210, 0.88)",
+            align: "left",
+            baseline: "middle",
+            maxWidth: isPortrait ? W - safe.x * 2 : W * 0.72,
+            alpha: enter,
+          });
+        }
+      }
+      if (beat.stamp) {
+        drawStamp(ctx, stage, W - safe.x - 190, safe.y + 130, String(beat.stamp).toUpperCase(), clamp((localT - 0.5) / 0.35), {
+          color: pal.danger,
+        });
+      }
     },
   },
 };

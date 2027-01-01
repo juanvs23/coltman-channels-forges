@@ -2,6 +2,11 @@
 # Enforced by: python3 tools/layout_lint.py el-umbral <episode_dir>
 channel: el-umbral
 brand_version: "v1 (umbral-nocturno)"
+bumper_preset: atmospheric
+logo: channels/el-umbral/branding/logos/avatar-youtube.jpg
+fonts:
+  - channels/el-umbral/branding/fonts/Playfair Display.woff2
+  - channels/el-umbral/branding/fonts/Inter.woff2
 default_style: dark-fantasy-animated
 visual_register: channels/el-umbral/visual-register.md
 templates_dir: channels/el-umbral/templates/components
